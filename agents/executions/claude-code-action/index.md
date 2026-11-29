@@ -1,7 +1,7 @@
 ---
 title: Claude Code Action
 created: 2026-10-11
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, claude-code, scheduling]
 readability: 3
@@ -24,7 +24,7 @@ It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x rel
 ## Status
 
 **Active, official, and large.**
-9,497 stars as of 2026-10-13, 2,294 forks and 968 open issues and pull requests as of 2026-11-25 (GitHub API), created 2025-05-19 and pushed 2026-11-25.
+9,497 stars as of 2026-10-13, 2,310 forks and 970 open issues and pull requests as of 2026-11-29 (GitHub API), created 2025-05-19 and pushed 2026-11-25.
 The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.290 on 2026-11-25), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
 Hacker News has no dedicated launch thread; the most substantive coverage is a February 2026 security writeup that chained an external prompt injection through a PR-title race condition (TOCTOU) into remote code execution inside the privileged workflow, rated CVSS 7.7 (high) by Anthropic and fixed only in January 2026 after a months-long remediation, and beside it a July 2025 post describing an accidental prompt injection through the action (8 points, zero comments); both are the representative failure modes for every mention-triggered agent.
 
@@ -47,7 +47,7 @@ Hacker News has no dedicated launch thread; the most substantive coverage is a F
 - Prompt injection through untrusted issue and comment content stays the documented residual risk; secret scrubbing and optional bubblewrap PID-namespace isolation "reduces but does not eliminate" it, in the docs' own words, so workflow permissions must be minimized by hand. A February 2026 writeup made the risk concrete: an external attacker raced a legitimate PR title into an injection payload after a maintainer triggered the run, got Claude to overwrite the `bun` executable, and reached RCE inside the workflow (CVSS 7.7, fixed January 2026).
 - **Fork pull requests are skipped by default since v1.0.288 (2026-11-23)**: the action checks nothing out and starts no Claude for a pull request whose branch lives in another repository, including comments on it and `workflow_run` events for its runs, and a skip is green and quiet (a warning in the run, no comment, no Claude outputs), so a required check built on the action alone passes without a review and working a fork's pull request needs an explicit `allow_fork_prs` opt-in.
 - Claude Code only: no engine choice and no safe-outputs compilation, which is the gap GitHub Agentic Workflows sells against.
-- 968 open issues and pull requests (as of 2026-11-25) is a heavy backlog for an official action at this scale.
+- 970 open issues and pull requests (as of 2026-11-29) is a heavy backlog for an official action at this scale.
 
 ## Pricing
 
@@ -83,6 +83,7 @@ My disagreeable claim: the mention workflow is the best default in this category
 - 2026-11-20 - Refreshed the release train to v1.0.284 (2026-11-19) and the counters (2,274 to 2,284 forks, 906 to 964 open issues and pull requests, pushed 2026-11-19); the Latest badge still sits on the v1.0 announcement release.
 - 2026-11-22 - Refreshed the release train to v1.0.286 (2026-11-20, following v1.0.285 the same day) and the counters (2,284 to 2,289 forks, 964 to 972 open issues and pull requests, pushed 2026-11-21); the Latest badge still sits on the v1.0 announcement release.
 - 2026-11-24 - Fully re-verified in rotation with every cited URL re-fetched: the README (mention, assignment, and automation triggers, the provider paths, the `/install-github-app` quickstart, the v1.0 migration guide, and the solutions catalog), the security docs (the RISKY flags, secret scrubbing, bubblewrap isolation, and the bot-allowlist warning), the usage docs, the official GitHub Actions docs, the repo page, the no-dedicated-launch-thread search, and the July 2025 injection report (8 points, zero comments) and the February 2026 Stawinski writeup (CVSS 7.7) all re-confirmed; recorded the breaking change shipped in v1.0.288 (2026-11-23, pull request 2114) that skips pull requests from forks by default, added the `allow_fork_prs` opt-in and the green-and-quiet skip to the cautions, and reworded the backlog caution to carry the current count; the release train moved to v1.0.289 (2026-11-23), the Latest badge still sits on the v1.0 announcement release, and the counters refreshed (2,289 to 2,292 forks, 972 to 966 open issues and pull requests, pushed 2026-11-24).
+- 2026-11-29 - Volatile re-verification: the counters refreshed (2,294 to 2,310 forks, 968 to 970 open issues and pull requests) with the release train re-confirmed unchanged (v1.0.290 of 2026-11-25 still the newest cut, the default branch's head the same day's Claude Code 2.1.332 bump).
 
 ## See also
 
@@ -94,7 +95,7 @@ My disagreeable claim: the mention workflow is the best default in this category
 ## References
 
 - https://github.com/anthropics/claude-code-action - repository, 9,497 stars, MIT license, as of 2026-10-13
-- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,294 forks, 968 open issues and pull requests, pushed 2026-11-25, created 2025-05-19; re-verified 2026-11-25)
+- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,310 forks, 970 open issues and pull requests, pushed 2026-11-25, created 2025-05-19; re-verified 2026-11-29)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/README.md - trigger detection, provider paths, v1.0 migration note, solutions catalog (re-fetched 2026-11-24)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/security.md - the RISKY flags, secret scrubbing, bubblewrap PID-namespace isolation, and bot-allowlist warnings (re-fetched 2026-11-24; the new Pull requests from forks section and the `allow_fork_prs` opt-in recorded)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/usage.md - label and phrase triggers, automation prompts, plugin inputs (re-fetched 2026-11-24, the `allow_fork_prs` input now listed)

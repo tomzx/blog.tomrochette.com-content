@@ -1,7 +1,7 @@
 ---
 title: Kata
 created: 2026-10-11
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, local-first, cli, mcp, open-source]
 readability: 3
@@ -26,7 +26,8 @@ Kenn Software LLC maintains it under MIT, with documentation at katatracker.com.
 ## Status
 
 Active and on a steady release cadence.
-As of 2026-11-25: 464 stars (as of 2026-10-14), 57 forks, 111 open issues and pull requests, created 2026-04-30, pushed 2026-11-25, latest release v0.23.0 on 2026-11-09, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
+As of 2026-11-29: 464 stars (as of 2026-10-14), 60 forks, 109 open issues and pull requests, created 2026-04-30, pushed 2026-11-29, latest release v0.24.0 on 2026-11-27, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
+v0.24.0 (2026-11-27) got hub changes to direct spokes in milliseconds through held event watches instead of waits of up to 30 seconds, let a replica that joined through a credential provider switch between read_only and collaborate by editing its intent, kept a catalog daemon's bearer token in an owner-only token file, linked issues across projects that share an audience, and reworked the web UI: a resizable sidebar replacing the desktop top bar with the theme choice in Settings, the task list kept in view beside the open task with column sorting and resizing, a task edited in its own view with a Won't do completion, and a project pick in the New task dialog.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/kata&type=date&theme=dark&legend=top-left" />
@@ -90,6 +91,8 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - 2026-11-21 - Refreshed counts (56 forks, 120 open issues and pull requests, pushed 2026-11-21); v0.23.0 still the newest release, with main carrying unreleased work since (one-command batch issue moves, an auto mode for close transcripts, per-project embedding scoping, and federation sync and PostgreSQL lock fixes).
 - 2026-11-22 - Refreshed counts (135 open issues and pull requests, pushed 2026-11-22); v0.23.0 still the newest release.
 - 2026-11-25 - Recorded main's unreleased work since 2026-11-22 (settings tabs gathering credentials and team access, task graphs easier to navigate, an issue's pull request linked from its page, labels added and removed in one request, needs-review cleared on close, the parent named once its last open child closes, and PostgreSQL BIGINT cast guards) and refreshed counts (57 forks, 111 open issues and pull requests, pushed 2026-11-25); v0.23.0 still the newest release.
+
+- 2026-11-29 - Recorded v0.24.0 (2026-11-27: hub changes reaching direct spokes in milliseconds through held event watches, a credential-provider replica switching between read_only and collaborate, a catalog daemon bearer token kept in an owner-only file, cross-project issue links, and the web UI rework with a resizable sidebar, the task list beside the open task, in-view task editing with a Won't do completion, and a project pick in New task) and refreshed counts (60 forks, 109 open issues and pull requests, pushed 2026-11-29); v0.24.0 now the newest release.
 
 ## See also
 

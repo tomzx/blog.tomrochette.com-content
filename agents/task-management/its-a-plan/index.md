@@ -1,7 +1,7 @@
 ---
 title: It's a Plan
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, self-hosted, multi-agent, agpl]
 readability: 3
@@ -24,7 +24,7 @@ Andrii Poluosmak (the croffasia identity) maintains it under AGPL-3.0, except th
 ## Status
 
 Young, active, and climbing fast for its age.
-As of 2026-11-25: 963 stars (as of 2026-10-14), 349 forks, 77 open issues and pull requests, 60 contributors, created 2026-07-14, pushed 2026-11-25, 33 releases on a steady train, and 2,106 npm downloads over the trailing month to 2026-11-25 for @itsaplan/runner.
+As of 2026-11-29: 963 stars (as of 2026-10-14), 369 forks, 83 open issues and pull requests, 62 contributors, created 2026-07-14, pushed 2026-11-29, 33 releases on a steady train, and 2,356 npm downloads over the trailing month to 2026-11-29 for @itsaplan/runner.
 v1.13.0 (2026-11-24) brought repository issues onto the Community board: a connected GitHub, GitLab, Gitea, or Forgejo repository sends its issues to the board with one-way or two-way sync, label mapping, and copied comments; beside it came Slack direct-message notifications and Slack tools for agents, a `cancel_agent_run` MCP tool with runner 0.9.0 killing a stopped run's command, one side panel for AI chat and agent runs, and a reworked Docs tree, while Pro gained cancel and resume for runs, workflows started from the canvas or a webhook request, internal agents running a project's workflows behind an off-by-default Run workflows action, and Exa search tools.
 v1.11.0 (2026-11-14) added Pro Jira import (a Jira Cloud or Data Center project lands with its issues, comments, work logs, files, sprints, and custom fields, the hierarchy becoming initiatives and nested subtasks) and Pro HTTP tools for agents (team-created tools that call a service through a team credential, with fixed parameter values the agent never sees), while the Community edition gained calendar day and week modes with quick add, subtasks to eight levels that move with their parent, in-browser file previews for PDF, Word, Excel, PowerPoint, CSV, markdown, and text attachments, optional Web Push notifications, expiring public read-only links for documents, editable email templates, and background-job settings in God mode, fixed the medium advisory GHSA-4338-79jw-gf2w (a member with a weaker custom role could grant the default role to anyone, a second account included), and gave Pro workflow agent steps three outcomes: done, no result, or send back to an earlier agent.
 v1.12.0 (2026-11-19) added Pro Asana import (tasks, subtasks, sections, tags, custom fields, comments, dependencies, time entries, and files, with sections or a Status single-select becoming the columns and people matched by email or name) and wider Pro audit coverage (refused sign-ins with reasons, OAuth apps such as MCP clients, profile and label changes, and instance settings), while the Community edition gained color themes beside light and dark, emoji reactions on issue comments, Gitea and Forgejo pull-request links beside GitHub and GitLab, Kie and DataForSEO agent tools, and background agent runs: the run API and a run_ai_agent tool now queue a run and answer at once with its id, with get_agent_run reading the result when it ends.
@@ -45,7 +45,7 @@ Pro runs the same Community stack on its own images: per-workspace SAML and SCIM
 
 **The HN footprint is the weak signal: one 1-point thread with zero comments, posted by a throwaway account on 2026-10-05, so the adoption evidence is the repo's own growth curve, not independent discussion.**
 The launch instead ran on Product Hunt per the site's own badge, and the changelog shows a steady train (Plane import in v1.1.0, OIDC and SCIM in v0.16.0, a docs tree in v0.17.0).
-The README warns to expect breaking changes before the first stable release.
+The README's warning to expect breaking changes before the first stable release, which this note recorded at creation, is gone from the current README.
 
 ## Strengths
 
@@ -58,7 +58,7 @@ The README warns to expect breaking changes before the first stable release.
 
 - **The community footprint is near zero: the only HN thread got 1 point and no comments, so 963 stars in thirteen weeks is uncorroborated by any independent discussion.**
 - AGPL-3.0 triggers corporate policy reviews, and the escape hatch is now the priced Pro edition rather than an unlisted commercial license; a keyless Pro install falls back to Community features.
-- Pre-1.0 churn is declared in the README, and a multi-service self-hosted stack (Postgres, object store, api, worker, bot, web) is heavier than every repo-local tracker here.
+- Pre-1.0 churn is the risk even with the README's old breaking-changes warning removed, and a multi-service self-hosted stack (Postgres, object store, api, worker, bot, web) is heavier than every repo-local tracker here.
 - One maintainer identity (croffasia), donations, and a Telegram roadmap channel concentrate bus risk.
 
 ## Pricing
@@ -104,6 +104,7 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - 2026-11-21 - Recorded v1.12.0 (2026-11-19: Pro Asana import and the wider audit log, Community color themes and comment reactions, background agent runs queued through the API with a get_agent_run MCP tool, Gitea and Forgejo pull-request links, and Kie and DataForSEO agent tools) and refreshed counts (324 forks, 82 open issues and pull requests, 32 releases, pushed 2026-11-21, 2,270 runner npm downloads over the trailing month to 2026-11-21); v1.12.0 now the newest release.
 - 2026-11-22 - Refreshed counts (332 forks, 88 open issues and pull requests, pushed 2026-11-22, 2,147 runner npm downloads over the trailing month to 2026-11-22); v1.12.0 still the newest release.
 - 2026-11-25 - Recorded v1.13.0 (2026-11-24: Community repository issues synced from GitHub, GitLab, Gitea, and Forgejo, Slack notifications and agent tools, the cancel_agent_run MCP tool with runner 0.9.0 killing a stopped run's command, one AI chat and agent-runs panel, and the reworked Docs; Pro cancel and resume for runs, webhook-started workflows, agents running workflows behind an off-by-default action, and Exa tools) and refreshed counts (349 forks, 77 open issues and pull requests, 60 contributors, 33 releases, pushed 2026-11-25, 2,106 runner npm downloads over the trailing month to 2026-11-25); v1.13.0 now the newest release.
+- 2026-11-29 - Rotation re-verification with every cited URL re-fetched live (product site, repository, API, releases, the Pro page still at $24/month or $240/year, the v1.8.0, v1.6.0, and v1.5.0 notes, the changelog, the 1-point comment-free thread, npm at runner 0.9.0); corrected the README claim (the pre-stable breaking-changes warning is gone from the current README, so Status and Cautions now say so) and refreshed counts (369 forks, 83 open issues and pull requests, 62 contributors, pushed 2026-11-29, 2,356 runner npm downloads over the trailing month to 2026-11-29); v1.13.0 still the newest release.
 
 ## See also
 
@@ -117,13 +118,13 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 
 - https://itsaplan.dev - the product site: agents as teammates, views, deployment paths, the Product Hunt badge
 - https://github.com/croffasia/itsaplan - README: features, stack, license split, deployment options, the breaking-changes warning
-- https://api.github.com/repos/croffasia/itsaplan - stars, forks, contributors, dates, AGPL-3.0 as of 2026-11-25
-- https://api.github.com/repos/croffasia/itsaplan/releases - v1.13.0 (2026-11-24) and the release train, re-fetched 2026-11-25
-- https://itsaplan.dev/pro - the Pro edition: $24/month or $240/year per instance, unlimited seats, the Pro feature list, and the Community-at-$0 comparison (re-fetched 2026-11-25, price unchanged)
+- https://api.github.com/repos/croffasia/itsaplan - stars, forks, contributors, dates, AGPL-3.0 as of 2026-11-29
+- https://api.github.com/repos/croffasia/itsaplan/releases - v1.13.0 (2026-11-24) and the release train, re-fetched 2026-11-29
+- https://itsaplan.dev/pro - the Pro edition: $24/month or $240/year per instance, unlimited seats, the Pro feature list, and the Community-at-$0 comparison (re-fetched 2026-11-29, price unchanged)
 - https://api.github.com/repos/croffasia/itsaplan/releases/tags/v1.8.0 - the v1.8.0 notes: the Pro launch, the three high advisories with the two agent-permission holes, and the breaking changes
 - https://itsaplan.dev/changelog - the release train: v1.0.0 2026-09-15 through v1.8.0 2026-10-23, Plane import, Linear import, OIDC and SCIM
 - https://github.com/croffasia/itsaplan/releases/tag/v1.5.0 - the v1.5.0 notes: usage accounting, account deactivation, the subpath deployment mode, the better-auth security fix
 - https://api.github.com/repos/croffasia/itsaplan/releases/tags/v1.6.0 - the v1.6.0 notes: the agent invocation URL, expiring invites, allowed email domains, Microsoft 365 OAuth mail, the MCP client-visibility surface, and the breaking changes
 - https://news.ycombinator.com/item?id=49971516 - the 1-point, comment-free throwaway thread, the missing-community-footprint signal
-- https://api.npmjs.org/downloads/point/2026-10-26:2026-11-25/@itsaplan/runner - 2,106 downloads over the trailing month to 2026-11-25 for the external-runner package
+- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/@itsaplan/runner - 2,356 downloads over the trailing month to 2026-11-29 for the external-runner package
 - https://registry.npmjs.org/@itsaplan/runner/latest - the runner package at 0.9.0

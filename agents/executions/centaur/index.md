@@ -1,7 +1,7 @@
 ---
 title: Centaur
 created: 2026-11-06
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, slack, self-hosted, durable-execution]
 readability: 3
@@ -28,9 +28,9 @@ It is built by Paradigm with Tempo, open-sourced on 2026-05-21 after running in 
 ## Status
 
 **Active and institutionally backed, on a fast release line.**
-1,422 stars as of 2026-11-06, 297 forks and 128 open issues and pull requests as of 2026-11-25 (GitHub API), created 2026-05-18 and pushed 2026-11-25.
+1,422 stars as of 2026-11-06, 299 forks and 131 open issues and pull requests as of 2026-11-29 (GitHub API), created 2026-05-18 and pushed 2026-11-29.
 The 2.0 rewrite landed on 2026-08-10: a smaller Rust control plane exposing four operations, permissions derived from the conversation's context (a direct message uses your connected accounts, a shared channel gets the team's grants), MCP support so local agents can call Centaur's tools, and Slack, Granola, Google Drive, Google Calendar, Linear, and Attio as indexed context sources.
-The release train is dense (several Helm-chart cuts per day into the fourth week of November) and the calendar-versioning experiments did not stick: neither the v2026.11.6 cut recorded on 2026-11-06 nor the second calendar cut v2026.11.13 (2026-11-13) holds the top anymore, and a third calendar cut v2026.11.20 (2026-11-20) also sits below the centaur-0.1.x line, now at 0.1.229 (2026-11-24) above 0.1.228 and 0.1.227 (both 2026-11-24), 0.1.226 and 0.1.225 (both 2026-11-23), 0.1.224 and 0.1.223 (both 2026-11-21), and 0.1.222 (2026-11-20), Paradigm is hiring engineers to work on it full time, and both backers run it in production.
+The release train is dense (several Helm-chart cuts per day into the fourth week of November) and the calendar-versioning experiments did not stick: neither the v2026.11.6 cut recorded on 2026-11-06 nor the second calendar cut v2026.11.13 (2026-11-13) holds the top anymore, and a third calendar cut v2026.11.20 (2026-11-20) also sits below the centaur-0.1.x line, now at 0.1.231 (2026-11-29) above 0.1.230 (2026-11-25), 0.1.229, 0.1.228, and 0.1.227 (all 2026-11-24), 0.1.226 and 0.1.225 (both 2026-11-23), and 0.1.224 (2026-11-21), Paradigm is hiring engineers to work on it full time, and both backers run it in production.
 The independent footprint is two self-posted, zero-comment Show HN threads (1 and 2 points) as of 2026-11-07, no launch discussion, no third-party deployment write-ups, and the vendor figures (more than 80% of sessions in shared channels, over 99% of daily sessions completing) are Paradigm's own.
 
 <picture>
@@ -82,6 +82,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 - 2026-11-20 - Refreshed the release-train record: both calendar-versioning cuts have fallen off the top, and centaur-0.1.x is back at centaur-0.1.221 (2026-11-19, four cuts that day) above 0.1.220, 0.1.219, and 0.1.218; the counters refreshed after the 2026-11-20 push (293 to 296 forks, 123 to 120 open issues and pull requests).
 - 2026-11-22 - Refreshed the release train after a third calendar cut: v2026.11.20 (2026-11-20) also failed to hold the top, and centaur-0.1.x is at 0.1.224 (2026-11-21) above 0.1.223 (the same day), 0.1.222, and 0.1.221; the counters refreshed after the 2026-11-22 push (296 to 297 forks, 120 to 121 open issues and pull requests, the default branch's head dated the same day).
 - 2026-11-24 - Fully re-verified in rotation with every cited URL re-fetched: the README architecture and harness claims, the dual license, the security page (default-deny NetworkPolicy, the open default allowlist the docs call their own deliberate choice), both Paradigm posts (the 2026-05-21 open-sourcing, the 2026-08-10 2.0 rewrite with the 80% and 99% session figures and the hiring note), and the two zero-comment HN threads (1 and 2 points) all re-confirmed; recorded that the chart stopped running Rails on 2026-11-23 with api-rs taking over the Console (pull requests 2337 and 2342, the Rails app deleted the same night), refreshed the release train to centaur-0.1.227 (2026-11-24) above 0.1.226 and 0.1.225 (both 2026-11-23), and refreshed the counters after the 2026-11-24 push (297 forks unchanged, 121 to 126 open issues and pull requests).
+- 2026-11-29 - Volatile re-verification after the 2026-11-29 push: the release train refreshed to centaur-0.1.231 (2026-11-29) above 0.1.230 (2026-11-25), and the counters refreshed (297 to 299 forks, 128 to 131 open issues and pull requests, the default branch's head a durability test fix dated the same day); the note's other claims hold from the 2026-11-24 full re-verification.
 
 ## See also
 
@@ -93,7 +94,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 
 ## References
 
-- https://api.github.com/repos/paradigmxyz/centaur - counters (1,422 stars as of 2026-11-06, 297 forks, 128 open issues and pull requests, created 2026-05-18, pushed 2026-11-25), Rust, as of 2026-11-25
+- https://api.github.com/repos/paradigmxyz/centaur - counters (1,422 stars as of 2026-11-06, 299 forks, 131 open issues and pull requests, created 2026-05-18, pushed 2026-11-29), Rust, as of 2026-11-29
 - https://raw.githubusercontent.com/paradigmxyz/centaur/main/README.md - the Slack-to-sandbox model, sandbox stack, harness list, tools and workflows, the optional Teams ingress, and the security summary (fetched 2026-11-06, re-fetched 2026-11-07 and 2026-11-24)
 - https://raw.githubusercontent.com/paradigmxyz/centaur/main/LICENSE - the dual Apache-2.0/MIT license text (fetched 2026-11-06, re-fetched 2026-11-07 and 2026-11-24)
 - https://centaur.run - the positioning, the Paradigm and Tempo backing, and the architecture pitch (fetched 2026-11-06, re-fetched 2026-11-07 and 2026-11-24)

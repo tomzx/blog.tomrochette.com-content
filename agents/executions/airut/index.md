@@ -1,7 +1,7 @@
 ---
 title: Airut
 created: 2026-10-11
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, email, slack, claude-code, self-hosted]
 readability: 3
@@ -25,8 +25,8 @@ A companion `airut-sandbox` CLI and `airutorg/sandbox-action` extend the same co
 ## Status
 
 **Young, active, and nearly invisible.**
-84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-11-25 (GitHub API), created 2026-02-03 and pushed 2026-11-24, with the default branch's latest commit the 2026-11-24 image-build-lock fix.
-PyPI carries 0.28.0 (published 2026-11-12), the first release since 0.27.1 and a security-focused one (a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 279 downloads in the trailing month (as of 2026-11-25).
+84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-11-29 (GitHub API), created 2026-02-03 and pushed 2026-11-26, with the default branch's latest commit the 2026-11-26 ed25519-sha256 DKIM signature verification (#716), a further hardening of the same email surface the 0.28.0 release tightened.
+PyPI carries 0.28.0 (published 2026-11-12), the first release since 0.27.1 and a security-focused one (a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 282 downloads in the trailing month (as of 2026-11-29).
 The community footprint is three self-posted Show HN threads (2, 1, and 2 points, zero comments, February through March 2026), so there is no independent coverage or adoption evidence, and that absence is itself the signal for a project with this much documentation depth.
 
 <picture>
@@ -81,6 +81,7 @@ My disagreeable claim: at 84 stars this is the least proven member of the catego
 - 2026-11-18 - Fully re-verified in rotation with every cited URL re-fetched: recorded the v0.28.0 release (2026-11-12, the first since 0.27.1), a security-focused cut whose release notes name a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and secret-leak fixes (the proxy's presigned-URL logging and podman command-line environment), with the caution's email line extended to match; the PyPI package moved to 0.28.0, trailing-month downloads refreshed (287 to 378), the counters refreshed (pushed 2026-11-17 with the default branch's head a worker-pool refactor dated the same day), and the README architecture claims (rootless Podman, allowlist proxy, surrogate credentials, scheduled tasks, dashboard, CI sandbox action, dogfooding), the airut.org site, and the three-thread community footprint (2, 1, and 2 points, zero comments) all re-confirmed unchanged.
 - 2026-11-20 - Refreshed the repository counters after the 2026-11-19 push (the default branch's head a dependency bump dated the same day); the release train re-confirmed unchanged (v0.28.0 still the newest release).
 - 2026-11-22 - Refreshed the repository counters after the 2026-11-22 push (1 to 2 open issues, forks steady at 3), with the default branch's head still the 2026-11-19 dependency bump, the side-branch-push pattern the 2026-11-01 ruling names; the release train re-confirmed unchanged (v0.28.0 still the newest release).
+- 2026-11-29 - Fully re-verified in rotation with every cited URL re-fetched: the README's channel model, sandbox architecture (rootless Podman, the allowlist proxy, credential masking), scheduled tasks, dashboard, CI sandbox action, and dogfooding claim, the airut.org site with its surrogate-credential walkthrough, the PyPI package (still 0.28.0), the three-thread community footprint (2, 1, and 2 points, zero comments), and the release train (v0.28.0 still the newest) all re-confirmed; the counters refreshed after the 2026-11-26 push (3 forks, 1 open issue, the default branch's head the ed25519-sha256 DKIM verification fix dated the same day) and trailing-month downloads refreshed (279 to 282).
 
 ## See also
 
@@ -92,7 +93,7 @@ My disagreeable claim: at 84 stars this is the least proven member of the catego
 ## References
 
 - https://github.com/airutorg/airut - repository, 84 stars as of 2026-10-11, MIT license, description, as of 2026-10-11 (re-fetched 2026-11-07)
-- https://api.github.com/repos/airutorg/airut - exact counters (84 stars as of 2026-11-05, 3 forks, 1 open issue, pushed 2026-11-24 with the default branch's head the same day, created 2026-02-03; re-verified 2026-11-25)
+- https://api.github.com/repos/airutorg/airut - exact counters (84 stars as of 2026-11-05, 3 forks, 1 open issue, pushed 2026-11-26 with the default branch's head the same day, created 2026-02-03; re-verified 2026-11-29)
 - https://api.github.com/repos/airutorg/airut/releases?per_page=2 - the release train: v0.28.0 (2026-11-12, the security-focused cut described in its release notes) above v0.27.1 (2026-10-24), as of 2026-11-18
 - https://raw.githubusercontent.com/airutorg/airut/main/README.md - the channel model, sandbox architecture, scheduled tasks, dashboard, CI sandbox action, and the dogfooding claim (re-fetched 2026-11-18)
 - https://pypi.org/pypi/airut/json - the PyPI package at 0.28.0, "Sandboxed Claude Code over email and Slack" (re-fetched 2026-11-18)

@@ -1,9 +1,9 @@
 ---
 title: Rivet Agents
 created: 2026-10-13
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, executions, durable-execution, scheduling, actor-model]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, durable-execution, scheduling, actor-model]
 readability: 3
 audience_notes: >
   Product engineers who want long-lived coding agents embedded in an application, deciding between a durable process runtime and the task-run platforms this category already holds.
@@ -24,7 +24,7 @@ It is built by Rivet Gaming, Inc. (YC, a16z Speedrun), the company behind the ri
 ## Status
 
 **Active, young, and moving fast.**
-1,604 stars as of 2026-10-13, 143 forks and 102 open issues and pull requests as of 2026-11-22 (GitHub API), created 2026-01-25 and pushed 2026-11-20 UTC (the v0.5.7 release commit).
+1,604 stars as of 2026-10-13, 142 forks and 101 open issues and pull requests as of 2026-11-29 (GitHub API), created 2026-01-25 and pushed 2026-11-27 UTC (the default branch's head a Pi recovery-wake fix and two docs commits dated the same day).
 The release train reached a stable v0.5.0 only on 2026-10-07 after release candidates that began in March, with v0.5.1 through v0.5.3 following within a week (v0.5.3 on 2026-10-14), v0.5.4 landing 2026-10-27, v0.5.5 landing 2026-11-02, and v0.5.6 landing 2026-11-05 with Pi 1.5 support, stable RivetKit 3, and OpenTelemetry tracing for Pi Durable; v0.5.7 (2026-11-20) has since landed above its two release candidates (both 2026-11-16), and the company surface moved again: the homepage leads with Run and scale agents and carries new vendor figures (4.99 ms cold starts, 72 KB per Actor, 10.4x cheaper storage), the Rivet 3.0 Preview banner is gone (the latest-update banner names OpenOrange), and the docs reorganized so the agents documentation is now the Pi Durable ecosystem page, scheduling moved into a guide, and new coding-agent guides (Claude Code, Codex, OpenCode, Amp) ride the Sandbox Agent HTTP layer (all as of 2026-11-18, re-confirmed 2026-11-22).
 The community footprint sits under the prior names: the Sandbox Agent SDK Show HN drew 41 points in January 2026, the Gigacode OpenCode-UI experiment 27 points in February, and SQLite for Rivet Actors 45 points; a platform-level Launch HN (Scale and Orchestrate Agents on S3) drew 123 points and 60 comments on 2026-11-05, but no dedicated launch thread exists for the Agents product itself (as of 2026-11-22), and a product line that has already carried the Sandbox Agent SDK, agentOS, and Actors names carries identity churn a reader should price in.
 
@@ -89,6 +89,7 @@ My disagreeable claim: for the durable-agent use case this is a better fit than 
 - 2026-11-15 - Refreshed the repository counters after the 2026-11-14 UTC push (94 to 96 open issues and pull requests, forks steady at 140); v0.5.6 re-confirmed still the newest release.
 - 2026-11-18 - Volatile re-verification: v0.5.7 release candidates (both 2026-11-16) recorded on the train with v0.5.6 stable above them, counters refreshed (140 to 142 forks, 96 to 101 open issues and pull requests, pushed 2026-11-17 UTC), the company surface churned (the Rivet 3.0 Preview banner replaced by an OpenOrange launch banner, vendor figures moved to 4.99 ms cold starts, 72 KB per Actor, 10.4x cheaper storage), a platform-level Launch HN recorded (123 points, 59 comments, 2026-11-05), and Cloud repriced a second time inside a month (Hobby $10 -> $18, Team $120 -> $156, Enterprise $900 -> $740, the Free plan's Actor Node included at no charge, a YC-and-Speedrun 50-percent-off deal, Actor Nodes $18 R-5 to $327 R-160), with the pricing row appended.
 - 2026-11-22 - Fully re-verified in rotation with every cited URL re-fetched: recorded the v0.5.7 stable release (2026-11-20) landing above its two release candidates (2026-11-16) and moving the current-version claim from v0.5.6 (November 5); the docs (the Pi Durable ecosystem page with the actor-per-agent model and SQLite files, the schedules guide's cron and one-shot wakes with the sandbox suspended while sleeping, the beta limitations list including the missing approval flow and the ten-minute wait cap, the sandbox adapter list agentOS, E2B, Daytona, Freestyle, and Docker), the pricing page (every tier and Actor Node size unchanged since the 2026-11-18 rebuild), the homepage (the OpenOrange banner and the vendor figures unchanged), and the under-prior-names HN footprint all re-confirmed (the platform Launch HN now at 123 points and 60 comments), and the counters refreshed (142 to 143 forks, 101 to 102 open issues and pull requests, pushed 2026-11-20 UTC with the default branch's head the release commit).
+- 2026-11-29 - Volatile re-verification after the 2026-11-27 push: the counters refreshed (143 to 142 forks, 102 to 101 open issues and pull requests, the default branch's head a Pi recovery-wake fix and two docs commits dated the same day); the release train re-confirmed unchanged (v0.5.7 still the newest), and the pricing tiers, Actor Node prices, and the homepage's vendor figures and OpenOrange banner re-confirmed unchanged.
 
 ## See also
 

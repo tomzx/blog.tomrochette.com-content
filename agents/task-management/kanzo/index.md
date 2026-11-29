@@ -1,7 +1,7 @@
 ---
 title: Kanzo
 created: 2026-11-08
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, mcp, rust, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Emanuele Micheletti (the emanuele-em identity) maintains it, with GitHub-signed 
 ## Status
 
 Active and two weeks old at record speed.
-As of 2026-11-25: 1,105 stars (fetched 2026-11-08), 123 forks, 12 open issues, created 2026-10-25, pushed 2026-11-24, and v0.4.2 (2026-11-11) the newest of a release train that began with v0.2.1 on 2026-10-27.
+As of 2026-11-29: 1,105 stars (fetched 2026-11-08), 128 forks, 3 open issues, created 2026-10-25, pushed 2026-11-29, and v0.4.2 (2026-11-11) the newest of a release train that began with v0.2.1 on 2026-10-27.
 v0.3.0 (2026-11-01) added the live board sharing, a native Windows build, and the Human handoff, where an agent marks a task Human over MCP and leaves it alone; v0.4.0 (2026-11-06) added waits-on dependencies (`next_task` skips a card until its blockers are `done`, a card in `review` still blocks), multi-select and a list view on the board, and a Chinese UI; v0.4.1 (2026-11-07) lets agents switch to a new Kanzo version at their next call without reconnecting and restarts the board on update within seconds.
 v0.4.2 (2026-11-11) was the first community-contribution release: three outside contributors fixed the Windows updater always failing, agent tools going silent after an update when a call had been cancelled or the client never sent `initialize` (MCP 2026-07-28 clients), `kanzo export` quietly writing its own old board on a computer joined to another board, and the board shrinking under a browser extension's empty element.
 The train has paused since v0.4.2 while main carries unreleased community work: a sandbox-friendly build merged from an outside contributor, MCP moves of a task or a whole project to another project, an x86-64 baseline SQLite fix, and a shared-boards sidebar showing joined boards beside the local one; since 2026-11-22 it also holds a Japanese README, a project pick menu, an events endpoint that keeps 1,000 events by default as a setting and names the board it follows on a joined computer, and the README pictures restyled in the kanzo.space style.
@@ -91,5 +91,5 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 - https://api.github.com/repos/emanuele-em/kanzo/releases - the v0.2.1 (2026-10-27) through v0.4.1 (2026-11-07) release train, with the v0.3.0 and v0.4.0 feature notes
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/CHANGELOG.md - the v0.4.1 notes: agent self-update, the board restart, markdown tables
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/src/mcp.rs - the ten-tool MCP surface, the next_task handout-by-move, and comment authorship defaults
-- https://crates.io/api/v1/crates/kanzo - the cargo package: 262 total downloads, nine versions, created 2026-10-26 as of 2026-11-15
+- https://crates.io/api/v1/crates/kanzo - the cargo package: 319 total downloads, created 2026-10-26, newest version 0.4.2 as of 2026-11-29
 - https://hn.algolia.com/api/v1/search?query=kanzo&tags=story - zero story hits as of 2026-11-15, the missing independent footprint

@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-11-24
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -25,7 +25,7 @@ It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hoste
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,540 forks as of 2026-11-24, pushed 2026-11-23, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,553 forks as of 2026-11-29, pushed 2026-11-28, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-11-20 - Recorded the v4.8.6 (2026-11-18) and v4.8.7 (2026-11-19) releases, moving the current-version claim from v4.8.5 (November 12), and refreshed the repository counters after the 2026-11-20 push (1,535 to 1,536 forks).
 - 2026-11-22 - Recorded the v4.8.8 release (2026-11-20), moving the current-version claim from v4.8.7 (November 19), and refreshed the repository counters after the 2026-11-21 push (1,536 to 1,537 forks).
 - 2026-11-24 - Recorded the v4.8.9 and v4.8.10 releases (both 2026-11-23), moving the current-version claim from v4.8.8 (November 20), and added the v4.8.9 breaking change for self-hosted ClickHouse task-event retention (about a year to about 37 days, `EVENTS_CLICKHOUSE_RETENTION_DAYS` to override) to the cautions, with the v4.8.9 changelog added as a reference; fully re-verified with every cited URL re-fetched: the pricing tiers (Free $0, Hobby $10, Pro $50, Enterprise custom, per-second compute from $0.0000169 to $0.00068 plus $0.000025 per run) re-verified unchanged with no new price-history row, the self-hosted cloud-only feature table and the v3 end-of-life cliff, the trigger surface, the cron timezone and window behavior with the free-plan hourly floor, the webhooks launch page, and the three HN launch threads (162, 745, and 172 points) all re-confirmed; the counters refreshed (1,537 to 1,540 forks, pushed 2026-11-23), and the home-page reference re-annotated because the Webhooks beta banner left the page.
+- 2026-11-29 - Fully re-verified in rotation with every cited URL re-fetched: the pricing tiers (Free $0, Hobby $10, Pro $50, Enterprise custom, per-second compute from $0.0000169 to $0.00068 plus $0.000025 per run) re-verified unchanged with no new price-history row, the self-hosted cloud-only feature table (checkpoints, warm starts, auto-scaling) and the v3 end-of-life cliff, the trigger surface (batches to 1,000, delays, TTLs, idempotency keys, debounce), the cron timezone and window behavior with the free-plan hourly floor, the public-beta webhooks launch page (more than 40 providers, signature checks, duplicate detection, up to 25 agents per event), the v4.8.9 ClickHouse retention change, and the three HN launch threads (162, 745, and 172 points) all re-confirmed; the release train re-confirmed unchanged (v4.8.10 of 2026-11-23 still the newest cut) and the counters refreshed after the 2026-11-28 push (1,540 to 1,553 forks).
 
 ## See also
 
@@ -103,7 +104,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 ## References
 
 - https://github.com/triggerdotdev/trigger.dev - repository scale, Apache-2.0 license, deployment model, as of 2026-10-13 (counters verified via the GitHub API the same run)
-- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,540 forks, pushed 2026-11-23, created 2022-11-30; re-verified 2026-11-24) and the Apache-2.0 license
+- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,553 forks, pushed 2026-11-28, created 2022-11-30; re-verified 2026-11-29) and the Apache-2.0 license
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.8.10 and v4.8.9 releases (both 2026-11-23, re-fetched 2026-11-24, the five-item page now interleaving the helm-v4.8.9 and helm-v4.8.10 tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches
 - https://trigger.dev/ - product surface, the agents pitch, the Apache-2.0 and self-hosting statements (re-fetched 2026-11-24: the Webhooks beta changelog banner has left the page, Webhooks now appears as a product surface, and the API Hero Ltd company footer is still there)
 - https://trigger.dev/pricing - plan tiers, per-second machine rates, and the per-run invocation fee, as of 2026-10-11 (tiers re-verified unchanged 2026-11-24)
