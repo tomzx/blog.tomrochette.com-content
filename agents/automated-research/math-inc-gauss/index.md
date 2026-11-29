@@ -1,7 +1,7 @@
 ---
 title: Math Inc. Gauss
 created: 2026-09-13
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, mathematics, lean, formal-verification]
 readability: 3
@@ -24,7 +24,7 @@ DARPA's expMath program supports the work, and the company's Veritas Fellowships
 
 ## Status
 
-Active but quieter, as of 2026-11-18.
+Active but quieter, as of 2026-11-29.
 Gauss itself is closed and in an early-access beta with a registration queue.
 The public artifacts are substantial: the strongpnt repository (325 stars as of 2026-10-11) and the Sphere-Packing-Lean repository carry the actual formalizations, both quiet since 2025 and the spring of 2026 respectively.
 The auditability layer changed this rotation: the math-inc/OpenGauss repository is gone from the organization's GitHub (404 as of 2026-11-18), leaving only a 0-star, unlicensed third-party mirror (Tkyle9439/OpenGauss) holding the April 2026 history, and the math.inc pages for OpenGauss and FormalQualBench were removed in a site restructure that turned the site into a seven-post blog under a new positioning, "scaling autoverification to all future software" (semantic models and specification engineering, with a stated aim of autoverifying WireGuard's handshake).
@@ -90,12 +90,12 @@ Not for anyone expecting a hands-off research machine, since the scaffolding and
 
 ## References
 
-- https://math.inc/gauss - the Strong PNT result, three-week timeline, Morph Labs infrastructure, and DARPA support; now blog post No. 1, re-fetched unchanged (fetched 200, 2026-11-18)
-- https://math.inc/sphere-packing - the dimensions 8 and 24 formalization, line-count scale curve, and Viazovska collaboration; now blog post No. 4, re-fetched unchanged (fetched 200, 2026-11-18)
-- https://math.inc/opengauss - the open-source harness and the Aristotle comparison; 404 as of 2026-11-18 after the site's blog restructure, the claim standing on this note's earlier fetches
-- https://math.inc/formalqualbench - the benchmark methodology, comparator-based evaluation, and the caught Codex exploit; 404 as of 2026-11-18 after the same restructure
-- https://github.com/math-inc/FormalQualBench - the benchmark's surviving repository: the 23-problem catalog, the comparator setup (leanprover/comparator plus landrun), Apache-2.0, 11 stars as of 2026-11-18 (fetched 200 via the API, 2026-11-18)
-- https://github.com/Tkyle9439/OpenGauss - the 0-star, unlicensed third-party mirror of the removed OpenGauss repository, holding the April 2026 history through its math-inc branch merges, last pushed 2026-10-12 (fetched 200 via the API, 2026-11-18)
-- https://math.inc/ - the restructured site root: "scaling autoverification to all future software" and the new specification-engineering positioning (fetched 200, 2026-11-18)
-- https://math.inc/blog - the seven-post blog index carrying the new posts, including "Abstraction considered helpful" (semantic models, the WireGuard handshake target) (fetched 200, 2026-11-18)
-- https://github.com/math-inc/strongpnt - the Strong PNT repository, human-supervision disclosure, and star count as of 2026-09-18; re-fetched 2026-11-18 with the push date still 2025-09-11 (fetched 200 via the API, 2026-11-18)
+- https://math.inc/gauss - the Strong PNT result, three-week timeline, Morph Labs infrastructure, and DARPA support; now blog post No. 1, re-fetched unchanged (fetched 200, 2026-11-29)
+- https://math.inc/sphere-packing - the dimensions 8 and 24 formalization, line-count scale curve, and Viazovska collaboration; now blog post No. 4, re-fetched unchanged (fetched 200, 2026-11-29)
+- https://math.inc/opengauss - the open-source harness and the Aristotle comparison; 404 as of 2026-11-18 after the site's blog restructure, the claim standing on this note's earlier fetches, re-confirmed 404 2026-11-29 <!-- preflight-allow: https://math.inc/opengauss -->
+- https://math.inc/formalqualbench - the benchmark methodology, comparator-based evaluation, and the caught Codex exploit; 404 as of 2026-11-18 after the same restructure, re-confirmed 404 2026-11-29 <!-- preflight-allow: https://math.inc/formalqualbench -->
+- https://github.com/math-inc/FormalQualBench - the benchmark's surviving repository: the 23-problem catalog, the comparator setup (leanprover/comparator plus landrun), Apache-2.0, 11 stars as of 2026-11-18 (fetched 200 via the API, 2026-11-29)
+- https://github.com/Tkyle9439/OpenGauss - the 0-star, unlicensed third-party mirror of the removed OpenGauss repository, holding the April 2026 history through its math-inc branch merges, last pushed 2026-10-12 (fetched 200 via the API, 2026-11-29)
+- https://math.inc/ - the restructured site root: "scaling autoverification to all future software" and the new specification-engineering positioning (fetched 200, 2026-11-29)
+- https://math.inc/blog - the seven-post blog index carrying the new posts, including "Abstraction considered helpful" (semantic models, the WireGuard handshake target) (fetched 200, 2026-11-29)
+- https://github.com/math-inc/strongpnt - the Strong PNT repository, human-supervision disclosure, and star count as of 2026-09-18; re-fetched 2026-11-29 with the push date still 2025-09-11 (fetched 200 via the API, 2026-11-29)

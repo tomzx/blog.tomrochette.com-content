@@ -1,7 +1,7 @@
 ---
 title: OpenAI Deep Research
 created: 2026-09-13
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, openai, research-agent]
 readability: 3
@@ -51,9 +51,9 @@ At launch, Pro ($200/month) got 100 queries per month; the June 2025 published t
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
-| 2025-02 | ChatGPT Pro | Launch: included in ChatGPT plans, Pro ($200/mo) capped at 100 queries/month. | [Wikipedia: Deep research](https://en.wikipedia.org/wiki/ChatGPT_Deep_Research) |
-| 2025-06 | All tiers | Published quota table: 250 queries for Pro, 25 for Plus and Team, 5 lightweight for free users. | [Wikipedia: Deep research](https://en.wikipedia.org/wiki/ChatGPT_Deep_Research) |
-| 2026-09-18 | All tiers | Still included in ChatGPT plans; published tables replaced by in-product counters and plan-level descriptions. | [Wikipedia: Deep research](https://en.wikipedia.org/wiki/ChatGPT_Deep_Research) |
+| 2025-02 | ChatGPT Pro | Launch: included in ChatGPT plans, Pro ($200/mo) capped at 100 queries/month. | [Wikipedia: ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) |
+| 2025-06 | All tiers | Published quota table: 250 queries for Pro, 25 for Plus and Team, 5 lightweight for free users. | [Wikipedia: ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) |
+| 2026-09-18 | All tiers | Still included in ChatGPT plans; published tables replaced by in-product counters and plan-level descriptions. | [Wikipedia: ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) |
 
 ## Compared to
 
@@ -74,6 +74,7 @@ Not as a source of established fact: treat every report as a hypothesis list wit
 - 2026-10-19 - Full re-verification pass: all five references re-fetched and current, with plan gating, quota history, the GPT-5.2 rebase, and the 26.6 percent launch benchmark unchanged.
 - 2026-11-07 - Full re-verification pass: all five references re-fetched and current, with the plan-gated access, the June 2025 quota table, the GPT-5.4 error-reduction claim, and Tao's Erdős #124 research-tool test all standing.
 - 2026-11-18 - Full re-verification pass: all five references re-fetched and current, with the same facts standing; the Wikipedia article is now nominated for merging into the ChatGPT article (November 2026), a source-stability watch item, with no fact in this note affected.
+- 2026-11-29 - Rotation re-verification: the watched Wikipedia merge executed, the standalone ChatGPT Deep Research article was merged into the ChatGPT article and the old title redirects there, so the four Wikipedia citations moved to the merged article, whose Deep Research section still carries the launch lineage, the o4-mini variant, the GPT-5.2 rebase, and the rumor-and-uncertainty caution, while the benchmark and quota tables did not survive the merge and stand on the Windows Central and GPT-5.4 references and this note's earlier fetches; the Guardian, Windows Central, GPT-5.4 (March 5, 2026 release, the 33 percent factual-error reduction versus GPT-5.2), and Erdős thread references re-fetched unchanged.
 
 ## See also
 
@@ -84,8 +85,8 @@ Not as a source of established fact: treat every report as a hypothesis list wit
 
 ## References
 
-- https://en.wikipedia.org/wiki/ChatGPT_Deep_Research - launch history, model lineage, benchmarks, quotas, and the documented hallucination caveats; nominated for merging into the ChatGPT article as of 2026-11 (fetched 200, 2026-11-18)
-- https://www.theguardian.com/technology/2025/feb/03/openai-deep-research-agent-chatgpt-deepseek - launch coverage and the skeptical verification-cost analysis (fetched 200, 2026-11-18)
-- https://www.windowscentral.com/software-apps/openai-deep-research-blows-chatgpt-o3-mini-and-deepseek-out-of-the-water - the Humanity's Last Exam numbers and the web-search caveat (fetched 200, 2026-11-18)
-- https://en.wikipedia.org/wiki/GPT-5.4 - the March 2026 model generation and its deep-research improvements (fetched 200, 2026-11-18)
-- https://www.erdosproblems.com/forum/thread/124 - Tao's hands-on test of research tools finding no new literature (fetched 200, 2026-11-18)
+- https://en.wikipedia.org/wiki/ChatGPT - the ChatGPT article's Deep Research section, where the standalone Deep Research article's content now lives after the November 2026 merge executed and the old title redirects: the launch lineage, the o4-mini variant, the GPT-5.2 rebase, and the rumor-and-uncertainty caution survived the merge, while the benchmark and quota tables did not and stand on this note's other references and earlier fetches (fetched 200 via the redirect, 2026-11-29)
+- https://www.theguardian.com/technology/2025/feb/03/openai-deep-research-agent-chatgpt-deepseek - launch coverage and the skeptical verification-cost analysis (fetched 200, 2026-11-29)
+- https://www.windowscentral.com/software-apps/openai-deep-research-blows-chatgpt-o3-mini-and-deepseek-out-of-the-water - the Humanity's Last Exam numbers and the web-search caveat (fetched 200, 2026-11-29)
+- https://en.wikipedia.org/wiki/GPT-5.4 - the March 2026 model generation and its deep-research improvements (fetched 200, 2026-11-29)
+- https://www.erdosproblems.com/forum/thread/124 - Tao's hands-on test of research tools finding no new literature (fetched 200, 2026-11-29)

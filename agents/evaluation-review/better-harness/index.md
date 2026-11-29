@@ -1,7 +1,7 @@
 ---
 title: Better Harness
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, harness-engineering, workflow-quality]
 readability: 3
@@ -75,6 +75,8 @@ Not for anyone needing an independent referee (the vendor grades its own categor
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions), the quiet-since-2026-10-20 claim corrected, the default branch having resumed 2026-10-24 to 10-26 with analysis fixes and merged its first outside contribution on 2026-11-07 (PR 213, host-discovery evidence coverage), and the no-thread-of-its-own HN search re-confirmed.
 - 2026-11-13 - Recorded the PR 215 merge (2026-11-11, a Qoder-session-detection analysis fix) and refreshed the activity line.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live (the repository, both docs pages, the npm registry still at 0.6.6 with eleven versions, and the Fowler harness-engineering article), the repository quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the Status header's pushed date corrected from 2026-11-07 to 2026-11-11, which the PR 215 merge had moved.
+
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), and the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11.
 
 ## See also
 
