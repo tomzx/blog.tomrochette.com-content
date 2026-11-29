@@ -1,7 +1,7 @@
 ---
 title: Unstructured
 created: 2026-10-06
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, document-parsing, rag, mcp, llm=glm-5.4]
 readability: 3
@@ -19,12 +19,12 @@ Unstructured is an Apache-2.0 Python document-parsing library whose `partition` 
 
 A `pip install unstructured` toolkit of per-format `partition` functions that return typed elements (titles, narrative text, tables) with metadata, plus chunking, cleaning, and staging utilities, installable directly, from Docker images for x86_64 and Apple silicon, or via conda on Windows.
 The company around it sells hosted products the documentation site lists beside the library: Unstructured Transform, an MCP server and API that parses, enriches, chunks, and embeds documents inside an agent session, and Unstructured Pipelines, the enterprise platform for chunking, embedding, and image and table enrichment.
-The README no longer headlines the hosted products: a note under the library description promises the open-source library stays completely free, then points readers to the Transform v2 API for higher-quality output, with a vendor table claiming 2x table content accuracy, 58 percent less invented content, and 0.878 text accuracy against the library's 0.715 (re-read 2026-11-25).
+The README no longer headlines the hosted products: a note under the library description promises the open-source library stays completely free, then points readers to the Transform v2 API for higher-quality output, with a vendor table claiming 2x table content accuracy, 58 percent less invented content, and 0.878 text accuracy against the library's 0.715 (re-read 2026-11-29).
 The open-source docs are one of three product tabs on the documentation site, beside Transform and Pipelines, and describe the library as "designed as a starting point for quick prototyping" with production scenarios pointed at Pipelines.
 
 ## Status
 
-Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-11-24 with the default branch's latest commit the 0.27.38 release commit and 490 open issues (GitHub API, as of 2026-11-25), with PyPI at 0.27.38 released 2026-11-24 across 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
+Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-11-24 with the default branch's latest commit the 0.27.38 release commit and 500 open issues (GitHub API, as of 2026-11-29), with PyPI at 0.27.38 released 2026-11-24 across 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
 The 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
 
 <picture>
@@ -33,7 +33,7 @@ The 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Unstructured-IO/unstructured&type=date&legend=top-left" />
 </picture>
 
-Adoption remains large: the pepy badge reads 3M downloads a month (re-verified 2026-11-25, up from the about 2M recorded 2026-10-11).
+Adoption remains large: the pepy badge reads 3M downloads a month (re-verified 2026-11-29, up from the about 2M recorded 2026-10-11).
 The displacement is the story: Docling, this category's current default, has 4.4x the stars (68.7k versus 15.6k) and roughly 1.4x the monthly downloads (about 4.3M against 3M), and the largest dedicated Hacker News thread for Unstructured is 141 points from July 2023, with nothing comparable since.
 
 ## Strengths
@@ -46,13 +46,13 @@ The displacement is the story: Docling, this category's current default, has 4.4
 
 - **The vendor itself demoted the library: its own overview page calls it a prototyping starting point with limits and routes production to the paid Pipelines platform, so the free thing is positioned as the funnel, not the product.**
 - Parsing quality on hard documents was contested from the start: top comments on the 141-point thread preferred PDFMiner's output and reached for Camelot for tables, the same hard-document tier where practitioners now report Docling's layout models winning.
-- The Transform product page serves a Keycloak login (re-verified 2026-11-25), so evaluating the hosted MCP service means creating an account before seeing a document (its prices sit on the public pricing page).
+- The Transform product page serves a Keycloak login (re-verified 2026-11-29), so evaluating the hosted MCP service means creating an account before seeing a document (its prices sit on the public pricing page).
 - The published prices are pay-as-you-go only and drawn from a prepaid balance (Personal starts with a one-time $150 credit, Team adds a card and gets no free credit), and the Business plan stays custom-quoted.
 
 ## Pricing
 
 The library is free under Apache-2.0.
-The hosted service moved from sign-in-only and quote-only pricing to a public pricing page (read 2026-11-25): Personal with a one-time $150 free credit and top-ups from $50, Team at $0.01 a page with a shared workspace and API keys and no free credit, and Business custom-quoted, with processing drawn from a prepaid balance.
+The hosted service moved from sign-in-only and quote-only pricing to a public pricing page (read 2026-11-29): Personal with a one-time $150 free credit and top-ups from $50, Team at $0.01 a page with a shared workspace and API keys and no free credit, and Business custom-quoted, with processing drawn from a prepaid balance.
 The published per-page rates for documents and images are $0.010 (Balanced, the default), $0.015 (Best), $0.002 (Fast), $0.020 (Hi-Res), and $0.030 (VLM), with audio at $0.015 a minute and video at $0.045 a minute (a video with sound draws the audio line too, $0.060 a minute).
 
 ## Price history
@@ -93,6 +93,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - 2026-11-17 - Refreshed the repository activity (pushed 2026-11-17, 456 open issues); PyPI 0.27.37 remains latest.
 - 2026-11-21 - Refreshed the repository activity (pushed 2026-11-19, 474 open issues); PyPI 0.27.37 remains latest across 249 releases.
 - 2026-11-25 - Rotation re-verification re-fetched every cited URL live (the repository API, README, overview page, PyPI, pepy badge, enterprise page, Transform entry, and the 2023 thread all up) and recorded three moves: PyPI 0.27.38 (2026-11-24, 250 releases) with its release-note facts, the pepy badge reading 3M downloads a month against the about 2M recorded 2026-10-11 (the Docling download ratio re-read at roughly 1.4x), and the vendor's first published hosted prices (Personal one-time $150 credit, Team $0.01 a page, Business custom, with per-page rates from $0.002 to $0.030), which adds the Price history table; corrected the README description, which no longer headlines Transform and Pipelines but carries one note steering readers to the Transform v2 API, with the thesis, What-it-is, Cautions, Pricing, and Bottom-line lines aligned, and dropped the `chunk_by_title` name, which neither the README nor the overview page carries; refreshed the repository activity (pushed 2026-11-24 with the default branch's latest commit the 0.27.38 release commit, 490 open issues).
+- 2026-11-29 - Rotation re-verification re-fetched every cited URL live (the repository API, README, overview page, PyPI, pepy badge, enterprise page, pricing page, Transform entry, and the 2023 thread all up, the README's one-note pitch and every published price unchanged) and found nothing moved: PyPI 0.27.38 remains latest across 250 releases; refreshed the repository activity (pushed 2026-11-24 with the default branch's latest commit still the 0.27.38 release commit, 500 open issues).
 
 ## See also
 
@@ -103,13 +104,13 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 
 ## References
 
-- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-11-24 with the default branch's latest commit dated 2026-11-24 (the 0.27.38 release commit), 490 open issues (GitHub API, as of 2026-11-25)
-- https://raw.githubusercontent.com/Unstructured-IO/unstructured/main/README.md - library scope, the stay-free note steering readers to the Transform v2 API with its benchmark table, container and conda install paths (re-fetched 2026-11-25)
-- https://docs.unstructured.io/open-source/introduction/overview - the vendor's own prototyping-grade framing of the library and the three-product docs split (re-fetched 2026-11-25)
-- https://pypi.org/pypi/unstructured/json - latest version 0.27.38 (2026-11-24), 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.38 with 0.27.31 skipped (fetched 2026-11-25)
-- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.38 published 2026-11-24 and its release notes (fetched 2026-11-25)
-- https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-11-25; about 2M on 2026-10-11)
-- https://unstructured.io/enterprise - the Pipelines platform pitch, carrying the Book A Demo and Get Started for Free entries (re-fetched 2026-11-25)
-- https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-25)
+- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-11-24 with the default branch's latest commit dated 2026-11-24 (the 0.27.38 release commit), 500 open issues (GitHub API, as of 2026-11-29)
+- https://raw.githubusercontent.com/Unstructured-IO/unstructured/main/README.md - library scope, the stay-free note steering readers to the Transform v2 API with its benchmark table, container and conda install paths (re-fetched 2026-11-29)
+- https://docs.unstructured.io/open-source/introduction/overview - the vendor's own prototyping-grade framing of the library and the three-product docs split (re-fetched 2026-11-29)
+- https://pypi.org/pypi/unstructured/json - latest version 0.27.38 (2026-11-24), 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.38 with 0.27.31 skipped (fetched 2026-11-29)
+- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.38 published 2026-11-24 and its release notes (fetched 2026-11-29)
+- https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-11-29; about 2M on 2026-10-11)
+- https://unstructured.io/enterprise - the Pipelines platform pitch, carrying the Book A Demo and Get Started for Free entries (re-fetched 2026-11-29)
+- https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-29)
 - https://transform.unstructured.io/ - the Transform MCP entry, serving a Keycloak login wall (re-verified 2026-11-25)
 - https://hn.algolia.com/api/v1/items/36616799 - the 141-point thread (2023-07-06) with the PDFMiner and Camelot quality critique (re-fetched 2026-11-25, 141 points)

@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -21,7 +21,7 @@ The core is Apache-2.0 with integrations across source control, CI, cloud, obser
 
 ## Status
 
-Active: 7,709 stars as of 2026-10-14, 712 forks and 296 open issues as of 2026-11-21, pushed 2026-11-24 while main's newest commit is the 2026-11-24 automation-moves-across-stages fix, with stage auto-advance for factory lines (#9509) merged the same day and unreleased, per the GitHub API as of 2026-11-25.
+Active: 7,709 stars as of 2026-10-14, 721 forks and 327 open issues as of 2026-11-29, pushed 2026-11-28 while main's newest commit is the 2026-11-27 custom-automation restoration (#9594), with the 2026-11-25 to 2026-11-27 batch unreleased (factory configuration as code #9527, workspace webhooks and webhook intake #9533, custom automations and stages #9547, runners moving tasks between stages #9565, an implementation-correctness check before merge #9455, and manual factory PR merging removed #9591), per the GitHub API as of 2026-11-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superplanehq/superplane&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched (repository and releases via the API, the site, the docs overview, the LICENSE files, the pricing page, the Show HN thread, and the founder profile) and all claims confirmed except pricing; recorded the repricing (Business $199 per organization per month replaced by Pay-as-you-go $0 plus usage, Starter $20 per organization per month, and Team $50 per user per month, the OSS Projects free tier gone, usage at provider rate plus 10 percent on SuperPlane-provided tokens), with the Price history row appended; pushed and counts refreshed, no release past fleet-manager v0.1.7.
 - 2026-11-14 - Volatile re-verification: pushed date and open-issue count refreshed, the newest main commit now a merge-confidence running check (2026-11-13, unreleased), and no release past fleet-manager v0.1.7; no material change.
 - 2026-11-21 - Volatile re-verification: pushed date and counts refreshed (712 forks, 296 open issues), the newest main commit now the 2026-11-20 subscription-models fix for custom automations (unreleased), no release past fleet-manager v0.1.7, and the pricing page re-fetched unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom); no material change.
+- 2026-11-29 - Volatile re-verification: pushed date and counts refreshed (721 forks, 327 open issues), main's newest commit the 2026-11-27 custom-automation restoration, and the unreleased 2026-11-25 to 2026-11-27 batch recorded (factory configuration as code, workspace webhooks and webhook intake, custom automations and stages, runners moving tasks between stages, an implementation-correctness check before merge, manual factory PR merging removed); no release past fleet-manager v0.1.7 and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: GraphRAG
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, knowledge-graph, microsoft, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Made by Microsoft Research, first released July 2024, optional Azure OpenAI or l
 ## Status
 
 **Active by the commit clock, retired by its own README.**
-36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-11-24 at the repository level with the default branch's latest commit still the 2026-11-02 maintenance-workflow action pinning, 74 open issues (GitHub API, as of 2026-11-25).
+36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-11-27 at the repository level with the default branch's latest commit a 2026-11-25 dependency sweep, its first commit since the 2026-11-02 maintenance-workflow action pinning, 66 open issues (GitHub API, as of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/graphrag&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 - 2026-11-15 - Rotation re-verification re-fetched every cited URL live (the repository API, releases/latest still v3.3.0 of 2026-10-08, the README's maintenance-mode and expensive-indexing warnings and init-between-versions rule word-for-word, the method paper, the Microsoft Research announcement, the docs root, PyPI 3.3.0 across 52 releases, and the Algolia query still returning the cited 282-point launch thread); all claims unchanged, with the open-issue count refreshed from 64 to 67.
 - 2026-11-17 - Refreshed the repository activity (pushed 2026-11-16 at the repository level with the default branch's latest commit unchanged at the 2026-11-02 workflow-action pinning, 70 open issues); releases/latest still v3.3.0 and the maintenance-mode declaration unchanged.
 - 2026-11-21 - Refreshed the repository activity (pushed 2026-11-19 at the repository level with the default branch's latest commit unchanged at the 2026-11-02 workflow-action pinning, 70 open issues); releases/latest still v3.3.0 and the maintenance-mode declaration unchanged.
+- 2026-11-29 - Refreshed the repository activity (pushed 2026-11-27 at the repository level with the default branch's latest commit a 2026-11-25 dependency sweep of pandas, pydantic, pyarrow, lancedb, litellm, and ruff, its first commit since the 2026-11-02 action pinning, 66 open issues); releases/latest still v3.3.0 and the maintenance-mode declaration unchanged.
 
 ## See also
 
@@ -91,11 +92,11 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 
 ## References
 
-- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-11-24 at the repository level, the default branch's latest commit dated 2026-11-02, 74 open issues (GitHub API, as of 2026-11-25)
-- https://api.github.com/repos/microsoft/graphrag/releases/latest - v3.3.0 published 2026-10-08, the SQLite performance-fix release (still latest, re-verified 2026-11-15)
+- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-11-27 at the repository level, the default branch's latest commit dated 2026-11-25 (a dependency sweep, the first since the 2026-11-02 action pinning), 66 open issues (GitHub API, as of 2026-11-29)
+- https://api.github.com/repos/microsoft/graphrag/releases/latest - v3.3.0 published 2026-10-08, the SQLite performance-fix release (still latest, re-verified 2026-11-29)
 - https://raw.githubusercontent.com/microsoft/graphrag/main/README.md - the maintenance-mode warning, the expensive-indexing warning, the init-between-versions rule (re-verified unchanged 2026-11-15)
 - https://arxiv.org/abs/2404.16130 - the method paper: From Local to Global, graph RAG as query-focused summarization (re-verified live 2026-11-15)
 - https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/ - the Microsoft Research announcement grounding community summaries and the local/global query split (re-fetched 2026-11-15)
 - https://microsoft.github.io/graphrag/ - official docs root: local and global search, CLI quickstart (re-fetched 2026-11-15)
-- https://pypi.org/pypi/graphrag/json - version 3.3.0 (2026-10-08), 52 releases, MIT (re-verified 2026-11-15)
+- https://pypi.org/pypi/graphrag/json - version 3.3.0 (2026-10-08), 52 releases, MIT (re-verified 2026-11-29)
 - https://hn.algolia.com/api/v1/search?query=GraphRAG%20is%20now%20on%20GitHub&tags=story - the July 2024 launch thread, 282 points, 49 comments (re-fetched 2026-11-15, still the top hit)

@@ -1,7 +1,7 @@
 ---
 title: LangChain
 created: 2026-08-24
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, agents, frameworks, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The commercial side is LangSmith: tracing, evaluation, deployment, sandboxes, an
 ## Status
 
 Active and dominant by footprint.
-The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,201 commits (as of 2026-11-14) and a push on 2026-11-25 (GitHub, as of 2026-11-25).
+The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,294 commits (as of 2026-11-29) and a push on 2026-11-29 (GitHub, as of 2026-11-29).
 The next-day recovery supports the reading that the dip was GitHub's periodic removal of bulk-created accounts, not an adoption signal.
 
 <picture>
@@ -51,7 +51,7 @@ The next-day recovery supports the reading that the dip was GitHub's periodic re
 ## Pricing
 
 OSS (LangChain, LangGraph, Deep Agents, dcode): free, MIT.
-LangSmith as of 2026-11-25 (re-verified unchanged): Developer $0 with 5k base traces/month, Plus $39/seat/month with 10k base traces, Enterprise custom, with usage metered in LangChain Standard Units at $1.00 per LSU across Deployment, Sandboxes, Engine, and Fleet.
+LangSmith as of 2026-11-29 (re-verified unchanged): Developer $0 with 5k base traces/month, Plus $39/seat/month with 10k base traces, Enterprise custom, with usage metered in LangChain Standard Units at $1.00 per LSU across Deployment, Sandboxes, Engine, and Fleet.
 **The framework is free forever; the operations layer around it is where the bill lives.**
 
 ## Price history
@@ -100,6 +100,7 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 - 2026-11-17 - Refreshed the repository activity (pushed 2026-11-17) and recorded the repository's latest tagged release moving to langchain-core 1.8.1 (2026-11-15); star and pricing claims untouched since the 2026-10-22 rotation.
 - 2026-11-19 - Refreshed the repository activity (pushed 2026-11-19) and recorded the repository's latest tagged release moving to langchain-core 1.8.3 (2026-11-18, via 1.8.2); star and pricing claims untouched since the 2026-10-22 rotation.
 - 2026-11-21 - Refreshed the repository activity (pushed 2026-11-21) and recorded the repository's latest tagged release moving to langchain-core 1.8.4 (2026-11-19); star and pricing claims untouched since the 2026-10-22 rotation.
+- 2026-11-29 - Rotation re-verification re-fetched every cited URL live (the dcode docs, the retrieval architectures page, the Octomind thread at 480 points and 297 comments, LangSmith pricing, and the text-splitters catalog all unchanged, still with no AST chunker), refreshed the repository activity (17,294 commits, pushed 2026-11-29), and recorded the repository's latest tagged release moving to langchain-core 1.8.5 (2026-11-25); star and pricing claims untouched.
 
 ## See also
 
@@ -110,9 +111,9 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 
 ## References
 
-- https://github.com/langchain-ai/langchain - repository scale (147.8k stars as of 2026-10-13), MIT license, platform positioning, pushed 2026-11-25 (fetched 2026-11-25; latest tagged release langchain-core==1.8.4, published 2026-11-19, still latest on 2026-11-25; commits last counted 17,201 on 2026-11-14)
-- https://docs.langchain.com/oss/deepagents/code/overview.md - dcode, the terminal coding agent built on Deep Agents (re-verified unchanged 2026-10-22)
-- https://docs.langchain.com/oss/python/langchain/retrieval.md - RAG architectures: 2-step, agentic, hybrid, and the agentic-RAG-first framing (re-verified unchanged 2026-10-22)
-- https://www.langchain.com/pricing - LangSmith tiers and LSU metering, as of 2026-11-25 (re-verified unchanged 2026-11-25; previously recorded 2026-10-07, 2026-10-09, 2026-10-11, 2026-10-13, and 2026-10-19)
-- https://news.ycombinator.com/item?id=40739982 - the Octomind critique thread with the CEO's response acknowledging over-abstraction (re-verified 2026-10-22, 480 points)
-- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - the text-splitters package catalog, separator-based code splitting only and no AST chunker class (re-verified 2026-10-22; the page now serves the package class index)
+- https://github.com/langchain-ai/langchain - repository scale (147.8k stars as of 2026-10-13), MIT license, platform positioning, pushed 2026-11-29 (fetched 2026-11-29; latest tagged release langchain-core==1.8.5, published 2026-11-25; commits last counted 17,294 on 2026-11-29)
+- https://docs.langchain.com/oss/deepagents/code/overview.md - dcode, the terminal coding agent built on Deep Agents (re-verified unchanged 2026-11-29)
+- https://docs.langchain.com/oss/python/langchain/retrieval.md - RAG architectures: 2-step, agentic, hybrid, and the agentic-RAG-first framing (re-verified unchanged 2026-11-29)
+- https://www.langchain.com/pricing - LangSmith tiers and LSU metering, as of 2026-11-29 (re-verified unchanged 2026-11-29; previously recorded 2026-10-07, 2026-10-09, 2026-10-11, 2026-10-13, 2026-10-19, and 2026-11-25)
+- https://news.ycombinator.com/item?id=40739982 - the Octomind critique thread with the CEO's response acknowledging over-abstraction (re-verified 2026-11-29, 480 points)
+- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - the text-splitters package catalog, separator-based code splitting only and no AST chunker class (re-verified 2026-11-29; the page now serves the package class index)

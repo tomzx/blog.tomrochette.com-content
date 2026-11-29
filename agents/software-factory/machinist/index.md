@@ -1,7 +1,7 @@
 ---
 title: "Machinist"
 created: 2026-09-05
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, go]
 readability: 3
@@ -22,9 +22,10 @@ The 2026-11-14 redesign replaced the vocabulary this note previously recorded fr
 
 ## Status
 
-Active and early: created 2026-07-16, 502 stars and 96 forks as of 2026-10-13, releases v0.1.0 through v0.5.0 (v0.4.0 from 2026-08-31, v0.5.0 on 2026-11-22, v0.5.1 nightlies from 2026-11-24), and the README labeling it early-access software, per the GitHub API as of 2026-11-25.
+Active and early: created 2026-07-16, 502 stars and 96 forks as of 2026-10-13, releases v0.1.0 through v0.5.0 (v0.4.0 from 2026-08-31, v0.5.0 on 2026-11-22, a v0.5.1 nightly every day from 2026-11-24 through 2026-11-29), and the README labeling it early-access software, per the GitHub API as of 2026-11-29.
 **The 2026-11-14 redesign is the second step change and it kept moving: main, quiet since 2026-10-29 with the 2026-11-02 and 2026-11-09 pushes on side branches, took the tickets-runners-jobs merge (PR #585) on 2026-11-14, a setup-check fix (PR #589) on 2026-11-15, a PR-tracking merge (PR #614) on 2026-11-21, and then 394 commits past v0.4.0 by 2026-11-22 (true job figures in PR #644, the site split into Home, How it works, and Get started pages in PR #645), with no release past v0.4.0 at that reading; the README and docs now describe presets of steps, a four-harness roster (Claude Code, Codex, Antigravity, and Pi), headless runs that never stop to ask, a default-on `github.auto_merge` merge step with an opt-out, and Linear, tracker, webhook, and run-API intake, and machinist.sh caught up on 2026-11-22 after three weeks of serving the pre-redesign app description.**
 **v0.5.0 (2026-11-22, published after that day's reading) is the first release past v0.4.0 and it ships the redesign: task workflows, review gates, and shared artifacts, the run API, the coding and hello presets, jobs shown as pipelines that run again, a Setup page, and Antigravity as a harness, with v0.5.1 nightlies from 2026-11-24 and main at 523 commits past v0.4.0 by 2026-11-25; main after them (unreleased) adds an LLM merge-gate step for risk-based auto-merge and a default merge policy refined for reversibility, per the release notes and commit history.**
+**The README has since absorbed the merge gate (a `merge-gate` step whose `low` verdict lets a pull request merge with `github.auto_merge` true, medium and high risk staying open in Review, `false` turning on observe mode where the gate only comments), and main on 2026-11-28 (unreleased, pushed 2026-11-29) added what the headless sentence did not allow: gate steps with approve and deny HTTP APIs, MCP tools, and webhook alerts, a `Held` step state waiting for a person with a timeout sweep, checkpoint pause and resume, trigger steps with cycle detection and parent and child job links, on_merge triggers, and GitHub Issues and Linear trackers.**
 The repository also ships an evals directory with a deterministic GitHub-issue-lifecycle evaluation, with broader outcome scoring documented as planned rather than shipped.
 
 <picture>
@@ -81,6 +82,7 @@ Not for teams needing proven scale, resumable pipelines, or a community to escal
 - 2026-11-21 - Volatile re-verification: recorded the PR-tracking merge (PR #614) reaching 290 commits past v0.4.0 with v0.4.0 still the newest release, machinist.sh re-fetched and still serving the pre-redesign app description, and the zero-coverage claim re-run and holding to 2026-11-21; no material change.
 - 2026-11-22 - Volatile re-verification on the push signal, and the model moved again: main reached 394 commits past v0.4.0 (PR #644's true job figures and PR #645's site split into Home, How it works, and Get started pages, with v0.4.0 still the newest release), the README now names a four-harness roster (Claude Code, Codex, Antigravity, and Pi), presets of steps, headless runs that never stop to ask (guesses under Assumptions in the pull request), a default-on `github.auto_merge` merge step the default preset ends in with `false` the opt-out, and Linear, tracker, webhook, and run-API intake (the `max_turns_without_human` cap and the GitHub bot-mention and MCP intake lines gone from the docs), and machinist.sh caught up, ending the two-surfaces disagreement recorded since the redesign; the What-it-is, Strengths, and Cautions rewritten to the current model and the configuration-doc reference updated; the zero-coverage claim re-run and holding to 2026-11-22.
 - 2026-11-25 - Recorded v0.5.0 (2026-11-22, published after the 2026-11-22 reading) as the first release past v0.4.0, carrying the redesign (task workflows, review gates, shared artifacts, the run API, the coding and hello presets, Antigravity as a harness) with v0.5.1 nightlies from 2026-11-24, and the unreleased 2026-11-24 merge gate on main (an LLM merge-gate step for risk-based auto-merge, the default merge policy refined for reversibility); pushed date refreshed to 2026-11-24.
+- 2026-11-29 - Recorded the README absorbing the merge gate (`merge-gate` risk verdicts with observe mode on `github.auto_merge: false`) and the unreleased main batch of 2026-11-28 that adds human gate steps (approve and deny APIs, MCP tools, webhook alerts, a `Held` state with timeout sweep), checkpoint pause and resume, trigger steps with cycle detection and parent and child links, on_merge triggers, and GitHub Issues and Linear trackers, a change the README's never-stops-to-ask sentence does not yet carry; nightlies read daily through 2026-11-29 and the pushed date refreshed.
 
 ## See also
 
@@ -96,6 +98,6 @@ Not for teams needing proven scale, resumable pipelines, or a community to escal
 - https://raw.githubusercontent.com/owainlewis/machinist/main/docs/runners.md - local and Kubernetes runners, the gVisor Job-per-run model with its RuntimeClass, NetworkPolicy, and egress allowlist, run leases, and credential Secrets
 - https://raw.githubusercontent.com/owainlewis/machinist/main/docs/configuration.md - control plane and runner settings: the ticket database, `run_timeout`, the default-on `github.auto_merge` merge setting, and `linear.teams`
 - https://machinist.sh - the docs site, caught up to the redesigned model on 2026-11-22 (Home, How it works, and Get started pages, the four-harness roster, docs pointed at the repository)
-- https://api.github.com/repos/owainlewis/machinist/releases - the release list, v0.4.0 (2026-08-31) still the newest as of 2026-11-22
+- https://api.github.com/repos/owainlewis/machinist/releases - the release list, v0.5.0 (2026-11-22) the newest stable with v0.5.1 nightlies daily through 2026-11-29
 - https://api.github.com/repos/owainlewis/machinist/compare/v0.4.0...main - 394 commits past v0.4.0 as of 2026-11-22, the site-pages merge (PR #645) newest
 - https://hn.algolia.com/api/v1/search?query=machinist&tags=story - the footprint scan finding no story about the repository (2026-11-22)

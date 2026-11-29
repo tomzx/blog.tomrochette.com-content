@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Ouro Labs (Q00), solo-maintained with around 80 contributors.
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 636 forks and 109 open issues as of 2026-11-22, created 2026-01-14, pushed 2026-11-23 (main active through 2026-11-23).
+Very young, very active: 6,214 stars as of 2026-10-13, 635 forks and 121 open issues as of 2026-11-29, created 2026-01-14, pushed 2026-11-26 (main active through 2026-11-23, the 2026-11-26 push on a side branch).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the evaluate and roadmap docs, the docs home, the PyPI project page, the same-named arXiv paper, and the HN search) and all claims confirmed; recorded the v0.60.0 console release (GitHub and PyPI, the `ouroboros gui` browser console, a shared-MCP option, measured hot-path fixes, and docs-drift CI checks), the runtime roster's growth to 15 (Zcode, GJC, Grok Build CLI, and DeepSeek Harness joined), and the PyPI naming note disclaiming the same-named razzant/ouroboros project and any token.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the evaluate and roadmap docs, the docs home, the PyPI project page, the same-named arXiv paper, the v0.60.0 release tag, and the HN search) and all claims confirmed, including the 15-runtime roster and the three-repo Agent OS framing; recorded the train from v0.60.0 to v0.64.0 (2026-11-17 to 2026-11-21, GitHub and PyPI): the v0.61.0 model-passthrough minor (every run on the runtime's own model, no model-id swaps), the v0.62.0 minor dropping Auto's Seed review stage and pre-run checks, and the v0.63.0 evaluation and orchestrator fixes; pushed date and counts refreshed; no material change.
 - 2026-11-22 - Volatile re-verification: recorded the v0.65.0 through v0.65.2 run (2026-11-21 to 2026-11-22, GitHub and PyPI): the run feature that plays the built app in a browser and fixes what the screen shows, the Enter-submit play fix, and the completion pass whose play sees what a first-time user sees; pushed date and counts refreshed (636 forks, 109 open issues); no other material change.
+- 2026-11-29 - Volatile re-verification: recorded the train to v0.65.7 (2026-11-23, GitHub and PyPI), the v0.65.3 through v0.65.7 patches continuing the completion-pass work (the pass kept from leaving an app that looks unfinished or worse, the best played version kept, a played app's own slow drawing reported, Auto's research aimed at the product the request describes, and the completion pass shown on an Auto run's card); pushed date refreshed to 2026-11-26 with main's newest commit 2026-11-23.
 
 ## See also
 

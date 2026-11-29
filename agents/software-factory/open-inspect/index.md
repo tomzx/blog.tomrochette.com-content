@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-11-24, MIT, per the GitHub API as of 2026-11-25.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-11-27, MIT, per the GitHub API as of 2026-11-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-11-21 - Volatile re-verification: pushed date refreshed to 2026-11-21, the release list still empty, and the zero-coverage search re-run and holding; no material change.
 - 2026-11-22 - Volatile re-verification: pushed date refreshed to 2026-11-22, the release list still empty, and the zero-coverage search re-run and holding; no material change.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched (repository, getting-started guide, releases API, the Ramp builders post, and the Hacker News search) with no dead source; pushed date refreshed to 2026-11-24, the release list still empty, and the zero-coverage reading holding (seven unrelated hits); recorded the unreleased 2026-11-23 and 2026-11-24 additions from the changelog: token-driven session start and steering through the MCP server, Slack routing rules that start sessions with no repository, and a separate Cloudflare Worker deploy step.
+- 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-27, the release list still empty, and the unreleased 2026-11-25 to 2026-11-27 additions recorded from the commit history (MCP tools served from the control plane at /mcp, the first of a hosted-MCP series, a per-automation time budget override, bounded concurrent runs per automation, and cancelling an in-flight review when a new one starts); no material change.
 
 ## See also
 

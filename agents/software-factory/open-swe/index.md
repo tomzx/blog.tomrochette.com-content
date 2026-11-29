@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-11-25, MIT, per the GitHub API as of 2026-11-25.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-11-29, MIT, per the GitHub API as of 2026-11-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -73,6 +73,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-11-15 - Volatile re-verification: pushed date refreshed to 2026-11-15 and the newest stable desktop tag moved to Robin Desktop v0.3.17 (2026-11-15), grounded through the by-tag releases endpoint while the releases list stays a nightly wall; no other material change.
 - 2026-11-21 - Volatile re-verification: pushed date refreshed to 2026-11-21 and the newest stable desktop tag moved to Robin Desktop v0.3.19 (2026-11-17), grounded through the by-tag releases endpoint while the releases list stays a nightly wall; no other material change.
 - 2026-11-22 - Volatile re-verification: pushed date refreshed to 2026-11-22 and the newest stable desktop tag moved to Robin Desktop v0.3.20 (2026-11-21), grounded through the by-tag releases endpoint while the releases list stays a nightly wall; no other material change.
+- 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-29 and Robin Desktop v0.3.20 (2026-11-21) still the newest stable tag, grounded through the by-tag endpoint (no v0.3.21) while the releases list stays a nightly wall; main's 2026-11-25 to 2026-11-29 commits are Robin review-navigation and trajectory-eval work with no loop change.
 
 ## See also
 
