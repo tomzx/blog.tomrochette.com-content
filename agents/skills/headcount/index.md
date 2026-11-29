@@ -1,9 +1,9 @@
 ---
 title: Headcount
 created: 2026-09-27
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, skills, claude-code, agent-organization, plugin-marketplace]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, claude-code, agent-organization, plugin-marketplace]
 readability: 3
 audience_notes: >
   Engineers structuring a multi-agent Claude Code or ChatGPT setup who want departments and ownership boundaries instead of one flat pile of prompts.
@@ -24,8 +24,11 @@ Each department also ships an agent charter in `.claude/agents/`, so a departmen
 
 ## Status
 
-**Dead: on 2026-11-08 the GitHub API returned 404 for both the repository and the entire cbrock84 account (re-queried twice against an API serving other calls fine in the same window), the raw README serves nothing, and the cbrock84.github.io org-chart page 404s, the account-deletion signature, since a rename would redirect; the death state re-confirmed 2026-11-15 (repo, account, raw README, and org-chart page all still 404).**
-At its last verified reading the repo showed 2,048 stars and 318 forks as of 2026-10-13, created 2026-08-28, pushed 2026-10-18, with no releases or version tags.
+**Back by 2026-11-28 after three weeks gone: as of 2026-11-29 the GitHub API, the cbrock84 account endpoint, the raw README, and the cbrock84.github.io org-chart page all answer 200 again, with main still at its 2026-10-18 commit, so the project is back and dormant rather than dead.**
+The repository and the whole cbrock84 account returned 404 on 2026-11-08 (re-queried twice against an API serving other calls fine in the same window), and again on 2026-11-15 and 2026-11-22, the account-deletion signature, since a rename would redirect.
+The repo's events feed shows nothing between 2026-11-04 and a watch event at 2026-11-28T15:23Z, and the maintainer's only change since is pull request #52, opened the same evening (vertical emit defects and ChatGPT listings brought into the tree, 11 files, open and unmerged), so the repo's 2026-11-28 pushed date is that branch.
+At its last verified reading before the deletion the repo showed 2,048 stars and 318 forks as of 2026-10-13, created 2026-08-28, pushed 2026-10-18, with no releases or version tags (both still at zero on 2026-11-29).
+The README served again on 2026-11-29 still claims 16 departments, 172 skills, and 184 cited sources with 125 quotable.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cbrock84/headcount&type=date&theme=dark&legend=top-left" />
@@ -34,7 +37,7 @@ At its last verified reading the repo showed 2,048 stars and 318 forks as of 202
 </picture>
 
 The skill count kept moving through its short life: a third-party count found 143 skills on August 30, press coverage said 146 on August 31, and the README last claimed 172 across the same 16 departments.
-No Hacker News thread ever surfaced under its name in my searches (last re-run 2026-11-15); traction was GitHub and the org chart page, both now gone, plus third-party writeups that remain live.
+No Hacker News thread ever surfaced under its name in my searches (last re-run 2026-11-29); traction was GitHub and the org chart page, both gone for three weeks and back since 2026-11-28, plus third-party writeups that stayed live throughout.
 One external contribution (ChatGPT and Codex manifests) was credited in the README.
 
 ## Strengths
@@ -52,11 +55,13 @@ One external contribution (ChatGPT and Codex manifests) was credited in the READ
 - The value is unproven without the boring test: run a task with and without a department installed and diff the transcripts; several skills may restate what the model already does.
 - Installing all sixteen departments rebuilds the context bloat the per-department design was meant to avoid.
 - Single maintainer, no releases, and the only motion in the month to 2026-10-18 was a GitHub Sponsors and further-reading links commit, so treat it as a snapshot, not a product.
+- **The account and repository vanished from public view for three weeks (404 on 2026-11-08, 11-15, and 11-22, back on 2026-11-28) and returned with no note in the repository, so a marketplace you depend on can disappear with its author's account: pin a fork.**
 
 ## Pricing
 
 Free.
 MIT licensed, no paid tier, no account; you still pay for the Claude Code or ChatGPT subscription the skills run inside, as of 2026-09-27.
+A pull request the maintainer opened on 2026-10-18 (#50, unmerged as of 2026-11-29) would add a Compliance Pro paid add-on section to the README, so the no-paid-tier reading holds for the default branch only.
 
 ## Compared to
 
@@ -82,6 +87,7 @@ My disagreeable claim: the sixteen-department metaphor is mostly packaging, the 
 - 2026-11-08 - Rotation re-verification found the project dead: the GitHub API returns 404 for the repository and for the whole cbrock84 account (queried twice against an API serving other calls fine in the same window), the raw README serves nothing, and the cbrock84.github.io org-chart page 404s, the account-deletion signature (renames redirect), so the Status moved from active to dead with the last verified reading kept; the Zentor review and the Enterprise DNA writeup remain live.
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched, all claims held (the repo, the cbrock84 account, the raw README, and the org-chart page all still 404, so the death state stands, the Zentor review still live with its page stamp now reading updated 2026-10-21 and its critical readings unchanged, the Enterprise DNA writeup still 200 on its trailing-slash redirect, the HN search re-run with only unrelated layoff stories); no claims moved.
 - 2026-11-22 - Rotation re-verification: the death state re-confirmed a third time (the repo, the cbrock84 account, the raw README, and the org-chart page all still 404), the Zentor review still live, the Enterprise DNA writeup still 200 on its trailing-slash redirect, and the HN search re-run with only unrelated stories; no claims moved.
+- 2026-11-29 - Out-of-rotation re-verification on the work list's pushed signal: the cbrock84 account and repository are back, the GitHub API, the account endpoint, the raw README, and the org-chart page all answering 200 where 2026-11-08, 11-15, and 11-22 read 404, with the events feed blank from 2026-11-04 to 2026-11-28 and the maintainer's pull request #52 (vertical emit defects and ChatGPT listings, unmerged) the only change, so the Status moves from dead to restored and dormant (main unchanged since 2026-10-18, no releases or tags); Pricing notes the maintainer's open #50 (a Compliance Pro paid add-on README section, unmerged since 2026-10-18); the README's 16 departments, 172 skills, and 184 sources with 125 quotable re-verified, the Zentor review and the Enterprise DNA writeup still 200, and the HN search re-run with only unrelated stories.
 
 ## See also
 
@@ -93,9 +99,9 @@ My disagreeable claim: the sixteen-department metaphor is mostly packaging, the 
 
 ## References
 
-- https://api.github.com/repos/cbrock84/headcount - 2,048 stars, 318 forks, MIT, pushed 2026-09-17 (200, fetched 2026-10-13, re-fetched 2026-10-26, still pushed 2026-10-18); 404 on 2026-11-08 with the account endpoint itself also 404, the deletion reading the Status records (re-queried twice); both still 404 on 2026-11-15
-- https://raw.githubusercontent.com/cbrock84/headcount/main/README.md - 16 departments, 172 skills, 184 cited sources, reviewer-class rules, CI checks (200, 172-skill claim re-verified 2026-10-11, re-fetched 2026-10-26); serves nothing on 2026-11-08 against the deleted account, still 404 on 2026-11-15
-- https://zentor.ai/blog/headcount-claude-code - third-party review (August 30; its page stamp reads updated October 21, 2026 as of the 2026-11-15 re-fetch) with critical readings of reviewer-class and star counts (200, re-fetched 2026-10-26, still 200 on 2026-11-08 and 2026-11-15)
-- https://cbrock84.github.io/headcount/org-chart.html - the searchable org chart page, generated from the repo tree (200, re-fetched 2026-10-26); 404 on 2026-11-08 with the account's GitHub Pages gone, still 404 on 2026-11-15
-- https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-31-an-entire-agent-company-org-chart-shipped-as-a-claude-code-p - press writeup (August 31, 146 skills) that calls the early attention unproven (200, re-fetched 2026-10-26, still 200 on 2026-11-08 and 2026-11-15, resolving on a trailing-slash redirect)
-- https://hn.algolia.com/api/v1/search?query=headcount&tags=story - the zero-hit search behind the missing-footprint statement (200, fetched 2026-09-27, re-run 2026-10-26, re-run 2026-11-08 and 2026-11-15, still only unrelated stories)
+- https://api.github.com/repos/cbrock84/headcount - 2,048 stars, 318 forks, MIT, pushed 2026-09-17 (200, fetched 2026-10-13, re-fetched 2026-10-26, still pushed 2026-10-18); 404 on 2026-11-08 with the account endpoint itself also 404, the deletion reading the Status recorded (re-queried twice); still 404 on 2026-11-15 and 2026-11-22, then 200 again on 2026-11-29 with pushed_at 2026-11-28 (the #52 branch) and main's last commit still 2026-10-18
+- https://raw.githubusercontent.com/cbrock84/headcount/main/README.md - 16 departments, 172 skills, 184 cited sources, reviewer-class rules, CI checks (200, 172-skill claim re-verified 2026-10-11, re-fetched 2026-10-26); served nothing on 2026-11-08 against the deleted account, still 404 on 2026-11-15 and 2026-11-22, 200 again on 2026-11-29 with the 16 departments, 172 skills, and 184 cited sources (125 quotable) unchanged
+- https://zentor.ai/blog/headcount-claude-code - third-party review (August 30; its page stamp reads updated October 21, 2026 as of the 2026-11-29 re-fetch) with critical readings of reviewer-class and star counts (200, re-fetched 2026-10-26, still 200 on 2026-11-08, 2026-11-15, and 2026-11-29)
+- https://cbrock84.github.io/headcount/org-chart.html - the searchable org chart page, generated from the repo tree (200, re-fetched 2026-10-26); 404 on 2026-11-08 with the account's GitHub Pages gone, still 404 on 2026-11-15 and 2026-11-22, 200 again on 2026-11-29
+- https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-31-an-entire-agent-company-org-chart-shipped-as-a-claude-code-p - press writeup (August 31, 146 skills) that calls the early attention unproven (200, re-fetched 2026-10-26, still 200 on 2026-11-08, 2026-11-15, and 2026-11-29, resolving on a trailing-slash redirect)
+- https://hn.algolia.com/api/v1/search?query=headcount&tags=story - the zero-hit search behind the missing-footprint statement (200, fetched 2026-09-27, re-run 2026-10-26, 2026-11-08, 2026-11-15, and 2026-11-29, still only unrelated stories)
