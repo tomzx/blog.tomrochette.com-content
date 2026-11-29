@@ -98,5 +98,5 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - https://github.com/scgopi/GraphCode - repository, loop types, daemon and CLI, license split, stars, and release data
 - https://graphcode.app/ - the graph-engineering model, loop types, self-improving loop, and architecture
 - https://raw.githubusercontent.com/scgopi/GraphCode/HEAD/README.md - install, five backends, zmx sessions, and the FSL-1.1-MIT license text
-- https://github.com/scgopi/GraphCode/blob/main/LICENSE - the license split between FSL-1.1-MIT app and MIT integration surfaces
+- https://github.com/scgopi/GraphCode/blob/main/LICENSE - the license split between FSL-1.1-MIT app and MIT integration surfaces <!-- preflight-license: unknown -->
 - https://openorchestrators.org/ - the curated directory's GraphCode entry

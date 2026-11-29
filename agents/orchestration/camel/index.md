@@ -1,7 +1,7 @@
 ---
 title: CAMEL
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, research, role-playing]
 readability: 3
@@ -72,6 +72,7 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 - 2026-11-04 - Status refresh: the push date refreshed to 2026-11-02; camel-ai 0.2.90 still current on PyPI.
 - 2026-11-12 - Rotation re-verification (every cited URL re-fetched live: repository, paper, community site, docs, PyPI, GitHub's top-ten list); the push date refreshed to 2026-11-09, camel-ai 0.2.90 still current on PyPI.
 - 2026-11-17 - Rotation re-verification (every cited URL re-fetched live: repository, paper, community site, docs, PyPI still at 0.2.90, GitHub's top-ten list); the push date refreshed to 2026-11-16, claims hold.
+- 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-23 with v0.2.90 (2026-03-22) still the latest release, no factual drift.
 
 ## See also
 

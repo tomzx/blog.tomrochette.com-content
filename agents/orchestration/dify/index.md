@@ -100,7 +100,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - https://dify.ai - official site (200): products, deployment options
 - https://dify.ai/pricing - pricing page (200): Professional $590 and Team $1590 per workspace per year, annual billing
 - https://docs.dify.ai - official documentation, live (200)
-- https://raw.githubusercontent.com/langgenius/dify/main/LICENSE - license text (200): modified Apache 2.0 with multi-tenant commercial conditions
+- https://raw.githubusercontent.com/langgenius/dify/main/LICENSE - license text (200): modified Apache 2.0 with multi-tenant commercial conditions <!-- preflight-license: unknown -->
 - https://api.github.com/repos/langgenius/dify/releases/latest - releases API (200): 1.19.0, published 2026-11-04
 - https://api.github.com/repos/langgenius/dify/releases/tags/1.19.0 - 1.19.0 release notes (200): nested workflow tracing, portable Workflow Tools (.ifpkg package format v2), batch agent file uploads, six difyctl skill commands
 - https://hn.algolia.com/api/v1/items/40121318 - launch thread (200): 185 points, 38 comments, 2024-04-22

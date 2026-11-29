@@ -1,7 +1,7 @@
 ---
 title: JetBrains Air
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, jetbrains, agentic-development-environment]
 readability: 3
@@ -82,6 +82,7 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - 2026-11-04 - Re-verified in rotation: all cited sources re-fetched and live; three help pages renamed upstream (execution-environments to run-environments, cloud-tasks to tasks, set-up to set-up-air-teams) and the reference list moved to the new canonical paths; the changelog still redirects and 262.834.41 (2026-09-11) remains the last verifiable release.
 - 2026-11-13 - Rotation re-verification (every cited URL re-fetched live); air.dev itself began redirecting to www.jetbrains.com/air/, the changelog resurfaced on the help site repurposed as a weekly Air Governance console changelog with no desktop version numbers, and the run-environments page moved to air-teams-editor.html, all recorded in Status and References, with 262.834.41 (2026-09-11) still the last verifiable desktop release.
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (air.dev and its redirect to jetbrains.com/air, the help-site changelog and four help pages, the launch post, the HN search and thread); no new verifiable release, 262.834.41 (2026-09-11) remains the last.
+- 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live, no factual drift.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -51,7 +51,7 @@ On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple n
 ## Pricing
 
 The open-source framework is free (Apache-2.0 core, commercial-license `ee/` portions).
-Mastra Cloud has a Starter plan at $0/month, a Teams plan at $250/month, and Enterprise at custom pricing; metered overages apply (for example $10 per additional 100K observability events on Starter).
+The Mastra Cloud page names four tiers as of 2026-11-29 (read with a renderer-capable fetch the scripted pass could not): Free at $0, Starter at $25/month, Team at $250/month, and Enterprise at custom pricing; the $0 Starter tier the earlier ladder recorded is gone, its successor $25 Starter carrying the dedicated-project allowance, with metered overages on the page's usage table (for example $10 per additional 100K observability events and $0.25 per GB-hour of serverless egress).
 
 ## Price history
 
@@ -59,6 +59,7 @@ Mastra Cloud has a Starter plan at $0/month, a Teams plan at $250/month, and Ent
 | ---- | ---- | ------ | ------ |
 | 2026-09-29 | Cloud Starter | observed at $0/month | https://www.mastra.ai/pricing |
 | 2026-09-29 | Cloud Teams | observed at $250/month | https://www.mastra.ai/pricing |
+| 2026-11-29 | Cloud Starter | Starter moved to $25/month and a $0 Free tier took its slot; Team $250 and Enterprise custom unchanged | https://www.mastra.ai/pricing (rendered fetch) |
 
 ## Compared to
 
@@ -84,6 +85,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-11-15 - Re-verified in rotation: all cited sources re-fetched and live (repo, pricing canonicalized to mastra.ai, both funding posts, npm registry and downloads, license, HN threads); the npm month refreshed to 12,149,358 ending 2026-11-14 from 7,432,042 ending 2026-10-27.
 - 2026-11-19 - Volatile refresh: Recorded `@mastra/core` 1.84.0 (2026-11-18, experimental storageVersion 2 storing runs as a header plus per-step rows) on the npm train, trailing-month downloads at 13,046,270 to 2026-11-19, the push date refreshed to 2026-11-19.
 - 2026-11-27 - Volatile refresh: recorded `@mastra/core` 1.86.0 (2026-11-25, durable, crash-safe dataset experiments) as the newest release after 1.84.0.
+- 2026-11-29 - Recorded the cloud ladder's restructure, read with a renderer-capable fetch the scripted volatile pass could not: the $0 Starter tier is gone, replaced by a $0 Free tier and a $25/month Starter beside the unchanged $250 Team and custom Enterprise tiers (Price history row), with the metered-overage example re-read from the page's usage table.
 
 ## See also
 
@@ -100,7 +102,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - https://mastra.ai/blog/series-a - $22M Series A announcement (200): Spark Capital, total $35M, platform launch, 2026-04-09
 - https://registry.npmjs.org/@mastra%2Fcore - npm metadata (200): @mastra/core 1.71.0, Apache-2.0
 - https://api.npmjs.org/downloads/point/last-month/@mastra/core - npm downloads API (200): 12,149,358 downloads, month ending 2026-11-14
-- https://raw.githubusercontent.com/mastra-ai/mastra/main/LICENSE.md - license text (200): Apache-2.0 with commercially licensed ee/ directories
+- https://raw.githubusercontent.com/mastra-ai/mastra/main/LICENSE.md - license text (200): Apache-2.0 with commercially licensed ee/ directories <!-- preflight-license: unknown -->
 - https://hn.algolia.com/api/v1/items/43103073 - launch thread (200): 442 points, 154 comments, 2025-02-19
 - https://hn.algolia.com/api/v1/items/46693959 - Mastra 1.0 thread (200): 213 points, 70 comments, 2026-01-20
 - https://hn.algolia.com/api/v1/items/48564925 - "Multiple mastra NPM packages compromised" thread (200): 4 points, 2026-06-17 (critical source)

@@ -99,7 +99,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril - repository, license detection, counts, and dates (as of 2026-10-24)
 - https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/development/README.md - the feature table, agent list, skills catalog, and FSL notice
 - https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril/releases?per_page=5 - the release train ending at v1.2.4 (2026-09-14)
-- https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/development/LICENSE - the FSL-1.1-ALv2 terms and the two-year Apache-2.0 conversion
+- https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/development/LICENSE - the FSL-1.1-ALv2 terms and the two-year Apache-2.0 conversion <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/main/LICENSE - the same license on the main branch
 - https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril-V2 - the V2 monorepo's dates, stack, and WIP positioning (as of 2026-10-24)
 - https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril-V2/development/README.md - the Tauri, React, and Rust layout and the delete-when-done notice

@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -54,7 +54,7 @@ A Product Hunt "top post" badge for the multi-agent-work launch and a Trendshift
 
 ## Pricing
 
-The cloud plans no longer carry fixed monthly credit allowances, though model usage is still metered in credits (lobehub.com pricing, as of 2026-11-24): Free at $0 with standard models, about 50 agent tasks a month, 15 MB of file storage, and 100 vector entries; Basic at $10 a month or $9 on yearly billing ($108 a year) with 1,000 runs a month and no model usage, your own API key, and 1,000 vector entries; Plus at $20 a month or $18 yearly ($216 a year) behind the standard five-hour limit, with ultra models, 2 GB of file storage, and 10,000 vector entries; Pro at $100 a month or $90 yearly ($1,080 a year) at five times the Plus limits with 50,000 vector entries; Enterprise Edition (private deployment, a self-hosted provider, private models) on contact.
+The cloud plans no longer carry fixed monthly credit allowances, though model usage is still metered in credits (lobehub.com pricing, as of 2026-11-24): Free at $0 with standard models, about 50 agent tasks a month, 15 MB of file storage, and 100 vector entries; Plus at $20 a month or $18 yearly ($216 a year) behind the standard five-hour limit, with ultra models, 2 GB of file storage, and 10,000 vector entries; Pro at $100 a month or $90 yearly ($1,080 a year) at five times the Plus limits with 50,000 vector entries; Enterprise Edition (private deployment, a self-hosted provider, private models) on contact; the Basic tier is no longer on the pricing page as of 2026-11-29, and a Black Friday promotion sells yearly terms two-for-one (Plus $216 covering two years, effective $9 a month; Pro $1,080 covering two years, effective $45 a month), ending about 2026-12-01 (lobehub.com pricing, as of 2026-11-29).
 Yearly billing saves 10 percent, against the 20 percent the earlier credit plans carried, and every plan pays $0.01 per agent task.
 Self-hosting is free to run against your own provider keys, with private-model and custom integration options behind a contact link.
 
@@ -64,6 +64,7 @@ Self-hosting is free to run against your own provider keys, with private-model a
 | ---- | ---- | ------ | ------ |
 | 2026-09-27 | Starter / Premium / Ultimate | Baseline recorded: $9.9 / $19.9 / $39.9 per month billed yearly (monthly $12.9 / $24.9 / $49.9) | https://lobehub.com/pricing |
 | 2026-11-24 | Free, Basic, Plus, Pro, Enterprise Edition | the credit plans restructured: Starter, Premium, and Ultimate replaced by Basic $10 a month (yearly $9, $108 a year), Plus $20 ($18, $216), and Pro ($90, $1,080); credit allowances replaced by run and limit quotas (Free about 50 agent tasks a month, Basic 1,000 runs with no model usage); the yearly saving cut from 20 to 10 percent | https://lobehub.com/pricing |
+| 2026-11-29 | Basic, Plus, Pro | Basic no longer on the pricing page; Plus and Pro yearly prices unchanged ($216 and $1,080 a year); Black Friday two-for-one promo on yearly terms (Plus $216 for two years, Pro $1,080 for two years), ending about 2026-12-01 | https://lobehub.com/pricing |
 
 ## Compared to
 
@@ -92,6 +93,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-11-24 - Recorded the pricing change: the Free, Starter ($9.9), Premium ($19.9), and Ultimate ($39.9) credit plans replaced by Free, Basic $10, Plus $20, and Pro $100 a month (yearly $9, $18, and $90, a 10 percent saving against the earlier 20), credit allowances replaced by run and limit quotas, Enterprise Edition on contact, with a Price history row.
 - 2026-11-25 - Volatile refresh: recorded v2.3.6 stable (2026-11-24, Agent Share, Channels that agents act in, the combined Marketplace, on-demand tools, and Compact density) and the v2.3.7-canary.1 line opening, the push date refreshed to 2026-11-25.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new stable release on the train the note follows; main's unreleased batch recorded (a removed former main agent kept out of members, selected OTEL metrics dropped through OTEL_METRICS_DROP, accumulated token totals widened to bigint).
+- 2026-11-29 - Recorded the Black Friday two-for-one yearly promo and the Basic tier's absence from the pricing page (Plus and Pro yearly prices unchanged), with a Price history row.
 
 ## See also
 
@@ -104,7 +106,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 
 - https://api.github.com/repos/lobehub/lobehub - GitHub API (200): 82,839 stars, pushed 2026-09-27, TypeScript, created 2023-05-21 (as of 2026-09-27)
 - https://raw.githubusercontent.com/lobehub/lobehub/canary/README.md - Chief Agent Operator pitch, 7x24 hire/schedule/report language, 10,000+ skills (200)
-- https://raw.githubusercontent.com/lobehub/lobehub/canary/LICENSE - LobeHub Community License text: Apache 2.0 plus commercial conditions (200) (critical source)
+- https://raw.githubusercontent.com/lobehub/lobehub/canary/LICENSE - LobeHub Community License text: Apache 2.0 plus commercial conditions (200) (critical source) <!-- preflight-license: unknown -->
 - https://lobehub.com/pricing - Free/Starter/Premium/Ultimate tiers, credit system, self-host and private-model options (200, 2026-09-27)
 - https://github.com/lobehub/lobehub/releases - releases (200): Desktop Canary v2.2.19-canary.28, published 2026-09-26
 - https://lobehub.com/docs - documentation root (200; re-fetched 2026-11-13, when the path began redirecting to lobehub.com/only-ai/markdown/docs/en)

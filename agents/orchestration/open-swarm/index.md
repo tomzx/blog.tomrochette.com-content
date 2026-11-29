@@ -97,7 +97,7 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 
 - https://github.com/openswarm-ai/openswarm - repository, architecture, features, stars, and the AGPL-3.0 LICENSE (as recorded through 2026-10-09)
 - https://raw.githubusercontent.com/openswarm-ai/openswarm/HEAD/README.md - features, approval workflow, skills and MCP libraries, and the MIT badge (as recorded 2026-09-27)
-- https://api.github.com/repos/openswarm-ai/openswarm - the pivot-state repository: 826 stars, NOASSERTION license detection, 2026-10-03 update date (fetched 2026-10-12)
+- https://api.github.com/repos/openswarm-ai/openswarm - the pivot-state repository: 826 stars, NOASSERTION license detection, 2026-10-03 update date (fetched 2026-10-12) <!-- preflight-license: unknown -->
 - https://api.github.com/repos/openswarm-ai/openswarm/readme - the pivot README: "moved in a new direction", signed builds only, proprietary declaration (fetched 2026-10-12)
 - https://api.github.com/repos/openswarm-ai/openswarm/commits - the single-commit history dated 2026-10-03, the replaced git history (fetched 2026-10-12)
 - https://api.github.com/repos/openswarm-ai/openswarm/releases - the release list ending at v1.8.0 (2026-10-11) after the exp.2-exp.6 line (fetched 2026-10-12); re-fetched 2026-11-24 with the v1.8.1 exp.4 through exp.6 prereleases and the v1.8.1 stable build of 2026-11-24

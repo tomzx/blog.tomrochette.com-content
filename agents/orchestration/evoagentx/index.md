@@ -85,7 +85,7 @@ My disagreeable claim: **the framework family's next differentiator is not anoth
 
 - https://api.github.com/repos/ANative-Lab/EvoAgentX - stars, forks, dates, language, and the NOASSERTION license detection, as of 2026-10-10
 - https://raw.githubusercontent.com/ANative-Lab/EvoAgentX/main/README.md - the workflow generation model, evolution algorithms, tools, HITL, and self-reported results
-- https://raw.githubusercontent.com/ANative-Lab/EvoAgentX/main/LICENSE - the MIT grant plus the AFlow and LiveCodeBench third-party notices
+- https://raw.githubusercontent.com/ANative-Lab/EvoAgentX/main/LICENSE - the MIT grant plus the AFlow and LiveCodeBench third-party notices <!-- preflight-license: unknown -->
 - https://arxiv.org/abs/2507.03616 - the framework paper's five-layer architecture, integrated optimizers, and benchmark claims
 - https://arxiv.org/abs/2508.07407 - the team's survey grounding the self-evolving-agents field the framework sits in
 - https://hn.algolia.com/api/v1/search?query=EvoAgentX&hitsPerPage=5 - the self-posted-only HN footprint, queried 2026-10-10

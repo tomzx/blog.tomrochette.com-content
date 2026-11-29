@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-11-17
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -81,6 +81,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-11-03 - Status move: the five-month release gap closed with v0.13.0 and v0.14.0 on 2026-11-02 (native sandboxes as the documented default, session resume for Copilot, Cursor, and OpenCode, E2B, Modal, and Fly.io Sprites providers, and two sandbox-escape security fixes); corrected the #223 record (closed the same day it was reported, PR #224) and replaced the dead aihero.dev/open-source reference with the published docs site.
 - 2026-11-08 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, npm at 0.14.0, the published docs site, both release tags, issue #223); claims hold, v0.14.0 still the latest release, quiet since the 2026-11-02 pair.
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, npm still 0.14.0, the docs site, both release tags, issue #223); claims hold, v0.14.0 still the latest release, the default branch's push date refreshed to 2026-11-16 (a lint chore).
+- 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-29 with v0.14.1 (2026-11-27) still the latest release, no factual drift.
 
 ## See also
 

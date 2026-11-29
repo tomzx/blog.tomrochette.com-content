@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -78,6 +78,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, both docs pages, PyPI, the HN thread); refreshed the push date to 2026-11-04, no other drift.
 - 2026-11-15 - Re-verified in rotation: every cited URL re-fetched live (repository API, releases, README, both docs pages, PyPI, the HN thread); refreshed the default-branch push date to 2026-11-13, PyPI still 0.2.97, no other drift.
 - 2026-11-19 - Volatile refresh: recorded PyPI 0.2.98 (2026-11-17, the gemini-3.6-flash audio default), the push date refreshed to 2026-11-18.
+- 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-24 with v0.2.98 (2026-11-17) still the latest release, no factual drift.
 
 ## See also
 

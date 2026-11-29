@@ -89,7 +89,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 
 - https://api.github.com/repos/eneskirca/nodeterm - stars, license, and activity as of 2026-11-01
 - https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/README.md - the canvas model, node kinds, Server Edition, sponsor tier, and license terms
-- https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/LICENSE - the BUSL-1.1 terms and the four-year MIT conversion
+- https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/LICENSE - the BUSL-1.1 terms and the four-year MIT conversion <!-- preflight-license: unknown -->
 - https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=100 - the 70-release train through v0.4.5 (2026-10-24)
 - https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=6 - the train through v0.5.3 (2026-11-23), the v0.5.2 prerelease empty-bodied on this fetch (as of 2026-11-24)
 - https://raw.githubusercontent.com/eneskirca/nodeterm/badges/downloads.json - the installer-download badge, 18.8k as of 2026-11-15 and 20.1k as of 2026-11-24

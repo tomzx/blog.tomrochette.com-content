@@ -90,4 +90,4 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - https://hn.algolia.com/api/v1/items/44905403 - acquisition thread (200): 10 points, 2025-08-14
 - https://registry.npmjs.org/flowise - npm metadata (200): flowise 3.1.4, license "SEE LICENSE IN LICENSE.md"
 - https://api.npmjs.org/downloads/point/last-month/flowise - npm downloads API (200): 28,814 downloads, month ending 2026-11-21 (re-fetched 2026-11-22)
-- https://raw.githubusercontent.com/FlowiseAI/Flowise/main/LICENSE.md - license text (200): Apache 2.0 plus commercial-license portions
+- https://raw.githubusercontent.com/FlowiseAI/Flowise/main/LICENSE.md - license text (200): Apache 2.0 plus commercial-license portions <!-- preflight-license: unknown -->

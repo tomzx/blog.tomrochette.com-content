@@ -93,7 +93,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 
 - https://api.github.com/repos/agent0ai/agent-zero - repository metadata: created 2024-06-10, pushed 2026-11-23, 19,966 stars, 3,901 forks, 187 open issues, license detected NOASSERTION, as of 2026-11-24.
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/README.md - the Linux-workspace pitch, the install paths, the Multi-Agent Cooperation section, Projects, the A0 CLI connector, the safety model, and the MIT statement.
-- https://raw.githubusercontent.com/agent0ai/agent-zero/main/LICENSE - the MIT text headed "Agent Zero, s.r.o.", which GitHub does not classify.
+- https://raw.githubusercontent.com/agent0ai/agent-zero/main/LICENSE - the MIT text headed "Agent Zero, s.r.o.", which GitHub does not classify. <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/AGENTS.md - the stack line (Python 3.12+ framework, Flask, Alpine.js, LiteLLM, Socket.IO).
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/docs/guides/agent-profiles.md - Agent Profiles as repeatable roles for a chat, and the bundled profiles left unchanged under /a0/agents.
 - https://api.github.com/repos/agent0ai/agent-zero/releases?per_page=8 - the release feed, v2.16 (2026-11-17) back to v2.9 (2026-08-12), with the v2.15 and v2.16 notes.

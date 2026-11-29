@@ -104,7 +104,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 
 - https://api.github.com/repos/Significant-Gravitas/AutoGPT - GitHub API (200): 187,582 stars, pushed 2026-09-27, Python, created 2023-03-16 (as of 2026-09-27)
 - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/README.md - four surfaces (AutoPilot, Agents, Marketplace, Build), platform pitch (200)
-- https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/LICENSE - Polyform Shield for autogpt_platform, MIT for the rest (200)
+- https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/LICENSE - Polyform Shield for autogpt_platform, MIT for the rest (200) <!-- preflight-license: unknown -->
 - https://github.com/Significant-Gravitas/AutoGPT/releases - releases (200): platform beta v0.11.0 published 2026-11-04
 - https://agpt.co/pricing - Pro $42.50 and Max $272.00 per month billed annually, Team coming soon (200, 2026-09-27)
 - https://docs.agpt.co - AutoGPT Platform documentation (200)

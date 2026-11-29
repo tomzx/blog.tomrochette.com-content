@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -10,9 +10,9 @@ audience_notes: >
   Assumes you know what a git worktree and a CLI coding agent are.
 ---
 
-Superset is a source-available, YC-backed agentic IDE that runs many CLI coding agents in parallel, each in its own isolated git worktree, using the subscriptions you already pay for.
+Superset is an MIT-licensed, YC-backed agentic IDE that runs many CLI coding agents in parallel, each in its own isolated git worktree, using the subscriptions you already pay for.
 
-**Superset's bet is that the orchestrator should be a terminal-first IDE that touches no SDK, so any agent works today and a new harness works the day it ships, and its free-forever local core under an Elastic License is the price wedge against Conductor.**
+**Superset's bet is that the orchestrator should be a terminal-first IDE that touches no SDK, so any agent works today and a new harness works the day it ships, and its free-forever local core under an MIT license is the price wedge against Conductor.**
 
 ## What it is
 
@@ -20,7 +20,7 @@ An Electron desktop app that gives every task an isolated worktree with its own 
 It is agent-agnostic and terminal-first, deliberately built on no vendor SDK: presets exist for Claude Code, Codex, Cursor Agent, Gemini CLI, OpenCode, Amp, Copilot, Grok, Droid, Kimi, Kiro, Antigravity, Devin, Hermes, Mastra Code, Mistral Vibe, and more, with 21 named presets in the README, and any CLI agent works without configuration.
 A standalone CLI, a TypeScript SDK, and an MCP server let humans and other agents drive it; the pricing page now lists a mobile app among Pro features as of 2026-09-22, where iOS had been described as coming.
 macOS is the primary platform, Linux is experimental, Windows has no build.
-Elastic License 2.0 (source-available, not OSI open source), by Superset Inc., three ex-YC-company CTOs, YC P26, $11M raised.
+MIT (the repository relicensed from Elastic License 2.0 on 2026-11-04, commit #9356, a change the preflight license check caught on 2026-11-29), by Superset Inc., three ex-YC-company CTOs, YC P26, $11M raised.
 **The repository renamed to ParadevAI/Paradev in late October 2026 (the old superset-sh/superset path now redirects there), and the README's own headline reads "Paradev (formerly Superset)", so the product identity is in motion even though this profile keeps the Superset name.**
 
 ## Status
@@ -103,6 +103,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-11-19 - Volatile refresh: recorded desktop-v2.0.10 (2026-11-19, the desktop and public links defaulting to the Paradev hosts, cloud clients told when a workspace sandbox sleeps), the push date refreshed to 2026-11-19.
 - 2026-11-21 - Volatile refresh: recorded desktop-v2.0.11 (2026-11-20, the navigation-deferred workspace switch and grant-scoped connector refresh) as the newest desktop release.
 - 2026-11-27 - Volatile refresh: recorded desktop-v2.0.12 (2026-11-25) as the newest desktop release.
+- 2026-11-29 - Corrected the license to MIT: the repository relicensed from Elastic License 2.0 on 2026-11-04 (commit #9356, LICENSE.md and README now MIT), a change the 2026-11-27 verification missed, caught by the preflight license check.
 
 ## See also
 

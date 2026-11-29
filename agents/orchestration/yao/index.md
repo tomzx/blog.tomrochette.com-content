@@ -86,7 +86,7 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 
 - https://api.github.com/repos/YaoApp/yao - repository metadata, counts, and topics as of 2026-10-06
 - https://api.github.com/repos/YaoApp/yao/readme - the Yao Agents product surface: workspaces, task board, Open API, and the DeepSeek Harness and Jev announcements
-- https://api.github.com/repos/YaoApp/yao/license - the modified Apache-2.0 terms, including the 50-employee and $1M commercial-license conditions
+- https://api.github.com/repos/YaoApp/yao/license - the modified Apache-2.0 terms, including the 50-employee and $1M commercial-license conditions <!-- preflight-license: unknown -->
 - https://api.github.com/repos/YaoApp/yao/releases - the v1.0.0-rc26 release line and cadence
 - https://yaoagents.com - the product family (Yao Agents, Tai Link, Yao Engine) and self-hosting positioning
 - https://yaoagents.com/blog/en-us/2026/release/deepseek-harness - the DeepSeek Harness integration, dated 2026-08-18

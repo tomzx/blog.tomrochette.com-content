@@ -1,7 +1,7 @@
 ---
 title: Lanes
 created: 2026-09-27
-updated: 2026-11-16
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, worktrees, issue-board]
 readability: 3
@@ -33,7 +33,7 @@ The public source repository, lanes-sh/app, shows about 273 stars as of 2026-10-
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lanes-sh/app&type=date&legend=top-left" />
 </picture>
 
-**The open question is provenance: the site says "open source from day one" and links both repositories, but the app repository carries no license metadata on GitHub as of 2026-09-27, whereas the Link endpoint is explicitly Apache-2.0.**
+**The open question is provenance: the site says "open source from day one" and links both repositories, but the app repository carries no license metadata on GitHub as of 2026-11-29, whereas the Link endpoint is explicitly Apache-2.0.**
 
 ## Strengths
 
@@ -86,6 +86,7 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (lanes.sh site, docs, pricing, llms.txt, repository, the runany.dev writeup); no factual drift, pushes still stopped at the 2026-10-31 date the note records.
 - 2026-11-16 - Recorded v0.50.1 and v0.50.2 (both 2026-11-15, update-failure diagnostics and alias-first model picker), the push date refreshed to 2026-11-15.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (lanes.sh site, docs, pricing, llms.txt, repository, the runany.dev walkthrough); no further drift, the pricing tiers still Free $0, Pro $19, Enterprise on request.
+- 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the app repository re-confirmed to carry no license file at the common names as of 2026-11-29 (repository root listing), no factual drift since the 2026-11-15 push.
 
 ## See also
 
@@ -101,5 +102,5 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - https://lanes.sh/docs - desktop board, sessions, worktrees, git, editor, MCP, and Link documentation map
 - https://lanes.sh/pricing - Free, Pro $19/month, Enterprise custom, and per-second Compute
 - https://lanes.sh/llms.txt - agent-readable product description, Link providers, APIs, and CLI install paths
-- https://github.com/lanes-sh/app - app repository, README, and the missing license metadata as of 2026-09-27
+- https://github.com/lanes-sh/app - app repository, README, and the missing license metadata as of 2026-11-29 <!-- preflight-license: unknown -->
 - https://runany.dev/blog/lanes-parallel-ai-coding-workspace/ - independent walkthrough and critique of the worktree and board model

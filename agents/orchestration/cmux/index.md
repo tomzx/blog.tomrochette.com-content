@@ -1,7 +1,7 @@
 ---
 title: cmux
 created: 2026-08-24
-updated: 2026-11-17
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, terminal, parallel-agents, macos]
 readability: 3
@@ -19,11 +19,12 @@ cmux is Manaflow's open-source macOS terminal built on libghostty for running ma
 **A native macOS terminal (built on libghostty, not an Electron app and not a Ghostty fork) whose features target the many-agents-at-once workflow**: vertical and horizontal tabs, workspaces, split panes, notification rings around panes that need you, a notification panel that jumps to the most recent unread agent, and an in-app browser with a scriptable API ported from agent-browser.
 It is programmable through a socket API and a `cmux notify` CLI, ships local session history, and runs Claude Code, Codex, Gemini, and any CLI agent on your own keys.
 A paid subscription (Pro or Max) adds Cloud VM agents and the iOS app; the CodeRouter pitch that was on the pricing page in August has since disappeared from it.
+The LICENSE splits the tree: GPL-3.0-or-later for the project's material, with six server-side directories (web/, workers/ci-artifacts/, workers/iroh-v2/, workers/presence/, services/iroh-relay-minter/, and cmux-tui/relays/cloudflare-do/) instead under BUSL-1.1, which requires a commercial license from Manaflow for production use, including self-hosting (LICENSE file, read 2026-11-29).
 
 ## Status
 
 **Active and remarkably fast.**
-About 28.2k stars and 2.5k forks as of 2026-10-15, created January 28, 2026, with pushes and the commit-hash `cmux-app-ffi` build tags still landing daily as of 2026-11-17, joined since 2026-11-16 by a new `cmux-rd` prerelease line (a GPL-3.0-or-later remote-desktop binary, v0.2.6 on 2026-11-17) (the stable semver line's newest tag is v0.65.2.2, 2026-10-27, GitHub API, as of 2026-11-17).
+About 28.2k stars and 2.5k forks as of 2026-10-15, created January 28, 2026, with pushes and the commit-hash `cmux-app-ffi` build tags still landing daily as of 2026-11-29, joined since 2026-11-16 by a new `cmux-rd` prerelease line (a GPL-3.0-or-later remote-desktop binary, v0.2.6 on 2026-11-17) (the stable semver line's newest tag is v0.65.2.2, 2026-10-27, GitHub API, as of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=manaflow-ai/cmux&type=date&theme=dark&legend=top-left" />
@@ -107,6 +108,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 - 2026-11-06 - Re-verified in rotation: every cited URL re-fetched and live, the pricing page unchanged at the recorded tiers (Pro $50, Max $200, Team $60/user, yearly options intact), release line still v0.65.2.2 with pushes through 2026-11-06.
 - 2026-11-12 - Recorded the new Plus cloud tier ($15/mo, one saved VM, 2-8 vCPU, 4-16 GiB RAM) between Free and Pro, and the stable semver release line's stop at v0.65.2.2 (2026-10-27) beside the still-daily commit-hash build tags.
 - 2026-11-17 - Rotation re-verification (every cited URL re-fetched live: repo, both pricing pages with cmux.dev/pricing now 301ing to cmux.com/pricing at the unchanged tiers, the zen post, the launch thread, the bounds.dev account, the SSH-freeze thread, the other cmux); recorded the new `cmux-rd` prerelease line (2026-11-16 onward) and the stable line still stopped at v0.65.2.2.
+- 2026-11-29 - Stated the license terms from the LICENSE file (GPL-3.0-or-later project material, BUSL-1.1 server directories requiring a commercial license from Manaflow for production use including self-hosting), resolving the preflight unknown-license finding.
 
 ## See also
 
