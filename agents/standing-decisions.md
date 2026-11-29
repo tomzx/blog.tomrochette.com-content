@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,11 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-11-29 | cross-category | a broad source that revives after a dormant stretch is scanned by a README diff against its last scanned head, never by commit history, because merged pull requests keep their original commit dates | ai-for-developers/awesome-ai-coding-tools read pushed 2026-09-18 on 2026-11-27 and carried 970 merged commits two days later, 462 entries whose own dates ran back to 2026-11-23; one batched metadata pass and one Hacker News search per mid-band name resolved the backlog on 2026-11-29: twelve members sighted, thirteen admission candidates routed to kind-fit workers, the rest rejected by class (out-of-scope sections, the closed tier, the thin tail under 100 stars, and the 100-to-751 coverage hold), every entry named in that day's log
+- 2026-11-29 | cross-category | a product-name Hacker News search counts only stories about the product, so a common-word name is read against its repository name before its stories count as coverage | Nightshift, bough, AutoMode, Friday, UNCUT, Open Walnut, and Orbi returned unrelated stories on 2026-11-29 and read as zero coverage
+- 2026-11-29 | cross-category | the kandev coverage-band mechanism (a candidate below the 751-star band whose Hacker News footprint is self-submitted Show HN posts or none) applies across categories when a broad source lands a self-submitted backlog | the ai-for-developers mid band of 2026-11-29: Nightshift, PersonalJarvis, Papilot, nodecode, Rovai AI, Mixdog, skills-manager, OpenAgentd, OpenCode Mobile, Benzi, AgenC Core, Sesori, Open Walnut, Friday, UNCUT, bough, AutoMode, and ReevesAgents, all reopening on independent coverage or the band
+- 2026-11-29 | memory | MemoSync reopens on crossing the 294-star floor and rejects again on the coverage hold | 424 stars as of 2026-11-29 (186 on 2026-11-07), MIT, zero HN stories; reopen on independent coverage or the 751-star band
+- 2026-11-29 | evaluation-review | an end-to-end testing tool for applications that accepts natural-language agent steps is not a judge of agent output and rejects as out of kind whatever its scale | e2e (e2e-inc/e2e, 14,486 stars as of 2026-11-29), from the ai-for-developers backlog's Testing and QA section
 - 2026-11-27 | orchestration | Munder Difflin (HarnessMD/munder-difflin; the site's chaitanyagiri link 301s there) admitted on the Agent Teams and Orkas desktop-team line, with the Classic-source-versus-installer split recorded as cautions | 10,011 stars as of 2026-11-27, MIT Classic source released source-only from 0.6.0, a 312-point HN thread of 2026-08-22 with a hands-on critique, dev.to and Rank Agents write-ups; the vendor installer needs an account and required usage events from 0.5.8 (privacy policy effective 2026-11-11), so the note recommends building from source
 - 2026-11-27 | orchestration | a desktop harness that runs a team of coding-agent CLIs under an orchestrator agent is orchestration-kind even when its vendor pitches general knowledge work, because it ships no agent loop or channel matrix of its own | Munder Difflin's mechanics (twelve coding CLIs as terminal processes, a mailbox hive, a task board) match Agent Teams, Orkas, and OpenRig; its knowledge-work pitch overlaps the assistant-runtimes Cowork desktops (Eigent, OpenWork), a move question left to the owner
 - 2026-11-27 | orchestration | a no-repository finding stands only after the subject's own site and blog links are followed, because a name search misses a transferred repository | Munder Difflin's site links chaitanyagiri/munder-difflin, which 301s to HarnessMD/munder-difflin; the 2026-11-27 handoff recorded no repository
