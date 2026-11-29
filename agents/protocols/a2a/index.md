@@ -1,7 +1,7 @@
 ---
 title: Agent2Agent Protocol (A2A)
 created: 2026-08-24
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, multi-agent]
 readability: 3
@@ -85,6 +85,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - 2026-11-17 - Re-verification: the repository pushed 2026-11-16 on one docs-only commit (the a2a-cli blog post pointed at the new documentation site, #2466), the spec stays at v1.0.1 (v1.0.1 still the newest release tag), and the official CLI's release train still ends at v0.4.0 (2026-11-04).
 - 2026-11-19 - Re-verification: the repository pushed 2026-11-18 on one more docs-only commit (a dead partner link fixed, #2478), the spec stays at v1.0.1, and the official CLI's release train still ends at v0.4.0 (2026-11-04).
 - 2026-11-25 - Re-verification: the official CLI's release train moved to v0.5.0 (2026-11-19, published the afternoon after the last pass's fetch: a contact book and agent discovery hooks, OAuth sign-in and `a2a auth` commands, and discovery of AI Catalog agents alongside agent cards), which the 2026-11-19 pass still recorded at v0.4.0; the repository pushed 2026-11-24 on one docs-only commit (a Rust SDK page added to the documentation, #2442), and the spec stays at v1.0.1 (still the newest release tag).
+- 2026-11-29 - Re-verification: the repository's default branch carries three more docs-only commits (2026-11-25: a dead partner link fixed #2522, docs published through GitHub Actions with other repositories mountable #2476, and Homebrew trust documented #2529) with the 2026-11-27 pushed_at a side-branch push, the spec stays at v1.0.1 (still the newest release tag), and the official CLI's release train still ends at v0.5.0 (2026-11-19); the CLI reference line caught up to v0.5.0, which the 2026-11-25 bullet had recorded while the reference still read v0.4.0.
 
 ## See also
 
@@ -103,7 +104,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation/ - Linux Foundation donation (2025-06-23), founding members
 - https://github.com/a2aproject/A2A/releases - v1.0.0 (2026-03-12) and v1.0.1 (2026-05-28) release notes
 - https://a2a-protocol.org/latest/blog/2026/10/01/introducing-a2a-cli/ - the A2A CLI announcement: one command surface, streaming, JSON output, the harness-facing agent skill
-- https://github.com/a2aproject/a2a-cli - the CLI repository, 154 stars as of 2026-10-10, Apache-2.0, latest release v0.4.0 (2026-11-04), re-verified 2026-11-12
+- https://github.com/a2aproject/a2a-cli - the CLI repository, 154 stars as of 2026-10-10, Apache-2.0, latest release v0.5.0 (2026-11-19), re-verified 2026-11-29
 - https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/ - IBM ACP merge and TSC composition
 - https://blog.fka.dev/blog/2025-04-15-why-googles-a2a-protocol-doesnt-make-sense/ - the MCP-redundancy critique
 - https://news.ycombinator.com/item?id=48582679 - Ask HN usage thread: thin startup adoption, the download-ratio report

@@ -1,7 +1,7 @@
 ---
 title: Agent User Interaction Protocol (AG-UI)
 created: 2026-09-16
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, frontend, event-streaming]
 readability: 3
@@ -25,7 +25,7 @@ Scaffolding an app is one command (`npx create-ag-ui-app`), and the project ship
 ## Status
 
 Very active and already the de facto standard at its layer.
-The repository shows about 16,500 stars, a push on 2026-11-24, and dated releases landing near-daily (latest `release/2026-11-21`, published 2026-11-21, as of 2026-11-25).
+The repository shows about 16,500 stars, a push on 2026-11-27, and dated releases landing near-daily (latest `release/2026-11-27`, published 2026-11-27, as of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ag-ui-protocol/ag-ui&type=date&theme=dark&legend=top-left" />
@@ -33,9 +33,11 @@ The repository shows about 16,500 stars, a push on 2026-11-24, and dated release
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ag-ui-protocol/ag-ui&type=date&legend=top-left" />
 </picture>
 
-**The download signal is the strongest part: `@ag-ui/core` pulled 25,341,838 and `@ag-ui/client` 9,403,157 downloads in the month ending 2026-11-25, about 34.7M combined, numbers that beat every editor- or agent-to-agent protocol in this index, and the packages graduated from 0.0.59 to 1.0.0 on 2026-09-17, to 1.0.1 on 2026-09-29, to 1.0.2 on 2026-10-05, to 1.0.3 on 2026-10-16, to 1.0.4 on 2026-11-05, and to 1.0.5 on 2026-11-17.**
+**The download signal is the strongest part: `@ag-ui/core` pulled 27,981,594 and `@ag-ui/client` 9,739,268 downloads in the month ending 2026-11-28, about 37.7M combined, numbers that beat every editor- or agent-to-agent protocol in this index, and the packages graduated from 0.0.59 to 1.0.0 on 2026-09-17, to 1.0.1 on 2026-09-29, to 1.0.2 on 2026-10-05, to 1.0.3 on 2026-10-16, to 1.0.4 on 2026-11-05, and to 1.0.5 on 2026-11-17.**
 Integration coverage per the README: partnership integrations with LangChain and CrewAI, built-in integrations with Microsoft Agent Framework, Google ADK (JavaScript included), Google Antigravity, AWS Strands Agents, Mastra, Pydantic AI, Agno, LlamaIndex, and AG2, deployment support for Amazon Bedrock AgentCore, and community integrations spanning the Claude Agent SDK, Claude Managed Agents, Langroid, IBM watsonx Orchestrate, Spring AI, Cloudflare Agents, Omnara, Genkit for Go, and OpenAI Agents, with the in-progress marks the docs carried for the OpenAI Agent SDK and Cloudflare Agents resolved by published packages (ag-ui-openai-agents 0.1.0 on 2026-11-06, moved to 0.2.0 on 2026-11-21; @ag-ui/cloudflare-agents 0.1.0 on 2026-11-17).
 Microsoft adopted the protocol in its Agent Framework (November 2025), Google positioned its A2UI interface project alongside it (December 2025), and Oracle shipped an AG-UI integration for its Agent Specification (December 2025).
+The 2026-11-27 release moved the integration packages again: @ag-ui/mastra 2.1.0 (registerCopilotKit for CopilotKit 2.x, per-run guidance and capability discovery on by default for in-process agents, and two breaking changes to how a callback reads run context) and ag-ui-langgraph 0.1.0 (per-run guidance on by default in the packaged and Dojo FastAPI chat factories, with an opt-out and stale guidance scrubbed from state snapshots), with the first-party TypeScript packages unchanged at 1.0.5.
+One independent adopter has published its numbers: fynk, a contract-automation product, reports replacing its hand-built chat with a LangGraph agent behind an AG-UI adapter and CopilotKit rendering the events, for about 11,000 fewer lines of its own code, and contributed its Vue port upstream (2026-11-02).
 
 ## Strengths
 
@@ -48,7 +50,7 @@ Microsoft adopted the protocol in its Agent Framework (November 2025), Google po
 
 - **Stewardship is effectively single-vendor: CopilotKit originated it, sells commercial support for it, and the neutral-foundation move that MCP, A2A, and AGENTS.md all made has not happened here.**
 - Churn stays real: the SDKs only reached 1.0.0 on 2026-09-17 after months at 0.0.x, dated releases continue near-daily, and the docs keep a drafts section for changes under consideration, so pinning is a cost.
-- The independent discussion footprint is thin for the adoption numbers: the Show HN launch (2025-05-13) drew 36 points and 5 comments, and the ecosystem story is told mostly in vendor blogs rather than community threads.
+- The independent discussion footprint is thin for the adoption numbers: the Show HN launch (2025-05-13) drew 36 points and 5 comments, the ecosystem story is told mostly in vendor blogs rather than community threads, and the one independent adopter write-up I can find, fynk's 2026-11-02 rebuild report, drew 12 points and 1 comment on Hacker News.
 - Protocol fatigue is a legitimate objection: this is another acronym in a stack that already has MCP, A2A, ACP, and AHP, and Google's A2UI shows interface-level specs are still contested territory.
 
 ## Pricing
@@ -100,6 +102,7 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 - 2026-11-19 - The release train moved to release/2026-11-17 (2026-11-17), which published the first Cloudflare Agents integration package (@ag-ui/cloudflare-agents 0.1.0, the integration the docs marked in progress) and moved the first-party TypeScript packages (core, client, encoder, proto) to 1.0.5 (a fix release carrying the #3401 enforcement rejection and a large-threads fix, #3332); the README's integration tables now list Cloudflare Agents, OpenAI Agents, IBM watsonx Orchestrate, Spring AI, Omnara, and Genkit for Go among the community integrations, with the OpenAI Agent SDK's package already shipped on 2026-11-06; download figures refreshed from the dated range (core 21,151,488, client 8,604,915 in the month ending 2026-11-19, about 29.8M combined); the Status section moved with the train, the packages, and the integration record.
 - 2026-11-21 - Re-verification: the repository pushed 2026-11-20 on client fixes (the reducer's state kept per subscription, an error-flush coalescing merge #3416, and a LangGraph cancelled-tool-calls fix #2929) plus the late 2026-11-19 mastra-adapter version commits the last pass's fetch preceded, while the release train stays at release/2026-11-17 and the first-party TypeScript packages stay at 1.0.5.
 - 2026-11-22 - The release train moved to release/2026-11-21 (published 2026-11-21, after the last pass's fetch): @ag-ui/langgraph 0.0.47 with breaking changes (a new `durability` agent option replacing the client-sent forwardedProps route, forwardedProps now allowlisted to streamSubgraphs and durability, and continue behavior constrained by thread history), the Python adapters moving with it (ag_ui_adk 0.14.0 closing the GHSA-jhvp-j8pf-5vh5 endpoint auth bypass and taking request headers over client state.headers against identity spoofing, ag-ui-langgraph 0.0.48, ag-ui-openai-agents 0.2.0), and the first-party TypeScript packages staying at 1.0.5; download figures refreshed from the dated range (core 24,539,658, client 9,431,309 in the month ending 2026-11-22, about 34.0M combined); the Status section moved with the train and the integration record.
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the release train moved to release/2026-11-27 (published 2026-11-27), which published @ag-ui/mastra 2.1.0 (registerCopilotKit for CopilotKit 2.x, per-run guidance and capability discovery on by default for in-process agents, two breaking changes to run-context handling) and ag-ui-langgraph 0.1.0 (per-run guidance on by default in the packaged and Dojo FastAPI chat factories, with an opt-out), with the first-party TypeScript packages unchanged at 1.0.5; the repository pushed 2026-11-27; download figures refreshed from the dated range (core 27,981,594, client 9,739,268 in the month ending 2026-11-28, about 37.7M combined); the footprint scan surfaced fynk's independent adopter report (2026-11-02, 12 points and 1 comment, about 11,000 lines of its own chat code replaced), recorded in Status and the footprint caution, and the launch thread re-confirmed at 36 points and 5 comments.
 
 ## See also
 
@@ -115,10 +118,11 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 - https://docs.ag-ui.com - official docs: TypeScript, Python, and .NET SDKs plus the community Kotlin, Go, Dart, Java, Rust, Ruby, and C++ libraries, concepts (state, interrupts, subagents, generative UI), the published 1.0 specification, production support offer
 - https://docs.ag-ui.com/spec/1.0 - the 1.0 specification page
 - https://docs.ag-ui.com/agentic-protocols - the MCP, A2A, and AG-UI complementarity page
-- https://github.com/ag-ui-protocol/ag-ui/releases - dated release series, latest `release/2026-11-21` published 2026-11-21, its notes carrying the @ag-ui/langgraph 0.0.47 breaking changes and the ag_ui_adk 0.14.0 security fixes (GitHub API, re-fetched 2026-11-25)
-- https://api.npmjs.org/downloads/point/2026-10-26:2026-11-25/@ag-ui/core - 25,341,838 downloads 2026-10-26 to 2026-11-25 (fetched 2026-11-25 from the dated-range endpoint)
-- https://api.npmjs.org/downloads/point/2026-10-26:2026-11-25/@ag-ui/client - 9,403,157 downloads 2026-10-26 to 2026-11-25 (fetched 2026-11-25 from the dated-range endpoint)
-- https://github.com/ag-ui-protocol/ag-ui/pull/1512 - the community Swift SDK for iOS and macOS merged 2026-10-31 (GitHub API, fetched 2026-11-01)
-- https://registry.npmjs.org/@ag-ui/client - latest version 1.0.5, published 2026-11-17 (re-fetched 2026-11-25, unchanged; @ag-ui/core read 1.0.5 at the same pass)
-- https://news.ycombinator.com/item?id=43974484 - Show HN launch, 36 points and 5 comments, 2025-05-13
-- https://hn.algolia.com/api/v1/search?query=AG-UI - the footprint scan: 55 raw hits dominated by false positives, Microsoft adoption story 7 points (2025-11-20), Google A2UI and Oracle integration stories
+- https://github.com/ag-ui-protocol/ag-ui/releases - dated release series, latest `release/2026-11-27` published 2026-11-27, its notes carrying the @ag-ui/mastra 2.1.0 run-guidance and breaking-change record and the ag-ui-langgraph 0.1.0 guidance release (GitHub API, re-fetched 2026-11-29)
+- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-28/@ag-ui/core - 27,981,594 downloads 2026-10-30 to 2026-11-28 (fetched 2026-11-29 from the dated-range endpoint)
+- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-28/@ag-ui/client - 9,739,268 downloads 2026-10-30 to 2026-11-28 (fetched 2026-11-29 from the dated-range endpoint)
+- https://fynk.com/en/blog/fynk-assistant-copilotkit-vue/ - fynk's independent adopter report (2026-11-02): a LangGraph agent behind an AG-UI adapter with CopilotKit rendering the events, about 11,000 fewer lines of its own code, and its Vue port contributed upstream (fetched 2026-11-29)
+- https://github.com/ag-ui-protocol/ag-ui/pull/1512 - the community Swift SDK for iOS and macOS merged 2026-10-31 (GitHub API, fetched 2026-11-01, re-fetched 2026-11-29)
+- https://registry.npmjs.org/@ag-ui/client - latest version 1.0.5, published 2026-11-17 (re-fetched 2026-11-29, unchanged; @ag-ui/core read 1.0.5 at the same pass)
+- https://news.ycombinator.com/item?id=43974484 - Show HN launch, 36 points and 5 comments, 2025-05-13 (re-fetched 2026-11-29)
+- https://hn.algolia.com/api/v1/search?query=AG-UI - the footprint scan: raw hits dominated by false positives, Microsoft adoption story 7 points (2025-11-20), Google A2UI and Oracle integration stories
