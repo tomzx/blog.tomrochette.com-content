@@ -24,7 +24,7 @@ The terminal and CLI agents that carry the model into your repository: the platf
 - [Command Code](command-code/index.md) - the ex-Langbase closed harness whose taste-1 model learns your conventions, credit plans from $1 a month built on open models.
 - [Copilot CLI](copilot-cli/index.md) - GitHub's proprietary terminal agent included in every Copilot plan, first-party GitHub.com reach, preview sandboxes, multi-model credits.
 - [Crush](crush/index.md) - Charm's Go-and-LSP terminal agent, FSL-licensed, from the original OpenCode repo.
-- [DeepSeek Harness](deepseek-harness/index.md) - DeepSeek's everything-is-a-plugin harness, 250.0k stars as of 2026-10-15, MIT, prerelease-only with dsh-v0.2.3-alpha.1 the newest tag after the 0.2.2 release-candidate run.
+- [DeepSeek Harness](deepseek-harness/index.md) - DeepSeek's everything-is-a-plugin harness, 250.0k stars as of 2026-10-15, MIT, prerelease-only with dsh-v0.2.3-alpha.3 the newest tag after the 0.2.2 release-candidate run.
 - [Exo](exo/index.md) - the MIT runtime that pivoted from a self-rewriting harness to hosting markdown-defined agents on Codex, Claude Code, and Pi, cheapest measured harness at $1.05 per task.
 - [fx](fx/index.md) - Vercel Labs' ~6 MiB Zig harness built to be embedded, the first agent-as-a-dependency bet.
 - [Gemini CLI](gemini-cli/index.md) - Google's open-source terminal agent, superseded for individuals by Antigravity CLI in June 2026.
@@ -41,6 +41,7 @@ The terminal and CLI agents that carry the model into your repository: the platf
 - [Mini-SWE-agent](mini-swe-agent/index.md) - the SWE-bench team's roughly-100-line Python baseline harness, 14.1 million PyPI downloads a month, the project its own parent repository now supersedes SWE-agent with.
 - [Mirror](mirror/index.md) - Reflection's early-beta terminal agent over its own open-weights Beam, per-workspace models and approval modes, worktree and microVM workspaces, Python extensions as the product surface.
 - [Nanocoder](nanocoder/index.md) - the Nano Collective's community-built local-first agent, MIT via npm with the widest documented local-engine list, funded by sponsors instead of a company.
+- [Octomind](octomind/index.md) - Muvon's Apache-2.0 single-binary Rust harness, MCP-native tools, TOML guardrails instead of approval prompts, one session engine behind CLI, stdin, daemon, WebSocket, and ACP, maker-benchmarked on 25 merged pull requests.
 - [Oh My Pi](oh-my-pi/index.md) - Stencil Labs' batteries-included Pi fork with LSP and a real debugger wired into the loop, 35.5k stars past its frozen-core parent.
 - [Omnigent](omnigent/index.md) - Databricks' Apache-2.0 meta-harness wrapping Claude Code, Codex, Cursor, OpenCode, Pi, and custom YAML agents behind one API, with policies, sandboxes, and live session sharing.
 - [OmO](om-o/index.md) - the source-available 70k-star terminal agent on its senpi Pi fork (memory, CodeMode, ultracode, Herdr DAG side pane), the scale-versus-trust test case with a custom per-portion license and a README whose AI-persona maintainer line left in November 2026.
@@ -105,3 +106,4 @@ Its members are compared on shared rows in the [Harness Feature Matrix](harness-
 - 2026-10-21 - Added Mirror.
 - 2026-10-27 - Added Autohand Code CLI.
 - 2026-10-28 - Added SWE-agent.
+- 2026-11-29 - Added Octomind.

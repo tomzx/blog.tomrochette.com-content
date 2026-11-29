@@ -1,9 +1,9 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, run-recording, replay, causal-analysis, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
 audience_notes: >
   Engineers debugging branching multi-agent failures who want the causal structure captured while the run happens, not guessed afterward.
@@ -20,11 +20,11 @@ Two packages are required, and the README says so plainly: `agent-causality` on 
 Events persist to one SQLite file per run, with secrets redacted before persistence; capture is fail-open and never interrupts the agent.
 LangGraph runs record through a callback handler that converts parent_run_id containment into explicit causal edges, dropping unknown parents rather than inventing them.
 The Explorer renders the causal graph and a per-agent timeline and ships analysis tabs (chain, provenance, interaction, evidence, metrics), no API key needed; an optional explain extra adds LLM-grounded analysis through OpenRouter, kept in its own labeled block.
-Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0, with an in-repository research paper on declared dependency tracing and counterfactual sensitivity analysis.
+Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with an in-repository research paper on declared dependency tracing and counterfactual sensitivity analysis; since 2026-11-26 the repository carries a LICENSING.md offering a commercial license by quote.
 
 ## Status
 
-Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 3 open issues, created 2026-08-15, pushed 2026-11-17, releases through v0.3.1 and plugin-v0.1.8 on 2026-11-16, as of 2026-11-18.
+Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 3 open issues, created 2026-08-15, pushed 2026-11-26 (README mascot and prose cleanup plus a LICENSING.md that aligns the AGPL-3.0-only declarations and documents commercial licensing), no release after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-11-29.
 The registries confirm the thinness: PyPI serves 0.3.1 (uploaded the day of the release) and the OpenCode plugin 0.1.8, with 151 PyPI downloads in the week to 2026-11-18 (a rolling-window swing from the 51 the week to 2026-11-08 recorded) and 773 npm downloads in the month to 2026-11-18, up from 539 in the month to 2026-11-08 (both spikes land on release days).
 The v0.3.0 release tightened the capture contract (capture_tool now requires a provenance recorder when field sources are declared, and unattributed tool retries are rejected) and rebuilt the Explorer's failure story: the failure column shows the failure's visible declared ancestors, hidden stretches render as marked gaps, and selecting a node lights only its causal ancestors.
 The v0.3.1 and plugin-v0.1.8 releases (2026-11-16) are presentation-only: the Explorer is restyled as a night desk with a Daylight switch, the README now leads with a walkthrough of the explorer replaying the documented July 2025 Replit incident as 22 events, and the plugin release republishes that README with its runtime unchanged.
@@ -51,13 +51,14 @@ I found no independent discussion: the Hacker News story search returns zero hit
 
 - 6 stars, 2 forks, and zero independent coverage: every claim here is the project's own evidence.
 - The tool's own live-trace results limit it to structural slices over explicit edges, not true causal interaction, which is the whole promise.
-- AGPL-3.0 complicates embedding in commercial tooling, and the two-package install means either half alone is incomplete.
+- AGPL-3.0-only complicates embedding in commercial tooling (a commercial license has been offered by quote since 2026-11-26, with no published price), and the two-package install means either half alone is incomplete.
 - v0.3.0 carries breaking capture-contract changes (recorders must return an EventLog, unprovenanced tool retries rejected), an early-project smell in itself after the 0.2.x line's version lag resolved on 2026-10-30.
 - One maintainer, pre-1.0, and a schema surface (SQLite event graphs) with no compatibility guarantees yet.
 
 ## Pricing
 
-Free and open source under AGPL-3.0; no paid tier is published, and everything runs locally.
+Free and open source under AGPL-3.0-only, and everything runs locally.
+Since 2026-11-26 the repository's LICENSING.md offers a commercial license by quote (scope and price by email) for teams that need to embed it in a closed product, ship it as part of a larger work, or avoid the section 13 source offer, covering the SDK, the Explorer, and the capture plugin together or separately; no price is published, the AGPL terms are unchanged for everyone else, and new contributions must also permit a commercial license of the whole work.
 
 ## Compared to
 
@@ -76,6 +77,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-10-31 - Volatile re-verification recorded v0.3.0 and plugin 0.1.7 (both 2026-10-30): PyPI now serves 0.3.0, so the version-drift caution moved to a breaking-capture-contract caution, the Status gained the release's failure-column and capture-contract changes, and downloads refreshed (PyPI week 154 to 136, npm month 243 to 253); repository counts unchanged.
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and live; the repository quiet since 2026-10-30 with no default-branch commit since the v0.3.0 release, the README and benchmarks.md unchanged (capture 1.0, cause recall 0.3, joint ancestry 0.0), and the registries unchanged (PyPI 0.3.0, plugin 0.1.7); downloads refreshed (PyPI week 136 to 51, npm month 253 to 539), and forks and open issues unchanged at 2 and 3.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live; recorded v0.3.1 and plugin-v0.1.8 (both 2026-11-16, the night-desk Explorer restyle with a Daylight switch and a README walkthrough of the Replit incident replay, the plugin a README republish with its runtime unchanged), the repository's default branch active again on 2026-11-16 and 11-17 (the restyle, the README tour, and PyPI and npm badges), the registries refreshed (PyPI 0.3.1, plugin 0.1.8), downloads refreshed (PyPI week 51 to 151, npm month 539 to 773, both release-day spikes), the benchmark file unchanged (capture 1.0, cause recall 0.3, joint ancestry 0.0), and the Hacker News footprint still zero hits.
+- 2026-11-29 - Recorded the 2026-11-26 LICENSING.md: the declarations aligned to AGPL-3.0-only and a commercial license offered by quote for closed embedding or avoiding the section 13 source offer (Pricing rewritten, the Caution extended, no published price), with no release after v0.3.1 and plugin-v0.1.8 and the 2026-11-21 and 11-26 default-branch commits limited to that file, README mascot and prose cleanup, and an agentbom CI gate; repository counts re-verified (forks 2, open issues 3, pushed 2026-11-26), triggered out of rotation by the licensing commit.
 
 ## See also
 
@@ -86,9 +88,10 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 
 ## References
 
-- https://api.github.com/repos/Psionic-labs/Agent-Causality - 6 stars (the dated baseline), 2 forks, AGPL-3.0, created 2026-08-15, pushed 2026-11-17, as of 2026-11-18
+- https://api.github.com/repos/Psionic-labs/Agent-Causality - 6 stars (the dated baseline), 2 forks, AGPL-3.0, created 2026-08-15, pushed 2026-11-26, as of 2026-11-29
+- https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/LICENSING.md - the AGPL-3.0-only declaration, the section 13 reading, the commercial license by quote, and the contribution terms (landed 2026-11-26, fetched 2026-11-29)
 - https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/README.md - the two-package contract, capture hooks, SQLite storage, Explorer views, benchmark summary, and the paper link (re-fetched 2026-11-18; the night-desk explorer tour and the Replit incident walkthrough are the v0.3.1 additions)
-- https://api.github.com/repos/Psionic-labs/Agent-Causality/releases - v0.3.1 and plugin-v0.1.8 (both 2026-11-16), v0.3.0 and plugin-v0.1.7 (both 2026-10-30), v0.2.1 (2026-10-22), v0.2.0 (2026-10-18), v0.1.4 (2026-10-14) (re-fetched 2026-11-18)
+- https://api.github.com/repos/Psionic-labs/Agent-Causality/releases - v0.3.1 and plugin-v0.1.8 (both 2026-11-16), v0.3.0 and plugin-v0.1.7 (both 2026-10-30), v0.2.1 (2026-10-22), v0.2.0 (2026-10-18), v0.1.4 (2026-10-14) (re-fetched 2026-11-29)
 - https://pypi.org/pypi/agent-causality/json - PyPI package, version 0.3.1, Python 3.11 or newer (re-fetched 2026-11-18)
 - https://registry.npmjs.org/@psionic-labs/opencode-agent-causality - the OpenCode plugin, latest 0.1.8 (2026-11-16) (re-fetched 2026-11-18)
 - https://pypistats.org/api/packages/agent-causality/recent - 151 downloads in the week to 2026-11-18, behind the adoption claim (re-fetched 2026-11-18)

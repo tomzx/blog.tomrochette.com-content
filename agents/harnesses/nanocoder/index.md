@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -82,6 +82,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-11-25 - Recorded the default branch's unreleased work since v1.32.0 through November 24: named configuration profiles, per-turn context carried in the user message instead of the system prompt, first-class GMI Cloud, PopNow, Runcrate, and CloudGPU provider templates, million-token context limit suffixes, inline `@path` imports from AGENTS.md, an Ink 8 and React 19.3 TUI with kitty keyboard negotiation for Shift+Enter, a session-start git snapshot in the system prompt, and schema-validated output for `nanocoder run`, with v1.32.0 still the newest release; refreshed the push date to 2026-11-24 and repaired the missing 2026-11-22 push-date bullet the day log records, against the default branch's commit history.
 - 2026-11-25 - Dated the adoption figures in Cautions (2.5k stars as of 2026-10-09 and 7.5k monthly npm downloads as of 2026-11-06, the runs that recorded them); the figures are unchanged.
 - 2026-11-27 - Recorded main's unreleased batch after v1.32.0 (as of November 27: a grounded, verified `/review` with a deep tier and headless CLI, and auto-compacted and malformed-retry model calls in `/usage` and `/stats`), per the default branch's merge titles; refreshed the push date to 2026-11-27.
+- 2026-11-29 - Recorded main's unreleased batch after v1.32.0 (as of November 29: `/jobs` for background bash jobs (#2416), the custom-tool `timeout_ms` cap raised to two hours (#2426), a Rapid-MLX local provider template (#2398), `/compact` reporting unknown arguments instead of compacting (#2437), and a `${VAR:-default}` fix for set-but-empty variables (#2410)), per the default branch's commit titles.
 
 ## See also
 

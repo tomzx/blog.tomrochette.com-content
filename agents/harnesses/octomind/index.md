@@ -1,0 +1,105 @@
+---
+title: Octomind
+created: 2026-11-29
+updated: 2026-11-29
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
+readability: 3
+audience_notes: >
+  Engineers who want a headless-first coding-agent harness for CI, daemons, and scheduled runs,
+  and who already know what MCP, ACP, BYOK, and Landlock mean.
+---
+
+Octomind is Muvon's Apache-2.0 coding-agent harness: one Rust binary that gives any model repository tools through MCP and runs the same session engine as an interactive CLI, a stdin pipe, a daemon, a WebSocket server, or an ACP agent in an editor.
+
+**Octomind's bet is that approval prompts are the wrong place for policy: deterministic TOML guardrails run before any model opinion, which is what lets one harness serve a keyboard, a CI pipeline, and a daemon.**
+
+## What it is
+
+A single static binary (Rust 1.95 or later, Linux, macOS, Windows) installed by a curl script, a Homebrew tap, or `cargo install`, with every setting in TOML and no framework code to write.
+The model gets file, shell, search, and sub-agent tools over MCP, and MCP servers register at runtime without a restart.
+Context is assembled once per user message: `AGENTS.md`, the skills whose rules match the prompt (standard `SKILL.md` folders), and the tool bundles those skills need.
+Older turns compress into a summary that cites content-addressed blocks, while the raw messages stay in a per-session archive the `recall` tool returns verbatim, so the prompt cache survives compression.
+Policy lives in `.agents/guardrails.toml` plus scripts: pre-call guards, post-result hooks, and post-turn validators, and `--sandbox` locks writes to the working directory through Landlock on Linux or Seatbelt on macOS.
+The optional Besydr plugin, a separate program octomind downloads on first use, supervises the loop: it keeps the plan, cuts oversized tool results down to the needed lines, refuses a self-reported done until the evidence checks out, and learns lessons from sessions.
+Packaged agents arrive from a tap registry (`octomind run developer`), each one TOML with its prompt, model, MCP servers, and tool permissions.
+The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-testing product of 2023; the repository dates from 2025-06-01 and its first crate from 2025-06-26.
+
+## Status
+
+Active on a daily release train: 0.75.1 on November 29, 2026, after 0.75.0 on November 28 and 0.74.0 on November 26, across 135 GitHub releases and 131 crate versions.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
+</picture>
+
+The footprint is small: 659 stars and 92 forks as of 2026-11-29, 6,919 total crate downloads with 948 in the recent window as of 2026-11-29, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
+Its one Hacker News thread, self-submitted on November 3, 2026, drew 56 points and 39 comments, and the discussion was mostly skeptical: the README read as generated copy, the benchmark read as outdated, and several commenters asked whether token savings matter next to quality.
+The evidence behind the token thesis is octobench, a benchmark the maker built and ran: 25 fail-to-pass tasks harvested from merged pull requests across five languages, graded by each project's held-out tests plus a judge, with per-case artifacts and a reproduction guide published.
+On the July 30, 2026 run, octomind with glm-5.2 solved 24 of 25 for $63.43 against Claude Code with Opus 5 at 23 of 25 for $81.79, Codex with gpt-5.6-sol at 21 of 25 for $14.86, and OpenCode with the same glm-5.2 at 19 of 25 for $129.54.
+**I read that as a promising maker-run result on a small board, not an independent measurement, and the safest status label is early.**
+
+## Strengths
+
+- Policy as code: guardrails, hooks, and validators are deterministic TOML and scripts, so the same policy holds in an interactive session, a CI job, and a daemon.
+- One session engine, five surfaces (interactive, stdin, daemon, WebSocket, ACP), which is the widest headless surface of any harness in this section at its size.
+- The benchmark ships its per-case table, artifacts, and reproduction guide instead of a headline number.
+- Any provider, including local Ollama, with a model per role and spend caps per request and session (over budget, a terminal asks, a non-interactive run exits with code 75).
+- Apache-2.0, one binary, no dependencies, and an OS-level write sandbox on Linux and macOS.
+
+## Cautions
+
+- The benchmark is maker-built and maker-run on 25 tasks, and its own thread notes the compared models are a generation behind; nothing independent reproduces the token-savings claim.
+- The README and taglines drew "generated copy" criticism on Hacker News, and the aggregator summary of the thread reads 25 percent positive against 35 percent skeptical.
+- The supervising plugin is a separate program fetched on first use from a separate site, so the trust surface is larger than the one binary suggests.
+- The first-run default routes models through the Octomind hub on prepaid credits; the BYOK path is one `configure` away but not the default.
+- Daily 0.x releases mean churn, and a community of two dominant committers is a bus-factor risk.
+
+## Pricing
+
+Free and open source under Apache-2.0; with your own keys the model provider bills you directly.
+The optional Octomind hub meter is pay-as-you-go from prepaid credits at the provider's price, with a 3 percent top-up fee, as of 2026-11-29.
+Octomind Cloud subscriptions bundle machine time and model usage at the provider's price as of 2026-11-29: Pro at $50 a month with $50 of usage, Max at $200 a month with $200 of usage, and Team at $500 a month pooled across unlimited members, with a one-week Pro trial at $12.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-11-29 | Octomind hub; Octomind Cloud Pro, Max, Team | Hub pay-as-you-go from prepaid credits at the provider's price with a 3 percent top-up fee; Pro $50 a month ($50 of usage), Max $200 a month ($200 of usage), Team $500 a month pooled, one-week Pro trial $12; the harness itself free under Apache-2.0. | [Octomind pricing](https://octomind.run/pricing) |
+
+## Compared to
+
+- [Codex](../codex/index.md): OpenAI's CLI with OS-level sandboxing and a subscription; choose octomind when the run is headless and the policy must be a file in the repository.
+- [OpenCode](../opencode/index.md): the community-governed daily driver with a large ecosystem; choose octomind when you want a single Rust binary and guardrails over approval prompts.
+- [Zerostack](../zerostack/index.md): the other pure-Rust single-binary harness, pitched on RAM footprint for interactive use; octomind is pitched on headless surfaces and policy.
+
+## Bottom line
+
+**Recommended for engineers wiring coding agents into CI, daemons, or scheduled jobs who want policy checked deterministically before the model is asked.**
+Not for anyone who needs a TUI, a large community, or benchmarks verified by someone other than the maker.
+
+## Changes
+
+- 2026-11-29 - Created from the revived ai-for-developers list scan, with nine references fetched.
+
+## See also
+
+- [Harness Feature Matrix](../harness-feature-matrix/index.md) - the capability comparison this note joins
+- [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the map of the harness layer
+- [Codex](../codex/index.md) - the sandboxed vendor CLI it benchmarks against
+- [OpenCode](../opencode/index.md) - the open-source daily driver it benchmarks against
+- [Zerostack](../zerostack/index.md) - the other single-binary Rust harness
+
+## References
+
+- https://github.com/Muvon/octomind - repository, README, Apache-2.0 license, stars, forks, and contributors as of 2026-11-29
+- https://octomind.run/product/octomind - product page: providers, runtime modes, tap registry
+- https://octomind.run/docs/ - documentation index
+- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-11-29
+- https://raw.githubusercontent.com/Muvon/octobench/8aa39684ff6103782aacb1bd79ea98e96e50d6cf/BENCHMARK.md - the per-case benchmark table (results updated 2026-07-30)
+- https://octomind.run/blog/coding-agent-benchmark-real-prs - the benchmark methodology post (July 31, 2026, updated October 22, 2026)
+- https://octomind.run/pricing - hub credits and cloud plans as of 2026-11-29
+- https://news.ycombinator.com/item?id=50352898 - the 56-point self-submitted thread of 2026-11-03 with the generated-copy and outdated-benchmark criticism
+- https://daily.dev/posts/octomind-open-source-ai-harness-that-saves-your-tokens-static-rust-0eqqslz15 - aggregator summary and comment sentiment

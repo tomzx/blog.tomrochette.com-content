@@ -1,7 +1,7 @@
 ---
 title: NovaFabric
 created: 2026-10-28
-updated: 2026-11-24
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, provenance, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by Mohsen Seyedkazemi Ardebili, an independent consultant, under Apache-2.0
 
 ## Status
 
-Beta and shipping at a clip its adoption has not caught up with: 7 stars, 1 fork, created 2026-06-25, releases through v0.109.0 on 2026-11-22 (a replay-fidelity release: a strict mocked replay refuses before anything runs a capsule holding a recorded model call it cannot serve and fails on a connection past loopback it did not serve, `--permissive` counts what ran live, generic wire capture stores response bodies for registered model-provider hosts, and the 2026-11-20 compliance wave shipped inside it: SOC 2 and ISO 42001 profiles citing control IDs, `nova audit map --capsule` reporting a capsule's gaps and failing the gate, tool_calls evidence, and ISO 42001 exports bound to the capsule digest), the default branch's latest commit 2026-11-24 (a proposed release verdict decision not yet activated, EvidenceLab D2 scenario work, and an ISO 42001 export that refuses a capsule whose seal fails verification, unreleased), and the tracker at 79 open issues and pull requests combined, mostly a planned Console 2.0 roadmap plus an EvidenceLab scenario-platform EPIC, planning artifacts rather than bug reports, as of 2026-11-24; PyPI serves 0.109.0 with 1,009 downloads in the trailing month to 2026-11-24.
+Beta and shipping at a clip its adoption has not caught up with: 7 stars, 1 fork, created 2026-06-25, releases through v0.109.0 on 2026-11-22 (a replay-fidelity release: a strict mocked replay refuses before anything runs a capsule holding a recorded model call it cannot serve and fails on a connection past loopback it did not serve, `--permissive` counts what ran live, generic wire capture stores response bodies for registered model-provider hosts, and the 2026-11-20 compliance wave shipped inside it: SOC 2 and ISO 42001 profiles citing control IDs, `nova audit map --capsule` reporting a capsule's gaps and failing the gate, tool_calls evidence, and ISO 42001 exports bound to the capsule digest), the default branch's latest commit 2026-11-29 (an unreleased 2026-11-27 to 11-29 wave: a read-only stdio MCP evidence server over an explicit capsule scope, an air-gapped wheelhouse bundle with a standard-library offline verifier, a Helm chart smoke-tested in Kind, a replay workspace and a failure-first run explorer in the dashboard, and a seeded synthetic-workload benchmark, none of it in a tagged release), and the tracker at 93 open issues and pull requests combined (75 issues and 18 pull requests), mostly a planned Console 2.0 roadmap plus an EvidenceLab scenario-platform EPIC, planning artifacts rather than bug reports, as of 2026-11-29; PyPI serves 0.109.0 with 1,132 downloads in the trailing month to 2026-11-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MSKazemi/novafabric&type=date&theme=dark&legend=top-left" />
@@ -53,7 +53,7 @@ I found no Hacker News story and no third-party review.
 - The secret scan matches known key formats only, so a capsule is scanned, not clean, by the README's own wording.
 - Since v0.109.0 generic wire capture stores the response bodies (completion text) of calls to registered model-provider hosts, with an opt-out, so a capsule can hold model output as well as prompts, and the secret scan still matches known key formats only.
 - Server mode, dashboard, and cluster collection are experimental; the single-player path is the usable one.
-- One maintainer with a consultant's day job, at v0.108 in five months, is a pace that can stop as fast as it started.
+- One maintainer with a consultant's day job, at v0.109 in five months, is a pace that can stop as fast as it started.
 
 ## Pricing
 
@@ -89,11 +89,11 @@ Not for live cost dashboards, transcript search, or anyone who needs a frozen ev
 
 ## References
 
-- https://api.github.com/repos/MSKazemi/novafabric - 7 stars, 1 fork, Apache-2.0, created 2026-06-25, default branch latest commit 2026-11-24, 79 open issues and pull requests combined, as of 2026-11-24
-- https://raw.githubusercontent.com/MSKazemi/novafabric/main/README.md - the capsule layout, capture paths, five replay modes, diff gate, sealing, comparison table, and status labels
-- https://api.github.com/repos/MSKazemi/novafabric/releases - v0.109.0 (2026-11-22), v0.108.0 (2026-10-25), v0.107.0 (2026-10-23), v0.106.1 (2026-10-23)
-- https://pypi.org/pypi/novafabric/json - PyPI package, version 0.109.0, Python 3.12 or newer
-- https://pypistats.org/api/packages/novafabric/recent - 1,009 downloads in the trailing month to 2026-11-24, after 848 (to 2026-11-22), 959 (to 2026-11-18), 897 (to 2026-11-14), and a flat 734 from 2026-10-28 through 2026-11-08, behind the adoption claim (re-fetched 2026-11-24)
-- https://novafabric.ai/docs/ - the documentation hub this run verified live
-- https://arxiv.org/abs/2609.12582 - the paper on tamper-evident, replayable evidence for agent runs
-- https://hn.algolia.com/api/v1/search?query=novafabric&tags=story - zero stories, the empty independent footprint this note states
+- https://api.github.com/repos/MSKazemi/novafabric - 7 stars, 1 fork, Apache-2.0, created 2026-06-25, default branch latest commit 2026-11-29, 93 open issues and pull requests combined, as of 2026-11-29
+- https://raw.githubusercontent.com/MSKazemi/novafabric/main/README.md - the capsule layout, capture paths, five replay modes, diff gate, sealing, comparison table, and status labels (re-fetched 2026-11-29)
+- https://api.github.com/repos/MSKazemi/novafabric/releases - v0.109.0 (2026-11-22), v0.108.0 (2026-10-25), v0.107.0 (2026-10-23), v0.106.1 (2026-10-23) (re-fetched 2026-11-29)
+- https://pypi.org/pypi/novafabric/json - PyPI package, version 0.109.0, Python 3.12 or newer (re-fetched 2026-11-29)
+- https://pypistats.org/api/packages/novafabric/recent - 1,132 downloads in the trailing month to 2026-11-29, after 1,009 (to 2026-11-24), 848 (to 2026-11-22), 959 (to 2026-11-18), 897 (to 2026-11-14), and a flat 734 from 2026-10-28 through 2026-11-08, behind the adoption claim (re-fetched 2026-11-29)
+- https://novafabric.ai/docs/ - the documentation hub, verified live again 2026-11-29
+- https://arxiv.org/abs/2609.12582 - the paper on tamper-evident, replayable evidence for agent runs (re-fetched 2026-11-29)
+- https://hn.algolia.com/api/v1/search?query=novafabric&tags=story - zero stories, the empty independent footprint this note states (re-run 2026-11-29)

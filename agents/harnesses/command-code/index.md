@@ -1,9 +1,9 @@
 ---
 title: Command Code
 created: 2026-10-05
-updated: 2026-11-19
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, open-models, personalization, closed-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, open-models, personalization, closed-source, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers choosing a terminal coding agent for open-weight models on a budget, and anyone evaluating whether a
@@ -25,7 +25,7 @@ The company raised a $5 million seed led by Tom Preston-Werner, with Amjad Masad
 ## Status
 
 **Active and fast-growing in distribution, with an evidence base that is mostly the vendor's own.**
-The npm package's latest build is 1.91.1 (published November 18, 2026, after a six-build run that took 1.89.1 from November 13 through 1.89.2 and 1.89.3, then the 1.90.x and 1.91.0 cuts on November 18), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 217,553 downloads in the month of October 20 to November 19 (as of 2026-11-19, read through a dated-range query).
+The npm package's latest build is 1.93.5 (published November 27, 2026, after 1.92.0 and 1.93.0 on November 20, 1.93.1 and 1.93.2 on November 22, 1.93.3 on November 24, and 1.93.4 on November 25, taking 1.91.1 from November 18 through seven more builds), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 247,598 downloads in the month of October 24 to November 23 (as of 2026-11-29, read through a dated-range query).
 The `CommandCodeAI/command-code` repository has 4,132 stars as of 2026-10-15 (GitHub API) but hosts issues only: no source, no license, the client is closed.
 
 <picture>
@@ -94,6 +94,7 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - 2026-11-07 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.88.5 (published November 6) after 1.88.3 and 1.88.4, refreshed the monthly download window to 174,498 (October 8 to November 7, range query), and noted the site's changelog counter still reading 468 while npm kept publishing.
 - 2026-11-14 - Recorded the npm train reaching 1.89.1 (published November 13) after 1.89.0 the same day, and refreshed the monthly download window to 196,115 (October 15 to November 14, range query).
 - 2026-11-19 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.91.1 (published November 18) after 1.89.2, 1.89.3, 1.90.0, 1.90.1, and 1.91.0, and refreshed the monthly download window to 217,553 (October 20 to November 19, range query).
+- 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.93.5 (published November 27) after 1.92.0 and 1.93.0 (November 20), 1.93.1 and 1.93.2 (November 22), 1.93.3 (November 24), and 1.93.4 (November 25), refreshed the monthly download window to 247,598 (October 24 to November 23, range query), and noted the default branch's one commit since the last check (the clacketier mods-registry addition, #1181).
 
 ## See also
 

@@ -1,9 +1,9 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-11-20
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers comparing subscription-backed coding harnesses who know BYOK, MCP, and AGENTS.md,
@@ -25,7 +25,7 @@ Warp's Rust codebase is public under AGPL-3.0 at [warpdotdev/warp](https://githu
 
 ## Status
 
-Active and freshly launched: announced August 4, 2026, with docs last updated November 19, 2026.
+Active and freshly launched: announced August 4, 2026, with docs last updated November 23, 2026.
 The launch thread reached 111 points on Hacker News (item 49171766).
 Vendor traction is real: the terminal repository counts about 65.5k stars as of 2026-10-15, and Anthropic published a Warp engineering story on August 26, 2026.
 
@@ -97,6 +97,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-11-06 - Rotation re-verification, re-fetching every cited reference (all live) and re-checking the live pricing page unchanged; the CLI docs' last-updated date moved to November 4, 2026.
 - 2026-11-14 - Rotation re-verification, re-fetching every cited reference (all live) and re-checking the live pricing page unchanged; the CLI docs' last-updated date moved to November 11, 2026.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live) and re-checking the live pricing page unchanged (Free $0, Build $20/$18, Max $200/$180 with $200 included, Business $45 annual and $50 monthly per seat with $20 included); the CLI docs' last-updated date moved to November 19, 2026.
+- 2026-11-29 - Recorded the terminal repository's November 24 to 28 agent batch on its default branch (the CLI ships inside warpdotdev/warp with no separate repository): agent inbox batches delivered through shared ACP followup turns (#16939, reverted the same day and reapplied November 25), a run's declared outcome kept when a later turn fails (#16971), failed MCP tool calls recorded as errors in ACP conversations (#16995), the computer-use MCP server's upload environment forwarded to Codex over ACP (#16994), the multi-agent API retaining wait run IDs (#16987), agent-sdk fixes for environment-clone retries and handoff snapshots, git identity ensured for agent runs without forge credentials (#16992), and cut-only smart trimming for macOS computer-use recordings (#17010); the CLI docs' last-updated date moved to November 23, 2026.
 
 ## See also
 

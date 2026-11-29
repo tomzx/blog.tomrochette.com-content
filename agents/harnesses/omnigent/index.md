@@ -1,7 +1,7 @@
 ---
 title: Omnigent
 created: 2026-10-06
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, meta-harness, orchestration, policies, sandboxing]
 readability: 3
@@ -79,6 +79,7 @@ Not for developers happy inside one harness, and not for Windows-first setups th
 - 2026-11-24 - Rotation re-verification, re-fetching every cited reference (all live): v0.23.0 (published November 19) remains the latest release on GitHub and PyPI; refreshed the push date to 2026-11-24.
 - 2026-11-25 - Dated the star and open-issue figures in Status (both as of 2026-10-12, the run that recorded them); the figures are unchanged.
 - 2026-11-27 - Recorded main's unreleased batch after v0.23.0 (as of November 27: read-only pull request serving on chosen code hosts, the ⌘K QuickPick palette's session actions behind `quick_pick_palette`, and `omnidev ui --prod`), per the default branch's merge titles; refreshed the push date to 2026-11-27.
+- 2026-11-29 - Recorded main's unreleased batch after v0.23.0 (as of November 29: pull request stacks read through registered stack sources with GitHub's native stacks built in, a pending review's draft changes held while another is unconfirmed, cross-repository stack members labeled on the pull_requests_v2 page, and chat images previewed from a nested worker's workspace (#15034)), per the default branch's commit titles.
 
 ## See also
 

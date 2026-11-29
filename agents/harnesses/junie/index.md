@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -96,6 +96,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-11-22 - Recorded the installer train continuing through 4193.1 (published November 21), again without release notes attached, with 4192.1 published earlier the same day.
 - 2026-11-24 - Recorded the installer train continuing through 4210.1 (published November 23), again without release notes attached, with 4199.1 through 4209.1 published the same day (no 4207.1 on the feed) and 4194.1 through 4198.1 published November 22.
 - 2026-11-27 - Recorded the installer train continuing through 4243.1 (published November 27), again without release notes attached, with the EAP 26.11.4 (4231.2) build and nightlies 4229.1 through 4241.1 published November 26.
+- 2026-11-29 - Recorded the installer train continuing through 4253.1 (published November 28), again without release notes attached, with nightlies 4244.1 through 4252.1 published November 27 to 28.
 
 ## See also
 

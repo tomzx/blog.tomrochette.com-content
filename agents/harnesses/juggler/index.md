@@ -1,7 +1,7 @@
 ---
 title: Juggler
 created: 2026-08-30
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, gui, go]
 readability: 3
@@ -89,7 +89,9 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-11-14 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.8.0 release (November 8) the Status prose had carried without its Changes bullet, a from-the-ground refactor of the server and network stack to one server per machine managing multiple sessions, stable per-project links, the self-run `! command` (or /shell) bash form with a Stop button on running calls, and a new Slash commands settings pane.
 - 2026-11-16 - Recorded the v0.8.1 release (November 15): faster loading and lighter traffic over remote connections, several accounts per provider with a per-conversation choice, AGENTS.md reads from subfolders plus `.local` and global ones, a file-browser pass over project files and pinned folders, stalled-engine reload recovery, and a double-run fix for commands re-run after an engine reload.
 - 2026-11-21 - Recorded the v0.8.2 release (published November 20, the version-bump commit the previous check had seen unpublished): the Git pin grown into a full git client with staging, commits, branches, worktrees, push/pull, a commit graph, history rewrite, blame, reflog undo, and conflict resolution, web search through Tavily, Brave, SearXNG, DeepSeek, Bocha, or Zhipu in your order, a prompt history button with draft set-aside, Windows update-and-restart reopening, new-window launches, `$name`-started skills the model cannot invoke, and opening projects in another window, against the GitHub releases API.
-- 2026-11-27 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.8.3 release- 2026-11-27 - Recorded the v0.8.3 release (published November 26): imports of Claude Code, Codex, Pi, and OpenCode conversations on first launch, coloured project window borders, a web-searching "Chat" strategy that cannot change the project, `JUGGLER_SERVER_DIR` for separate servers sharing config, `services.git` removed from the extension SDK, a 64k default output budget delaying compaction, and a second account on the Usage card, against the GitHub releases API.
+- 2026-11-27 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.8.3 release.
+- 2026-11-27 - Recorded the v0.8.3 release (published November 26): imports of Claude Code, Codex, Pi, and OpenCode conversations on first launch, coloured project window borders, a web-searching "Chat" strategy that cannot change the project, `JUGGLER_SERVER_DIR` for separate servers sharing config, `services.git` removed from the extension SDK, a 64k default output budget delaying compaction, and a second account on the Usage card, against the GitHub releases API.
+- 2026-11-29 - Repaired two 2026-11-27 bullets (the rotation re-verification and the v0.8.3 release) that had been fused on one line; v0.8.3 remains the newest release against the GitHub releases API.
 
 ## See also
 

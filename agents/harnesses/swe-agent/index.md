@@ -1,9 +1,9 @@
 ---
 title: SWE-agent
 created: 2026-10-28
-updated: 2026-11-19
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, swebench, research, terminal]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, swebench, research, terminal, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers and researchers who want the provenance of the ACI design idea and the reference
@@ -68,6 +68,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 - 2026-11-04 - Rotation re-verification, re-fetching every cited reference (all live), and corrected the liveness reading against the default branch per the pushed-date ruling: the default branch has been quiet since 2026-07-16, the repository-level pushed date having moved on side branches; the supersession banner, maintenance-only notice, and v1.1.0-as-latest-release claims all re-confirmed unchanged.
 - 2026-11-13 - Rotation re-verification, re-fetching every cited reference (all live): the maintenance-only banner, docs pages, both arXiv records, the 307-point launch thread, and v1.1.0-as-latest-release all re-confirmed unchanged, with the default branch quiet since 2026-07-16 and the repository-level pushed date still moving on side branches (2026-11-09 the latest, as of 2026-11-13).
 - 2026-11-19 - Rotation re-verification, re-fetching every cited reference (all live): the maintenance-only banner, docs pages, both arXiv records, the 307-point launch thread, and v1.1.0-as-latest-release all re-confirmed unchanged, with the default branch quiet since 2026-07-16 and the repository-level pushed date still moving on side branches (2026-11-16 the latest, as of 2026-11-19).
+- 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): the maintenance-only banner, docs pages, both arXiv records, the 307-point launch thread, and v1.1.0-as-latest-release re-confirmed unchanged, with the default branch quiet since 2026-07-16 and the repository-level pushed date moving on side branches (2026-11-23 the latest, as of 2026-11-29).
 
 ## See also
 

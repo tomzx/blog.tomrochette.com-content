@@ -1,0 +1,105 @@
+---
+title: TokenTracker
+created: 2026-11-29
+updated: 2026-11-29
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
+readability: 3
+audience_notes: >
+  Engineers who want one local dashboard and a menu bar or tray app for token usage, cost, and provider limits across many coding CLIs, and anyone comparing the token-ledger tools in this category.
+  Assumes you know what a session file, a hook, and a token price are.
+---
+
+TokenTracker is a free, MIT-licensed CLI and native desktop app that reads the local logs of 48 AI coding tools, shows token usage, estimated cost, and provider limit windows in a dashboard and in menu bar or tray widgets, and never stores prompts.
+
+**TokenTracker is the token-ledger tool with the widest claimed table and the most surfaces in this category (dashboard, desktop apps, widgets, a desktop pet, achievements), and its cost is a default-on telemetry stack and a paid cloud tier that the ccusage and Tokscale baselines do not carry.**
+
+## What it is
+
+One npm package, `tokentracker-cli` (Node 20 or newer), puts a `tokentracker` command on your path: the first run installs hooks into every supported tool it finds (a SessionEnd hook in Claude Code's `settings.json`, a notify hook in Codex's `config.toml`, passive log readers for the rest), syncs the usage already on disk, and opens a dashboard on localhost:7680.
+Counts land in a local SQLite store in 30-minute UTC buckets, and costs come from LiteLLM's public pricing catalog (2,200-plus models, refreshed daily with a 24-hour cache and a bundled offline snapshot) plus curated overrides for tools the catalog misses.
+Native apps ship for macOS (menu bar), Windows (system tray), and Linux (AppImage, deb, rpm), each bundling its own Node runtime and the dashboard in a native webview, with four desktop widgets, a desktop pet that reacts to coding activity, fifteen achievement tracks, and limit windows for eighteen providers.
+Three things are opt-in and networked: a public leaderboard and cross-device sync through TokenTracker Cloud (a hosted service with an account), a Skills tab that browses 250-plus public skills from GitHub and skills.sh and syncs them into your agents, and git commit attribution, which runs `git log` in each recent session's working directory so the Outcomes view can tie usage to commits.
+It is built by xiufengsun, who holds 1,392 of the commits against 97 for the next-largest contributor, as of 2026-11-29.
+
+## Status
+
+**Young and shipping at a daily clip: created 2026-04-05, with six tagged releases from 2026-11-26 to 2026-11-29, the newest v1.5.35 on 2026-11-29, after an npm package first published 2026-03-20.**
+2,305 stars, 250 forks, and 61 open issues as of 2026-11-29, pushed the same day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xiufengsun/TokenTracker&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xiufengsun/TokenTracker&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=xiufengsun/TokenTracker&type=date&legend=top-left" />
+</picture>
+
+The npm package pulled 18,800 downloads in the trailing month (2026-10-30 to 2026-11-29, one zero day inside the window); ccusage's package pulled 1,033,243 in the same window, but that count includes npx invocations of a tool that is never installed, so the two figures are not like for like.
+I found no Hacker News story on the name and no independent review: the coverage that exists is the project's own site, an npm mirror page, and a social reel, so the vetting so far is its privacy policy against its code.
+The name collides with a different, smaller menu bar app (HaileyLiuuu/TokenTracker, Codex and Claude Code only), which muddies searches.
+**The adoption is distribution-led and the scrutiny has not arrived, so read its privacy policy as the most candid document in this category and its cost table as one more catalog estimate.**
+
+## Strengths
+
+- The widest declared table here after Tokscale: 48 tools with a per-source detection and deduplication note in the README (for example, cache reads and writes subtracted from cache-inclusive input for Command Code, and per-request metrics deduplicated by request id for Devin CLI).
+- Limit windows for eighteen providers with last-good caching when a provider app is closed, against ccusage's Claude blocks and Codex statusline and the limited coverage its README credits to Tokscale.
+- Native apps on all three desktops with widgets, so the always-on usage view does not need a terminal.
+- The privacy policy enumerates every network request the software can make, what each sends, and the one switch that turns telemetry off.
+- A local-first default with no account, and the complete local feature set stays free.
+
+## Cautions
+
+- **Telemetry is on by default**: an anonymous daily heartbeat to an InsForge backend, PostHog dashboard analytics (autocapture and session recording off), provider quota reads using credentials already on your machine, GitHub star counts, update checks, and pricing refreshes; `TOKENTRACKER_NO_TELEMETRY=1`, `DO_NOT_TRACK=1`, or `"telemetry": false` in `~/.tokentracker/tracker/config.json` disables the heartbeat and analytics together.
+- First run rewrites agent configuration: it installs hooks into files such as `~/.claude/settings.json` and `~/.codex/config.toml` for every tool it detects, and the optional Skills tab writes into agent skill directories.
+- Feature gravity pulls toward a companion: a desktop pet, achievements, a Skills marketplace view, and a public leaderboard sit beside the ledger, and the ledger itself has no transcript search.
+- The GitHub description says 31 tools and the site metadata 27 while the README table counts 48, so coverage claims should quote the table, not the headline.
+- Zero independent coverage and a name collision mean the star curve, not scrutiny, carries the adoption story so far.
+
+## Pricing
+
+The local CLI, dashboard, desktop apps, cost estimates, limit tracking, and exports are free and open source under MIT.
+TokenTracker Cloud, the optional hosted sync and history service, sells at USD 4.99 per month or USD 39.99 per year before tax, with web purchase open since 2026-10-10 and a seven-day trial that needs no card; the leaderboard, achievements, and a basic public profile stay on free accounts, and cross-device monthly reports and budget views are named as future work rather than delivered entitlements.
+The self-hosted cloud instance is a technical preview.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-10-10 | TokenTracker Cloud | Introduced at USD 4.99/month or USD 39.99/year before tax; local features free | https://github.com/xiufengsun/TokenTracker/blob/main/docs/cloud-guide.md |
+
+## Compared to
+
+- [ccusage](../ccusage/index.md): the zero-install terminal report over twenty sources with no dashboard; TokenTracker adds the desktop apps, widgets, and limit tracking, and gives up ccusage's one-command, no-hooks footprint.
+- [Tokscale](../tokscale/index.md): the terminal TUI with 64 named stores and its own opt-in leaderboard; TokenTracker moves the same ledger into a windowed app and adds a paid cloud tier Tokscale does not have.
+- [Token Monitor](../token-monitor/index.md): the 55-tool live widget with self-hosted sync; TokenTracker is the web-dashboard-first tool with hosted sync, where Token Monitor keeps every sync path on infrastructure you run.
+
+## Bottom line
+
+**Recommended for developers who want token cost and limit windows for many tools in a native app and dashboard, and who will set the telemetry switch on first run.**
+Not for anyone who wants no agent-config mutation, no default telemetry, or transcript search.
+
+## Changes
+
+- 2026-11-29 - Created from the coordinator's admission handoff (the ai-for-developers list sighting), admitted on its 48-tool table, native desktop apps, and 2,305-star adoption, with the default-on telemetry, the paid cloud tier, and the empty independent footprint recorded; thirteen fetched sources.
+
+## See also
+
+- [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
+- [ccusage](../ccusage/index.md) - the zero-install baseline its README compares against
+- [Tokscale](../tokscale/index.md) - the other opt-in leaderboard in this category
+- [Token Monitor](../token-monitor/index.md) - the self-hosted-sync widget neighbor
+
+## References
+
+- https://api.github.com/repos/xiufengsun/TokenTracker - 2,305 stars, 250 forks, 61 open issues, MIT, created 2026-04-05, pushed 2026-11-29, as of 2026-11-29
+- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/README.md - the 48-row detection table, the hook and passive-reader mechanisms, the cost engine, the comparison against ccusage and Tokscale, and the configuration switches
+- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/PRIVACY.md - every default and opt-in network request, what is stored locally, and the telemetry switch
+- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/cloud-guide.md - the Cloud prices, trial, transition rules, and the self-hosting preview
+- https://www.tokentracker.cc - the product site (48-tool claim, FAQ on what is recorded), fetched 2026-11-29
+- https://www.tokentracker.cc/cloud - the Cloud purchase page, fetched 2026-11-29
+- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.35, package first published 2026-03-20, MIT
+- https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/tokentracker-cli - 18,800 downloads in the trailing month (one zero day), fetched 2026-11-29 via the dated-range endpoint
+- https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.35 (2026-11-29), v1.5.34 (2026-11-28), v1.5.33, v1.5.32, and v1.5.30 (2026-11-27), v1.5.28 (2026-11-26)
+- https://api.github.com/repos/xiufengsun/TokenTracker/contributors - the xiufengsun 1,392 and minh-tg 97 commit split
+- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/LICENSE - the MIT license text, copyright 2026 xiufengsun
+- https://hn.algolia.com/api/v1/search?query=%22TokenTracker%22&tags=story - zero stories, the empty Hacker News footprint this note states
+- https://blog.starmorph.com/blog/ai-token-throughput-tracking-tools - a third-party guide (2026-03-27) cataloging thirty-plus token trackers without this one, the closest thing to outside scrutiny found

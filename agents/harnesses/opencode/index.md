@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-08-22
-updated: 2026-11-24
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, developer-tools]
 readability: 3
@@ -86,6 +86,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-11-19 - Recorded the v2 train reaching v2.3.1 and v2.3.2 (both published November 18): background shell timeouts that keep running, background compaction summaries, GPT 6.2 models on ChatGPT sign-in, Settings plugin updates, then the GPT-6.2 prompt-caching fix sending the system prompt as a leading developer message on every Responses route (Copilot gpt-6.2-sol uncached input per step from about 14,000 tokens to 3).
 - 2026-11-24 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v2 train reaching v2.4.0 and v2.4.1 (both published November 23): a built-in desktop browser, automations on a timer, cron schedule, or MCP event through `/automation`, video generation, the new default TUI look, and Windows taskbar status, with upgrade notes renaming the image tool to `generate_image`, auto-updating versioned plugins, moving Copilot to `COPILOT_GITHUB_TOKEN`, and requiring OpenTUI 0.9.4 for TUI plugins, then the macOS 12 message-save fix; the v1.x train stays at v1.19.6 and the default branch was pushed 2026-11-24, against the repository's releases feed (the releases/latest endpoint keys the v1 train, so the work list carried no release flag).
 - 2026-11-24 - Replaced the stale docs fact (a v2 banner) with the docs site defaulting to V2, marked latest, with a V1 switcher and a Migrate from V1 page, and moved the matrix scheduled-runs cell from host apps to the built-in automations.
+- 2026-11-29 - Recorded the v2 train reaching v2.4.2 (published November 26): a system prompt written for GPT-6.2 Sol and Astra and the `gpt-latest` aliases, Esc taking back your last message before the model has written anything, `generate_image` and `generate_video` moved inside Code Mode so their definitions stop adding about 700 tokens to every request, and upgrade notes narrowing "Always allow" for a web fetch to that site, automations continuing after a failed run, and sends to an archived session unarchiving it; then the default branch's November 27 to 29 batch (66 commits on November 27 alone): automations shipped in the desktop app with the cron fix, the Rust client's `/find` in session and provider-order port, tools calling other tools through `context.tool.call`, native Windows machine workers, pooled MCP connections shared across equivalent configs, multi-language V2 docs, and the workerd machine-link work; the v1.x train stays at v1.19.6, against the repository's releases feed and the default branch's merge titles.
 
 ## See also
 
