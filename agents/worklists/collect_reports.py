@@ -54,6 +54,12 @@ def nonempty(lines):
     return out
 
 
+def bullet(line):
+    """One leading dash, whatever the worker typed (`- - x` is a common slip)."""
+    s = re.sub(r"^-\s*-\s+", "- ", line.strip())
+    return s if s.startswith("- ") else f"- {s}"
+
+
 def slugs_of(scope):
     d = os.path.join(AG, scope)
     if not os.path.isdir(d):
@@ -145,11 +151,11 @@ def main():
     if digest:
         print("\nproposed standing-decisions lines (apply by hand):")
         for scope, line in digest:
-            print(f"  [{scope}] {line}")
+            print(f"  [{scope}] {bullet(line)}")
     if queue:
         print("\nproposed queue bullets (apply by hand):")
         for scope, line in queue:
-            print(f"  [{scope}] {line}")
+            print(f"  [{scope}] {bullet(line)}")
 
     if unfinished:
         uf_path = os.path.join(REPORTS, f"unfinished-{args.date}.md")

@@ -154,9 +154,10 @@ def main():
 
     for scope in args.scope:
         existing = report_path(scope, args.date, args.run)
-        if os.path.exists(existing) and not args.run:
-            sys.exit(f"refusing to overwrite {existing}: pass --run <label> for a repeat dispatch "
-                     f"(use --run c2 for a continuation) so the earlier report survives for collection")
+        if os.path.exists(existing):
+            label = f"--run {args.run}" if args.run else "a continuation runs with --run c2"
+            sys.exit(f"refusing to overwrite {existing}: {label} keeps an earlier report readable; "
+                     f"pass --run <label> for a repeat dispatch so both reports survive collection")
         handoffs = args.handoff + handoffs_from_file(args.handoff_file, scope)
         out = write_dispatch(scope, args.date, handoffs, args.budget, args.run)
         print(f"dispatch file: {out}")

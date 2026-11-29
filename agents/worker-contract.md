@@ -121,7 +121,7 @@ Write the full report to `/tmp/opencode/agent-reports/<scope>-<date>.md` before 
 - `## Digest lines` - proposed `agents/standing-decisions.md` lines in the digest's `- YYYY-MM-DD | category | decision | reason` format, proposals only.
 - `## Flags` - one `- <category>: <text>` line per cross-category observation.
 - `## Queue bullets` - proposed `? for tom:` lines, proposals only.
-- `## Unfinished` - what you could not finish and why, plus the numbered handoff for the continuation worker (exact notes, the check each needs, what you already did), or `none`.
+- `## Unfinished` - work you are handing to a continuation: a numbered list naming the exact notes, the check each needs, and what you already did; write `none` alone when nothing is left. Observations that block nothing belong in `## Flags`, never here.
 
 End the chat reply with a five-line summary: scope, completion status, changed-file count, admissions and rejections in one line, flags in one line. Never paste the full report into the reply.
 
