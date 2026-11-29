@@ -1,9 +1,9 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Operators running several AI agent runtimes (OpenClaw, Claude Code, Codex) who want one local plane for dispatch, review-gated completion, and spend visibility, and who are deciding whether an alpha-stage plane is worth the churn.
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 62 open issues as of 2026-11-18, created 2026-02-13, with the default branch's latest commit on 2026-10-28 (the 2026-11-17 repository push a side branch), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 66 open issues as of 2026-11-29, created 2026-02-13, with the default branch's latest commit on 2026-10-28 (the 2026-11-28 repository push a side branch), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Paperclip
 created: 2026-08-27
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, agent-operations, multi-agent, open-source, governance, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Any agent that can receive a heartbeat is hirable, OpenClaw, Claude Code, Codex,
 ## Status
 
 Active at extreme velocity.
-101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,808 open issues and the latest push on 2026-11-27 as of 2026-11-27, latest release v2026.1117.0 (published 2026-11-18, 1,586 commits promoted from the beta soak), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
+101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,835 open issues and the latest push on 2026-11-28 as of 2026-11-29, latest release v2026.1117.0 (published 2026-11-18, 1,586 commits promoted from the beta soak), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paperclipai/paperclip&type=date&theme=dark&legend=top-left" />

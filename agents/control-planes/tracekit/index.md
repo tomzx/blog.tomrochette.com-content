@@ -1,7 +1,7 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The project is five weeks old (repository created 2026-09-26) from Cygnux Labs, 
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 60 open issues and pull requests and the latest push on 2026-11-27 as of 2026-11-27, created 2026-09-26, with v1.8.0 tagged on the default branch (2026-11-27, its release page pending and PyPI holding at 1.7.3 from 2026-11-24) and eval corpus cases for the approval-answering deny (TK-D012) landing after it.
+Active and very young: 138 stars and 9 forks as of 2026-10-28, with 59 open issues and pull requests and the latest push on 2026-11-29 as of 2026-11-29, created 2026-09-26, with v1.8.1 (2026-11-28) the latest release after v1.8.0 (2026-11-27) and signer, approval-retry, and per-run influence work landing on the default branch after it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />

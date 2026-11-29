@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 3 open issues and pull requests as of 2026-11-25, created 2025-12-25, pushed 2026-11-24 with the default branch on 2026-11-23.
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 2 open issues and pull requests as of 2026-11-29, created 2025-12-25, pushed 2026-11-28 with the default branch on 2026-11-28 (the v2.9.0 release commit, npm in step at 2.9.0).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />

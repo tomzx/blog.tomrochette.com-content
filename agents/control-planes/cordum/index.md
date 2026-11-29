@@ -1,7 +1,7 @@
 ---
 title: Cordum
 created: 2026-10-07
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, safety-kernel, approvals, claude-code, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Enterprise features (SSO, SCIM, advanced RBAC, SIEM export, legal hold) ship in 
 
 ## Status
 
-Active and young: 509 stars and 34 forks as of 2026-10-10, with 15 open issues and the latest default-branch push on 2026-11-26 as of 2026-11-27 (a dashboard dependency-bump batch since v1.3.2), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.17.0 (2026-07-22).
+Active and young: 509 stars and 34 forks as of 2026-10-10, with 14 open issues and the latest default-branch push on 2026-11-28 as of 2026-11-29 (integration/next batch 8 since v1.3.2), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.17.0 (2026-07-22).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cordum-io/cordum&type=date&theme=dark&legend=top-left" />

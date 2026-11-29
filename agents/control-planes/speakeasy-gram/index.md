@@ -1,7 +1,7 @@
 ---
 title: Speakeasy Gram
 created: 2026-11-05
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, policy-enforcement, audit, enterprise, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The vendor holds SOC 2 Type II and ISO 27001 certifications and publishes GDPR, 
 
 ## Status
 
-Active and vendor-backed: 277 stars and 36 forks as of 2026-11-05 with 269 open issues as of 2026-11-27, created 2025-08-06, pushed 2026-11-27, with the release train moving through server@2.43.0 (2026-11-25) and server@2.44.0 (2026-11-26) to server@2.45.0 with dashboard@0.157.1 and admin@0.14.3 (2026-11-27) after server@2.42.0 (2026-11-24).
+Active and vendor-backed: 277 stars and 36 forks as of 2026-11-05 with 299 open issues as of 2026-11-29, created 2025-08-06, pushed 2026-11-29, with the release train moving through server@2.45.0 (2026-11-27) to server@2.47.0 with dashboard@0.159.0 and admin@0.15.0 (2026-11-29).
 Three governance-material changes landed in the 2.35 to 2.36 train and the 2.39 one: hosted MCP servers are now reached only through their endpoints, with legacy toolset-alias addresses turned off and access tokens scoped to the server they were issued for (server@2.35.0); the processes that handle OAuth credentials refuse to start without organization encryption enabled outside local and test environments (server@2.35.0); and access requests are now stored and decided, so a requester's pending request lands as a record an organization administrator approves as a temporary grant or denies, with the outcome delivered through Slack DM cards and the requester notified by DM (server@2.39.0, beside paginated and searchable `keys.list`).
 **The gateway shipped as a pivot: Hacker News saw Gram launch on 2025-09-09 as an open-source platform to create, curate, and host MCP servers (20 points, 2 comments), and a third-party governance wiki places the gateway's general availability in March 2026 with the control-plane framing, after Speakeasy concluded building servers was not the hardest problem.**
 MoonPay is the named production customer, with the vendor claiming 60,000 agent sessions governed per week, though the same third-party profile cautions that homepage logos may date from the SDK-generation business rather than the control plane.

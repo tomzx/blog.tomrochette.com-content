@@ -27,6 +27,7 @@ Governance above the harness: policy, permissions, approvals, budgets, trust, se
 - [Okto Pulse](okto-pulse/index.md) - the Elastic-2.0 local-first SDLC workbench that blocks coding-agent status transitions until spec coverage and delivery evidence are met.
 - [OpenAPPA](openappa/index.md) - the MIT Rust engine that labels everything an agent reads with an audience and trust level and checks every tool call against TOML information-flow policy before it runs.
 - [Paperclip](paperclip/index.md) - the MIT self-hosted control plane for a company of agents, heartbeats, budgets, and governance, past 100k stars in seven months.
+- [Pipelock](pipelock/index.md) - the Apache-2.0 agent egress firewall that scans mediated HTTP, WebSocket, MCP, and A2A traffic for secret leaks, prompt injection, and tool poisoning, blocks or redacts each crossing, and leaves an Ed25519-signed receipt verifiable offline.
 - [SettleBridge](settlebridge/index.md) - the trust and policy gateway for agent-to-agent settlement, with escrow, reputation, and Merkle audit trails, and unresolved license metadata.
 - [SIDJUA](sidjua/index.md) - the governance-first orchestrator with a five-stage pre-action pipeline, frozen since April 2026 with its announced reopening date missed.
 - [Speakeasy Gram](speakeasy-gram/index.md) - the AGPL-3.0 open-source stack behind Speakeasy's hosted AI control plane: an enterprise MCP gateway provisioning access by role from your IdP with policy enforced on every prompt, response, and tool call.
@@ -63,3 +64,4 @@ Its members are compared on shared rows in the [Control Planes Feature Matrix](c
 - 2026-11-01 - Added Mission Control.
 - 2026-11-05 - Added Speakeasy Gram.
 - 2026-11-05 - Added Agent Barn.
+- 2026-11-29 - Added Pipelock.
