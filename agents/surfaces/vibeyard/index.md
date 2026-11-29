@@ -1,7 +1,7 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source]
 readability: 3
@@ -79,6 +79,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-11-14 - Volatile re-verification on the released signal (full note re-verified the same run), all cited URLs re-fetched live: the ten-week quiet broke on 2026-11-13 with v0.3.9 (no written notes) and v0.3.10 (a release-pipeline fix only, per its notes) as the new latest releases, the README now documents vibeyard-ctl as an opt-in tab-control server for agents with the not-a-security-boundary token caveat and shows Windows installers beside the macOS and Linux builds, while the coming-soon providers remain unshipped and the HN footprint still reads one 2-point Show HN; the status, cautions, and bottom line rewritten around the resumed-but-unexplained train.
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: the repository (pushed 2026-11-13, MIT, not archived), the README with the vibeyard-ctl section and the coming-soon providers still unshipped, the release train at v0.3.10 and v0.3.9 (November 13) above v0.3.8, the HN search still returning the lone 2-point Show HN among vineyard noise, and the Show HN thread all stand.
 - 2026-11-22 - Volatile re-verification on the released signal, recorded v0.3.11 (November 21, current-project scope in global session search, the missing-/usr/bin/python3 hooks and status-line fixes, and improved Claude Code hook session state with plan usage limits) as the new latest release, the train's first written feature notes since the ten-week pause; the coming-soon providers remain unshipped.
+- 2026-11-29 - Volatile re-verification on the pushed signal, release train unchanged at v0.3.11 with feature work landing November 26 on the default branch (replacing a profile's statusLine now asks first, with the consent stored per config directory) and Windows test fixes; the repository stands pushed 2026-11-26 and not archived.
 
 ## See also
 
@@ -89,7 +90,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 
 ## References
 
-- https://api.github.com/repos/elirantutia/vibeyard - 1,387 stars, 173 forks, MIT license, created 2026-03-19, pushed 2026-09-03, as of 2026-10-16 (stars and forks), re-fetched 2026-10-20 (still pushed 2026-09-03, not archived), re-fetched 2026-11-14 (pushed 2026-11-13, not archived)
+- https://api.github.com/repos/elirantutia/vibeyard - 1,387 stars, 173 forks, MIT license, created 2026-03-19, pushed 2026-09-03, as of 2026-10-16 (stars and forks), re-fetched 2026-10-20 (still pushed 2026-09-03, not archived), re-fetched 2026-11-14 (pushed 2026-11-13, not archived), re-fetched again 2026-11-29 (pushed 2026-11-26, not archived)
 - https://raw.githubusercontent.com/elirantutia/vibeyard/main/README.md - the feature set (kanban-to-session loop, swarm grid, isolated Claude profiles, WebRTC sharing, inspector, embedded browser), install paths, and the not-affiliated notice; re-fetched 2026-11-14 with the vibeyard-ctl tab-control section, its not-a-security-boundary token caveat, and Windows installers added
 - https://api.github.com/repos/elirantutia/vibeyard/releases - the v0.3.4 (2026-07-22) through v0.3.8 (2026-09-03) release train, re-fetched 2026-11-14 with v0.3.9 (2026-11-13, no written notes) and v0.3.10 (2026-11-13, "No user-facing changes; this release only fixes the release pipeline") above it, and again 2026-11-22 with v0.3.11 (2026-11-21, written notes: current-project session search scope, the python3 hooks and status-line fixes, Claude Code hook session state with plan usage limits) on top
 - https://hn.algolia.com/api/v1/search?query=vibeyard&tags=story - the search that found exactly one relevant thread, re-fetched 2026-11-14 (still only the Show HN among the vineyard noise)

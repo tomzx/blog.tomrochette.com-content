@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -81,6 +81,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-11-16 - Out-of-rotation re-verification after the matrix alignment check found the Continue column carrying cells the note did not support: grounded the as-they-were surface record against the frozen docs index and rules page fetched this run (Agent, Chat, Edit, Autocomplete, CLI; rules in `.continue/rules`; no cloud, session-grid, scheduled-work, or mobile-remote surface documented), and refreshed the marketplace counter to 4,566,614 installs (rating not re-readable in the fetch, the 3.2 reading stands dated 2026-10-27).
 - 2026-11-19 - Volatile re-verification on the pushed signal, metadata-only: the repository pushed November 18 with the read-only notice and Apache-2.0 license field standing, no product movement.
 - 2026-11-22 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-20 while the default branch's latest commit sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
+- 2026-11-29 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-28 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 
 ## See also
 
@@ -93,7 +94,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 
 - https://www.continue.dev/ - the acquisition notice and FAQ
 - https://github.com/continuedev/continue - README: read-only, final 2.1.0, telemetry and auth removed
-- https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing)
+- https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing), re-fetched again 2026-11-29 (pushed November 28, not archived, the default branch's latest commit still 2026-07-21)
 - https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread, re-verified 2026-10-16
 - https://news.ycombinator.com/item?id=49398366 - the August 2026 "dead, alternatives?" thread, re-verified 2026-10-16
 - https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-10-16

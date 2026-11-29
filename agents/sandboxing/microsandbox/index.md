@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-11-29
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 205 open issues and PRs as of 2026-11-25, pushed 2026-11-24, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 210 open issues and PRs as of 2026-11-29, pushed 2026-11-29, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ That week's post-release train shipped as v0.7.14 on 2026-11-08 (inbound TCP que
 v0.7.16 shipped on 2026-11-18 (Services objects joining the SDKs and CLI, SNI DNS bindings revalidated on reconnect, the libkrun and multigrain firmware updated, every cloud sandbox status decoded by the SDK, and bulk cleanup bursts kept from stopping the guest).
 v0.8.1 shipped on 2026-11-23 as the stable cut of the 0.8 line (the v0.8.0 tag carries no published release): the breaking change enforcing snapshot import limits through load options, operator resolvers for multi-tenant DNS, the cloud SDK fixes (a rejected workdir reported as a typed error, a cloud sandbox's own workdir, shell, and command used, env secret references resolved on cloud create, long cloud log follows and downloads preserved), and the v0.8 upgrade guide in the docs.
 v0.8.2 followed on 2026-11-24, the newest published release as of 2026-11-25: the SDK switching to the cloud restart route, SDK runtime isolation options, opt-in strict host file opens and bounded patch source staging, opt-in independent file materialization for snapshots, explicit in-band relay connections for the agent surface, a strict hostname policy on UDP egress, isolated authenticated OCI caches with enforced cache-auth provenance, private storage on shared NTFS drives on Windows, a cargo-deny audit beside the locked dependency update, and `--exclude-from` on `msb image prune`; the same day's README update announces microsandbox cloud.
+v0.8.3 followed on 2026-11-26, the newest published release as of 2026-11-29: the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, and the release record carrying the microsandbox cloud README announcement.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -96,6 +97,8 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-11-22 - Volatile refresh: the 0.8 train advanced on main (the SDK switching to the cloud restart route on 2026-11-21), v0.7.16 still the newest published release, with the repository pushed 2026-11-22.
 - 2026-11-25 - Recorded v0.8.1 (2026-11-23, the stable cut of the 0.8 line: breaking snapshot import limits through load options, operator resolvers for multi-tenant DNS, the cloud SDK workdir and secret-reference fixes, the v0.8 upgrade guide) and v0.8.2 (2026-11-24, the newest published release: the cloud restart route in the SDK, SDK runtime isolation options, strict host file opens, a strict hostname policy on UDP egress, isolated authenticated OCI caches, the cargo-deny audit), and the first published microsandbox cloud prices (Builder and Teams plans with Standard and Shared-capacity rates, as of 2026-11-25) with the Price history table seeded; open issues and PRs moving from 191 to 205, with the repository pushed 2026-11-24; rotation re-verification with every cited URL re-fetched.
 
+- 2026-11-29 - Volatile refresh for the release train moving: v0.8.3 (2026-11-26, the newest published release, the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, the release record carrying the microsandbox cloud README announcement), open issues and PRs moving from 205 to 210, with the repository pushed 2026-11-29.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -107,7 +110,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 
 - https://github.com/superradcompany/microsandbox - repository, feature list, libkrun acknowledgement, YC badge, organization moves
 - https://api.github.com/repos/superradcompany/microsandbox - stars, open issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/superradcompany/microsandbox/releases - the v0.7.5 through v0.8.2 release record
+- https://api.github.com/repos/superradcompany/microsandbox/releases - the v0.7.5 through v0.8.3 release record
 - https://docs.microsandbox.dev/ - the documentation site
 - https://docs.microsandbox.dev/cloud/overview - the cloud overview: same SDK and CLI surface, billing in the dashboard, links to the pricing and limitations pages
 - https://docs.microsandbox.dev/cloud/pricing - the cloud plans and resource rates as of 2026-11-25

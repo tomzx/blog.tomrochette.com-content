@@ -1,7 +1,7 @@
 ---
 title: Overalls
 created: 2026-10-21
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, firecracker, nixos, self-hosted]
 readability: 3
@@ -23,7 +23,7 @@ Made by Geoffrey Huntley (the Ralph loop author) with support from Antithesis, C
 
 ## Status
 
-Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-11-13, the announced launch date has passed, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,377 commits as of 2026-11-07, up from 2,243 on 2026-11-01, with the launch-prep train continuing across the Mila app clients (Windows, Android, and Apple, whose native builds now run in CI with parity receipts) and release CI, the repository last pushed 2026-11-09 on a dependency update.
+Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-11-29, seventeen days after the announced launch date, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,389 commits as of 2026-11-29, up from 2,377 on 2026-11-07, with the launch-prep train continuing across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-11-26.
 The repository was created 2025-12-18 as loom, announced 2026-01-17 as The Weaving Loom, "infrastructure for evolutionary software" that he told readers not to use, and renamed to Overalls by mid-October 2026 (the loom URL 301-redirects; the website repository appeared 2026-10-16).
 1,557 stars as of 2026-10-21, MIT.
 
@@ -74,6 +74,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-11-07 - Recorded the launch date moving from 3 November to 12 November 2026 (the README banner now reads "Overalls launches on 12 November 2026" over the same Not-for-consumption research-preview banner), the trunk commit count advancing from 2,243 to 2,377, and the train continuing on the Mila app clients' native builds with CI parity receipts; still no release or tag.
 - 2026-11-13 - Out-of-rotation re-verification on the launch date passing: the README banner still reads "Overalls launches on 12 November 2026" as of 2026-11-13 with no release or tag and the repository last pushed 2026-11-09 on a dependency update, so the second announced launch date has also passed without a release, and the Bottom line's wait-for-the-launch phrasing updated.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and alive (the repository README banner still reading "Overalls launches on 12 November 2026" over the research-preview notice, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread holding at 2 points, the redirecting loom URL, and the website repository); still no release or tag, with the trunk's newest commit the 2026-11-16 devenv dependency update.
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository README banner still reading "Overalls launches on 12 November 2026" over the research-preview notice as of 2026-11-29, seventeen days past the announced date, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, and the website repository); still no release or tag, with the trunk count advancing from 2,377 (2026-11-07) to 2,389 (2026-11-29) across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-11-26.
 
 ## See also
 

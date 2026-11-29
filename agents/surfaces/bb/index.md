@@ -1,7 +1,7 @@
 ---
 title: bb
 created: 2026-10-11
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -80,6 +80,7 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-11-19 - Volatile re-verification on the pushed and released signals, recorded desktop-v0.50.1 (November 18) as the new latest stable with the changelog's 0.50.0 notes entry (automatic updates once idle, end-of-turn message delivery, restart-surviving turns, server-stall removals, lighter timeline updates, and the OpenCode 2 permission and Cursor session-scoped-approval security fixes); the zero-coverage HN search re-run returns the same lone unrelated Agentastic.dev hit.
 - 2026-11-22 - Volatile re-verification on the pushed signal, release train unchanged at desktop-v0.50.1 with feature work landing November 21 to 22 on the default branch (agent-writable folders decided per session with each thread granted only its own storage, an Android text-selection fix in the timeline, and split-pane keyboard-focus handling).
 - 2026-11-25 - Volatile re-verification on the pushed signal, release train unchanged at desktop-v0.50.1 with feature work landing November 24 to 25 on the default branch (@-mention search across every folder the agent can use, a handoff continuation placed next to its source, the Changes panel grouped by repository with Git repositories found inside a thread's folders, and GitHub pull request branch lookups).
+- 2026-11-29 - Volatile re-verification on the pushed signal, release train unchanged at desktop-v0.50.1 with feature work landing November 25 to 26 on the default branch (self-publishing plugins through `bb plugin publish --check` with a publish-a-plugin skill and a getbb.app publish page, sub-tasks nested under their parents in the tasks list, approvals kept with a running turn when a non-user message steers into it, pull-request status linking branches checked out from refs/pull heads, and lazy plugin parts starting as early as the screen needs them).
 
 ## See also
 

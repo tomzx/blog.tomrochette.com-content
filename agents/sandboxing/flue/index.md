@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by the Astro Technology Company team under Fred Schott, acquired by Cloudfl
 
 ## Status
 
-Young and fast: 8,459 stars as of 2026-10-13, 531 forks and 72 open issues and PRs as of 2026-11-18, created 2026-02-07, 1,137 commits.
+Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, created 2026-02-07, 1,137 commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=withastro/flue&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API while github.com's HTML 504s from this run's fetch path, the 2.0 rewrite post, the three-tier sandbox docs, the skeptical thread, the acquisition release, the dogfooding coverage); the three-surface release reading re-confirmed (npm and tags at 2.3.0, the GitHub releases latest still @flue/cli@2.2.2), main still without a commit since 2026-10-17 with the 2026-11-07 push on branch activity, and the fork and open-issue counts refreshed (527 forks, 67 open issues and PRs, as of 2026-11-08, the star figure untouched per the exemption).
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the 2.0 rewrite post, the three-tier sandbox docs, the skeptical thread at 104 points, the acquisition release, the dogfooding coverage); the three-surface release reading re-confirmed (npm and tags at 2.3.0, the GitHub releases latest still @flue/cli@2.2.2), the main-branch reading corrected (its newest commit is the v2.3.0 cut of 2026-10-12, not 2026-10-17 as the previous two bullets recorded) with the 2026-11-07 push on branch activity, and the fork and open-issue counts refreshed (528 forks, 72 open issues and PRs, as of 2026-11-14, the star figure untouched per the exemption).
 - 2026-11-18 - Volatile refresh for the release train moving: npm @flue/runtime and the git tags moved to v2.3.1 (2026-11-18) while the GitHub releases latest still holds at @flue/cli@2.2.2 (2026-09-28), and the fork and open-issue counts refreshed (531 forks, 72 open issues and PRs, as of 2026-11-18, the star figure untouched per the exemption).
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched (the repository through the GitHub API, the 2.0 rewrite post, the three-tier sandbox docs, the skeptical thread, the acquisition release, and the dogfooding coverage, which answers 403 to scripted fetches while the article body reads through the text-fetch path), and the three-surface release reading re-confirmed (npm and tags at 2.3.1, the GitHub releases latest still @flue/cli@2.2.2 from 2026-09-28); no commit since 2026-11-18 with the commit count holding at 1,137, and the fork and open-issue counts refreshed (530 forks, 82 open issues and PRs, as of 2026-11-29, the star figure untouched per the exemption).
 
 ## See also
 

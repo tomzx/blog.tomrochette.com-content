@@ -1,7 +1,7 @@
 ---
 title: puppyone
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, open-source, agent-context]
 readability: 3
@@ -28,7 +28,7 @@ The maker is puppyone Tech Pte Ltd, and desktop telemetry is two documented pseu
 
 **Active and very young, with zero independent coverage.**
 The repository was created 2026-06-29 and shows 1,331 stars and 124 forks as of 2026-10-27, with commits landing the same day.
-The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11) as the latest, carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in).
+The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11), carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in), and v0.5.1 (November 28) above them as the latest: a signed and notarized macOS build beside the first Windows bundle (unsigned) with binaries mirrored at downloads.puppyone.ai, whose What's Changed names the cross-platform Windows and Linux desktop architecture landing (PR #130 and #131) alongside the interrupted v0.4.4 upload recovery, written through PR titles.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=puppyone-ai/puppyone&type=date&theme=dark&legend=top-left" />
@@ -56,13 +56,14 @@ The dual identity is the thing to watch, and the two sides are converging: the R
 ## Pricing
 
 The desktop app is free and open source; the built-in agent runs on trial credit, then pay as you go, or on your own API key or local model at no charge.
-The cloud service is Free ($0, one member, one project, three agent access points, 2 GB), Developer at $19 per project per month, Team at $99 per project per month for ten members, and Enterprise custom, as of 2026-10-27 (re-verified unchanged 2026-11-04).
+The cloud service is organized around Spaces: Free $0 (one editing member, one project online, 1 GB storage, five cloud agent hours a month), Team at $20 per paid seat from one seat (20 projects, 10 GB storage and 40 cloud agent hours per seat pooled within the Space, member roles and a Space bill), and Enterprise at $40 per paid seat from one seat (the Team allowance plus Team collaboration and project audit records), as of 2026-11-29; the per-project Developer ($19) and Team ($99) plans of the October ladder are gone.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-27 | Cloud plans | Baseline: Free $0, Developer $19/project/mo, Team $99/project/mo, Enterprise custom. | [puppyone pricing](https://www.puppyone.ai/pricing.md) |
+| 2026-11-29 | Cloud plans | Restructured around Spaces: Free $0 (1 editing member, 1 project, 1 GB, 5 cloud agent hours/mo), Team $20 per paid seat from 1 seat (20 projects, 10 GB, 40 pooled cloud agent hours per seat), Enterprise $40 per paid seat from 1 seat (adds Team collaboration and project audit records); the per-project Developer $19 and Team $99 plans retired. | [puppyone pricing](https://www.puppyone.ai/pricing.md) |
 
 ## Compared to
 
@@ -82,6 +83,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-11-13 - Volatile re-verification on the released signal, recorded v0.4.3 and v0.4.4 (both November 11, signed and notarized builds whose notes still carry build and mirror metadata only) as the new latest desktop releases.
 - 2026-11-17 - Volatile re-verification on the pushed signal, release train unchanged at v0.4.4, and corrected the release-notes reading: v0.4.4's entry does carry written content, naming a Whiteboard feature with native login networking and proxy-aware sign-in through two PR titles, where the November 13 pass recorded the 0.4.x notes as build and mirror metadata only.
 - 2026-11-19 - Volatile re-verification on the pushed signal resolved per the default-branch ruling: pushed_at reads 2026-11-19 on side branches while the default branch's latest commit sits at 2026-11-11 (the v0.4.4 upload recovery), release train unchanged at v0.4.4.
+- 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live, and recorded v0.5.1 (November 28, the signed and notarized macOS build beside the first unsigned Windows bundle, its What's Changed naming the cross-platform Windows and Linux desktop architecture through PR titles) as the new latest release; the cloud pricing was restructured around Spaces (Free $0 with 5 cloud agent hours, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project Developer and Team plans retired), recorded in the Pricing section and a Price history row.
 
 ## See also
 
@@ -96,6 +98,6 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - https://raw.githubusercontent.com/puppyone-ai/puppyone/main/README.md - the desktop editor: formats, the agent connection table, Git tracking with redlines, the telemetry contract
 - https://www.puppyone.ai/ - the site's positioning and developer entry points (CLI, REST API, MCP, agent auth)
 - https://www.puppyone.ai/en/docs - the Context File System framing: connectors, access points, audit logs, distribution channels
-- https://www.puppyone.ai/pricing.md - the cloud plans (Free, Developer $19, Team $99, Enterprise custom), fetched 2026-10-27, re-fetched 2026-11-04 and again 2026-11-06 (unchanged)
-- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13
+- https://www.puppyone.ai/pricing.md - the cloud plans, fetched 2026-10-27 (Free, Developer $19, Team $99, Enterprise custom), re-fetched 2026-11-04 and again 2026-11-06 (unchanged), and re-fetched 2026-11-29 restructured around Spaces (Free $0, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project plans retired)
+- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13; re-fetched 2026-11-29 with v0.5.1 (November 28, signed and notarized macOS beside the first unsigned Windows bundle, mirrored at downloads.puppyone.ai) above them, its What's Changed naming the cross-platform Windows and Linux desktop architecture (PR #130 and #131) and the v0.4.4 upload recovery
 - https://hn.algolia.com/api/v1/search?query=puppyone&tags=story - the zero-coverage footprint evidence, fetched 2026-10-27, re-fetched 2026-11-06 (still only substring matches)
