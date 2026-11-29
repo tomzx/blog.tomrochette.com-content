@@ -1,7 +1,7 @@
 ---
 title: CLM
 created: 2026-10-11
-updated: 2026-11-24
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, contrastive-learning, open-weights]
 readability: 3
@@ -22,8 +22,8 @@ The shipped checkpoint is CLM-v0.1-8B on Hugging Face (Apache-2.0, created 2026-
 
 ## Status
 
-Active and star-heavy, with the boards unmoved by it, as of 2026-11-20.
-The repository was created 2026-09-23 and pushed 2026-10-05 (unchanged on the 2026-11-20 re-fetch), with 2,959 stars as of 2026-10-11, and the checkpoint shows 986 downloads and 795 likes as of 2026-11-20 (Hugging Face's rolling window, which swings both ways; the like count is the second-highest in this category after Laya's model card) (Hugging Face and GitHub APIs).
+Active and star-heavy, with the boards unmoved by it, as of 2026-11-29.
+The repository was created 2026-09-23 and pushed 2026-11-28, when the default branch gained two commits after seven weeks quiet: `clm.finetune(trainset, valset=None, ...)`, a one-call head fine-tuning API with the same trainer behind a `clm-finetune` command, and a worked BANKING77 fine-tuning example, so the heads are now trainable from the installed package rather than a clone; 2,959 stars as of 2026-10-11, and the checkpoint shows 986 downloads and 795 likes as of 2026-11-20 (Hugging Face's rolling window, which swings both ways; the like count is the second-highest in this category after Laya's model card) (Hugging Face and GitHub APIs).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Contrastive-LM/CLM&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ The disagreeable claim I will defend: CLM's traction is a lesson about this cate
 - 2026-11-13 - Rotation re-verification, every cited URL re-fetched and holding: the repository unchanged (pushed 2026-10-05), the checkpoint counts refreshed to 1,092 downloads and 794 likes (window drift both ways, no trend read), the JevBench frozen v1.6.1 aggregate re-fetched with the CLM row unchanged, the live method-v1.8 board still reading the same 0.00 at the composite floor, the Decision Index's 2026-11-12 regeneration (301 configurations) moving the unchanged 6.49 to rank 293, local-jev-bench's measured rows unchanged, and Ollaya's clm:8b row unchanged at 0.357.
 - 2026-11-20 - Rotation re-verification, every cited URL re-fetched and holding: the repository unchanged (pushed 2026-10-05), the checkpoint counts refreshed to 986 downloads and 795 likes (window drift both ways, no trend read), the JevBench frozen v1.6.1 aggregate re-fetched with the CLM row unchanged (composite at the floor, intelligence axis 0.1), the live method-v1.8 board still reading the same 0.00 at the composite floor, the Decision Index's 2026-11-19 regeneration (327 configurations) moving the unchanged 6.49 to rank 319, local-jev-bench's measured rows unchanged, and Ollaya's clm:8b row unchanged at 0.357.
 - 2026-11-22 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-21 regeneration (346 configurations) moved the unchanged 6.49 from rank 319 to 338; fetched and re-cited.
+- 2026-11-29 - Volatile re-verification after the pushed-date move to 2026-11-28: the default branch's first commits since 2026-10-05 added `clm.finetune(trainset, valset=None, ...)`, a one-call head fine-tuning API sharing its trainer with the `clm-finetune` command, and a worked BANKING77 fine-tuning example (examples/banking77); pushed date moved to 2026-11-28.
 
 ## See also
 
@@ -90,7 +91,7 @@ The disagreeable claim I will defend: CLM's traction is a lesson about this cate
 
 ## References
 
-- https://github.com/Contrastive-LM/CLM - repository: Apache-2.0, the contrastive recipe, the vLLM-plus-head architecture, the Terminal-Bench 2.1 and DeepSWE claims (GitHub API and README, as of 2026-10-11; re-fetched 2026-11-20 with the pushed date 2026-10-05 unchanged)
+- https://github.com/Contrastive-LM/CLM - repository: Apache-2.0, the contrastive recipe, the vLLM-plus-head architecture, the Terminal-Bench 2.1 and DeepSWE claims (GitHub API and README, as of 2026-10-11; re-fetched 2026-11-29 with the pushed date moved to 2026-11-28 on the `clm.finetune` and BANKING77 example commits)
 - https://huggingface.co/Contrastive-LM/CLM-v0.1-8B - the checkpoint: Apache-2.0, created 2026-09-21, 986 downloads and 795 likes (Hugging Face API, as of 2026-11-20, the rolling-window download count swung down from 1,092)
 - https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 board scoring CLM-v0.1-8B at 6.49, rank 338 of 346, against Jev 1.14's 60.24 (regenerated 2026-11-21, fetched 2026-11-22)
 - https://benchmarkheaven.com/api/jevbench/v1.6.1 - the JevBench aggregate scoring CLM-8B at 0.0 composite, intelligence axis 0.1, measured 2026-10-02 (re-fetched 2026-11-24, the served snapshot and the CLM row unchanged; the live method-v1.8 board, page updated 2026-11-22, reads the same 0.00 at the composite floor, official #265 of 269)

@@ -1,9 +1,9 @@
 ---
 title: Outlines
 created: 2026-08-24
-updated: 2026-11-15
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Engineers running open-weight models locally or behind their own serving stack who need guaranteed structured output.
@@ -86,7 +86,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 
 ## References
 
-- https://github.com/dottxt-ai/outlines - repo: stars, license, output types, integrations, .txt stewardship (as of 2026-10-15; re-fetched 2026-11-11 unchanged)
+- https://github.com/dottxt-ai/outlines - repo: stars, license, output types, integrations, .txt stewardship (as of 2026-10-15; re-fetched 2026-11-29 with the pushed date at 2026-11-25 on a README commit linking the live Tool-call Index, #2106, and no release past 1.3.3)
 - https://dottxt-ai.github.io/outlines/latest/ - docs: features, pluggable backends, Normal Computing origin, Dottxt API (fetched 200, 2026-10-17; re-fetched 2026-11-11)
 - https://arxiv.org/abs/2307.09702 - the 2023 paper introducing the FSM-vocabulary index behind guided generation (fetched 200, 2026-10-17; re-fetched 2026-11-11)
 - https://docs.vllm.ai/en/latest/features/structured_outputs.html - vLLM backends (xgrammar, guidance) and removal of guided_* fields in v0.12.0 (fetched 200, 2026-10-17; re-fetched 2026-11-11, now landing directly on the extensionless path, 200)

@@ -1,9 +1,9 @@
 ---
 title: Von
 created: 2026-10-11
-updated: 2026-11-22
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, cpu-inference]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, cpu-inference]
 readability: 3
 audience_notes: >
   Engineers who want typed decisions on hardware smaller than a GPU box, and want to know what a 395M encoder actually buys against the decoder-based wave.
@@ -23,7 +23,7 @@ The README leads with a Doom demo whose every action is one forward pass scoring
 ## Status
 
 Archived and concluded as of 2026-10-17: the repository now carries GitHub's archived flag and a README banner reading "Status: Archived / Concluded (2026-10-17)", with weights, SDKs, and benchmarks preserved for reference (final push 2026-10-17, then a 2026-10-19 README commit pointing the archived notice at LiquidAI's d1-omni-600M as the follow-on).
-Before that it was active and community-scale: the repository was created 2026-09-18, 880 stars as of 2026-10-11, and the checkpoint shows 85,677 downloads and 64 likes as of 2026-10-27 (GitHub and Hugging Face APIs); `von-sdk` 1.3.7 has been on PyPI since 2026-10-02 and remains installable, and the weights on Hugging Face are untouched (not gated).
+Before that it was active and community-scale: the repository was created 2026-09-18, 880 stars as of 2026-10-11, and the checkpoint shows 9,170 downloads and 65 likes as of 2026-11-29 (Hugging Face's rolling window, which read 118,261 on 2026-10-20 and 85,677 on 2026-10-27; GitHub and Hugging Face APIs); `von-sdk` 1.3.7 has been on PyPI since 2026-10-02 and remains installable, and the weights on Hugging Face are untouched (not gated).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wfzyx/von&type=date&theme=dark&legend=top-left" />
@@ -37,7 +37,7 @@ The third-party local-jev-bench suite (measured 2026-10-05) states the model car
 ## Strengths
 
 - **CPU-first serving is the differentiator that matters: 20 to 30 ms decisions on commodity cores put this contract inside processes no GPU touches, and the Docker and dual-SDK packaging makes that a ten-minute install.**
-- The six-figure rolling-month download count (85,677 as of 2026-10-27) on a 395M checkpoint says the size niche is genuine, and von is the only encoder-scale generalist in the wave besides Laya's family.
+- The checkpoint's rolling download count peaked in six figures after the archive (118,261 on 2026-10-20) and reads 9,170 on 2026-11-29, a dated window figure rather than a trend, and von is the only encoder-scale generalist in the wave besides Laya's family.
 - TypeSafe-wire compatibility plus Python and TypeScript SDKs keep it drop-in for code written against the hosted contract.
 - The model card publishes the training data and benchmark record rather than a claims table, which is more than most of the wave's launch posts offer.
 
@@ -63,7 +63,7 @@ The cost is about 3 GB of weights and whatever CPU you already have.
 
 **Recommended, with the archival attached, for embedded, on-prem, or per-process decision layers where a GPU is off the table and English-only, mid-accuracy decisions are acceptable: the weights and SDKs are preserved and runnable, but nothing here will be fixed.**
 Not for accuracy-led rankings, multilingual states, or anyone who needs a calibrated threshold validated by a second party.
-The disagreeable claim I will defend: Von's near-bottom accuracy and six-figure downloads are the same fact, the demand in this category is for the deployment model first and the scoreboard second, and every accuracy-led entrant that ignored that has grown slower than the CPU ones.
+The disagreeable claim I will defend: Von's near-bottom accuracy and its early six-figure download counts are the same fact, the demand in this category is for the deployment model first and the scoreboard second, and every accuracy-led entrant that ignored that has grown slower than the CPU ones.
 
 ## Changes
 
@@ -79,6 +79,7 @@ The disagreeable claim I will defend: Von's near-bottom accuracy and six-figure 
 - 2026-11-13 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-12 regeneration (301 configurations) moved the unchanged 11.65 from rank 256 to 282, and the JevBench unmeasured listing holds (the archive status untouched); fetched and re-cited.
 - 2026-11-20 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-19 regeneration (327 configurations) moved the unchanged 11.65 from rank 282 to 308, and the JevBench unmeasured listing holds (the archive status untouched); fetched and re-cited.
 - 2026-11-22 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-21 regeneration (346 configurations) moved the unchanged 11.65 from rank 308 to 327; fetched and re-cited.
+- 2026-11-29 - Rotation re-verification, every cited URL re-fetched and live: the archive holds (GitHub's archived flag, the d1-omni-600M pointer, the last push 2026-10-19), PyPI still serves von-sdk 1.3.7, the checkpoint's rolling window re-read at 9,170 downloads and 65 likes (from 85,677 on 2026-10-27) with the weights untouched, the Decision Index re-read unchanged (generated 2026-11-21, von-1.3 still 327th of 346 at 11.65), and JevBench's v1.8.20 artifact still listing Von as not measured on the v1.6.0 pool with no composite row; the download claims in Status, Strengths, and Bottom line reworded so no six-figure figure reads as current.
 
 ## See also
 
@@ -90,8 +91,9 @@ The disagreeable claim I will defend: Von's near-bottom accuracy and six-figure 
 ## References
 
 - https://github.com/wfzyx/von - repository: Apache-2.0, created 2026-09-18, 880 stars, archived 2026-10-17 with the "Archived / Concluded" README banner (its 2026-10-19 commit points at LiquidAI/d1-omni-600M), the 395M ModernBERT design, SDK and Docker surfaces, and the runtime matrix (GitHub API and README, as of 2026-10-20; archived flag and pushed date re-confirmed 2026-10-27)
-- https://huggingface.co/wfzyx/von - the checkpoint: Apache-2.0, created 2026-09-19, 85,677 downloads and 64 likes as of 2026-10-27, training data and benchmark record on the card (Hugging Face API, as of 2026-10-27)
-- https://pypi.org/project/von-sdk/ - the Python SDK, version 1.3.7 uploaded 2026-10-02 (fetched 2026-10-11, re-fetched unchanged 2026-10-27)
-- https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 row scoring von-1.3 at 11.65, rank 327 of 346 after the 2026-11-21 regeneration, against Jev 1.14's 60.24 (fetched 2026-11-22)
+- https://huggingface.co/wfzyx/von - the checkpoint: Apache-2.0, created 2026-09-19, 9,170 downloads and 65 likes as of 2026-11-29 (118,261 on 2026-10-20, 85,677 on 2026-10-27), training data and benchmark record on the card (Hugging Face API, as of 2026-11-29)
+- https://pypi.org/project/von-sdk/ - the Python SDK, version 1.3.7 uploaded 2026-10-02 (fetched 2026-10-11, re-fetched unchanged 2026-11-29)
+- https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 row scoring von-1.3 at 11.65, rank 327 of 346 after the 2026-11-21 regeneration, against Jev 1.14's 60.24 (fetched 2026-11-29, unchanged)
+- https://benchmarkheaven.com/api/jevbench/v1.8.20 - the JevBench v1.8.20 artifact (fetched 2026-11-29): Von (wfzyx, Option-Marker 395M) still on the not-measured list, "Not measured on the v1.6.0 pool", with no composite row
 - https://raw.githubusercontent.com/tak-bro/local-jev-bench/HEAD/README.md - the third-party Apple Silicon reading: English-only, 32 to 411 ms first-call p50, near the bottom of the accuracy tables (measured 2026-10-05, fetched 2026-10-11, re-fetched 200 2026-10-27)
 - https://ollaya.dev/ - Ollaya's packaged von row: 0.447 on typed decisions with 8,192-token states (fetched 2026-10-11, re-fetched 2026-10-27, the row holds)

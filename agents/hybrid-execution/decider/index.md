@@ -1,7 +1,7 @@
 ---
 title: Decider
 created: 2026-10-11
-updated: 2026-11-24
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, fine-tuning]
 readability: 3
@@ -17,7 +17,7 @@ Decider is Mapika's Apache-2.0 family of one-pass typed decision models on Qwen3
 ## What it is
 
 A family of fine-tuned Qwen3.5 decoders that read a state plus typed questions and return one probability distribution per question from one forward pass, Choice over 2 to 255 options, Score over 2 to 10 described levels, and Noul as the probability of yes.
-The code is Apache-2.0 with a tests badge, the pip package pulls weights on first use (CUDA, else MPS, else CPU), and the family spans decider-2b (9,481 downloads and 114 likes on Hugging Face as of 2026-11-07, the rolling window having swung down from 164,599 on 2026-10-26), decider-4b, decider-12b (created 2026-09-29), and a 35B-A3B, plus GGUF loading for llama.cpp-class runtimes.
+The code is Apache-2.0 with a tests badge, the pip package pulls weights on first use (CUDA, else MPS, else CPU), and the family spans decider-2b (6,292 downloads and 114 likes on Hugging Face as of 2026-11-29, the rolling window having swung down from 164,599 on 2026-10-26), decider-4b, decider-12b (created 2026-09-29), and a 35B-A3B, plus GGUF loading for llama.cpp-class runtimes.
 The README leads with game demos (Tetris, Breakout, Pong, Snake, Connect Four at one forward pass per move) and a three-line decide call, with demos, seeds, and windows documented in docs/DEMOS.md.
 
 ## Status
@@ -30,7 +30,7 @@ Active and scoreboard-native: the repository was created 2026-09-16 and pushed 2
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Mapika/decider&type=date&legend=top-left" />
 </picture>
 
-The family's scoreboard record is the deepest of any entrant's: decider-4b v2 took JevBench's top spot at 64.13 on the sealed v1.4.2 board (2026-09-26), the first system to end Jev's first-place run, and on the current v1.6 protocol decider-12b v2 ranks fourth among open weights at 70.88 with decider chat on Gemma-4-31B at 66.08, while decider-4b v2 collapsed to 41.24 and decider-2b to 7.67 (JevBench aggregate, re-fetched 2026-11-07 with every row unchanged; the live method-v1.8 board, page updated 2026-11-22 and re-read 2026-11-24 at 269 ranked systems, re-bases decider-12b v2 to 73.73, now official #39).
+The family's scoreboard record is the deepest of any entrant's: decider-4b v2 took JevBench's top spot at 64.13 on the sealed v1.4.2 board (2026-09-26), the first system to end Jev's first-place run, and on the current v1.6 protocol decider-12b v2 ranks fourth among open weights at 70.88 with decider chat on Gemma-4-31B at 66.08, while decider-4b v2 collapsed to 41.24 and decider-2b to 7.67 (JevBench aggregate, re-fetched 2026-11-29 with every row unchanged; the live method-v1.8 board, page updated 2026-11-22 and re-read 2026-11-29 through its v1.8.20 artifact at 269 ranked open-weights systems, re-bases decider-12b v2 to 73.73, official #39, with the family's other rows at decider-12b v1 on stock Gemma-4-12B-it 73.21, decider chat on Gemma-4-31B 68.13, decider-35b-a3b 66.51, decider-4b v2 43.08, and decider-2b 8.01, and every Mapika row's licence field reading apache-2.0).
 On the Decision Index 0.4.1 board (edition 0.4, regenerated 2026-11-21, 346 configurations, the Full score now entirely private) the family still spans the whole range: the Decider 31B (NVFP4) holds fifty-first at its unchanged 66.03 (fifth of 174 on the last 0.3.2 build before the board went fully private and new entrants crowded in), Perplexity's pplx-decider v1.2 thirtieth at its unchanged 67.98 with a v1.3 line beside it (the 27B thirty-fourth at 67.67, a Flash v1.3 120th at 55.14) and the pplx-decider Flash v1.2 (4B) 125th at 54.29, while decider chat on Gemma-4-31B scores 61.63 (seventy-second), a second decider chat row on a Qwen3.6-27B joined at 54.67 (124th), decider-35b-nvfp4 46.64 (168th), decider-4b 36.30 (220th), and decider-2b 23.65 (280th), against the vendor's Jev 1.14 at 60.24.
 The third-party local-jev-bench suite (measured 2026-10-10) calls Decider-4B a strong generalist, level with Kev-4B and Kev-9B on transfer and ahead of Winnow on transfer and BANKING77, and Ollaya packages decider:2b and decider:4b with author calibration.
 
@@ -81,6 +81,7 @@ The disagreeable claim I will defend: decider-4b v2's fall from first to 41.24 i
 - 2026-11-13 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-12 regeneration (301 configurations) crowd-shifted the family's unchanged scores again (31B to forty-fourth, pplx v1.2 to twenty-sixth, Flash v1.2 to 107th, chat to fifty-ninth, the second chat row to 106th, 35B to 142nd, 4B to 186th, 2B to 240th) while a new Perplexity v1.3 line joined (the 27B twenty-ninth at 67.67, a Flash v1.3 103rd at 55.14); the repository, JevBench aggregate, local-jev-bench, and Ollaya rows all re-read unchanged; fetched and re-cited.
 - 2026-11-20 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-19 regeneration (327 configurations) crowd-shifted the family's unchanged scores again (31B to forty-fifth, pplx v1.2 to twenty-seventh, the v1.3 rows to thirty-first and 108th, Flash v1.2 to 113th, chat to sixty-third, the second chat row to 112th, 35B to 153rd, 4B to 200th, 2B to 261st); fetched and re-cited.
 - 2026-11-22 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-21 regeneration (346 configurations) crowd-shifted the family's unchanged scores again (31B to fifty-first, pplx v1.2 to thirtieth, the v1.3 rows to thirty-fourth and 120th, Flash v1.2 to 125th, chat to seventy-second, the second chat row to 124th, 35B to 168th, 4B to 220th, 2B to 280th); fetched and re-cited.
+- 2026-11-29 - Rotation re-verification, every cited URL re-fetched and live, with the JevBench re-read owed since 2026-11-25: the repository unchanged (pushed 2026-10-20), the frozen v1.6.1 aggregate re-fetched with every Decider row unchanged (decider-12b v2 70.88, chat 66.08, decider-4b v2 41.24, decider-35b-a3b 24.77, decider-2b 7.67), the v1.8.20 artifact re-read holding the method-v1.8 rows (decider-12b v2 73.73, official #39 of 269 open-weights systems, and the 12b v1, chat, 35B, 4B, and 2B rows beside it) with every Mapika row's licence field apache-2.0, the Decision Index re-read unchanged (generated 2026-11-21), and the 2B checkpoint's counts re-read at 6,292 downloads and 114 likes.
 
 ## See also
 
@@ -92,10 +93,11 @@ The disagreeable claim I will defend: decider-4b v2's fall from first to 41.24 i
 
 ## References
 
-- https://github.com/Mapika/decider - repository: Apache-2.0, created 2026-09-16, 1,143 stars as of 2026-10-15, pushed 2026-10-20 (GitHub API, as of 2026-10-22; re-fetched 2026-11-07 with the pushed date unchanged), the family design, pip and server surfaces, and the game demos (GitHub API and README)
-- https://huggingface.co/Mapika/decider-2b - the 2B checkpoint: Apache-2.0, created 2026-09-16, 9,481 downloads and 114 likes (Hugging Face API, as of 2026-11-07, the rolling-window count swung down from 164,599)
+- https://github.com/Mapika/decider - repository: Apache-2.0, created 2026-09-16, 1,143 stars as of 2026-10-15, pushed 2026-10-20 (GitHub API, as of 2026-10-22; re-fetched 2026-11-29 with the pushed date unchanged), the family design, pip and server surfaces, and the game demos (GitHub API and README)
+- https://huggingface.co/Mapika/decider-2b - the 2B checkpoint: Apache-2.0, created 2026-09-16, 6,292 downloads and 114 likes (Hugging Face API, as of 2026-11-29, the rolling-window count swung down from 164,599)
 - https://huggingface.co/Mapika/decider-12b - the 12B checkpoint: Apache-2.0, created 2026-09-29 (Hugging Face API, as of 2026-10-11)
-- https://benchmarkheaven.com/api/jevbench/v1.6.1 - the JevBench aggregate: decider-12b v2 at 70.88 (fourth open), decider-4b v2 at 41.24, decider-2b at 7.67, decider-35b-a3b at 24.77 (re-fetched 2026-11-24, all rows unchanged; the live board's same-day read has decider-12b v2 at official #39)
+- https://benchmarkheaven.com/api/jevbench/v1.6.1 - the JevBench aggregate: decider-12b v2 at 70.88 (fourth open), decider-4b v2 at 41.24, decider-2b at 7.67, decider-35b-a3b at 24.77 (re-fetched 2026-11-29, all rows unchanged)
+- https://benchmarkheaven.com/api/jevbench/v1.8.20 - the board's live v1.8.20 artifact (fetched 2026-11-29): decider-12b v2 at 73.73, official #39 of 269 ranked open-weights systems, the family's other method-v1.8 rows, and the per-row licence fields reading apache-2.0 for every Mapika row
 - https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 rows for the family, including the 31B (NVFP4) at fifty-first of 346, 66.03, and the Perplexity v1.3 rows at thirty-fourth and 120th (regenerated 2026-11-21, fetched 2026-11-22)
 - https://raw.githubusercontent.com/tak-bro/local-jev-bench/HEAD/README.md - the third-party Apple Silicon reading of Decider-4B and Decider-2B (measured 2026-10-10, re-fetched 2026-11-07, the strong-generalist reading unchanged)
 - https://ollaya.dev/ - Ollaya's packaged decider:2b and decider:4b rows in the accuracy and comparison tables (re-fetched 2026-11-07, the rows unchanged)

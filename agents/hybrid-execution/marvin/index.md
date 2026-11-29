@@ -1,9 +1,9 @@
 ---
 title: Marvin
 created: 2026-10-15
-updated: 2026-11-20
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, pydantic, validation, agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, pydantic, validation, agents]
 readability: 3
 audience_notes: >
   Python engineers who want typed values out of an LLM with the smallest possible API, and anyone comparing the validate-and-retry family.
@@ -23,7 +23,7 @@ Under the model layer it is Pydantic AI all the way: the README states Marvin na
 
 ## Status
 
-Active on a resumed train: 6,204 stars as of 2026-10-15, 418 forks and 133 open issues as of 2026-11-20, created 2023-03-10, pushed 2026-11-20 (the v3.3.0 release day) (GitHub API).
+Active on a resumed train: 6,204 stars as of 2026-10-15, 418 forks and 133 open issues as of 2026-11-20, created 2023-03-10, pushed 2026-11-27 on side-branch pushes with the default branch head still the v3.3.0 release day's 2026-11-20 commits and v3.3.0 the latest release (GitHub API, as of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&theme=dark&legend=top-left" />
@@ -87,7 +87,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 
 ## References
 
-- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, 6,204 stars, 418 forks, 133 open issues, pushed 2026-11-20 on the v3.3.0 release day, described as "an ambient intelligence library" (GitHub API, as of 2026-11-20)
+- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, 6,204 stars, 418 forks, 133 open issues, pushed 2026-11-27 on side-branch pushes with the default branch head still the v3.3.0 release day's commits, described as "an ambient intelligence library" (GitHub API, as of 2026-11-29)
 - https://raw.githubusercontent.com/PrefectHQ/marvin/main/README.md - the four structured-output utilities, the task-agent-thread layer, the ControlFlow lineage, and the Pydantic AI model support (re-fetched 2026-11-13)
 - https://pypi.org/pypi/marvin/json - the published package, 3.3.0 (fetched 2026-11-20)
 - https://api.github.com/repos/PrefectHQ/marvin/releases - v3.2.5 through v3.2.7, 2026-01-06 through 2026-03-04, then v3.2.8 through v3.2.10 all published 2026-10-27, and v3.3.0 published 2026-11-20 (fetched 2026-11-20)

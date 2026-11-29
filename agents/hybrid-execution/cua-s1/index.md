@@ -1,7 +1,7 @@
 ---
 title: CUA-S1
 created: 2026-09-20
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, computer-use, system-one-models, open-weights]
 readability: 3
@@ -23,9 +23,9 @@ It lives inside the trycua/cua monorepo (MIT) as a source component, with weight
 
 ## Status
 
-Early research artifact, days old, and unusually candid about it.
+Early research artifact, ten weeks old at this re-verification, and unusually candid about it.
 The component README still describes a source-only release whose checkpoint table reads "weights not distributed", while the main README and the checkpoint metadata point at the `cua-ai/cua-s1-forms` weights created on Hugging Face on 2026-09-18, a documentation wrinkle worth knowing before you cite either.
-The launch Show HN thread (2026-09-19) reached 95 points as of 2026-10-07, and the host repository shows 29,785 stars as of 2026-10-15 (pushes current to 2026-11-25; the cua-s1 component's changes since the 2026-10-20 client security fix are the 2026-11-13 dependency security bump (pillow 13.0.0 and soupsieve 4.1, three CVE fixes) and two 2026-11-20 dependency-security commits (an mcp bump to 1.30.0+ for GHSA-qx49-fqc8-xw99 and a python security sweep, no scoring change recorded), re-verified against the component's commit path on 2026-11-25, with the 2026-11-18 to 11-25 release wave around it (cua-spaces v0.38.10 through v0.41.12, cua-spacesd v0.16.2 through v0.17.7, cua-sdk v0.28.3 through v0.31.0, cua-driver-rs v0.53.1 through v0.62.1 and its nightly line, bench v0.4.11 through v0.4.23, and lume v0.8.0 through v0.9.0) all Spaces, daemon, SDK, driver, bench, and VM releases), though nearly all of that is the surrounding Cua computer-use project, created 2025-01-31, not the model.
+The launch Show HN thread (2026-09-19) reached 95 points as of 2026-11-29, and the host repository shows 29,785 stars as of 2026-10-15 (pushes current to 2026-11-29; the cua-s1 component's changes since the 2026-10-20 client security fix are the 2026-11-13 dependency security bump (pillow 13.0.0 and soupsieve 4.1, three CVE fixes) and two 2026-11-20 dependency-security commits (an mcp bump to 1.30.0+ for GHSA-qx49-fqc8-xw99 and a python security sweep, no scoring change recorded), re-verified against the component's commit path on 2026-11-29, with the 2026-11-26 to 11-29 release wave around it (cua-spaces v0.41.14 through v0.41.30, cua-spacesd v0.18.0, cua-sdk v0.31.2 through v0.31.5, cua-driver-rs v0.63.0 through v0.68.0 and its nightly line, and bench v0.4.24 through v0.4.29) all Spaces, daemon, SDK, driver, and bench releases), though nearly all of that is the surrounding Cua computer-use project, created 2025-01-31, not the model.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=trycua/cua&type=date&theme=dark&legend=top-left" />
@@ -38,7 +38,7 @@ The Hugging Face model card was materially expanded on 2026-09-21: the checkpoin
 The repository no longer ships the original pickle checkpoint at all: it was removed (tracked as trycua/cua#3977, where loading the published .pt failed the loader's own format gate and unpickling is arbitrary code execution), the safetensors pair is the only supported format, and the card now warns against loading any .pt copy, with the component README's pinned-artifacts table carrying the removal note.
 The family has since grown to four checkpoints: cua-s1-nano-0.1, an 855K-parameter from-scratch option-attention scorer for general element/action decisions, and a 4B line, cua-s1-4b-0.1 and cua-s1-4b-0.2, LoRA adapters on a frozen Qwen3.5-4B covering text and multimodal modalities, each trained with its own supervised stage and its own reinforcement-learning stage against live GUI environments.
 The weight pins were refreshed on 2026-09-26 to revisions that add model cards and licenses, and the model card now discloses the forms checkpoint's own boundary: on 41 held-out decisions over out-of-catalogue forms it scored 29.3 percent, defaulting to high-confidence skips.
-The first independent artifacts appeared the days after launch: three community quantizations on Hugging Face and a browser-demo Space built on the checkpoint, with card likes at 116 as of 2026-10-07.
+The first independent artifacts appeared the days after launch: three community quantizations on Hugging Face and a browser-demo Space built on the checkpoint, with card likes at 119 as of 2026-11-29.
 
 ## Strengths
 
@@ -93,6 +93,7 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 - 2026-11-20 - Volatile re-verification after the host's pushes to 2026-11-20: the cua-s1 component remains untouched since the 2026-11-13 dependency security bump (re-verified against the component's commit path), and the 2026-11-18 to 11-20 release wave (cua-spaces v0.38.10 through v0.39.2, cua-spacesd v0.16.2 through v0.16.6, cua-sdk v0.28.3 through v0.29.0, cua-driver-rs v0.53.1 through v0.55.0 plus a nightly, and bench v0.4.11 and v0.4.12) is Spaces, daemon, SDK, driver, and bench releases that do not touch it.
 - 2026-11-21 - Volatile re-verification after the host's pushes to 2026-11-21: two dependency-security commits landed on the component 2026-11-20 (an mcp bump to 1.30.0+ for GHSA-qx49-fqc8-xw99 and a python security sweep, no scoring change recorded, re-verified against the component's commit path), and the 2026-11-21 releases (cua-spaces v0.40.1 and v0.40.2, cua-sdk v0.30.1 and v0.31.0, cua-driver-rs v0.56.2 and v0.56.3) are Spaces, SDK, and driver releases that do not otherwise touch it.
 - 2026-11-22 - Volatile re-verification after the host's pushes to 2026-11-22: the cua-s1 component remains untouched since the two 2026-11-20 dependency-security commits (re-verified against the component's commit path), and the 2026-11-21 to 11-22 releases (cua-spaces v0.41.0 through v0.41.3, cua-spacesd v0.17.4, cua-driver-rs v0.56.4 through the v0.57.0 prerelease plus its nightly line, cua-sdk re-reading v0.30.1 and v0.31.0, and bench v0.4.17 through v0.4.19) are Spaces, daemon, driver, SDK, and bench releases that do not touch it.
+- 2026-11-29 - Rotation re-verification, every cited URL re-fetched and live (the component README, model card, and SECURITY.md read through their raw paths after GitHub's HTML pages answered a scripted fetch with 429): the component README and model card unchanged (the same four checkpoints, the safetensors-only rule, and the 29.3 percent out-of-catalogue form result), the checkpoint metrics unchanged, the thread re-read at 95 points and card likes at 119, the cua-s1 component untouched since the two 2026-11-20 dependency-security commits (re-verified against its commit path), and the 2026-11-26 to 11-29 release wave (cua-spaces v0.41.14 through v0.41.30, cua-spacesd v0.18.0, cua-sdk v0.31.2 through v0.31.5, cua-driver-rs v0.63.0 through v0.68.0 plus its nightly line, and bench v0.4.24 through v0.4.29) Spaces, daemon, SDK, driver, and bench releases that do not touch it; the stale "days old" opening corrected to the family's ten weeks.
 
 ## See also
 
@@ -103,10 +104,10 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 
 ## References
 
-- https://github.com/trycua/cua - host repository: 29,785 stars, MIT, created 2025-01-31, CUA-S1 announced in the main README (GitHub API, as of 2026-10-15; re-fetched 2026-11-25 with pushes current to 2026-11-25, the cua-s1 component's changes since the 2026-10-20 client security fix being the 2026-11-13 pillow and soupsieve CVE bump and two 2026-11-20 dependency-security commits (mcp for GHSA-qx49-fqc8-xw99 plus a python security sweep), and the 2026-11-18 to 11-25 cua-spaces, cua-spacesd, cua-sdk, cua-driver-rs, bench, and lume releases not otherwise touching it)
-- https://github.com/trycua/cua/tree/main/libs/cua-s1 - component README: the four-checkpoint family (forms, nano-0.1, 4B-0.1/0.2), pinned licensed revisions, safety boundary, MCP server caveats
-- https://github.com/trycua/cua/blob/main/libs/cua-s1/MODEL_CARD.md - model card: tinyx byte-level encoder, option-attention head, the 29.3 percent out-of-catalogue form result, synthetic-only evaluation, licensing caveat
-- https://huggingface.co/cua-ai/cua-s1-forms - weights: MIT, created 2026-09-18, 706,048 parameters, 116 likes as of 2026-10-07, downloads not tracked, safetensors-only since the pickle checkpoint was removed (trycua/cua#3977; card and removal note re-fetched 2026-10-17)
+- https://github.com/trycua/cua - host repository: 29,785 stars, MIT, created 2025-01-31, CUA-S1 announced in the main README (GitHub API, as of 2026-10-15; re-fetched 2026-11-29 with pushes current to 2026-11-29, the cua-s1 component's changes since the 2026-10-20 client security fix being the 2026-11-13 pillow and soupsieve CVE bump and two 2026-11-20 dependency-security commits (mcp for GHSA-qx49-fqc8-xw99 plus a python security sweep), and the 2026-11-26 to 11-29 cua-spaces, cua-spacesd, cua-sdk, cua-driver-rs, and bench releases not otherwise touching it)
+- https://github.com/trycua/cua/tree/main/libs/cua-s1 - component README: the four-checkpoint family (forms, nano-0.1, 4B-0.1/0.2), pinned licensed revisions, safety boundary, MCP server caveats (re-fetched 2026-11-29 through its raw path)
+- https://github.com/trycua/cua/blob/main/libs/cua-s1/MODEL_CARD.md - model card: tinyx byte-level encoder, option-attention head, the 29.3 percent out-of-catalogue form result, synthetic-only evaluation, licensing caveat (re-fetched 2026-11-29 through its raw path)
+- https://huggingface.co/cua-ai/cua-s1-forms - weights: MIT, created 2026-09-18, 706,048 parameters, 119 likes as of 2026-11-29, downloads not tracked, safetensors-only since the pickle checkpoint was removed (trycua/cua#3977; card and removal note re-fetched 2026-10-17)
 - https://huggingface.co/cua-ai/cua-s1-forms/raw/main/cua-s1-forms.json - checkpoint config and best-validation metrics (top1 0.9994, ECE 0.000148, 2,589 rows/s, source checkpoint jevform-best.pt)
-- https://news.ycombinator.com/item?id=49767564 - the Show HN thread (95 points as of 2026-10-03, 5 top-level comments, 2026-09-19), including the unanswered RLCD question
-- https://github.com/trycua/cua/blob/main/libs/cua-s1/SECURITY.md - deployment threat model and least-privilege guidance
+- https://news.ycombinator.com/item?id=49767564 - the Show HN thread (95 points as of 2026-11-29, 5 top-level comments, 2026-09-19), including the unanswered RLCD question
+- https://github.com/trycua/cua/blob/main/libs/cua-s1/SECURITY.md - deployment threat model and least-privilege guidance (re-fetched 2026-11-29 through its raw path)

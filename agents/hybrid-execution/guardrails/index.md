@@ -1,9 +1,9 @@
 ---
 title: Guardrails
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, structured-outputs, validation, guardrails, python]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, structured-outputs, validation, guardrails, python]
 readability: 3
 audience_notes: >
   Engineers composing validation around LLM calls who need risk checks (PII, injection, toxicity) as much as schema conformance, and want to know who stands behind the framework they would import.
@@ -23,7 +23,7 @@ It is made by Guardrails AI, the San Francisco company founded by Shreya Rajpal 
 
 ## Status
 
-Active but in transition: 7,524 stars, pushed 2026-11-18 (branch activity; the default branch's newest commit is still the August hub-retirement merge), release v0.11.0 (2026-08-14) the latest on a train that ran v0.9.x through v0.11.0 across 2026, and 118,908 PyPI downloads of the core package in the last month as of 2026-11-18 (re-read up from the 101,253 that had held through 2026-11-11, no release in between) (GitHub and PyPI APIs, as of 2026-11-18; the vendor's own claim of 250,000-plus monthly downloads counts the separate validator packages too).
+Active but in transition: 7,524 stars, pushed 2026-11-24 (branch activity; the default branch's newest commit is still the August hub-retirement merge), release v0.11.0 (2026-08-14) the latest on a train that ran v0.9.x through v0.11.0 across 2026, and 118,908 PyPI downloads of the core package in the last month as of 2026-11-18 (re-read up from the 101,253 that had held through 2026-11-11, no release in between) (GitHub and PyPI APIs, as of 2026-11-18; the vendor's own claim of 250,000-plus monthly downloads counts the separate validator packages too).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guardrails-ai/guardrails&type=date&theme=dark&legend=top-left" />
@@ -85,7 +85,7 @@ The disagreeable claim I will defend: the validator-hub kind is the most durable
 
 ## References
 
-- https://github.com/guardrails-ai/guardrails - repository: Apache-2.0, created 2023-01-29, 7,524 stars, pushed 2026-11-18, branch activity with the default branch's newest commit still the August hub-retirement merge (GitHub API, as of 2026-11-18)
+- https://github.com/guardrails-ai/guardrails - repository: Apache-2.0, created 2023-01-29, 7,524 stars, pushed 2026-11-24, branch activity with the default branch's newest commit still the August hub-retirement merge (GitHub API, as of 2026-11-29)
 - https://raw.githubusercontent.com/guardrails-ai/guardrails/main/README.md - the two functions, Guard and OnFailAction composition, the for_pydantic generation path, the Guardrails Server, and the July 2026 migration notice (re-fetched 2026-11-18; the README no longer names the LiteLLM integration and its Docs badge points at the retired docs URL)
 - https://guardrailsai.com/hub - the Guardrails Hub: 65 validators with risk categories and infrastructure requirements (fetched 2026-10-13; re-fetched 200 on 2026-11-18)
 - https://www.guardrailsai.com/docs - formerly the documentation introduction; as of the 2026-11-18 re-fetch it redirects to a 404 and docs.guardrailsai.com serves a Snowglobe-and-blog marketing site, the framework's documentation having been removed from the web (the dead-source record for the docs citations this note retired)
