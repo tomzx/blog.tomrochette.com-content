@@ -1,9 +1,9 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-11-20
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
 audience_notes: >
   Engineers adding persistent memory to an AI product or agent, assumed familiar with embeddings and retrieval basics.
@@ -26,6 +26,8 @@ The company (YC S24) was founded by Taranjeet Singh and Deshraj Yadav, previousl
 
 **Active and the adoption leader.**
 The repository shows about 67.3k stars as of 2026-10-16 and 2,674 commits as of 2026-10-22.
+
+The repository was last pushed 2026-11-27 (GitHub API, as of 2026-11-29), and the default branch's five commits since 2026-11-20 are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&theme=dark&legend=top-left" />
@@ -94,6 +96,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, no dead sources), no facts changed on the record (the BYOK pricing FAQ unchanged, DolphinBench's harness still dormant since its September 23 push, the launch thread still 201 points); the only default-branch commits since the last verification are security updates (five Vanta-critical Dependabot fixes on November 4, nine high-severity fixes plus the msal-node CVE-2026-109461 upgrade on November 6), with no release after ts-v3.3.1.
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, no dead sources), no facts changed (the BYOK pricing FAQ still shows the 50,000-adds/10,000-retrievals post-window limits with Starter and Pro no longer sold to new accounts, DolphinBench's harness still dormant since its September 23 push); the default branch sits quiet since the November 6 security fixes with no release after ts-v3.3.1.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, the HN thread on a second attempt), no facts changed (the pricing FAQ's 50,000-adds/10,000-retrievals BYOK limits and the no-longer-sold Starter and Pro wording unchanged, DolphinBench's harness still dormant); the only default-branch commit since the last verification is the November 18 reasoning-model classification fix treating bare gpt-5-* and gpt-6* ids as reasoning models, with no release after ts-v3.3.1.
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); the pricing page served its plans only in the JSON-LD structured data on this fetch (Hobby $0, Starter $19, Pro $249, unchanged) with the visible text not rendering, so the pricing FAQ's BYOK figures stay on their 2026-11-20 reading; recorded the November 23-to-27 default-branch movement as Dependabot security sweeps and a README update with no release after v2.2.1 and ts-v3.3.1.
 
 ## See also
 
@@ -105,7 +108,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 
 - https://mem0.ai/ - product surfaces, developer-count claim, deployment options
 - https://github.com/mem0ai/mem0 - stars and commits as of 2026-10-08, April 2026 algorithm, OSS-vs-platform disclaimer
-- https://mem0.ai/pricing - tier and quota structure re-verified unchanged as of 2026-10-08 (Hobby free, Starter $19, Pro $249)
+- https://mem0.ai/pricing - tier and quota structure re-verified unchanged as of 2026-11-29 through the page's JSON-LD offers (Hobby free, Starter $19, Pro $249), the visible text not rendering on that fetch
 - https://docs.mem0.ai/platform/pricing - the pricing FAQ page (added 2026-10-26): legacy-plan grandfathering, the free plan's 30-day sponsored window and post-window BYOK limits, and the per-1,000-adds provider cost estimate
 - https://dolphinbench.ai/ - DolphinBench: the action-graded benchmark, its three personas and 600 tasks, and the client-rendered leaderboard
 - https://arxiv.org/abs/2609.24971 - the DolphinBench paper (submitted 2026-09-21) with Mem0's founders as authors

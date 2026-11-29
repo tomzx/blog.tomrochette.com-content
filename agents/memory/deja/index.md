@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -19,13 +19,13 @@ deja (published as the deja-vu repository) is an MIT-licensed local memory tool 
 
 A Go CLI from Vladislav Shulcz (curl script, Homebrew, Scoop, winget, npm, or go install) that parses each harness's own store in place (Claude Code JSONL, Codex sessions, Cursor's SQLite, and 49 more per its format registry) and builds a local inverted index under ~/.cache/deja with incremental per-file state.
 Recall is lexical by default with no model and no network; an optional semantic sidecar points at any local Ollama or OpenAI-compatible embedding endpoint.
-The MCP server exposes a single tool (the README counts its definitions at 477 tokens per turn) covering recall, blame, fix, how, orient, remember, and handoff modes, and `deja install` wires recall hooks and guidance blocks into the 52 supported harnesses.
+The MCP server exposes a single tool (the README counts its definitions at 477 tokens per turn) covering recall, blame, fix, how, orient, remember, and handoff modes, and `deja install` wires recall hooks and guidance blocks into the 53 supported harnesses.
 Beyond search it adds `deja promote` (curated notes with accepted and rejected lifecycle states that outrank raw hits), credential redaction with a scrub command, ssh sync between your own machines, and a docs site carrying per-harness memory guides.
 
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-11-25, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-11-29, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -45,7 +45,9 @@ The pending train extended again (November 18 to 19): Qoder CLI joined as the fo
 v0.25.0 (November 21) shipped the next train with more on top: the Ante, Doubao Desktop, and TeleAgent readers bring the wired count to 52, a composite GitHub Action installs deja with SHA-256 checksum verification, stub-based lineage scans cut cold `deja recall` from 9,039 ms to 658 ms and a synced manifest from 54 MB to 2.3 MB, hooks track parallel edit collisions in a short-lived radar and inject a parent brief when a subagent spawns, verification-command hints gain 2-strike failure gating and pass-rate ranking, and the Raycast extension is now live in the Raycast Store.
 Latest release v0.25.1 (November 24) adds an optional encrypted-at-rest store (`deja init --encrypted`, `deja lock`, `deja unlock`) sealing derived index files, personal notes, and prompt caches into a `.vault` archive with keychain or passphrase keys and optional idle auto-lock, per-client token, project, and write scopes in `policy.json` with content-free access audit events, ExitPlanMode hook checks scoped to the active project, unified cross-harness MCP and hook dialect routing, and faster cold sidecar lookups (cold median `deja recall` from 8,960 ms to 5,213 ms on a 9,455-session index), with session digests and prompt recalls persisting across restarts and prompt-cache prefixes kept intact across restarts and compactions; the wired count stays 52.
 
-The default branch moved on (November 25 to 26, unreleased, v0.25.1 the latest tag): GigaCode CLI harness support, a persistent user `config.toml` with a detached embed hook, a unix-socket MCP transport with live index sidecars sealed, external MCP tool hooks with a unified path project scope and session-end candidates, and SQLite rowid cursors for delta updates.
+The default branch moved on November 25 to 26 (GigaCode CLI harness support, a persistent user `config.toml` with a detached embed hook, a unix-socket MCP transport with live index sidecars sealed, external MCP tool hooks with a unified path project scope and session-end candidates, and SQLite rowid cursors for delta updates), and that train shipped as v0.25.2 (November 28, npm in sync at 0.25.2, as of 2026-11-29).
+v0.25.2 adds the GigaCode CLI and CodeBuddy IDE 4.x readers, bringing `deja` to 53 coding agents, persistent `config.toml` defaults with detached and OpenAI async-batch embeddings, AEAD-sealed live index sidecars and Unix-socket MCP, Kimi Code CLI 2.9+ native `SessionStart` and `PostToolUse` hook outputs, delta-proportional rename pairing and SQLite cursor indexing, and `deja audit --secrets` cutting a 12 GB store scan from over 35 s to 7.26 s.
+The default branch moved on after it (November 29, unreleased): the large hook files split along internal seams, unread Unix-socket input drained before closing, and session reuse boosts scoped to the query subject.
 v0.23.1 halves the cold-build peak again (4.7 GB instead of 9.4 GB on a 40,000-session store), cuts redaction CPU 17x with the same output, and fixes a quadratic slowdown a search over many look-alike sessions hit; it adds MiniMax Code as the forty-third wired harness, project aliases in `~/.config/deja/projects` that name a directory tree as one project so every checkout and worktree under it shares one scope, and `deja search --sort date`.
 v0.23.0 makes big stores cheap to keep current: an update pass appends the records of rewritten sessions instead of rewriting the whole log and reads only what changed, cutting a 20-transcript update from 24 seconds to 1.7 and peak memory from 7 GB to under 1 GB on a 40,000-session store, and a common-word search answers in about a second instead of 24; it treats sub-agents as sessions of their own in every reader that marks one, forks no longer take credit for what they copied, and recalled history can no longer run a command in opencode or end a dsh turn, with the index rebuilt once on upgrade and `DEJA_NO_AUTO_INDEX` plus `DEJA_SEARCH_ONLY` for busy machines.
 v0.22.1 makes session playback show the code each edit changed, line by line, for Claude Code, Codex, and every harness whose transcript holds its edit calls, adds `deja resume <id> --app` to open a Codex session in the ChatGPT desktop app, cuts session start to 0.38 seconds and the per-prompt hook to 0.59 seconds on a 19,000-session index (from 1.46 and 1.65), masks secrets that slipped past redaction, and moves the index version to 70, so the store rebuilds once on the first run after upgrading.
@@ -65,7 +67,7 @@ I found no Hacker News thread for the tool through 2026-10-10 searches (the name
 
 - **The headline numbers are self-run on the author's own harness**: the committed artifacts report LongMemEval-S 88.1 percent hit@1 on the cleaned 470-question set and 70.5 percent retrieval-only hit@1 on LoCoMo, while the README's headline table quotes 97.2 percent R@5 against named rivals (MemPalace 96.6, agentmemory 95.2) without an independent run behind either.
 - Lexical retrieval loses where it says it loses: preference questions sit at 43.3 percent hit@1 and a whole-corpus search over 19,195 sessions lands near 19 percent, so the good numbers assume project scoping is doing its work.
-- Parsing 52 supported harnesses' private store formats is a permanent maintenance treadmill; TRAE IDE's store is encrypted and only wired rather than read, and any harness that changes its session schema breaks its parser until the next release.
+- Parsing 53 supported harnesses' private store formats is a permanent maintenance treadmill; TRAE IDE's store is encrypted and only wired rather than read, and any harness that changes its session schema breaks its parser until the next release.
 - Bus factor of one, three months old, and no independent evaluation or public discussion footprint yet.
 
 ## Pricing
@@ -109,6 +111,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-11-22 - Recorded v0.25.0 (November 21): the Ante, Doubao Desktop, and TeleAgent readers bring the wired count from 49 to 52, a composite GitHub Action installs deja with checksum verification, cold `deja recall` dropped from 9,039 ms to 658 ms and synced manifests from 54 MB to 2.3 MB via stub-based lineage scans, hooks gained parallel-edit radar and subagent parent briefs, verification-command hints gained 2-strike gating and pass-rate ranking, and the Raycast extension reached the Raycast Store; the count moved through the What-it-is, bet, Cautions, and matrix cells, and the two 2026-11-20 lags were repaired (the Status line still read v0.24.2 as latest release and the pushed date 2026-11-19 after v0.24.3 was recorded); the push date refreshed to 2026-11-22.
 - 2026-11-25 - Recorded v0.25.1 (November 24): the optional encrypted-at-rest vault (`deja init --encrypted`, `deja lock`, `deja unlock`) with per-client scopes and content-free audit events, ExitPlanMode hook checks, unified cross-harness MCP and hook dialect routing, cold `deja recall` from 8,960 ms to 5,213 ms on a 9,455-session index, and prompt-cache prefix preservation across restarts and compactions; the wired count stays 52 and the push date refreshed to 2026-11-25. Rotation re-verification: every cited URL re-fetched live with no dead source, and the HN footprint scan re-run with still no thread for the tool.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the two api.github.com citations through authenticated gh api, the anonymous limit being exhausted); recorded the pending November 25-to-26 batch (GigaCode CLI harness support, the persistent user `config.toml` and detached embed hook, a unix-socket MCP transport, external MCP tool hooks with session-end candidates, rowid cursors for delta updates); v0.25.1 stays the latest tag.
+- 2026-11-29 - Recorded v0.25.2 (November 28, npm in sync at 0.25.2): the GigaCode CLI and CodeBuddy IDE 4.x readers carrying the wired count from 52 to 53 (What it is, Cautions, the matrix cell, and the index line), persistent config with detached and async-batch embeddings, AEAD-sealed sidecars over Unix-socket MCP, Kimi 2.9 native hook outputs, delta-proportional renames, and the faster secrets audit; the pending November 29 fixes noted; the push date refreshed to 2026-11-29.
 
 ## See also
 

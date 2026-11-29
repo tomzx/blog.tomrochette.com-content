@@ -1,9 +1,9 @@
 ---
 title: Cabinet
 created: 2026-10-02
-updated: 2026-11-20
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, knowledge-base, file-based, self-hosted]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, knowledge-base, file-based, self-hosted]
 readability: 3
 audience_notes: >
   Engineers and operators who want an agent team that works out of a markdown knowledge base on their own disk instead of a SaaS brain.
@@ -33,7 +33,7 @@ Popular but quiet: 2,881 stars as of 2026-10-11 (302 forks as of 2026-10-03), cr
 
 The repository has moved from the founder's personal account to the cabinetai organization (the old hilash/cabinet URL redirects).
 **The star count outruns the community record: one founder-posted Show HN thread from April 2026 (16 points, 6 comments), which makes this one of the larger repos in the category whose adoption story rests on GitHub stars alone.**
-Cloud Pro and Cloud Max are waitlist stage, so the product today is the self-hosted free tier.
+The cloud tiers (Pro, Max, and Ultra at the 2026-11-29 fetch) are waitlist stage, so the product today is the self-hosted free tier.
 
 ## Strengths
 
@@ -54,16 +54,18 @@ Cloud Pro and Cloud Max are waitlist stage, so the product today is the self-hos
 ## Pricing
 
 Self-Hosted: free, the complete product on your own machines, bring your own AI accounts.
-Cabinet Cloud Pro: $20/month billed monthly, managed hosting for one always-on Cabinet, daily backups with 7-day retention (waitlist).
-Cabinet Cloud Max: $49/month billed monthly, larger container, encrypted 30-day backups, point-in-time restore (waitlist).
-Enterprise: custom pricing with SSO, data residency, and a 99.9% SLA.
-A Cabinet AI add-on sells model access starting at $10/month if you do not bring your own accounts.
+Cabinet Cloud Pro: $39/month on the yearly billing (the page's Pay yearly toggle, save 20 percent), one always-on machine with 2 agents at once, 2 processors and 4 GB, 2 GB of files, scheduled jobs, and email support (waitlist, as of 2026-11-29).
+Cabinet Cloud Max: $69/month on the yearly billing, 5 agents at once, 4 processors and 6 GB, 10 GB of files, and priority support (waitlist, as of 2026-11-29).
+Cabinet Cloud Ultra: $119/month on the yearly billing, unlimited agents, 8 processors and 8 GB, 20 GB of files, and priority support (waitlist, as of 2026-11-29).
+Cabinet AI is included in every plan at $30 of AI use per month with top-ups, chosen once when the cabinet is created, in place of the earlier add-on from $10/month; the desktop app stays free with your own AI accounts.
+Enterprise: custom pricing with everything in Ultra, SSO/SAML, dedicated infrastructure, and custom data retention and compliance.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-02 | Self-Hosted, Cloud Pro, Cloud Max | Self-Hosted free, Cloud Pro $20/mo, Cloud Max $49/mo, Cabinet AI add-on from $10/mo observed (cloud tiers waitlist) | https://runcabinet.com/pricing |
+| 2026-11-29 | Pro, Max, Ultra | Cloud Pro $20/mo and Cloud Max $49/mo billed monthly replaced by Pro $39/mo, Max $69/mo, and Ultra $119/mo on the yearly billing (save 20 percent, waitlist kept), Cabinet AI included at $30 of use per month in place of the $10/mo add-on | https://runcabinet.com/pricing |
 
 ## Compared to
 
@@ -88,6 +90,7 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched live (all five reachable, no dead sources), no facts changed (the repository still quiet since 2026-08-25 with v0.6.0 the last release, the pricing page still showing the $20/$49 tiers with the $10 Cabinet AI add-on, create-cabinet still 0.5.0 on npm, the founder's Show HN still 16 points).
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (all five reachable, no dead sources), no facts changed (the repository still quiet since 2026-08-25 with v0.6.0 the last release, the pricing page still showing the $20/$49 waitlist tiers with the $10 Cabinet AI add-on, create-cabinet still 0.5.0 on npm, the founder's Show HN reachable).
 - 2026-11-20 - Rotation re-verification: the repository, site, pricing page, and Show HN re-fetched live with no facts changed (the repository still quiet since 2026-08-25 with v0.6.0 the last release, the pricing page still showing the $20/$49 waitlist tiers with the $10 Cabinet AI add-on); npmjs.com served its bot wall this run, so create-cabinet's still-0.5.0 state grounded through registry.npmjs.org per the standing npm wall ruling.
+- 2026-11-29 - Rotation re-verification with every cited URL re-fetched live (the repository, site, pricing page, and Show HN): repriced, the cloud ladder moved from Cloud Pro $20/mo and Cloud Max $49/mo billed monthly to Pro $39/mo, Max $69/mo, and Ultra $119/mo on the yearly billing (save 20 percent, waitlist kept), with Cabinet AI included at $30 of AI use per month in place of the $10/mo add-on (Pricing, a Price history row, the Bottom line, and the matrix cell); the repository still quiet since 2026-08-25 with v0.6.0 the last release.
 
 ## See also
 

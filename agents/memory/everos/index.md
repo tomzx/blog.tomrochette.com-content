@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-11-24 (GitHub API, re-checked 2026-11-25).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-11-25 (the v1.8.0 release commit), with pushed_at reading 2026-11-29 from side branches (GitHub API, re-checked 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-11-20 - Recorded v1.7.1 (November 20, PyPI in sync at 1.7.1) shipping the tracked pending line and adding per-conversation language naming before each episode, memcell atomic facts and clustering embeddings computed once across owners, the `POST /memory/device/add` per-person device route, and the removal of Foresight, with the `hybrid` top_k and Python pipeline API breaks; the push date refreshed to 2026-11-20.
 - 2026-11-25 - Volatile re-verification: the pending November 20-to-24 line recorded (opt-in raw input log, smartcomment execution tracing, NVIDIA NIM as an `[llm]` endpoint, LLM reply repair with a 503 on unusable replies); no release after v1.7.1 and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded v1.8.0 (November 25, PyPI in sync at 1.8.0): the cross-origin and public-domain request refusals with `file://` items gated, the cheaper keyword and vector search paths (hybrid at 14 to 16 requests per second on a 169k-memory store against under 4 in 1.7.1), the raw input log on by default, and MemTrace as an optional extra, with its upgrade notes.
+- 2026-11-29 - Volatile re-verification: no release after v1.8.0 (PyPI in sync at 1.8.0) and no default-branch commit since the November 25 release commit; the push date refreshed to 2026-11-29 (side branches).
 
 ## See also
 

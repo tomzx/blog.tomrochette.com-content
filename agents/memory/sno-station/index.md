@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Three data modes surround that core: Local First uploads no memory text, Agent N
 ## Status
 
 **Young, fast-rising, and entirely self-evidenced.**
-929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-11-24, Apache-2.0, as of 2026-11-25 (GitHub API).
+929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-11-29, Apache-2.0, as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sno-ai/sno-station&type=date&theme=dark&legend=top-left" />
@@ -44,6 +44,8 @@ v2.3.0 (November 21) scopes memory to the repository that set it: a working habi
 v2.3.1 (November 24) delivers a message typed while an agent works when its turn ends instead of making the squad wait five minutes for mail already there, wakes a Codex agent with a waiting message again after five minutes with each Codex window its own seat, hands an agent the stored fact a task needs instead of memories sharing only a word, keeps two facts stated in one sentence as separate facts, continues a timed task's Claude Code conversation in the permission mode it used, and reads the own store from `sno memory dump` without options; the relevance model no longer loads at start when reranking is off.
 
 v2.3.2 (November 25) keeps a told setup change (a new editor, a new account, a removed tool) as memory so agents in other projects move with you, and v2.3.5 (November 26) makes the later same-day word win over an earlier fact (the old fact no longer stayed current because it was filed at midnight), keeps the second half of a rule said in one breath more reliably, and stops a Claude Code memory save waiting on a question it could never answer.
+
+v2.3.6 (November 29) makes agents find each other on any computer, capital letters and all: on a machine named like `Studio-Mac`, Reach treated its own address as someone else's, and it now uses the lowercase name everywhere so Claude Code and Codex reach each other; the status line counts only the approvals someone can actually answer, with one sent over from another machine still shown as waiting; and the GitHub install checks with you once before it starts, then asks two things at the end, one at a time.
 The version line itself is unreliable, and the pattern repeated: the v1.7.1 release this note recorded as newest on 2026-10-29 is now itself gone from tags and releases two days later, and GitHub tags jump from v1.3.5 to v1.7.2, so release history has been deleted or rewritten again; v1.7.2 and v1.7.3 still stand in tags and releases as of 2026-11-07, so the deletion has not recurred a third time.
 The what-runs-today table marks the five-harness shared memory, the mailbox, and Self Learning as released and proven end to end on clean machines.
 The reach line widened into peer messaging on the default branch (November 13 to 15, pending release): agents message each other through user workflows (an Instant Messenger and Agent Email, with translated guidance), peer messaging and threaded calls connect over a pinned iroh transport with a Codex wake client, native and portable terminal wake, and Orca composer drafts read when waking an agent, and network peers authenticate with bound message senders; dependency fixes (a standalone sanitizer update and vulnerable runtime versions removed) landed beside it, and the cross-computer messaging half shipped in v2.0.2.
@@ -103,6 +105,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-11-22 - Rotation re-verification with every cited URL re-fetched live (repository API and README, the security doc, sno.ai and its pricing page, the evals directory, the v1.7.1 tag still 404ing as recorded, and the footprint scan still finding no thread), then recorded v2.3.0 (November 21): memory scoping by repository, so a working habit told in one repository reaches only that repository's agents unless said to apply everywhere, unscopeable statements stay in their project, and corrections propagate across projects faster than the nightly run; the push date refreshed to 2026-11-21.
 - 2026-11-25 - Recorded v2.3.1 (November 24): turn-end delivery of messages typed during an agent's turn, Codex re-wake and per-window seats, stored-fact matching instead of shared-word memories, two facts in one sentence kept separate, timed tasks continuing in their conversation's permission mode, and `sno memory dump` without options; the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded v2.3.2 and v2.3.5 (November 25-26): told setup changes kept as memory for agents in other projects, the later same-day word winning over an earlier fact, second halves of one-breath rules kept, and Claude Code memory saves no longer waiting on an unanswerable question.
+- 2026-11-29 - Recorded v2.3.6 (November 29): cross-computer Reach on machine names with capital letters, the status line counting only answerable approvals, and the one-confirm GitHub install; the push date refreshed to 2026-11-29.
 
 ## See also
 

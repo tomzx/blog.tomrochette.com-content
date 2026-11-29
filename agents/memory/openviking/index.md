@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-11-24, as of 2026-11-25 (GitHub API).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-11-29, as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,8 @@ The pending post-v0.5.5 train (November 14 to 16) is the react Console's line: @
 The pending train extended again (November 16 to 17): @openviking/react 0.1.13 shipped, the skills line gained ownership and change-history tracking, same-session memory URI conflicts reconcile with partial writes preserved, the compile path bounds rollback-lock retries and recovers stale target-tag leases, and the react editor shows read-only Wiki conflict metadata.
 The pending train extended again (November 20): memory stats paginate past the single-query cap, compile acknowledges replayed cancelled tasks instead of hanging them, the react Console renders task and grep results as lists with a compact command-help layout, retrieval contract-test coverage tightened, and a local add-resource call routes to the host upload flow.
 Latest release v0.5.6 (November 24) alongside python-sdk 0.1.21 and the CLI 0.5.4: PostgreSQL persistence now covers accounts, tasks, and watches so multi-node deployments share them without Redis, QueueFS keeps message order and recovery across retries and restarts, compile configuration, execution, and snapshots are split, `ov privacy run` executes external commands with privacy references resolved and sensitive values masked again in child output, MCP retrieval gains tag filters, skills gain owners and change history, and Antigravity and Qoder CLI adapters join; the pending train after it (November 23 to 24) moved OIDC verification to PyJWT, forwarded Feishu nested import options, and repaired incremental compile and empty-string ACL grants.
+
+Later on November 27 and 28 the default branch kept moving (unreleased, with the openviking-superagent 0.5.6-preview prerelease of November 25 beside v0.5.6): the built-in privacy detectors widened with the Betterleaks rules and OpenViking keys, pgvector's native or enhanced search is selected explicitly, VikingDB supports BytePlus endpoints and STS embeddings, QueueFS keeps task work consistent when an enqueue is cancelled, the snapshot log limits MySQL branches to 128 bytes and scopes the PostgreSQL indexes (two breaking-flagged fixes), the Studio manages Compile plans by compile name, and the compile state store was refactored on November 28.
 
 The default branch moved on November 27 (unreleased): grep and glob search across several URIs, an optional filtered KNN for pgvector, the rate-limit backoff applied on 429 responses, Compile plans managed by compile name in the studio, and an automatic output-language narrowing that landed and was reverted the same day.
 v0.5.0 adds the OpenViking Gateway (beta): a standalone proxy process on port 1935 that any model client with a configurable base URL can point at, injecting profile, memory, and skill context without plugins or prompt changes, supporting the Anthropic Messages, OpenAI Chat Completions, and OpenAI Responses protocols, and replaying injected content byte-for-byte so provider prompt caches and thinking signatures stay valid; v0.5.1 can run that gateway inside the OpenViking server itself and adds field-level privacy references, expanded batch-write options, and multimodal retrieval.
@@ -101,6 +103,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-11-20 - Volatile re-verification: the pending train extended again (November 20: memory stats paginating past the single-query cap, compile acknowledging replayed cancelled tasks, the react Console's list rendering and compact help layout, tightened retrieval contract tests, and local add-resource routed to the host upload flow); no engine release after v0.5.5, and the push date refreshed to 2026-11-20.
 - 2026-11-25 - Recorded v0.5.6 (November 24): PostgreSQL persistence over accounts, tasks, and watches, QueueFS ordering and recovery, the compile configuration, execution, and snapshot split, `ov privacy run`, MCP retrieval tag filters, skill ownership and change history, and the Antigravity and Qoder CLI adapters, plus the pending PyJWT and Feishu commits; the Status lead corrected from "Latest release v0.5.5", and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded the November 27 default-branch batch (grep and glob across several URIs, filtered KNN for pgvector, the 429 backoff, the output-language narrowing landed and reverted); no release after v0.5.6.
+- 2026-11-29 - Volatile re-verification: no stable release after v0.5.6 (the 0.5.6-preview superagent prerelease of November 25 noted); recorded the rest of the November 27-to-28 default-branch batch (wider privacy detectors, explicit pgvector search selection, BytePlus VikingDB endpoints, the QueueFS and snapshot-log fixes, Compile plans by name, the compile state store refactor); the push date refreshed to 2026-11-29.
 
 ## See also
 

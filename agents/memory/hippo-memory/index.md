@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-11-24, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-11-29, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,8 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 </picture>
 
 Latest release v3.19.0 (2026-11-26, recorded below); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
+
+The default branch moved on after v3.19.0 (November 27 to 29, unreleased): a Hermes Agent memory provider, roadmap Part XXVII with lessons from Raw-RAG (RR1 to RR4), a documented memory handoff from Claude Code to Codex and Cursor, a member or viewer reading its own audit rows, and the project write gate asked before an existing row changes.
 
 v3.17.0 (November 25) added four audit ops for SCIM group writes, v3.17.1 (November 25) kept the local key's flag on HTTP MCP writes so the operator's own writes reach the project write gate, v3.17.2 (November 25) closed a hole where promote on a shared store trusted the project in the request body (it now asks the project write gate with the row's stored origin project), v3.18.0 (November 26) added `serve({ sleep })` so a host store runs its own `POST /v1/sleep` (one at a time, 503 with Retry-After otherwise) and stopped the hippo.db consolidation child starting on a store without the `consolidation` group, and v3.19.0 (November 26) added `runConnectorCommand(ctx, argv)` on `hippo-memory/server`, which runs the `slack` and `github` CLI verbs on a caller's store with the CLI's own flags, help, and exit codes.
 The project's own eval, with the plan registered before the run, reports repeated mistakes per 100 chances across 29 repositories falling from 84 with no memory and 26 with Claude Code's built-in memory to 12 with built-in plus Hippo, at 1.006 times the cost.
@@ -82,6 +84,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 
 - 2026-11-25 - Created from the TeleAI source's 2026-11-23 additions, with the registered repeat-mistake eval set against the self-assembled benchmark table as the critical angle.
 - 2026-11-27 - Recorded v3.17.0 through v3.19.0 (November 25-26): the SCIM group audit ops, the local key's flag kept on HTTP MCP, promote asking the project write gate with the row's own project, the host-supplied `sleep` on `serve`, and `runConnectorCommand` for the Slack and GitHub connector verbs.
+- 2026-11-29 - Volatile re-verification: no release after v3.19.0; recorded the pending November 27-to-29 default-branch batch (the Hermes Agent memory provider, roadmap Part XXVII, the Claude Code to Codex and Cursor handoff doc, own audit rows for members and viewers, the write gate before row changes); the push date refreshed to 2026-11-29.
 
 ## See also
 

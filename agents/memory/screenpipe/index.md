@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -26,7 +26,7 @@ Pipes are scheduled AI agents defined as markdown files, with YAML frontmatter p
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-11-25, created 2024-06-19, as of 2026-11-25 (GitHub API).
+21,954 stars with the repository pushed 2026-11-28, created 2024-06-19, as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -48,6 +48,8 @@ The pending train, including the Windows ONNX Runtime and redacted display strea
 The pending train continued after it (November 24 to 25, app v2.7.154 to v2.7.156 unreleased, with MCP server prereleases mcp-v0.20.5, v0.21.0, and v0.22.0): Enterprise screenshot sampling and streaming masks, managed desktop recordings streamed from the redacted frame cache, screen frame references in MCP meeting reads, recorded screenshots easier to use in MCP and skills, a GPU redaction prototype for streaming screenshots, and Windows consoles hidden during MCP startup.
 
 app-v2.7.170 (November 26) followed that train: MCP activity-summary tail latency and same-day bounds fixed with disabled Data Sync handled, several IMAP accounts and more reliable pipe triggers, join reminders kept visible through back-to-back calls, Enterprise source captures held safe before processing, workflow editor schemas kept compatible across bundled modules, one desktop executable built per target for both editions, and an opt-in Mastra runner for local workflow generation.
+
+app-v2.7.173 and app-v2.7.175 (November 27) followed: the ONNX text PII redactor moved to `v52_multilingual_sensitive_int8`, the macOS CLI and desktop take Screenpipe's FFmpeg mirror, black regions in Windows screenshots are fixed, raw capture is enabled on managed desktop installs, screenshot requests are retired for confirmed missing media, and stale Claude thinking is recovered in saved BYOK chats; the default branch bumped the app to 2.7.177 on November 28, unreleased.
 
 ## Strengths
 
@@ -111,6 +113,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-11-19 - Volatile re-verification: the pending train extended again (November 18 to 19, app v2.7.152 unreleased: Windows ONNX Runtime downloaded from NuGet with the staged copy used in releases, and Windows screenshots kept on a persistent redacted display stream); no release after app-v2.7.145, and the push date refreshed to 2026-11-19.
 - 2026-11-25 - Recorded app-v2.7.153 (published November 23, shipping the pending train through the Windows ONNX Runtime and redacted display stream work): the OpenAI Decisions enterprise route, verified-organization inference attribution, the Windows SQLite path fix, isolated Claude login in ACP, and the glued-heading meeting summary recovery; the pending train continued through app v2.7.156 and MCP server prereleases v0.20.5 to v0.22.0 with Enterprise screenshot sampling and streaming masks; the push date refreshed to 2026-11-25.
 - 2026-11-27 - Recorded app-v2.7.170 (November 26): the MCP activity-summary latency and same-day bounds fix with disabled Data Sync handling, several IMAP accounts with reliable pipe triggers, join reminders through back-to-back calls, Enterprise source captures held before processing, one desktop executable per target for both editions, and the opt-in Mastra workflow runner; repaired the Status chain, which lacked the app-v2.7.143 and app-v2.7.145 (November 6) record its 2026-11-17 and 2026-11-19 bullets lean on.
+- 2026-11-29 - Recorded app-v2.7.173 and app-v2.7.175 (November 27): the multilingual ONNX PII redactor upgrade, the FFmpeg mirror, the Windows screenshot fix, raw capture on managed desktops, and the BYOK chat repair; app 2.7.177 bumped on the default branch, unreleased; the push date refreshed to 2026-11-28.
 
 ## See also
 

@@ -1,9 +1,9 @@
 ---
 title: Letta
 created: 2026-08-24
-updated: 2026-11-21
+updated: 2026-11-29
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, agent-frameworks]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, agent-frameworks]
 readability: 3
 audience_notes: >
   Engineers tracking agent-memory architecture, assumed to have run at least one coding harness and read the MemGPT idea somewhere.
@@ -32,7 +32,8 @@ The `letta-ai/letta` repository (25.2k stars as of 2026-10-16) is now a landing 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=letta-ai/letta&type=date&legend=top-left" />
 </picture>
 
-Development moved to `letta-ai/letta-code` (3.6k stars as of 2026-10-16, 3,780 commits as of 2026-10-16, latest tagged release v0.34.68 on 2026-11-21).
+Development moved to `letta-ai/letta-code` (3.6k stars as of 2026-10-16, 3,780 commits as of 2026-10-16, latest tagged release v0.34.72 on 2026-11-27).
+The v0.34.69 to v0.34.72 cuts (November 22 to 27) are fix work: task CRUD tools return full snapshots and subagents are scoped to a task description with forwarded launches run on the receiving computer (v0.34.69, v0.34.70), skills choose image models by task and preserve full edits, cloud options are validated against the resolved computer, telemetry reports launch failure codes and HTTP status, and subagent task descriptions are recorded in traces (v0.34.71), and steering is drained on provider retries (v0.34.72); the v0.34.70 cut also deleted all code comments and the low-value unit tests.
 The company raised a $10M seed led by Felicis at a $70M post-money valuation in September 2024.
 Letta Code launched December 2025 claiming the #1 model-agnostic OSS harness on TerminalBench; its HN thread drew 83 points and 37 comments, respect, not adoption-scale buzz.
 
@@ -89,6 +90,7 @@ Not for teams wanting stable infrastructure: the V1 server burial proves the roa
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post through its redirect, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.59 (2026-11-13); recorded the pricing restructure (the API plan and per-agent metering gone from the page, dollar-denominated credits replace them, Pro now includes $20 monthly credits, Price history row).
 - 2026-11-17 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the pricing ladder re-verified unchanged (Free with 3 stateful agents, Pro $20/mo including $20 monthly credits, Teams Pro $20/seat/mo, the $0.00015/sec tool CPU rate, no API-plan metering on the page), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.63 (2026-11-15) with development active through 2026-11-17.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post through its trailing-slash redirect, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the pricing ladder re-verified unchanged (Free with 3 stateful agents, Pro $20/mo including $20 monthly credits, Teams Pro $20/seat/mo, the $0.00015/sec tool CPU rate, no API-plan metering on the page), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.68 (2026-11-21) with development active through 2026-11-21.
+- 2026-11-29 - Rotation re-verified, every cited URL re-fetched and live (letta.com, the launch post, both repositories, the pricing page re-read with no price change, the MemGPT paper, the TechCrunch piece), recorded the v0.34.69 to v0.34.72 cuts (November 22 to 27) in Status: task snapshots and task-scoped subagents, the image-model and computer-default fixes, the telemetry codes, and the steering drain on retries.
 
 ## See also
 

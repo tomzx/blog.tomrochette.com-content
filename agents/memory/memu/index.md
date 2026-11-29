@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-11-27
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-11-24, created 2025-07-29, as of 2026-11-25 (GitHub API).
+14,546 stars with the repository pushed 2026-11-29 (side branches; the default branch's last commit is the recorded November 27 batch), created 2025-07-29, as of 2026-11-29 (GitHub API).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -109,6 +109,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-11-19 - Volatile re-verification: the pending November 18-to-19 fixes recorded (unhashable Claude block types ignored, Doubao multimodal embedding responses parsed, non-finite embeddings skipped in cosine search, and the retry spool bounded); the push date refreshed to 2026-11-19.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched live with no dead source, and the pending November 20-to-24 fixes recorded (empty memory mirrors removed, legacy Claude macOS schedules inspected and removed, an explicit acknowledgement required to clear memory, empty SDK embedding requests skipped); no release after v1.5.1, and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live; recorded the pending November 26-to-27 batch (shared settings migrated to TOML, query extraction opt-in, patched dependency versions, query-extraction process trees cleaned up); v1.5.1 stays the latest tag.
+- 2026-11-29 - Volatile re-verification: the pushed_at movement to 2026-11-29 resolved to side branches with the default branch unchanged since the recorded November 27 batch; no release after v1.5.1, and the push date refreshed.
 
 ## See also
 
