@@ -49,6 +49,22 @@ def flags_for(scope, date):
     return out
 
 
+def preflight_for(scope, date):
+    """Lines preflight.py routed to this scope: dead or walled URLs, license mismatches."""
+    pp = os.path.join(REPORTS, f"preflight-{date}.md")
+    if not os.path.exists(pp):
+        return []
+    out = []
+    for line in open(pp, encoding="utf-8"):
+        s = line.strip()
+        if not s.startswith("- "):
+            continue
+        head, _, rest = s[2:].partition(": ")
+        if head == scope:
+            out.append(rest)
+    return out
+
+
 def scope_path(scope):
     if scope in ("section-root", "cross-category"):
         return ("agents/ (essays, trackers, the model-provider matrix, the section index); writes only in the directories the contract's variants section names"
@@ -111,6 +127,10 @@ def write_dispatch(scope, date, handoffs, budget, run):
     if fl:
         lines.append("handoff flags naming this scope (resolve in this run):")
         lines += [f"  - {f}" for f in fl]
+    pf = preflight_for(scope, date)
+    if pf:
+        lines.append("preflight findings naming this scope (fix these; a 200 is liveness, not verification):")
+        lines += [f"  - {f}" for f in pf]
     if handoffs:
         lines.append("coordinator handoffs:")
         lines += [f"  - {h}" for h in handoffs]

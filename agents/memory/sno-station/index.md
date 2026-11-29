@@ -121,7 +121,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - https://raw.githubusercontent.com/sno-ai/sno-station/main/docs/security.md - the encryption design (SQLCipher v4-compatible, local DEK, 0600 key file) and the stated limits
 - https://www.sno.ai - the product site: positioning, the three modes, company (Sno AI Corporation, California)
 - https://www.sno.ai/en/pricing - the Free, Plus, and Max plans and the weekly allowance mechanics, as of 2026-10-28
-- https://github.com/sno-ai/sno-station/releases/tag/v1.7.1 - the v1.7.1 notes as fetched 2026-10-29 (failed saves kept and retried under a cap, held turns of moved projects saved, startup cleanup); this URL now 404s like the earlier v1.6.0 one, the version-history deletion recorded in Status
+- https://github.com/sno-ai/sno-station/releases/tag/v1.7.1 - the v1.7.1 notes as fetched 2026-10-29 (failed saves kept and retried under a cap, held turns of moved projects saved, startup cleanup); this URL now 404s like the earlier v1.6.0 one, the version-history deletion recorded in Status <!-- preflight-allow: https://github.com/sno-ai/sno-station/releases/tag/v1.7.1 -->
 - https://github.com/sno-ai/sno-station/tree/main/evals - the evals directory (LoCoMo, Memora, r-at-5, sno-memory-bench, rerank runs), all self-run
 - https://github.com/sno-ai/sno-station/releases/tag/v2.3.1 - turn-end message delivery and the v2.3.1 fixes (2026-11-24)
 - https://hn.algolia.com/api/v1/search?query=%22sno%20station%22&tags=story - the footprint scan finding no thread (2026-10-28), the missing-coverage record

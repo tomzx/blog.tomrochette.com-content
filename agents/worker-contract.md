@@ -21,7 +21,7 @@ The rules here mirror `agents/AGENTS.md`; that file stays canonical, and the dai
 
 1. `agents/worker-contract.md` (this file).
 2. Your work list at `agents/worklists/<category>.yaml`: members with slugs, titles, subject repositories, and last-verified dates, the mapped sources with their last-checked dates, the queue questions governing the scope, and `digest_lines`, the recent slice of `agents/standing-decisions.md` naming this category or cross-category scope (the work list caps it; the older rulings stay in the digest).
-3. Your dispatch file at `/tmp/opencode/agent-reports/dispatch-<scope>.txt`: the scope, scope path, run date, turn budget, report path, mapped sources, and any coordinator handoffs.
+3. Your dispatch file at `/tmp/opencode/agent-reports/dispatch-<scope>.txt`: the scope, scope path, run date, turn budget, report path, mapped sources, the preflight findings routed to this scope, and any coordinator handoffs.
 
 Read each of these once, in one call; if a tool truncates one, continue with a single offset read, never from the start.
 
@@ -39,6 +39,10 @@ Consult the log under `agents/logs/` only on demand, when the digest and the wor
 
 ## Every run
 
+- Resolve the dispatch's preflight findings first: a dead URL is re-cited or removed, and a license contradiction is settled against the repository's LICENSE file and the note's own prose.
+- A license GitHub cannot assert is reported as unknown: read the repository's LICENSE file, state the terms in the note, then add `<!-- preflight-license: unknown -->` on the note's Reference line so later runs record it as resolved.
+- A page you cite as evidence of absence (a 404 you keep on purpose) carries `<!-- preflight-allow: <url> -->` on its line, so the pre-flight stops reporting it.
+- A 200 on a URL is liveness, not verification: the preflight already knows what answers, and reading the pages you cite is still how you check a claim.
 - Check links, front matter (no `type` field, mandatory tags present), and as-of dates; fix what is broken.
 - Keep the feature matrix matched to membership: columns sorted case-insensitively by member title, the separator row and every row carrying the header's cell count (character-width alignment is convention; never truncate a sourced cell to fit), membership checked by link slug, and alignment checked by cell content: verify one distinctive cell per member column against that member's note, because cells inserted at the wrong sorted position shift their neighbors while every row keeps a correct cell count (the 2026-11-07 session-analytics defect).
 - Keep the category `_index.md` entry list matched to membership and alphabetical; its `## Changes` stays append-only.

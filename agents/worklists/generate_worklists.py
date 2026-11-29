@@ -70,9 +70,10 @@ def gh(path):
 def fetch_state(repo):
     info = gh(f"repos/{repo}")
     pushed = (info or {}).get("pushed_at")
+    lic = ((info or {}).get("license") or {}).get("spdx_id")
     rel = gh(f"repos/{repo}/releases/latest")
     tag = (rel or {}).get("tag_name")
-    return pushed, tag
+    return pushed, tag, lic
 
 def categories():
     return sorted(
@@ -98,12 +99,12 @@ def subject_repo(text):
     return m.group(1) if m else None
 
 def parse_old(cat):
-    """Recover last_checked dates and per-member last_pushed/last_release from the previous yaml."""
+    """Recover last_checked dates and per-member last_pushed/last_release/license from the previous yaml."""
     path = os.path.join(OUT, f"{cat}.yaml")
-    state = {"checked": {}, "pushed": {}, "release": {}}
+    state = {"checked": {}, "pushed": {}, "release": {}, "license": {}}
     if not os.path.exists(path):
         return state
-    repo = checked = None
+    repo = checked = slug = None
     for line in open(path, encoding="utf-8"):
         m = re.match(r"\s*- repo: (\S+)", line)
         if m:
@@ -122,6 +123,9 @@ def parse_old(cat):
         m = re.match(r'\s*last_release: "?([^"\n]*)"?', line)
         if m and slug:
             state["release"][slug] = None if m.group(1) == "null" else m.group(1)
+        m = re.match(r'\s*license: "?([^"\n]*)"?', line)
+        if m and slug:
+            state["license"][slug] = None if m.group(1) == "null" else m.group(1)
     return state
 
 def yaml_str(v):
@@ -185,15 +189,17 @@ def build(cat, args):
             "verified": last_verified(text),
             "pushed": old["pushed"].get(slug),
             "release": old["release"].get(slug),
+            "license": old["license"].get(slug),
         })
     if args.signals:
         with ThreadPoolExecutor(max_workers=8) as ex:
             futures = {m["slug"]: ex.submit(fetch_state, m["repo"]) for m in members if m["repo"]}
             for slug, fut in futures.items():
-                pushed, tag = fut.result()
+                pushed, tag, lic = fut.result()
                 for m in members:
                     if m["slug"] == slug:
                         m["new_pushed"], m["new_release"] = pushed, tag
+                        m["license"] = lic or m["license"]
     flagged = sorted(m["slug"] for m in members
                      if (args.signals and m.get("new_pushed")) or
                         (args.signals and m.get("new_release") is not None and m.get("release") is not None
@@ -238,6 +244,7 @@ def build(cat, args):
                 nr = m["release"]
             lines.append("    last_pushed: " + (np[:10] if np else "null"))
             lines.append("    last_release: " + ("null" if nr is None else yaml_str(nr)))
+            lines.append("    license: " + (yaml_str(m["license"]) if m.get("license") else "null"))
             lines.append("    signals: [" + ", ".join(sig) + "]" if sig else "    signals: []")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, f"{cat}.yaml"), "w", encoding="utf-8") as f:
