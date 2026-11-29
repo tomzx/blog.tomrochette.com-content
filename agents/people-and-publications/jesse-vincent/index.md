@@ -1,7 +1,7 @@
 ---
 title: Jesse Vincent
 created: 2026-09-24
-updated: 2026-11-08
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, agentic-engineering, skills, tdd]
 readability: 3
@@ -29,7 +29,7 @@ The newest post, "A quick trip to the uncanny valley" (2026-10-02), opens yet an
 "Today at work" (2026-10-05) continues the Sen thread from the inside, a first-person account of managing AI colleagues after one merged to main a little too quickly against his review advice.
 The anniversary post, "What a year" ([2026-10-09](https://blog.fsck.com/2026/10/09/what-a-year/), the one-year anniversary of his last hand-written line of code), releases Superpowers 7.0 with a rebuilt brainstorming experience, and reports the suite approaching 300,000 GitHub stars (12th most-starred project on GitHub, per that post), the number-one third-party Claude Code plugin with over 1.1 million installs, and 50 million clones every two weeks from 1.95 million unique IPs, all as of that post; his takeaway holds that process management still beats unsupervised models even as harnesses improved.
 The newest post since, "Picks and Shovels" ([2026-10-11](https://blog.fsck.com/2026/10/11/picks-and-shovels/), fetched this run), is the practice as a toy: he gave Claude Opus 5.5 full autonomy to build a browser game about the AI industry for picksandshovels.org from a short prompt he publishes in full, with the result open at obra/picksandshovels.
-The 7.0 line keeps shipping while the blog sits quiet: patch releases v7.0.1 (2026-10-21) and v7.0.2 (2026-11-03) followed on the repo, and nothing newer than "Picks and Shovels" has appeared as of 2026-11-08 (homepage and repo releases fetched this run).
+The 7.0 line keeps shipping: patch releases v7.0.1 (2026-10-21) and v7.0.2 (2026-11-03) remain the newest tagged releases with repo commits through 2026-11-28 (releases fetched this run), and the blog resumed after a five-week quiet stretch with "The Toolsmith" (2026-11-17), which frames his career, from Request Tracker and Perl 5 through Keyboardio and Superpowers, as Brooks's Surgical Team toolsmith, the builder of bespoke tooling that keeps the chief programmer and copilot on mission.
 Third-party pull is visible: HN threads recommend Superpowers as the fix for bad agent experiences, Willison cites it as the reference implementation of TDD-with-agents, OpenAI's Codex announcements were read as bundling it, and orchestration stacks like metaswarm declare it, alongside Yegge's beads, an essential foundation.
 
 ## Strengths
@@ -80,6 +80,7 @@ Not for token-budget-tight users, TDD-averse codebases, or readers who want mini
 - 2026-10-25 - Added his 2026-10-11 post "Picks and Shovels" (the Claude Opus 5.5 full-autonomy game build for picksandshovels.org) to Status and References (URL fetched this run); blog count refreshed to 546.
 - 2026-10-29 - Homepage check found no post newer than the 2026-10-11 "Picks and Shovels" (fetched this run); added the Pricing section the note format mandates.
 - 2026-11-08 - Rotation re-verification, every cited URL re-fetched (the two GitHub HTML pages return 504 from this environment, both verified live via the GitHub API the same run): no blog post newer than the 2026-10-11 "Picks and Shovels", and the Superpowers 7.0 patch train recorded in Status (v7.0.1 on 2026-10-21, v7.0.2 on 2026-11-03, per the repo's releases fetched this run).
+- 2026-11-29 - Rotation re-verification, every cited URL re-fetched (the two Wikipedia pages returned 429 rate limits on every retry this run, last verified live 2026-11-08): added his 2026-11-17 post "The Toolsmith", the Brooks Surgical-Team framing of his career from Request Tracker through Superpowers, to Status and References; the repo keeps commits through 2026-11-28 with no tagged release after v7.0.2 (fetched this run).
 
 ## See also
 
@@ -107,3 +108,4 @@ Not for token-budget-tight users, TDD-averse codebases, or readers who want mini
 - https://blog.fsck.com/2026/10/02/a-quick-trip-to-the-uncanny-valley/ - the 2026-10-02 post introducing Prime Radiant's Sen platform and the alltheagents.org census
 - https://blog.fsck.com/2026/10/05/today-at-work/ - the 2026-10-05 post on managing AI colleagues after a too-quick merge to main
 - https://blog.fsck.com/2026/10/11/picks-and-shovels/ - the 2026-10-11 post on the picksandshovels.org game Claude Opus 5.5 built under full autonomy, with his prompt published in full
+- https://blog.fsck.com/2026/11/17/toolsmith/ - the 2026-11-17 post framing his career as Brooks's Surgical Team toolsmith role (fetched this run)

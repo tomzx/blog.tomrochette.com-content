@@ -1,7 +1,7 @@
 ---
 title: Harmonic Aristotle
 created: 2026-09-13
-updated: 2026-11-18
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, harmonic, mathematics, formal-verification]
 readability: 3
@@ -88,8 +88,8 @@ Not for audit-sensitive verification work as of 2026-11-07, where the comparator
 - https://www.harmonic.fun/news/aristotle-software-hardware-verification - the October 27, 2026 expansion announcement: the C and Verilog scope, the case studies, self-serve consumption pricing, and enterprise on-prem (fetched 200, 2026-11-07 and 2026-11-18)
 - https://www.harmonic.fun/news/aristotle-rust-verification - the November 16, 2026 Rust announcement: unsafe-block verification, C-to-Rust equivalence, the Manifest and Project 0 case studies, and the Solana Foundation partnership (fetched 200, 2026-11-18)
 - https://www.harmonic.fun/news - the newsroom listing grounding the November 12 multi-clock and November 3 Ibex engineering posts and the sponsorships application closure (fetched 200, 2026-11-18)
-- https://math.inc/opengauss - the rival claim that OpenGauss beats Aristotle on FormalQualBench; 404 as of 2026-11-18 after math.inc's blog restructure, the claim standing on this note's earlier fetches
-- https://math.inc/formalqualbench - Aristotle's unaudited 6/23 column, the comparator exclusion, and the FATE-adjacent cost table; 404 as of 2026-11-18 after the same restructure, the methodology surviving in the math-inc/FormalQualBench repository
+- https://math.inc/opengauss - the rival claim that OpenGauss beats Aristotle on FormalQualBench; 404 as of 2026-11-18 after math.inc's blog restructure, the claim standing on this note's earlier fetches <!-- preflight-allow: https://math.inc/opengauss -->
+- https://math.inc/formalqualbench - Aristotle's unaudited 6/23 column, the comparator exclusion, and the FATE-adjacent cost table; 404 as of 2026-11-18 after the same restructure, the methodology surviving in the math-inc/FormalQualBench repository <!-- preflight-allow: https://math.inc/formalqualbench -->
 - https://github.com/math-inc/FormalQualBench - the benchmark's surviving repository: the problem catalog, the comparator setup (leanprover/comparator plus landrun), and the Apache-2.0 license (fetched 200 via the API, 2026-11-18)
 - https://www.erdosproblems.com/forum/thread/124 - the Lean-checked Erdős #124 result, the version-of-the-problem debate, and Tao's tooling experiments (fetched 200, 2026-11-18)
 - https://hn.algolia.com/api/v1/items/50520270 - the 121-point, 68-comment Rust launch thread of 2026-11-16: the Verus and Creusot comparisons, the incomplete-tools objection, and the $500-free-credit cost report (fetched 200, 2026-11-18)

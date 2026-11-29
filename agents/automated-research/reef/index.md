@@ -1,7 +1,7 @@
 ---
 title: Reef
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, continual-learning, self-improvement, harness-evolution, open-source]
 readability: 3
@@ -25,10 +25,11 @@ The same organization builds [CORAL](../coral/index.md), and the site records Co
 
 ## Status
 
-Active and fast-moving: 7,627 stars, 734 forks, created 2026-08-31, with 202 open issues and 45 contributors, as of 2026-11-25.
-The release train runs v0.0.2 (September 2), v0.1.0 (September 23), v0.1.1 (September 25), v0.1.2 (October 2), and v0.1.3 (October 14, 2026), the latest, and main's newest commit dates to November 25, 2026.
+Active and fast-moving: 7,627 stars, 734 forks, created 2026-08-31, as of 2026-11-25, with 261 open issues and 48 contributors, as of 2026-11-29.
+The release train runs v0.0.2 (September 2), v0.1.0 (September 23), v0.1.1 (September 25), v0.1.2 (October 2), and v0.1.3 (October 14, 2026), the latest, and main's newest commit dates to November 29, 2026.
 The site reports 400 commits and 415 merged pull requests in the 31 days to November 25, 2026.
 The README's November 2026 news says the project is being refactored to a control plane plus workers architecture and that some recipes and examples can fail on `main` until the refactor is complete.
+The November 26-29 default-branch batch keeps the refactor moving and widens recipes: objectives, model routes, and the word "service" landed under one owner with sandbox providers taken by reference, relative Slime paths resolve once in the HTTP service, continual environments collect tasks as they pass across rounds, a recipe is written by its three parts with a GPU-free test path and a report schema served to clients, every recipe README moved to one form with the docs site showing it as the recipe's page, and evaluation and storage work keeps calls without per-call scenario locks and ends a rollout before the store keeps its calls.
 The same month a scenario gained traffic splitting across its served artifacts, a Semantic Router integration, and a `python` harness adapter that evolves a Python program; October brought Tinker as a training component, Modal Sandboxes for episodes and agents, an artifact repository on Hugging Face, and the OPD recipe.
 No Hacker News story surfaced in this run's search; the footprint is maker-authored (the X post the README calls its launch post, which I did not fetch, and a September 15, 2026 Hugging Face article by the authors), two third-party write-ups, and directory listings.
 
@@ -72,6 +73,7 @@ Not for anyone who needs a stable interface this quarter, and not for a project 
 ## Changes
 
 - 2026-11-25 - Created.
+- 2026-11-29 - Volatile re-verification: recorded the November 26-29 default-branch work (59 commits: the ownership-refactor step, recipes written by their three parts with a GPU-free test and a client report schema, continual environments collecting tasks across rounds, the Slime path fix, the recipe-README unification, and the evaluation-lock reduction), the newest-commit date moved to November 29, open issues 261 and contributors 48 as of November 29; the README's November news re-fetched unchanged and the site's activity figures client-rendered on re-fetch, so their 2026-11-25 readings stand.
 
 ## See also
 
@@ -84,13 +86,14 @@ Not for anyone who needs a stable interface this quarter, and not for a project 
 ## References
 
 - https://github.com/Human-Agent-Society/reef - repository: Apache-2.0, 7,627 stars, 734 forks, created 2026-08-31, pushed 2026-11-25, 202 open issues, 45 contributors (as of 2026-11-25; fetched 200 through the GitHub API, 2026-11-25)
-- https://github.com/Human-Agent-Society/reef/blob/main/README.md - the four-step cycle, the two learning surfaces, compatible endpoints, the harness-evolution path, the recipes table, and the November 2026 news (refactor warning, traffic splitting, Semantic Router, the python harness adapter) (fetched 200 through the README API, 2026-11-25)
+- https://github.com/Human-Agent-Society/reef/blob/main/README.md - the four-step cycle, the two learning surfaces, compatible endpoints, the harness-evolution path, the recipes table, and the November 2026 news (refactor warning, traffic splitting, Semantic Router, the python harness adapter) (fetched 200 through the README API, 2026-11-25 and through raw.githubusercontent.com, 2026-11-29)
 - https://reefinfra.ai/ - the site's release news, activity figures, and the Coral test-time training beta (fetched 200, 2026-11-25)
 - https://reefinfra.ai/docs/getting-started/quickstart/ - the quickstart: serve inference and report feedback against the receipt (fetched 200, 2026-11-25)
 - https://reefinfra.ai/docs/user-guide/recipes/tttd/ - the TTT-Discover example's tasks (Erdős minimum-overlap, circle packing) and its hardware requirement (fetched 200, 2026-11-25)
 - https://huggingface.co/blog/quao627/your-inference-server-is-secretly-a-learner-reef - the authors' Hugging Face article (September 15, 2026, by Ao Qu, Hanfei Yu, and coauthors): receipts, Git LFS artifacts (checkpoints, LoRA adapters, harness trees, routing policies), the compare-and-swap append-only release chain, and hot weight updates (fetched 200, 2026-11-25)
 - https://api.github.com/repos/Human-Agent-Society/reef/issues/25 - the roadmap: three focus areas, the CORAL test-time-training item, and `TBD` meaning open for ownership (fetched 200, 2026-11-25)
 - https://api.github.com/repos/Human-Agent-Society/reef/releases/latest - v0.1.3 (October 14, 2026) and its upgrade notes (fetched 200, 2026-11-25)
+- https://api.github.com/repos/Human-Agent-Society/reef/commits?since=2026-11-26T00:00:00Z&per_page=100 - the 59 November 26-29 default-branch commits behind this refresh (fetched 200 through the GitHub API, 2026-11-29)
 - https://pypi.org/pypi/reef-infra/json - the 0.1.3 package, the Python 3.12 floor, and the yanked 0.2.0 with its reason (fetched 200, 2026-11-25)
 - https://xiaohu.ai/en/article/reef-continual-self-improving-agents/ - third-party write-up naming Ao Qu at MIT and the record-only proxy start (fetched 200, 2026-11-25)
 - https://aniketkarneai.com/blog/2026-09-30-reef-continual-self-improving-agent-infrastructure/ - the critical source: the contested "first" claim and the install-environment caveat (fetched 200, 2026-11-25)

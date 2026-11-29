@@ -1,7 +1,7 @@
 ---
 title: Harper Reed
 created: 2026-09-24
-updated: 2026-11-08
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, llm-codegen, spec-first, agentic-coding, workflows]
 readability: 3
@@ -16,7 +16,7 @@ Harper Reed is a Chicago technologist and entrepreneur (CTO of Obama's 2012 camp
 
 ## What it is
 
-A personal blog running about 24 years, roughly 1444 posts at about 1.03 posts per week on average, split into long-form posts, near-daily short notes, and a Now page.
+A personal blog running about 24 years, roughly 1444 posts at about 1.03 posts per week on average, split into long-form posts, a short-notes stream (near daily until it stopped after 2026-10-03), and a Now page.
 The signature piece (2025-02-16) lays out a three-file greenfield workflow: brainstorm a spec with a one-question-at-a-time prompt, have a reasoning model turn spec.md into a prompt_plan.md and todo.md, then execute prompt by prompt with Claude or Aider while tests gate each step, plus a repomix-based context loop for existing codebases.
 The follow-ups generalize it: "An LLM Codegen Hero's Journey" maps the nine-step adoption ladder from autocomplete to full agents, and "Basic Claude Code" ports the workflow to Claude Code with TDD as the anti-hallucination device ("The robots LOVE TDD").
 Everything ships with the actual prompts inline, and posts carry his "written 98% by a human" disclosure.
@@ -24,7 +24,7 @@ Everything ships with the actual prompts inline, and posts carry his "written 98
 ## Status
 
 Active and still iterating in public.
-As of 2026-10-04 the homepage leads with "Why Don't My Agents Break Containment?" (2026-09-22), an agent-containment experiment out of his 2389.ai research, with recent long-form posts in January, March, August, and September 2026 and near-daily notes.
+As of 2026-11-29 the homepage still leads with "Why Don't My Agents Break Containment?" (2026-09-22), an agent-containment experiment out of his 2389.ai research, as the newest long-form post, with long-form posts in January, March, August, and September 2026 and the notes stream stopped after 2026-10-03 (no notes in the eight weeks since, per the notes page fetched this run).
 He is CEO of 2389.ai, where his whole team adopted the Claude Code workflow, and his history page records the arc: CTO of Obama for America from April 2011, Modest sold to PayPal in 2015, 2389 started in 2024.
 The workflow post's footprint is verifiable on Hacker News: commenters in the Kiro IDE launch, the Claude 4, and the GitHub Copilot Coding Agent threads point to it as the popular workflow, one calling it "basically best practice today" (as of 2026-10-04).
 He also translates major posts into Japanese, Spanish, Korean, and Chinese.
@@ -74,6 +74,7 @@ Not for readers wanting evaluation methodology, organization-level platform stra
 - 2026-10-29 - Homepage check found no long-form post newer than the 2026-09-22 containment essay, with notes through 2026-10-03 (fetched this run); added the Pricing section the note format mandates.
 - 2026-11-07 - Rotation re-verification, every cited URL re-fetched and all live: the RSS feed and homepage still lead with the 2026-09-22 containment essay, with notes through 2026-10-03, so the posting claims stand (fetched this run).
 - 2026-11-08 - Added the 2389-research repos (breakaway-agent, observatory) to Status and References so the feature matrix's builds-tools cell traces to this note; every cited URL re-fetched live this run, and the two repos verified via the GitHub API after GitHub HTML pages returned 504 from this environment.
+- 2026-11-29 - Rotation re-verification, every cited URL re-fetched and all live: the homepage still leads with the 2026-09-22 containment essay, and the notes stream has carried nothing since 2026-10-03 (notes page fetched this run), so the near-daily-notes claims in What it is and Status were corrected to the stopped stream, and the about-page figures hold (about 1444 posts, about 1.03 posts per week).
 
 ## See also
 
@@ -88,6 +89,7 @@ Not for readers wanting evaluation methodology, organization-level platform stra
 - https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/ - the reference workflow post: spec.md, prompt_plan.md, todo.md, and both execution loops
 - https://harper.blog/ - the blog home: current posts (through 2026-09-22), the notes stream, RSS, and translations
 - https://harper.blog/about/ - the blogging record: about 24 years, about 1444 posts, about 1.03 posts per week
+- https://harper.blog/notes/ - the notes stream page, newest note 2026-10-03, grounding the stopped-stream finding (fetched this run)
 - https://harperreed.com/ - credentials and timeline: Obama 2012 campaign CTO, Threadless, Modest to PayPal, 2389.ai
 - https://harper.blog/2025/04/17/an-llm-codegen-heros-journey/ - the adoption-ladder follow-up
 - https://harper.blog/2025/05/08/basic-claude-code/ - the Claude Code port and team adoption
