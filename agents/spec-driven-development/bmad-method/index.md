@@ -1,7 +1,7 @@
 ---
 title: BMad Method
 created: 2026-08-27
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, agile, multi-agent, open-source, llm=glm-5.4]
 readability: 3
@@ -16,15 +16,16 @@ BMad Method (bmad-code-org) is the open-source Breakthrough Method for Agile AI-
 
 ## What it is
 
-MIT-licensed (BMad Code, LLC) with no paywalled workflows, installed via npm with Node 20.12+, Python 3.10+, and uv as prerequisites.
+MIT-licensed (BMad Code, LLC) with no paywalled workflows, installed since v7.0.0 (2026-11-29) as Agent Skills: `npx bmad-method` wraps the Skills CLI to install and update whole modules (Node.js 22+, uv plus Python 3.11+ for `bmad setup`, `update`, `status`, and headless CI installs, and a guard that warns before upgrading a v6 project), with direct `npx skills add` installs and Claude Code and Codex marketplace listings beside it.
 The delivery loop runs clarify to plan to build-and-verify to learn-and-adjust, invoked as `bmad-build` in whatever AI coding tool you use, and the method's agents supply specialized perspectives (product, architecture, UX, development, testing) as multi-agent discussions where judgment stays with you.
 **Its distinctive move is durable context: product and technical decisions carry forward as briefs, specifications, and architecture instead of being re-explained in every chat.**
 The ecosystem is modular: BMad Builder, a Creative Intelligence Suite, an enterprise Test Architect, BMad Loop for unattended whole-epic build-verify-retro runs, a Game Dev Studio, and web bundles that package planning workflows as Gemini Gems and ChatGPT GPTs.
+V7.0.0 adds the Toolsmith module (BMad Builder's replacement) for authoring, converting, and evaluating skills, memory agents, and modules, the Founder module coaching 17 business documents, and the Creative module replacing the Creative Intelligence Suite.
 
 ## Status
 
 Large, active, and quietly adopted.
-As of 2026-10-14: about 54k stars (54,105) and about 6.1k forks since creation on 2025-04-13; as of 2026-11-25, 115 open issues and pull requests, pushed 2026-11-25 (side branches) with the default branch last committing 2026-11-12, release v6.12.4 (published 2026-10-14) still the newest release, and the default branch now carries a V7 preview alpha whose skills, install path, and docs change often, with the README's mid-November 2026 v7 ETA now lapsed without a v7 release (the line still stands in the README) while the frozen v6.12 line stays on its own branch; the two 10-14 patches fixed how registry-pinned modules (TEA at v1.27.2) interact with the installer's channel picker and dropped the `next` channel from the picker while `--next=CODE` stays headless-only.
+As of 2026-10-14: about 54k stars (54,105) and about 6.1k forks since creation on 2025-04-13; as of 2026-11-29, pushed 2026-11-29 with the default branch carrying the v7.0.0 release commit, release v7.0.0 (2026-11-29, breaking) the newest: the V7 ground-up rebuild shipped on the open Agent Skills format, the repository itself the installation, the BMad Agent `bmad` replacing `bmad-help` as one front door (setup, module catalog and removal, migrations, the first-run tour, the active initiative), work scaling across four altitudes as a fractal markdown ticket tree where each ticket is the spec at its level (programs, initiatives, epics, stories, with a git-backed store or GitHub Issues, Jira, Linear, Notion, Trello, or Shortcut beside), run by the Sofia product agent and built by the rebuilt Amelia developer agent, every planning, UX, and architecture document flowing through the module-agnostic `bmad-facilitate` engine (freeform by default, plus step-by-step and fast modes), and each module shipping a `bmod.toml` record with its version, skills, roster, routing, and `retired.toml` ledger, while the frozen v6.12 line stays maintained for bug fixes on its own branch (`npx bmad-method@6 install`), where v6.12.4 (published 2026-10-14) is the newest v6 release, its two 10-14 patches having fixed how registry-pinned modules (TEA at v1.27.2) interact with the installer's channel picker and dropped the `next` channel from the picker while `--next=CODE` stays headless-only.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bmad-code-org/BMAD-METHOD&type=date&theme=dark&legend=top-left" />
@@ -77,6 +78,7 @@ The disagreeable claim I will defend: within a year the waterfall critique will 
 - 2026-11-08 - Rotation re-verification of every cited source (all alive: the README, the docs map, the bmad-loop module pushed 2026-11-07, the launch-era thread, and the bmalph hybrid, its 406-star figure standing as recorded); recorded the default branch's V7 preview alpha with the README's mid-November 2026 ETA while v6.12.4 stays the newest release on its frozen branch, and the open issue and pull-request count moved to 95.
 - 2026-11-15 - Rotation re-verification of every cited source (all alive: the README with its mid-November v7 ETA still standing unmet, the docs map, the bmad-loop module pushed 2026-11-15, the launch-era thread, and the bmalph hybrid, its 406-star figure standing as recorded); no release has followed v6.12.4, the open issue and pull-request count moved to 98, and the default branch last committed 2026-11-12 with repository pushes to side branches through 2026-11-15.
 - 2026-11-22 - Volatile refresh: the open issue and pull-request count moved to 111 with repository pushes to side branches through 2026-11-22 and the default branch still at its 2026-11-12 commit, and the README's mid-November 2026 v7 ETA has lapsed without a v7 release (v6.12.4 still the newest).
+- 2026-11-29 - Recorded the v7.0.0 release (2026-11-29, breaking): the V7 ground-up rebuild shipped on the Agent Skills format (the repository as the installation, a rebuilt Skills CLI wrapper installer, the `bmad` front-door agent replacing `bmad-help`, work at four altitudes as a fractal markdown ticket tree run by Sofia and built by Amelia, all planning documents through `bmad-facilitate`, new Toolsmith, Founder, and Creative modules, and the renames and removals in each module's `retired.toml`), with the v6.12 line kept on its own branch for bug fixes.
 
 ## See also
 

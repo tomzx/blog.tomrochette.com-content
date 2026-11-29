@@ -1,7 +1,7 @@
 ---
 title: Spec-Driven Develop
 created: 2026-10-11
-updated: 2026-11-14
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, github-issues, workflow, open-source]
 readability: 3
@@ -71,6 +71,7 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 - 2026-10-26 - Rotation re-verification of every cited source (all alive, the repository still quiet since 2026-07-26 with v1.15.0 the newest of the five July releases, the README's drift thresholds, S.U.P.E.R table, and LLM-Friendly Summary confirmed in place, still no Hacker News thread); no facts changed.
 - 2026-11-01 - Rotation re-verification of every cited source (all alive, the repository still pushed 2026-07-26 with v1.15.0 the newest release, both READMEs intact, the Hysen review reachable, still no Hacker News thread); no facts changed.
 - 2026-11-14 - Rotation re-verification of every cited source (all alive, the repository still pushed 2026-07-26 with v1.15.0 the newest of the five July releases, both READMEs intact with the drift thresholds, S.U.P.E.R table, and LLM-Friendly Summary confirmed in place, the Hysen review live and updated with the same analysis, still no Hacker News thread); no facts changed.
+- 2026-11-29 - Rotation re-verification of every cited source (all alive: the repository, both READMEs, the release atom, the Hysenlabs project page, and the HN search): the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest release, and the note's claims stand as written.
 
 ## See also
 

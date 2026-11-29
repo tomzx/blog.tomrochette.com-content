@@ -4,7 +4,17 @@ generated: 2026-11-29
 governing_questions:
   - id: q26
     summary: "wire either, both, or neither of the two autoresearch lists"
+# 40 most recent digest lines here (123 older ones stay in agents/standing-decisions.md; grep it for automated-research or a member slug before deciding)
 digest_lines:
+  - "- 2026-11-29 | cross-category | a handoff's expected backlog count is checked against the source's compare diff before a class line is written | the protocols dispatch named two days of merges while the compare from the 2026-11-26 walk commit to head showed one merge and one README line"
+  - "- 2026-11-29 | cross-category | a mapped source is re-walked against membership by repository when a worker flags a row the carry-over scans missed, and the rows no digest, queue, or log ever named resolve on their standing families in one recorded line | kaushikb11/awesome-llm-agents on 2026-11-29: 109 linked repositories, 31 members by chart, 47 never-named rows resolved by family (framework tier, agent-building SDK family, security-testing hold, absorbed claw family, memory kind, out of kind, thin tail, one 404), no admission, every row named in that day's log"
+  - "- 2026-11-29 | cross-category | matrix data rows do not share one padding convention, so a scripted column insert keys on the pipe-delimited cell list of every row, not on a leading double-space prefix | the control-planes Governance and Current status rows carry single-space prefixes and were skipped by a prefix match, caught by verify_section.py before commit and redone from HEAD"
+  - "- 2026-11-29 | cross-category | a client-rendered console page can carry its prices only in its JSON-LD structured data while the visible markup is a loader, so a no-public-price reading checks the ld+json block before it stands | langbot's Cloud console read no price on 2026-10-30 and published Basic $16 and Pro $35 a month (USD, CNY, and JPY offers) in its structured data on 2026-11-29, seeding the note's Price history"
+  - "- 2026-11-29 | cross-category | linuxfr.org journal pages answer 403 to scripted fetches (webfetch and a browser-UA curl alike), so a claim about such a page grounds in the fetched page that names it as its source | the hfrance.fr write-up's source line, cited instead of the unfetched diary"
+  - "- 2026-11-29 | cross-category | a mapped source's periodic metrics commit that re-numbers rows adds no candidates when its before-and-after URL sets are equal, and a row it already carried at earlier checks can still be an unresolved candidate | kaushikb11/awesome-llm-agents a15919c5 (2026-11-29) changed 78 rows with equal URL sets, and Heym's row has stood since at least 96a6b0a (2026-11-15) with no digest line recording it before today"
+  - "- 2026-11-29 | cross-category | a broad source that revives after a dormant stretch is scanned by a README diff against its last scanned head, never by commit history, because merged pull requests keep their original commit dates | ai-for-developers/awesome-ai-coding-tools read pushed 2026-09-18 on 2026-11-27 and carried 970 merged commits two days later, 462 entries whose own dates ran back to 2026-11-23; one batched metadata pass and one Hacker News search per mid-band name resolved the backlog on 2026-11-29: twelve members sighted, thirteen admission candidates routed to kind-fit workers, the rest rejected by class (out-of-scope sections, the closed tier, the thin tail under 100 stars, and the 100-to-751 coverage hold), every entry named in that day's log"
+  - "- 2026-11-29 | cross-category | a product-name Hacker News search counts only stories about the product, so a common-word name is read against its repository name before its stories count as coverage | Nightshift, bough, AutoMode, Friday, UNCUT, Open Walnut, and Orbi returned unrelated stories on 2026-11-29 and read as zero coverage"
+  - "- 2026-11-29 | cross-category | the kandev coverage-band mechanism (a candidate below the 751-star band whose Hacker News footprint is self-submitted Show HN posts or none) applies across categories when a broad source lands a self-submitted backlog | the ai-for-developers mid band of 2026-11-29: Nightshift, PersonalJarvis, Papilot, nodecode, Rovai AI, Mixdog, skills-manager, OpenAgentd, OpenCode Mobile, Benzi, AgenC Core, Sesori, Open Walnut, Friday, UNCUT, bough, AutoMode, and ReevesAgents, all reopening on independent coverage or the band"
   - "- 2026-11-26 | cross-category | the andyrewlee 2026-11-26 batch resolves with one admission candidate and five rejections, and two member sightings | OpenComputer (diggerhq/opencomputer) routes to orchestration; Open Managed Agents, Goodboy, Persistent Agent, AppuBot, and DCC-MCP Core reject as recorded below; RocketRide and Omnara are members"
   - "- 2026-11-26 | cross-category | a listing's open-source and license claim is checked against the linked repository before any reading uses it | AppuBot's listing says open source (Apache-2.0) while its README says the source is not public and GitHub's Apache-2.0 comes from a license file beside download assets"
   - "- 2026-11-25 | cross-category | pypistats.org can answer 429 RATE LIMIT EXCEEDED to one request and answer a retry a minute later, so a 429 is waited out and retried before a figure is left on its prior dated reading | the chonkie trailing-month figure read 1,363,019 on the retry"
@@ -20,145 +30,22 @@ digest_lines:
   - "- 2026-11-25 | automated-research | a release page that answers 403 to two fetch clients while its facts stay grounded elsewhere keeps its citation with the wall recorded | the evomap-autoresearch rotation re-fetch of PR Newswire, extending the 2026-11-08 site-wall line."
   - "- 2026-11-25 | automated-research | a rotation slice note whose push lands before the run reads the new batch in the same pass as the rotation | the aris November 24 merges (PR #504 and #505) read with the rotation."
   - "- 2026-11-24 | cross-category | the second 2026-11-24 stars scan resolves one out-of-scope rejection | adnanh/webhook (12,235 stars, starred 2026-11-24T03:09:05Z) is an incoming-webhook server that runs shell commands, with no agent surface, the no-agent-story line; checkpoint advanced to 2026-11-24T03:09:05Z"
-  - "- 2026-11-24 | cross-category | the unauthenticated GitHub API limit is shared by every parallel worker on one IP and can be exhausted at run start, so GitHub facts ground through authenticated `gh api` in the same run | the retrieval run's first batch returned rate-limit errors on every api.github.com call while `gh api` answered each one"
-  - "- 2026-11-24 | cross-category | crates.io's API returns a non-JSON body to a request with no User-Agent header while the same URL answers a UA-bearing request with valid JSON, so registry re-reads carry a UA before a failed read is treated as a wall | the acp rotation re-read of the agent-client-protocol crate (5.5.1, published 2026-11-21), extending the 2026-11-07 npm registry line"
-  - "- 2026-11-24 | cross-category | Harbor's dataset registry moved to hub.harborframework.com with server-rendered dataset pages | registry.harborframework.com answers 307 to the hub, so dataset pages that read as shells on 2026-11-22 now ground their details (SlopCodeBench at version 4.0.0, 36 multi-step tasks, one step per checkpoint)"
   - "- 2026-11-24 | automated-research | q26 evidence refreshed: yibie 794 (pushed 11-23), handsome-rich 1,302 (pushed 11-23, weekly star-count ticker only), webfuse-com 2,605 (stale 09-21), AI4Scientist 194 (quiet since 11-16), WecoAI 1,079 (pushed 11-21, no additions since the 11-22 scan) | metadata-only refresh, no wiring resolved; yibie's 11-22 and 11-23 \"periodic evidence sweep\" commits added five entries in the category files (reef, raven, hermes-agent-self-evolution, SkillEvaluator, ratel), so those commits are content additions, not ticker."
   - "- 2026-11-24 | automated-research | a vendor-authored proof reads by who certified the statement: Alpöge's Riemann proof is certified by the Lean FRO and Mathlib Initiative against Mathlib's own RiemannHypothesis statement, while formal-math's vp-vnp says its statements were judged only by AI readers | the anthropic-claude-math rotation, extending the vendor-write-up caution."
   - "- 2026-11-24 | automated-research | the rotation audit's never-rotated list outranks the last_verified ordering: kapso and openresearch had no full rotation since creation and both had drifted (a leaderboard overtake, a removed README warning), so a run checks rotation_audit.py beside the work list's last_verified slice | the kapso and openresearch rotations."
   - "- 2026-11-24 | automated-research | a release that lands during the run is re-read before the note is written: Local Deep Research's 2.0.4 was on PyPI with no tag or release at the first fetch and published fourteen minutes later | the local-deep-research v2.0.4 record."
   - "- 2026-11-24 | automated-research | generated release notes can list work merged after the tag: Local Deep Research's v2.0.3 notes include commits that reached main after the November 22 tag, so the note records the tag and the notes separately and claims nothing about the package contents | the local-deep-research v2.0.3 record."
-  - "- 2026-11-24 | cross-category | the six broad sources: andyrewlee adds five entries and the other five carry over | andyrewlee's 2026-11-23 batch (#407 to #411) adds Temporality, OmegaStar, Hub by Icons8, Codealong, and MyAgents; AMO is star-count ticker only (three commits to src/data/github-stars.json) with its README, its openorchestrators.org data (src/data/orchestrators.ts, last content commit 2026-11-13), and its news content (last 2026-11-17) unchanged; hesreallyhim is ticker-only (sixteen commits, the repo-ticker SVG and CSV files only); ai-for-developers, e2b-dev, and slavakurilyak show zero commits since the 11-22 scans"
-  - "- 2026-11-24 | cross-category | the andyrewlee 2026-11-23 batch resolves with no admissions: five rejections | MyAgents (hAcKlyc/MyAgents, 597 stars, 93 forks, AGPL-3.0 plus a paid commercial license, v0.5.15 on 2026-11-22) holds below the 751 zero-coverage band and far below the assistant-runtimes member floor (the OpenAgent and comma precedents) with zero independent coverage, assistant-runtimes kind on the Cowork-desktop line and on the q#44 generalist-harness shelf; Codealong (74 stars, Apache-2.0) takes the mission-control dashboards-and-tails family as a passive supervision surface; Hub by Icons8 (24 stars, five days old, a four-commit vendor snapshot), OmegaStar (16 stars, alpha), and Temporality (14 stars) take the thin-record tail with orchestration and control-planes kind flags; all reopen on traction or independent coverage, MyAgents also on the member floor or the q#44 ruling"
-  - "- 2026-11-24 | cross-category | a routed admission is resolved only when the kind-fit category lands the note or logs a refusal with reasons; the openorchestrators.org data cross-check found two that did neither | Kortix (kortix-ai/CompanyOS, routed to orchestration 2026-11-12, 20,789 stars as of 2026-11-24) and Cloudroom (davidondrej/cloudroom, routed 2026-11-03, 1,840 stars as of 2026-11-24) have no note directory, no membership entry, and no log line after their routing lines; the rest of the site data (105 player entries) is resolved on record, its back catalog walked 2026-10-13 and the 23 slugs added since resolved by later scans"
-  - "- 2026-11-24 | cross-category | the 2026-11-24 stars scan resolves one out-of-scope rejection | mozillazg/python-pinyin (5,399 stars, starred 2026-11-22T22:17:41Z) is a Chinese character-to-pinyin library with no agent surface, the no-agent-story line; checkpoint advance to 2026-11-22T22:17:41Z"
-  - "- 2026-11-22 | cross-category | the 2026-11-22 stars scan finds nothing past the checkpoint | the newest star is the checkpoint star itself (abhinavxd/libredesk at 2026-11-21T04:48:22Z), page one reached the checkpoint on its first entry so paging stopped, checkpoint held at 2026-11-21T04:48:22Z"
-  - "- 2026-11-22 | cross-category | the six broad sources carry over with one member sighting | andyrewlee, ai-for-developers, e2b-dev, and slavakurilyak show zero commits since the 11-21 scans, hesreallyhim is ticker-only (twelve ticker commits), and AMO's single content addition (2026-11-22, #134) is the executions member switch's second listing"
-  - "- 2026-11-22 | cross-category | the coordinator's Thoth handoff resolves as a thin-record rejection | SeeleAI/Thoth (51 stars, 4 forks, one dominant author at 99 of 108 commits) has a default branch dormant since 2026-06-15, incoherent releases (thoth-plugin-final-archive 06-27, v0.0.0-mvp-beta 08-09, README badge claims v0.4.3), and zero independent coverage (plugin directories and list mirrors only), orchestration kind flag beside the mission-control adjacency with the automated-research placement named as the WecoAI section, not the kind, reopen on traction or independent coverage"
-  - "- 2026-11-22 | automated-research | q26 evidence refreshed: yibie 793 (pushed 11-22, the daily evidence-sweep ticker only) and handsome-rich 1,300 (pushed 11-16, weekly ticker only) stay active against webfuse-com 2,602 (stale 09-21) and AI4Scientist 193 (quiet since 11-16), and WecoAI 1,078 woke, pushed 11-21 21:51-21:53 UTC with its first content since 07-30 (PRs #19/#20/#21 merged, landing the AutoSR, AgonAlpha, SciΠvot, STEER, and eigh kernel entries authored 08-08 through 10-23, plus Thoth added to Implementations & Forks and accuracy numbers on the STEER CIFAR entry) | metadata-only refresh, no wiring resolved; the Thoth addition is the cross-category scanner's to resolve, the other four names already resolved or known; lists stay unwired pending q26"
   - "- 2026-11-22 | automated-research | a rotation re-verification landing the same day as an evening commit re-checks the default branch on the next run: the aide-ml note's 11-21 rotation fetched before the 21:59 UTC README cleanup landed, the work list's empty signal carrying date granularity only, so the out-of-rotation re-verification keyed on this run's pushed_at comparison caught the removed Weco product layer | the aide-ml README decoupling, extending the 2026-11-15 same-day ruling from releases to intraday commits"
-  - "- 2026-11-21 | cross-category | ai-for-developers, hesreallyhim, e2b-dev, slavakurilyak, and AMO carry over | commit histories since the 11-18/11-19 scans show no content additions (AMO and hesreallyhim ticker-only)"
-  - "- 2026-11-21 | cross-category | the 2026-11-21 stars scan resolves one rejection | abhinavxd/libredesk (3,187 stars, starred 2026-11-21T04:48:22Z) is a customer support desk with no agent surface, the no-agent-story line; checkpoint advance to 2026-11-21T04:48:22Z"
-  - "- 2026-11-21 | cross-category | the yibie handoff's two additions resolve with two rejections | ResearchForge (12 stars, 0 forks, PyPI 943/month) takes the thin-record tail with an automated-research kind flag and maker-authored-only footprint, SciΠvot (15 stars, 1 fork, dormant since 10-19, arXiv 2610.21082) takes the zero-adoption floor with the evaluation-review benchmark routing and the member-Agon org-sibling relationship recorded; both reopen on traction or independent coverage"
-  - "- 2026-11-21 | cross-category | the andyrewlee 2026-11-20 addition resolves with no admissions: Trina AX's second listing carries the 2026-11-20 control-planes thin-tail rejection by mechanism | trina-app/trina-ax re-sighted at 94 stars (2026-11-21) with coverage still zero, surfaces kind on the workspace listing"
-  - "- 2026-11-21 | cross-category | the ReviewBench board's third-party top entries (OhMyBug, intent-review-agent) stay evidence inside the reviewbench note, not code-review entrants | the registration names resolve to no repository (guessed paths 404, name search returns no reviewer product), so no citation bar is testable; reopen when a repository or product site becomes resolvable"
-  - "- 2026-11-21 | automated-research | q26 evidence refreshed: yibie 793 (pushed 11-21, the daily evidence-sweep cadence, plus two additions since the 11-20 scan, ResearchForge added 11-20 and SciΠvot merged 11-21, the cross-category scanner's to resolve) and handsome-rich 1,299 (pushed 11-16, weekly star-count ticker only) stay active against webfuse-com 2,601 (stale 09-21) and WecoAI 1,078 (stale 07-30); AI4Scientist 193 (pushed 11-16, resolved 11-19) | metadata-only refresh, no wiring resolved"
-  - "- 2026-11-21 | automated-research | a work list's last_release field newer than the note's recorded release head flags a missed release even when the signals array is empty: the generator's list said kapso v0.9.5 while the note verified 11-18 recorded v0.9.4, the release having shipped 13:07 UTC after that run's fetch, so the generator's release-versus-verified comparison read empty; compare the two fields at every volatile pass | the kapso v0.9.5 correction, extending the 2026-11-18 same-day ruling"
-  - "- 2026-11-21 | automated-research | a volatile pass keyed on pushes and releases misses coverage that arrives mid-window: kapso's Show HN launch thread opened 11-12 between two passes that both re-read releases and neither re-ran the footprint search, so a note's coverage claims re-run with its volatile pass when a maker-side signal (a launch badge commit) or a footprint older than the window says otherwise | the kapso Show HN correction"
   - "- 2026-11-20 | automated-research | a recorded fetch wall re-attempts at rotation: the NEJM AI DOI recorded 403 (Cloudflare) at the 2026-10-15 creation fetch returned 200 with citation metadata through this run's client | the data-to-paper rotation, extending the 2026-11-15 tool-blocking re-attempt line"
-  - "- 2026-11-20 | automated-research | q26 evidence refreshed: yibie 793 (pushed 11-20, first push since the 11-19 scan) and handsome-rich 1,299 (pushed 11-16) stay active against webfuse-com (stale 09-21) and WecoAI (stale 07-30) | metadata-only refresh, no wiring resolved"
-  - "- 2026-11-19 | cross-category | the 2026-11-19 stars scan resolves one rejection | boyter/scc (8,887 stars, starred 2026-11-18T06:13:34Z) is a SLOC and complexity counter with no agent surface, the no-agent-story line; checkpoint advanced to 2026-11-18T06:13:34Z"
-  - "- 2026-11-19 | cross-category | the AI4Scientist 2026-11-13 and 11-16 commits are one addition, AutoResearch, rejected on the thin-record line | autoresearch.me is a private-beta hosted platform (administrator approval, credits, no public code) with zero coverage; reopen on public access or coverage"
-  - "- 2026-11-19 | cross-category | the andyrewlee 2026-11-15 and 11-18 batches resolve with one admission routed and six rejections | Switch (sandbox-quantum/switch, 4,587 stars, Apache-2.0 + Commons Clause, SandboxAQ-backed) clears the bar and routes to executions on the centaur/airut chat-bridge line; summon 60, Sikemux 35, Brigade 15, Kombinat 16, jinka 19, aisync 48 reject below-band or on the thin tail with kind flags; Loom, Althar, kwant carries, Atomic Agent a member sighting"
-  - "- 2026-11-19 | cross-category | the AMO 2026-11-16 to 11-17 changes are member news, not entrants | zeroshot the software-factory member's second listing and the T3 Code article the orchestration member's own; star-count commits are ticker"
-  - "- 2026-11-19 | cross-category | ai-for-developers (newest content 2026-09-18), hesreallyhim (ticker-only through 11-19, content last added 2026-10-22), e2b-dev (newest 2026-08-21), and slavakurilyak (newest 2026-10-04) carry over unchanged | commit history shows no content additions since their last resolved scans"
   - "- 2026-11-18 | automated-research | a refresh describing post-release work expires when the release ships the same day after the fetch, not only when pushed_at equals the verification date: the 2026-11-15 local-deep-research refresh read v2.0.1 preparation in the morning and the release published 19:42 UTC that evening, so the same-day rule keys on intraday timing | the local-deep-research v2.0.1 correction"
   - "- 2026-11-18 | automated-research | an open-source harness claim dies with its repository: OpenGauss's removal from the math-inc org (leaving a 0-star unlicensed Tkyle9439 mirror) beside the math.inc opengauss and formalqualbench page removals leaves the audited 8-of-23 run unrepeatable from the vendor, with the FormalQualBench repository carrying the reproducible part | the math-inc-gauss rotation, the auditable-layer thinning"
-  - "- 2026-11-18 | automated-research | a closed product's own pages drifting (product page, newsroom, case-study roster) is a rotation signal equal to a release: eleven days after the harmonic-aristotle note's last full re-fetch the surfaces had gained a Rust expansion, two engineering posts, and a new testimonial | the harmonic-aristotle rotation re-verification"
-  - "- 2026-11-18 | automated-research | q26 evidence refreshed: yibie 793 (pushed 11-18, ticker commits only) and handsome-rich 1,298 (pushed 11-16, star counts plus entry-metadata enrichment) stay active against webfuse-com 2,596 (stale 09-21) and WecoAI 1,078 (stale 07-30); AI4Scientist 188 gained content additions 11-13 and 11-16, the cross-category scanner's to resolve | metadata-only refresh, no wiring resolved"
-  - "- 2026-11-15 | cross-category | an above-band kanban-plus-worktree candidate whose footprint is maker-disclosed social posts, directories, and vendor compare pages holds below the coverage band (kandev 1,131 and the directories-only agent-teams sighting both resolved on it) | the kanban-cluster wave resolution, applying the amux/kwant coverage-quality reading to self-submitted Reddit and X coverage"
   - "- 2026-11-15 | automated-research | a note's recorded paper byline re-reads from the fetched paper version at rotation instead of carrying the creation-time reading: the 2026-10-12 evomap-autoresearch byline (Yiming Ren, Junjie Wang as co-leads) is not on the arXiv v4 header, which lists Xiang Liu, Qumeng Sun, Bruno, Xiao Zhang, and Jiahao Li with Haoyang Zhang the sole project leader | the evomap rotation re-verification correction, note and matrix operator cell fixed the same run"
   - "- 2026-11-15 | cross-category | a 403 from one fetch tool while a plain curl of the same URL returns 200 is tool-specific blocking, not a site wall: re-attempt through another client before recording a wall or replacing the source | the mashable reference in the openai-for-science rotation, extending the 2026-11-08 504-via-API and 2026-11-13 wall-class rulings"
-  - "- 2026-11-15 | cross-category | OpenWorker (andrewyng/openworker, 19,263 stars as of 2026-11-15, MIT, active, v0.3.1 plus skills-v0.1.0-beta.2) holds on the generalist-harness shelf: a desktop AI coworker plus harness SDK whose coding support is one mode among several, riding the open q#44 generalist-harness question beside the q#13/q#14 runtime shelf lines, the openhuman pattern | surfaced inside the Ng note via The Batch 379, screened at coordinator level; reopen on the owner's ruling or a coding-first repositioning"
-  - "- 2026-11-15 | cross-category | a pushed_at equal to the note's last-verified date can hide a same-day material release that landed after the run's fetch, so a note whose recorded state is a day behind the pushed date gets its default branch re-checked even with an empty signal flag | the protocols worklist carried no released flag for Poppy (last_pushed 2026-11-14 = last_verified 2026-11-14) while 1.0 was published and frozen that day, caught this run by re-checking the commits"
-  - "- 2026-11-15 | cross-category | a database vendor's agent-memory server built on its own storage (ClickHouse/loom keeps agent memory, documents, and a code index in ClickHouse) is the vendor's agent-surface push, a memory-kind candidate, not a retrieval entrant | the awesome-rag-production 2026-11-14 addition routed to memory, report-only from retrieval; the 2026-11-15 re-sighting held the below-floor rejection"
-  - "- 2026-11-15 | cross-category | an article-level 403 with the domain root serving 200 is a per-page bot wall, not a dead source, when an alternate fetcher reads the page in full, so the citation stands with the wall and the working fetch path recorded | the roo-code rotation re-fetch of thenewstack.io (curl 403, webfetch full text), extending the 2026-11-08 site-wall and 2026-11-13 server-trouble lines"
-  - "- 2026-11-15 | cross-category | the AMO 2026-11-13 to 11-15 additions resolve with no admissions | Althar (AltharIDE/althar, 15 stars as of 2026-11-15, Apache-2.0, two months old, weekly release train to v0.8.0, zero independent coverage) rejects on the thin-record tail with an orchestration kind flag beside the Orca, Gas Town, and Helmor cohort, reopen on traction or independent coverage"
   - "- 2026-11-14 | automated-research | a volatile refresh's post-release-commit reading expires when the next release ships: the commits the 2026-11-11 openresearch refresh described as post-v0.2.26 work shipped inside v0.2.27 two days later, so a refresh describing post-release work re-checks the newest release's notes the same pass | the openresearch v0.2.27 correction"
-  - "- 2026-11-14 | cross-category | a release list flooded by nightly and per-commit builds hides stable tags past the pagination window, so a stable-tag claim grounds through the releases/tags endpoint | langchain-ai/open-swe's 100 most recent releases were all prerelease desktop builds while desktop-v0.3.15 and desktop-v0.3.16 (2026-11-08, 2026-11-09) sat outside the list, extending the 2026-11-08 API-grounding line"
-  - "- 2026-11-14 | cross-category | repositories under the ai-openshell organization are the OpenShell member's own migration surface (SDKs, drivers, and tooling moving from NVIDIA/OpenShell per the 2026-11-10 CNCF Sandbox donation), not new entrants | pre-resolves the org-migration wave the scanner will surface"
-  - "- 2026-11-14 | cross-category | a benchmark authored by a vendor to score its own product carries the self-scoring flag when routed (memory-bench by Dawnmere's makers scores Dawnmere) | extends the DolphinBench vendor-run-benchmark line into entrant routing: benchmark-kind candidates keep routing to evaluation-review with the self-scoring relationship recorded in the flag"
-  - "- 2026-11-14 | cross-category | pypistats.org's last-month figure can freeze for weeks and then arrive as a jump (chonkie 1,255,276 served unchanged 2026-10-06 through 2026-11-12, now 1,500,669; docling 2,909,751 served unchanged 2026-10-07 through 2026-11-12, now 4,037,393 with the pepy badge corroborating at 4M), so a flat download reading is not a stable reading; cite the fetch date and expect the refresh as a discontinuity | the retrieval volatile pass on the two flagged members, extending the 2026-10-27 stale-endpoint and 2026-11-05 npm-backfill lines to pypistats"
-  - "- 2026-11-14 | cross-category | the q26/q114/q118/q121/q111/q116/q126 evidence refresh reads yibie 795 (pushed 11-14, maintenance commits only) and handsome-rich 1,292 (pushed 11-13, stale-entry refresh) against webfuse-com 2,591 (stale 09-21) and AI4Scientist 188 (pushed 10-28), deep-research largest DavidZWZ 875 (stale 07-23), awesome-system-one 60 pushed 11-12 (+19-entry sweep, Gemini Decisions API entry), awesome-jev head 2,585 pushed 11-14, AnotiaWang 715 pushed 11-13 (Umpirix, OnlyRead), cuihuan gateway 156 and mahmoudsajjadi coding-tools 15 both pushed 11-13, kyrolabs/awesome-ade 27 pushed 11-11 | metadata-only refresh of the owner-call evidence, no wiring or mapping resolved, no content scan of the unwired lists' additions performed"
-  - "- 2026-11-13 | cross-category | a domain serving 500s on the cited page, its sibling pages, and the root is server-side trouble, not a dead source, so keep the citation, ground the fact through an alternate fetched endpoint, and record the wall in the run's record (neurips.cc class, extending the 2026-11-08 bot-wall and 2026-11-01 unfetchable-page lines) | the MLR-Bench rotation re-fetch hit 500s on the poster page, the search page, and the domain root while the OpenReview API returned the same NeurIPS 2025 D&B poster record"
-  - "- 2026-11-13 | cross-category | openai.com serves a site-wide 403 bot wall (plain and browser-UA fetches blocked, the domain root included), so its wind-down-post citation stands with the wall recorded and the November 12 extension update grounded by fetched captures quoting it | the cursor rotation re-fetch, extending the 2026-11-08 helgilibrary class ruling"
-  - "- 2026-11-13 | cross-category | the andyrewlee 2026-11-12 batch resolves with no admissions | kraft 13 and mindflock 15 thin-record tail with orchestration kind flags, claude-bulkhead 34 the control-planes guard family at thin record, commonly a member sighting, herdr-app/herdr-core fold into the herdr note on the derivatives ruling"
-  - "- 2026-11-13 | cross-category | the AMO 2026-11-12 to 11-13 additions resolve with no admissions | kwant 557 holds below the 751 band on the amux coverage-quality reading (zero independent HN coverage found), madsalt rejects as a services listing with no repository, scalekit's second listing carries the enterprise-auth ruling, kraft a cross-list duplicate"
-  - "- 2026-11-13 | cross-category | yibie and handsome-rich pushes since their last scans are ticker and maintenance only | periodic evidence sweep, stale-entry refresh, and weekly star-count commits carry both q26 candidate lists without a sweep"
-  - "- 2026-11-13 | cross-category | q26/q114/q118/q121 evidence refreshed | autoresearch set reads yibie 795 and handsome-rich 1,288 pushed 11-13 active against webfuse-com 2,591 (stale 09-21), WecoAI 1,077 (stale 07-30), AI4Scientist 188 (pushed 10-28); deep-research unchanged (DavidZWZ 875, stale 07-23, paper or prompts content); awesome-system-one 59 pushed 11-12; gateway list 156 and coding-tools list 15 pushed 11-12, both below the wired sources' floor"
-  - "- 2026-11-12 | cross-category | the andyrewlee 2026-11-08 additions resolve with no admissions: mixpeek/amux 557 holds below the 751 band on the Deputies coverage-quality reading (2-point self-submitted Show HN, vendor App Store and site, directories only), Sesori 141 takes the mission-control tail, AgenC Core 131 and dsh-super-agent 19 take the thin-record tail with kind flags, and the thirteen smaller entries reject below-band or as wrapper tooling | one wave, the 751 zero-coverage floor and standing families re-resolve them in a single pass"
-  - "- 2026-11-12 | cross-category | the AMO 2026-11-09 to 11-11 additions resolve with one admission: Kortix (kortix-ai/CompanyOS, formerly suna, 20,663 stars as of 2026-11-12, Elastic License 2.0, active, kortix.com and relaunch coverage fetched) clears the bar and routes to orchestration on the platform-tier Dify precedent, Reliant (77 stars, BSL 1.1) holds below-band, Caprock and Orchestrator.inc are second listings | the suna-to-CompanyOS rename and the non-OSI license belong in the note"
   - "- 2026-11-12 | cross-category | the yibie sweep's 2026-11-09 to 11-12 additions resolve with one already-covered listing and seven rejections: SuperARIS is the aris note's own sibling fold, the anthohunt quartet takes the thin-record and content rulings, and the two skills take the single-skill exclusion | list stays unwired pending q26, resolutions proceed regardless"
-  - "- 2026-11-12 | cross-category | andyrewlee/awesome-system-one is alive and actively curated (57 stars, pushed 2026-11-10, a 30-entry alphabetical audit pass plus named additions Ainvest-Decision-27b, REAX 1.3, FlexDM-LoRA 2.1, Turion Jev 31B, SGLang, Unsloth, LLMRouterBench, RouterEval), still unwired pending q118 | liveness re-check the dispatch asked for"
-  - "- 2026-11-12 | cross-category | q15/q26/q114 evidence refreshed: ai-boost 5,133 pushed 11-12 and varun1505 95 pushed 11-09 stay active, the awesome-jev name grows six to ten titled lists (new: kydlikebtc 602, awesome-typesafe-jev 616, Amal-David 247, AppitStudio 114; head yibie 2,577 pushed 11-12), the autoresearch lists read yibie 795 and handsome-rich 1,286 active against webfuse-com and WecoAI months stale and AI4Scientist 188, and deep-research lists stay paper or prompts content none above the bar | evidence-only refresh, wiring questions remain owner calls"
-  - "- 2026-11-12 | cross-category | npm download citations verify the package name against the subject repo's package.json first, because the unscoped name can be an unrelated project | the unscoped concord-mcp npm package is a 7-version project parked at 0.7.0 (238 downloads in the same window the scoped @concord-ai/concord-mcp read 3,618)"
   - "- 2026-11-11 | automated-research | a merged side branch flips a default-branch liveness verdict, so a quiet-on-main reading is re-checked at every volatile pass, not carried forward: autokernel's blackwell branch merged into main November 8 with a November 9 prefill landing, inverting the 2026-11-08 quiet-on-main record | the autokernel correction"
   - "- 2026-11-11 | cross-category | a dead HN Algolia citation re-grounds on title keywords (query=Robin multi-agent returned both cited Robin threads) and a created_at_i date window with a points floor surfaces threads a loose query silently drops (created_at dates return zero hits; timestamps work) | the futurehouse-robin rotation re-fetch, extending the 2026-10-31 loose-query ruling"
-  - "- 2026-11-11 | automated-research | yibie/awesome-autoresearch pushed 2026-11-11 (794 stars), its first push since the 2026-11-08 scan; additions are the cross-category scanner's to resolve and the lists stay unwired pending q26 | the q26 list liveness re-check"
-  - "- 2026-11-08 | cross-category | a 403 that also covers the domain root under a browser UA is a site-wide bot wall, so the citation stands with the wall recorded and no source replacement (helgilibrary.com class), extending the 2026-11-07 O'Reilly page-wall line | the jetbrains rotation re-fetch of helgilibrary.com/companies/jetbrains"
-  - "- 2026-11-08 | cross-category | the 2026-11-08 stars scan resolves one owner-tools rejection | TomzxCode/openchamber-loaded-skills (1 star, created 2026-11-08) is an OpenChamber extension, the owner-tools family and the member-extension ecosystem-evidence mechanism both apply; checkpoint advanced to 2026-11-08T06:11:27Z"
-  - "- 2026-11-08 | cross-category | andyrewlee/awesome-system-one is the first credible dedicated decision-model list and stays unwired pending q118 | 49 stars as of 2026-11-08, pushed same day, website-backed, andyrewlee curation; entries cross-check to hybrid-execution members, names already recorded inside member notes as board evidence, and the applications-and-runtime-bridges family"
-  - "- 2026-11-08 | cross-category | the AMO 2026-11-07 addition is member news, not an entrant | the Dify 1.19.0 catch-up (release 2026-11-04: nested workflow tracing, portable Workflow Tools, batch agent file uploads, skill management through OpenAPI and difyctl) is orchestration's dify volatile signal"
-  - "- 2026-11-08 | cross-category | q15/q26/q114 dedicated-list evidence refreshed | ai-boost harness-engineering active (5,095, pushed 11-07) against stale walkinglabs (4,653); varun1505 software-factories active (83, pushed 11-05); the awesome-jev name now holds six lists (OmniJev gallery 484 pushed 11-08 the new one); both named autoresearch lists stay months stale against yibie (794, pushed 11-08), handsome-rich (1,280, pushed 11-02), and AI4Scientist (187); deep-research lists are paper collections or prompts content, none above the bar"
-  - "- 2026-11-08 | cross-category | github.com releases and issues HTML pages intermittently serve 504 to scripted fetches while the API endpoint returns the same resource, so keep the citation and ground the facts through the API fetch | the hcom and helmor rotation re-fetches; extends the 2026-11-01 unfetchable-page ruling"
-  - "- 2026-11-08 | automated-research | the 2026-10-29 InternAgent insertion also transposed the Lean row, shifting Harmonic Aristotle's Yes onto InternAgent, and the 2026-11-07 column fix wrongly recorded that row as unaffected because its two adjacent cells both read as plausible No cells | found by re-checking every non-No cell in the row against member notes; adjacent near-identical cells hide transpositions from both count-based and plausibility-based checks, so the one-distinctive-cell rule needs a distinctive cell per row, not per sampled row"
-  - "- 2026-11-08 | automated-research | a third credible autoresearch list appeared (handsome-rich/Awesome-Auto-Research-Tools, 41 projects) and stays unwired pending q26's ruling on the two existing autoresearch lists | microsoft/RD-Agent (15,281 stars, MIT, pushed 2026-10-21) is the head candidate if wired"
-  - "- 2026-11-07 | cross-category | agentastic.dev rejects on the thin-record tail: closed product, no public code repository (org holds a 1-star homebrew tap and a 0-star quickstart), an 11-point January Show HN, zero coverage since | resolves the surfaces worker's terminal-family routing report"
-  - "- 2026-11-07 | automated-research | matrix membership checks must verify cell content per column, not just cell counts: the 2026-10-29 InternAgent insertion transposed the Harmonic Aristotle and InternAgent cells across seven rows while every row kept its 35-cell count and the header stayed sorted | caught by the one-distinctive-cell-per-column rule; the Lean row's identical No cells hid the pattern from count-based checks"
   - "- 2026-11-07 | automated-research | a repository-level pushed_at on a side branch does not reopen a note whose Status records default-branch activity: autokernel's 2026-11-05 and formal-math's 2026-11-01 pushes were side-branch only, both default branches ending at the dates their notes already record | extends the 2026-11-01 default-branch rule from liveness reads to the signal pass itself"
-  - "- 2026-11-07 | cross-category | O'Reilly library pages serve a 403 bot wall to non-browser fetches (curl and webfetch both blocked while the URL is valid in browsers), so keep the citation, state the wall in the run's Changes, and do not replace the source | the hamel-husain rotation re-fetch of oreilly.com/library/view/evals-for-ai/9798341660717/"
-  - "- 2026-11-07 | cross-category | directory listings behind Vercel security checkpoints (everydev.ai class) cite the search-result record that names the listing when unauthenticated fetches 429, on the OpenReview wall precedent | the PandaCode EveryDev.ai listing cited this way this run"
-  - "- 2026-11-07 | cross-category | PandaCode (aicodeking/pandacode) clears the bar and routes to orchestration on the standalone-ADE line above the 2026-11-01 wave floor | 1,109 stars as of 2026-11-07, daily release train, MIT-plus-fork-attribution license, MindStudio and cnblogs third-party writeups"
-  - "- 2026-11-07 | cross-category | LazyMind (LazyAGI/LazyMind) held out-of-scope pending an owner ruling on knowledge-work skill runtimes | no claiming category after kind declines (skills scope excludes runtimes, not multi-agent orchestration, plugin-into-harness is ecosystem evidence); pctx precedent"
-  - "- 2026-11-07 | cross-category | the andyrewlee 2026-11-05 additions resolve with one admission, one hold, and five below-band rejections; deja-vu and Orchestrator.inc are already-covered listings | caprock 41, devthrottle 110, antumi 97, claudette 87, prometeu 64 stars, all zero-coverage while the tier question is open"
-  - "- 2026-11-07 | cross-category | the 2026-11-06 stars scan pair rejects on the no-agent-story line | spiffe/spire and HewlettPackard/py-spiffe are workload identity infrastructure with no agent surface"
-  - "- 2026-11-07 | cross-category | npmjs.com package pages serve a bot wall to plain fetches, so registry.npmjs.org grounds package facts | hit on the oh-my-codex rotation, website 403 while the registry endpoint returned 200; extends the 2026-11-01 unfetchable-page ruling"
-  - "- 2026-11-06 | cross-category | the coordinator's 2026-11-05 handoffs resolve with one admission in scope and two routed flags | open-swe (langchain-ai/open-swe, README rebranded to Robin, 11,177 stars, MIT) clears the bar and routes to software-factory on its self-described issue-to-PR factory line (SuperPlane precedent); centaur (paradigmxyz/centaur, 1,422 stars, license verified dual MIT/Apache-2.0) routes to executions on the Airut Slack-to-sandbox precedent"
-  - "- 2026-11-06 | cross-category | multi-agent coordination meshes for coding agents (pub/sub spaces, spawn, workflow languages, consoles) are orchestration-kind, not protocols, and stay out below the admitted tier | Cotal (Cotal-AI/Cotal, 381 stars, Apache-2.0) rejected on it; its open-standard framing carries one vendor implementation, no conformance suite, and a 2-point HN story"
-  - "- 2026-11-06 | cross-category | a young single-vendor protocol suite with one same-company implementation clears the ANP/PIC bar only with exceptional spec form (anchored artifacts, conformance corpus, archived versions, or multi-party implementations) | AMP (agentmessaging/protocol, 37 stars, v0.1.2-draft, providers coming soon) rejected on it; reopen on a second implementation, an adopted provider, or coverage"
-  - "- 2026-11-06 | cross-category | MCP tool servers providing shared work-state and cross-harness messaging are utility layers, not protocols, whatever their coordination ambition | Get-Concord-AI/concord-mcp (978 stars, MIT) rejected on it as the alternate court"
-  - "- 2026-11-05 | cross-category | agent SDKs with opt-in OTel tracing export are framework-kind, not evaluation-review | Cognipeer/agent-sdk (7 stars, MIT, pushed 2026-11-03) from the awesome-agent-observability 2026-11-03 additions exports GenAI spans through an otlpSink plugin but judges nothing; flagged for orchestration or harnesses routing"
-  - "- 2026-11-05 | cross-category | MCP gateways that check tool calls against per-agent contracts and hold writes for approval gate behavior, not output quality | recued/recued (2 stars, AGPL-3.0, self-hosted over mail, calendar, files, and CRM) from the same 2026-11-03 additions is not an evaluation instrument; flagged for protocols or executions routing, thin record regardless"
-  - "- 2026-11-05 | cross-category | automated ticker and star-metrics commits do not churn a source for carry-over; only content-addition commits count | hesreallyhim committed eight times a day of ticker data while its last content addition stayed 2026-10-22"
-  - "- 2026-11-05 | cross-category | enterprise auth/connectors platforms marketed at agents (Scalekit class) reject as out of scope | no category owns generic auth infra"
-  - "- 2026-11-05 | cross-category | npm's dated-window download counts backfill upward days later, so weekly-figure citations carry the fetch date | openqodex's October 25 to 31 week read 1,276 on 2026-11-01 and 1,471 on 2026-11-05 with no release in between"
-  - "- 2026-11-05 | automated-research | OpenClaw-ecosystem research IDEs and ResearchClaw variants stay ecosystem tails (dr-claw 1,199 stars, sciClaw, ScienceClaw, research-claw, ResearchClaw x2) | the 2026-10-23 single-harness-port family covers them; none shows independent coverage; dr-claw's activity is the only reopen signal to watch"
-  - "- 2026-09-16 (ruled 2026-08-22) | cross-category | vendor sibling products fold into the sibling note by default | gemini-cli/Antigravity set it; applied to oh-my-pi, Codex App, OpenCode Desktop, Warp Factories, LiteParse, cursor CLI and routines; oh-my-pi left the fold on its own bar clearance 2026-10-10"
-  - "- 2026-09-16 | automated-research | closed capability-research instruments qualify where no self-hostable runtime exists | Pion placed here over assistant runtimes"
-  - "- 2026-10-22 | cross-category | npm weekly download figures carry zero-day gaps, so adoption claims prefer the trailing-month window | context7's npm week to 2026-10-18 reported 482,795 with three zero days inside the window while the trailing month read 2,640,895"
-  - "- 2026-10-22 | cross-category | notch supervision surfaces, passive notification and approval-forwarding UIs over orchestration members, reject as tails under the mission-control dashboards-and-tails family | perch (asafofer/perch, 22 stars, zero coverage) held on it"
-  - "- 2026-10-22 | cross-category | guides, cookbooks, prompt references, and pattern collections are content, not tools, and stay unprofiled regardless of scale | the unmatched broad-source tail (claude-howto 42.5k, claude-code-system-prompts 13k, loop-engineering 11.6k, infrastructure-showcase 10k) reads out on it"
-  - "- 2026-10-23 | automated-research | single-harness personal autoresearch ports with no independent coverage stay unprofiled | the webfuse-com/awesome-autoresearch scan's pi/mlx/webgpu/sudoku-class tail read out on it"
-  - "- 2026-10-23 | cross-category | benchmark and evaluation-harness repositories are not research loops and route to evaluation-review | the webfuse-com scan surfaced mle-bench, AgentBench, MLAgentBench, ML-Bench, and mlrbench"
-  - "- 2026-10-23 | automated-research | dormant members below 500 stars with no independent coverage close until new coverage lands, per the concord-and-huzzah rule | applied to Sibyl-Research-Team/AutoResearch-SibylSystem, MLR-Copilot, ResearchAgent, ML-Agent, autoresearcher, self_improving_coding_agent"
-  - "- 2026-10-25 | automated-research | a member repository's transfer into an institutional organization is a recorded note fact, with the star-history chart and references moved to the canonical path the same run | AutoSci moved from skyllwt to PKU-DAIR (the Peking University DAIR lab of senior author Bin Cui), old URLs redirect and the README still points at them"
-  - "- 2026-10-25 | cross-category | the andyrewlee 2026-10-24 addition bdots holds on the assistant-runtimes absorbed runtime family (renamed upstream to fayazara/coworkers 2026-10-28, 306 stars, the rejection carries by mechanism) | a Cloudflare-native personal multi-bot runtime, the cloudflare-os slot; zero independent coverage, reopen on q#13, OpenClaw-class scale, or coverage"
-  - "- 2026-10-25 | cross-category | the ai-for-developers list's Code Review section resolved in full (twenty-two entries, all rejections or already-covered); its remaining sections and the other broad sources' back catalogs get a one-off unresolved-entries walk | the 2026-10-25 sweep found ten never-resolved entries hiding in a source the scanner reads, so carry-over-on-commit-history misses back-catalog entries"
-  - "- 2026-10-23 | cross-category | the andyrewlee 2026-10-22 additions resolve on standing families | Delegatus on the thin-record tail, deepseek-harness-action as wrapper tooling on an unprofiled subject, Harness by Autonomous routed to orchestration on the standalone-ADE precedent (admission resolved by the next run)"
-  - "- 2026-10-26 | cross-category | star-history chart markup: only the dark source in a picture block carries theme=dark, never the light source or the img fallback | coordinator handoff; the 2026-10-25 pass fixed the img fallbacks but left light sources carrying theme=dark across five categories, all fixed 2026-10-26"
-  - "- 2026-10-26 | cross-category | a subject board's page drifting under an unchanged revision number counts as a signal and re-verifies board-citing notes out of rotation | the jev rotation re-fetch found JevBench v1.7.48 grown from 220 to 227 ranked open-weights and 47 to 48 API rows since the 10-25 fetch"
-  - "- 2026-10-26 | cross-category | Hugging Face download counts are rolling-window figures that swing both ways, so rotation refreshes them with a fresh as-of date and reads no trend into a swing | decider-2b read 334,268 on 10-18 and 164,599 on 10-26 with no release in between"
-  - "- 2026-10-27 | cross-category | npm's point/last-month downloads endpoint can serve a stale window (June reads on October 27 across harnesses, protocols, and context engines), so refreshes use dated-range queries (api.npmjs.org/downloads/point/<start>:<end>) and range sums whenever the point response's window dates lag today | ag-ui, repomix, copilot-cli, and bullet all read stale or wrong figures from point endpoints before range sums corrected them"
-  - "- 2026-10-27 | cross-category | run-recording, replay, and causal-analysis repositories are session-analytics kind, not evaluation-review | Psionic-labs/Agent-Causality and MSKazemi/novafabric routed there; they re-run and slice recorded runs, they judge nothing"
-  - "- 2026-10-29 | automated-research | the InternScience org scan resolves with one admission, one sibling fold, and the benchmark route | InternAgent admitted with MLEvolve folded in as its optimization subsystem; Dolphin, DiscoveryOS, and Virtual-Scientists closed on the dormant-below-500 rule until coverage lands; SGI-Bench routed to evaluation-review on the benchmark family"
-  - "- 2026-10-28 | cross-category | the andyrewlee 2026-10-27 additions resolve on standing families and one handoff | hotline and open-walnut on the thin-record tail, agentglass on the mission-control tail, Scalekit on the closed-tier line, Speakeasy Gram on the MCP-platform kind (superseded by its 2026-11-05 admission), CAO (awslabs/cli-agent-orchestrator, 1.5k) handed to orchestration on the OpenHarness precedent"
-  - "- 2026-10-28 | cross-category | the six broad sources' back catalogs are fully walked and carry-over-on-commit-history gaps are closed | 950 never-matched entries resolved in one pass: 93 dead links, the rest on standing families; the largest new records read onto open questions (andrej-karpathy-skills 225.6k content, archify 90.6k single skill, learn-claude-code 79.4k content, claude-hud 28.9k tail, claude-obsidian 15.9k memory-kind handoff)"
-  - "- 2026-10-28 | cross-category | same-kind multi-agent frameworks below the admitted tier's adoption stay out while the tier question is open | swarms 7.3k, agency-swarm 4.6k, langroid 4.1k rejected on it; ChatDev 34.6k (active 2.0) handed to orchestration as the one scale-and-activity exception"
-  - "- 2026-10-28 | cross-category | the Ralph-loop cluster is wrapper tooling on the claude-code member, ecosystem-evidence kind | ralph-claude-code 9.7k is the head; pattern writeups are content under the 2026-10-22 ruling"
-  - "- 2026-10-31 | cross-category | HN Algolia search citations need the query re-checked at re-fetch, because loose query strings silently stop matching while the cited threads still exist | the bernstein reference (query=bernstein.run&tags=story) returned zero hits while query=bernstein&tags=show_hn returned the cited 1-point Show HN; the claim stood, the URL no longer grounded it"
-  - "- 2026-10-31 | cross-category | the andyrewlee and AMO 2026-10-29 to 10-31 additions resolve on standing families | nine thin-record tails held (wsp, volt, borg, lookout, pohunek, yardlet, MercuryCLI, Aixle Flow, sorcerer), alchemist-coder's AMO-wave rejection carried by mechanism on the second listing, herdr-core and herduck folded into the herdr member as ecosystem evidence"
-  - "- 2026-11-01 | cross-category | the AMO 2026-10-30 to 11-01 additions resolve with one thin-tail rejection and two already-covered listings | Joxo (89 stars, closed-source hosted, plugin-only repo, zero coverage) rejected on the thin-record tail; the #97 Google AX listing is the orchestration ax member's own repository and #99 is a Herdr entry upgrade, no membership change"
-  - "- 2026-11-01 | cross-category | OpenReview forum and API pages serve a bot-check wall to unauthenticated fetches, so venue-acceptance claims cite the fetched page that records the citation instead of the unfetchable forum URL | the EvoSkill rotation grounded the Agent Skills '26 workshop acceptance (ACM CAIS 2026) in the fetched v2 branch README after openreview.net/forum?id=i4b4As7RFX and its api2 endpoint both returned the verification wall"
-  - "- 2026-11-01 | cross-category | a repository-level pushed_at can move on side-branch pushes while the default branch sits dormant, so a pushed date read as a liveness signal checks the default branch's latest commit | hermes-gate's 2026-10-29 push was a dependabot bump with the default branch quiet since 2026-09-29; kiln, kitaru, and ReviewBench showed the same pattern this run"
-  - "- 2026-11-01 | automated-research | ARIS's mainline skill count reads as skills/ directories carrying SKILL.md, not the raw directory count | the raw listing holds 91 directories (skill packs and shared-references bundles included) while 87 carry SKILL.md, so reading 91 as a correction of the recorded 87 would be wrong"
-  - "- 2026-11-01 | cross-category | portofcontext/pctx closed out of scope with no claiming category after four kind declines (sandboxing, protocols, executions, hybrid-execution) | the Code-Mode tool-execution substrate question queued for the owner on the heretic precedent"
-  - "- 2026-11-03 | cross-category | the andyrewlee 2026-11-02 additions resolve with two admissions routed and three rejections | kanzo (921 stars, board plus MCP) routed to task-management, Cloudroom (1,311 stars, GUI built on the bb member) routed to orchestration on the standalone-ADE line, Friday (29), Agora (5), and TaskHandoff (5) rejected on the thin-record below-band line while the tier question is open"
-  - "- 2026-11-03 | cross-category | the 2026-11-01 protocols handoff resolves one admission and one rejection | Personal Agent Protocol (Sierra and Meta with Genesys, Instinct, Rocket, Shopify, Stripe, Walmart; HN 9 points) clears the bar with the unshipped v0.1 spec as its Status fact and beri.net as the critical source; toqprotocol/toq (6 stars, pushed 2026-03-18, 0-comment Show HN) fails on the thin dormant record, reopen on traction or coverage"
-  - "- 2026-11-03 | cross-category | reading and book tools reject on the no-agent-story scope line regardless of stars | tudorms/BookScan (2 stars, dormant) and bookorbit/bookorbit (6,104 stars) serve readers, not engineers working with agents; the browser-automation precedent holds at scale"
-  - "- 2026-11-03 | cross-category | the matrix contract's header width means cell-count parity, not character width; sourced cells are never truncated to fit a column's padding, a longer cell leaves its row wider | the retrieval worker's 2026-11-03 ruling request; every recent commit already keeps each row's own width stable"
-  - "- 2026-11-03 | cross-category | jackjin1997/markindex held out of retrieval on the thin-record tail | 1 star, 11 days old, vectorless Markdown retrieval MCP server surfaced by the protocols source; reopen on traction"
-  - "- 2026-11-04 | cross-category | the andyrewlee 2026-11-02 additions of Flue, sandcastle, and Mastra are already-covered listings (withastro/flue a sandboxing member, mattpocock/sandcastle and mastra-ai/mastra orchestration members), closing the 2026-11-03 line's under-report of the source's eight additions | verified in-run against the README entry repositories and membership"
-  - "- 2026-11-04 | cross-category | the AMO 2026-11-04 additions resolve with no new rulings: Friday (splashxmoon/friday) is the andyrewlee Friday's second listing and its thin-record below-band rejection carries by mechanism, and SpaceApp's MIT-license update adds no traction or coverage so the thin-record rejection does not reopen | one scan, no new rulings needed"
-  - "- 2026-11-04 | cross-category | the stars scan's ydb-platform/nbs rejects on the no-agent-story scope line | network block devices and POSIX filesystem over YDB BlobStorage, storage data-infrastructure with no agent surface (113 stars, C++, Apache-2.0 as of 2026-11-04)"
-  - "- 2026-09-27 | cross-category | browser automation stays out of scope and no browser-agents category opens; final, not open to re-review | owner ruling on the browser-use question (116k stars declined)"
-  - "- 2026-10-19 (ruled 2026-10-07) | cross-category | personal bundles and viral novelty repositories stay unprofiled pending the owner's ruling | gstack, caveman, Agent-Reach logged out-of-scope; ECC (278k) and Cubicle Crew (29 stars, pixel-art agent-office visualization) held on the same question, queue q#9 open"
-  - "- 2026-10-12 (ruled 2026-09-27) | cross-category | the owner's own tools stay out at zero third-party adoption | llm-conversations-viewer, tps-viewer, TomzxCode/agentic; owner-tools exception asked in queue q#24"
-  - "- 2026-10-07 | cross-category | model-modification tooling fits no category and stays out pending the owner's ruling | p-e-w/heretic (33.8k) logged out-of-scope, queue q#8 open"
-  - "- 2026-10-19 | cross-category | terminal-output theming mods for member tools are appearance edits with no category kind | prismantis (134 stars) rejected on it; the claude-code list's new Mods section is where future additions will land"
-  - "- 2026-10-21 | cross-category | vendor field reports about a member tool fold into that member's note as ecosystem evidence | the WarpBench report folds into warp; q#10 (vendor blog as voice) untouched"
-  - "- 2026-10-23 | cross-category | Mods-section additions in the claude-code list resolve as single-mod kinds under the skills exclusion | review-inbox (2 stars) the first confirmed instance, Molecular Animation (2 stars) out of scope on top of it"
-  - "- 2026-08-30 | cross-category | concord and huzzah reopen only on new independent coverage | closest below-bar calls of the 2026-08-30 candidate pile"
-  - "- 2026-10-18 (ruled 2026-09-21) | cross-category | coverage-triggered holds reopen on independent coverage; brooks-lint's trigger fired 2026-10-18 on the Agent Skills Hub eval (5/8 defects, flagged security blind spot) and resolved with the rejection standing (one mixed third-party measurement, planning-stage kind, no findable primary footprint) | thruwire/foreman, magpie, golive-skill, traycer remain open on coverage"
 notes:
   - slug: agent-laboratory
     title: Agent Laboratory
@@ -166,6 +53,7 @@ notes:
     last_verified: 2026-11-18
     last_pushed: 2025-08-20
     last_release: null
+    license: MIT
     signals: []
   - slug: agon
     title: Agon
@@ -173,6 +61,7 @@ notes:
     last_verified: 2026-11-20
     last_pushed: 2026-10-06
     last_release: null
+    license: MIT
     signals: []
   - slug: ai-researcher
     title: AI-Researcher
@@ -180,6 +69,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-23
     last_release: null
+    license: null
     signals: []
   - slug: aide-ml
     title: AIDE ML
@@ -187,6 +77,7 @@ notes:
     last_verified: 2026-11-22
     last_pushed: 2026-11-21
     last_release: v0.2.2
+    license: MIT
     signals: []
   - slug: aiscientist
     title: AiScientist
@@ -194,6 +85,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-07-21
     last_release: null
+    license: MIT
     signals: []
   - slug: alphaproof
     title: AlphaProof
@@ -205,6 +97,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-27
     last_release: null
+    license: Apache-2.0
     signals: [pushed]
   - slug: arbor
     title: Arbor
@@ -212,13 +105,15 @@ notes:
     last_verified: 2026-11-21
     last_pushed: 2026-11-03
     last_release: v0.1.4
+    license: Apache-2.0
     signals: []
   - slug: aris
     title: ARIS
     subject_repo: wanshuiyin/Auto-claude-code-research-in-sleep
     last_verified: 2026-11-25
-    last_pushed: 2026-11-27
+    last_pushed: 2026-11-29
     last_release: v0.4.28
+    license: MIT
     signals: [pushed]
   - slug: autocontext
     title: AutoContext
@@ -226,6 +121,7 @@ notes:
     last_verified: 2026-11-20
     last_pushed: 2026-11-25
     last_release: null
+    license: Apache-2.0
     signals: [pushed]
   - slug: autokernel
     title: AutoKernel
@@ -233,6 +129,7 @@ notes:
     last_verified: 2026-11-18
     last_pushed: 2026-11-18
     last_release: null
+    license: MIT
     signals: []
   - slug: autoresearchclaw
     title: AutoResearchClaw
@@ -240,6 +137,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-08-19
     last_release: v0.5.0
+    license: MIT
     signals: []
   - slug: autosci
     title: AutoSci
@@ -247,6 +145,7 @@ notes:
     last_verified: 2026-11-20
     last_pushed: 2026-11-22
     last_release: null
+    license: MIT
     signals: [pushed]
   - slug: coral
     title: CORAL
@@ -254,6 +153,7 @@ notes:
     last_verified: 2026-11-20
     last_pushed: 2026-10-19
     last_release: v0.7.21
+    license: Apache-2.0
     signals: []
   - slug: data-to-paper
     title: data-to-paper
@@ -261,6 +161,7 @@ notes:
     last_verified: 2026-11-20
     last_pushed: 2025-07-19
     last_release: null
+    license: MIT
     signals: []
   - slug: deepanalyze
     title: DeepAnalyze
@@ -268,6 +169,7 @@ notes:
     last_verified: 2026-11-21
     last_pushed: 2026-11-02
     last_release: null
+    license: MIT
     signals: []
   - slug: dexter
     title: Dexter
@@ -275,6 +177,7 @@ notes:
     last_verified: 2026-11-21
     last_pushed: 2026-09-23
     last_release: v1.1.0
+    license: null
     signals: []
   - slug: evo
     title: Evo
@@ -282,6 +185,7 @@ notes:
     last_verified: 2026-11-18
     last_pushed: 2026-11-17
     last_release: v0.8.0
+    license: Apache-2.0
     signals: []
   - slug: evomap-autoresearch
     title: EvoMap AutoResearch
@@ -289,6 +193,7 @@ notes:
     last_verified: 2026-11-25
     last_pushed: 2026-09-16
     last_release: null
+    license: Apache-2.0
     signals: []
   - slug: futurehouse-robin
     title: FutureHouse Robin
@@ -296,6 +201,7 @@ notes:
     last_verified: 2026-11-22
     last_pushed: 2026-04-21
     last_release: null
+    license: Apache-2.0
     signals: []
   - slug: gpt-researcher
     title: GPT Researcher
@@ -303,6 +209,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-28
     last_release: v3.8.0
+    license: Apache-2.0
     signals: [pushed]
   - slug: harmonic-aristotle
     title: Harmonic Aristotle
@@ -314,6 +221,7 @@ notes:
     last_verified: 2026-11-15
     last_pushed: 2026-07-29
     last_release: null
+    license: NOASSERTION
     signals: []
   - slug: kapso
     title: Kapso
@@ -321,6 +229,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-22
     last_release: v0.9.6
+    license: null
     signals: []
   - slug: karpathy-autoresearch
     title: Karpathy Autoresearch
@@ -328,6 +237,7 @@ notes:
     last_verified: 2026-11-22
     last_pushed: 2026-03-26
     last_release: null
+    license: null
     signals: []
   - slug: local-deep-research
     title: Local Deep Research
@@ -335,13 +245,15 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-29
     last_release: v2.0.5
-    signals: [pushed, released]
+    license: MIT
+    signals: [pushed]
   - slug: math-inc-gauss
     title: Math Inc. Gauss
     subject_repo: math-inc/strongpnt
     last_verified: 2026-11-18
     last_pushed: 2025-09-11
     last_release: null
+    license: null
     signals: []
   - slug: mole
     title: Mole
@@ -349,6 +261,7 @@ notes:
     last_verified: 2026-11-25
     last_pushed: 2026-11-24
     last_release: v0.3.0
+    license: Apache-2.0
     signals: []
   - slug: nanoresearch
     title: NanoResearch
@@ -356,6 +269,7 @@ notes:
     last_verified: 2026-11-22
     last_pushed: 2026-10-09
     last_release: assets
+    license: MIT
     signals: []
   - slug: openai-deep-research
     title: OpenAI Deep Research
@@ -367,6 +281,7 @@ notes:
     last_verified: 2026-11-25
     last_pushed: 2026-08-05
     last_release: null
+    license: Apache-2.0
     signals: []
   - slug: openresearch
     title: OpenResearch
@@ -374,6 +289,7 @@ notes:
     last_verified: 2026-11-24
     last_pushed: 2026-11-26
     last_release: v0.2.30
+    license: MIT
     signals: [pushed]
   - slug: pion
     title: Pion
@@ -385,6 +301,7 @@ notes:
     last_verified: 2026-11-25
     last_pushed: 2026-11-29
     last_release: v0.1.3
+    license: Apache-2.0
     signals: [pushed]
   - slug: sakana-ai-scientist
     title: Sakana AI Scientist
@@ -392,4 +309,5 @@ notes:
     last_verified: 2026-11-24
     last_pushed: null
     last_release: null
+    license: null
     signals: []

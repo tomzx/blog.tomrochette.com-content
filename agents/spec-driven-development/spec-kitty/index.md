@@ -1,7 +1,7 @@
 ---
 title: Spec Kitty
 created: 2026-10-06
-updated: 2026-11-25
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, governance, worktrees, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Slash commands or skills integrate Claude Code, Codex, Cursor, Gemini, Copilot, 
 ## Status
 
 Active, company-backed, and mid-adoption.
-As of 2026-10-14: 1,681 stars and 180 forks since creation on 2025-10-09, MIT, stable PyPI release 3.2.7 (2026-09-09) and 2,540 PyPI downloads last month (re-read 2026-11-22, the rolling window moving again); as of 2026-11-25, pushed 2026-11-24 (the default branch carrying unreleased lane-cleanup work that writes the lane-tip ref before the branch is removed) with the 4.x release-candidate line at v4.0.0rc8 (2026-11-09) still the newest, whose `upgrade` moves charter activation keys from `charter.yaml` and `config.yaml` into `.kittify/charter/activation.yaml` and renames the command skills from `spec-kitty.<command>` to `spec-kitty-<command>` so every Agent Skills harness loads them, following rc7 (2026-10-15), the breaking cut that renamed `doctrine` to `charter` across config, directories, and commands with no alias, whose README says stable launch acceptance remains pending and whose prerelease block now explains that a plain install gets the latest stable 3.x while the `--pre` flags install the latest 4.x candidate (the block that pinned rc2 as the test install until this run's re-read is gone).
+As of 2026-10-14: 1,681 stars and 180 forks since creation on 2025-10-09, MIT, stable PyPI release 3.2.7 (2026-09-09) and 2,540 PyPI downloads last month (re-read 2026-11-22, the rolling window moving again); as of 2026-11-29, pushed 2026-11-29 (the default branch carrying unreleased work past the recorded lane cleanup: accept fixes that stop asking an operator-canceled, never-claimed work package for an implementer of record, and the research and documentation Mission types marked experimental at the point of use) with the 4.x release-candidate line at v4.0.0rc8 (2026-11-09) still the newest, whose `upgrade` moves charter activation keys from `charter.yaml` and `config.yaml` into `.kittify/charter/activation.yaml` and renames the command skills from `spec-kitty.<command>` to `spec-kitty-<command>` so every Agent Skills harness loads them, following rc7 (2026-10-15), the breaking cut that renamed `doctrine` to `charter` across config, directories, and commands with no alias, whose README says stable launch acceptance remains pending and whose prerelease block now explains that a plain install gets the latest stable 3.x while the `--pre` flags install the latest 4.x candidate (the block that pinned rc2 as the test install until this run's re-read is gone).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=spec-kitty/spec-kitty&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ The disagreeable claim I will defend: two members reaching delta specs from oppo
 - 2026-11-08 - Rotation re-verification of every cited source (all alive: the README, the company and docs sites, both blog posts, the Hysen review now fetching directly, the yanked-upload record, and the January 2026 thread): recorded the product repositioning into Brain Kitty, Team Kitty, and Build Kitty under a decision-layer headline, the README prerelease block still pinning rc2 beside the rc7 tag, the PyPI figure byte-identical a ninth time, and the repository pushed 2026-11-08.
 - 2026-11-12 - Recorded the v4.0.0rc8 release candidate (2026-11-09: charter activation keys moved into `.kittify/charter/activation.yaml` and the command skills renamed `spec-kitty.<command>` to `spec-kitty-<command>` so every Agent Skills harness loads them) and refreshed the volatile record (pushed 2026-11-12, the PyPI figure byte-identical a tenth time).
 - 2026-11-21 - Rotation re-verification of every cited source (all alive, the Hysen review now 301ing to its canonical path): corrected the stale prerelease claim (the README's 4.x block no longer pins rc2 as the test install; it explains that plain installs get stable 3.x and the `--pre` flags get the latest candidate), recorded the default branch's unreleased stale-lane sibling-recovery work (pushed 2026-11-21, rc8 still the newest), and refreshed the PyPI figure (2,576 last month).
+- 2026-11-29 - Volatile refresh: the default branch's unreleased work grew accept fixes for operator-canceled, never-claimed work packages and experimental research and documentation Mission types, with the 4.x candidate line unchanged at v4.0.0rc8.
 
 ## See also
 
