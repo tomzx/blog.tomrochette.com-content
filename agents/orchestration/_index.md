@@ -76,6 +76,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Multica](multica/index.md) - the source-available, self-hostable workspace that assigns issues to coding agents as teammates, 52.9k stars as of 2026-10-15.
 - [Munder Difflin](munder-difflin/index.md) - Chaitanya Giri's MIT Electron desktop app running the coding-agent CLIs you already subscribe to as a team under an orchestrator agent, mailboxes, and a shared memory, 10,011 stars as of 2026-11-27, with the vendor's installers split from the Classic source on accounts and required usage events.
 - [nodeterm](nodeterm/index.md) - the BUSL-1.1 Electron canvas turning terminals and agent sessions into draggable nodes, with a Trello-style board of live sessions and an iOS companion.
+- [oh-my-agent](oh-my-agent/index.md) - Eunkwang Shin's MIT team-of-roles harness whose `oma` CLI writes 12 roles, 21 workflows, and 32 skills from one `.agents/` folder into 14 coding-agent runtimes, with a Stop hook that keeps a workflow running and an installer that edits user-level settings by default, 1,490 stars as of 2026-11-29 with maker-only evidence and one third-party source review.
 - [oh-my-codex](oh-my-codex/index.md) - the MIT workflow layer for OpenAI Codex CLI adding skills, hooks, HUD, memory, and worktree team execution.
 - [Omnara](omnara/index.md) - the YC S25 Apache-2.0 Go control plane where agents are YAML and supervision happens from dashboard, phone, CLI, API, or Slack.
 - [Open Swarm](open-swarm/index.md) - the former AGPL-3.0 local mission-control canvas, pivoted in October 2026 to a proprietary Open Swarm Inc. consumer assistant with the repo left as a signed-builds shell, kept as the category's second pivot record.
@@ -207,3 +208,4 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-11-25 - Added RocketRide.
 - 2026-11-27 - Added OpenComputer.
 - 2026-11-27 - Added Munder Difflin.
+- 2026-11-29 - Added oh-my-agent.

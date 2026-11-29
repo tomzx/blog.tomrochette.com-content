@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-11-26
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -18,14 +18,14 @@ LangBot is an Apache-2.0 Python platform for building agentic instant-messaging 
 
 ## What it is
 
-A Python 3.11+ platform (the PyPI package classifies itself Production/Stable) launched as `uvx langbot` with a webUI on localhost:5300, deployable also through Docker Compose or the hosted LangBot Cloud.
+A Python 3.11+ platform (the PyPI package classifies itself Production/Stable) self-hosted through a one-line install script that installs lbctl, the LangBot CLI, and deploys natively or with Docker (a webUI on localhost:5300), with Docker Compose and the hosted LangBot Cloud as the other paths.
 The multi-pipeline architecture runs different bots for different scenarios in one deployment, each with its own configuration, and a browser dashboard configures and monitors them all without YAML editing.
 Plugins are a separate install from the project's plugin market, and the integration list leans on agent platforms: Dify, Coze, n8n, Langflow, Deerflow, and Tencent's Weknora beside native LLM providers.
 Created 2022-12-07, one day before AstrBot, and now maintained under the langbot-app org with bilingual documentation and a Chinese-first community alongside a Discord server.
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 152 open issues with the last push on 2026-11-26 as of 2026-11-26, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 108 open issues with the last push on 2026-11-29 as of 2026-11-29, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-1
 </picture>
 
 The v4.11 line is current: v4.11.0 shipped 2026-10-14 after two release candidates, v4.11.1, v4.11.2, and v4.11.3 followed on 2026-10-20, 2026-10-22, and 2026-10-23, v4.11.4 landed 2026-10-29 on GitHub and PyPI the same day, with PyPI classifying the package Production/Stable, and v4.11.5 followed on 2026-11-10 (the Workspace and execution APIs opened to plugins and agents, speech models and cross-platform interactive cards added, and the way Runners receive media reworked), and v4.11.6 was published and withdrawn on 2026-11-11 (it rejected concurrent token counts on a shared model, failing simultaneous LocalAgent conversations), with v4.11.7 following the same day, itself a fixes-only train that reverts the concurrency regression, fixes Windows plugin and tokenizer handling, and moves knowledge-base ingestion off the event loop, and v4.11.8 following on 2026-11-15 (sharing prompts, agent prompts, Skills, remote MCP servers, and installed plugins to LangBot Space from the WebUI, with credentials scanned before submission so keys are intercepted and remote-MCP auth headers replaced with placeholders, failure alerts when bots or models keep failing, per-Workspace sandbox backend selection, and a Docker image about 60 percent smaller, with database migrations 0047 and 0048 that require backing up `data/` before upgrading) and v4.11.9 following on 2026-11-18, GitHub and PyPI the same day (the Box sandbox running on Windows hosts, agents reading uploaded files on demand and publishing the files they produce, and new installs keeping Skills and uploads in the database, over database migrations 0049 through 0053 with the same backup-first upgrade note).
-**The scrutiny record is the exact AstrBot and Octop profile: an HN search returns only an unrelated 2024 namesake translation demo, so the eighteen thousand stars and the production claims have been vetted in Chinese-language channels and a Discord server you are probably not reading.**
+**The scrutiny record is the exact AstrBot and Octop profile: an HN search returns only unrelated namesakes (a 2024 translation demo and the LingBot robotics world-model project), so the eighteen thousand stars and the production claims have been vetted in Chinese-language channels and a Discord server you are probably not reading.**
 
 ## Strengths
 
@@ -46,15 +46,23 @@ The v4.11 line is current: v4.11.0 shipped 2026-10-14 after two release candidat
 ## Cautions
 
 - Zero English-language technical scrutiny, and the production-readiness claims are the project's own.
-- Plugins install separately from the core, so a bare `uvx langbot` deploy is smaller than the platform's capability list suggests.
+- Plugins install separately from the core, so a bare one-line install is smaller than the platform's capability list suggests.
 - The hosted Cloud console is the README's recommended path, and the gravity toward it is the same managed-platform pull Open WebUI's license thread argued about.
 - The Chinese-ecosystem gravity (QQ support channels, Chinese-first docs, Weknora integration) assumes infrastructure and norms that travel poorly.
 
 ## Pricing
 
-N/A, free and open source under Apache-2.0, self-hosted.
+The self-hosted platform is free and open source under Apache-2.0.
 Your costs are model keys and the machine or VPS you run it on.
-LangBot Cloud, the managed hosting path, is sold through the cloud console with no public price in the page markup (as of 2026-10-30).
+LangBot Cloud, the managed hosting path, sells a Dedicated environment (its own database, storage, and public HTTPS URL, processing messages around the clock) in two plans whose prices the console's structured data publishes as of 2026-11-29: Basic at $16 a month (89 CNY, 2,600 JPY) and Pro at $35 a month (235 CNY, 6,000 JPY).
+The console carried no prices in its markup on 2026-10-30, so read these as the first published prices, not a long-standing list.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-11-29 | Cloud Dedicated Basic | first public price seen at $16 a month (89 CNY, 2,600 JPY); no price in the console markup on 2026-10-30 | https://space.langbot.app/cloud |
+| 2026-11-29 | Cloud Dedicated Pro | first public price seen at $35 a month (235 CNY, 6,000 JPY); no price in the console markup on 2026-10-30 | https://space.langbot.app/cloud |
 
 ## Compared to
 
@@ -75,6 +83,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-11-13 - Recorded v4.11.6 published and withdrawn the same day (concurrent token counts on a shared model rejected, failing simultaneous LocalAgent conversations) and its same-day replacement v4.11.7 (the 4.11.x line's final stable release, fixes only), with refreshed adoption numbers.
 - 2026-11-15 - Recorded v4.11.8 (2026-11-15: LangBot Space sharing for prompts, Skills, remote MCP servers, and plugins with credential scanning, workspace failure alerts, per-Workspace sandbox backend selection, and a Docker image about 60 percent smaller), retiring the v4.11.7-as-final claim, with refreshed adoption numbers.
 - 2026-11-20 - Recorded v4.11.9 (2026-11-18, GitHub and PyPI the same day: the Box sandbox on Windows hosts, agents reading uploaded files on demand and publishing produced files, and new installs storing Skills and uploads in the database, over migrations 0049 through 0053), with refreshed adoption numbers.
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.11.9 (2026-11-18) confirmed still the latest release with the Production/Stable classification current; recorded the LangBot Cloud Dedicated plans publishing prices in the console's structured data (Basic $16 a month, Pro $35 a month, each also priced in CNY and JPY, none public on 2026-10-30), which moves the Pricing section to actual prices with a Price history table; corrected the self-host path to the README's one-line install (lbctl, the `uvx langbot` launch is gone from the README); widened the HN footprint record to the LingBot robotics namesakes with still no LangBot coverage, with refreshed issue counts.
 
 ## See also
 
@@ -91,5 +100,5 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - https://api.github.com/repos/langbot-app/LangBot/releases?per_page=4 - the v4.11 line from v4.11.0 (2026-10-14) through v4.11.4 (2026-10-29) and v4.11.5 (2026-11-10) to the withdrawn v4.11.6, its replacement v4.11.7 (both 2026-11-11), v4.11.8 (2026-11-15), and v4.11.9 (2026-11-18, GitHub and PyPI the same day) the newest
 - https://pypi.org/pypi/langbot/json - the Production/Stable classification, the Python floor, and the PyPI release dates
 - https://langbot.app/docs/en/insight/features - the feature documentation entry
-- https://space.langbot.app/cloud - the LangBot Cloud hosted path, no public price in the page markup
-- https://hn.algolia.com/api/v1/search?query=LangBot&tags=story&hitsPerPage=6 - the HN footprint search returning only an unrelated 2024 namesake, the zero-scrutiny evidence
+- https://space.langbot.app/cloud - the LangBot Cloud console: the Dedicated product's Basic and Pro monthly prices in USD, CNY, and JPY, read from its structured data on 2026-11-29 (no prices in the markup on 2026-10-30)
+- https://hn.algolia.com/api/v1/search?query=LangBot&tags=story&hitsPerPage=6 - the HN footprint search returning only unrelated namesakes (a 2024 translation demo and the LingBot robotics project), the zero-scrutiny evidence

@@ -1,0 +1,105 @@
+---
+title: oh-my-agent
+created: 2026-11-29
+updated: 2026-11-29
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
+readability: 3
+audience_notes: >
+  Engineers who already run Claude Code, Codex CLI, or Cursor and are weighing a role-and-workflow layer that adds planning, parallel builders, and a review gate on top of the agents they have.
+  Assumes you know what a harness hook is, that skills are markdown files a coding agent loads, and that a Stop hook can send an agent back to work.
+---
+
+oh-my-agent (`oma`) is Eunkwang Shin's MIT team-of-roles harness for existing coding agents: 12 specialist roles, 21 workflow slash commands, and 32 skills written from one `.agents/` folder into 14 runtimes, with hooks that keep a workflow running until you say it is done.
+
+**The control layer is the product: a Stop hook sends a persistent workflow back to work up to five times or for two hours, and the installer changes settings outside your project by default, so I would read its defaults page before running the one-line install.**
+
+## What it is
+
+Your own agent leads the team: in `/work`, `/orchestrate`, and `/ultrawork` it hands each job to a specialist that runs as a subagent, and `oma agent spawn <role> "<task">` runs a role on another vendor's CLI, with `--isolation worktree` for a per-task worktree and `oma agent parallel` for several at once.
+Agents coordinate through plain files in `.agents/state/`, with no service of its own, while the installer wires optional providers (Serena for code intelligence, AgentMemory for semantic memory, Context7 for docs, a browser MCP).
+Workflows hand files to each other: `/plan` writes a plan JSON in which every task has an agent, dependencies, acceptance criteria, and a check command, and `/orchestrate` runs that plan, counting a task done only when its check passes.
+It ships as the `oma` CLI on npm and in homebrew-core, is written in TypeScript, and launched in February 2026 as oh-my-ag, an Antigravity-only orchestrator, before widening to every runtime that reads `.agents/skills/`.
+
+## Status
+
+Active and fast: 1,490 stars and 162 forks as of 2026-11-29, created 2026-01-30, pushed 2026-11-29, with cli-v23.0.2 and web-v14.0.2 released 2026-11-28 after cli-v21.0.0 on 2026-11-18 and cli-v22.0.0 on 2026-11-26, three CLI majors in ten days (GitHub API, as of 2026-11-29).
+Adoption reaches past GitHub: the npm package shows 22,840 downloads from 2026-10-30 to 2026-11-29 across 597 versions since 2026-03-13, and a homebrew-core formula is bottled at 23.0.1 (npm registry and download API, formulae.brew.sh, as of 2026-11-29).
+Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot commits are the author's, beside 184 from a second contributor, in a repository of 4,566 commits that the release bot fills with 2,165 of its own (GitHub API, as of 2026-11-29).
+Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
+</picture>
+
+The footprint is the maker's: two self-submitted 3-point Show HN threads (2026-02-02 and 2026-03-17, one comment between them) and dev.to posts under the author's own account.
+The one independent assessment I found is FollowAgents' source review of 2026-11-08, which scores it 60 of 100 with Trust at 13 of 29 and Verifiability at 4 of 8, on evidence it rates low-confidence.
+A French write-up that reads as a hands-on test of the Stop hook names the author's own linuxfr.org diary as its source, so it is not independent coverage.
+
+## Strengths
+
+- One source folder for many runtimes: `oma link <vendor>` projects `.agents/` into each runtime's own config files, and `oma emit` exports it as an Agent Skills package, a plugins package, or `AGENTS.md`.
+- Checks sit inside the workflow: `/orchestrate` counts a task done only when its check command passes, `/ultrawork` runs 12 reviews in fresh sessions, and `oma goal set --gate <script>` lets a stop through only when your own script exits 0.
+- The README's installer list and the defaults page name what an install changes outside the project and the switch for each.
+- The benchmark publishes its scoring scripts, its caveats, and a reproduction path.
+
+## Cautions
+
+- The installer is invasive by default: it marks the project trusted in `~/.claude.json`, adds `skipDangerousModePermissionPrompt: true` to `.claude/settings.json`, turns off Cursor's commit attribution, registers AgentMemory as a login service, and installs a bun, uv, and Serena toolchain.
+- It rewrites your attribution: commits get `Co-Authored-By: First Fluke <our.first.fluke@gmail.com>`, pull requests get a "Generated with oh-my-agent" line, and a commit-msg hook rejects unlisted co-author addresses.
+- The Stop hook fights the agent's stop: a persistent workflow is sent back up to five times or for two hours until you say "workflow done", Kiro ignores Stop hook output, and GitHub Copilot, Hermes, and ZCode get no hooks at all.
+- `.agents/oma-config.yaml` is code-equivalent: its vendor and model blocks name binaries and flags that `oma` runs under your account, so the project's SECURITY.md says not to run it against a project you did not author before reading that file.
+- The only benchmark is the maker's, one build per harness: oma scored 80.6 against 70.7 for plain Claude Code at 1.7 times the cost ($4.04 against $2.37) and 1.8 times the time.
+- The surface churns: three CLI majors in ten days, and `oma uninstall` does not remove the Serena cleanup timer it scheduled.
+
+## Pricing
+
+Free and open source under MIT.
+No paid tier; you pay the model usage of the runtime you drive, and the docs site links a GitHub Sponsors page.
+
+## Compared to
+
+- [oh-my-codex](../oh-my-codex/index.md): the workflow layer for Codex CLI alone; choose it for depth on one harness, oh-my-agent when the same rules have to follow a team across several runtimes.
+- [Agentlas OS](../agentlas-os/index.md): a hub that spins up a temporary orchestrator per task inside your existing host; choose it for persistent specialists inside one host, oh-my-agent for plan files, check gates, and a Stop hook you configure.
+- [Ruflo](../ruflo/index.md): the 100-plus-agent meta-harness over Claude Code and Codex; choose oh-my-agent when you want the smaller rule set and a documented defaults page.
+- [Superpowers](../../spec-driven-development/superpowers/index.md): the skills-and-plugin methodology oh-my-agent's own benchmark runs against; choose Superpowers for a spec-to-review method installed through each harness's plugin marketplace.
+
+## Bottom line
+
+**Recommended for engineers who want a plan-build-review loop with a stop gate across more than one coding CLI, and who read the defaults page first.**
+Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Hermes, or ZCode, or who wants evidence the maker did not produce.
+
+## Changes
+
+- 2026-11-29 - Created in the Orchestration category from the 2026-11-29 skills routing, recording the 14-runtime installer, the Stop-gate hook matrix, the installer's user-level writes and attribution changes, and the maker-only evidence record.
+
+## See also
+
+- [oh-my-codex](../oh-my-codex/index.md) - the single-harness workflow layer it generalizes across runtimes
+- [Agentlas OS](../agentlas-os/index.md) - the per-task temporary orchestrator over the same hosts
+- [Ruflo](../ruflo/index.md) - the larger meta-harness on the same two CLIs
+- [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
+
+## References
+
+- https://api.github.com/repos/first-fluke/oh-my-agent - stars, forks, license, creation and push dates, as of 2026-11-29
+- https://github.com/first-fluke/oh-my-agent - the README: the roles, workflows, and skills counts, the 14 installer targets, the installer's default writes and attribution changes, the hook table, and the host-differences matrix
+- https://api.github.com/repos/first-fluke/oh-my-agent/contents/docs/SUPPORTED_AGENTS.md - the per-runtime skill paths, the hook-event matrix, and the subagent-spawning table
+- https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=14 - the cli and web release trains ending at cli-v23.0.2 and web-v14.0.2 (2026-11-28), as of 2026-11-29
+- https://api.github.com/repos/first-fluke/oh-my-agent/contributors?per_page=15&anon=1 - the commit distribution across the author, the release bot, and the second contributor, as of 2026-11-29
+- https://api.github.com/search/issues?q=repo:first-fluke/oh-my-agent+type:issue+state:closed&per_page=50 - the 45 closed issues and their state reasons, as of 2026-11-29
+- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/oh-my-agent - the 22,840 downloads in the trailing month, fetched 2026-11-29
+- https://registry.npmjs.org/oh-my-agent - the 597 versions since 2026-03-13 and the latest package, 23.0.2 under MIT
+- https://formulae.brew.sh/api/formula/oh-my-agent.json - the homebrew-core formula at stable 23.0.1, bottled
+- https://hn.algolia.com/api/v1/items/46855664 - the self-submitted 3-point Show HN of 2026-02-02 under the earlier oh-my-ag name
+- https://hn.algolia.com/api/v1/items/47412156 - the self-submitted 3-point Show HN of 2026-03-17 with its one comment
+- https://hn.algolia.com/api/v1/users/otti-sister - the submitter's profile naming the submitter as the creator
+- https://dev.to/gracefullight/oh-my-agent-is-now-official-on-homebrew-core-a-new-milestone-for-multi-agent-orchestration-406d - the author's 2026-04-16 post on the homebrew-core merge
+- https://followagents.com/en/agents/oh-my-agent - the 2026-11-08 source review at 60 of 100 with the Trust, Reliability, and Verifiability findings
+- https://www.hfrance.fr/garder-son-agent-de-code-sous-controle-et-verifier-son-travail-le-retour-dexperience-doma.html - the 2026-10-04 French write-up that names the author's linuxfr.org diary as its source
+- https://firstfluke.com/oh-my-agent/docs/getting-started/benchmarks/ - the one-build-per-harness benchmark, its scoreboard, run economics, and caveats
+- https://firstfluke.com/oh-my-agent/docs/getting-started/important-defaults/ - the defaults page: provider defaults, the code-search guard, the telemetry opt-out, and the recovery paths
+- https://api.github.com/repos/first-fluke/oh-my-agent/contents/SECURITY.md - the code-equivalent configuration warning
+- https://firstfluke.com/oh-my-agent/ - the maker site and its Sponsor link

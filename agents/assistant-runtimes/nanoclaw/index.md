@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-11-26
+updated: 2026-11-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -17,14 +17,14 @@ NanoClaw is a MIT-licensed Node.js personal agent (nanocoai) that runs each agen
 ## What it is
 
 One process and a handful of files; its author built it because giving "complex software I didn't understand full access to my life" was not acceptable, and the README keeps that argument on page one.
-**Agents are sandboxed in Linux containers (Docker on macOS, Linux, WSL2) where bash runs inside the container, not on your host**, and channels arrive as skills (`/add-telegram`, `/add-slack`) copied into your own fork rather than compiled in: WhatsApp, Telegram, Discord, Slack, Teams, iMessage, Matrix, Google Chat, Webex, Linear, GitHub, WeChat, email.
-It uses Claude Code natively through the Claude Agent SDK, with `/add-codex`, `/add-opencode`, `/add-cursor`, and `/add-ollama-provider` as drop-in providers, and credentials never sit in the agent: outbound calls route through a credential gateway that injects keys at request time under per-agent policies, which setup installs as OneCLI's Agent Vault behind a provider seam.
+**Agents are sandboxed in Linux containers (Docker on macOS, Linux, WSL2) where bash runs inside the container, not on your host**, and channels arrive as `/add-<channel>` skills copied into your own fork rather than compiled in, nineteen named in the README as of 2026-11-29: WhatsApp and its Cloud API, Telegram, Discord, Slack, Teams, Mattermost, Signal, iMessage, Matrix, Google Chat, Webex, Linear, GitHub, WeChat, Delta Chat, Dial, Emacs, and email.
+It uses Claude Code natively through the Claude Agent SDK, with `/add-codex`, `/add-opencode` (OpenRouter, Google, DeepSeek, and local OpenAI-compatible servers), and `/add-cursor` as drop-in providers picked per agent group, and credentials never sit in the agent: outbound calls route through a credential gateway that injects keys at request time under per-agent policies, OneCLI's Agent Vault by default or Iron Proxy from setup's Advanced screen, behind a provider seam.
 Each agent group gets its own container, workspace, memory, and mounts; Slack provisioning gives every agent its own app; scheduled tasks, templates, and a Claude-Code-assisted installer round it out.
 
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, pushed 2026-11-26 with 1,067 open issues as of 2026-11-26.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, pushed 2026-11-28 with 1,067 open issues as of 2026-11-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Active and independently credible.
 
 The [533-point launch thread](https://news.ycombinator.com/item?id=46850205) pitched it as "Clawdbot in 500 lines of TS with Apple container isolation", followed by a 169-point thread on the move from Apple Containers to Docker and a 112-point thread on adopting the OneCLI Agent Vault.
 The versioning moved to calendar dates: v2.4.0 (2026-09-23) was the last of the 2.x line, 2026.10.0 published on 2026-10-09 after two release candidates (rc.1 on 2026-10-04, rc.2 on 2026-10-05), the next line opened as v2026.10.1-rc.1 on 2026-10-20 with rc.2 following on 2026-10-22, and on 2026-11-09 v2026.11.0-beta.1 opened the November line that takes 2026.10.1's place (that line never publishes stable, its two release candidates stay published with everything they brought folded into the beta), with v2026.11.0-beta.2 following on 2026-11-12 and v2026.11.0-beta.3 following on 2026-11-14, the beta channel tracking v2026.11.0 and stable staying on 2026.10.0 until it publishes, with v2026.11.0-beta.4 following on 2026-11-16 and v2026.11.0-rc.1 after it on 2026-11-17, the November line's first release candidate, the build expected to ship as stable unless testing finds a problem, so no more betas come before it publishes, the candidate line advancing through v2026.11.0-rc.2 on 2026-11-18 to v2026.11.0-rc.3 on 2026-11-19 (since rc.2, Linux setup enables systemd lingering without a polkit prompt and setup shows the provider image rebuild), and the line publishing stable as v2026.11.0 on 2026-11-20, ending the 2026.10.0 hold, with `/update-nanoclaw` following published releases instead of the tip of main.
+The stable's headline changes are trust moves: each agent group gets only the keys you give it (OneCLI moves to 1.45, and its database gains its own password, which the notes say closes a critical security hole), agents can create other agents from templates, Cursor joins as an agent provider, and eight changes need action from some installs.
 The family is real: microclaw (734 stars) describes itself as inspired by NanoClaw, and the prompt-security clawsec suite explicitly covers it.
 
 ## Strengths
@@ -49,6 +50,7 @@ The family is real: microclaw (734 stars) describes itself as inspired by NanoCl
 - The fork-and-modify philosophy means your install drifts from trunk by design; updates become your problem.
 - The 12.8k forks against a small core team is a lot of divergence for one codebase to carry.
 - It inherits the family's provider politics (see the OpenClaw saga) while standardizing on Anthropic's SDK.
+- An optional free account now gates conveniences (a managed Slack app per agent, a prebuilt hardened agent image), and setup's default path opens the perks dashboard with yes as the default; setup and uninstall diagnostics go to PostHog under a random install id unless `NANOCLAW_NO_DIAGNOSTICS=1`, while messages, files, and API keys stay off NanoClaw's services by the README's own account.
 
 ## Pricing
 
@@ -82,6 +84,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-11-18 - Recorded the November beta line ending: v2026.11.0-beta.4 (2026-11-16) and v2026.11.0-rc.1 (2026-11-17, the first release candidate and the last stop before stable), with refreshed adoption numbers.
 - 2026-11-20 - Recorded the November release-candidate line advancing: v2026.11.0-rc.2 (2026-11-18) and v2026.11.0-rc.3 (2026-11-19, since rc.2 Linux setup enables systemd lingering without a polkit prompt and setup shows the provider image rebuild), stable still at 2026.10.0, with refreshed adoption numbers.
 - 2026-11-21 - Recorded the November line publishing stable: v2026.11.0 released 2026-11-20, ending the 2026.10.0 hold, with refreshed adoption numbers.
+- 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, docs.nanoclaw.dev, both HN threads via Algolia, clawsec at 1,138 stars still naming NanoClaw), v2026.11.0 (2026-11-20) confirmed still the latest stable with no December line open; corrected the channel list to the README's nineteen `/add-<channel>` skills (Mattermost, Signal, the WhatsApp Cloud API, Delta Chat, Dial, and Emacs added), retired the `/add-ollama-provider` skill the README no longer names (local servers go through `/add-opencode`), recorded Iron Proxy as the pickable alternative gateway, the v2026.11.0 headline changes (per-agent keys on OneCLI 1.45, agents creating agents from templates, Cursor as a provider), and the new account-and-diagnostics surface (a free optional account with perks, PostHog setup diagnostics with `NANOCLAW_NO_DIAGNOSTICS=1`), with refreshed issue counts.
 
 ## See also
 
@@ -94,7 +97,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 
 - https://github.com/nanocoai/nanoclaw - README: philosophy, channels, vault, isolation model
 - https://api.github.com/repos/nanocoai/nanoclaw - stars, forks, issues as of 2026-10-10
-- https://api.github.com/repos/nanocoai/nanoclaw/releases - v2.4.0 (2026-09-23, the last 2.x release), the 2026.10.0 release candidates (2026-10-04 and 2026-10-05), 2026.10.0 stable (2026-10-09), the v2026.10.1 release candidates (2026-10-20 and 2026-10-22), and v2026.11.0-beta.1 (2026-11-09), the November line opening in place of the never-stabilized v2026.10.1, with v2026.11.0-beta.2 (2026-11-12), beta.3 (2026-11-14), beta.4 (2026-11-16), and v2026.11.0-rc.1 (2026-11-17), rc.2 (2026-11-18), and rc.3 (2026-11-19) following, with v2026.11.0 stable (2026-11-20) closing the line
+- https://api.github.com/repos/nanocoai/nanoclaw/releases - v2.4.0 (2026-09-23, the last 2.x release), the 2026.10.0 release candidates (2026-10-04 and 2026-10-05), 2026.10.0 stable (2026-10-09), the v2026.10.1 release candidates (2026-10-20 and 2026-10-22), and v2026.11.0-beta.1 (2026-11-09), the November line opening in place of the never-stabilized v2026.10.1, with v2026.11.0-beta.2 (2026-11-12), beta.3 (2026-11-14), beta.4 (2026-11-16), and v2026.11.0-rc.1 (2026-11-17), rc.2 (2026-11-18), and rc.3 (2026-11-19) following, with v2026.11.0 stable (2026-11-20) closing the line and no December line open as of 2026-11-29
 - https://docs.nanoclaw.dev - official documentation
 - https://news.ycombinator.com/item?id=46850205 - the 533-point launch thread
 - https://news.ycombinator.com/item?id=47113731 - the Apple-Containers-to-Docker move (169 points)
