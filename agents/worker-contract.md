@@ -20,8 +20,10 @@ The rules here mirror `agents/AGENTS.md`; that file stays canonical, and the dai
 ## Reads
 
 1. `agents/worker-contract.md` (this file).
-2. Your work list at `agents/worklists/<category>.yaml`: members with slugs, titles, subject repositories, and last-verified dates, the mapped sources with their last-checked dates, the queue questions governing the scope, and `digest_lines`, the slice of `agents/standing-decisions.md` naming this category or cross-category scope.
-3. Your dispatch file at `/tmp/opencode/agent-reports/dispatch-<scope>.txt`: the scope, scope path, run date, mapped sources, and any coordinator handoffs.
+2. Your work list at `agents/worklists/<category>.yaml`: members with slugs, titles, subject repositories, and last-verified dates, the mapped sources with their last-checked dates, the queue questions governing the scope, and `digest_lines`, the recent slice of `agents/standing-decisions.md` naming this category or cross-category scope (the work list caps it; the older rulings stay in the digest).
+3. Your dispatch file at `/tmp/opencode/agent-reports/dispatch-<scope>.txt`: the scope, scope path, run date, turn budget, report path, mapped sources, and any coordinator handoffs.
+
+Read each of these once, in one call; if a tool truncates one, continue with a single offset read, never from the start.
 
 `agents/standing-decisions.md` is consult-on-demand: read it whole only when the work list's digest slice lacks a ruling you actually need.
 The dispatch file plus the dispatch message name your category, the repo-root path, your scope path, and any extra context.
@@ -85,9 +87,28 @@ Set `updated:` to the run date on any revision.
 - Internal links per the depth rules: same category `../<slug>/index.md`, other categories `../<category>/<slug>/index.md`, own category index `../_index.md`; verify every target exists on disk before adding it.
 - External links must be durable and canonical, and every URL you cite must have been fetched in this run.
 
+## Turn budget
+
+Every turn re-sends your whole context, so the same work costs more the longer a session runs: a 30-turn worker re-reads about 73K tokens per turn, a 60-turn one about 112K, a 100-turn one about 164K (measured across recent refresh runs).
+Your dispatch states a turn budget, 30 assistant turns by default.
+
+- Assemble facts per turn: one shell call that fetches every URL of the note you are on, one `agents/scripts/check_urls.py` call for the whole rotation slice, one `read` per file.
+- Keep tool output small: status lines over page bodies, `grep -n` over whole-file reads, `--extract` and `--max-chars` on the fetch helpers.
+- At the budget with work left, finish the file you are editing (never stop mid-note), then stop.
+- Stop only at a consistent point: if the work in flight adds or moves a note, land its matrix column and category index entry first, so `coordinator_check.py` passes and the continuation starts from a clean tree.
+- Put the exact remainder in your report's `## Unfinished` section as a numbered handoff the next worker can execute without re-deriving it, and say so in your five-line summary.
+- A scope whose work exceeds the budget is two workers, not one long one; the coordinator commits your wave and dispatches the continuation.
+
+## Reading discipline
+
+- To check a fact in a note, `grep -n` the section or read the line range; read a note in full only when you rewrite it.
+- Never paste a page body into the conversation. `agents/scripts/fetch_url_text.py` returns condensed text, `agents/scripts/check_urls.py` returns one status line per URL, and a full `curl` body belongs in a temp file you grep.
+- The work list's `digest_lines` is the recent slice. When a ruling you need is absent, grep `agents/standing-decisions.md` for your category or a member slug; never read that file whole.
+
 ## Pacing
 
 - The model provider rate-limits hard under parallel load: fetch in small batches, and on any rate-limit error wait and retry instead of giving up.
+- One `agents/scripts/check_urls.py` call covers a rotation slice's liveness; do not spend a turn per URL.
 
 ## Report
 
@@ -100,7 +121,7 @@ Write the full report to `/tmp/opencode/agent-reports/<scope>-<date>.md` before 
 - `## Digest lines` - proposed `agents/standing-decisions.md` lines in the digest's `- YYYY-MM-DD | category | decision | reason` format, proposals only.
 - `## Flags` - one `- <category>: <text>` line per cross-category observation.
 - `## Queue bullets` - proposed `? for tom:` lines, proposals only.
-- `## Unfinished` - what you could not finish and why, or `none`.
+- `## Unfinished` - what you could not finish and why, plus the numbered handoff for the continuation worker (exact notes, the check each needs, what you already did), or `none`.
 
 End the chat reply with a five-line summary: scope, completion status, changed-file count, admissions and rejections in one line, flags in one line. Never paste the full report into the reply.
 

@@ -20,6 +20,9 @@ stdout (or `--out FILE`). They use `gh` (authenticated) for GitHub and
   the GitHub repos it links, with titles and one-line descriptions.
 - `fetch_url_text.py` - fetch any URL, strip HTML, collapse whitespace,
   truncate. `--extract prices` keeps only price-bearing sentences.
+- `check_urls.py` - liveness for a whole list of cited URLs in one call: one
+  `status<TAB>url` line per URL, no page bodies. Use it instead of one fetch
+  per URL, so a rotation slice costs one turn instead of dozens.
 
 ## Typical use
 
@@ -37,6 +40,10 @@ agents/scripts/extract_awesome_list.py VoltAgent/awesome-agent-skills \
 
 # Condensed pricing page:
 agents/scripts/fetch_url_text.py https://example.com/pricing --extract prices
+
+# Liveness of every URL cited in the notes you are rotating:
+grep -ohE 'https?://[^ )"]+' agents/protocols/*/index.md | sort -u > /tmp/urls.txt
+agents/scripts/check_urls.py /tmp/urls.txt
 ```
 
 ## Conventions

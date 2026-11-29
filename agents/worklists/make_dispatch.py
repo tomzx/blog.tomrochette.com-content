@@ -6,11 +6,17 @@ date, mapped sources, handoff flags from earlier waves) so the chat prompt
 stays two lines. Rules live in agents/worker-contract.md; per-scope data in
 agents/worklists/<scope>.yaml. Flags come from flags-<date>.md, written by
 collect_reports.py.
+
+Pass every scope of a wave in one call: the coordinator pays one turn for the
+whole wave instead of one per scope. Each dispatch carries the scope's turn
+budget, so a worker stops at the budget and hands the remainder back instead of
+re-reading a growing context until the scope is done.
 """
-import argparse, os, re
+import argparse, os, re, sys
 
 AG = "/home/tomzx/src/blog.tomrochette.com-content/agents"
 REPORTS = "/tmp/opencode/agent-reports"
+TURN_BUDGET = 30
 
 
 def mapped_sources(scope):
@@ -51,19 +57,46 @@ def scope_path(scope):
     return f"agents/{scope}/"
 
 
-def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--scope", required=True)
-    p.add_argument("--date", required=True)
-    p.add_argument("--handoff", action="append", default=[],
-                   help="coordinator handoff text; repeatable")
-    args = p.parse_args()
-    scope, date = args.scope, args.date
+def known_scopes():
+    scopes = {"section-root", "cross-category"}
+    scopes |= {f[:-5] for f in os.listdir(os.path.join(AG, "worklists")) if f.endswith(".yaml")}
+    return scopes
 
+
+def handoffs_from_file(path, scope):
+    """Lines of a `- <scope>: <text>` file (collect_reports.py's unfinished-<date>.md)
+    that belong to this scope; unprefixed lines pass through."""
+    out = []
+    if not path or not os.path.exists(path):
+        return out
+    known = known_scopes()
+    for line in open(path, encoding="utf-8"):
+        s = line.strip()
+        if not s.startswith("- "):
+            continue
+        s = s[2:].strip()
+        m = re.match(r"([a-z0-9-]+):\s+(.+)", s)
+        if m and m.group(1) == scope:
+            out.append(m.group(2))
+        elif m and m.group(1) in known:
+            continue
+        else:
+            out.append(s)
+    return out
+
+
+def report_path(scope, date, run):
+    suffix = f"-{run}" if run else ""
+    return os.path.join(REPORTS, f"{scope}-{date}{suffix}.md")
+
+
+def write_dispatch(scope, date, handoffs, budget, run):
     lines = [f"scope: {scope}",
              f"run date: {date}",
              "repo root: /home/tomzx/src/blog.tomrochette.com-content",
-             f"scope path: {scope_path(scope)}"]
+             f"scope path: {scope_path(scope)}",
+             f"turn budget: {budget} assistant turns",
+             f"report file: {report_path(scope, date, run)}"]
     wl = os.path.join(AG, "worklists", f"{scope}.yaml")
     if os.path.exists(wl):
         lines.append(f"work list: agents/worklists/{scope}.yaml")
@@ -78,21 +111,58 @@ def main():
     if fl:
         lines.append("handoff flags naming this scope (resolve in this run):")
         lines += [f"  - {f}" for f in fl]
-    if args.handoff:
+    if handoffs:
         lines.append("coordinator handoffs:")
-        lines += [f"  - {h}" for h in args.handoff]
+        lines += [f"  - {h}" for h in handoffs]
 
     os.makedirs(REPORTS, exist_ok=True)
     out = os.path.join(REPORTS, f"dispatch-{scope}.txt")
     with open(out, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"dispatch file: {out}")
-    print("\nchat prompt:")
-    print(f"You are the {scope} worker in the daily refresh of the agents section at "
-          f"/home/tomzx/src/blog.tomrochette.com-content. Read agents/worker-contract.md, "
-          f"your dispatch file {out}, and your work list agents/worklists/{scope}.yaml, "
-          f"then execute on the dispatch's run date. Write your full report to the report "
-          f"file and end with the five-line summary; never paste the report into the reply.")
+    return out
+
+
+def prompt_for(scope, out, date, run):
+    return (f"You are the {scope} worker in the daily refresh of the agents section at "
+            f"/home/tomzx/src/blog.tomrochette.com-content. Read agents/worker-contract.md, "
+            f"your dispatch file {out}, and your work list agents/worklists/{scope}.yaml "
+            f"once, then execute on the dispatch's run date. Respect the dispatch's turn budget: "
+            f"at the budget with work left, finish the file you are editing, put the remainder in "
+            f"your report's ## Unfinished section, and stop. Write your full report to "
+            f"{report_path(scope, date, run)} and end with the five-line summary; "
+            f"never paste the report into the reply.")
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--scope", nargs="+", required=True,
+                   help="one or more scopes; every dispatch of a wave in one call")
+    p.add_argument("--date", required=True)
+    p.add_argument("--handoff", action="append", default=[],
+                   help="coordinator handoff text; repeatable, applies to the single named scope")
+    p.add_argument("--handoff-file",
+                   help="unfinished-<date>.md written by collect_reports.py; this scope's lines become handoffs")
+    p.add_argument("--budget", type=int, default=TURN_BUDGET,
+                   help=f"assistant turns per worker session (default {TURN_BUDGET})")
+    p.add_argument("--run", default="",
+                   help="report suffix for a repeat dispatch, e.g. c2 -> <scope>-<date>-c2.md "
+                        "(a second dispatch without it would overwrite the first report)")
+    args = p.parse_args()
+
+    if len(args.scope) > 1 and (args.handoff or args.handoff_file):
+        sys.exit("--handoff/--handoff-file name one scope's handoff; dispatch a continuation on its own")
+
+    for scope in args.scope:
+        existing = report_path(scope, args.date, args.run)
+        if os.path.exists(existing) and not args.run:
+            sys.exit(f"refusing to overwrite {existing}: pass --run <label> for a repeat dispatch "
+                     f"(use --run c2 for a continuation) so the earlier report survives for collection")
+        handoffs = args.handoff + handoffs_from_file(args.handoff_file, scope)
+        out = write_dispatch(scope, args.date, handoffs, args.budget, args.run)
+        print(f"dispatch file: {out}")
+        print("\nchat prompt:")
+        print(prompt_for(scope, out, args.date, args.run))
+        print()
 
 
 if __name__ == "__main__":

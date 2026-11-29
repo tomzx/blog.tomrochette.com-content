@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Assemble finished worker reports into the shared files.
 
-Reads /tmp/opencode/agent-reports/<scope>-<date>.md for each scope and:
+Reads /tmp/opencode/agent-reports/<scope>-<date>.md for each scope (or
+<scope>-<date>-<run>.md with `--run`, which is how a continuation worker's
+report is collected beside the first wave's) and:
 - appends the report's `## Log lines` block to agents/logs/<date>.md under
   `## (daily refresh, <wave>)` (creates the log file if missing; refuses a
   wave heading that already exists),
@@ -9,6 +11,9 @@ Reads /tmp/opencode/agent-reports/<scope>-<date>.md for each scope and:
   every repo listed under `## Sources scanned`,
 - appends `## Flags` lines to /tmp/opencode/agent-reports/flags-<date>.md so
   later dispatches can reference them,
+- writes `## Unfinished` items to /tmp/opencode/agent-reports/unfinished-<date>.md
+  so the coordinator can dispatch a continuation worker with
+  `make_dispatch.py --handoff-file` instead of reading each report,
 - prints the report's `## Digest lines` and `## Queue bullets` blocks for the
   coordinator to apply to standing-decisions.md and queue.md by hand.
 
@@ -30,6 +35,25 @@ def section(text, name):
     return [line.rstrip() for line in body.splitlines() if line.strip()]
 
 
+def unfinished_of(text):
+    """Lines a worker handed back for a continuation, empty for `none`."""
+    return [l.strip().lstrip("-").strip() for l in nonempty(section(text, "Unfinished"))]
+
+
+NONE = {"none", "none.", "(none)", "n/a", "-"}
+
+
+def nonempty(lines):
+    """Drop the placeholder lines a worker writes when a section has no entries."""
+    out = []
+    for line in lines:
+        s = line.strip().lstrip("-").strip()
+        if s.lower() in NONE:
+            continue
+        out.append(line)
+    return out
+
+
 def slugs_of(scope):
     d = os.path.join(AG, scope)
     if not os.path.isdir(d):
@@ -49,7 +73,10 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--date", required=True)
     p.add_argument("--wave", required=True)
-    p.add_argument("--scopes", nargs="+", required=True)
+    p.add_argument("--scopes", nargs="+", required=True,
+                   help="all scopes of this wave, space-separated after one --scopes")
+    p.add_argument("--run", default="",
+                   help="report suffix used by make_dispatch --run (e.g. c2 for a continuation)")
     args = p.parse_args()
 
     log_path = os.path.join(AG, "logs", f"{args.date}.md")
@@ -58,18 +85,23 @@ def main():
     if log and heading in log:
         sys.exit(f"refusing: {heading!r} already in {log_path}")
 
+    suffix = f"-{args.run}" if args.run else ""
     flags_path = os.path.join(REPORTS, f"flags-{args.date}.md")
     new_log_lines, flags, bumped, digest, queue, missing = [], [], [], [], [], []
+    unfinished = {}
     for scope in args.scopes:
-        rp = os.path.join(REPORTS, f"{scope}-{args.date}.md")
+        rp = os.path.join(REPORTS, f"{scope}-{args.date}{suffix}.md")
         if not os.path.exists(rp):
             missing.append(rp)
             continue
         text = open(rp, encoding="utf-8").read()
+        rest = unfinished_of(text)
+        if rest:
+            unfinished[scope] = rest
         slugs = slugs_of(scope)
         for line in section(text, "Log lines"):
             new_log_lines.append(normalize(line, scope, slugs))
-        for line in section(text, "Flags"):
+        for line in nonempty(section(text, "Flags")):
             flags.append(f"- {scope}: " + line.strip().lstrip("-").strip())
         repos = []
         for line in section(text, "Sources scanned"):
@@ -84,8 +116,8 @@ def main():
                 wt, n = pat.subn(r"\g<1>" + args.date, wt)
                 bumped.append((scope, repo, n))
             open(wl, "w", encoding="utf-8").write(wt)
-        digest += [(scope, l) for l in section(text, "Digest lines")]
-        queue += [(scope, l) for l in section(text, "Queue bullets")]
+        digest += [(scope, l) for l in nonempty(section(text, "Digest lines"))]
+        queue += [(scope, l) for l in nonempty(section(text, "Queue bullets"))]
 
     if missing:
         for rp in missing:
@@ -118,6 +150,16 @@ def main():
         print("\nproposed queue bullets (apply by hand):")
         for scope, line in queue:
             print(f"  [{scope}] {line}")
+
+    if unfinished:
+        uf_path = os.path.join(REPORTS, f"unfinished-{args.date}.md")
+        with open(uf_path, "w", encoding="utf-8") as f:
+            for scope, lines in unfinished.items():
+                for line in lines:
+                    f.write(f"- {scope}: {line}\n")
+        print(f"\nunfinished scopes (dispatch a continuation each, --handoff-file {uf_path}):")
+        for scope, lines in unfinished.items():
+            print(f"  [{scope}] {len(lines)} item(s): {lines[0][:100]}")
 
 
 if __name__ == "__main__":
