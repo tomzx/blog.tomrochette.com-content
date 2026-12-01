@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The company describes itself as a research lab; the repository began under found
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-11-29, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
+About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-01, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
 
 The default branch moved on (November 27 to 29, unreleased, server-v0.0.9 the latest release): a docs sync covering the November 25 and 26 changes, final URLs for the v5 banner and the changelog link with a permanent `/connectors` redirect, longer meta descriptions on 31 docs pages, and the orphaned Nova packages and unused root dependencies removed.
 
@@ -99,6 +99,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-11-19 - Volatile re-verification: the November 18 movement resolved to a docs sync commit; no release after server-v0.0.9, and the push date refreshed to 2026-11-18.
 - 2026-11-25 - Volatile re-verification: the November 20-to-24 batch recorded (prompt caches kept across turns in the tools wrappers, voice pipelines, and OpenAI SDK integration; a memory-graph fetch helper); no release after server-v0.0.9 and the push date refreshed to 2026-11-24.
 - 2026-11-29 - Volatile re-verification: no release after server-v0.0.9; the November 27-to-29 default-branch movement is docs (the v5 banner and changelog URLs, the permanent /connectors redirect, meta descriptions) and the removal of the orphaned Nova packages; the push date refreshed to 2026-11-29.
+- 2026-12-01 - Volatile re-verification: no release after server-v0.0.9; the November 30-to-December 1 default-branch movement is MCP maintenance (a unique display title on every tool, the PostHog MCP and SDK upgrades); the push date refreshed to 2026-12-01.
 
 ## See also
 

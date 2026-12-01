@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-11-29, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-01, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -33,10 +33,12 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&legend=top-left" />
 </picture>
 
-Latest release v3.19.0 (2026-11-26, recorded below); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
+Latest release v3.22.0 (2026-11-30, npm in sync at 3.22.0, 13,335 npm downloads from 2026-11-01 to 2026-11-30 as of 2026-12-01, recorded below); v3.19.0 (2026-11-26); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
 
 The default branch moved on after v3.19.0 (November 27 to 29, unreleased): a Hermes Agent memory provider, roadmap Part XXVII with lessons from Raw-RAG (RR1 to RR4), a documented memory handoff from Claude Code to Codex and Cursor, a member or viewer reading its own audit rows, and the project write gate asked before an existing row changes.
 
+v3.20.0 (November 29), v3.21.0, and v3.22.0 (November 30) followed the pending batch: one hippo agent plugin serves Claude Code, VS Code, and the Copilot CLI as an Agent Plugins 1.0 plugin (a root `plugin.json`, `mcp.json`, and Copilot hooks beside the unchanged Claude Code files), `hippo github backfill` can sign in as a GitHub App with a one-hour installation token limited to the repository and replaced before it expires (the private key read from a file, never from env), and with the Pushes webhook subscribed a revert commit or a CODEOWNERS change on the default branch becomes one memory linked to the commit or the named pull request.
+The default branch moved on after v3.22.0 (December 1, unreleased): session links and delivery confirmations booked at session end, docker images rebuilt only for what a change touches, and the FTS top rows read first in word recall.
 v3.17.0 (November 25) added four audit ops for SCIM group writes, v3.17.1 (November 25) kept the local key's flag on HTTP MCP writes so the operator's own writes reach the project write gate, v3.17.2 (November 25) closed a hole where promote on a shared store trusted the project in the request body (it now asks the project write gate with the row's stored origin project), v3.18.0 (November 26) added `serve({ sleep })` so a host store runs its own `POST /v1/sleep` (one at a time, 503 with Retry-After otherwise) and stopped the hippo.db consolidation child starting on a store without the `consolidation` group, and v3.19.0 (November 26) added `runConnectorCommand(ctx, argv)` on `hippo-memory/server`, which runs the `slack` and `github` CLI verbs on a caller's store with the CLI's own flags, help, and exit codes.
 The project's own eval, with the plan registered before the run, reports repeated mistakes per 100 chances across 29 repositories falling from 84 with no memory and 26 with Claude Code's built-in memory to 12 with built-in plus Hippo, at 1.006 times the cost.
 In the benchmark table its README assembles, Hippo's column leads on a few official setups (HaluMem at 70.23 medium and 65.99 long, PersonaMem v1 at 61.97, EverMemBench at 44.20) and trails named members on most OmniMemEval shared setups (LoCoMo 74.72 against MemOS 88.83, Cognee 83.48, and Hindsight 81.99; LongMemEval-S 83.84 against MemOS 89.20), and it scores 10 of 100 on MemFail's coexisting-facts test against Mem0's 35 of 100.
@@ -85,6 +87,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2026-11-25 - Created from the TeleAI source's 2026-11-23 additions, with the registered repeat-mistake eval set against the self-assembled benchmark table as the critical angle.
 - 2026-11-27 - Recorded v3.17.0 through v3.19.0 (November 25-26): the SCIM group audit ops, the local key's flag kept on HTTP MCP, promote asking the project write gate with the row's own project, the host-supplied `sleep` on `serve`, and `runConnectorCommand` for the Slack and GitHub connector verbs.
 - 2026-11-29 - Volatile re-verification: no release after v3.19.0; recorded the pending November 27-to-29 default-branch batch (the Hermes Agent memory provider, roadmap Part XXVII, the Claude Code to Codex and Cursor handoff doc, own audit rows for members and viewers, the write gate before row changes); the push date refreshed to 2026-11-29.
+- 2026-12-01 - Recorded v3.20.0 (November 29), v3.21.0 (November 30), and v3.22.0 (November 30, npm in sync at 3.22.0): one hippo agent plugin serving Claude Code, VS Code, and the Copilot CLI as an Agent Plugins 1.0 plugin, `hippo github backfill` signing in as a GitHub App with a repository-scoped installation token replaced before it expires, and a revert commit or CODEOWNERS change becoming a memory linked to the commit; the pending December 1 default-branch batch (session links and delivery confirmations, docker and FTS reads) noted; npm downloads 13,335 (2026-11-01 to 2026-11-30); the push date refreshed to 2026-12-01.
 
 ## See also
 
@@ -105,3 +108,4 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - https://github.com/kitfunso/hippo-memory/blob/master/docs/evals/2026-11-08-z0-round3-result.md - the registered repeat-mistake result
 - https://hn.algolia.com/api/v1/items/47667672 - the 128-point Show HN thread and its skeptical comments (April 2026)
 - https://api.github.com/repos/kitfunso/hippo-memory/contributors - the single-author commit distribution
+- https://github.com/kitfunso/hippo-memory/releases/tag/v3.22.0 - the v3.22.0 release notes (published 2026-11-30), with v3.20.0 and v3.21.0 on the two days before

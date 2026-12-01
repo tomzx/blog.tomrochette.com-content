@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-11-29, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-01, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -112,6 +112,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-11-25 - Recorded v0.25.1 (November 24): the optional encrypted-at-rest vault (`deja init --encrypted`, `deja lock`, `deja unlock`) with per-client scopes and content-free audit events, ExitPlanMode hook checks, unified cross-harness MCP and hook dialect routing, cold `deja recall` from 8,960 ms to 5,213 ms on a 9,455-session index, and prompt-cache prefix preservation across restarts and compactions; the wired count stays 52 and the push date refreshed to 2026-11-25. Rotation re-verification: every cited URL re-fetched live with no dead source, and the HN footprint scan re-run with still no thread for the tool.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the two api.github.com citations through authenticated gh api, the anonymous limit being exhausted); recorded the pending November 25-to-26 batch (GigaCode CLI harness support, the persistent user `config.toml` and detached embed hook, a unix-socket MCP transport, external MCP tool hooks with session-end candidates, rowid cursors for delta updates); v0.25.1 stays the latest tag.
 - 2026-11-29 - Recorded v0.25.2 (November 28, npm in sync at 0.25.2): the GigaCode CLI and CodeBuddy IDE 4.x readers carrying the wired count from 52 to 53 (What it is, Cautions, the matrix cell, and the index line), persistent config with detached and async-batch embeddings, AEAD-sealed sidecars over Unix-socket MCP, Kimi 2.9 native hook outputs, delta-proportional renames, and the faster secrets audit; the pending November 29 fixes noted; the push date refreshed to 2026-11-29.
+- 2026-12-01 - Volatile re-verification: no release after v0.25.2; recorded the pending November 30-to-December 1 default-branch batch (the OpenCode reader parsing assistant parts from the session_part table in v2.4+ stores, compact always-on tier-1 guidance with the mcode skill fix, unified MCP doctor specs, shared CLI seams and hermetic test guards); the push date refreshed to 2026-12-01.
 
 ## See also
 

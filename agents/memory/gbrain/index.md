@@ -1,7 +1,7 @@
 ---
 title: GBrain
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, provenance, mcp, personal-knowledge]
 readability: 3
@@ -27,7 +27,7 @@ A shared-brain skill catalog lets approved editors publish memory skills beside 
 ## Status
 
 **Active, single-author-plus-contributors, and unusually eval-disciplined for a personal project.**
-30,910 stars as of 2026-10-16 (GitHub API), with the repository pushed 2026-11-29, created 2026-04-05, MIT, as of 2026-11-29 (GitHub API), with five or more contributors and a companion garrytan/gbrain-evals repository (439 stars as of 2026-10-16, pushed 2026-11-28) holding dated benchmark reports.
+30,910 stars as of 2026-10-16 (GitHub API), with the repository pushed 2026-12-01, created 2026-04-05, MIT, stars as of 2026-11-29 (GitHub API), with five or more contributors and a companion garrytan/gbrain-evals repository (439 stars as of 2026-10-16, pushed 2026-11-28) holding dated benchmark reports.
 The README now fronts a hosted service, gbrain.io, a YC-backed team workspace ("Built by Garry Tan") that sells the same brain as a subscription, so the deployment model is no longer self-host-only.
 The release train has continued past the September refresh to v0.60.463.0 (2026-10-26), whose headline is a security fix: a migration (v275) backfills row-level security onto every Postgres table still without it, after the four incremental-derivation tables added in v273 and some older tables could be left RLS-off, which on Supabase with the Data API on made them reachable with the anon key; v0.60.462.0 the same day fixed a fact-extraction write race that silently dropped facts when two notes saved close together named the same entity page.
 Nine further releases landed by v0.60.472.0 (2026-10-27): the notable ones are v0.60.468.0, which requires Bun 1.4.4 or newer to fix a TLS-Postgres connection that grew unbounded until a memory guard killed it (and carries the Brotli fix for CVE-2026-111497), and v0.60.470.0, which closed a hole where any database session could create an empty table named like a purge list and have purged or forgotten content stored again, with the rest covering killed-sync visibility, `--flag=value` handling, a v265 upgrade fix, and a crashed sources refresh no longer wedging the managed checkout.
@@ -53,6 +53,8 @@ The v0.60.772.0 stable cut (November 25, 28 changes) makes `chat_fallback_on_ref
 
 The v0.60.781.0 stable cut (November 27, 10 changes) stops a remote agent from making its own text read as an imported transcript whatever maintenance runs afterwards: each page now records who wrote its current text and the content hash they wrote (migrations v342 and v343), remote `put_page`, `append_page`, `capture`, streamed uploads, and segmented edits keep a page's first-ingest record, a file under `skills/conventions/` has one copy for every skill that holds it, and a publication can no longer add a path that differs only by letter case from one another skill publishes.
 The v0.60.785.0 stable cut (November 28, 18 changes) is test and tooling work: the unit matrix grows from 42 to 46 shards with memory-heavy files spread across runners, the nightly race hunt may use up to 36 shards, `gbrain config get` prints a known switch's default instead of "not found", writer status shows whether the write owner is alive, and doctor stops counting sync failures a later write already settled; the prerelease cuts run through v0.60.786.0 (November 29).
+
+The v0.60.787.0 (November 29, 8 changes), v0.60.789.0 (November 30, 11 changes), and v0.60.791.0 (November 30, 20 changes) stable cuts followed: the OpenClaw owner-sender skill-resolver turn, the on-by-default "Needs you this week" block that opens each session with up to five home or team records overdue or at risk (bills, renewals, deadlines, invoices), and policy enforcement, where `policy_check` with no agent policy set now answers requires_approval for an outside send, publish, or delete, and with enforcement on gbrain refuses its own outside actions the policy denies, asks about, or has no budget left for; v0.60.790.0 (November 30) and v0.60.792.0 (December 1) are prereleases, the latter gating outside actions run through OpenClaw's own tools with `gbrain policy setup --harness claude-code|codex|openclaw`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=garrytan/gbrain&type=date&theme=dark&legend=top-left" />
@@ -128,6 +130,7 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 - 2026-11-25 - Recorded the train's continuation through the v0.60.764.0 to v0.60.768.0 stable cuts (November 22-24): ghost-pages repair keeping pages whose file moved or that hold the only copy, bundled skills asking before paid, file-sending, or scheduled work and stopping on a model refusal, Gmail through a gbrain.io terminal with no stored mail credential, degraded backup-check verdicts, the community search fixes, and the 8,000-token resolver budget; the Rust store code reaching master unselected noted, and the push date refreshed to 2026-11-25. Added a See also cross-link to graft, whose Learnings now market as shared team memory for coding agents (queue q140).
 - 2026-11-27 - Recorded the v0.60.772.0 (November 25) and v0.60.777.0 (November 26) stable cuts: chat fallback on refusal off by default, dream-cycle fact conflicts found by default, Codex registered on `serve --surface full` by default, remote MCP credentials confined to their own jobs, read-only Google scopes, and the private-skill republish repair in pack re-adoption; prerelease cuts through v0.60.778.0.
 - 2026-11-29 - Recorded the v0.60.781.0 (November 27) and v0.60.785.0 (November 28) stable cuts: page authorship recorded so remote text never reads as an imported transcript, shared-skills conventions kept in one copy, the case-only publication path refused, and the CI sharding and `config get` default fixes; prereleases through v0.60.786.0; the push dates refreshed (gbrain 2026-11-29, gbrain-evals 2026-11-28).
+- 2026-12-01 - Recorded the v0.60.787.0 (November 29), v0.60.789.0 (November 30), and v0.60.791.0 (November 30) stable cuts: the on-by-default "Needs you this week" session block, policy enforcement with `policy_check` requiring approval for outside sends, publishes, and deletes when no policy is set, and the OpenClaw owner-sender resolver turn; prereleases through v0.60.792.0 (December 1, OpenClaw tool gating and `gbrain policy setup --harness`); the push date refreshed to 2026-12-01.
 
 ## See also
 
@@ -151,3 +154,4 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 - https://gbrain.io/pricing - the hosted Personal $49/mo and Teams $199/mo plans and the $100/mo AI credit, as of 2026-10-20
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.463.0 - the RLS backfill release: every Postgres table guarded, the v273 derivation-table exposure named and closed (2026-10-26)
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.559.0 - the spring skill-loading release: the compact skill index, its A/B numbers, and the itemized setup and doctor changes (2026-11-03)
+- https://github.com/garrytan/gbrain/releases/tag/v0.60.791.0 - the v0.60.791.0 stable cut (published 2026-11-30), with v0.60.792.0 a prerelease on 2026-12-01

@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Published by Tencent (the repository moved from the Tencent org to TencentCloud)
 ## Status
 
 **Large and fast-rising, with a license detector footnote.**
-29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-11-29 (side branches), with the `feat/server_team` default branch's movement since the 2026-10-31 verification a README pair and a panel fix stopping polling of failed CodeGraphs on 2026-11-09 and 10, as of 2026-11-11 (GitHub API); the branch still mirrors main's release history with nothing shipped from it, a signal pointing at an in-development team-server line (or a branch-management slip).
+29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-01 (side branches), with the `feat/server_team` default branch's movement since the 2026-10-31 verification a README pair and a panel fix stopping polling of failed CodeGraphs on 2026-11-09 and 10, as of 2026-11-11 (GitHub API); the branch still mirrors main's release history with nothing shipped from it, a signal pointing at an in-development team-server line (or a branch-management slip).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-11-20 - Recorded v2.0.4 (dated 2026-11-18, published 2026-11-19): skill-archive batch import with per-package SKILL.md and separated outcomes, a replacement mode for custom L1/L2/L3 memory prompts with system-enforced constraints and a fixed-once-chosen mode, steadier memory consolidation, long-running upstream request handling, online session records, and troubleshooting logs.
 - 2026-11-25 - Volatile re-verification: the `feat/server_team` default branch's movement since the last check is a README_CN update and the homepage stats refresher CI (twice daily); v2.0.4 stays the latest release, and the push date refreshed to 2026-11-24.
 - 2026-11-29 - Volatile re-verification: the pushed_at movement to 2026-11-29 resolved to side branches with the `feat/server_team` default branch unchanged since the recorded README_CN update; v2.0.4 stays the latest release, and the push date refreshed.
+- 2026-12-01 - Volatile re-verification: no release after v2.0.4 and no `feat/server_team` commit since the recorded README_CN update (the pushed_at movement to 2026-12-01 is side branches); the push date refreshed.
 
 ## See also
 
@@ -96,7 +97,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 
 - https://github.com/TencentCloud/TencentDB-Agent-Memory - repository, 27,909 stars, 2,713 forks, created 2026-04-07, pushed 2026-10-10, verified through the GitHub API as of 2026-10-11 (the Tencent/TencentDB-Agent-Memory URL redirects here)
 - https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/README.md - the layering and symbolization architecture, the benchmark table, defaults, install paths, and the roadmap
-- https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/LICENSE - the MIT terms under Tencent's own notice, the reason the GitHub detector returns no SPDX id
+- https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/LICENSE - the MIT terms under Tencent's own notice, the reason the GitHub detector returns no SPDX id <!-- preflight-license: unknown -->
 - https://registry.npmjs.org/@tencentdb-agent-memory/memory-tencentdb - the plugin package at 1.0.3 (2026-09-22)
 - https://hn.algolia.com/api/v1/search?query=tencentdb%20agent%20memory&tags=story - the thin-discussion record (one 2-point thread, 2026-08-05)
 - https://github.com/TeleAI-UAGI/Awesome-Agent-Memory - the entrant source that surfaced it, as of 2026-10-11

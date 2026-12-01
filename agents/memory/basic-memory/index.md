@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-11-29, created 2024-12-02, as of 2026-11-29 (GitHub API).
+4,237 stars with the repository pushed 2026-12-01, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.0.0 the latest release with PyPI in sync at 1.0.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -113,6 +113,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched live with no dead source, and the pending November 19-to-24 fix train recorded (the Memory Master note never overwritten by a skill, workspace-qualified project routing, stale resolve answers retired, queued deletes skipped for living notes, fastmcp 4.2.0); PyPI re-verified at 1.0.0 with no release after v1.0.0, and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live, and the pricing page re-read with no price change; recorded the pending November 26 addition (trusted notes served as MCP skills); PyPI re-verified at 1.0.0.
 - 2026-11-29 - Volatile re-verification: no release after v1.0.0; recorded the pending November 27-to-29 default-branch batch (host-verified unlock of a locked note, link resolution scoped to a note write, the superseded-index and refused-promotion sync fixes, and the bounded 504 on search timeouts); the push date refreshed to 2026-11-29.
+- 2026-12-01 - Volatile re-verification: no release after v1.0.0; recorded the pending December 1 default-branch fix (wiki projector pages rewritten only when their content changes); the push date refreshed to 2026-12-01.
 
 ## See also
 

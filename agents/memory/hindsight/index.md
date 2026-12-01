@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-11-28, as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-01, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vectorize-io/hindsight&type=date&theme=dark&legend=top-left" />
@@ -108,6 +108,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-11-25 - Recorded v1.3.0 (November 24): the Knowledge Banks launch with knowledge-bank tools over MCP, reranker-skipping knowledge search, per-bank MCP server instructions, fair LLM slot sharing, bank-timezone memory times, a configurable recency weight, and client knowledge-bank methods, plus the same-day OpenClaw v1.2.1 and Obsidian v0.4.1 plugin cuts; PyPI re-verified in sync at 1.3.0, trailing-month npm client downloads refreshed to 266,834 (2026-10-23 to 11-22), the Status lead corrected from "Latest release v1.2.1" left behind by the v1.2.2 and v1.2.3 record, and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live, and the pricing page re-read with no price change; recorded the November 26 default-branch batch: Hermes plugin v2.0.0 with Hermes system evals, a forked Claude Code session no longer re-saving its parent's history, the coding-agent fixes (write-back after compaction, Antigravity recall as a system message, Prime Agent 0.10+), PyAV 19 ingest, and the docs site moving to Vercel.
 - 2026-11-29 - Volatile re-verification: no release after v1.3.0 (PyPI in sync at 1.3.0); recorded the November 27 default-branch batch: coding-agents v0.9.0 with live evals, the pageScope, sessionContext, compaction-as-session-start, recallTags, and branch records, the stats summary and text2date defaults, Wrapped 2026, and the av floor after the PyPI yank; the push date refreshed to 2026-11-28.
+- 2026-12-01 - Volatile re-verification: no hindsight-api release after v1.3.0; recorded coding-agents v0.9.1 (December 1) fixing the v0.9.0 regressions (page scope ping-pong outside git, dsh tools outside opt-in), the reflect fix reading a Claude call sent as a JSON string, and the Coding Agents 0.9.0 blog post; the push date refreshed to 2026-12-01.
 
 ## See also
 

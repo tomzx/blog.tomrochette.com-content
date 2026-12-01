@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 ## Status
 
 **Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-11-27, Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-11-27).
+2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-11-30 (side branches; the default branch unchanged since the November 26 release), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-11-20 - Recorded v0.3.0 (November 20, PyPI and npm both in sync): Memanto Cloud as a first-class hosted backend with browser sign-in and one-command local-to-cloud moves, `memanto use` replacing `memanto config backend` (breaking), a desktop widget, interactive connect, per-project tags, per-tool writer attribution in Cloud, and the session catch-up, with session auto-renew and auto-recreate replaced by the off-by-default auto-activate switch (breaking); the push date refreshed to 2026-11-20.
 - 2026-11-25 - Recorded v0.3.1 (November 24, PyPI in sync at 0.3.1): `memanto serve` on Memanto Cloud (local response formats, local sessions, no Moorcheh fallback, 502 on a rejected key), the CLI defaulting to api.memanto.ai, and the auto-activate upgrade fix; the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded v0.3.2 (November 26): the LangGraph, Langfuse, and CrewAI integrations on Memanto Cloud with the local fallback kept, and the relicensing from MIT to Apache-2.0 (definition, Status, and Pricing corrected); the push date refreshed to 2026-11-27.
+- 2026-12-01 - Volatile re-verification: no release after v0.3.2 and no default-branch commit since the November 26 release (the pushed_at movement to 2026-11-30 is side branches); the push date refreshed.
 
 ## See also
 

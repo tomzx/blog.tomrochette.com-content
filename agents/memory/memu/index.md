@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-11-29 (side branches; the default branch's last commit is the recorded November 27 batch), created 2025-07-29, as of 2026-11-29 (GitHub API).
+14,546 stars with the repository pushed 2026-12-01 (the default branch moved November 30 and December 1 past the recorded November 27 batch), created 2025-07-29, as of 2026-11-29 (GitHub API).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -110,6 +110,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched live with no dead source, and the pending November 20-to-24 fixes recorded (empty memory mirrors removed, legacy Claude macOS schedules inspected and removed, an explicit acknowledgement required to clear memory, empty SDK embedding requests skipped); no release after v1.5.1, and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live; recorded the pending November 26-to-27 batch (shared settings migrated to TOML, query extraction opt-in, patched dependency versions, query-extraction process trees cleaned up); v1.5.1 stays the latest tag.
 - 2026-11-29 - Volatile re-verification: the pushed_at movement to 2026-11-29 resolved to side branches with the default branch unchanged since the recorded November 27 batch; no release after v1.5.1, and the push date refreshed.
+- 2026-12-01 - Volatile re-verification: no release after v1.5.1; recorded the pending November 30-to-December 1 default-branch batch (recall delivered before generation without extra turns on Pi, the Windows bridging wrapper surviving agent stderr, the checks run on the checker runners); the push date refreshed to 2026-12-01.
 
 ## See also
 
@@ -120,7 +121,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 
 ## References
 
-- https://github.com/NevaMind-AI/memU - repository, 14,525 stars, push record, license file (Apache-2.0 text), as of 2026-10-11
+- https://github.com/NevaMind-AI/memU - repository, 14,525 stars, push record, license file (Apache-2.0 text), as of 2026-10-11 <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/NevaMind-AI/memU/main/README.md - the record/inject seams, skill-extraction flow, host support matrix with its own limitations, and the hosted-versus-self-host split
 - https://memu.pro - product surface: agent-driven memory, cross-agent memory, skill extraction, readable markdown
 - https://memu.pro/SKILL.md - the agent-facing install skill: memu-cli install path and the per-host adapter binaries

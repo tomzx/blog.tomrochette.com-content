@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifec
 ## Status
 
 **Large and active, with adoption that outruns its discussion footprint.**
-29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API), created 2026-02-25, pushed 2026-11-29, as of 2026-11-29 (GitHub API).
+29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API), created 2026-02-25, pushed 2026-11-30, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rohitg00/agentmemory&type=date&theme=dark&legend=top-left" />
@@ -40,7 +40,7 @@ The November 8 default-branch batch shipped as v0.9.33 on top of those items: a 
 The pending November 16 batch adds replayed-capture-event deduplication, scoped-recall read skips when the index carries the memory type, recall filters applied before the candidate limit, unnecessary session reads skipped for scoped recall, optional vision preserved through provider wrappers, compression opt-in honored during summary recovery, no compression for empty observations, snapshot reads failing closed, bounded query matches retained on byte exhaustion, env-file values no longer duplicated into Compose YAML, and one probe allowed through the half-open circuit breaker, and the November 17 docs commit adds architecture, pipeline, and stack diagrams kept current by docs-sync.
 The pending November 18 batch indexes flow-compressed memories and folds in five contributor fixes: key counts served for the status resource, array concepts and files accepted on memory_save with ttlDays forwarded, and the auto-forget contradiction pass scoped with its interval validated and image references released after delete.
 
-The pending November 18 batch and the rest of the tracked fixes shipped as v0.9.34 (2026-11-28, npm in sync at 0.9.34, 80,612 npm downloads from 2026-10-30 to 2026-11-28, as of 2026-11-29), a drop-in upgrade on iii 0.25.1 that adds MCP over Streamable HTTP at `POST /agentmemory/mcp` for clients that connect by URL, an Orca plugin, `AGENTMEMORY_COMPRESS_TIMEOUT_MS` and `AGENTMEMORY_REFLECT_BUDGET_MS` for slow or local models, and `memory_lesson_recall` joining a core tool set now of 9 tools.
+The pending November 18 batch and the rest of the tracked fixes shipped as v0.9.34 (2026-11-28, npm in sync at 0.9.34, 82,575 npm downloads from 2026-11-01 to 2026-11-30, as of 2026-12-01), a drop-in upgrade on iii 0.25.1 that adds MCP over Streamable HTTP at `POST /agentmemory/mcp` for clients that connect by URL, an Orca plugin, `AGENTMEMORY_COMPRESS_TIMEOUT_MS` and `AGENTMEMORY_REFLECT_BUDGET_MS` for slow or local models, and `memory_lesson_recall` joining a core tool set now of 9 tools.
 **One upgrade caution comes with it: new graph retrieval indexes use a layout v0.9.33 cannot read**, so an index built by an earlier release keeps its layout until `agentmemory graph-index migrate --allow-legacy-scan`, and new indexes spread over 64 state scopes instead of one near the 1 GiB limit.
 The same release sends a bridged stdio client's `AGENT_ID` to the server (an isolated bridge filters its reads), runs reflect within a time budget and skips unchanged clusters, removes superseded and wiped memories from the search index, holds the memory lock across the delete, evict, auto-forget, and retention paths, and treats a stdout `EPIPE` on the stdio transport as a client disconnect.
 The default branch moved on after it (November 29, unreleased): the parameter retry keeps the original deadline across attempts, OpenRouter answers without content and Codex apply_patch enrichment are handled, and five bugs from stale contributor pull requests are fixed.

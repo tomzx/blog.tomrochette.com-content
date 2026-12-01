@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 ## Status
 
 **Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-11-28, created 2025-10-19, as of 2026-11-29 (GitHub API).
+4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-01, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (the Show HN thread on a second attempt), no facts changed: npm still frozen at 1.3.3, the PyPI SDK 404 re-confirms, and the repository stays quiet with no push since 2026-11-10.
 - 2026-11-27 - Recorded the pending November 26 batch (an Antigravity integration with a shared skill, team-memory and local-install docs, a plugin marketplace file, the version bumped to 2.1.0, all unreleased); the push date refreshed to 2026-11-26.
 - 2026-11-29 - Recorded the release train resuming: npm moved from 1.3.3 to 2.1.0 on November 26, and the v2.0.1 GitHub release (published November 28) carries the MCP STDIO and PostgreSQL fixes, temporal graph MCP tools, the Supermemory v3 migration, MiniMax, and the Docker and dashboard repairs; the frozen-at-1.3.3 claims in What it is, Status, Cautions, and References corrected; the PyPI `longmemory-sdk` 404 re-confirmed; the push date refreshed to 2026-11-28.
+- 2026-12-01 - Volatile re-verification: no release after v2.0.1; recorded the pending November 30-to-December 1 default-branch batch (project state serialized across writes and reused across control-mode MCP requests, skill and asset writes embedded before their turn, conflicting event reuse rejected with the summary, timeline, and Hopfield behavior aligned, a failed connector sync recorded, the findable-memories fix merged as #224); the push date refreshed to 2026-12-01.
 
 ## See also
 

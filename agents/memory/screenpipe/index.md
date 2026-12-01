@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -26,7 +26,7 @@ Pipes are scheduled AI agents defined as markdown files, with YAML frontmatter p
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-11-28, created 2024-06-19, as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-01 (side branches; the default branch's last commit is 2026-11-30), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -50,6 +50,8 @@ The pending train continued after it (November 24 to 25, app v2.7.154 to v2.7.15
 app-v2.7.170 (November 26) followed that train: MCP activity-summary tail latency and same-day bounds fixed with disabled Data Sync handled, several IMAP accounts and more reliable pipe triggers, join reminders kept visible through back-to-back calls, Enterprise source captures held safe before processing, workflow editor schemas kept compatible across bundled modules, one desktop executable built per target for both editions, and an opt-in Mastra runner for local workflow generation.
 
 app-v2.7.173 and app-v2.7.175 (November 27) followed: the ONNX text PII redactor moved to `v52_multilingual_sensitive_int8`, the macOS CLI and desktop take Screenpipe's FFmpeg mirror, black regions in Windows screenshots are fixed, raw capture is enabled on managed desktop installs, screenshot requests are retired for confirmed missing media, and stale Claude thinking is recovered in saved BYOK chats; the default branch bumped the app to 2.7.177 on November 28, unreleased.
+
+app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1) followed: policy-enabled raw capture now starts before SQLite on all managed installs, two days after app-v2.7.175 enabled it on managed desktops, raw uploads start on the verified recording grant with KMS-compatible RSA-OAEP envelopes, the Windows screenshot path stays independent of display capture and Windows Streaming capture keeps moving during GPU readback, local diarization alignment and STT backpressure are fixed, the legacy workflow pipes are retired with the 2.7.61 workflow-maintain migration, desktop AI Search runs on Screenpipe Auto, and managed recording setup recovers on its own; the 2.7.177 default-branch bump recorded on 2026-11-29 shipped inside this train without its own release.
 
 ## Strengths
 
@@ -114,6 +116,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-11-25 - Recorded app-v2.7.153 (published November 23, shipping the pending train through the Windows ONNX Runtime and redacted display stream work): the OpenAI Decisions enterprise route, verified-organization inference attribution, the Windows SQLite path fix, isolated Claude login in ACP, and the glued-heading meeting summary recovery; the pending train continued through app v2.7.156 and MCP server prereleases v0.20.5 to v0.22.0 with Enterprise screenshot sampling and streaming masks; the push date refreshed to 2026-11-25.
 - 2026-11-27 - Recorded app-v2.7.170 (November 26): the MCP activity-summary latency and same-day bounds fix with disabled Data Sync handling, several IMAP accounts with reliable pipe triggers, join reminders through back-to-back calls, Enterprise source captures held before processing, one desktop executable per target for both editions, and the opt-in Mastra workflow runner; repaired the Status chain, which lacked the app-v2.7.143 and app-v2.7.145 (November 6) record its 2026-11-17 and 2026-11-19 bullets lean on.
 - 2026-11-29 - Recorded app-v2.7.173 and app-v2.7.175 (November 27): the multilingual ONNX PII redactor upgrade, the FFmpeg mirror, the Windows screenshot fix, raw capture on managed desktops, and the BYOK chat repair; app 2.7.177 bumped on the default branch, unreleased; the push date refreshed to 2026-11-28.
+- 2026-12-01 - Recorded app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1): policy-enabled raw capture started before SQLite on all managed installs, raw uploads on the verified recording grant with KMS-compatible envelopes, the Windows screenshot, diarization, and streaming capture fixes, the legacy workflow pipes retired, desktop AI Search on Screenpipe Auto, and the managed recording setup recovery; the unreleased 2.7.177 bump shipped inside this train; the push date refreshed to 2026-12-01.
 
 ## See also
 
@@ -126,9 +129,11 @@ Not for privacy-strict environments, commercial use without a license budget, or
 
 - https://github.com/screenpipe/screenpipe - repository, 21,903 stars, activity, as of 2026-10-11
 - https://raw.githubusercontent.com/screenpipe/screenpipe/main/README.md - capture model, pipes and their permission model, MCP and API surfaces, positioning
-- https://raw.githubusercontent.com/screenpipe/screenpipe/main/LICENSE.md - the Screenpipe Commercial License terms (personal free, 7-day organizational evaluation, commercial paid)
+- https://raw.githubusercontent.com/screenpipe/screenpipe/main/LICENSE.md - the Screenpipe Commercial License terms (personal free, 7-day organizational evaluation, commercial paid) <!-- preflight-license: unknown -->
 - https://screenpipe.com/pricing - Free, Basic, Business, and Enterprise plans as of 2026-10-11, re-verified unchanged
 - https://news.ycombinator.com/item?id=49024620 - the YC S26 Launch HN thread (88 points, 67 comments, 2026-07-23)
 - https://news.ycombinator.com/item?id=41695840 - the 2024 Show HN (218 points, 125 comments), the category's largest community record
 - https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.153 - the app-v2.7.153 change list (published 2026-11-23)
 - https://hn.algolia.com/api/v1/search?query=screenpipe&tags=story - the footprint scan, including the 2024 business-model skeptic thread
+- https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.182 - the app-v2.7.182 change list (published 2026-11-30), app-v2.7.178 the same day
+- https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.183 - the app-v2.7.183 change list (published 2026-12-01)
