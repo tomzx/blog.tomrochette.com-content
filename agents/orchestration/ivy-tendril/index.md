@@ -1,7 +1,7 @@
 ---
 title: Ivy Tendril
 created: 2026-10-24
-updated: 2026-11-25
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, worktrees, source-available]
 readability: 3
@@ -28,7 +28,7 @@ A headless mode (`tendril --web`) runs the same engine as a local web server wit
 ## Status
 
 Mid-rewrite and cooling: the C# main repository was created 2026-04-15, held 203 stars, 9 forks, and 173 open issues as of 2026-10-24, and has not been pushed since 2026-09-15, with the release train stopping at v1.2.4 on 2026-09-14 (GitHub API, as of 2026-10-24).
-The C# repository took its first push since then on 2026-11-23, a single Dependabot configuration commit with no code change, and its release train still stops at v1.2.4 (GitHub API, as of 2026-11-25).
+The C# repository took its first push since then on 2026-11-23, a single Dependabot configuration commit with no code change, and its release train still stops at v1.2.4; the repository reports a push on 2026-11-30 while development's newest commit is still that Dependabot change (GitHub API, as of 2026-12-01).
 Development moved to Ivy-Tendril-V2, a TypeScript-and-Rust monorepo (Tauri desktop shell, React frontend, Axum server daemon, SQLite worktree engine, pnpm and Cargo workspaces) created 2026-09-14 and pushed 2026-09-23.
 The V2 README says it is "a WIP upgrade of Tendril" and that the repo "will be deleted once we are done", and neither repository shows a push in the month to 2026-10-24, so the rewrite itself is quiet too.
 
@@ -58,7 +58,7 @@ The community footprint is the vendor plus silence: the exact-phrase HN search r
 
 ## Pricing
 
-Free at $0 per user per month for a single user, Pro at $59 per user per month (20 percent off with annual billing) adding marketplace integrations, AI plan triage, and advanced verifications, and Enterprise at custom pricing with multi-tenant, on-prem, and SSO/SAML (as of 2026-10-24).
+Free and open source at $0 forever with the full platform (plan lifecycle management, verification gates, worktree isolation, cost tracking per plan, and project configurations), and Enterprise at custom pricing with a three-day onboarding program, a dedicated harness engineering manager, a private Slack or Teams channel, prioritized feature development, and an enterprise analytics dashboard, as of 2026-12-01; the $59 Pro tier of 2026-10-24 is gone from the page.
 
 ## Price history
 
@@ -67,6 +67,8 @@ Free at $0 per user per month for a single user, Pro at $59 per user per month (
 | 2026-10-24 | Free | introduced at $0 per user/month at note creation | https://ivy.app/pricing |
 | 2026-10-24 | Pro | listed at $59 per user/month, 20 percent annual-billing discount | https://ivy.app/pricing |
 | 2026-10-24 | Enterprise | custom pricing, contact sales | https://ivy.app/pricing |
+| 2026-12-01 | Pro | removed from the pricing page; Free relabeled Open Source $0 forever with the full platform | https://ivy.app/pricing |
+| 2026-12-01 | Enterprise | custom pricing with onboarding program, dedicated engineering manager, private channel, prioritized development, and analytics dashboard | https://ivy.app/pricing |
 
 ## Compared to
 
@@ -86,6 +88,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (both repositories and READMEs, licenses, the v1.2.4 release line, ivy.app, pricing, llms.txt); no factual drift, both repositories still quiet on their September pushes, tendril.ivy.app and docs.ivy.app still fail DNS, and the HN search still returns nothing.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (both repositories and READMEs, licenses, the v1.2.4 release line, ivy.app, pricing, llms.txt, the HN search); no factual drift, the C# line still stopped at 2026-09-15 and the V2 monorepo at 2026-09-23.
 - 2026-11-25 - Corrected the Status push fact: the C# repository's default branch took one Dependabot configuration commit on 2026-11-23, its first push since 2026-09-15, with no code change and the release line still stopped at v1.2.4.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the $59 Pro tier gone from the pricing page (Free relabeled Open Source $0 forever with the full platform, Enterprise custom with onboarding and a dedicated engineering manager) with Price history rows, and the repository's push date at 2026-11-30 with development still at the 2026-11-23 Dependabot commit and V2 quiet since 2026-09-23.
 
 ## See also
 

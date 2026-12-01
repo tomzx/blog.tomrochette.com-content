@@ -24,8 +24,8 @@ By Enes Kirca as an indie project, repository created 2026-06-15, BUSL-1.1 licen
 
 ## Status
 
-Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-24, with releases through v0.5.3 (2026-11-23, a stable release that quotes selected text from an agent's conversation or terminal into its message box as a Markdown quote, opens a Claude subagent's transcript as a conversation that stays open while it works, and lists subagents under their session in the sidebar) after the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation) and v0.5.1 (2026-11-06), and a Trendshift listing on the README.
-The installer download badge reads 20.1k across all releases as of 2026-11-24, up from 18.8k on 2026-11-15.
+Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-30 with no commit past v0.5.3 on main, releases through v0.5.3 (2026-11-23, a stable release that quotes selected text from an agent's conversation or terminal into its message box as a Markdown quote, opens a Claude subagent's transcript as a conversation that stays open while it works, and lists subagents under their session in the sidebar) after the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation) and v0.5.1 (2026-11-06), and a Trendshift listing on the README.
+The installer download badge reads 21.1k across all releases as of 2026-12-01, up from 20.1k on 2026-11-24 and 18.8k on 2026-11-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-11-15 - Re-verified in rotation: all cited sources re-fetched and live (site, docs, README, license, downloads badge, repo, releases, HN search); the push date refreshed to 2026-11-14 and the installer-download badge to 18.8k (2026-11-15), v0.5.1 still the latest release.
 - 2026-11-19 - Volatile refresh: recorded the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation), v0.5.1 still the latest stable, the push date refreshed to 2026-11-18.
 - 2026-11-24 - Volatile refresh: recorded v0.5.3 (2026-11-23, quote-to-chat from a conversation or terminal, a Claude subagent readable as a conversation, subagents listed under their session) as the latest stable, the installer-download badge at 20.1k (2026-11-24), the push date refreshed to 2026-11-24; the sponsor tier re-fetched unchanged.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; the push date moved to 2026-11-30 with no commit past v0.5.3 on main, and the installer badge at 21.1k (up from 20.1k on 2026-11-24).
 
 ## See also
 

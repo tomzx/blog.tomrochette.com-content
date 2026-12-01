@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -35,6 +35,7 @@ Small but well-known: about 8,366 stars and 894 forks as of 2026-10-11, created 
 The activity picture flipped on 2026-11-02: after five months with no release (v0.12.0, 2026-06-29) and a maintenance trickle from 2026-10-02 (a Docker-based issue-triage skill merged through PR #1013, then CI and template fixes through 2026-10-19), the project shipped v0.13.0 and v0.14.0 the same day (GitHub releases, as of 2026-11-03).
 v0.13.0 made native OS-process sandboxes the documented default (`bwrap()` on Linux and WSL2, `seatbelt()` on macOS 14 or later, no image and no daemon), added session resume to Copilot, Cursor, and OpenCode (fork for OpenCode), and closed two sandbox-escape paths (host git commands that ignored repository hooks and planted PATH entries, and sync-out writing outside the worktree, now refused with `SyncOutPathError`).
 v0.14.0 added isolated cloud providers for E2B, Modal, and Fly.io Sprites beside Vercel and Daytona, and hardened Docker and Podman so the worktree's admin directories cannot be renamed from inside the sandbox.
+v0.14.1 followed on 2026-11-27, and v0.14.2 and v0.15.0 on 2026-11-30: a `{{KEY}}` placeholder named after an `Object.prototype` key (`{{constructor}}`, `{{toString}}`, `{{hasOwnProperty}}`, `{{__proto__}}`) now counts as missing unless passed in `promptArgs`, and `seatbelt()` takes a `machServices` option naming the extra Mach services a sandbox may register or look up (GitHub releases, as of 2026-12-01).
 The npm package now publishes 0.14.0.
 **Five months without a release while the category moved daily remains the caution this note was built on, but the 2026-11-02 pair is a feature return rather than maintenance: the sandbox provider set widened from three to nine, and the resume surface now covers six agents.**
 
@@ -82,6 +83,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-11-08 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, npm at 0.14.0, the published docs site, both release tags, issue #223); claims hold, v0.14.0 still the latest release, quiet since the 2026-11-02 pair.
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, npm still 0.14.0, the docs site, both release tags, issue #223); claims hold, v0.14.0 still the latest release, the default branch's push date refreshed to 2026-11-16 (a lint chore).
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-29 with v0.14.1 (2026-11-27) still the latest release, no factual drift.
+- 2026-12-01 - Volatile refresh: recorded v0.14.2 and v0.15.0 (both 2026-11-30) after v0.14.1 (2026-11-27), seatbelt()'s machServices option and the Object.prototype-key placeholder fix, with release prose that had recorded none of them.
 
 ## See also
 

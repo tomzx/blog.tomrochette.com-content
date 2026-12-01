@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -23,7 +23,7 @@ Setup runs through Claude Code itself (the guided wizard is a Claude Code sessio
 
 ## Status
 
-Active: created 2025-02-07, 23,687 stars as of 2026-10-15, pushed 2026-11-25 on the dev branch, and the release line woke on 2026-10-17 with v0.12.0 and v0.12.1 after three weeks on v0.11.1, then moved to v0.13.0 on 2026-10-28 (Slack demoted to a plugin, pre-run validation of declared MCP servers, completed runs cleaning up their own worktrees, a faster SDLC merge queue), to v0.13.1 and v0.13.2 on 2026-10-29 (v0.13.1 broke the provider plugin protocol to version 3 with exact-name workflow matching, and v0.13.2 shipped the same day to repair the 0.13.0 upgrade path that break refused), and to v0.15.0 on 2026-11-25, v0.16.0 on 2026-11-26, v0.16.1 on 2026-11-27, and v0.17.0 and v0.17.1 on 2026-11-28, after v0.14.0 on 2026-11-07 (Archon CLI v0.14.0, breaking: the bundled SDLC pack reaches GitHub only through the forge plugin, and `archon metrics` measures the factory) (GitHub API, as of 2026-11-17). The default branch, pushed 2026-11-25, carries an unreleased batch since v0.14.0: attention rows for a refused start, a binding start whose preparer died, and the newest failed run on an item, beside forge operation help and a throttled console dashboard feed (GitHub API, as of 2026-11-25).
+Active: created 2025-02-07, 23,687 stars as of 2026-10-15, pushed 2026-11-30 on the dev branch, and the release line woke on 2026-10-17 with v0.12.0 and v0.12.1 after three weeks on v0.11.1, then moved to v0.13.0 on 2026-10-28 (Slack demoted to a plugin, pre-run validation of declared MCP servers, completed runs cleaning up their own worktrees, a faster SDLC merge queue), to v0.13.1 and v0.13.2 on 2026-10-29 (v0.13.1 broke the provider plugin protocol to version 3 with exact-name workflow matching, and v0.13.2 shipped the same day to repair the 0.13.0 upgrade path that break refused), and to v0.15.0 on 2026-11-25, v0.16.0 on 2026-11-26, v0.16.1 on 2026-11-27, and v0.17.0 and v0.17.1 on 2026-11-28 and v0.17.2 on 2026-11-30 (a release install a coding agent can set up end to end: no sudo for the installer, pack bindings from the repository alone, and stages that wait for a pull request's checks to settle), after v0.14.0 on 2026-11-07 (Archon CLI v0.14.0, breaking: the bundled SDLC pack reaches GitHub only through the forge plugin, and `archon metrics` measures the factory) (GitHub API, as of 2026-11-17). The default branch, dev, was pushed 2026-11-30 (GitHub API, as of 2026-12-01).
 The v0.12.0 release notes name providers becoming separate installs for release binaries, SDLC-pack intake, build, and merge queues, runs that wait out usage and rate limits, and workflows that run without a database while keeping durable state.
 The README rebrand landed in this window: the pitch now opens "Archon is a factory builder" with the bundled SDLC pack named as the first factory and "build any factory" as the general claim, while the 363-of-524 self-measurement sentence stands unchanged (README re-fetched 2026-11-22), and development continues on the default branch without a release since v0.14.0, the pushes carrying pull-request merge-state reporting, worktree runs for local repositories with no remote, and native schedule log paths.
 Two releases then followed the quiet stretch: v0.15.0 (2026-11-25, runs belonging to items, a stage handing off to the next through a binding instead of pausing, an install with no server or webhooks running the whole loop, and the provider plugin protocol moving to 4) and v0.16.0 (2026-11-26, an item recording when it is done, a failure with an unknown outcome stopping its run instead of repeating it, a stage able to wait for a review on a pull request, and `returns.final` removed), per the GitHub releases feed as of 2026-11-27.
@@ -79,6 +79,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v0.14.0 still the latest release; main's unreleased batch recorded (attention rows for refused, dead-preparer, and newest-failed runs, forge operation help).
 - 2026-11-27 - Volatile refresh: recorded v0.15.0 (2026-11-25, runs belong to items, provider plugin protocol 4) and v0.16.0 (2026-11-26, items record completion, `returns.final` removed) ending the release gap after v0.14.0.
 - 2026-11-29 - Volatile refresh: recorded the release line running to v0.17.1 (2026-11-28) through v0.15.0, v0.16.0, and v0.16.1.
+- 2026-12-01 - Volatile refresh: recorded v0.17.2 (2026-11-30, a coding agent can set up a release install end to end) and the dev branch push to 2026-12-01; the 2026-11-25 unreleased-batch reading was dropped as predating the v0.15.0 through v0.17.2 releases.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -25,8 +25,8 @@ MIT (the repository relicensed from Elastic License 2.0 on 2026-11-04, commit #9
 
 ## Status
 
-Fast and funded: about 15.2k stars (15,206), 1.4k forks, and 966 open issues and PRs as of 2026-10-15, created 2025-10-21, more than 4,290 commits, a push on 2026-11-19 (GitHub API, as of 2026-11-19), latest desktop release desktop-v2.0.11 (2026-11-20, workspace-switch follow-up work deferred until after navigation, and connector refreshes scoped to the resource the grant was issued for) after desktop-v2.0.10 (2026-11-19, the desktop app and public links defaulting to the Paradev hosts, and cloud clients told when a workspace sandbox is asleep) after desktop-v2.0.9 (2026-11-15, the React Compiler turned on in the renderer with the Vite 8 toolchain bump, find in Pages panes, and private-repo image loads in the PR pane) after desktop-v2.0.8 (2026-11-10), with cli-v2.0.9 following on the CLI line 2026-11-16 and a desktop-canary tag riding ahead, after desktop-v2.0.7 (2026-11-09) and desktop-v2.0.6 (2026-11-08) and desktop-v2.0.5 (2026-11-05) and desktop-v2.0.3 (2026-11-01) and cli-v2.0.2 (2026-10-30), the v2 desktop line that opened with desktop-v2.0.0 on 2026-10-26, the first v2 desktop tag after the v1.40 line (the v2.0.0 notes are a fix list: trimmed paid pricing cards, a malformed-fight-handle guard, and openExternal calls routed through a safe wrapper), following desktop-v1.40.0 on 2026-10-23 and desktop-v1.39.0 on 2026-10-19 (cli-v1.39.0 the same day, a terminal copy fix that stops claiming TERM_PROGRAM=kitty), following v1.38.0 on 2026-10-14, following v1.37.0 on 2026-10-08, following v1.36.0 on 2026-10-06 (PR state refresh after a merge from the PR pane, an automations failure badge linked to failed runs, and cloud workspace archive-and-rename held to its own org), following v1.35.0 on 2026-10-02 (a visible host-connection banner, fixed cloud-wake copy, and a task_imports table), v1.34.0 the same day (per-screen headers that keep window controls in the collapsed sidebar band, and a privacy disclosure of Google user data handling) and v1.33.0 on 2026-09-30 (shared cloud-workspace records with presence, comments, labels, and mentions, plus Claude Sonnet 5.5 in model pickers), following v1.32.0 on 2026-09-29, which let coworkers set up their own cloud environment from the CLI, and v1.31.0 on 2026-09-28, after the v1.30.x line (v1.30.0 on 2026-09-19, which added explicit local workspaces on shared checkouts and clearer automation-creation options, v1.30.1 on September 21, and v1.30.2 on September 22).
-As of 2026-11-27 the newest desktop release is desktop-v2.0.12 (2026-11-25, pasted Claude subscription tokens normalized and the paused-when-closed row hidden in cloud workspaces), with a desktop-canary internal build on 2026-11-26, per the GitHub releases feed.
+Fast and funded: about 15.2k stars (15,206), 1.4k forks, and 966 open issues and PRs as of 2026-10-15, created 2025-10-21, more than 4,290 commits, a push on 2026-12-01 (GitHub API, as of 2026-12-01), latest desktop release desktop-v2.0.11 (2026-11-20, workspace-switch follow-up work deferred until after navigation, and connector refreshes scoped to the resource the grant was issued for) after desktop-v2.0.10 (2026-11-19, the desktop app and public links defaulting to the Paradev hosts, and cloud clients told when a workspace sandbox is asleep) after desktop-v2.0.9 (2026-11-15, the React Compiler turned on in the renderer with the Vite 8 toolchain bump, find in Pages panes, and private-repo image loads in the PR pane) after desktop-v2.0.8 (2026-11-10), with cli-v2.0.9 following on the CLI line 2026-11-16 and a desktop-canary tag riding ahead, after desktop-v2.0.7 (2026-11-09) and desktop-v2.0.6 (2026-11-08) and desktop-v2.0.5 (2026-11-05) and desktop-v2.0.3 (2026-11-01) and cli-v2.0.2 (2026-10-30), the v2 desktop line that opened with desktop-v2.0.0 on 2026-10-26, the first v2 desktop tag after the v1.40 line (the v2.0.0 notes are a fix list: trimmed paid pricing cards, a malformed-fight-handle guard, and openExternal calls routed through a safe wrapper), following desktop-v1.40.0 on 2026-10-23 and desktop-v1.39.0 on 2026-10-19 (cli-v1.39.0 the same day, a terminal copy fix that stops claiming TERM_PROGRAM=kitty), following v1.38.0 on 2026-10-14, following v1.37.0 on 2026-10-08, following v1.36.0 on 2026-10-06 (PR state refresh after a merge from the PR pane, an automations failure badge linked to failed runs, and cloud workspace archive-and-rename held to its own org), following v1.35.0 on 2026-10-02 (a visible host-connection banner, fixed cloud-wake copy, and a task_imports table), v1.34.0 the same day (per-screen headers that keep window controls in the collapsed sidebar band, and a privacy disclosure of Google user data handling) and v1.33.0 on 2026-09-30 (shared cloud-workspace records with presence, comments, labels, and mentions, plus Claude Sonnet 5.5 in model pickers), following v1.32.0 on 2026-09-29, which let coworkers set up their own cloud environment from the CLI, and v1.31.0 on 2026-09-28, after the v1.30.x line (v1.30.0 on 2026-09-19, which added explicit local workspaces on shared checkouts and clearer automation-creation options, v1.30.1 on September 21, and v1.30.2 on September 22).
+As of 2026-12-01 the newest desktop release is desktop-v2.0.13 (2026-11-30, the folder link editor action labeled "Open folder in editor" and the unused FileDiff removed, with cli-v2.0.13 the same day masking chat markdown and request drafts in session replay) after desktop-v2.0.12 (2026-11-25, pasted Claude subscription tokens normalized and the paused-when-closed row hidden in cloud workspaces), with a desktop-canary internal build on 2026-12-01, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&theme=dark&legend=top-left" />
@@ -54,7 +54,8 @@ The Launch HN thread drew 108 points and 135 comments, and the founders say they
 ## Pricing
 
 Free ($0) for one user with local workspaces, the desktop app, GitHub integration, and CLI.
-Pro at $20/user/month ($15 annually) adds unlimited users, remote access, automations, Linear and Slack integrations, and the mobile app.
+Pro at $20/user/month ($16 per user per month billed yearly, $192 a year) adds unlimited users, remote access, automations, Linear and Slack integrations, and the mobile app, as of 2026-12-01.
+Team at $60/user/month ($54 yearly) adds cloud workspaces with 150 hours per seat each month, and Ultra at $200/user/month (monthly billing only) raises that to 500 hours, both as of 2026-12-01.
 Enterprise adds SAML SSO, SCIM, audit logs, SOC 2 report, and SLAs at custom annual pricing.
 Agents and models always run on your own subscriptions; Superset never charges for tokens.
 
@@ -63,6 +64,7 @@ Agents and models always run on your own subscriptions; Superset never charges f
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-09 | Pro | Baseline: Free $0 for one user with local workspaces, Pro $20/user/mo ($15 annual) with unlimited users, Enterprise custom annual. | [superset.sh/pricing](https://superset.sh/pricing) |
+| 2026-12-01 | Pro, Team, Ultra | Pro's yearly price read at $16 per user/month ($192 a year) where the baseline recorded $15; Team at $60 monthly or $54 yearly (150 cloud hours per seat) and Ultra at $200 monthly (500 hours) listed, absent from the baseline | [superset.sh/pricing](https://superset.sh/pricing) |
 
 ## Compared to
 
@@ -104,6 +106,8 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-11-21 - Volatile refresh: recorded desktop-v2.0.11 (2026-11-20, the navigation-deferred workspace switch and grant-scoped connector refresh) as the newest desktop release.
 - 2026-11-27 - Volatile refresh: recorded desktop-v2.0.12 (2026-11-25) as the newest desktop release.
 - 2026-11-29 - Corrected the license to MIT: the repository relicensed from Elastic License 2.0 on 2026-11-04 (commit #9356, LICENSE.md and README now MIT), a change the 2026-11-27 verification missed, caught by the preflight license check.
+- 2026-12-01 - Volatile refresh: recorded desktop-v2.0.13 and cli-v2.0.13 (both 2026-11-30) as the newest releases.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the pricing page's Team ($60, or $54 yearly) and Ultra ($200) tiers and Pro's yearly price at $16 per user/month with a Price history row, and the push to 2026-12-01 with main 9 commits past cli-v2.0.13.
 
 ## See also
 

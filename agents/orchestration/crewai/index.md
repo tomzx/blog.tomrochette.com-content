@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -24,7 +24,7 @@ The repo sits at 59,709 stars with 8,729 forks, MIT licensed, created 2023-10-27
 ## Status
 
 Active and heavily maintained: last push 2026-11-25, an unreleased main commit that saves HTML or Markdown output as a PDF artifact, latest release 1.15.44 on 2026-11-19 (files saved as versioned, shareable artifacts, plus fixes for inline agent and crew action references and chunk-merge separators) after 1.15.43 (2026-11-19, a Claude 5 multimodal-support detection fix) after 1.15.42 (2026-11-18, ChromaDB an optional extra with default knowledge moved to local Qdrant and standalone agents able to pick tools later), 1.15.41 (2026-11-12), 1.15.40 (2026-11-11), 1.15.39 (2026-11-09), 1.15.38 (2026-11-08), and 1.15.37 (2026-11-07), and `crewai` 1.15.44 on PyPI (GitHub API, PyPI, as of 2026-11-24), continuing the near-daily patch train after 1.15.33 (2026-10-29), 1.15.32 (2026-10-27), 1.15.28 (2026-10-14), and 1.15.23 (2026-09-28).
-As of 2026-11-27 the default branch's latest commit is 2026-11-25, 1.15.45 still the latest release, and main's unreleased batch reads: Flow.install_persistence for late-bound backends, Bedrock Converse usage keys read into UsageMetrics, CLI deploy-list API errors reported instead of no crews (GitHub API).
+As of 2026-12-01 the latest releases are 1.15.46 (2026-11-30, the Jev Choice decision tool, a temporary account when deploy or evals need a login, and typed state for conversational agents) and 1.15.47 (2026-11-30, the litellm model catalog refresh and changelog), and main stands at the 1.15.47 docs snapshot with nothing unreleased past it (GitHub API).
 The company raised $18M across seed and Series A in October 2024, led by Insight Partners and boldstart ventures, with Andrew Ng and HubSpot co-founder Dharmesh Shah as angels (SiliconANGLE).
 Company claims include 65 percent of the Fortune 500 using the platform (the pricing page as of 2026-10-11, up from roughly half at the September baseline) and 10 million+ agents executed monthly; I could not independently verify either number.
 
@@ -90,6 +90,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-11-21 - Volatile refresh: Recorded 1.15.44 (2026-11-19, versioned shareable artifacts) as the newest release on GitHub and PyPI.
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repo API, releases API, docs, pricing page, PyPI, the funding report, the Wikipedia deletion log, the HN thread); 1.15.44 still the newest release on GitHub and PyPI, the Basic plan's 50 monthly executions and the Enterprise quote unchanged, the 65 percent Fortune 500 claim as recorded; the push date refreshed to 2026-11-23, an unreleased PDF-artifact commit on main.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-25, 1.15.45 still the latest release; main's unreleased batch recorded (Flow.install_persistence for late-bound backends, Bedrock Converse usage keys read into UsageMetrics, CLI deploy-list API errors reported instead of no crews).
+- 2026-12-01 - Volatile refresh: recorded 1.15.46 and 1.15.47 (both 2026-11-30) as the latest releases, the 1.15.45 unreleased batch shipped in them and main standing at the 1.15.47 docs snapshot.
 
 ## See also
 

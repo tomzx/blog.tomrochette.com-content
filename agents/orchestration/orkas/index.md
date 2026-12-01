@@ -1,7 +1,7 @@
 ---
 title: Orkas
 created: 2026-10-12
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, desktop, commander, byok]
 readability: 3
@@ -24,8 +24,8 @@ The vendor operates under a Chinese ICP filing (Guangdong, number in the site fo
 ## Status
 
 **Active with a steady release train, and no independent coverage yet.**
-2,166 stars, 90 forks, 11 open issues, created 2026-04-29, pushed 2026-11-25, latest release v2026.11.16 (2026-11-16, create-and-recover work in the Content workbench, video-timeline revision, and layered-image, RAW, PDF, and Office inspection) after v2026.11.4 (2026-11-04), v2026.10.27 (2026-10-27), and v2026.10.1 (2026-10-01), a calendar-versioned train now two releases into November, as of 2026-11-25 (GitHub API). Main, pushed 2026-11-25, carries an unreleased batch: a Windows Startup folder write guard limited to the built-in rule, one quit listener shared across desktop startup services, and Turkish localization for the open-source settings (GitHub API, as of 2026-11-25).
-As of 2026-11-27 the latest release is v2026.11.26 (2026-11-26, creating and refining videos with clearer timeline controls), per the GitHub releases feed.
+2,166 stars, 90 forks, 11 open issues, created 2026-04-29, pushed 2026-11-30, latest release v2026.11.16 (2026-11-16, create-and-recover work in the Content workbench, video-timeline revision, and layered-image, RAW, PDF, and Office inspection) after v2026.11.4 (2026-11-04), v2026.10.27 (2026-10-27), and v2026.10.1 (2026-10-01), a calendar-versioned train now two releases into November, as of 2026-11-25 (GitHub API). Main, pushed 2026-11-25, carries an unreleased batch: a Windows Startup folder write guard limited to the built-in rule, one quit listener shared across desktop startup services, and Turkish localization for the open-source settings (GitHub API, as of 2026-11-25).
+As of 2026-12-01 the latest release is v2026.11.26 (2026-11-26, creating and refining videos with clearer timeline controls), with main 28 commits past it through 2026-11-30 (browser zoom kept after a fast reload, keyboard focus on visible choice labels, and capitalization changes for Library filenames), per the GitHub API.
 I found no Hacker News thread through 2026-10-12 searches, only orca-whale stories under the name, so the 2k-plus stars arrived without a public debate record.
 The site claims thousands of users and 100-plus agents and skills; both figures are self-published.
 
@@ -51,15 +51,16 @@ The site claims thousands of users and 100-plus agents and skills; both figures 
 
 ## Pricing
 
-Free to download with 500 bonus credits on login; BYO keys are always available.
-Paid tiers buy monthly credits and collaboration features: Lite 5,000 credits at $11.99 per month (regular $17.99), Pro 10,000 at $19.99 (regular $29.99), Max 50,000 at $79.99 (regular $129.99), plus one-month options and lifetime credit packs at $8.99 to $10.99 per 1,000 to 5,000 credits.
-Checkout was in Stripe sandbox dev mode, test cards only, no charges processed, as of 2026-10-12.
+Free to download at $0 a month with project collaboration for up to 5 shared projects and 100 MB of cloud storage; BYO keys are always available, and services on your own key use no Orkas credits.
+Paid tiers buy monthly credits and collaboration features as of 2026-12-01: Lite 1,000 credits a month at $5.99 on the auto-renewing subscription or $6.99 for one month, Pro 5,000 credits at $16.99 or $17.99, and Max 10,000 credits at $29.99 or $30.99, each with up to 50 shared projects and 50 members per project and 1 GB, 5 GB, and 10 GB of cloud storage, plus lifetime credit packs from $3.99 per 1,000 credits down to $1.54 per 1,000 at 50,000.
+Checkout is still in Stripe sandbox dev mode, test cards only, no charges processed, as of 2026-12-01.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-12 | Lite, Pro, Max | observed at $11.99, $19.99, $79.99 per month intro pricing (regular $17.99, $29.99, $129.99), checkout in Stripe sandbox test mode | https://orkas.ai/pricing/ |
+| 2026-12-01 | Lite, Pro, Max | tiers cut to 1,000, 5,000, and 10,000 credits a month at $5.99, $16.99, and $29.99 on subscription ($6.99, $17.99, and $30.99 for one month), down from 5,000 at $11.99, 10,000 at $19.99, and 50,000 at $79.99; lifetime packs from $3.99 to $1.54 per 1,000 credits; checkout still in Stripe sandbox | https://orkas.ai/pricing/ |
 
 ## Compared to
 
@@ -84,6 +85,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-11-17 - Recorded v2026.11.16 (2026-11-16, the Content workbench and media inspections) as the latest release, the push date refreshed to 2026-11-17.
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v2026.11.16 still the latest release; main's unreleased batch recorded (a Windows Startup folder write guard, one shared quit listener across desktop startup services, Turkish localization).
 - 2026-11-27 - Volatile refresh: recorded v2026.11.26 (2026-11-26) as the latest release after v2026.11.16.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (README through a retry after one 503); recorded the repricing (Lite, Pro, and Max cut to 1,000, 5,000, and 10,000 credits at $5.99, $16.99, and $29.99 a month, down from 5,000 at $11.99, 10,000 at $19.99, and 50,000 at $79.99, with lifetime packs from $3.99 to $1.54 per 1,000 credits) with a Price history row and the Free tier's collaboration limits, and the push to 2026-11-30 with v2026.11.26 still the latest release.
 
 ## See also
 
@@ -97,6 +99,6 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - https://github.com/Orkas-AI/Orkas - repository, 2,166 stars, forks, issues, dates, MIT license, and the five-CLI list, as of 2026-10-12 (fetched through the GitHub API)
 - https://github.com/Orkas-AI/Orkas/blob/main/README.md - the commander-and-specialist model, shipped agent table, BYO-key list, and local-first claims
 - https://orkas.ai - product site, managed-models positioning, comparison tables, and the ICP registration in the footer
-- https://orkas.ai/pricing/ - the Free, Lite, Pro, Max, and lifetime credit tiers and the Stripe sandbox dev-mode notice
+- https://orkas.ai/pricing/ - plan tiers and credit prices as of 2026-12-01 (Lite, Pro, and Max at 1,000, 5,000, and 10,000 credits a month), checkout in Stripe sandbox dev mode
 - https://api.github.com/repos/Orkas-AI/Orkas/releases - the release train v2026.9.11 through v2026.10.1, as of 2026-10-12
 - https://hn.algolia.com/api/v1/search?query=Orkas&tags=story - the footprint scan finding no thread, only orca-whale stories (2026-10-12)

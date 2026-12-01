@@ -1,7 +1,7 @@
 ---
 title: Helmor
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, worktrees, local-first, desktop]
 readability: 3
@@ -75,6 +75,7 @@ Not for Linux users, and not for anyone who needs fleet-scale orchestration or a
 - 2026-11-08 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, releases with v0.46.0 (2026-07-24) still the latest, site, Hysen Labs page); the Hysen Labs URL moved (the /en prefix dropped, 301, reference updated) and the dormancy record holds.
 - 2026-11-16 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, releases with v0.46.0 still the latest, site, Hysen Labs page); claims hold, the repository still stopped at its 2026-08-22 push.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository still quiet since its 2026-08-22 push with v0.46.0 (2026-07-24) still the latest release, no factual drift.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; v0.46.0 (2026-07-24) still the latest release, last push 2026-08-22, site and Apache-2.0 license unchanged.
 
 ## See also
 

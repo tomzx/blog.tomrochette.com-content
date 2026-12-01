@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -23,7 +23,7 @@ It ships as the `oma` CLI on npm and in homebrew-core, is written in TypeScript,
 
 ## Status
 
-Active and fast: 1,490 stars and 162 forks as of 2026-11-29, created 2026-01-30, pushed 2026-11-29, with cli-v23.0.2 and web-v14.0.2 released 2026-11-28 after cli-v21.0.0 on 2026-11-18 and cli-v22.0.0 on 2026-11-26, three CLI majors in ten days (GitHub API, as of 2026-11-29).
+Active and fast: 1,490 stars and 162 forks as of 2026-11-29, created 2026-01-30, pushed 2026-12-01, with cli-v25.0.8 released 2026-12-01 after cli-v24.0.0 and cli-v25.0.0 on 2026-11-29, cli-v23.0.0 on 2026-11-28, cli-v22.0.0 on 2026-11-26, and cli-v21.0.0 on 2026-11-18, five CLI majors in thirteen days, beside web-v16.0.1 (2026-11-29) after web-v15.0.0 and web-v16.0.0 the same day and web-v14.0.2 (2026-11-28), the 24.0.0 and 25.0.0 majors breaking on YAML-only configuration and OMA-managed Serena integrations requiring Serena v2 (GitHub API, as of 2026-12-01).
 Adoption reaches past GitHub: the npm package shows 22,840 downloads from 2026-10-30 to 2026-11-29 across 597 versions since 2026-03-13, and a homebrew-core formula is bottled at 23.0.1 (npm registry and download API, formulae.brew.sh, as of 2026-11-29).
 Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot commits are the author's, beside 184 from a second contributor, in a repository of 4,566 commits that the release bot fills with 2,165 of its own (GitHub API, as of 2026-11-29).
 Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
@@ -74,6 +74,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 ## Changes
 
 - 2026-11-29 - Created in the Orchestration category from the 2026-11-29 skills routing, recording the 14-runtime installer, the Stop-gate hook matrix, the installer's user-level writes and attribution changes, and the maker-only evidence record.
+- 2026-12-01 - Volatile refresh: recorded cli-v24.0.0 and cli-v25.0.0 (both 2026-11-29, breaking on YAML-only configuration and Serena v2) through cli-v25.0.8 (2026-12-01) and web-v15.0.0 through web-v16.0.1 (2026-11-29), five CLI majors in thirteen days.
 
 ## See also
 
@@ -87,7 +88,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - https://api.github.com/repos/first-fluke/oh-my-agent - stars, forks, license, creation and push dates, as of 2026-11-29
 - https://github.com/first-fluke/oh-my-agent - the README: the roles, workflows, and skills counts, the 14 installer targets, the installer's default writes and attribution changes, the hook table, and the host-differences matrix
 - https://api.github.com/repos/first-fluke/oh-my-agent/contents/docs/SUPPORTED_AGENTS.md - the per-runtime skill paths, the hook-event matrix, and the subagent-spawning table
-- https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=14 - the cli and web release trains ending at cli-v23.0.2 and web-v14.0.2 (2026-11-28), as of 2026-11-29
+- https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=30 - the cli and web release trains ending at cli-v25.0.8 (2026-12-01) and web-v16.0.1 (2026-11-29), as of 2026-12-01
 - https://api.github.com/repos/first-fluke/oh-my-agent/contributors?per_page=15&anon=1 - the commit distribution across the author, the release bot, and the second contributor, as of 2026-11-29
 - https://api.github.com/search/issues?q=repo:first-fluke/oh-my-agent+type:issue+state:closed&per_page=50 - the 45 closed issues and their state reasons, as of 2026-11-29
 - https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/oh-my-agent - the 22,840 downloads in the trailing month, fetched 2026-11-29

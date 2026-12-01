@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -26,6 +26,7 @@ State is local-first in SQLite, and the team kept a reserve pool of worktrees so
 
 Active and fast-moving.
 As of 2026-10-15 the repo shows about 6.0k stars (5,988) and 631 forks; the site claims over 1M downloads.
+Main has not stopped for Classic: 464 commits past v1.2.13 (2026-11-19) through 2026-12-01, the newest a failed-create recovery with Retry and Dismiss for tasks and a fix for truncated references in the HTML preview (GitHub API, as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&theme=dark&legend=top-left" />
@@ -89,6 +90,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-11-19 - Volatile refresh: Recorded v1.2.12 (2026-11-19, the Emdash 2.0 waitlist routing and the v0-import reliability pass) as the newest release.
 - 2026-11-21 - Volatile refresh: Recorded v1.2.13 (2026-11-19, an empty release body) at the head of the train.
 - 2026-11-27 - Recorded the repository retitling itself Emdash Classic with new development moved to Emdash 2.0 (cloud, early access), and the unreleased IBM Bob provider on main (merged 2026-11-23).
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (emdash.com/cloud, the Emdash 2.0 early-access page, read in full through a second client); recorded main 464 commits past v1.2.13 through 2026-12-01 with the release line unchanged.
 
 ## See also
 

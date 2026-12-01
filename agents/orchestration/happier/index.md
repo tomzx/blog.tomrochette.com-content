@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -25,7 +25,7 @@ By the happier-dev org, repository created 2025-12-16, MIT licensed, docs at doc
 ## Status
 
 Active: 2,102 stars, 209 forks, and 212 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-25, with the v0.2.22 line shipping across the ui-web, ui-mobile, and ui-desktop tracks on 2026-11-17 (stack at v0.2.21 the same day), 100-plus releases on parallel dev tracks and the train pushing daily. Main, pushed 2026-11-25, carries a release materialized as 2026-11-25.1 with no new GitHub tag, beside an unreleased Claude fix that correlates prompt echoes before terminal injection (GitHub API, as of 2026-11-25).
-As of 2026-11-29 the v0.2.24 line has shipped across every surface: ui-web-v0.2.24, ui-mobile-v0.2.24, and ui-desktop-v0.2.24 (all 2026-11-28) with the stable pointers moving the same day, after the v0.2.23 line (ui-web 2026-11-25, ui-mobile 2026-11-26), with server-v0.2.24 following on 2026-11-29 (GitHub releases feed).
+As of 2026-12-01 the v0.2.26 line has shipped across web and desktop: ui-web-v0.2.26 (2026-11-30), ui-desktop-v0.2.26, and server-v0.2.26 (both 2026-12-01, ACP replies staying with the messages that prompted them and fresh reasoning no longer merging into an earlier answer), with the stable pointers moving 2026-12-01, after the v0.2.25 line across ui-web, ui-mobile, ui-desktop, and server (all 2026-11-30, sharing Pi's native terminal, continuing the last Pi session, and resuming sessions in the background from the CLI) and the v0.2.24 line (ui-web, ui-mobile, and ui-desktop on 2026-11-28, server on 2026-11-29), with cli-v0.2.25 released 2026-12-01 (GitHub releases feed).
 The `@happier-dev/cli` npm package (first version 2026-02-21) is at latest 0.2.21 (npm, as of 2026-11-19, up from 0.2.20 on 2026-11-12), with 3,624 downloads in October 2026.
 
 <picture>
@@ -73,6 +73,7 @@ Not for board-and-worktree workflows, which it does not model, and not for anyon
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, the v0.2.22 line still the latest GitHub releases while a 2026-11-25.1 release was materialized on main; main's unreleased batch recorded (a Claude prompt-echo correlation fix before terminal injection, and desktop relay and file-save test fixes).
 - 2026-11-27 - Volatile refresh: recorded the v0.2.23 line shipping (ui-web-v0.2.23 on 2026-11-25, ui-mobile-v0.2.23 on 2026-11-26, the stable pointers moving the same day).
 - 2026-11-29 - Volatile refresh: recorded the v0.2.24 line shipping across web, mobile, and desktop (2026-11-28) with server-v0.2.24 (2026-11-29).
+- 2026-12-01 - Volatile refresh: recorded the v0.2.25 line (ui-web, ui-mobile, ui-desktop, and server, all 2026-11-30) and the v0.2.26 line (ui-web 2026-11-30, ui-desktop and server 2026-12-01) with cli-v0.2.25 (2026-12-01).
 
 ## See also
 

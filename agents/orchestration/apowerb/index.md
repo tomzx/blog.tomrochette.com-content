@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -25,7 +25,7 @@ It is an open core by declaration: the published package is a complete generic s
 
 ## Status
 
-Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository created 2026-07-29, default-branch push 2026-11-18, PyPI at 0.2.98 (2026-11-17, the audio default swapped from the shut-down gemini-2.0-flash to gemini-3.6-flash) with 142 releases in under three months, three of them on 2026-10-20 alone (GitHub API and PyPI, as of 2026-11-19).
+Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository created 2026-07-29, default-branch push 2026-11-18 (three commits past the tag, a verify smoke-test skill and a self-hosted dots.ocr provider for the Read document node), PyPI at 0.2.98 (2026-11-17, the audio default swapped from the shut-down gemini-2.0-flash to gemini-3.6-flash) with 141 releases since July, three of them on 2026-10-20 alone (GitHub API and PyPI, as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-11-15 - Re-verified in rotation: every cited URL re-fetched live (repository API, releases, README, both docs pages, PyPI, the HN thread); refreshed the default-branch push date to 2026-11-13, PyPI still 0.2.97, no other drift.
 - 2026-11-19 - Volatile refresh: recorded PyPI 0.2.98 (2026-11-17, the gemini-3.6-flash audio default), the push date refreshed to 2026-11-18.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-24 with v0.2.98 (2026-11-17) still the latest release, no factual drift.
+- 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; PyPI still at 0.2.98 (2026-11-17) with 141 releases, the default branch three commits past the tag, and the repository pushed 2026-11-24.
 
 ## See also
 
