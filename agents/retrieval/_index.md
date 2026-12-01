@@ -10,6 +10,7 @@ readability: 3
 
 Feeding agents the right slices of large corpora: chunking libraries, parsing pipelines, search-engine libraries, full RAG engines, the two big frameworks, graph-RAG systems, a vectorless reasoning engine, code knowledge-graph retrieval, and the patterns built on them.
 
+- [ApeRAG](aperag/index.md) - ApeCloud's Apache-2.0 self-hosted GraphRAG platform (a deeply modified LightRAG with entity merging, five index types, agents, an MCP server, and Helm charts), alpha-tagged only, its four-database footprint the adoption cost.
 - [Chonkie](chonkie/index.md) - the MIT chunking library (token, semantic, and neural chunkers) for RAG pipelines, its commercial arm dead and its maker pivoted to Feyn Labs.
 - [Code-Graph-RAG](code-graph-rag/index.md) - the MIT monorepo code-RAG system storing tree-sitter plus compiler facts in a knowledge graph (embedded SQLite by default, Memgraph and Neo4j opt-in) queried by an agent writing Cypher.
 - [Docling](docling/index.md) - IBM-origin document parser turning PDF, Office, audio, and video into structured DoclingDocuments for RAG and agent pipelines.
@@ -47,3 +48,4 @@ Its members are compared on shared rows in the [Retrieval Feature Matrix](retrie
 - 2026-10-07 - Added LightRAG.
 - 2026-10-07 - Added PageIndex.
 - 2026-10-11 - Added R2R.
+- 2026-12-01 - Added ApeRAG.

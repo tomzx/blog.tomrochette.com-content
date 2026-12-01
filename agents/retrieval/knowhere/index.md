@@ -1,7 +1,7 @@
 ---
 title: Knowhere
 created: 2026-09-20
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, chunking, document-parsing, mcp, open-source]
 readability: 3
@@ -54,8 +54,8 @@ The self-hosted stack repo has 12 stars and its default branch's latest commit i
 
 ## Pricing
 
-**The hosted API bills per page: $0.015 per billable page ($1.50 per 100 pages), bought as prepaid credit packages through Stripe that expire after 365 days (re-verified unchanged 2026-11-29), with rate-limit tiers unlocked by lifetime spend.**
-The $5 signup credit the site showed on 2026-09-22 no longer appears; the current signup offer is a 14-day free trial (re-verified 2026-11-29, still advertised on the marketing site).
+**The hosted API bills per page: $0.015 per billable page ($1.50 per 100 pages), bought as prepaid credit packages through Stripe that expire after 365 days (re-verified unchanged 2026-12-01), with rate-limit tiers unlocked by lifetime spend.**
+The $5 signup credit the site showed on 2026-09-22 no longer appears; the current signup offer is a 14-day free trial (re-verified 2026-12-01, still advertised on the marketing page).
 Billable pages count physical PDF pages, slide counts, one page per image, and size-derived units for text and spreadsheets; jobs that fail after billing are refunded.
 The open-source engine and the self-hosted stack are free under Apache-2.0.
 
@@ -108,6 +108,7 @@ My disagreeable claim: the near-total absence of public discussion around a 3,60
 - 2026-11-22 - Recorded the release run v1.2.65 and v1.2.66 (2026-11-21 and 2026-11-22; the coordinated-Hipo release publishing initial parses only after the initial index is ready with failures withheld and refunded and reparsing moved to new job creation, then Word tracked-changes acceptance, LaTeX equation extraction, embedded-object rendering, and format-exact table and CSV handling) and refreshed the repository activity (pushed 2026-11-22, 49 open issues unchanged); - 2026-11-24 - Recorded the release run v1.2.67 through v1.2.69 (all 2026-11-23; webhook and retrieval error handling with routing telemetry, importance-weighted ranking from usage heat and freshness with the usage-recording endpoint, and NUL-character rejection in corpus tool section paths) and refreshed the repository activity (pushed 2026-11-24, 50 open issues) and the self-hosted stack's default-branch head (a 2026-11-12 merge); pricing re-verified unchanged at $0.015 per billable page with the 14-day trial still advertised.
 - 2026-11-24 - Recorded the release run v1.2.67 through v1.2.69 (2026-11-23; corpus tools rejecting NUL characters in scope section paths, ranking weighing each document's importance from usage heat and upload freshness with a new usage-recording endpoint, and invalid Stripe webhook signatures returning 400 while retrieval answers a retryable 503 during embedding outages); the per-page price, prepaid packages, and the 14-day trial re-verified unchanged.
 - 2026-11-29 - Recorded the release run v1.2.70 through v1.2.74 (2026-11-26 to 2026-11-29; lexical maintenance moved to hourly periodic work with the every-30-second tasks gone, document importance aging only on active days, S3 indexing input cleanup moved to an operator script, the production indexing unit limit raised to 1,048,576 characters, and anchors preserved on table-of-contents rehome collisions) and refreshed the repository activity (pushed 2026-11-29, 51 open issues); the per-page price, prepaid packages, and the 14-day trial re-verified unchanged.
+- 2026-12-01 - Rotation re-verification re-fetched every cited URL live (the repository API at 51 open issues and pushed 2026-11-29, the release list still at v1.2.74, the docs root, the pricing page at $0.015 per billable page unchanged, the MCP page with its permission modes, the self-hosted stack at a 2026-11-12 head, both Show HN items at 1 point each, and the name-squat PyPI page), with the marketing page's Free 14-day trial line still present; no release or price change.
 
 ## See also
 
@@ -118,13 +119,13 @@ My disagreeable claim: the near-total absence of public discussion around a 3,60
 
 ## References
 
-- https://github.com/Ontos-AI/knowhere - repository, README (architecture, tracks, news timeline), 3,721 stars (as of 2026-10-13), pushed 2026-11-29, 51 open issues (GitHub API, as of 2026-11-29)
-- https://github.com/Ontos-AI/knowhere/releases - release cadence, v1.2.74 on 2026-11-29 the latest (fetched 2026-11-29 through the GitHub API, with v1.2.73 of the same day, v1.2.72 and v1.2.71 of 2026-11-27, v1.2.70 of 2026-11-26, v1.2.68 and v1.2.67 of the same day, v1.2.66 of 2026-11-22, the v1.2.65 and v1.2.64 releases of 2026-11-21, and the v1.2.60-through-v1.2.63 run of 2026-11-17 to 2026-11-19 behind it)
-- https://knowhereto.ai - hosted product surface, the 14-day free trial still advertised, and the self-reported comparison table (re-verified 2026-11-29)
-- https://docs.knowhereto.ai/ - product docs: SDKs, CLI, retrieval query surface (page up 2026-11-29; content last re-verified 2026-11-12)
-- https://docs.knowhereto.ai/pricing - per-page pricing, billable-page counting, prepaid credit packages expiring after 365 days, refund policy, rate-limit tiers (re-verified 2026-11-29)
-- https://docs.knowhereto.ai/mcp - MCP server tools, permission modes, host configuration (page up 2026-11-29; content last re-verified 2026-11-12)
-- https://github.com/Ontos-AI/knowhere-self-hosted - the self-hosted stack, 12 stars as of 2026-09-22, default branch's latest commit 2026-11-12 (GitHub API, as of 2026-11-29)
+- https://github.com/Ontos-AI/knowhere - repository, README (architecture, tracks, news timeline), 3,721 stars (as of 2026-10-13), pushed 2026-11-29, 51 open issues (GitHub API, as of 2026-12-01)
+- https://github.com/Ontos-AI/knowhere/releases - release cadence, v1.2.74 on 2026-11-29 the latest (fetched 2026-12-01 through the GitHub API, with v1.2.73 of the same day, v1.2.72 and v1.2.71 of 2026-11-27, v1.2.70 of 2026-11-26, v1.2.68 and v1.2.67 of the same day, v1.2.66 of 2026-11-22, the v1.2.65 and v1.2.64 releases of 2026-11-21, and the v1.2.60-through-v1.2.63 run of 2026-11-17 to 2026-11-19 behind it)
+- https://knowhereto.ai - hosted product surface, the 14-day free trial still advertised, and the self-reported comparison table (re-verified 2026-12-01)
+- https://docs.knowhereto.ai/ - product docs: SDKs, CLI, retrieval query surface (page up 2026-12-01; content re-verified 2026-12-01)
+- https://docs.knowhereto.ai/pricing - per-page pricing, billable-page counting, prepaid credit packages expiring after 365 days, refund policy, rate-limit tiers (re-verified 2026-12-01)
+- https://docs.knowhereto.ai/mcp - MCP server tools, permission modes, host configuration (page up 2026-12-01; permission modes re-verified 2026-12-01)
+- https://github.com/Ontos-AI/knowhere-self-hosted - the self-hosted stack, 12 stars as of 2026-09-22, default branch's latest commit 2026-11-12 (GitHub API, as of 2026-12-01)
 - https://hn.algolia.com/api/v1/items/49738595 - the September 17, 2026 Show HN, 1 point, 0 comments
 - https://hn.algolia.com/api/v1/items/47505117 - the March 24, 2026 Show HN, 1 point, 1 comment
 - https://pypi.org/pypi/knowhere/json - the unrelated PyPI name-squat grounding the caution

@@ -1,0 +1,95 @@
+---
+title: ApeRAG
+created: 2026-12-01
+updated: 2026-12-01
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, rag, graphrag, knowledge-base, mcp, self-hosted]
+readability: 3
+audience_notes: >
+  Engineers choosing a self-hosted RAG or GraphRAG platform for question answering over a team's documents.
+  Assumes you know what RAG, knowledge graphs, and MCP are, and that you can operate PostgreSQL, Redis, Qdrant, and Elasticsearch.
+---
+
+ApeRAG is ApeCloud's Apache-2.0 self-hosted RAG platform that wraps a deeply modified LightRAG in a full application, with vector, full-text, graph, summary, and vision indexes, built-in agents, an MCP server, and Helm charts.
+
+## What it is
+
+ApeRAG runs as a FastAPI backend with a React frontend, Celery task processing, and a web interface, started from a Docker Compose file that needs two CPU cores and 4 GiB of RAM at minimum.
+The graph index is a deeply modified copy of [LightRAG](../lightrag/index.md) with entity normalization (merging duplicate entities into one node), distributed task queues, and stateless operation, and the README credits the HKU paper and its MIT license.
+Document parsing rides on MinerU, with an optional `doc-ray` service that wants 4 CPU cores and 8 GiB of RAM.
+The MCP endpoint at `/mcp/` takes a bearer API key, so an assistant can browse collections and run hybrid searches over the knowledge base.
+ApeCloud publishes it under the Apache License 2.0 and lists KubeBlocks beside it on its product page.
+
+## Status
+
+**Active on main, frozen at the alpha line, and pointed at a newer product.**
+The repository shows 1,322 stars, 148 forks, and 35 open issues as of 2026-12-01, created 2023-06-20, with its default branch's latest commit a DuckDuckGo web-search fix (#1975) dated 2026-10-29.
+Every tagged release is an alpha: the newest, v0.7.0-alpha.34, dates from 2026-03-11, while GitHub's latest-release pointer still names v0.5.0-alpha.14 of 2025-03-27 under the earlier DeepRAG name.
+The repository's homepage field points at apemind.ai, an enterprise knowledge-base and Agentic RAG product with a downloadable client and a 90-day co-creation program, and its topics include `apemind`, though the README never names ApeMind.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=apecloud/ApeRAG&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=apecloud/ApeRAG&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=apecloud/ApeRAG&type=date&legend=top-left" />
+</picture>
+
+The launch footprint is self-submitted: a 32-point, 14-comment thread of 2025-09-08 and a 1-point story of 2025-09-02, both posted by `earayu`, the repository's top contributor with 734 commits.
+Third-party reviews exist (hysenlabs, 2026-09-10; a LightRAG-variants comparison, 2026-05-21), but no independent benchmark has appeared.
+
+## Strengths
+
+- The application is complete: five index types over one corpus, agents, an MCP server, audit logging, model management, and a graph visualization ship together.
+- Entity merging addresses a production problem upstream LightRAG leaves open, and the fork moves extraction to tuples, which the May 2026 comparison reads as more robust against variance in LLM output.
+- Helm charts plus KubeBlocks deploy the whole dependency stack, which saves writing five sets of manifests.
+- Apache-2.0 permits commercial use and forking.
+
+## Cautions
+
+- **The dependency footprint is the adoption cost: PostgreSQL, Redis, Qdrant, and Elasticsearch must all run before a document is indexed.**
+  The launch thread's top comments ask why so many databases and call the docs minimal.
+- The release line is alpha-only, so pin a tag and read the diff before upgrading rather than tracking main.
+- The graph engine is a deeply modified copy of LightRAG under `aperag/graph/` with its own modifications changelog, so upstream fixes arrive only when the maintainers port them.
+- A May 2026 source-code reading found graph traversal limited to one hop, with `max_depth` present but unused, while the vendor's product page advertises multi-hop reasoning.
+- The vendor's attention may be moving: the homepage field points at ApeMind, which the README never names.
+
+## Pricing
+
+The platform is free under Apache-2.0 and self-hosted.
+ApeCloud's product page advertises an enterprise edition trial by contact and publishes no price (fetched 2026-12-01), so there is no per-seat or per-page figure to record.
+
+## Compared to
+
+- [LightRAG](../lightrag/index.md): the library ApeRAG's graph index is built from; choose it when graph retrieval is the only need and you want to pick your own storage.
+- [RAGFlow](../ragflow/index.md): the larger self-hosted engine-as-product, rewritten in Go for its 1.0; choose it when you want the bigger community and can take the one-way 1.0 migration.
+- [GraphRAG](../graphrag/index.md): Microsoft's entity-graph pipeline with community summaries, now in maintenance mode; choose it for batch corpus summaries rather than a running service.
+
+## Bottom line
+
+**Recommended for** teams that already operate PostgreSQL, Redis, Qdrant, and Elasticsearch and want graph plus hybrid retrieval behind an MCP endpoint without assembling it.
+**Not for** anyone who wants a single-binary local tool, a small static corpus, or a stable release line to track.
+
+## Changes
+
+- 2026-12-01 - Created in the daily refresh's retrieval entrant scan, resolving the cross-category routing of apecloud/ApeRAG.
+
+## See also
+
+- [LightRAG](../lightrag/index.md) - the library ApeRAG's graph index is built from
+- [RAGFlow](../ragflow/index.md) - the larger engine-as-product in this section
+- [GraphRAG](../graphrag/index.md) - Microsoft's entity-graph pipeline, the pattern's origin
+- [Retrieval Feature Matrix](../retrieval-feature-matrix/index.md) - the side-by-side comparison of every retrieval entry
+
+## References
+
+- https://github.com/apecloud/ApeRAG - the repository (created 2023-06-20, Apache-2.0)
+- https://api.github.com/repos/apecloud/aperag - 1,322 stars, 148 forks, 35 open issues, pushed 2026-10-29, homepage apemind.ai, topics (as of 2026-12-01)
+- https://api.github.com/repos/apecloud/aperag/contributors - the top-contributor list grounding the self-submitted launch (earayu, 734 commits, as of 2026-12-01)
+- https://github.com/apecloud/ApeRAG/releases - the alpha-only release list (v0.7.0-alpha.34 of 2026-03-11 the newest; the latest-release pointer at v0.5.0-alpha.14 of 2025-03-27)
+- https://raw.githubusercontent.com/apecloud/ApeRAG/main/README.md - features, quick start, MCP configuration, the Kubernetes section and its database list, acknowledgments, license
+- https://raw.githubusercontent.com/apecloud/ApeRAG/main/LICENSE - the Apache License 2.0 text
+- https://hn.algolia.com/api/v1/items/45165751 - the launch thread (32 points, 14 comments, 2025-09-08) and its database-footprint criticism
+- https://hn.algolia.com/api/v1/items/45100322 - the earlier self-submitted story (1 point, 2025-09-02)
+- https://hysenlabs.com/projects/apecloud-aperag - a third-party review (2026-09-10) of the four-service deployment cost and the alpha release line
+- https://jaesolshin.com/posts/lightrag-variants-comparison/ - the LightRAG-variants comparison (2026-05-21) grounding the tuple extraction, entity merging, PostgreSQL graph storage, and the one-hop traversal limit
+- https://www.apecloud.cn/products/aperag - the vendor product page (enterprise trial by contact, multi-hop reasoning claim)
+- https://apemind.ai - the homepage target, an enterprise knowledge-base and Agentic RAG product

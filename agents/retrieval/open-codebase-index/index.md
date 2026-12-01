@@ -1,7 +1,7 @@
 ---
 title: open-codebase-index
 created: 2026-10-05
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, code-retrieval, rag, embeddings, mcp, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The docs carry a host-surface matrix spelling out which client gets which tools,
 ## Status
 
 **Active and shipping constantly, with almost no community footprint.**
-221 stars and 38 forks as of 2026-10-13, pushed 2026-11-29 with the default branch's latest commit the docs PR #529 recording the decision to retain MIT (dated 2026-11-27) (GitHub API, as of 2026-11-29).
+221 stars and 38 forks as of 2026-10-13, pushed 2026-12-01 with the default branch's latest commit an exact-context symbol lookup eval fix (#549, dated 2026-12-01) (GitHub API, as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Helweg/open-codebase-index&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ The docs carry a host-surface matrix spelling out which client gets which tools,
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Helweg/open-codebase-index&type=date&legend=top-left" />
 </picture>
 
-npm shows 42 versions since 2026-07-30, latest 0.40.2 published 2026-11-25 (the release train resuming past 0.39.0 of 2026-11-16 via 0.40.0 and 0.40.1), and 4,881 downloads in the trailing month to 2026-11-29 (the final day still reading zero at fetch time, so the completed-day total carries the reading), down about 12 percent against the 5,413 reading to 2026-11-24 (its fetch day counted at zero; that window has since backfilled to 5,539 with no zero days), which sat roughly flat against the 5,489 reading to 2026-11-22 (its fetch day in progress and counted at zero, no zero days among the completed days), the 5,536 reading to 2026-11-21 (two zero days), the 5,474 reading to 2026-11-18 (three zero days), the 5,160 reading to 2026-11-17, the 5,055 reading to 2026-11-13, the 4,736 reading to 2026-11-12 that backfilled to 4,972 two days later per npm's upward-backfill behavior, and prior readings of 5,118 to 2026-11-07, 5,480 to 2026-11-02, 5,569 to 2026-10-30, 5,365 to 2026-10-27, 5,662 to 2026-10-22, 6,785 to 2026-10-18, and 7,613 to 2026-10-12, so the trend turns down in this note's tracking, roughly 2,700 installs a month below its October peak.
+npm shows 42 versions since 2026-07-30, latest 0.40.2 published 2026-11-25 (the release train resuming past 0.39.0 of 2026-11-16 via 0.40.0 and 0.40.1), and 4,840 downloads in the trailing month to 2026-11-29 (re-read 2026-12-01 with the final day backfilled at 108; the 2026-11-29 fetch had read 4,881 with that day still at zero), down about 12 percent against the 5,413 reading to 2026-11-24 (its fetch day counted at zero; that window has since backfilled to 5,539 with no zero days), which sat roughly flat against the 5,489 reading to 2026-11-22 (its fetch day in progress and counted at zero, no zero days among the completed days), the 5,536 reading to 2026-11-21 (two zero days), the 5,474 reading to 2026-11-18 (three zero days), the 5,160 reading to 2026-11-17, the 5,055 reading to 2026-11-13, the 4,736 reading to 2026-11-12 that backfilled to 4,972 two days later per npm's upward-backfill behavior, and prior readings of 5,118 to 2026-11-07, 5,480 to 2026-11-02, 5,569 to 2026-10-30, 5,365 to 2026-10-27, 5,662 to 2026-10-22, 6,785 to 2026-10-18, and 7,613 to 2026-10-12, so the trend turns down in this note's tracking, roughly 2,700 installs a month below its October peak.
 A search for its name on Hacker News returned zero hits as of 2026-10-11, so like graft and Knowhere in this section, adoption is quiet and distribution runs from README to install, not from launches.
 
 ## Strengths
@@ -91,6 +91,7 @@ My disagreeable claim: a five-thousand-installs-a-month npm package with zero di
 - 2026-11-22 - Refreshed the repository activity (pushed 2026-11-22 with the default branch's latest commit the watcher startup catch-up and config classification PR #503) and re-read the trailing-month installs at 5,489 to 2026-11-22 (the in-progress fetch day counted at zero, no zero days among the completed days), roughly flat against the 5,536 reading to 2026-11-21; npm 0.40.1 remains latest across 41 versions.
 - 2026-11-25 - Rotation re-verification re-fetched every cited URL live (the repository API, README, tools doc, npm registry, download range, and the zero-hit Algolia query) and recorded the tool surface growing from 16 to 20 portable tools, so 23 tools on MCP clients, Pi, and omp and 24 on the OpenCode plugin, with `architecture_context`, `code_communities`, and the four `repository_history_*` tools added to the What-it-is list the Cautions churn line's stale now-0.38.x wording dropped, and the install line aligned to the README's Codex and Claude Code marketplace plugins; refreshed the repository activity (pushed 2026-11-24 with the default branch's latest commit the six-dependency bump PR #509, 3 open issues) and re-read the trailing-month installs at 5,413 to 2026-11-24 (the final day still reading zero at fetch time), roughly flat; npm 0.40.1 remains latest across 41 versions.
 - 2026-11-29 - Recorded npm 0.40.2 (2026-11-25, 42 versions) and re-read the trailing-month installs at 4,881 to 2026-11-29 (the final day still reading zero at fetch time), down about 12 percent against the prior window's 5,413 reading, which backfilled to 5,539 with its zero day filled, so the trend turns down after a flat month; recorded the docs PR #529 adding an architecture decision record for retaining MIT, the license itself unchanged; refreshed the repository activity (pushed 2026-11-29 with the default branch's latest commit that docs PR #529, dated 2026-11-27).
+- 2026-12-01 - Re-counted the tool surface from the tools doc (still 20 portable, 3 knowledge-base, 5 prompts, 24 on the OpenCode plugin), refreshed the repository activity (pushed 2026-12-01, head #549) and re-read the trailing-month installs at 4,840 to 2026-11-29 with its final day backfilled; npm still at 0.40.2.
 
 ## See also
 
@@ -101,9 +102,9 @@ My disagreeable claim: a five-thousand-installs-a-month npm package with zero di
 
 ## References
 
-- https://github.com/Helweg/open-codebase-index - repository: 221 stars (as of 2026-10-13), 38 forks, MIT, created 2026-01-13, pushed 2026-11-29 with the default branch's latest commit dated 2026-11-27 (GitHub API, as of 2026-11-29)
+- https://github.com/Helweg/open-codebase-index - repository: 221 stars (as of 2026-10-13), 38 forks, MIT, created 2026-01-13, pushed 2026-12-01 with the default branch's latest commit dated 2026-12-01 (GitHub API, as of 2026-12-01)
 - https://raw.githubusercontent.com/Helweg/open-codebase-index/main/README.md - hosts, highlights, pipeline, embedding providers, legacy package aliases (re-fetched 2026-11-25)
-- https://raw.githubusercontent.com/Helweg/open-codebase-index/main/docs/tools.md - the host surface matrix: 20 portable tools, 3 knowledge-base tools, 5 MCP prompts, 24 tools on the OpenCode plugin (re-fetched 2026-11-25)
+- https://raw.githubusercontent.com/Helweg/open-codebase-index/main/docs/tools.md - the host surface matrix: 20 portable tools, 3 knowledge-base tools, 5 MCP prompts, 24 tools on the OpenCode plugin (re-fetched 2026-12-01: still 20 portable tools, 3 knowledge-base tools, 5 prompts, 24 on the OpenCode plugin)
 - https://registry.npmjs.org/open-codebase-index - latest 0.40.2 published 2026-11-25, 42 versions since 2026-07-30 (re-fetched 2026-11-29; 0.40.1 was published 2026-11-19, 0.40.0 on 2026-11-17, and 0.39.0 on 2026-11-16)
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/open-codebase-index - 4,881 downloads across the window, the final day (2026-11-29) still reading zero at fetch time, so the completed-day total carries the reading (fetched 2026-11-29; the prior window, 2026-10-25 to 2026-11-24, read 5,413 on 2026-11-25 with its fetch day at zero and now reads 5,539 with no zero days; the prior 5,489 reading covered 2026-10-23:2026-11-22 with its fetch day in progress and counted at zero, and npm's point endpoints can serve stale windows, so figures come from explicit range calls; the 4,736-to-11-12 range reading backfilled to 4,972 on 2026-11-14)
 - https://hn.algolia.com/api/v1/search?query=%22open-codebase-index%22&tags=story - the zero-hit footprint scan (re-verified zero hits 2026-11-25)

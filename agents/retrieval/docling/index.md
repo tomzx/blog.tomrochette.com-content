@@ -1,7 +1,7 @@
 ---
 title: Docling
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, document-parsing, rag]
 readability: 3
@@ -24,7 +24,7 @@ The repository was created 2024-07-09 as IBM's ds4sd/docling and now lives under
 
 ## Status
 
-Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,125 open issues, and a push on 2026-11-28 (GitHub API, as of 2026-11-29).
+Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,142 open issues, and a push on 2026-11-30 (GitHub API, as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=docling-project/docling&type=date&theme=dark&legend=top-left" />
@@ -32,8 +32,8 @@ Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,125
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=docling-project/docling&type=date&legend=top-left" />
 </picture>
 
-PyPI shows version 2.154.0 released 2026-11-26 across 246 releases (following 2.153.0 of 2026-11-25, 2.152.0 of 2026-11-23, 2.151.1 and 2.151.0 of 2026-11-19, and 2.150.1 of 2026-11-14) with Python 3.9 support dropped at 2.70.0, and pypistats reports 4,293,005 downloads in the last month as of 2026-11-29 (against the 4,320,276 reading of 2026-11-24, the 4,323,066 reading of 2026-11-22, and the 4,367,922 reading of 2026-11-21; the 2026-11-14 reading of 4,037,393 had ended the frozen 2,909,751 figure the endpoint had served unchanged from 2026-10-07 through 2026-11-12; the pepy badge reads 4M, matching at that scale).
-The 2.154.0 release notes add number, date, and checkbox cells in Pages and Keynote tables, limit the expansion of generic ZIP inputs by default, and cap the TAR extended-header read before each member, beside fixes to .msg email, LaTeX table rows, DOCX heading numbers, and PPTX chart titles.
+PyPI shows version 2.155.0 released 2026-11-30 across 247 releases (following 2.154.0 of 2026-11-26, 2.153.0 of 2026-11-25, 2.152.0 of 2026-11-23, 2.151.1 and 2.151.0 of 2026-11-19, and 2.150.1 of 2026-11-14) with Python 3.9 support dropped at 2.70.0, and pypistats reports 4,293,005 downloads in the last month as of 2026-11-29 (against the 4,320,276 reading of 2026-11-24, the 4,323,066 reading of 2026-11-22, and the 4,367,922 reading of 2026-11-21; the 2026-11-14 reading of 4,037,393 had ended the frozen 2,909,751 figure the endpoint had served unchanged from 2026-10-07 through 2026-11-12; the pepy badge reads 4M, matching at that scale).
+The 2.155.0 release notes add Granite Docling v2 VLM presets (500M and 2B, with MLX, doclang tasks, and a crop-based layout path) and read a PowerPoint chart title linked to a cell; the 2.154.0 release notes add number, date, and checkbox cells in Pages and Keynote tables, limit the expansion of generic ZIP inputs by default, and cap the TAR extended-header read before each member, beside fixes to .msg email, LaTeX table rows, DOCX heading numbers, and PPTX chart titles.
 The HN footprint is thin for that scale: the largest story thread I found is 13 points from 2024-11-03, which says adoption flows through framework integrations and tutorials rather than launch-driven attention.
 The project's docs now advertise a managed path, Docling for IBM watsonx, exposing the same REST API as the self-hosted server.
 
@@ -96,6 +96,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 - 2026-11-22 - Refreshed the repository activity (pushed 2026-11-22, 1,071 open issues) and re-read the trailing-month downloads at 4,323,066, roughly flat against the 4,367,922 reading of 2026-11-21; PyPI 2.151.1 remains latest across 243 releases.
 - 2026-11-24 - Recorded PyPI 2.152.0 (2026-11-23, 244 releases total), refreshed the repository activity (pushed 2026-11-24, 1,088 open issues), and re-read the trailing-month downloads at 4,320,276, flat against the 4,323,066 reading of 2026-11-22; the rotation re-verification re-fetched every cited URL live and found none dead; the installation page no longer states the Python 3.9 cutoff, so that claim is re-grounded on PyPI release metadata (2.69.0 requires >=3.9, 2.70.0 requires >=3.10).
 - 2026-11-29 - Recorded PyPI 2.154.0 (2026-11-26, 246 releases total, via 2.153.0 of 2026-11-25) with its release-note facts (iWork table cell types, the default cap on generic ZIP expansion, and the TAR header read limit), refreshed the repository activity (pushed 2026-11-28, 1,125 open issues), and re-read the trailing-month downloads at 4,293,005, roughly flat against the 4,320,276 reading of 2026-11-24.
+- 2026-12-01 - Recorded PyPI 2.155.0 (2026-11-30, 247 releases total) with its release-note facts (Granite Docling v2 presets at 500M and 2B with MLX, doclang tasks, and a crop-based layout path; a PowerPoint chart-title fix) and refreshed the repository activity (pushed 2026-11-30, 1,142 open issues).
 
 ## See also
 
