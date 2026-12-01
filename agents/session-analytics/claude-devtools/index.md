@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-11-15
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
 
 ## Status
 
-Young: 3,971 stars (the dated baseline), 311 forks, 61 open issues, created 2026-02-07, pushed 2026-09-26, as of 2026-11-15.
+Young: 3,971 stars (the dated baseline), 318 forks, 57 open issues, created 2026-02-07, pushed 2026-11-28, as of 2026-12-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Young: 3,971 stars (the dated baseline), 311 forks, 61 open issues, created 2026
 
 Its Show HN reached 69 points on 2026-02-13, two days after the 1,085-point "Claude Code is being dumbed down?" thread that motivated it.
 The release line has been quiet since v0.5.0 on 2026-05-13 while the default branch kept receiving commits, so read the commit log rather than the releases page for current state.
+Two pull requests merged on 2026-11-28, the first default-branch commits since 2026-09-26: the parser treats the Agent tool as a subagent spawn (Claude Code 2.1.63 renamed Task, PR 238), and the `pnpm test:*` scripts point at existing files again (PR 247).
 **The deepest tool in the category for one harness, born from a specific grievance, and still pre-1.0 with a stalled release cadence.**
 
 ## Strengths
@@ -74,6 +75,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-10-28 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-26, forks 306, open issues 56), the release line still quiet at v0.5.0 (2026-05-13), and the docs site, both Hacker News threads, and the originating blog post all unchanged.
 - 2026-11-07 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except counts (pushed 2026-09-26, forks 306 to 309, open issues 56 to 60), the release line still quiet at v0.5.0 (2026-05-13), and the docs site, both Hacker News threads, and the originating blog post all unchanged.
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except counts (pushed 2026-09-26, forks 309 to 311, open issues 60 to 61), the release line still quiet at v0.5.0 (2026-05-13), and the docs site, both Hacker News threads, and the originating blog post all unchanged.
+- 2026-12-01 - Handoff re-verification: the default branch moved for the first time since 2026-09-26 with two pull requests merged 2026-11-28 (the Agent tool read as a subagent spawn after Claude Code 2.1.63 renamed Task, and the test scripts repaired), the release line still quiet at v0.5.0 (2026-05-13), forks 311 to 318, open issues 61 to 57, every cited URL re-fetched and live.
 
 ## See also
 
@@ -92,3 +94,5 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - https://hn.algolia.com/api/v1/items/47004712 - the 69-point Show HN of 2026-02-13 (re-fetched 2026-11-15)
 - https://hn.algolia.com/api/v1/items/46978710 - the 1,085-point "Claude Code is being dumbed down?" thread the tool answers (re-fetched 2026-11-15)
 - https://symmetrybreak.ing/blog/claude-code-is-being-dumbed-down/ - the blog post that started the backlash (re-fetched 2026-11-15)
+- https://api.github.com/repos/matt1398/claude-devtools/pulls/238 - the parser fix that treats the Agent tool as a subagent spawn, merged 2026-11-28
+- https://api.github.com/repos/matt1398/claude-devtools/pulls/247 - the test-script repair, merged 2026-11-28

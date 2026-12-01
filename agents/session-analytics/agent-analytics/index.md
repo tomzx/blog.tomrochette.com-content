@@ -1,7 +1,7 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-11-22
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The README claims MIT, and the MIT LICENSE file landed on the default branch on 
 
 ## Status
 
-The hosted product has moved faster than the open-source server, though the server woke up in November: the main repository (17 stars as of 2026-10-11, created 2026-02-06) went five months quiet before a single 2026-10-09 commit ("Update Core to 0.2.3 and CLI release examples"), then landed its next two commits on 2026-11-13 and 2026-11-14 (a read-only POST /sql endpoint with property group-by, and synchronous subject erasure for the self-hosted server) and an MIT LICENSE file on 2026-11-20, while the CLI moved from 0.5.37 (published 2026-10-09) to 0.5.43 (published 2026-11-14, after six releases on 2026-11-12 and 11-14) and sibling repos in the org were pushed through September 2026, as of 2026-11-22.
+The hosted product has moved faster than the open-source server, though the server woke up in November: the main repository (17 stars as of 2026-10-11, created 2026-02-06) went five months quiet before a single 2026-10-09 commit ("Update Core to 0.2.3 and CLI release examples"), then landed its next two commits on 2026-11-13 and 2026-11-14 (a read-only POST /sql endpoint with property group-by, and synchronous subject erasure for the self-hosted server) and an MIT LICENSE file on 2026-11-20, then a single README commit on 2026-11-28 linking the Agent Analytics skills repository (PR 7), while the CLI moved from 0.5.37 (published 2026-10-09) to 0.5.44 (published 2026-11-24, past 0.5.43 of 2026-11-14, after six releases on 2026-11-12 and 11-14) and sibling repos in the org were pushed through September 2026, as of 2026-12-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Analytics/agent-analytics&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-11-01 - Rotation re-verification: every cited URL re-fetched and live; repository state (last push 2026-10-09, the LICENSE file the README links still absent from the default branch per the API license field), the npm CLI (0.5.37, modified 2026-10-09), docs, OpenAPI spec, and the zero-hit Hacker News footprint all unchanged.
 - 2026-11-14 - Rotation re-verification with a status correction: every cited URL re-fetched and live, and the quiet stretch recorded since 2026-10-09 ended (default-branch commits on 2026-11-13 and 11-14: a read-only POST /sql endpoint with property group-by, and synchronous subject erasure for the self-hosted server; the npm CLI moved 0.5.37 to 0.5.42 across 2026-11-12 to 11-14); the LICENSE file the README links is still absent from the default branch (404 again, API license field none), the docs, OpenAPI spec, and site pricing shell are unchanged, and the Hacker News footprint still zero hits.
 - 2026-11-22 - Rotation re-verification with the license gap closed: every cited URL re-fetched and live, the MIT LICENSE file landed on the default branch 2026-11-20 (PR 6, the API license field now MIT, the raw file serving the MIT text), and the npm CLI moved 0.5.42 to 0.5.43 (published 2026-11-14); the docs, OpenAPI spec, and site pricing shell are unchanged and the Hacker News footprint still zero hits, so the Caution now rests on the maintenance pace, not on the missing license.
+- 2026-12-01 - Handoff re-verification: one commit since the 2026-11-22 pass (the README linking the Agent Analytics skills repository, 2026-11-28, PR 7), the CLI at 0.5.44 (published 2026-11-24), every cited URL re-fetched and live.
 
 ## See also
 

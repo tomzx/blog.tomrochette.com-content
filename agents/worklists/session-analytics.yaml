@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-01
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-11-29
+    last_checked: 2026-12-01
 # 40 most recent digest lines here (112 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-11-29 | cross-category | npmjs.com package pages 403 to scripted fetches the way pypi.org project pages do, so npm version and publish-date claims ground through registry.npmjs.org and api.npmjs.org with the browser-canonical URL kept cited | the better-harness and slop-grader rotation re-verifications"

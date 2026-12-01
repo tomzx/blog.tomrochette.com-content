@@ -11,8 +11,9 @@ readability: 3
 Tools that turn what coding agents already record into searchable history, cost reports, and audits, plus the ones that watch the sessions as they happen.
 
 - [Agent Analytics](agent-analytics/index.md) - the agent-readable web analytics layer, tracker events in your own D1 or SQLite (or its cloud), queried through skill, MCP, CLI, or HTTP.
+- [Agent Standup](agent-standup/index.md) - the live animated team call over the session files Claude Code, Codex, Mistral Vibe, Cowork, and Antigravity already write, each agent one tile with a status (working, waiting on another agent, needs you), with a 12-hour Sessions view, a context gauge, and an off-by-default tmux reply field, 454 stars.
 - [Agent-Causality](agent-causality/index.md) - the AGPL causal event-graph recorder for OpenCode and LangGraph runs, slicing failures to their declared capture-time causes and replaying registered decisions with changed inputs.
-- [AgentMeasure](agentmeasure/index.md) - the local evidence-discipline auditor that checks Codex and Claude Code session records for duplicates, retry chains, and response conflicts, marks what the logs cannot decide as UNPROVABLE, and re-counts AI support-billing exports against published vendor rules, 218 stars; renamed Verovo 2026-10-30 with buyer-side charge and delivery verification now the headline and the session checks demoted to developer diagnostics; now at 1.1.0 stable, reframed as agent economic measurement 2026-11-29.
+- [AgentMeasure](agentmeasure/index.md) - the local evidence-discipline auditor that checks Codex and Claude Code session records for duplicates, retry chains, and response conflicts, marks what the logs cannot decide as UNPROVABLE, and re-counts AI support-billing exports against published vendor rules, 218 stars; renamed Verovo 2026-10-30 with buyer-side charge and delivery verification now the headline and the session checks demoted to developer diagnostics; now at 1.2.0 (2026-12-01, a telemetry adapter), reframed as agent economic measurement 2026-11-29.
 - [agents-observe](agents-observe/index.md) - the live dashboard for Claude Code and Codex sessions, hooks feeding a local server, multi-agent trees and cost breakdowns in real time.
 - [agentsview](agentsview/index.md) - the local-first indexer for roughly 60 agents' session files, retrospective search and token-cost reporting in one SQLite store.
 - [AgentTrace](agenttrace/index.md) - the local Rust TUI and CLI that audits session cost, tokens, latency, failures, and health across about 13 coding-agent formats, with CI gates.
@@ -61,3 +62,4 @@ Its members are compared on shared rows in the [Session Analytics Feature Matrix
 - 2026-10-28 - Added NovaFabric.
 - 2026-11-29 - Added OrcaReplay.
 - 2026-11-29 - Added TokenTracker.
+- 2026-12-01 - Added Agent Standup.

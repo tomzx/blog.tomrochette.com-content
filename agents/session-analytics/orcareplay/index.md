@@ -1,7 +1,7 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
@@ -34,7 +34,8 @@ It is built by the team behind OrcaRouter, a multi-model API gateway, which `orc
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&legend=top-left" />
 </picture>
 
-The star count read 340 on 2026-11-24 and 1,248 on 2026-11-29 with no commit and no npm publish in between, so the wave is distribution rather than a release; GitHub's stargazers endpoint returned 404 for this repository, so I could not date the wave.
+The star count read 340 on 2026-11-24 and 1,248 on 2026-11-29 with no commit and no npm publish in between, so the wave is distribution rather than a release; GitHub's stargazers endpoint returned 404 for this repository on 2026-11-29 and again on 2026-12-01, with and without the star+json media type, so I could not date the wave.
+The default branch still sits at its 2026-10-01 commit as of 2026-12-01, and the two open pull requests are a badge addition (2026-10-09) and a docs change (2026-08-29), so nothing newer waits in review.
 The npm package pulled 888 downloads in the trailing month (2026-10-30 to 2026-11-29).
 It is listed in the hesreallyhim/awesome-claude-code list, has zero Hacker News stories on its name (the eight hits for OrcaRouter are unrelated model posts or a 3-point router post), and I found no independent review, only the makers' launch post and a social reel.
 **A two-month-dormant repository whose adoption tripled in five days without a commit: the mechanism is the most complete in this arrangement and the maintenance is the open question.**
@@ -54,6 +55,7 @@ It is listed in the hesreallyhim/awesome-claude-code list, has zero Hacker News 
 - The star wave (340 to 1,248 in five days) is not matched by code activity, and with zero independent coverage the adoption story is unexamined.
 - A subscription-signed-in Codex needs TLS interception, which decrypts an allowlist of hosts through a per-run certificate authority.
 - The trace format is a Draft at schema 0.1.0, so recordings may need migration.
+- Capture stops at the process and socket boundary and never touches the screen, which is the privacy line to weigh against screen-level recorders: [Screenpipe](../../memory/screenpipe/index.md) turned raw capture on for managed desktop installs in app-v2.7.175 (2026-11-27) and starts policy-enabled raw capture ahead of its store on every managed install in app-v2.7.182 (2026-11-30), so a managed install now records its screen where OrcaReplay records only the agent's traffic.
 
 ## Pricing
 
@@ -74,6 +76,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 ## Changes
 
 - 2026-11-29 - Created from the coordinator's handoff, admitted on the traction reopen (340 to 1,248 stars since the 2026-11-24 rejection) and on its below-the-harness capture mechanism, with the two-month dormancy, the vendor gateway default, and the empty independent footprint recorded; twelve fetched sources.
+- 2026-12-01 - Handoff re-verification: the stargazers endpoint still answers 404 so the star wave stays undated, the default branch still sits at 2026-10-01 with only two old pull requests open, and a Cautions bullet records Screenpipe's raw capture on managed desktop installs (app-v2.7.175 and app-v2.7.182) as the screen-level privacy contrast to boundary capture.
 
 ## See also
 
@@ -81,6 +84,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - [NovaFabric](../novafabric/index.md) - the sealed-evidence sibling in the run-recording arrangement
 - [Agent-Causality](../agent-causality/index.md) - the SDK-based causal recorder it needs no SDK to match
 - [claude-replay](../claude-replay/index.md) - the human-facing HTML replay over session files
+- [Screenpipe](../../memory/screenpipe/index.md) - the screen-level raw capture whose managed-install policy the Cautions weigh against boundary capture
 
 ## References
 
@@ -96,3 +100,6 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/README.md - the list entry that records a Claude Code run through a local proxy and replays it offline
 - https://www.orcarouter.ai - the makers' gateway site: one OpenAI-compatible endpoint across 200-plus models, fetched 2026-11-29
 - https://hn.algolia.com/api/v1/search?query=OrcaReplay&tags=story - zero stories, the empty Hacker News footprint this note states
+- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/stargazers - 404 again on 2026-12-01 with and without the star+json media type, so the star wave stays undated
+- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/pulls?state=open - two open pull requests, the badge addition of 2026-10-09 and the docs change of 2026-08-29
+- https://api.github.com/repos/mediar-ai/screenpipe/releases - the app-v2.7.175 (2026-11-27) and app-v2.7.182 (2026-11-30) lines that enable and pre-start raw capture on managed installs, fetched 2026-12-01
