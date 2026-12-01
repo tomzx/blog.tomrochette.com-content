@@ -1,7 +1,7 @@
 ---
 title: Vestige
 created: 2026-10-17
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, memory, open-source, llm=glm-5.4]
 readability: 3
@@ -10,24 +10,26 @@ audience_notes: >
   Assumes you know what a PreToolUse hook is and that a hash chain is not a digital signature.
 ---
 
-Vestige (samvallad33/vestige) is an AGPL-3.0 local fail-closed runtime firewall for AI agents: a PreToolUse hook gate called Operator Lite that judges each tool call against 42 deterministic rules (27 blocking, 15 shadow) before it runs, and a signed append-only log called Strata that records a receipt for every decision the gate and the memory server make.
+Vestige (samvallad33/vestige) is an AGPL-3.0 local fail-closed runtime firewall for AI agents: a PreToolUse hook gate called Operator Lite that judges each tool call against 30 deterministic rules before it runs (42, 27 blocking and 15 shadow, when the gate's own README was last read on 2026-11-27), and a signed append-only log called Strata that records a receipt for every decision the gate and the memory server make.
 
 **The project is also a pivot case study: it launched in July 2026 as a queryless memory layer for agent fleets, rebuilt its store as the Strata receipt log in v4.0.0, and shipped the execution gate as the headline product in v4.2.0, so the memory layer is now the supporting cast of an action firewall.**
 
 ## What it is
 
-Operator Lite is one stdlib-only Python file that installs to `~/.operator/gate`, registers the Claude Code PreToolUse hook, and blocks from the first tool call; `operator-gate replay` scores your last 30 days of Claude Code history through the same rules without executing any of it, and `mode shadow` switches the gate back to recording without blocking.
+Operator Lite 0.3.10 is the repository's stdlib-only Python gate core, pinned as `lite_core.py` beside the Operator gate that `npx @vestige/init --guard` installs when no gate is present (102 STOP rules, OP-000 through OP-114 with some ids reserved), and the reference says classification calls no model and opens no network connection.
+The reference describes the Lite core as blocking from install with 30 rules, reading the shell commands inside `python -c` and `node -e` code, and seeing through wrappers such as `sudo -u root`, `env -S`, and `busybox`; the standalone README that documented `operator-gate replay` and the 42-rule table was removed from the default branch after 2026-11-27, leaving the gate's tests and package directories under `operator-lite/`.
 The built-in rules are 27 STOP rules (OP-000 to OP-025 plus the owner's planted canary), covering gate self-edits, workspace and root deletion, wiping the Vestige store or the agent's own transcripts and shell history, blind recursive deletes, history destruction, force-pushes to shared branches, unreviewed publishes, paid deploys and infrastructure teardown, destructive SQL, persistence and scheduler installs, reverse shells, cloud-metadata endpoints, unrestorable loss, machine wreck, repo code run through git options, vulnerable writes, agent arming, piped downloads, harmful chains, a second spelling of a stopped action, found keys, protected files, remote deletes, a runaway brake, and the watch turnover after each compaction; the 15 shadow flags cover work-loss git operations, secret writes, persistence, and MCP argument exfiltration.
 The parser canonicalizes commands before risk tagging, so quote reassembly, `$IFS`, `$(echo rm)` as the program, ANSI-C escapes, base64-decoded pipelines, brace and glob expansion, subshell time-bombs, and heredocs are decoded and judged; a 50-case GuardFall bypass corpus must pass 50 of 50 in CI.
 Ports beyond Claude Code cover OpenClaw (a ClawHub plugin), Cursor, OpenCode, Gemini CLI, Windsurf, and Cline, on macOS, Linux, and newer Windows.
 Behind the gate sits the memory server: four local binaries serving an MCP endpoint where every write is gated and returns a receipt against the Strata signed append-only log, with `causal_walk` and `vestige prove` tracing a failure backward over recorded edges to a commit and testing the lead against your own test suite.
 Since v6.0.0 a `reflex` tool, called by the agent's own hooks rather than listed in the tool schema, carries every hook firing to that server: each gate receipt is verified against the digest chain and saved as a stop memory tied to its rule and told to the stopped agent once, every firing lands in a hash-chained Hook Ledger, failed calls are paired with the fix that later succeeded, and a context manifest folds memories the agent already holds out of later results.
 v7.0.0 (2026-11-25) widens the enforcement side: fail-closed mid-session execution leases on the PreToolUse and PostToolBatch hooks, five zero-cloud GitHub PR bots (a causal gate, a Unicode and secret shield, an ablator, a bisector, and a hygiene bot) with native SARIF 2.1.0 output, and the `vestige card`, `vestige shield`, and `vestige pr-audit` commands, while most of the release is the zero-vector causal retrieval engine behind the gate, with self-measured benchmark tables.
+v7.1.0 (2026-11-29) replaces the per-call Python hook subprocesses with the standalone `vestige-hook` native Rust binary across all 24 host hook integrations, which the changelog credits with 3.6 to 19.3 times lower hook preflight and `memory_hook` latency on live workstations, and rewrites the README as a memory-server page (the one-command `npx @vestige/init` install, the recall and anti-spiral pitch, six tools, benchmark tables) with the firewall framing gone.
 The single-maintainer paid tier, Vestige Operator, is a closed archive sold once for $149 with a 30-day refund and every later version included, adding owner-written laws, a Board view of stops, the weekly Letter, onboarding, and one record of stops across every session, host, and agent CLI on the machine; the free gate's second-spelling rule keeps its memory per session, and the upgrade command verifies the archive's SHA-256 before unpacking it.
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 1 open issue as of 2026-11-29 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core) the latest tagged release and the default branch's latest commit on 2026-11-29.
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 1 open issue as of 2026-11-29 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core) the latest tagged release and the default branch's latest commit on 2026-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />
@@ -91,6 +93,7 @@ Not for org-scale governance (that is a control plane, not a workstation gate), 
 - 2026-11-22 - Release train moved to v6.2.3 (published 2026-11-20, "SOTA zero-vector causal memory and safety kernel", published without release notes); the default branch's latest commit moved to 2026-11-20 on a README restructure, and the counters fell to 0 open issues and pull requests with the maintainer's README cleanup.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the repo, releases, and release-tag pages, the changelog with an Unreleased section on MCP wire compatibility, the Operator Lite README, and the HN search and Show HN thread); no release past v6.2.3 with the default branch pushed 2026-11-24 on retrieval work; the counters refreshed (3 open issues and pull requests).
 - 2026-11-27 - Release train moved to v7.0.0 (2026-11-25), a major: fail-closed mid-session execution leases on the PreToolUse and PostToolBatch hooks, five zero-cloud GitHub PR bots (causal gate, Unicode and secret shield, ablator, bisector, hygiene) with native SARIF 2.1.0 output, the vestige card, shield, and pr-audit commands, the MCP inputSchema compatibility fix that drops root-level oneOf, anyOf, and allOf (the changelog's Unreleased item last run), and recall moved to exact-token BM25 with embeddings gone; the bulk of the release is the zero-vector causal retrieval engine with self-measured benchmark tables, so the category-fit watch stays open as the gate gains surface while the retrieval work grows; the What it is section gains the v7.0.0 enforcement line and the stale releases reference is corrected from v6.0.0; the counters refreshed (0 open issues and pull requests, default branch 2026-11-26).
+- 2026-12-01 - v7.1.0 (2026-11-29) replaced the per-call Python hook subprocesses with the standalone `vestige-hook` native Rust binary across all 24 host hook integrations (hook preflight and `memory_hook` latency cut 3.6 to 19.3 times per the changelog), the README was rewritten as a memory-server page with the firewall framing gone, and the operator-lite README that carried the 42-rule table and the replay command was removed from the default branch, so the gate description now follows docs/REFERENCE.md (Operator Lite 0.3.10 with 30 rules, the 102-rule Operator gate) and the vestige-init README; the dead citation replaced, the releases reference moved to v7.1.0, and the default branch's latest commit now 2026-11-30.
 
 ## See also
 
@@ -103,12 +106,13 @@ Not for org-scale governance (that is a control plane, not a workstation gate), 
 
 ## References
 
-- https://github.com/samvallad33/vestige - README: the firewall framing, Operator Lite install and rules, Operator tier, memory server, integrations, license
+- https://github.com/samvallad33/vestige - README, rewritten as a memory-server page by v7.1.0 (the one-command `npx @vestige/init` install, the recall and anti-spiral pitch, the six tools, the v7.1.0 benchmark table, AGPL-3.0); the firewall framing and Operator Lite install text it carried on 2026-11-27 are gone
 - https://api.github.com/repos/samvallad33/vestige - stars, forks, issues, creation and push dates as of 2026-10-17
-- https://api.github.com/repos/samvallad33/vestige/releases - release metadata, v7.0.0 (2026-11-25) the latest tagged release
+- https://api.github.com/repos/samvallad33/vestige/releases - release metadata, v7.1.0 (2026-11-29) the latest tagged release after v7.0.0 (2026-11-25)
 - https://github.com/samvallad33/vestige/releases/tag/v6.0.0 - the Reflex release notes: the Hook Ledger, stop memories, the context manifest, and the per-call rules moving into the free gate
 - https://github.com/samvallad33/vestige/releases/tag/v5.0.0 - the PRECEDENT release notes: precedent tool, gather, dashboard rebuild, hook security fixes
 - https://raw.githubusercontent.com/samvallad33/vestige/main/CHANGELOG.md - the pivot timeline (memory to Strata to Operator Lite), the $149 Operator pricing change, and the project's own fixed-vulnerability history
-- https://raw.githubusercontent.com/samvallad33/vestige/main/operator-lite/README.md - the gate's rule table, replay command, parser claims, platforms, and the receipts-are-digests admission
+- https://raw.githubusercontent.com/samvallad33/vestige/main/docs/REFERENCE.md - the gate's current description: Operator Lite 0.3.10 with 30 rules and its parser claims, the 102-rule Operator gate, and the tested end-to-end loop; it replaces the operator-lite README removed from the default branch (the 42-rule table, replay command, and platforms text that page carried were last read 2026-11-27)
+- https://raw.githubusercontent.com/samvallad33/vestige/main/packages/vestige-init/README.md - the init package's `--guard` flag: writes `operator-gate.py` with 102 STOP rules and the pinned `lite_core.py` only when no gate file exists, keeping any existing gate
 - https://hn.algolia.com/api/v1/search?query=vestige&tags=story - the community-footprint check as of 2026-10-17
 - https://news.ycombinator.com/item?id=48993285 - the 4-point, three-comment Show HN for the pre-pivot memory layer, the thin-footprint signal

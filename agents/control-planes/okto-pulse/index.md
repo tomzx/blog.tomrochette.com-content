@@ -95,7 +95,7 @@ The README describes a possible SaaS edition and a core-and-community split, but
 
 ## References
 
-- https://github.com/OktoLabsAI/okto-pulse - README: gates, MCP surface, architecture, licensing, local data layout
+- https://github.com/OktoLabsAI/okto-pulse - README: gates, MCP surface, architecture, licensing, local data layout <!-- preflight-license: unknown (the LICENSE file is Elastic License 2.0, GitHub asserts none) -->
 - https://api.github.com/repos/OktoLabsAI/okto-pulse - stars, forks, issues, push dates as of 2026-10-06
 - https://pypi.org/pypi/okto-pulse/json - current version 0.4.2 and Elastic-2.0 license metadata (re-checked 2026-10-30)
 - https://oktolabs.ai/platform/pulse/ - product site: workflow, gate and tool counts, value proposition (re-fetched 2026-10-30, advertising v0.4.2, 17 gates, 280+ MCP tools)

@@ -26,6 +26,7 @@ Governance above the harness: policy, permissions, approvals, budgets, trust, se
 - [Mission Control](mission-control/index.md) - the MIT self-hosted operations plane that dispatches tasks to OpenClaw, Claude Code, and Codex runtimes and holds completion until an Aegis review approval record exists.
 - [Okto Pulse](okto-pulse/index.md) - the Elastic-2.0 local-first SDLC workbench that blocks coding-agent status transitions until spec coverage and delivery evidence are met.
 - [OpenAPPA](openappa/index.md) - the MIT Rust engine that labels everything an agent reads with an audience and trust level and checks every tool call against TOML information-flow policy before it runs.
+- [OpenConnector](openconnector/index.md) - the source-available auth gateway from OOMOL that keeps 1,700-plus SaaS provider credentials inside a self-hosted runtime, giving agents only scope-bound runtime tokens and action allow/block policies over MCP, HTTP, OpenAPI, an SDK, and a CLI.
 - [Paperclip](paperclip/index.md) - the MIT self-hosted control plane for a company of agents, heartbeats, budgets, and governance, past 100k stars in seven months.
 - [Pipelock](pipelock/index.md) - the Apache-2.0 agent egress firewall that scans mediated HTTP, WebSocket, MCP, and A2A traffic for secret leaks, prompt injection, and tool poisoning, blocks or redacts each crossing, and leaves an Ed25519-signed receipt verifiable offline.
 - [SettleBridge](settlebridge/index.md) - the trust and policy gateway for agent-to-agent settlement, with escrow, reputation, and Merkle audit trails, and unresolved license metadata.
@@ -65,3 +66,4 @@ Its members are compared on shared rows in the [Control Planes Feature Matrix](c
 - 2026-11-05 - Added Speakeasy Gram.
 - 2026-11-05 - Added Agent Barn.
 - 2026-11-29 - Added Pipelock.
+- 2026-12-01 - Added OpenConnector.

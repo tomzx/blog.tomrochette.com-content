@@ -1,7 +1,7 @@
 ---
 title: SIDJUA
 created: 2026-09-27
-updated: 2026-11-20
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, pre-action-enforcement, budgets, self-hosted, stall-record]
 readability: 3
@@ -79,6 +79,7 @@ No dollar prices are published, so there is nothing to track yet.
 - 2026-11-05 - Rotation re-verification: every cited URL re-fetched and live, all facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release with v1.1.0 same-day before it, the maintainer still holding one public repository), and the freeze banner with the missed July reopen still on the site and docs.
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched and live, all facts unchanged (2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release with v1.1.0 same-day before it, the maintainer still holding one public repository), and the freeze banner with the missed July reopen still on the site and docs.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched and live, all facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release with v1.1.0 same-day before it, the maintainer still holding one public repository), and the freeze banner with the missed July reopen still on the site and docs.
+- 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com URLs read through the authenticated API after the anonymous check hit its hourly quota), all facts unchanged (2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release), and the LICENSE file read for the preflight: the dual AGPL-3.0 plus commercial terms the note already states, which GitHub asserts as none.
 
 ## See also
 
@@ -90,7 +91,7 @@ No dollar prices are published, so there is nothing to track yet.
 
 ## References
 
-- https://github.com/GoetzKohlberg/sidjua - README: five-stage pipeline, divisions and tiers, audit WAL, licensing, roadmap
+- https://github.com/GoetzKohlberg/sidjua - README: five-stage pipeline, divisions and tiers, audit WAL, licensing, roadmap <!-- preflight-license: unknown (the LICENSE file is dual AGPL-3.0 plus commercial, GitHub asserts none) -->
 - https://api.github.com/repos/GoetzKohlberg/sidjua - stars, forks, issues, last push 2026-04-21 as of 2026-10-10
 - https://www.sidjua.com/ - homepage: development freeze notice, reopen-in-July claim, self-reported audits
 - https://sidjua.com/docs - the same freeze and release-status surface

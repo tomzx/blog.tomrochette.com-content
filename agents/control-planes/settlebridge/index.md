@@ -102,7 +102,7 @@ The Exchange charges 0.25% of each settled transaction as an ATE treasury fee.
 
 - https://settlebridge.ai/ - product framing, gateway components, open-core claim
 - https://settlebridge.ai/pricing - Community, Enterprise, and Exchange pricing with dollar and percentage amounts
-- https://github.com/a2a-settlement/settlebridge-ai - README: architecture, configuration, bounty marketplace, license statement
+- https://github.com/a2a-settlement/settlebridge-ai - README: architecture, configuration, bounty marketplace, license statement <!-- preflight-license: unknown (no LICENSE file as of 2026-12-01, see Cautions) -->
 - https://api.github.com/repos/a2a-settlement/settlebridge-ai - stars, forks, issues, push dates, and the null license field as of 2026-10-18
 - https://docs.a2a-settlement.org/docs/agent-settlement/ - A2A-SE: settlement lifecycle, three-layer model, interoperability
 - https://api.github.com/repos/a2a-settlement/a2a-settlement - the MIT-licensed standard repository behind the gateway

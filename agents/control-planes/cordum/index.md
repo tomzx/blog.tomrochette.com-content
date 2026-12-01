@@ -94,7 +94,7 @@ Not for OSI-only shops, and not for anyone who needs an adopted project with ind
 
 ## References
 
-- https://github.com/cordum-io/cordum - README: quickstart, services, Edge path, feature table, CAP section, license terms
+- https://github.com/cordum-io/cordum - README: quickstart, services, Edge path, feature table, CAP section, license terms <!-- preflight-license: unknown (the LICENSE file is Business Source License 1.1, change date 2029-01-01 to Apache-2.0, as Cautions states; GitHub asserts none) -->
 - https://api.github.com/repos/cordum-io/cordum - stars, forks, issues, creation and push dates as of 2026-10-10
 - https://cordum.io - product framing, the Edge-to-Platform adoption path, availability statements
 - https://cordum.io/pricing - Community, Team, and Enterprise tiers with capacity caps

@@ -1,7 +1,7 @@
 ---
 title: IBM ContextForge
 created: 2026-10-11
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025
 
 ## Status
 
-Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,009 open issues and pull requests as of 2026-11-27 and the default branch pushed 2026-11-26, created 2025-05-08, with v1.1.2 published 2026-11-25 on GitHub and PyPI in step, following v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
+Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,042 open issues and pull requests as of 2026-12-01 and the default branch pushed 2026-12-01, created 2025-05-08, with v1.1.2 published 2026-11-25 on GitHub and PyPI in step, following v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
 v1.1.0 moves MCP protocol negotiation to the modern protocol by default, ships a redesigned web UI, federated completions, catalog pagination, and MCP Origin/Host transport security enforcement, consolidating 69 pull requests; v1.1.1 adds token exchange delegation with Admin UI support, CEL tool validation policies, A2A /v1 task and agent card routes, and upstream progress plus security hardening; v1.1.2 covers 78 pull requests: MCP `subscriptions/listen` streams for catalog and resource changes, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing for gateway and REST tool requests, Redis Cluster support, tool response filters moved to CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation.
 
 <picture>
@@ -80,6 +80,7 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - 2026-11-22 - Unreleased default-branch work moved to a security-hardening commit (2026-11-20, #7633) with the 2026-11-21 repo-level push beside it; the counters refreshed (988 open issues and pull requests).
 - 2026-11-25 - Unreleased default-branch work moved through CEL evaluation of tool response filters, hardened outbound MCP connections in the LLM Chat client, URL user-info redaction, and a Release/1.1.2 merge (2026-11-24) with no v1.1.2 release published yet; the counters refreshed (992 open issues and pull requests).
 - 2026-11-27 - Release train moved to v1.1.2 (2026-11-25, PyPI in step): MCP subscriptions/listen streams, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing, Redis Cluster support, tool response filters on CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation; the release references moved from v1.1.0 and 1.1.1 to v1.1.2; the counters refreshed (1,009 open issues and pull requests, pushed 2026-11-26).
+- 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com URLs read through the authenticated API after the anonymous check hit its hourly quota), v1.1.2 confirmed on the releases page with PyPI in step, the commits since 2026-11-27 adding no release; the counters refreshed (1,042 open issues and pull requests, pushed 2026-12-01).
 
 ## See also
 

@@ -1,0 +1,86 @@
+---
+title: OpenConnector
+created: 2026-12-01
+updated: 2026-12-01
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agent-governance, auth-gateway, mcp, integration, access-control]
+readability: 3
+audience_notes: >
+  Engineers deciding where agent access to SaaS tools should be brokered, who know what OAuth, a scoped token, and an MCP tool call are.
+---
+
+OpenConnector (oomol-lab/open-connector) is a source-available auth gateway from OOMOL that sits between AI agents and 1,700-plus SaaS providers, holding every provider credential inside a runtime the agent never enters and exposing each provider's actions as governed tools over MCP, HTTP, OpenAPI, an SDK, and a CLI.
+
+**Its thesis is connect once, govern at the boundary: the agent receives a revocable, scope-bound runtime token and an allow/block policy per action, never the underlying API key or OAuth grant.**
+
+## What it is
+
+A self-hosted TypeScript runtime (Node.js 22 or later in Docker, as a single binary, on Helm, Fly.io, or Cloudflare Workers) with SQLite or PostgreSQL state and local or S3-compatible file transit, offered also as OOMOL's hosted runtime.
+It handles API keys, OAuth 2.1 through its own authorization server with dynamic client registration and PKCE S256, custom credentials, and no-auth providers.
+The governance surface is four controls: scopes that partition connections and run history per tenant, runtime tokens minted with an immutable scope, action allow/block policies, and redacted run logs.
+The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, v1.11.0 on 2026-11-27 the latest.
+
+## Status
+
+Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 5 open issues, and the default branch pushed 2026-12-01.
+v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
+The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=oomol-lab/open-connector&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=oomol-lab/open-connector&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=oomol-lab/open-connector&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- The credential boundary is structural: provider secrets stay in the runtime and the agent process only ever holds a runtime token.
+- Scope isolation is enforced in the store itself, so a scoped token reads only the connections and history of its own scope.
+- The same provider ids, action ids, schemas, and contracts run across the self-hosted and hosted deployments, which limits lock-in on the catalog.
+- Action contracts are inspectable (request and response schemas, required scopes), so a policy can be written against a declared surface.
+
+## Cautions
+
+- The license is a modified Apache-2.0: releases after v1.9.4 add a clause requiring a commercial license from OOMOL to offer OpenConnector as a hosted or managed connector service, and the contributor terms let OOMOL tighten or relax the license later; it is source-available, not OSI open source.
+- The connector catalog is the product and the governance controls are secondary to integration breadth, so a team adopting it only for policy enforcement gets a thinner gate than a dedicated control plane.
+- Independent coverage is near zero relative to its stars, so the traction signal is mostly the repository's own.
+- v1.11.0 moved three providers and required migration (for example remove_bg to a Leonardo.Ai connection), a reminder that the catalog shifts under you between releases.
+
+## Pricing
+
+The self-hosted runtime is free under the license.
+A commercial license from OOMOL is required only when you provide OpenConnector as a hosted or managed connector service to third parties; embedding it in a product whose primary value lies elsewhere needs no such license.
+OOMOL also runs a hosted runtime; I did not find a published price for it in the sources below.
+
+## Compared to
+
+- [Speakeasy Gram](../speakeasy-gram/index.md): Gram is an identity-and-policy MCP gateway over MCP servers; choose OpenConnector when the governed surface is SaaS provider access through a maintained connector catalog rather than MCP servers you register yourself.
+- [Databricks Unity Gateway](../databricks-unity-gateway/index.md): the Unity Gateway governs model and MCP traffic inside Unity Catalog; choose it when your agents already live in Databricks.
+- [Pipelock](../pipelock/index.md): Pipelock is an egress firewall deciding every HTTP, MCP, and A2A crossing under a signed receipt; choose it for network-boundary enforcement across arbitrary destinations, and OpenConnector for credentialed SaaS actions.
+
+## Bottom line
+
+**Recommended for teams that want agents to act on GitHub, Gmail, Notion, or BigQuery without handing credentials to the agent process, and that accept a source-available license with a hosted-service clause.**
+Not for teams that need an OSI-approved license, a policy engine over arbitrary traffic, or evidence of independent adoption.
+
+## Changes
+
+- 2026-12-01 - Created.
+
+## See also
+
+- [Speakeasy Gram](../speakeasy-gram/index.md) - the identity-and-policy MCP gateway, the nearest neighbor when the governed tools are MCP servers.
+- [Databricks Unity Gateway](../databricks-unity-gateway/index.md) - a managed governance gateway for model and MCP requests, the platform-bound alternative.
+- [Pipelock](../pipelock/index.md) - the agent egress firewall, the network-boundary gate beside this credential gate.
+- [IBM ContextForge](../ibm-contextforge/index.md) - the MCP gateway with guardrails and auth policies, the open-source governance gateway for self-managed MCP traffic.
+
+## References
+
+- https://github.com/oomol-lab/open-connector - README: the runtime's surfaces, credential handling, runtime controls, deployment options, and license badge
+- https://raw.githubusercontent.com/oomol-lab/open-connector/main/LICENSE.txt - the modified Apache-2.0 terms: the hosted-service clause, the contributor terms, and the v1.9.4 Apache cutoff
+- https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/scopes.md - the scope model: immutable token scopes, per-scope connections, and store-level isolation
+- https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/runtime-api.md - the access surfaces (MCP at /mcp, the /v1 HTTP runtime API, OpenAPI)
+- https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/credentials.md - what the runtime stores (connections, OAuth state, runtime tokens, run logs) in SQLite, PostgreSQL, or D1
+- https://api.github.com/repos/oomol-lab/open-connector - stars, forks, open issues, creation and push dates as of 2026-12-01
+- https://api.github.com/repos/oomol-lab/open-connector/releases - release metadata, v1.11.0 (2026-11-27) with the private-provider and scoped-token notes
+- https://hn.algolia.com/api/v1/search?query=openconnector&tags=story - the community-footprint check as of 2026-12-01 (one 2-point self-submitted story)

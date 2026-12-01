@@ -1,7 +1,7 @@
 ---
 title: TinyAGI
 created: 2026-08-27
-updated: 2026-11-20
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, one-person-company, open-source, stall-record]
 readability: 3
@@ -76,6 +76,7 @@ The disagreeable claim I will defend: TinyAGI's death was not failure of executi
 - 2026-11-05 - Rotation re-verification: every cited URL re-fetched and live, the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release, TinyOffice live, the TinyClaw origin still redirecting, the launch thread still 1 point with zero comments), forks and the 72 open issues unchanged.
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched and live, the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release, TinyOffice live, the TinyClaw origin still redirecting, the launch thread still 1 point with zero comments), the 72 open issues unchanged and forks at 504.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched and live, the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release, TinyOffice live, the TinyClaw origin still redirecting, the launch thread still 1 point with zero comments), forks moved to 507 and open issues to 73.
+- 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com URLs read through the authenticated API after the anonymous check hit its hourly quota), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release); the counters moved to 506 forks and 72 open issues.
 
 ## See also
 
