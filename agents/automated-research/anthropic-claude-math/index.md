@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -39,6 +39,7 @@ Under the Clay institute's rules a proposed solution must be published and withs
 September alone brought the nine-loop amplitude in N=4 super Yang-Mills (September 25, guest-posted by the physicist who issued the challenge) and, beyond mathematics, a new life-sciences laboratory whose agents discovered a novel CRISPR-like enzyme system (September 23).
 The models are unreleased research versions, so that loop is not reproducible by outsiders, while the Riemann work ran on Claude with a mathematician at the controls.
 The artifacts are public and machine-checkable: the formal-math repository (297 stars as of 2026-10-11) is Apache-2.0 with pinned toolchains and CI that builds with no `sorry` outside trusted statement files, on October 6 it absorbed a new formalization of a 3SUM/APSP algorithms-paper result (truly subquadratic 3SUM via triangles in sparse lopsided graphs), on October 27 it added a second algorithms-paper formalization, a Lean 4 rendering of the 2^o(n)-time 3-SAT algorithm, widening the artifact chain beyond pure mathematics, and on November 23 it added `vp-vnp`, a paper by Claude with its Lean 4 proof that VP ≠ VNP over every field (circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates), 73,324 added lines whose merge passed the from-scratch CI build and comparator check.
+Unreleased since the last check: pull request #66 merged 2026-11-30 adds a lattices area, four papers with their Lean formalization (as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/formal-math&type=date&theme=dark&legend=top-left" />
@@ -100,6 +101,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-11-14 - Rotation re-verification: all thirteen references re-fetched and live (two api.github.com 403s retried through the authenticated API), with the formal-math default branch quiet since the October 27 3-SAT formalization (the November 1 repository-level push was a side branch, per the standing default-branch rule) and every other claim standing.
 - 2026-11-24 - Rotation re-verification: all thirteen references re-fetched and live; recorded the November 20 Riemann hypothesis proof Levent Alpöge says he discovered working with Claude (the 17-million-line Lean library, the Lean FRO and Mathlib Initiative certification of November 21, Sutherland's verification page, Masullo's rival all-human preprint, Granville's and Maynard's reads, the day-after-the-IPO timing, and the Clay two-year rule), the formal-math repository's November 23 `vp-vnp` paper and Lean proof of VP ≠ VNP over every field with its passed CI check and no-human-review disclosure, Anthropic's November 19 initial public offering, and the AlphaProof comparison line; reworded the Blumberg caution to Mashable's quoted words.
 - 2026-11-29 - Volatile re-verification: the November 26-27 README commits checked (PR #54 adding the vp-vnp row to the main project table, with the row's review note dropped within the pull request) and the vp-vnp folder README's disclosure re-fetched unchanged (written by AI models, no human mathematician has checked the proof), so the validation caution stands; no other claim moved.
+- 2026-12-01 - Volatile re-verification: recorded the November 30 merge of pull request #66, which adds a lattices area with four papers and their Lean formalization; no release, the repository carries no release train.
 
 ## See also
 

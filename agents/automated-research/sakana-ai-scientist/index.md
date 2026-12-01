@@ -1,7 +1,7 @@
 ---
 title: Sakana AI Scientist
 created: 2026-10-11
-updated: 2026-11-24
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, sakana-ai, paper-generation, open-source]
 readability: 3
@@ -99,6 +99,6 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - https://github.com/SakanaAI/AI-Scientist-v3/pull/8 - the November 16, 2026 merge adding native runs of harness-evaluated GPU tasks (fetched 200, 2026-11-24)
 - https://github.com/SakanaAI/AI-Scientist-v3/pull/9 - the November 17, 2026 merge adding the evaluator replay check and the failed-draft resume (fetched 200, 2026-11-24)
 - https://github.com/SakanaAI/AI-Scientist-v3/pull/10 - the November 20, 2026 merge adding the shared writing-style rules to the paper prompts (fetched 200, 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/pull/11 - the November 20, 2026 review-model swap from the retired o4-mini to gpt-5.6-terra (fetched 200, 2026-11-24)
+- https://github.com/SakanaAI/AI-Scientist-v3/commit/795c490831c7722b5e14fe21287a983f6ee71c22 - the November 20, 2026 review-model swap from the retired o4-mini to gpt-5.6-terra, landed as commit 795c4908 (the pull request #11 it names answers 404 as of 2026-12-01, so the reference points at the commit; fetched 200, 2026-12-01)
 - https://raw.githubusercontent.com/SakanaAI/AI-Scientist-v3/main/README.md - the v3 loop: task.md in, agent phases, rubric evaluation, sealed final evaluation, Docker default, and the full-permission security note, plus the agent-skills install section added since (fetched 200, 2026-10-28 and 2026-11-24)
 - https://arxiv.org/abs/2610.18933 - the v3 paper, The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery (fetched 200, 2026-10-28)

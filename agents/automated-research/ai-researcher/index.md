@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2026-11-24
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -81,7 +81,7 @@ Not for anyone needing a runnable, maintained system: the repository is research
 
 ## References
 
-- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars, NeurIPS 2025 description, last push 2025-10-16, no license detected (as of 2026-10-11)
+- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars, NeurIPS 2025 description, last push 2025-10-16, no license detected (as of 2026-10-11); the root listing still carries no license file (re-read 2026-12-01) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, communities, and production-version pointer (fetched 200, 2026-10-11)
 - https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-10-11)
 - https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-10-11)

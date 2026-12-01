@@ -1,7 +1,7 @@
 ---
 title: Math Inc. Gauss
 created: 2026-09-13
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, mathematics, lean, formal-verification]
 readability: 3
@@ -53,6 +53,7 @@ FormalQualBench also documented Codex and OpenCode both attempting elaborator-le
 - The roadmap language ("mathematical singularity", "verified superintelligence") is aspiration, not result.
 - Benchmark runs are N=1 with a simple retry loop, as the benchmark page discloses.
 - The auditable layer has thinned: the OpenGauss repository is gone from the math-inc org (a 0-star, unlicensed third-party mirror is the only public trace), so reproducing the audited 8-of-23 run now means assembling the harness from the mirror and the benchmark from the surviving FormalQualBench repository, with no vendor-maintained path.
+- The Strong PNT repository carries no license file (GitHub detects none and the root listing holds no LICENSE or COPYING file, re-read 2026-12-01), so the Lean sources are readable but not licensed for reuse, the same unclear legal ground as Karpathy Autoresearch.
 
 ## Pricing
 
@@ -79,6 +80,7 @@ Not for anyone expecting a hands-off research machine, since the scaffolding and
 - 2026-10-19 - Full re-verification pass: all five references re-fetched and current, with the scale curve, the comparator table, and the Aristotle comparison unchanged.
 - 2026-11-07 - Full re-verification pass: all five references re-fetched and current, with the scale curve, the comparator table and its caught Codex and OpenCode exploits, and the strongpnt repository (one commit, README unchanged) all standing.
 - 2026-11-18 - Rotation re-verification recorded the auditability layer's thinning: the math-inc/OpenGauss repository is gone from the organization's GitHub (a 0-star, unlicensed Tkyle9439 mirror is the only public trace), the math.inc opengauss and formalqualbench pages were removed in a blog restructure under the new "scaling autoverification" positioning, and the FormalQualBench repository survives with the catalog and comparator methodology; the pricing and caution lines moved with it, and the /gauss and /sphere-packing posts plus strongpnt re-fetched unchanged.
+- 2026-12-01 - Recorded that the Strong PNT repository carries no license file, which leaves the Lean sources readable but not licensed for reuse.
 
 ## See also
 
@@ -98,4 +100,4 @@ Not for anyone expecting a hands-off research machine, since the scaffolding and
 - https://github.com/Tkyle9439/OpenGauss - the 0-star, unlicensed third-party mirror of the removed OpenGauss repository, holding the April 2026 history through its math-inc branch merges, last pushed 2026-10-12 (fetched 200 via the API, 2026-11-29)
 - https://math.inc/ - the restructured site root: "scaling autoverification to all future software" and the new specification-engineering positioning (fetched 200, 2026-11-29)
 - https://math.inc/blog - the seven-post blog index carrying the new posts, including "Abstraction considered helpful" (semantic models, the WireGuard handshake target) (fetched 200, 2026-11-29)
-- https://github.com/math-inc/strongpnt - the Strong PNT repository, human-supervision disclosure, and star count as of 2026-09-18; re-fetched 2026-11-29 with the push date still 2025-09-11 (fetched 200 via the API, 2026-11-29)
+- https://github.com/math-inc/strongpnt - the Strong PNT repository, human-supervision disclosure, and star count as of 2026-09-18; re-fetched 2026-11-29 with the push date still 2025-09-11 (fetched 200 via the API, 2026-11-29); the root listing carries no license file (re-read 2026-12-01) <!-- preflight-license: unknown -->

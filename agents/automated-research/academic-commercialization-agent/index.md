@@ -1,0 +1,87 @@
+---
+title: Academic Commercialization Assessment Agent
+created: 2026-12-01
+updated: 2026-12-01
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, evidence-grounding]
+readability: 3
+audience_notes: >
+  Engineers building multi-agent research pipelines who want an evidence-registry design where code freezes the sources before any model reasons, and technology-transfer staff evaluating triage tools.
+  Assumes you know what a retrieval-backed report is and why a model-computed score is a problem.
+---
+
+Academic Commercialization Assessment Agent is Jason Chai's MIT-licensed CrewAI and FastAPI pipeline that turns a research paper or topic into a cited commercialization readiness report, with technology, manufacturing, patent, and market scores computed by code over a frozen source registry.
+
+**It is the category's clearest example of evidence-first orchestration: deterministic code retrieves, validates, and freezes every source before six LLM stages reason over that registry, and the weighted total is recomputed by code rather than taken from the model.**
+
+## What it is
+
+You submit a topic or a paper PDF, pick a report language and a scoring profile, and the pipeline retrieves academic, patent, and market sources, validates them, freezes them into a registry, and then runs three parallel evidence nodes (academic, patent, and market analysis) into a sequential writer, reviewer, and scorer.
+The stack is CrewAI for the agent stages and FastAPI for the server, with a browser, CLI, and resume surface, and an interrupted run resumes from the last verified checkpoint as a new linked run rather than overwriting the original.
+The repository is shuxiachai/academic-commercialization-agent, created 2026-06-25, MIT with a LICENSE file naming Jason Chai, and the author runs a hosted workbench at academic-agent.cc beside a local quick start.
+The stated audience is technology transfer offices, founders, and investors, and the reports are decision support for research triage, not legal, regulatory, technical, or investment advice.
+
+## Status
+
+Active: 813 stars and 129 forks as of 2026-12-01, last pushed 2026-12-01 with five merged changes (pull requests 628 through 641) landing on November 30 and December 1 alone, and a release train at v1.0.0 (July 19), v2.0.0 (August 25), and v2.1.0 (October 17, 2026).
+The community is one dominant author with helpers: shuxiachai holds 1,349 of the commits, four other contributors hold between 10 and 31 each, and the README credits API costs to a sponsor (Infistar).
+The footprint is thin for the star count: zero Hacker News stories on two Algolia searches (2026-12-01), and the web results beyond GitHub are directory listings (gitbuyer, SkillsLLM, and beam for AI, which records a single maintainer) and one Threads bookmark post.
+The README's measured-results section is the project's own criticism: the first held-out cohort found TRL scores compressed toward 7, under-scoring mature technologies, and the v2.1.0 release notes answer it with a clearer disclosure of what the market score can and cannot show.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=shuxiachai/academic-commercialization-agent&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=shuxiachai/academic-commercialization-agent&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=shuxiachai/academic-commercialization-agent&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- Evidence first, model second: code retrieves and freezes the sources, each LLM stage sees only the registry, and a Sources view browses the saved text behind a citation ID with no model call.
+- The weighted score is computed by code, so the model cannot argue its way to a number.
+- Measured in the open: protocols, held-out checks, and errata live in the repository, including the four-agent variant that used 54.89% fewer median tokens than the six-agent default.
+- Sample reports are readable without an account or keys, labelled as historical output from an earlier pipeline version.
+
+## Cautions
+
+- The scores are not validated against outcomes: the held-out cohort compressed TRL toward 7, and the README itself warns that a valid citation ID does not mean the source supports the claim.
+- Autonomy is deliberately limited, which is the design, but it makes the tool a triage pass rather than diligence.
+- You bring your own LLM key and a Tavily or Serper search key, and the runs are billed to those providers.
+- One author holds almost all the commits, and the zero Hacker News footprint means no independent evaluation has surfaced.
+- The surface is wide for one maintainer: web, CLI, API, PDF export, paid-request receipts, and a Chinese README.
+
+## Pricing
+
+Free and MIT; the hosted workbench needs a free account on top of your own LLM and search keys, so pricing does not apply beyond your provider usage.
+
+## Compared to
+
+- [GPT Researcher](../gpt-researcher/index.md): a general question-to-report researcher; choose it when the question is open, and this tool when the question is whether a technology is worth licensing.
+- [Local Deep Research](../local-deep-research/index.md): the local-first researcher; choose it when the material cannot leave your machine.
+- [data-to-paper](../data-to-paper/index.md): the reverse direction, data to a manuscript; this tool reads a finished paper and asks about its market.
+
+## Bottom line
+
+**Recommended for technology-transfer and R&D staff who want a cited first-pass triage they can audit line by line. Not for anyone who needs diligence, or a score they can take to an investment committee.**
+
+## Changes
+
+- 2026-12-01 - Created.
+
+## See also
+
+- [GPT Researcher](../gpt-researcher/index.md) - the general-purpose deep researcher this tool's evidence registry narrows
+- [Local Deep Research](../local-deep-research/index.md) - the local-first alternative when the paper cannot leave the machine
+- [data-to-paper](../data-to-paper/index.md) - the opposite pipeline, from data to a manuscript
+- [Automated research](../_index.md) - the category index
+
+## References
+
+- https://github.com/shuxiachai/academic-commercialization-agent - repository: 813 stars, 129 forks, created 2026-06-25, pushed 2026-12-01, MIT, default branch main (fetched 200, 2026-12-01)
+- https://api.github.com/repos/shuxiachai/academic-commercialization-agent/readme - the README: pipeline design, try-it table, sample reports, measured results, and limitations (fetched 200, 2026-12-01)
+- https://api.github.com/repos/shuxiachai/academic-commercialization-agent/releases/tags/v2.1.0 - the v2.1.0 notes: keyless samples, paid-request receipts, tool calling, and the market-score disclosure (fetched 200, 2026-12-01)
+- https://api.github.com/repos/shuxiachai/academic-commercialization-agent/contents/LICENSE - the MIT license text, Copyright 2026 Jason Chai (fetched 200, 2026-12-01)
+- https://api.github.com/repos/shuxiachai/academic-commercialization-agent/contributors - the author concentration: shuxiachai at 1,349 commits, four other contributors between 10 and 31 (fetched 200, 2026-12-01)
+- https://academic-agent.cc - the hosted workbench: free account, own LLM and search keys, six agents, cited reports (fetched 200, 2026-12-01)
+- https://academic-agent.cc/samples - the sample reports readable without an account or keys (fetched 200, 2026-12-01)
+- https://hn.algolia.com/api/v1/search?query=%22academic%20commercialization%22&tags=story - the zero-story Hacker News footprint (fetched 200, 2026-12-01)
+- https://www.beamforai.com/tools/shuxiachai/academic-commercialization-agent - the directory listing recording a single maintainer and a new velocity class (fetched 200, 2026-12-01)

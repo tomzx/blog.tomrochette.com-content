@@ -1,7 +1,7 @@
 ---
 title: Reef
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, continual-learning, self-improvement, harness-evolution, open-source]
 readability: 3
@@ -32,6 +32,7 @@ The README's November 2026 news says the project is being refactored to a contro
 The November 26-29 default-branch batch keeps the refactor moving and widens recipes: objectives, model routes, and the word "service" landed under one owner with sandbox providers taken by reference, relative Slime paths resolve once in the HTTP service, continual environments collect tasks as they pass across rounds, a recipe is written by its three parts with a GPU-free test path and a report schema served to clients, every recipe README moved to one form with the docs site showing it as the recipe's page, and evaluation and storage work keeps calls without per-call scenario locks and ends a rollout before the store keeps its calls.
 The same month a scenario gained traffic splitting across its served artifacts, a Semantic Router integration, and a `python` harness adapter that evolves a Python program; October brought Tinker as a training component, Modal Sandboxes for episodes and agents, an artifact repository on Hugging Face, and the OPD recipe.
 No Hacker News story surfaced in this run's search; the footprint is maker-authored (the X post the README calls its launch post, which I did not fetch, and a September 15, 2026 Hugging Face article by the authors), two third-party write-ups, and directory listings.
+Unreleased on main since v0.1.3 (as of 2026-12-01): the November 30 to December 1 commits move recipes to one form (a recipe is five classes, each with one base class, and `Evaluation.accepts(scores)` decides acceptance, #1790 and #1795), consolidate the docs into six core guides (#1792), scale a tree harness's agent time limit with `REEF_AGENT_TIMEOUT_MULTIPLIER` (#1788), and fix collection rounds, scenario-lock loading, and job-data reuse.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Human-Agent-Society/reef&type=date&theme=dark&legend=top-left" />
@@ -74,6 +75,7 @@ Not for anyone who needs a stable interface this quarter, and not for a project 
 
 - 2026-11-25 - Created.
 - 2026-11-29 - Volatile re-verification: recorded the November 26-29 default-branch work (59 commits: the ownership-refactor step, recipes written by their three parts with a GPU-free test and a client report schema, continual environments collecting tasks across rounds, the Slime path fix, the recipe-README unification, and the evaluation-lock reduction), the newest-commit date moved to November 29, open issues 261 and contributors 48 as of November 29; the README's November news re-fetched unchanged and the site's activity figures client-rendered on re-fetch, so their 2026-11-25 readings stand.
+- 2026-12-01 - Volatile re-verification: recorded the unreleased November 30 to December 1 commits on main (the one-form recipe with five classes and their base classes, six core guides, the agent time-limit multiplier, and the control, training, and storage fixes); no new release.
 
 ## See also
 

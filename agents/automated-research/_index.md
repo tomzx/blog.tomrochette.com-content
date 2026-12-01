@@ -10,6 +10,7 @@ readability: 3
 
 Where the research loop itself runs autonomously: the labs' science programs, the productized research agent, and the community-built loops from markdown skills and idea-to-paper pipelines to multi-agent evolution, metric-judged tree search, and financial data, plus the formal-proof engines pointed at the hardest open problems.
 
+- [Academic Commercialization Assessment Agent](academic-commercialization-agent/index.md) - Jason Chai's MIT CrewAI and FastAPI pipeline that turns a paper or topic into a cited commercialization readiness report, with code freezing the sources before six LLM stages reason and the weighted score computed by code (813 stars as of 2026-12-01)
 - [Agent Laboratory](agent-laboratory/index.md) - Samuel Schmidgall's human-piloted idea-to-report framework whose own evaluation scored its papers 4 of 10 against the accepted-NeurIPS average, with AgentRxiv as the shared preprint server, dormant since 2025-08-20, 5,900 stars as of 2026-10-11.
 - [Agon](agon/index.md) - the MIT Claude Code plugin running adversarial producer-critic factories from a one-line topic to experiments and a paper draft, with a candid failure-mode taxonomy.
 - [AI-Researcher](ai-researcher/index.md) - HKU Data Intelligence Lab's NeurIPS 2025 idea-to-paper system with its own Scientist-Bench, the sub-family's largest community and no license file, research-dormant since October 2025 with one maintenance merge in November 2026, 5,802 stars as of 2026-10-11.
@@ -85,3 +86,4 @@ Its members are compared on shared rows in the [Automated Research Feature Matri
 - 2026-10-28 - Added Evo.
 - 2026-10-29 - Added InternAgent.
 - 2026-11-25 - Added Reef.
+- 2026-12-01 - Added Academic Commercialization Assessment Agent.
