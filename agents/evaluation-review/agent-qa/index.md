@@ -1,7 +1,7 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-11-25
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
@@ -76,6 +76,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - 2026-11-20 - Recorded the v0.3.10 release (2026-11-19, UI translation support and an improved init experience); the default branch's newest commit is the release commit, with the repository-level 2026-11-20 push side-branch activity.
 - 2026-11-24 - Recorded the v0.3.11 release (2026-11-23, improved logging for insight and debugging, the release commit followed the same day by an init next-steps fix printing the dashboard command with --open) and refreshed the activity line (the default branch's latest commit 2026-11-23); npm tracks 0.3.11.
 - 2026-11-25 - Recorded the v0.3.12 release (2026-11-24, new init improvements, next-steps commands, and CI fixes; the release commit is the default branch's latest and npm tracks 0.3.12); rotation re-verification: every cited URL re-fetched and live, with vostride.com/agent-qa now redirecting to the site root, whose product page carries the free-access and benchmark statements.
+- 2026-12-01 - License provenance: the repository's LICENSE.md re-read (FSL-1.1-ALv2, Copyright 2026 Pranshu Chittora), resolving the pre-flight's unknown-license finding.
 
 ## See also
 
@@ -92,7 +93,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - https://vostride.com/docs/agent-qa/guides/ci - CI exit codes, JUnit output, artifact and learning rules
 - https://vostride.com/benchmark/android-world - the self-published 116/116 runs with per-task evidence
 - https://vostride.com/benchmark/app-control-bench - the AppControlBench runs, judge model, and comparison caveats
-- https://raw.githubusercontent.com/vostride/agent-qa/HEAD/LICENSE.md - FSL-1.1-ALv2 and the Apache-2.0 future-license grant
+- https://raw.githubusercontent.com/vostride/agent-qa/HEAD/LICENSE.md - FSL-1.1-ALv2 and the Apache-2.0 future-license grant (LICENSE.md re-read 2026-12-01: FSL-1.1-ALv2, Copyright 2026 Pranshu Chittora, which GitHub reports as NOASSERTION) <!-- preflight-license: unknown -->
 - https://registry.npmjs.org/agent-qa/latest - npm 0.2.3, Node 24 engine, SLSA provenance attestations
 - https://api.npmjs.org/downloads/point/2026-09-27:2026-10-27/agent-qa - the trailing-month download figure
 - https://news.ycombinator.com/item?id=48191312 - the 50-point launch thread with the why-not-codex-and-playwright challenge

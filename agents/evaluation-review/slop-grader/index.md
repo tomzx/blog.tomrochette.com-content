@@ -75,13 +75,11 @@ Not as a validated quality gate yet: one month old, one maintainer, and no indep
 ## Changes
 
 - 2026-10-21 - Created from the skills-worker handoff, admitted as the second Jev-based member after Jevals.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart light-source markup (the light source carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-30 - Recorded the v0.5.0 release (2026-10-29, standard-input reading with `-`) and refreshed the activity line.
 - 2026-11-11 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points), and the trailing-month npm download figure refreshed with a fresh as-of date.
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points), and the trailing-month npm download figure refreshed with a fresh as-of date (673 through 2026-11-14).
-
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed), and the trailing-month npm download figure refreshed with a fresh as-of date (673 through 11-14 to 294 through 2026-11-28).
 
 ## See also

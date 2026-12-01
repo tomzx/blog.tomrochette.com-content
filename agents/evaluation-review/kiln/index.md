@@ -1,7 +1,7 @@
 ---
 title: Kiln
 created: 2026-10-10
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, evals, fine-tuning, desktop-app]
 readability: 3
@@ -16,15 +16,15 @@ Kiln is a free desktop app plus an MIT Python library that runs the AI developme
 
 ## What it is
 
-A desktop app for macOS, Windows, and Linux with a one-click installer, plus the MIT-licensed `kiln-ai` Python library and REST server that run the same tasks in notebooks and production (PyPI at 1.2.0, matching the v1.2.0 release of 2026-09-29).
+A desktop app for macOS, Windows, and Linux with a one-click installer, plus the MIT-licensed `kiln-ai` Python library and REST server that run the same tasks in notebooks and production (PyPI at 1.2.1, matching the v1.2.1 release of 2026-11-11).
 The docs describe judge types across LLM-as-judge, G-Eval, and deterministic code judges for rule-checkable properties, plus RAG Q&A evals and tool-use evals, and the Eval Builder compresses six manual eval-building steps into one interactive flow.
 It is local-first: datasets are open JSON on your disk, synced through a git repo you own, with your own API keys or fully offline through Ollama, and the README claims 190+ models tested across providers.
 The maker is Chesterfield Laboratories Inc, and the desktop app is source-available under the fair-code model while the library is MIT.
 
 ## Status
 
-Active and mature for this category: 5,191 stars, 394 forks, and 56 open issues as of 2026-10-13, created 2024-07-23, pushed 2026-11-29 (repository-level; the default branch's latest moves are the 2026-11-27 MCP backlog commits (one backlog file with the gaps and bugs found in use, two options for cheaper skill reads, and MCP server text fixes, PR 2093), after the 11-26 removal of the `requests` dependency for async httpx, PR 2088, cached installed Ollama tags making model-id lookups synchronous again with Ollama redirect and empty-timeout fixes, and benchmark-target and deep-JSON test fixes, after the 11-24 model-list additions for Gemini 4 Neon on OpenRouter, Gemini API, and Vertex and the GPT-6.2 Astra, Astra Pro, Sol, and Sol Pro lines, four OpenRouter entries and Kimi K2 Thinking on Featherless marked deprecated, and dependabot merges, after the 11-23 model-catalog sweep marking eleven entries their providers no longer serve deprecated and requiring a note on every new model, after the 11-18 OpenAI reasoning summaries review-fix merge and the 11-17 model-catalog additions, Gemini API and Vertex providers for Gemini 4 Hydrogen, Together AI for Glimpse, and Hunyuan Hy4 Flash and Inkling 2 Small to the model list), with the v1.2.1 release published 2026-11-11 (on both GitHub and PyPI the same day) ending the v1.2.0 line's two-month hold as newest.
-The release train is steady (v1.2.0 on 2026-09-29, v1.1.3 on 2026-09-16, v1.1.1 on 2026-08-20), and PyPI tracks the same 1.2.1 version.
+Active and mature for this category: 5,191 stars, 394 forks, and 56 open issues as of 2026-10-13, created 2024-07-23, pushed 2026-12-01 (repository-level; the default branch's latest commits are 2026-11-29 and 11-30: a subagent usage rollup merged through PR 2077, a latency-tooltip fix saying the tooltip includes subtasks' reported cost and tokens, spend and the sandbox child kept under failures and double cancellation, and a cancellation test that fails instead of hanging, after the 2026-11-27 MCP backlog commits (one backlog file with the gaps and bugs found in use, two options for cheaper skill reads, and MCP server text fixes, PR 2093), after the 11-26 removal of the `requests` dependency for async httpx, PR 2088, cached installed Ollama tags making model-id lookups synchronous again with Ollama redirect and empty-timeout fixes, and benchmark-target and deep-JSON test fixes, after the 11-24 model-list additions for Gemini 4 Neon on OpenRouter, Gemini API, and Vertex and the GPT-6.2 Astra, Astra Pro, Sol, and Sol Pro lines, four OpenRouter entries and Kimi K2 Thinking on Featherless marked deprecated, and dependabot merges, after the 11-23 model-catalog sweep marking eleven entries their providers no longer serve deprecated and requiring a note on every new model, after the 11-18 OpenAI reasoning summaries review-fix merge and the 11-17 model-catalog additions, Gemini API and Vertex providers for Gemini 4 Hydrogen, Together AI for Glimpse, and Hunyuan Hy4 Flash and Inkling 2 Small to the model list), with the v1.2.1 release published 2026-11-11 (on both GitHub and PyPI the same day) ending the v1.2.0 line's two-month hold as newest.
+The release train is steady (v1.2.1 on 2026-11-11, v1.2.0 on 2026-09-29, v1.1.3 on 2026-09-16, v1.1.1 on 2026-08-20), and PyPI tracks the same 1.2.1 version.
 The community footprint is thin for the star count: a Hacker News search returns four hits about Kiln, all small (10, 6, 3, and 2 points, the newest from 2025-08-06), so adoption evidence rests on the stars and the installer base rather than independent technical discussion.
 
 <picture>
@@ -82,8 +82,10 @@ Not for CI gating (deepeval's job), production observability (Langfuse's and Pho
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the evaluations docs, the pricing page with the tiers and the free Individual tier unchanged, PyPI still 1.2.1, faircode.io, and the four-thread HN search), the default branch quiet since 2026-11-18 with the repository-level 2026-11-22 push side-branch activity, and v1.2.1 re-confirmed as the newest release on both GitHub and PyPI.
 - 2026-11-25 - Refreshed the activity line: the default branch moved 2026-11-23 and 11-24 (model-list additions for Gemini 4 Neon and the GPT-6.2 Astra and Sol lines, four OpenRouter entries and Kimi K2 Thinking on Featherless marked deprecated, and dependabot merges), v1.2.1 still the newest GitHub release.
 - 2026-11-27 - Refreshed the activity line: the default branch moved 2026-11-26 (`requests` replaced by async httpx, PR 2088, cached Ollama tags with redirect and empty-timeout fixes, and test fixes), the repository-level push date moved to 2026-11-27; v1.2.1 still the newest release.
-
 - 2026-11-29 - Refreshed the activity line: pushed moved to 2026-11-29 with the default branch's 2026-11-27 MCP backlog commits (PR 2093); v1.2.1 still the newest release.
+- 2026-12-01 - License provenance: the root LICENSE.txt re-read (MIT for the Python libraries, the desktop app under its EULA), resolving the pre-flight's unknown-license finding.
+- 2026-12-01 - Refreshed the activity line and fixed the What it is version: pushed moved to 2026-12-01 with the default branch's 2026-11-29 and 11-30 subagent usage rollup (PR 2077), latency-tooltip, cancellation, and spend fixes; PyPI at 1.2.1 (the v1.2.1 release of 2026-11-11) in every section.
+- 2026-12-01 - Re-pricing check: kiln.tech/pricing now redirects permanently to kiln.app/pricing, which still lists Individual, Team (request access), and Enterprise (contact sales) with no public prices; the Pricing section is unchanged and the Reference line re-cited.
 
 ## See also
 
@@ -94,11 +96,11 @@ Not for CI gating (deepeval's job), production observability (Langfuse's and Pho
 
 ## References
 
-- https://github.com/Kiln-AI/Kiln - repository: README, install paths, license split, model claims
+- https://github.com/Kiln-AI/Kiln - repository: README, install paths, license split, model claims; the root LICENSE.txt re-read 2026-12-01: MIT for libs/core and libs/server, the desktop app under the Kiln AI Desktop EULA, which GitHub reports as NOASSERTION <!-- preflight-license: unknown -->
 - https://api.github.com/repos/Kiln-AI/Kiln - stars, forks, issues, creation and push dates as of 2026-10-11
 - https://api.github.com/repos/Kiln-AI/Kiln/releases - v1.2.0 published 2026-09-29 and the release train
 - https://docs.kiln.tech/docs/evals-and-specs/evaluations - judge types (LLM judges, G-Eval, code judges), Eval Builder, RAG and tool-use evals (moved from /docs/evaluations, which redirects)
-- https://kiln.tech/pricing - Individual/Team/Enterprise tiers, Kiln Pro scope, and the local-data claims
+- https://kiln.app/pricing - Individual/Team/Enterprise tiers, Kiln Pro scope, and the local-data claims (the cited kiln.tech/pricing path now answers a permanent redirect to kiln.app/pricing, fetched 2026-12-01, still with Individual free, Team by request access, and Enterprise by contact sales and no public prices)
 - https://pypi.org/pypi/kiln-ai/json - library version 1.2.0 matching the GitHub release
 - https://faircode.io - the fair-code model the desktop app's license follows
 - https://hn.algolia.com/api/v1/search?query=Kiln%20AI%20evals&tags=story - the thin community-footprint check, four small threads, as of 2026-10-11

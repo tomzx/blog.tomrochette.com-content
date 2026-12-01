@@ -1,7 +1,7 @@
 ---
 title: "FrontierHarness Eval"
 created: 2026-09-05
-updated: 2026-11-24
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, benchmark, coding-agents]
 readability: 3
@@ -77,6 +77,7 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live (the site, both arXiv studies, the launch article, the 82-point thread, and the publisher page), with the v1.1 shift recorded: the live board now advertises FrontierHarness v1.1 over 21 harnesses, 5 models, and 62 tasks as a live run, the promised harness-by-model matrix expansion, while the repository stays untouched since 2026-09-08, so the v1.0 held-constant-model results remain the only public artifacts.
 - 2026-11-21 - Full re-verification out of rotation (the repository's 2026-11-20 merge falsified the untouched-since-2026-09-08 line): every cited URL re-fetched and live (the site and its v1.1 leaderboard, both arXiv studies, the launch article, the 82-point thread, the publisher page, and the repository), and the repository rewrite recorded: PR 40 (merged 2026-11-20) removed the v1.0 tasks, results, metadata, npx CLI, and re-run skill and replaced them with the v1.1 evaluation as Harbor artifacts (dataset manifest, Baseten suite job config, per-model launcher, pinned uv environment; 22 configurations, 5 models, 62 tasks, 27,280 trials), What it is and Status rewritten for the two-version structure, and the unlicensed caveat re-confirmed against the rewritten tree.
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched and live (the site and its v1.1 leaderboard metadata, the repository and its README, both arXiv studies, the launch article, the 82-point thread, and the publisher page), the repository unchanged since the 2026-11-20 merge and still unlicensed; recorded the v1.1 full-results table's spread (cost per pass $0.937 to $1.63, about 1.7x, and pass rates 50.6 to 61.9 percent over 22 configurations and five models), which reads far flatter than the v1.0 headline, sharpened the public-artifacts strength to the v1.1 tree, and corrected the Pricing line that still pointed at the removed npx runner.
+- 2026-12-01 - License provenance: the repository's tree re-checked (no license file), resolving the pre-flight's unknown-license finding.
 
 ## See also
 
@@ -88,7 +89,7 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 ## References
 
 - https://frontierharness.org - the live results and interactive report
-- https://github.com/frontier-harness-eval/eval - the v1.1 Harbor artifacts: dataset manifest, Baseten suite, launcher, pinned environment, and the README's full-results table (22 configurations, 1,240 scored attempts each; fetched 2026-11-24); the v1.0 tasks, results, npx CLI, and skill were removed 2026-11-20 (PR 40)
+- https://github.com/frontier-harness-eval/eval - the v1.1 Harbor artifacts: dataset manifest, Baseten suite, launcher, pinned environment, and the README's full-results table (22 configurations, 1,240 scored attempts each; fetched 2026-11-24); the v1.0 tasks, results, npx CLI, and skill were removed 2026-11-20 (PR 40); no LICENSE file in the tree, re-checked 2026-12-01 <!-- preflight-license: unknown -->
 - https://arxiv.org/abs/2607.22585 - the independent academic harness-variance study (Vats and Golev, submitted 2026-06-08, under review at the DL4C Workshop at ICML 2026), fetched 2026-10-04
 - https://arxiv.org/abs/2609.40303 - the MLE minimal-harness study (Brilliantov, Hernandez-Cano, and Abbe, submitted 2026-09-30), fetched 2026-10-06
 - https://runta.com/blog/introducing-frontierharness-eval/ - the launch article and evaluation design
