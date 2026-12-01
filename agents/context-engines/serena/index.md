@@ -1,7 +1,7 @@
 ---
 title: Serena
 created: 2026-10-04
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, lsp, mcp, open-source]
 readability: 3
@@ -82,6 +82,7 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 - 2026-11-21 - Recorded main's unreleased 2026-11-19 batch (the health check dropping find-references as not universally supported, the Codex hooks documentation cleanup, and the dead Qt qmlls doc-link fix); PyPI re-checked unchanged at 2.1.0 across 17 releases; forks refreshed (2,146).
 - 2026-11-24 - Recorded main's unreleased 2026-11-23 fix (the native TypeScript server's reference searches missing import lines, `import type` lines, barrel re-exports, and implementing members, so `safe_delete_symbol` saw no references for a re-exported symbol, #2292); PyPI re-checked unchanged at 2.1.0 across 17 releases; forks and the trailing-month download figure refreshed (2,157 and 139,093).
 - 2026-11-29 - Recorded main's unreleased 2026-11-27 batch (the system prompt explicitly pointing to the serena_repl tool and encouraging loading it, with the bundled Serena project file updated); PyPI re-checked unchanged at 2.1.0 across 17 releases; forks and the trailing-month download figure refreshed (2,178 and 136,945, pushed 2026-11-27).
+- 2026-12-01 - Pre-flight follow-up re-read the LICENSE file, a licensing overview GitHub's detection reports as NOASSERTION because it is not a license text the API can classify: SolidLSP stays MIT, the Serena application GPL-3.0-or-later, and any combined distribution such as `serena-agent` GPL as a whole, matching the note's terms; marked as a detection quirk for the pre-flight.
 
 ## See also
 
@@ -96,7 +97,7 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 - https://github.com/oraios/serena - repository surface: architecture, backend choice, installer warning
 - https://api.github.com/repos/oraios/serena - exact forks, open issues, and push date as of 2026-11-29 (stars kept at the 2026-10-16 baseline)
 - https://raw.githubusercontent.com/oraios/serena/main/README.md - tool tables, language support count, memory system, the self-run agent evaluation, licensing overview (re-fetched 2026-11-17)
-- https://raw.githubusercontent.com/oraios/serena/main/LICENSE - the per-component licensing: SolidLSP MIT, application GPL-3.0-or-later, distributions GPL as a whole (re-fetched 2026-11-17)
+- https://raw.githubusercontent.com/oraios/serena/main/LICENSE - the per-component licensing: SolidLSP MIT, application GPL-3.0-or-later, distributions GPL as a whole, a licensing overview GitHub's detection reports as NOASSERTION (re-fetched 2026-12-01) <!-- preflight-license: unknown -->
 - https://oraios.github.io/serena/ - official documentation hub (tools, clients, configuration, evaluation pages), re-fetched 2026-11-17
 - https://plugins.jetbrains.com/api/plugins/28946 - the JetBrains plugin: Oraios Software (Munich), 20,435 installs as of 2026-11-17, 7-day trial, no published price
 - https://pypi.org/pypi/serena-agent/json - the distribution, version 2.1.0, 17 releases (re-fetched 2026-11-24)
