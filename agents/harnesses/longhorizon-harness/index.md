@@ -19,7 +19,7 @@ LongHorizon-Harness is MIT-licensed research code from Alibaba's DreamX team (th
 A Python package (`uv tool install lh-harness`) that wraps existing agent CLIs through a lightweight AgentAdapter, preserving each backend's native loop while the harness controls context, permissions, budgets, and reporting.
 The three roles can each use a different model or backend by configuration alone, with per-round budgets (1,800 seconds for the executor, 300 for manager and auditor) and a 25-round cap per task.
 Execution spans desktop GUI (click, type, scroll) and terminal (code, commands, dependencies) in one continuous task, with a React/FastAPI web dashboard (`lh-harness web`) and per-run audit trails under runs/.
-The accompanying paper (arXiv 2608.01964, submitted 2026-08-03) formalizes the loop as independently audited state transitions and reached #1 on the Hugging Face Daily Papers weekly ranking for 2026-W32.
+The accompanying paper (arXiv 2608.01964, submitted 2026-08-03 and revised 2026-11-27) formalizes the loop as independently audited state transitions and reached #1 on the Hugging Face Daily Papers weekly ranking for 2026-W32.
 
 ## Status
 
@@ -75,6 +75,7 @@ Not for production daily driving while the cadence question stays open after the
 - 2026-11-14 - Corrected the commit-silence claim the 2026-10-30 and 2026-11-07 bullets carried: the default branch holds commits on October 21 (after v0.1.8), October 23, October 26, and a merged MCP-server-integration pull request on November 11, so the revival continued with unreleased MCP-server work rather than sitting silent; Status and the archive-or-revive caution rewritten around it, with v0.1.8 still the newest release.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live): v0.1.8 still the newest release with no default-branch commits since the November 11 MCP-server merge, and the pypistats rolling month re-read at 529 (down from the 1,048 read on 2026-11-07, a rolling-window swing, no trend read), with the cited 1-point HN story still the independent-discussion record.
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): recorded the default branch's December 1 README commit, unreleased beside the MCP-server integration work, with v0.1.8 still the newest tag.
+- 2026-12-01 - Recorded the paper's November 27, 2026 revision on arXiv, its abstract still carrying the 51.8 to 80.7 WeaveBench and 69.7 to 77.2 Terminal-Bench 2.1 gains for Qwen 3.7-Plus.
 
 ## See also
 
@@ -90,7 +91,7 @@ Not for production daily driving while the cadence question stays open after the
 - https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/readme - the README: MEA loop, backend table, benchmark table, news timeline, and install model
 - https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/releases?per_page=3 - the release record through v0.1.8 (published 2026-10-21, re-verified via GitHub API 2026-11-20)
 - https://lh-harness.pages.dev - the project website: loop principles, benchmark detail, token-cost analysis, and the DreamX Team footer
-- https://arxiv.org/abs/2608.01964 - the paper abstract: MEA formalization, headline benchmark numbers, and submission date
+- https://arxiv.org/abs/2608.01964 - the paper abstract: MEA formalization, headline benchmark numbers, and dates (v1 submitted August 3, 2026; v2 revised November 27, 2026)
 - https://huggingface.co/papers/2608.01964 - the paper full text (served via Hugging Face Daily Papers): the DreamX Team, Alibaba Group affiliation, per-role budgets, and the disclosed root-privilege caveat
 - https://api.github.com/orgs/AMAP-ML - the publishing organization: display name DreamX, 51 public repositories
 - https://pypistats.org/api/packages/lh-harness/recent - the last-month downloads figure, read 529 as of 2026-11-20 (1,048 on 2026-10-30 and 2026-11-07)

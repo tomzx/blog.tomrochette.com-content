@@ -20,7 +20,7 @@ Nanocoder is the Nano Collective's open-source terminal coding agent: a BYOM, lo
 A TypeScript CLI installed by npm, Homebrew, or Nix flake (`@nanocollective/nanocoder`), running fullscreen or inline in the terminal, with `nanocoder review` for branch and PR review and an ACP server mode so Zed or its native VS Code sidebar extension can host it.
 The extension surface is the modern harness set: five development modes (normal, auto-accept, yolo, plan, architect), an AGENTS.md written by `/init` and auto-loaded every session, skills as the unified extension model (commands, subagents, custom tools, and event triggers in one `.nanocoder/skills/` bundle format), lifecycle hooks that deny tool calls on non-zero exit, MCP servers, semantic memory, checkpointing, and an optional OS sandbox for shell commands.
 Model access is the widest BYOK roster in this section: roughly 30 documented providers including OpenRouter, Anthropic, Google, Groq, Mistral, MiniMax, Requesty, Kimi Code, Z.ai, GitHub Copilot, and ChatGPT Codex device-code sign-in, plus seven local engines (Ollama, LM Studio, vLLM, llama.cpp, llama-swap, MLX, LocalAI), each with its own provider page.
-It is made by the Nano Collective, a self-described home for privacy-first, local-first AI tools funded through sponsorships (Atlas Cloud is the named sponsor) rather than a company, and it ships sister projects (Nanotune for local fine-tuning, Roster and Sentinel in alpha).
+It is made by the Nano Collective, a self-described home for privacy-first, local-first AI tools funded through sponsorships (Atlas Cloud is the named sponsor) rather than a company, and it ships sister projects (Nanotune for local fine-tuning, Roster in beta and Sentinel in alpha).
 
 ## Status
 
@@ -84,6 +84,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-11-27 - Recorded main's unreleased batch after v1.32.0 (as of November 27: a grounded, verified `/review` with a deep tier and headless CLI, and auto-compacted and malformed-retry model calls in `/usage` and `/stats`), per the default branch's merge titles; refreshed the push date to 2026-11-27.
 - 2026-11-29 - Recorded main's unreleased batch after v1.32.0 (as of November 29: `/jobs` for background bash jobs (#2416), the custom-tool `timeout_ms` cap raised to two hours (#2426), a Rapid-MLX local provider template (#2398), `/compact` reporting unknown arguments instead of compacting (#2437), and a `${VAR:-default}` fix for set-but-empty variables (#2410)), per the default branch's commit titles.
 - 2026-12-01 - Corrected the license reading: the repository ships an MIT LICENSE.md (copyright 2026 Nano Collective, its default-branch path history running back to 2025-10-14) that GitHub's detector reports as NOASSERTION, so the earlier claim that it shipped no license file was wrong and the Bottom line caveat now names the detector; rotation re-verification with every cited reference re-fetched (all live).
+- 2026-12-01 - Recorded Roster, a sister project, reading as in beta on the collective's site (earlier alpha).
 
 ## See also
 

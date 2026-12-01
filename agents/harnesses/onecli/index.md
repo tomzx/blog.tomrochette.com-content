@@ -34,7 +34,7 @@ Very active: v2.20.0 shipped November 9, 2026 with a Settings modal, DM threads,
 </picture>
 
 Three Hacker News threads of record: 161 points for the vault (March 12), 110 for the credential gateway (July 23), and 88 for the YC launch (August 19).
-YC S26, San Francisco, founded by Jonathan Fishner (CEO) and Guy Ben Aharon (CTO).
+YC S26, founded by Jonathan Fishner (CEO) and Guy Ben Aharon (CTO); the company page showed no city on 2026-12-01.
 In its vault era it was adopted by NanoClaw, per the NanoClaw note in this section.
 
 ## Strengths
@@ -99,6 +99,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-11-14 - Rotation re-verification, re-fetching every cited reference (all live) and all pricing tiers re-verified unchanged against the live page: appended the Changes bullet for the v2.20.0 release (November 9, Settings modal, DM threads, Slack reactions, smooth chat streaming, and browser dialogs) that the Status prose already carried.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live, the three HN thread points unchanged at 88, 161, and 110): caught the pricing restructure that landed between the 2026-11-14 re-verification and this fetch, the live page replacing the seats-and-BYOC ladder with request-credit tiers (Free $0 with 5,000 credits, Developer $20 with 50,000, Pro $90 with 500,000, Enterprise custom, seats and blocked requests free on every plan); Pricing rewritten, the pricing caution updated, and the matching Price history row appended, against the live pricing page.
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): v2.20.0 (published November 9) remains the newest release with no push since 2026-11-09.
+- 2026-12-01 - Dropped the San Francisco location from the YC line, which the company page no longer displays.
 
 ## See also
 

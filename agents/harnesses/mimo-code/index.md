@@ -17,7 +17,7 @@ MiMo Code is Xiaomi's MIT-licensed terminal coding agent, an OpenCode fork that 
 ## What it is
 
 The `mimo` CLI is installed by a curl script or the `@mimo-ai/cli` npm package, and the same engine ships as the core of Xiaomi's MiMo Desktop app.
-It carries three primary agents (build, plan, and compose), an on-demand subagent system with parallel execution and lifecycle tracking, a tree-structured task store (`T1`, `T1.1`), MCP with local, remote, and OAuth servers, LSP integration, and a plugin and skills surface inherited from OpenCode.
+It carries two primary agents (build and plan; the legacy compose agent was retired in v0.1.16), an on-demand subagent system with parallel execution and lifecycle tracking, a tree-structured task store (`T1`, `T1.1`), MCP with local, remote, and OAuth servers, LSP integration, and a plugin and skills surface inherited from OpenCode.
 **The parts Xiaomi actually added are the long-horizon machinery:** a checkpoint-writer subagent that writes structured state at roughly 20, 45, and 70 percent of the context budget, a four-layer memory (session checkpoint, project `MEMORY.md`, global memory, and a full SQLite history), a rebuild step that reassembles the window from those files in about 65K tokens, `/dream` and `/distill` memory-maintenance passes, an independent judge behind the `/goal` stop condition, and best-of-N Max Mode.
 Provider access follows the OpenCode approach: any of 75+ providers through the AI SDK and Models.dev, local models through an OpenAI-compatible endpoint, or Xiaomi's own platform.
 
@@ -99,6 +99,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-11-27 - Recorded main's unreleased batch after v0.1.17 (as of November 27: an opt-in brief session-list view, MCP standard form elicitation, always-direct tools in MCP status, direct compaction summaries, and Copilot-like and Gemini signature replay), per the default branch's merge titles; refreshed the push date to 2026-11-27.
 - 2026-11-29 - Recorded the v0.1.18 release (published 2026-11-27: dynamic skill discovery without a restart, media reads split into `read_image`, `read_audio`, and `read_video`, and fixes for repeated `--model` flags, proxied or symlinked plugin installs, non-string `auth.json` metadata, and stateless OpenAI Responses reasoning blocks), with main carrying one later test commit (#2879), against the GitHub releases API and the default branch's commit list.
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live, thenewstack.io still behind its 403 bot wall and read through the alternate fetcher): v0.1.18 remains the newest release and the default branch was pushed 2026-11-30.
+- 2026-12-01 - Corrected the agent count in What it is to the two primary agents (build and plan) the docs carry, since v0.1.16 retired the legacy compose agent, which the Status section already recorded.
 
 ## See also
 
