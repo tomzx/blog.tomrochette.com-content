@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -37,7 +37,7 @@ The GitHub repository (installer and release channels: release, EAP, nightly, ex
 
 In August 2026 JetBrains launched Junie Local, a free on-device build for M5 Macs that runs a bundled, tuned model entirely locally with no registration, subscription, or credits ([launch post](https://blog.jetbrains.com/junie/2026/08/junie-local-launch/)).
 In October 2026 Junie Local widened past the Mac: it runs on NVIDIA RTX Spark machines (Windows on Arm) from day one of that platform, Windows support on RTX cards with at least 24 GB of VRAM moved from experimental to stable, and the local model is now a choice of Qwen3.6-27B or the merged Qwen3.8-3.6-27B-blend ([RTX Spark post](https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/)).
-The client is proprietary under JetBrains AI terms; the repo is distribution, not source.
+The client is proprietary under JetBrains AI terms: the repository's `LICENSE.md` reserves all rights to JetBrains s.r.o. and makes use subject to the JetBrains AI Service Terms of Service (read 2026-12-01), so the repo is distribution, not source.
 
 ## Strengths
 
@@ -97,6 +97,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-11-24 - Recorded the installer train continuing through 4210.1 (published November 23), again without release notes attached, with 4199.1 through 4209.1 published the same day (no 4207.1 on the feed) and 4194.1 through 4198.1 published November 22.
 - 2026-11-27 - Recorded the installer train continuing through 4243.1 (published November 27), again without release notes attached, with the EAP 26.11.4 (4231.2) build and nightlies 4229.1 through 4241.1 published November 26.
 - 2026-11-29 - Recorded the installer train continuing through 4253.1 (published November 28), again without release notes attached, with nightlies 4244.1 through 4252.1 published November 27 to 28.
+- 2026-12-01 - Recorded the installer train continuing through 4268.1 (published December 1), with 4254.1 through 4266.1 published November 29 to 30; settled the preflight license finding against the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms of Service, reported by GitHub as NOASSERTION).
 
 ## See also
 
@@ -111,7 +112,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://junie.jetbrains.com/blog/junie-lite/ - the October 2, 2026 Junie Lite announcement: a free model tier in every JetBrains account, virtually unlimited, in Air and the CLI
 - https://blog.jetbrains.com/junie/2026/08/junie-local-launch/ - the Junie Local on-device launch, free with no credits
 - https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/ - the October 2026 widening: NVIDIA RTX Spark support and stable Windows on 24 GB RTX cards
-- https://github.com/JetBrains/junie - install channels, GitHub Action, license terms, 475 stars as of 2026-10-11
+- https://github.com/JetBrains/junie - install channels, GitHub Action, license terms, 475 stars as of 2026-10-11; the LICENSE.md reserves all rights and makes use subject to the JetBrains AI Service Terms of Service (read 2026-12-01, reported by GitHub as NOASSERTION) <!-- preflight-license: unknown -->
 - https://www.jetbrains.com/junie/ - the product entry point
 - https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/ - the January 2025 launch and original benchmark claim
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment

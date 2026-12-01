@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -47,7 +47,7 @@ Main after v1.32.0 carried no newer tagged release as of 2026-11-27, and its Nov
 
 ## Cautions
 
-- **The repo ships no LICENSE file, and GitHub detects no license, while the npm metadata declares MIT**, so pin your expectations from the package metadata and ask before embedding.
+- **The repo ships an MIT `LICENSE.md` (copyright 2026 Nano Collective) that GitHub's detector does not classify, reporting NOASSERTION, and the npm metadata declares MIT too**, so package and repository agree on MIT and the caution is the unclassified file, not a missing one (corrected 2026-12-01 from an earlier wrong reading that the repository shipped no license file).
 - Adoption is thin against its surface: 2.5k stars as of 2026-10-09 and 7.5k monthly npm downloads as of 2026-11-06 means the 30-provider roster and skills system rest on a small user base and its own documentation.
 - No independent evaluation exists; its claims are its docs, and the near-zero discussion footprint means no critical source has stress-tested it yet.
 - The collective depends on volunteer and sponsor capacity (one named sponsor), and its adjacent alpha projects (Roster, Sentinel) share the same maintainers.
@@ -66,7 +66,7 @@ You pay your own model provider, or nothing at all on local models, so no price 
 ## Bottom line
 
 Recommended for privacy-minded engineers who want the full modern harness surface on their own hardware and prefer their tooling owned by no company.
-Not for teams that need an audited, independently evaluated agent today, or anyone whose policy requires a repository license file to exist.
+Not for teams that need an audited, independently evaluated agent today, or anyone whose policy requires GitHub to classify a license (it reports NOASSERTION for the repository's MIT file).
 My disagreeable claim: governance is currently Nanocoder's only hard moat, and a collective with one sponsor and near-zero discussion has not yet proven governance is enough.
 
 ## Changes
@@ -83,6 +83,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-11-25 - Dated the adoption figures in Cautions (2.5k stars as of 2026-10-09 and 7.5k monthly npm downloads as of 2026-11-06, the runs that recorded them); the figures are unchanged.
 - 2026-11-27 - Recorded main's unreleased batch after v1.32.0 (as of November 27: a grounded, verified `/review` with a deep tier and headless CLI, and auto-compacted and malformed-retry model calls in `/usage` and `/stats`), per the default branch's merge titles; refreshed the push date to 2026-11-27.
 - 2026-11-29 - Recorded main's unreleased batch after v1.32.0 (as of November 29: `/jobs` for background bash jobs (#2416), the custom-tool `timeout_ms` cap raised to two hours (#2426), a Rapid-MLX local provider template (#2398), `/compact` reporting unknown arguments instead of compacting (#2437), and a `${VAR:-default}` fix for set-but-empty variables (#2410)), per the default branch's commit titles.
+- 2026-12-01 - Corrected the license reading: the repository ships an MIT LICENSE.md (copyright 2026 Nano Collective, its default-branch path history running back to 2025-10-14) that GitHub's detector reports as NOASSERTION, so the earlier claim that it shipped no license file was wrong and the Bottom line caveat now names the detector; rotation re-verification with every cited reference re-fetched (all live).
 
 ## See also
 
@@ -93,7 +94,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 
 ## References
 
-- https://github.com/Nano-Collective/nanocoder - repository scale (2,508 stars, 355 forks), created 2025-07-30, pushed 2026-11-27, no LICENSE file detected (verified via the GitHub API; push date as of 2026-11-25)
+- https://github.com/Nano-Collective/nanocoder - repository scale (2,508 stars, 355 forks), created 2025-07-30, pushed 2026-12-01, an MIT LICENSE.md whose default-branch path history runs back to 2025-10-14 while GitHub's detector reports NOASSERTION (verified via the GitHub API 2026-12-01) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/README.md - positioning, install paths, CLI flags, screen modes, and the review command
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/index.md - AGENTS.md via /init, the skills model, lifecycle hooks, and MCP servers
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/skills.md - the skills bundle format carrying cron (`schedule.cron`) and `file.changed` event subscriptions through the per-project daemon (repointed 2026-11-14 from the removed docs/features/scheduler.md)

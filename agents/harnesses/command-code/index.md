@@ -110,7 +110,7 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model
 - https://registry.npmjs.org/command-code - latest build 1.91.1 published 2026-11-18, package created 2025-08-07 (verified via the registry API, 2026-11-19)
 - https://api.npmjs.org/downloads/point/2026-10-20:2026-11-19/command-code - 217,553 downloads, window October 20 to November 19, as of 2026-11-19 (range query)
-- https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source or license, as of 2026-10-13 (verified via the GitHub API)
+- https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source and no LICENSE file (re-checked 2026-12-01), as of 2026-10-13 (verified via the GitHub API) <!-- preflight-license: unknown -->
 - https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (fetched 2026-10-05)
 - https://hn.algolia.com/api/v1/items/48031887 - the May 6, 2026 Show HN, 3 points (verified via the Algolia API)
 - https://hn.algolia.com/api/v1/items/49188656 - the August 5, 2026 GOAT-plan Show HN, 6 points

@@ -1,7 +1,7 @@
 ---
 title: Crush
 created: 2026-08-22
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, terminal, go]
 readability: 3
@@ -11,7 +11,7 @@ audience_notes: >
 
 ---
 
-Crush is Charm's terminal coding agent: a single Go binary that pulls context from language servers, runs any provider including local models, and carries the [FSL-1.1-MIT](https://fsl.software/) license.
+Crush is Charm's terminal coding agent: a single Go binary that pulls context from language servers, runs any provider including local models, and carries the [FSL-1.1-MIT](https://fsl.software/) license (the Functional Source License, Version 1.1, with MIT as its future license, per the repository's LICENSE.md read 2026-12-01).
 
 **Crush is the best-looking and most portable harness in the field, and a license plus an origin story that community has not forgotten will keep it the second choice for teams that audit provenance.**
 
@@ -87,6 +87,7 @@ Not for license-restricted organizations or communities that relitigate 2025.
 - 2026-11-27 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.103.0 release.
 - 2026-11-27 - Recorded the v0.103.0 release (published November 26): session restore through the Program Resume Protocol (OSC 7577) in terminals that support it, and client/server mode turned on as an experimental crushrc option with its timeout settings, against the GitHub releases API.
 - 2026-11-29 - Recorded the v0.104.0 release (published November 27): the onboarding pass (always shown for new installations, environment keys reused, mouse support on the models dialog), the Fantasy update fixing Gemini vision attachments, and the pinentry scrollback fix; repaired two 2026-11-27 bullets that had been fused on one line, against the GitHub releases API.
+- 2026-12-01 - Settled the preflight license finding against the repository's LICENSE.md: the Functional Source License, Version 1.1, MIT Future License (FSL-1.1-MIT), which GitHub reports as NOASSERTION; v0.104.0 remains the newest release.
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for license-restricted organizations or communities that relitigate 2025.
 
 ## References
 
-- https://github.com/charmbracelet/crush - features, license, provider matrix, as of 2026-10-17
+- https://github.com/charmbracelet/crush - features, license, provider matrix, as of 2026-10-17; the LICENSE.md is the Functional Source License, Version 1.1, MIT Future License (FSL-1.1-MIT), re-read 2026-12-01, which GitHub reports as NOASSERTION <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=44736176 - launch thread with the full origin story and early comparisons
 - https://fsl.software/ - what FSL-1.1-MIT permits and when it converts
 - https://charm.land/blog/crush-comes-home/ - Charm's account of the project joining the company

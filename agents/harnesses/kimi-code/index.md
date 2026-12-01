@@ -169,7 +169,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 ## References
 
 - https://github.com/MoonshotAI/kimi-code - the canonical repository: license, features, subagents, ACP
-- https://github.com/MoonshotAI/kimi-cli - the original repository and its Apache-2.0 history, last pushed 2026-09-22 and shown archived by the GitHub API as of 2026-10-07
+- https://github.com/MoonshotAI/kimi-cli - the original repository and its Apache-2.0 history, last pushed 2026-12-01 and shown archived by the GitHub API as of 2026-10-07
 - https://moonshotai.github.io/kimi-code/en/ - official documentation
 - https://www.kimi.com/code/docs/ - product docs, login paths, and the Node.js migration notice naming the old CLI as unmaintained
 - https://frontierharness.org - the independent pass-rate and cost-per-task numbers

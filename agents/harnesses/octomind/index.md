@@ -1,7 +1,7 @@
 ---
 title: Octomind
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
 readability: 3
@@ -27,7 +27,7 @@ The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-test
 
 ## Status
 
-Active on a daily release train: 0.75.1 on November 29, 2026, after 0.75.0 on November 28 and 0.74.0 on November 26, across 135 GitHub releases and 131 crate versions.
+Active on a daily release train: 0.76.7 on December 1, 2026, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 143 GitHub releases (as of 2026-12-01) and 131 crate versions (as of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 ## Changes
 
 - 2026-11-29 - Created from the revived ai-for-developers list scan, with nine references fetched.
+- 2026-12-01 - Recorded the daily train through 0.76.7 (December 1, after 0.76.0 through 0.76.6 of November 29 to 30: MCP tool hints preserved in model output, unanswered OAuth sign-ins reported once, and tokens renewed by concurrent refreshes kept), across 143 GitHub releases as of 2026-12-01.
 
 ## See also
 

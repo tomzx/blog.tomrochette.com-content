@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -98,6 +98,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-11-14 - Rotation re-verification, re-fetching every cited reference (all live) and re-checking the live pricing page unchanged; the CLI docs' last-updated date moved to November 11, 2026.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live) and re-checking the live pricing page unchanged (Free $0, Build $20/$18, Max $200/$180 with $200 included, Business $45 annual and $50 monthly per seat with $20 included); the CLI docs' last-updated date moved to November 19, 2026.
 - 2026-11-29 - Recorded the terminal repository's November 24 to 28 agent batch on its default branch (the CLI ships inside warpdotdev/warp with no separate repository): agent inbox batches delivered through shared ACP followup turns (#16939, reverted the same day and reapplied November 25), a run's declared outcome kept when a later turn fails (#16971), failed MCP tool calls recorded as errors in ACP conversations (#16995), the computer-use MCP server's upload environment forwarded to Codex over ACP (#16994), the multi-agent API retaining wait run IDs (#16987), agent-sdk fixes for environment-clone retries and handoff snapshots, git identity ensured for agent runs without forge credentials (#16992), and cut-only smart trimming for macOS computer-use recordings (#17010); the CLI docs' last-updated date moved to November 23, 2026.
+- 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): the newest feed tags remain the June 2026 prereleases and the default branch was pushed 2026-12-01.
 
 ## See also
 

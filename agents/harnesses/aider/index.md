@@ -1,7 +1,7 @@
 ---
 title: aider
 created: 2026-08-22
-updated: 2026-11-20
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, coding-agents, harnesses, pair-programming, open-source]
 readability: 3
@@ -80,6 +80,7 @@ Not for long autonomous tasks, hands-off refactors, or teams that need an active
 - 2026-11-11 - Rotation re-verification, re-fetching every cited reference (all live) and confirming the stalled status unchanged: no default-branch commits since 2026-05-22, v0.86.0 still the newest tag, and the leaderboard's newest results still the October 3, 2025 DeepSeek v3.2 entries.
 - 2026-11-15 - Corrected the leaderboard reference annotation, which still said results were dated August 2025 after the 2026-11-04 prose correction; re-fetched the leaderboard page, whose newest results remain the October 3, 2025 DeepSeek v3.2 entries.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live) and confirming the stalled status unchanged: no default-branch commits after 2026-05-22 (the commits API with a since query returns only the three same-day May 22 commits), v0.86.0 still the newest tag, the leaderboard's newest results still the October 3, 2025 DeepSeek v3.2 entries, and the site's "works best with" copy still naming the Claude 3.7 Sonnet-era roster.
+- 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): v0.86.0 remains the newest release with no push since 2026-05-22.
 
 ## See also
 

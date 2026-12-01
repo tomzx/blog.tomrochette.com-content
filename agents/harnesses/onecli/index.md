@@ -1,7 +1,7 @@
 ---
 title: OneCLI
 created: 2026-08-30
-updated: 2026-11-20
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, security, sandboxing, teams]
 readability: 3
@@ -98,6 +98,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-11-06 - Recorded the v2.19.0 release (published November 5): context sizing, Approve similar, honest refusals, read-only home restarts, and faster wakes.
 - 2026-11-14 - Rotation re-verification, re-fetching every cited reference (all live) and all pricing tiers re-verified unchanged against the live page: appended the Changes bullet for the v2.20.0 release (November 9, Settings modal, DM threads, Slack reactions, smooth chat streaming, and browser dialogs) that the Status prose already carried.
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live, the three HN thread points unchanged at 88, 161, and 110): caught the pricing restructure that landed between the 2026-11-14 re-verification and this fetch, the live page replacing the seats-and-BYOC ladder with request-credit tiers (Free $0 with 5,000 credits, Developer $20 with 50,000, Pro $90 with 500,000, Enterprise custom, seats and blocked requests free on every plan); Pricing rewritten, the pricing caution updated, and the matching Price history row appended, against the live pricing page.
+- 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): v2.20.0 (published November 9) remains the newest release with no push since 2026-11-09.
 
 ## See also
 

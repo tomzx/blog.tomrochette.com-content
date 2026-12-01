@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -98,6 +98,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-11-20 - Rotation re-verification, re-fetching every cited reference (all live; the mimo.mi.com and mimo.xiaomi.com pages needed the alternate fetcher after plain fetches timed out, and thenewstack.io keeps its 403 under plain curl while the alternate fetcher reads the article in full, so the citation stands with the working path recorded per the 2026-11-15 ruling): refreshed the commit count to 1,495 and the push date to 2026-11-20, confirmed v0.1.17 the newest release, re-verified the Token Plan tiers and pay-as-you-go prices unchanged with the V2.5 retirement completed (IDs invalid), closed issue #1150 (OpenCode names in config docs) with #29 still open, and aligned the cache-multiplier caution to the published v2.6 consumption rows.
 - 2026-11-27 - Recorded main's unreleased batch after v0.1.17 (as of November 27: an opt-in brief session-list view, MCP standard form elicitation, always-direct tools in MCP status, direct compaction summaries, and Copilot-like and Gemini signature replay), per the default branch's merge titles; refreshed the push date to 2026-11-27.
 - 2026-11-29 - Recorded the v0.1.18 release (published 2026-11-27: dynamic skill discovery without a restart, media reads split into `read_image`, `read_audio`, and `read_video`, and fixes for repeated `--model` flags, proxied or symlinked plugin installs, non-string `auth.json` metadata, and stateless OpenAI Responses reasoning blocks), with main carrying one later test commit (#2879), against the GitHub releases API and the default branch's commit list.
+- 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live, thenewstack.io still behind its 403 bot wall and read through the alternate fetcher): v0.1.18 remains the newest release and the default branch was pushed 2026-11-30.
 
 ## See also
 
@@ -111,7 +112,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 
 - https://mimo.xiaomi.com/mimocode/start - official docs: surfaces, agents, skills, MCP, and the memory layer
 - https://github.com/XiaomiMiMo/MiMo-Code - repository, MIT license, OpenCode fork relationship, and feature README
-- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - 13,629 stars, 1,428 forks, MIT, created 2026-06-10, pushed 2026-11-27, as of 2026-11-22
+- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - 13,629 stars, 1,428 forks, MIT, created 2026-06-10, pushed 2026-11-30, as of 2026-11-22
 - https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases/latest - returns v0.1.14 (published 2026-09-23), published a day after v0.1.15 (2026-09-22), as of 2026-10-04; the same call returned v0.1.15 on re-check 2026-10-24, v0.1.16 (published 2026-10-26) on re-check 2026-11-11, v0.1.17 (published 2026-11-13) on re-check 2026-11-14, and v0.1.17 again on re-check 2026-11-20
 - https://mimo.xiaomi.com/blog/mimo-code-long-horizon - the design write-up: checkpoints, four-layer memory, `/goal`, Max Mode, and the vendor benchmarks
 - https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription - individual Token Plan tiers, Credits, discounts, and the V2.5 retirement (completed, IDs invalid), re-verified 2026-10-11 and 2026-11-20

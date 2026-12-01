@@ -100,7 +100,7 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 ## References
 
 - https://github.com/autohandai/code-cli - repository and README: feature surface, installer behaviors including the PATH `agent` takeover, provider table, skills and tools (fetched 2026-10-27)
-- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, 211 stars, 37 forks, Apache-2.0, pushed 2026-11-26 (GitHub API, as of 2026-11-27)
+- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, 211 stars, 37 forks, Apache-2.0, pushed 2026-11-30 (GitHub API, as of 2026-12-01)
 - https://api.github.com/repos/autohandai/code-cli/releases?per_page=3 - v0.9.12 published 2026-11-20 after v0.9.11 on 2026-11-12 and the first stable v0.9.9 on 2026-10-27 (GitHub API, as of 2026-11-20)
 - https://registry.npmjs.org/autohand-cli - npm distribution: latest 0.9.12, package created 2025-12-17 (registry API, as of 2026-11-20)
 - https://www.autohand.ai/code/ - product surface, hosted model roster, surfaces, testimonials, and the SOC 2 claim (fetched 2026-10-27)

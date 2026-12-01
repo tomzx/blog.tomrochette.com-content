@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -27,7 +27,7 @@ Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks and 6 open 
 Bootstrap-funded by its author, with a managed cloud (gptme.ai, early access) that bills usage-based credits.
 PyPI downloads run about 21,000 per month as of 2026-11-22 (21,498 in the API's last-month window, down from the 32,174 read on 2026-10-13), modest next to this category's mass-market members.
 **The governance curiosity is the contributor table: the top contributor is TimeToBuildBob, the project's own autonomous agent, at 2,969 contributions against the author's 1,977 as of 2026-11-22.**
-The dev pre-release train reached v0.37.1.dev20261126 (published November 26, after dev20261123) behind v0.37.0, and its changelog and the default branch's late-November titles carry server hardening: raw workspace and conversation files served to the browser sandboxed (#5222), untyped and `+xml` preview responses sandboxed (#5134), and `slash export` made terminal-only (#5339).
+The newest stable is v0.38.0 (published November 29, its changelog listing 22 features, from the file-size ratchet enabled for pre-commit out of gptme-contrib (#5364) to the server-managed realtime voice (#5299) and ACP session-cancel (#5176) work recorded on November 29 as unreleased), with the dev pre-release train continuing to v0.38.1.dev20261201 (December 1); before it, the dev pre-release train reached v0.37.1.dev20261126 (published November 26, after dev20261123) behind v0.37.0, and its changelog and the default branch's late-November titles carried server hardening: raw workspace and conversation files served to the browser sandboxed (#5222), untyped and `+xml` preview responses sandboxed (#5134), and `slash export` made terminal-only (#5339).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gptme/gptme&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-11-22 - Rotation re-verification, re-fetching every cited reference (all live): v0.37.0 still the newest stable with the dev pre-release train continuing, the push date refreshed to 2026-11-22, the PyPI last-month figure to 21,498 (down from 23,018), the contributor counts to TimeToBuildBob 2,969 against the author's 1,977 (order unchanged), and the three docs pages and the 5/5/1-point Show HN record re-confirmed.
 - 2026-11-27 - Recorded the dev pre-release train reaching v0.37.1.dev20261126 (published November 26) with v0.37.0 still the newest stable, and main's server hardening (raw workspace and conversation files served to the browser sandboxed, `+xml` preview responses sandboxed, `slash export` terminal-only), against the GitHub releases feed and the default branch's merge titles; refreshed the push date to 2026-11-27.
 - 2026-11-29 - Recorded main's unreleased batch since the v0.37.1.dev20261126 pre-release (as of November 29: server-managed realtime voice in the web UI bound to conversations (#5299), ACP session and cancel interrupting an in-flight prompt turn (#5176), serialized ACP start-state writes (#5393), guardrails blocking `.env.*` variants and xtrace dumps (#5160), the file-size ratchet from gptme-contrib (#5364), and corrected OpenRouter vision metadata for kimi-k2 and glm-5.3-flash (#5397)), per the default branch's merge titles; refreshed the push date to 2026-11-29.
+- 2026-12-01 - Recorded v0.38.0 reaching stable (published November 29, its changelog listing 22 features and carrying the November 29 unreleased batch, #5299 and #5176 among them) with the dev pre-release train continuing to v0.38.1.dev20261201 (December 1).
 
 ## See also
 

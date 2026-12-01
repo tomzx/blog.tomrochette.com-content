@@ -96,6 +96,6 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - https://registry.npmjs.org/@trybullet%2Fcli - CLI version, UNLICENSED marker, and dead repository URL (re-verified 2026-11-21)
 - https://api.npmjs.org/downloads/point/2026-10-17:2026-11-16/@trybullet/cli - 142 downloads, window October 17 to November 16, as of 2026-11-21
 - https://api.npmjs.org/downloads/point/2026-11-10:2026-11-16/@trybullet/cli - 33 downloads in the week from November 10, as of 2026-11-21
-- https://github.com/trybullet/bullet-releases - desktop release channel, v1.4.23 still the newest, published September 23, 2026 (verified via the GitHub API, most recently 2026-11-21)
+- https://github.com/trybullet/bullet-releases - desktop release channel, v1.4.23 still the newest, published September 23, 2026 (verified via the GitHub API, most recently 2026-11-21); no LICENSE file in the repository, re-checked 2026-12-01, the npm package stays UNLICENSED <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=49283063 - 121-point Launch HN with YC S26 in the title and community skepticism
 - https://news.ycombinator.com/item?id=49173799 - the earlier 9-point Show HN nine days prior
