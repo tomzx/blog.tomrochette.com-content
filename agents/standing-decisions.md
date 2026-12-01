@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,10 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-01 | orchestration | Alook (alookai/alook) admitted on the Commonly team-pod precedent as the chat-room coordination layer over local coding agents | 1,548 stars as of 2026-12-01, Apache-2.0, created 2026-04-03, v0.1.78 (2026-12-01) on a daily train across 280 tags, 4,463 npm downloads in the trailing month, 8 contributors, one positive third-party review (Open-Launch 2026-11-11) and no critical source or HN story, hosted Free plus script-priced Studio and House plans metering owned bots and machines, Cloudflare Workers self-hosting stack
+- 2026-12-01 | orchestration | a self-hosted company-agent platform whose footprint is directories, one Medium post, and self-submitted HN stories holds below the coverage band on the kandev reading | agenticos (vstorm-co/agenticos, 946 stars as of 2026-12-01, Apache-2.0, created 2026-07-31, v1.100.0, 132 open issues, 3-point and 1-point self-submitted stories) rejected, kind flagged to assistant-runtimes
+- 2026-12-01 | orchestration | a mission-control dashboard for coding-agent CLIs stays in the absorbed family even with above-band npm adoption and third-party write-ups until q12 settles the carve-out | Codeman (ark0n/codeman, 855 stars as of 2026-12-01, MIT, codeman@1.52.0, 16,216 npm downloads in the trailing month, a smart-stacking.com review and self-posted Reddit threads) rejected
+- 2026-12-01 | orchestration | a cited doc can vanish when an overhaul branch merges days after a verification, so a dead raw-file URL resolves by the removing commit rather than a redirect hunt | swarm-orchestrator's docs/claims.md deleted in commit a37496b (cut down to the verifier) and landed with the v17 merge on 2026-11-26; note and matrix rewritten against the v17 README
 - 2026-11-29 | orchestration | a repository can relicense from source-available to MIT between weekly verifications, and the preflight license check is the net that catches it | superset (ParadevAI/Paradev) relicensed from Elastic License 2.0 to MIT on 2026-11-04 (commit #9356); the 2026-11-27 verification missed it; note, matrix cell, and the choosing line corrected
 - 2026-11-29 | orchestration | a NOASSERTION finding on a split-licensed tree resolves by stating both licenses from the LICENSE file | cmux is GPL-3.0-or-later for project material with six server directories under BUSL-1.1 (commercial license from Manaflow for production use including self-hosting); the other seventeen preflight findings were already-stated terms and took comment-only preflight-license markers
 - 2026-11-29 | orchestration | a promo that cuts the effective yearly price records as a Price history row with its end date | lobehub's Black Friday two-for-one yearly promo (Plus $216 and Pro $1,080 covering two years, ending about 2026-12-01) recorded beside the Basic tier's absence from the pricing page

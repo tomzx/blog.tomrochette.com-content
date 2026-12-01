@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-11-24
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -60,7 +60,7 @@ I re-searched HN this run and still found no launch thread and no third-party co
 
 ## Pricing
 
-The site replaced its four workspace tiers with per-seat pricing (tryatlas.cc, as of 2026-11-24).
+The site replaced its four workspace tiers with per-seat pricing (the home page's #pricing section at www.tryatlas.cc, re-fetched and unchanged as of 2026-12-01; the /pricing path 404s).
 Community is free for up to three members with unlimited synced projects and your own AI subscription.
 Team costs $29 per seat per month and includes the shared timeline and memory, remote control, and $10 of AI, 5 GB, and 200 scans a seat.
 Enterprise is quoted on a call and metered on usage: codebase indexing per repository synced, agent AI per token, simulations per run, and automatic fixes per fix.

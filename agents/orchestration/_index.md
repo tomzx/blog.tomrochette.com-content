@@ -23,6 +23,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [AgentsMesh](agentsmesh/index.md) - the BSL-1.1 self-hosted fleet console turning registered machines into AgentPods with tickets, channels, and automated loops, its GitHub repository removed by 2026-10-29 with the site and Docker Hub still up.
 - [Agno](agno/index.md) - the Apache-2.0 Python agent platform, formerly Phidata, pairing a self-hosted AgentOS runtime with a $150-per-month control plane.
 - [agtx](agtx/index.md) - the Apache-2.0 Rust terminal ADE running eight coding CLIs around one blackboard, one worktree and tmux window per task, with per-phase model switching and a QR-paired mobile board.
+- [Alook](alook/index.md) - the Alook Team's Apache-2.0 workspace where people and the local coding agents they already run share Discord-style rooms, each agent carrying a persistent handle, inbox, and memberships while staying on its owner's machine, 1,548 stars as of 2026-12-01, v0.1.78 on a daily release train, hosted Free plus Studio and House plans, and a self-hosting CLI on Cloudflare Workers
 - [apowerb](apowerb/index.md) - thaink²'s Apache-2.0 open-core platform defining agents in a web UI or REST API and running them on Google ADK with any model through LiteLLM, from Docker Compose or Helm.
 - [Archon](archon/index.md) - Cole Medin's MIT workflow engine turning development processes into repo-committed YAML with deterministic gates around AI nodes, one worktree per run, and Slack, Telegram, GitHub, and Discord triggers, 23.7k stars.
 - [Atlas](atlas/index.md) - the Apache-2.0 Tauri desktop app that treats source control as the product, turning every agent run into a checkpoint linking commits to prompts, tool calls, and reasoning.
@@ -209,3 +210,4 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-11-27 - Added OpenComputer.
 - 2026-11-27 - Added Munder Difflin.
 - 2026-11-29 - Added oh-my-agent.
+- 2026-12-01 - Added Alook.

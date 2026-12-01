@@ -119,7 +119,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 
 ## References
 
-- https://github.com/manaflow-ai/cmux - source, license statement, repository scale, as of 2026-10-04
+- https://github.com/manaflow-ai/cmux - source, license statement, repository scale, as of 2026-10-04 <!-- preflight-license: unknown -->
 - https://cmux.com/pricing - tiers, the Max tier, shared-pool cloud VM specs and their churn, the 2026-10-06 shared-pool move (20/40 and 80/160 vCPU/RAM across 5 VMs), CodeRouter removal, re-verified 2026-10-06
 - https://cmux.dev/pricing - the pricing page's new home, the Plus $15/mo tier (one saved VM, 2-8 vCPU, 4-16 GiB RAM, 16-128 GiB disk), and the unchanged Pro, Max, and Team tiers, as of 2026-11-12 (now a 301 to cmux.com/pricing, where the same tiers sit, re-followed 2026-11-17)
 - https://cmux.com/blog/zen-of-cmux - the project's own design philosophy

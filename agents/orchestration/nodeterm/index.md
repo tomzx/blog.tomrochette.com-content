@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-11-24
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -50,7 +50,7 @@ Zero Hacker News stories found as of 2026-11-01; the footprint is the repository
 ## Pricing
 
 The desktop app is free.
-A Founding Sponsor tier costs $200 per month with ten spots (one taken as of 2026-11-24, re-fetched and unchanged since 2026-11-01), buying a logo placement and priority feature requests.
+A Founding Sponsor tier costs $200 per month with ten spots (one taken as of 2026-12-01, re-fetched and unchanged since 2026-11-01), buying a logo placement and priority feature requests.
 
 ## Price history
 

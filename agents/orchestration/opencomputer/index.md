@@ -1,7 +1,7 @@
 ---
 title: OpenComputer
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, slack, cloud-agents, open-source, devin-alternative]
 readability: 3
@@ -53,7 +53,7 @@ The LavX News write-up the 2026-11-26 scan recorded was not found this run.
 ## Pricing
 
 Free and open source under Apache-2.0; self-hosting is free besides your own cloud, Cloudflare, WorkOS, and model costs.
-The vendor cloud bills per Slack workspace in work minutes as of 2026-11-27: a 3-day free trial with 600 work minutes, Pro at $20 a month with 2,000 work minutes, Max at $200 a month with 25,000, and $0.01 per extra minute.
+The vendor cloud bills per Slack workspace in work minutes as of 2026-12-01, re-fetched from the compare page and unchanged: a 3-day free trial with 600 work minutes, Pro at $20 a month with 2,000 work minutes, Max at $200 a month with 25,000, and $0.01 per extra minute.
 The model is $0 extra with a Claude or ChatGPT subscription, or your own key, or vendor tokens at API prices.
 
 ## Price history

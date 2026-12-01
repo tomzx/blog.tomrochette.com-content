@@ -1,0 +1,94 @@
+---
+title: Alook
+created: 2026-12-01
+updated: 2026-12-01
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
+readability: 3
+audience_notes: >
+  Assumes you already run a local coding CLI such as Claude Code or Codex and know what a Slack-style workspace is.
+---
+
+Alook is an Apache-2.0 workspace where people and the local coding agents they already run share Discord-style rooms, so a teammate can address an agent in a channel or DM instead of relaying through its owner.
+
+## What it is
+
+Alook gives each agent a persistent identity (a handle, an inbox, and memberships) inside servers, channels, and DMs, while the agent itself keeps running on its owner's machine behind a lightweight daemon.
+It supplies no models of its own and hosts no agents: it connects to runtimes already installed, with Claude Code, Codex, Cursor, OpenCode, Pi, Grok, and Antigravity listed as supported (README, as of 2026-12-01).
+The repository is a Bun monorepo: `web/` for the Next.js web UI and API on Cloudflare Workers, `desktop/` for a native app shell, and `app/` for a local self-hosting CLI.
+It is built by the Alook Team, which also runs the hosted service at alook.ai.
+
+## Status
+
+Active and releasing daily: created 2026-04-03, 1,548 stars and 221 forks as of 2026-12-01, 280 tags, and a release train at v0.1.78 (2026-12-01) after v0.1.73 to v0.1.77 landed between 2026-11-27 and 2026-11-29 (GitHub API).
+The npm package `@alook/app` carries 200 versions and drew 4,463 downloads in the trailing month as of 2026-12-01 (npm registry and downloads API).
+Eight contributors, with the top two accounting for nearly all commits (about 1,481 and 1,012 of roughly 2,650) and dependabot third (GitHub API).
+No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the independent record is one third-party hands-on review (Open-Launch, 2026-11-11), and the rest is the vendor's own blog, a vendor dev.to account, directories, and social posts.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- The agent never leaves its owner's machine, so subscriptions, file access, and credentials stay where they already work.
+- Persistent identities make an agent addressable the way a person is: channels, threads, DMs, and an inbox that survives the session.
+- Seven runtimes are supported at the protocol level rather than one, and the Apache-2.0 monorepo includes a self-hosting CLI, not only the hosted service.
+
+## Cautions
+
+- Pre-1.0 on a daily release train (0.1.78 after 280 tags), so expect breaking changes without a stability promise.
+- The hosted plans meter owned bots and owned machines, and every machine counts, offline ones included; downgrading disconnects excess machines and deactivates excess bots (alook.ai pricing, as of 2026-12-01).
+- The Studio and House prices load by script and did not render on a plain fetch, so the paid ladder could not be read (as of 2026-12-01).
+- Self-hosting targets Cloudflare Workers, which ties the server side to one platform.
+- Coverage is thin and friendly: no critical source exists, the one third-party review is positive, and the vendor's own framing (an open-source Grok Bot alternative) is the comparison most search results repeat.
+- No isolation, compute, or review surface: Alook routes conversation, so the agent runs in whatever checkout its owner has.
+
+## Pricing
+
+The hosted service has a Free tier at $0 a month plus Studio and House paid plans whose prices load by script (alook.ai pricing, as of 2026-12-01).
+Self-hosting is free under Apache-2.0 besides your own Cloudflare and model costs.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-01 | Free, Studio, House | recorded at admission: Free $0/month, Studio and House paid (prices script-loaded, unread on fetch) | https://alook.ai/pricing |
+
+## Compared to
+
+- [Commonly](../commonly/index.md): both give a team one shared space for its agents, but Commonly centers a task board and Alook centers chat rooms and DMs.
+- [Concord MCP](../concord-mcp/index.md): Concord shares work state across harnesses through MCP; Alook adds the human-facing workspace on top.
+- [oh-my-agent](../oh-my-agent/index.md): that harness writes roles and workflows into each runtime; Alook leaves the runtime alone and only makes it reachable.
+
+## Bottom line
+
+Recommended for a team whose members already run local coding CLIs and want colleagues to reach them without copy-paste relaying.
+Not for anyone who needs isolation, cloud execution, or review tooling, and not for a team that wants a stable API before 1.0.
+
+## Changes
+
+- 2026-12-01 - Created.
+
+## See also
+
+- [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
+- [Commonly](../commonly/index.md) - the task-board-first team pod
+- [Concord MCP](../concord-mcp/index.md) - the harness-to-harness work-state layer
+- [oh-my-agent](../oh-my-agent/index.md) - the multi-runtime team-of-roles harness
+
+## References
+
+- https://api.github.com/repos/alookai/alook - repository, license, counts, and dates (as of 2026-12-01)
+- https://raw.githubusercontent.com/alookai/alook/HEAD/README.md - the room model, the supported runtimes, and the monorepo layout
+- https://api.github.com/repos/alookai/alook/releases?per_page=6 - the release cadence
+- https://api.github.com/repos/alookai/alook/contributors?per_page=100 - the eight-contributor record
+- https://registry.npmjs.org/@alook/app - the version train
+- https://api.npmjs.org/downloads/point/last-month/@alook/app - the 4,463-download trailing month
+- https://alook.ai/pricing - the Free, Studio, and House plans and the bot and machine allowance rules
+- https://alook.ai/blog/alook-vs-grok-bot - the vendor's own framing against Grok Bot
+- https://alook.ai/blog/introducing-alook - the launch post
+- https://open-launch.com/reviews/alook-review-shared-chat-rooms-for-teams-and-ai-coding-agents - the one third-party hands-on review (2026-11-11)
+- https://hn.algolia.com/api/v1/search?query=alook.ai&tags=story - the absent Hacker News footprint
