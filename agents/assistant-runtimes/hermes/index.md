@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-11-29 pushed that day with 54,484 open issues, a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-12-01 pushed that day with 54,168 open issues, a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-11-20 - Recorded v0.23.3 (2026-11-20, about 370 pull requests since v0.23.2, curated notes again deferred to v0.24.0; the window disclosing a prompt-cache lifecycle controller with idle-chat compaction and the proactive tool-result prune defaulting on), with refreshed adoption numbers.
 - 2026-11-26 - Recorded v0.23.4 (published 2026-11-24 with its notes dated 2026-11-23, about 229 pull requests since v0.23.3, curated notes again deferred to v0.24.0; the window disclosing Gemini 4 Hydrogen, Neon, and Carbon on Nous Portal, OpenRouter, and Vertex, the gateway backend migration command, terminal plugin configuration, and Desktop approval cards for sandbox folder and site requests), with every cited URL re-fetched and refreshed adoption numbers.
 - 2026-11-29 - Recorded v0.23.5 (2026-11-28: a patch release rolling up about 338 pull requests since v0.23.4, curated notes deferred to v0.24.0), with refreshed issue counts.
+- 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the v0.21.6 tag, the official site, both Hacker News threads via Algolia, the edited plagiarism-claims issue, the gadget SDK), v0.23.5 (2026-11-28) confirmed still the latest stable with daily canary prereleases built on it through 2026-12-01, the channel list (Telegram, Discord, Slack, WhatsApp, Signal, Email) and the learning-loop framing intact, with refreshed issue counts.
 
 ## See also
 

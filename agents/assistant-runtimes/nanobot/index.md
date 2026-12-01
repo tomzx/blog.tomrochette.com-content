@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-11-26
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 864 open issues with the last push on 2026-11-26 as of 2026-11-26.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 865 open issues with the last push on 2026-12-01 as of 2026-12-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched live (repo and README, the PyPI registry, the HN thread, both comparison-baseline repos), v0.4.1 (2026-11-06) confirmed still the latest release with the Alpha classification current, the two-name maintainers table intact with the second maintainer's surname corrected to Cheng per the README, the release count corrected to eighteen per the registry, and the README recorded as no longer carrying the OpenClaw positioning (it now lives in the HN launch title alone), with refreshed adoption numbers.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (repo and README, the PyPI registry, the HN thread via Algolia, both comparison-baseline repos), v0.4.1 (2026-11-06) confirmed still the latest release with the Alpha classification current and eighteen releases listed, the two-name maintainers table and the README's OpenClaw-positioning removal intact, and the README's channel claim recorded as grown to 15-plus chat apps, with refreshed adoption numbers.
 - 2026-11-22 - Recorded v0.4.2 (2026-11-21 on GitHub and PyPI the same day: the unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory gaining a Markdown wiki, and SSH connection to gateways with a public WebSocket URL), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, with the Alpha classification confirmed current on PyPI at nineteen releases and refreshed adoption numbers.
+- 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, PyPI via the registry API, the launch thread via Algolia, both comparison repos), v0.4.2 (2026-11-21) confirmed still the newest release at nineteen PyPI releases with the Alpha classification current, the OpenClaw positioning still absent from the README, and the WebUI, terminal, and 15-plus chat-app surfaces intact, with refreshed issue counts.
 
 ## See also
 
@@ -90,7 +91,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 
 - https://github.com/HKUDS/nanobot - repository, features, license, adoption numbers
 - https://raw.githubusercontent.com/HKUDS/nanobot/HEAD/README.md - surfaces, install paths, and the maintainers table (the OpenClaw positioning left the README)
-- https://pypi.org/project/nanobot-ai/ - the Alpha classification, release cadence, and maintainer record (re-checked 2026-11-22 via the registry API, v0.4.2 the newest upload, nineteen releases listed)
+- https://pypi.org/project/nanobot-ai/ - the Alpha classification, release cadence, and maintainer record (re-checked 2026-12-01 via the registry API, v0.4.2 the newest upload, nineteen releases listed)
 - https://news.ycombinator.com/item?id=46897737 - the 257-point launch thread whose title carried the OpenClaw positioning, including the security critique
 - https://github.com/openclaw/openclaw - the comparison baseline
 - https://github.com/zeroclaw-labs/zeroclaw - the comparison data

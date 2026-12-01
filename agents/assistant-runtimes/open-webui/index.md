@@ -1,7 +1,7 @@
 ---
 title: Open WebUI
 created: 2026-09-27
-updated: 2026-11-26
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, rag, licensing]
 readability: 3
@@ -25,7 +25,7 @@ The ecosystem now includes a native desktop app, an Open Terminal sandboxed exec
 
 ## Status
 
-Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 216 open issues with the last push on 2026-11-25 as of 2026-11-26.
+Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 219 open issues with the last push on 2026-12-01 as of 2026-12-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-webui/open-webui&type=date&theme=dark&legend=top-left" />
@@ -37,6 +37,7 @@ Releases are frequent: v0.12.0 shipped 2026-10-10, v0.12.1 and v0.12.2 followed 
 The README now markets it as "a home for AI" rather than a UI, which matches the expansion into the desktop app, Open Terminal, Computer, and knowledge base sync.
 **The license history is the defining fact: MIT until December 2024, BSD-3 until v0.6.5, then the custom Open WebUI License from v0.6.6, which forbids removing or altering the branding unless you stay at or below 50 users in any 30-day window, are a substantive contributor with written permission, or buy an enterprise license, with a CLA required for new contributions.**
 The project's own license FAQ concedes the license is not OSI-approved.
+The LICENSE file itself, read 2026-12-01, carries those conditions verbatim: the three BSD redistribution clauses, the fourth branding condition with its 50-user rolling 30-day window, written-permission, and enterprise-license exceptions, a LICENSE_HISTORY pointer for materials under the earlier licenses, and the CLA term, a text GitHub's detector reports as NOASSERTION because no SPDX identifier matches it.
 Code through v0.6.5 remains BSD-3, and the maintainers point anyone who objects to forking from that tag.
 The change drew a 73-point, 59-comment Hacker News thread in May 2025 that remains the best critical record.
 
@@ -86,6 +87,7 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-11-18 - Recorded v0.13.4 (2026-11-17, the Tether headline: your own computer's models, OpenAPI and MCP tool servers, and Open Terminal servers appear in any connected Open WebUI's model selector, tools list, and terminal menus with their addresses and keys never leaving your machine), with refreshed adoption numbers.
 - 2026-11-26 - Recorded v0.13.5 (2026-11-25, folder workspaces as the headline: a terminal and a browser opening beside the chat for a chosen project directory, folding the standalone Computer app's workflow into Open WebUI, with AGENTS.md or CLAUDE.md project instructions read by every new chat in that folder, plus sending a message 34 times faster in a 130 MB PostgreSQL test chat and an automatic model-selection router in the model picker), with every cited URL re-fetched and refreshed adoption numbers.
 - 2026-11-26 - Repaired the Changes log to carry the 2026-11-24 rotation re-verification the day log records but the note lacked (every cited URL re-fetched live, v0.13.4 still the latest release at that date).
+- 2026-12-01 - Resolved the preflight license finding: the repository's LICENSE file read and its terms stated from the text itself, with the Reference line marked resolved; refreshed the open issue count and the last push date (v0.13.5 still the latest release).
 
 ## See also
 
@@ -97,6 +99,7 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 ## References
 
 - https://github.com/open-webui/open-webui - README: features, ecosystem, install paths, license section
+- https://raw.githubusercontent.com/open-webui/open-webui/HEAD/LICENSE - the Open WebUI License text, read 2026-12-01: BSD-3 redistribution clauses plus the branding condition (50-user rolling 30-day window, written permission, or enterprise license), the LICENSE_HISTORY pointer, and the CLA term, reported by GitHub as NOASSERTION <!-- preflight-license: unknown -->
 - https://api.github.com/repos/open-webui/open-webui - stars, forks, issues, and dates as of 2026-10-10
 - https://api.github.com/repos/open-webui/open-webui/releases?per_page=4 - v0.13.5 (2026-11-25, folder workspaces, project instructions, the long-chat write reduction, and the model-selection router) back to v0.13.2 (2026-11-08), with v0.13.3 also landing 2026-11-08
 - https://docs.openwebui.com/license/ - the branding clause, the 50-user threshold, the CLA, the fork-from-v0.6.5 path, and the non-OSI admission
