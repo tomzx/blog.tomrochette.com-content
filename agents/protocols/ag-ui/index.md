@@ -1,7 +1,7 @@
 ---
 title: Agent User Interaction Protocol (AG-UI)
 created: 2026-09-16
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, frontend, event-streaming]
 readability: 3
@@ -25,7 +25,8 @@ Scaffolding an app is one command (`npx create-ag-ui-app`), and the project ship
 ## Status
 
 Very active and already the de facto standard at its layer.
-The repository shows about 16,500 stars, a push on 2026-11-27, and dated releases landing near-daily (latest `release/2026-11-27`, published 2026-11-27, as of 2026-11-29).
+The repository shows about 16,500 stars, a push on 2026-12-01, and dated releases landing near-daily (latest `release/2026-12-01`, published 2026-12-01, as of 2026-12-01).
+The 2026-12-01 release published one Python package, ag_ui_adk 0.15.0: OpenBot run guidance v1 for standalone Python ADK agents, on by default in the stock FastAPI chat example and Dojo, with authorized callers receiving the current role and tool guidance on each model request and anonymous callers only their role as user text, and no breaking changes for existing library integrations.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ag-ui-protocol/ag-ui&type=date&theme=dark&legend=top-left" />
@@ -103,6 +104,7 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 - 2026-11-21 - Re-verification: the repository pushed 2026-11-20 on client fixes (the reducer's state kept per subscription, an error-flush coalescing merge #3416, and a LangGraph cancelled-tool-calls fix #2929) plus the late 2026-11-19 mastra-adapter version commits the last pass's fetch preceded, while the release train stays at release/2026-11-17 and the first-party TypeScript packages stay at 1.0.5.
 - 2026-11-22 - The release train moved to release/2026-11-21 (published 2026-11-21, after the last pass's fetch): @ag-ui/langgraph 0.0.47 with breaking changes (a new `durability` agent option replacing the client-sent forwardedProps route, forwardedProps now allowlisted to streamSubgraphs and durability, and continue behavior constrained by thread history), the Python adapters moving with it (ag_ui_adk 0.14.0 closing the GHSA-jhvp-j8pf-5vh5 endpoint auth bypass and taking request headers over client state.headers against identity spoofing, ag-ui-langgraph 0.0.48, ag-ui-openai-agents 0.2.0), and the first-party TypeScript packages staying at 1.0.5; download figures refreshed from the dated range (core 24,539,658, client 9,431,309 in the month ending 2026-11-22, about 34.0M combined); the Status section moved with the train and the integration record.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the release train moved to release/2026-11-27 (published 2026-11-27), which published @ag-ui/mastra 2.1.0 (registerCopilotKit for CopilotKit 2.x, per-run guidance and capability discovery on by default for in-process agents, two breaking changes to run-context handling) and ag-ui-langgraph 0.1.0 (per-run guidance on by default in the packaged and Dojo FastAPI chat factories, with an opt-out), with the first-party TypeScript packages unchanged at 1.0.5; the repository pushed 2026-11-27; download figures refreshed from the dated range (core 27,981,594, client 9,739,268 in the month ending 2026-11-28, about 37.7M combined); the footprint scan surfaced fynk's independent adopter report (2026-11-02, 12 points and 1 comment, about 11,000 lines of its own chat code replaced), recorded in Status and the footprint caution, and the launch thread re-confirmed at 36 points and 5 comments.
+- 2026-12-01 - Re-verification on the release signal: the release train moved to release/2026-12-01 (published 2026-12-01), which published ag_ui_adk 0.15.0 (OpenBot run guidance v1 for standalone Python ADK agents: authorized callers get the current role and tool guidance on each model request including tool hand-backs and native resume, custom wrappers opt in with `enable_run_guidance=True`, run guidance is on by default in the stock FastAPI chat example and Dojo with anonymous callers receiving only their role as user text, `AG_UI_RUN_GUIDANCE=false` turns it off, and no breaking changes for existing library integrations), after the default branch's run-guidance discovery and compatibility fix (#3510)
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-11-27 and its newest default-branch commit on 2026-11-26, roughly eleven months after launch (GitHub API, as of 2026-11-27).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-11-27 and its newest default-branch commit on 2026-11-30, roughly eleven months after launch (GitHub API, as of 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />

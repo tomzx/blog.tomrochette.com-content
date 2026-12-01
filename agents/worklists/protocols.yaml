@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-01
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-11-27
+    last_checked: 2026-12-01
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-11-27
+    last_checked: 2026-12-01
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-11-27
+    last_checked: 2026-12-01
 # 40 most recent digest lines here (119 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-11-29 | cross-category | npmjs.com package pages 403 to scripted fetches the way pypi.org project pages do, so npm version and publish-date claims ground through registry.npmjs.org and api.npmjs.org with the browser-canonical URL kept cited | the better-harness and slop-grader rotation re-verifications"

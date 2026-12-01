@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -20,7 +20,7 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 The protocol defines JSON-RPC messages between hosts (LLM applications), clients (connectors inside the host), and servers that expose tools, resources, and prompts, with per-request capability negotiation.
 It openly borrows its playbook from the Language Server Protocol, which solved the same N-times-M integration problem for editors and languages.
 Anthropic created it (David Soria Parra and Justin Spahr-Summers), open-sourced it on 2024-11-25, and donated it to the Linux Foundation's Agentic AI Foundation (AAIF) on 2025-12-09.
-**The spec and schema are MIT-licensed, and the current specification revision is 2026-07-28, grown through opt-in extensions (Tasks, Skills over MCP, MCP Apps, and Events, the SEP-3415 subscription-and-delivery extension registered in the docs on 2026-11-20 with its spec final and the extension in beta).**
+**The spec and schema carry a mixed license under a transition from MIT to Apache-2.0 (new code and specification contributions are Apache-2.0, documentation outside the specifications is CC-BY-4.0, and contributions from authors who have not consented to relicense remain MIT, which is why GitHub asserts no single license), and the current specification revision is 2026-07-28, grown through opt-in extensions (Tasks, Skills over MCP, MCP Apps, and Events, the SEP-3415 subscription-and-delivery extension registered in the docs on 2026-11-20 with its spec final and the extension in beta).**
 Pinning now has a schedule to plan against: the docs gained a release-cycle page on 2026-11-26 (#3550) stating that specification releases publish every six months, generally on the last Tuesday of March and September, on an eight-month cycle with dated milestones (soft freeze 2.5 months out, hard freeze 1 month out), and the maintainers file names the 2027-03-30 release with appointed release managers.
 
 ## Status
@@ -38,6 +38,7 @@ The AAIF announcement claimed more than 10,000 published MCP servers and adoptio
 In this index, [Claude Code](../../harnesses/claude-code/index.md), [Cursor](../../surfaces/cursor/index.md), [VS Code Copilot](../../surfaces/vscode-copilot/index.md), [Gemini CLI](../../harnesses/gemini-cli/index.md), and [Crush](../../harnesses/crush/index.md) all speak it.
 Governance is now neutral, with AWS, Anthropic, Block, Bloomberg, Cloudflare, Google, Microsoft, and OpenAI as AAIF platinum members.
 The official TypeScript SDK split into a 2.x package line on 2026-10-23 (`@modelcontextprotocol/client`, `server`, and `core` at 2.4.0 on npm, with a codemod for the migration) while the legacy `@modelcontextprotocol/sdk` package stays on the 1.x line (1.32.2), so consumers now choose between the old package and the restructured one.
+Third-party frameworks build on the protocol rather than compete with it: xmcp (basementstudio/xmcp, 1,357 stars as of 2026-12-01, MIT, made by basement.studio under the Vercel OSS Program) is a TypeScript MCP server framework at 1.13.4 on npm (published 2026-11-26) where a tool is a file exporting a schema, metadata, and a function and the framework handles the protocol, validation, and transport, and its Hacker News footprint is five self-submitted launch stories between 1 and 10 points (2025-07 to 2025-09) with no independent coverage, so I record it here as ecosystem evidence rather than as its own note (fetched 2026-12-01).
 
 ## Strengths
 
@@ -91,6 +92,8 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-11-25 - Added the Backpack for Laravel maintainer's field report as a Cautions item: the package's documentation MCP server barely helped because agents seldom decide to call it, and context-injected, version-matched guidelines outperformed it.
 - 2026-11-27 - Re-verification: the specification revision re-confirmed at 2026-07-28 with the default branch's newest commit a docs change (2026-11-26) and no release; recorded the release-cycle page added to the docs on 2026-11-26 (#3550: specification releases every six months, generally the last Tuesday of March and September, on an eight-month cycle with dated milestones) and the maintainers file's named 2027-03-30 release with appointed release managers.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live with no dead sources, and the specification revision re-confirmed at 2026-07-28 (the schema directory's newest dated folder unchanged, the next revision still in draft, the 2026-07-28 release still the newest tag); the default branch carries docs-only commits since the last pass, with no specification text changed: OpenCode added to the extension client matrix with Events support marked partial for push delivery only (#3595, 2026-11-27), PostHog Code removed from the same matrix (#3600, 2026-11-29), the roadmap page linked to the release cycle (#3549), and versions pinned in the local-server examples of the 2026-07-28 and draft docs (#3601); the 2026-11-29 pushed_at moved by a side-branch push; the TypeScript SDK's 2.x core package re-read at 2.4.0 (2026-10-23), the Events extension still Final with the extension in beta, and the two-year blog and release-cycle pages unchanged.
+- 2026-12-01 - Corrected the license statement on the preflight finding: the repository's LICENSE file declares a transition from MIT to Apache-2.0, with new code and specification contributions under Apache-2.0, documentation outside the specifications under CC-BY-4.0, and contributions from authors who have not consented to relicense still under MIT, replacing the earlier plain MIT statement
+- 2026-12-01 - Recorded xmcp (basementstudio/xmcp, 1,357 stars as of 2026-12-01, MIT) in Status as ecosystem evidence rather than as a separate note: a TypeScript MCP server framework at 1.13.4 on npm (2026-11-26), routed on the 2026-11-19 spec-adjacent tooling and 2026-11-21 independent-implementation rulings, with self-submitted Hacker News stories only and no independent coverage
 
 ## See also
 
@@ -105,7 +108,11 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/community/release-cycle.mdx - the release-cycle page added 2026-11-26 (#3550): the six-month release cadence on the last Tuesday of March and September, the eight-month cycle and its milestones (fetched 2026-11-27, re-fetched 2026-11-29)
 - https://modelcontextprotocol.io - official site: what MCP is, client ecosystem
 - https://modelcontextprotocol.io/specification/latest - current spec revision 2026-07-28, JSON-RPC core, extensions
-- https://github.com/modelcontextprotocol/modelcontextprotocol - spec repository, MIT license, stars and commits as of 2026-10-10
+- https://github.com/modelcontextprotocol/modelcontextprotocol - spec repository, stars and commits as of 2026-10-10; its LICENSE file states the transition from MIT to Apache-2.0, so GitHub asserts no single license <!-- preflight-license: unknown -->
+- https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE - the license file: all new code and specification contributions under Apache-2.0, documentation outside the specifications under CC-BY-4.0, relicensed contributions under Apache-2.0, and contributions from authors who have not consented still under MIT (fetched 2026-12-01)
+- https://github.com/basementstudio/xmcp - xmcp, the TypeScript MCP framework from basement.studio: README (a tool is a file exporting a schema, metadata, and a function), MIT license, 1,357 stars and 100 forks, created 2025-05-17, pushed 2026-12-01 (GitHub API and README, as of 2026-12-01)
+- https://registry.npmjs.org/xmcp - the xmcp package on npm, latest 1.13.4, registry record modified 2026-11-26 (fetched 2026-12-01)
+- https://hn.algolia.com/api/v1/search?query=xmcp&tags=story - the Hacker News search: five self-submitted xmcp.dev and repository stories at 1 to 10 points (2025-07-07 to 2025-09-03) and no independent coverage (fetched 2026-12-01)
 - https://www.anthropic.com/news/model-context-protocol - launch announcement (2024-11-25) and named creators
 - https://aaif.io/news/linux-foundation-announces-formation-of-aaif - Linux Foundation donation, member roster, 10,000+ server claim (the original aaif.io/press/... address redirects here)
 - https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks - the tool poisoning and rug pull critique

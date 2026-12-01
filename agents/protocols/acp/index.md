@@ -1,7 +1,7 @@
 ---
 title: Agent Client Protocol (ACP)
 created: 2026-08-24
-updated: 2026-11-27
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, editor-integration]
 readability: 3
@@ -20,7 +20,7 @@ ACP is an open protocol that standardizes communication between code editors and
 Agents run as editor subprocesses speaking JSON-RPC over stdio, with message types for the coding UX that matters (session lifecycle, permission requests, diffs).
 The protocol reuses MCP's JSON representations where it can and keeps user-readable text in Markdown.
 **Zed originated it, JetBrains co-developed it after merging its own internal Junie protocol effort, and the repository now lives under the vendor-neutral `agentclientprotocol` organization, Apache-2.0.**
-The current stable protocol version is 1, with v2 now in Preview (moved from Draft on 2026-11-20, after 17 alpha releases of the v2 schema and a beta.1 schema tag), a migration guide already published, and official Kotlin, Java, Python, Rust, and TypeScript SDKs: both flagship SDKs crossed 1.0.0 in June 2026 and have kept moving, with the Rust crate at 5.6.0 and the TypeScript package at 2.12.0 (both 2026-11-24, the Rust release adopting schema 1.22.0 and the TypeScript train taking schema v1.35.0 and v2.0.0-beta.4) as of 2026-11-25; the Rust 5.0.0 major (2026-11-02) adopted schema 1.15, split its API into v1 and v2 surfaces, and dropped JSON-RPC batch support.
+The current stable protocol version is 1, with v2 now in Preview (moved from Draft on 2026-11-20, after 17 alpha releases of the v2 schema and a beta.1 schema tag), a migration guide already published, and official Kotlin, Java, Python, Rust, and TypeScript SDKs: both flagship SDKs crossed 1.0.0 in June 2026 and have kept moving, with the Rust crate at 5.6.1 (2026-11-25) and the TypeScript package at 2.12.0 (2026-11-24), as of 2026-12-01, the Rust release adopting schema 1.22.0 and the TypeScript train taking schema v1.35.0 and v2.0.0-beta.4) as of 2026-11-25; the Rust 5.0.0 major (2026-11-02) adopted schema 1.15, split its API into v1 and v2 surfaces, and dropped JSON-RPC batch support.
 
 ## Status
 
@@ -116,7 +116,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 - https://github.com/agentclientprotocol/agent-client-protocol - Apache-2.0 repository, SDKs, stars as of 2026-10-13
 - https://agentclientprotocol.com/announcements/sdk-1-0-releases - the Rust and TypeScript SDKs at 1.0.0 (June 2026), fetched via the site's markdown mirror
 - https://agentclientprotocol.com/announcements/acp-v2-preview.md - the v2 Preview announcement (2026-11-20): Draft to Preview, the 17 alpha releases behind it, background work and subagents in the v2 baseline, the eight features stabilized in both v1 and v2, remote transports still outside, and the Claude and Codex adapters serving v2 next to v1 (fetched 2026-11-21)
-- https://crates.io/api/v1/crates/agent-client-protocol - the Rust SDK: latest 5.6.0, published 2026-11-24 (re-fetched 2026-11-25)
+- https://crates.io/api/v1/crates/agent-client-protocol - the Rust SDK: latest 5.6.1, published 2026-11-25 (re-fetched 2026-12-01)
 - https://registry.npmjs.org/@agentclientprotocol/sdk - the TypeScript SDK: latest 2.12.0, published 2026-11-24 (re-fetched 2026-11-25)
 - https://github.com/agentclientprotocol/rust-sdk/releases/tag/v5.0.0 - the Rust SDK 5.0.0 release notes: the schema 1.15 adoption, the v1/v2 API split, and the batch-support removal (fetched 2026-11-03)
 - https://raw.githubusercontent.com/agentclientprotocol/typescript-sdk/main/CHANGELOG.md - the TypeScript SDK 2.0.0 changelog: the removed connection classes, the stable-bindings default, and the unchanged v1 default protocol (fetched 2026-10-20)
