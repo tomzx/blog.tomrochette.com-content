@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-02
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -24,7 +24,7 @@ Apache-2.0, built by the Sigstore team, with an OpenSSF Best Practices badge and
 
 ## Status
 
-Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-11-25, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25.
+Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-01, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25 and 312 as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nolabs-ai/nono&type=date&theme=dark&legend=top-left" />
@@ -33,9 +33,10 @@ Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pus
 </picture>
 
 The release train is active and pre-1.0: v0.77.0 on 2026-09-11, v0.78.0 on 2026-09-16, v0.79.0 on 2026-09-30, v0.80.0 on 2026-10-13 (SHA-256 executable pinning in command policies, per-command aws_auth, command-level macOS keychain grants, and NEPs for a Windows enforcement backend and for invocation-scoped commands), and v0.81.0 on 2026-10-29, published with three new advisories (apply_seccomp() not working, an io_uring bypass of the af_unix pathname remediation, and a TLS-proxy crash that silently dropped the audit trail), with the README carrying an APIs-are-stabilizing note ahead of a 1.0. v0.82.0, the stable cut of the post-v0.81.0 train, followed on 2026-11-14: proxy audit events recorded live to the audit log, NEP-0010 session terminal recording shipped as a feature (approval elevation for AF_UNIX pathname sockets, unix-socket webhook transport and network approvals in `nono proxy`, approvals for allow_domain endpoints), the plain-HTTP forward path reaching parity with CONNECT (endpoint-rule enforcement and network approval), `nono login` and `nono logout`, a breaking CLI unification behind automatic enrollment, aws_auth route matching of AWS operations in endpoint_policy plus signing-profile selection by placeholder access key ID and request-host region derivation for wildcard upstreams, phantom_format for custom credentials, macOS process-exec scoped to the read set, and fixes for exact-file directory bypasses and the nono user's home directory in Docker.
-The project's coordinated-disclosure record is now its own evidence base: fifteen advisories published between 2026-05-17 and 2026-10-29, re-checked at fifteen with nothing new as of 2026-11-21, including CVE-2026-47128 (a Linux sandbox escape through the user systemd D-Bus socket via `systemd-run --user`, disclosed in May), four high-severity bypasses (seccomp BPF filters missing legacy x86_64 syscall ABIs, io_uring bypassing the af_unix remediation, endpoint-policy enforcement wrongly authorizing paths, and the tool-sandbox shim falling through to nono's own CLI), and hostname-normalization bypasses of host deny lists.
+The project's coordinated-disclosure record is now its own evidence base: fifteen advisories published between 2026-05-17 and 2026-10-29, re-checked at fifteen with nothing new as of 2026-12-02, including CVE-2026-47128 (a Linux sandbox escape through the user systemd D-Bus socket via `systemd-run --user`, disclosed in May), four high-severity bypasses (seccomp BPF filters missing legacy x86_64 syscall ABIs, io_uring bypassing the af_unix remediation, endpoint-policy enforcement wrongly authorizing paths, and the tool-sandbox shim falling through to nono's own CLI), and hostname-normalization bypasses of host deny lists.
 The post-v0.82.0 train continued on main through 2026-11-20, unreleased: platform-enforced signed policy at session startup and verification of self-contained signed file bundles (11-18 and 11-19), http-streamable MCP forwarding through the proxy, pending non-interactive approval queries announced by the CLI, musl ioctl support, .jsonc profile siblings resolved, agent TUIs preserved during remote approvals, and read-path fixes for mise state and Debian version files.
 The train continued through 2026-11-23, still unreleased: a TypeSafe API endpoint for network policy, proxied commands run in the session network namespace, a breaking proxy refactor storing endpoint rule paths normalized through EndpointPath, and platform enrollment and audit delivery fixes.
+The train ran on through 2026-12-01, still unreleased: file-open approvals resolved concurrently on Linux, command-backed token stores for OAuth, ambiguous paths allowed for catch-all endpoint rules, advisory platform inheritance resolved with a local profile allowed to extend the assigned profile in advisory mode, explicit empty bodies preserved during TLS interception, the proxy's single header line limit raised to 32 KiB, operations documentation and Kubernetes manifests, device identity preserved across unenrollment, and command-only route hosts kept out of the session allowlist.
 **Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, the advisory record, and named enterprise testimonials rather than public debate.**
 
 ## Strengths
@@ -80,6 +81,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-11-15 - Recorded v0.82.0 (published 2026-11-14, the stable cut of the post-v0.81.0 train: live proxy audit events, NEP-0010 session terminal recording shipped, approval elevation for AF_UNIX sockets, unix-socket webhook approvals in `nono proxy`, allow_domain approvals, plain-HTTP forward parity, login and logout, the breaking CLI unification, aws_auth endpoint_policy matching with signing-profile and region derivation, phantom_format custom credentials, macOS process-exec scoping, and the bypass fixes), with the advisory record re-checked at fifteen and open issues and PRs at 304.
 - 2026-11-21 - Volatile refresh: the post-release train advanced through 2026-11-20 (signed policy enforced at session startup, self-contained signed file bundles verified, http-streamable MCP forwarding, pending non-interactive approval queries announced, musl ioctl and .jsonc-profile fixes, TUI preservation during remote approvals), v0.82.0 still the newest release, the advisory record re-checked at fifteen with nothing new, open issues and PRs moving from 304 to 308, with the repository pushed 2026-11-20.
 - 2026-11-25 - Volatile refresh: the post-release train advanced through 2026-11-23 (a TypeSafe API endpoint for network policy, proxied commands run in the session network namespace, the breaking proxy refactor normalizing endpoint rule paths through EndpointPath, and platform enrollment and audit delivery fixes), v0.82.0 still the newest release, open issues and PRs moving from 308 to 317, with the repository pushed 2026-11-25.
+- 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index, the 4-point Show HN); the post-release train advanced through 2026-12-01 (concurrent file-open approvals on Linux, command-backed OAuth token stores, catch-all endpoint rules on ambiguous paths, advisory platform inheritance and local-profile extension, empty bodies preserved in TLS interception, the 32 KiB header line limit, operations docs and Kubernetes manifests, device identity across unenrollment), v0.82.0 still the newest release, the advisory record re-checked at fifteen with nothing new, open issues and PRs moving from 317 to 312, with the repository pushed 2026-12-01, and the releases reference line extended to v0.82.0.
 
 ## See also
 
@@ -93,6 +95,6 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - https://github.com/nolabs-ai/nono - repository, mechanism, testimonials, OpenSSF badge, namespace-migration notice
 - https://docs.nono.sh/ - the CLI, Rust core, and Go/TypeScript/Python SDK surface
 - https://api.github.com/repos/nolabs-ai/nono - stars, open issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/nolabs-ai/nono/releases - the v0.77.0 through v0.81.0 release record
+- https://api.github.com/repos/nolabs-ai/nono/releases - the v0.77.0 through v0.82.0 release record
 - https://github.com/nolabs-ai/nono/security/advisories - the coordinated-disclosure record: fifteen advisories with severities and dates, the critical source
 - https://hn.algolia.com/api/v1/items/46849615 - the 4-point Show HN of 2026-02-01, the largest of four near-zero threads

@@ -1,7 +1,7 @@
 ---
 title: E2B
 created: 2026-10-06
-updated: 2026-11-29
+updated: 2026-12-02
 readability: 3
 audience_notes: >
   Engineers choosing where agent code execution runs, comparing the hosted sandbox API against the self-hosted platforms.
@@ -38,6 +38,7 @@ The post-2.64.0 train moved again: 2.65.0 and 2.66.0 both shipped on 2026-11-26,
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=e2b-dev/E2B&type=date&legend=top-left" />
 </picture>
 
+The train moved once more on 2026-11-30: 2.67.0 added the `exposeLocalhostPorts` network option (set to false it keeps loopback-only services unreachable through sandbox URLs, and needs a template built with envd 0.12.0 or newer) and paused sandbox retention (`lifecycle.pausedRetentionMs`, changeable or removable later with `setPausedRetention()`), and 2.67.1 upgraded pyqwest to 0.15 so `files.read` in text and bytes format downloads over HTTP/2 again while httpx timeouts are no longer doubled, with PyPI at 2.67.1 as of 2026-12-02, the CLI at 2.26.1, and the code-interpreter package at 2.11.14.
 A $21M Series A led by Insight Partners was announced 2025-07-28, $32M total, with company claims of 88 percent of the Fortune 100 signed up, hundreds of millions of sandbox sessions since October 2024, and named users including Hugging Face, LMArena, Perplexity, Groq, and Manus.
 **Hacker News never embraced it: the 2024 launch thread drew 2 points, the category's HN energy went to self-hosted challengers such as CubeSandbox's 7-point launch pitching itself as the open-source E2B, and every traction number above is the company's own.**
 
@@ -94,6 +95,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-11-14 - Recorded 2.64.0 (2026-11-13, the stable cut of the CLI-tooling train plus template management on the SDK with `Template.list()` and `Template.delete()`, resizable `maxCpuCount` templates, OAuth access-token authentication through an `Authorization` header with the `X-Team-ID` selector, the `commands.run` shell option, and the ConnectRPC ^2.3.0 bump, cut across the JS and Python SDKs, the CLI, the code-interpreter package, and dockerfile-utils), PyPI at 2.64.0, and the repository pushed 2026-11-14.
 - 2026-11-25 - Recorded the pricing page's repricing (Hobby concurrency 20 to 10, the Pro+ add-on $650 to $500, the Pro++ add-on $1,150 to $1,000, with Pro, the usage rates, and the Enterprise minimum unchanged) with a Price history row, the unreleased `Template.getInfo` and `Template.listBuilds` SDK addition merged 2026-11-18, PyPI and npm holding at 2.64.0 as of 2026-11-25, and the runtime repository pushed 2026-11-24; rotation re-verification with every cited URL re-fetched.
 - 2026-11-29 - Volatile refresh for the SDK train moving: 2.65.0 and 2.66.0 both shipped on 2026-11-26 (PyPI at 2.66.0 as of 2026-11-29, the GitHub release train at @e2b/python-sdk@2.66.0) carrying resizable memory and CPU on `Sandbox.create` and the CLI's multi-port `sandbox port-forward`, with the `exposeLocalhostPorts` network option and paused-sandbox retention merged on 2026-11-27 after the cut and unreleased, and the pricing page re-read unchanged from the 2026-11-25 repricing (Hobby free at 10 concurrent sandboxes, Pro $150 a month).
+- 2026-12-02 - Volatile refresh for the SDK train moving: 2.67.0 and 2.67.1 on 2026-11-30 (PyPI at 2.67.1 as of 2026-12-02) with the exposeLocalhostPorts network option and paused sandbox retention, then the pyqwest 0.15 upgrade restoring HTTP/2 file reads, the CLI at 2.26.1 and the code-interpreter package at 2.11.14, and the pricing page re-read unchanged from the 2026-11-25 repricing (Hobby free at 10 concurrent sandboxes, Pro $150 a month), with the repository pushed 2026-12-02.
 
 ## See also
 

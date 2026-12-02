@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-02
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 210 open issues and PRs as of 2026-11-29, pushed 2026-11-29, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, pushed 2026-12-02, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -39,6 +39,7 @@ v0.7.16 shipped on 2026-11-18 (Services objects joining the SDKs and CLI, SNI DN
 v0.8.1 shipped on 2026-11-23 as the stable cut of the 0.8 line (the v0.8.0 tag carries no published release): the breaking change enforcing snapshot import limits through load options, operator resolvers for multi-tenant DNS, the cloud SDK fixes (a rejected workdir reported as a typed error, a cloud sandbox's own workdir, shell, and command used, env secret references resolved on cloud create, long cloud log follows and downloads preserved), and the v0.8 upgrade guide in the docs.
 v0.8.2 followed on 2026-11-24, the newest published release as of 2026-11-25: the SDK switching to the cloud restart route, SDK runtime isolation options, opt-in strict host file opens and bounded patch source staging, opt-in independent file materialization for snapshots, explicit in-band relay connections for the agent surface, a strict hostname policy on UDP egress, isolated authenticated OCI caches with enforced cache-auth provenance, private storage on shared NTFS drives on Windows, a cargo-deny audit beside the locked dependency update, and `--exclude-from` on `msb image prune`; the same day's README update announces microsandbox cloud.
 v0.8.3 followed on 2026-11-26, the newest published release as of 2026-11-29: the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, and the release record carrying the microsandbox cloud README announcement.
+v0.8.4 followed on 2026-11-30, the newest published release as of 2026-12-02: `--materialize` on `msb load` in the CLI, multi-platform index digest pins accepted, snapshot checkpoint-store objects released once no snapshot uses them, agentd no longer opening an existing file bind target for writing, non-root access to fuse and tun devices, and HTTP authority enforcement scoped to hostname-admitted flows; the post-release fixes through 2026-12-02 (a Windows rename-destination name cache, a detached Windows runtime started inside a job it cannot leave, only missing host CAs appended to the guest bundle, private storage roots created regardless of umask, and the database write lock taken when a write transaction begins) are unreleased.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -98,6 +99,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-11-25 - Recorded v0.8.1 (2026-11-23, the stable cut of the 0.8 line: breaking snapshot import limits through load options, operator resolvers for multi-tenant DNS, the cloud SDK workdir and secret-reference fixes, the v0.8 upgrade guide) and v0.8.2 (2026-11-24, the newest published release: the cloud restart route in the SDK, SDK runtime isolation options, strict host file opens, a strict hostname policy on UDP egress, isolated authenticated OCI caches, the cargo-deny audit), and the first published microsandbox cloud prices (Builder and Teams plans with Standard and Shared-capacity rates, as of 2026-11-25) with the Price history table seeded; open issues and PRs moving from 191 to 205, with the repository pushed 2026-11-24; rotation re-verification with every cited URL re-fetched.
 
 - 2026-11-29 - Volatile refresh for the release train moving: v0.8.3 (2026-11-26, the newest published release, the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, the release record carrying the microsandbox cloud README announcement), open issues and PRs moving from 205 to 210, with the repository pushed 2026-11-29.
+- 2026-12-02 - Recorded v0.8.4 (2026-11-30, the newest published release: --materialize on msb load, multi-platform index digest pins, snapshot checkpoint-store cleanup, agentd bind-target and fuse and tun access fixes, hostname-scoped HTTP authority enforcement) and the post-release fixes through 2026-12-02 (Windows rename and job-object containment, guest CA bundle and private storage roots, the database write lock), open issues and PRs moving from 210 to 191, with the repository pushed 2026-12-02 and the cloud pricing page re-read unchanged (Builder $20 and Teams $200 a month, as of 2026-11-25).
 
 ## See also
 

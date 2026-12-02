@@ -1,7 +1,7 @@
 ---
 title: aigate
 created: 2026-08-30
-updated: 2026-11-22
+updated: 2026-12-02
 readability: 3
 audience_notes: >
   Engineers who wrap coding agents in OS-level restriction and want to know what a small sandbox tool actually enforces.
@@ -25,7 +25,7 @@ MIT, by a small anonymous GitHub organization.
 
 ## Status
 
-Tiny but no longer quiet: 14 stars, 1 fork as of 2026-10-11, created 2026-02-12, pushed 2026-11-10, 51 commits and 2 apparently related contributors (machado144 with 45, murilopmachado with 6), 2 open issues as of 2026-11-12.
+Tiny but no longer quiet: 14 stars, 1 fork as of 2026-10-11, created 2026-02-12, pushed 2026-12-01, 53 commits as of 2026-12-02 and 2 apparently related contributors (machado144 with 45, murilopmachado with 6), 2 open issues as of 2026-11-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AxeForging/aigate&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Tiny but no longer quiet: 14 stars, 1 fork as of 2026-10-11, created 2026-02-12,
 </picture>
 
 v1.0.0 released 2026-07-19 and then nothing until 2026-11-10, when three releases cut the same day resumed the train: v1.1.0 (per-session Linux networks with loopback denied by default and a `--port` flag for one dev server, `allow_net` actually enforced under the stricter AppArmor bubblewrap profiles where it had silently not applied, the sandboxed command stripped of the privileges that could flush the firewall or unmount hidden files, plus `aigate init --upgrade` for the new masking presets), v1.1.1 (output streaming again with masking on, error messages that name the folders to allow when scope hides a program, dashboard cleanup), and v1.1.2 (security fixes: the macOS `SSH_AUTH_SOCK` no longer passed into sessions, where an agent could use your ssh keys, `deny_exec` applied under symlinked `/var` paths where blocked tools still ran, and Linux `deny_read` covering files that appear mid-session).
+The train then reached a second platform: v1.2.0 (2026-11-30) runs sessions in an AppContainer on Windows, and v1.3.0 (2026-12-01), the newest release as of 2026-12-02, has setup give Windows sessions the network.
 **A missing community footprint is still the headline, and it sharpened: no audit, no SECURITY.md, no advisory process, and v1.1.2's ssh-agent leak is precisely the kind of bypass that sat unreported here, self-disclosed in release notes rather than through any security channel.**
 
 ## Strengths
@@ -82,6 +83,7 @@ Not for anyone needing a security boundary they did not audit themselves; use [O
 - 2026-11-12 - Out-of-rotation re-verification for the 2026-11-10 release wave: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0 release page, the built-in sandboxing comparison), and the dormancy reading replaced by the resumed train (v1.1.0, v1.1.1, and v1.1.2 all released 2026-11-10: per-session Linux networks with loopback denied, allow_net enforced under stricter AppArmor profiles, identities, the judge broker, and the macOS ssh-agent and symlinked-path security fixes), the commit count moving from twenty to fifty-one and open issues from zero to two, with the thesis, What-it-is, Status, and Cautions updated and the no-audit reading kept.
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); the resumed-train reading holds with the push staying 2026-11-10, v1.1.2 still the newest release, and two open issues unchanged.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release records, the built-in sandboxing comparison); the resumed-train reading holds with the push staying 2026-11-10, v1.1.2 still the newest release, and two open issues unchanged.
+- 2026-12-02 - Recorded v1.2.0 (2026-11-30, sessions run in an AppContainer on Windows) and v1.3.0 (2026-12-01, setup gives Windows sessions the network, the newest release), the commit count read at 53, with the repository pushed 2026-12-01.
 
 ## See also
 

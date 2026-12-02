@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-02
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21 and 299 as of 2026-11-25, created 2026-03-15, pushed 2026-11-25.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, and 290 as of 2026-12-02, created 2026-03-15, pushed 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />
@@ -33,10 +33,11 @@ Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 ope
 </picture>
 
 The launch carried it: a 385-point, 261-comment Hacker News thread on 2026-03-18, with the announcement submission the day before at 18 points.
-**The release story is thinner than the star count: the repository has published exactly one release, the `ci-native-podman-e2e-2026-10-01` prerelease, and the README still says alpha, so the seven months of growth measure attention, not a shipped 1.0.**
-The git tag list is no counter-evidence: it holds 138 tags, but most belong to a `v0.0.x` line whose commits are orphaned by the repository's May 2026 history rewrite (a `backup/v0.0.49-original-20260522032905` tag marks it), so none of them carries release notes, and a reader checking releases rather than tags sees the single prerelease.
+**The release story is thinner than the star count: the repository publishes no release at all as of 2026-12-02, the `ci-native-podman-e2e-2026-10-01` prerelease that stood as exactly one release through 2026-11-25 now only a tag, and the README still says alpha, so the seven months of growth measure attention, not a shipped 1.0.**
+The git tag list is no counter-evidence: it holds 170 tags as of 2026-12-02 (138 as of 2026-10-12), but most belong to a `v0.0.x` line whose commits are orphaned by the repository's May 2026 history rewrite (a `backup/v0.0.49-original-20260522032905` tag marks it), so none of them carries release notes, and a reader checking releases rather than tags sees the single prerelease.
 The fix train continues daily through 2026-11-13 (the e2e suite recognizing reviewed OpenShell 0.1.7 provenance, sandbox startup waiting through cold OpenClaw boots, pinned NVIDIA-compatible provider onboarding and replacement, native GPU inference route verification, WSL nvidia-smi detection in host assessment, Hermes providers bound through OpenShell via Switchyard, uninstall messaging that shows why OpenShell refused sandbox cleanup, v0.0.143 documentation prep, workflow upgrade checkpoints with affected-contract recovery, OpenClaw native TUI pairing qualification, MCP timeout validation before destructive operations, installer preparation of the OpenShell destination before gateway retirement, and QuickJS diagnostics preserved in Deep Code WAL backups), advancing on 2026-11-13 to v0.0.144 documentation prep, an inference-probe status fix that drops the route assumption, the disabled auto-approval capability applied to Deep Code's startup mode, and messaging channel-readiness diagnostics.
 The train continued through 2026-11-21: v0.0.145 documentation prep, the e2e suite and MCP provenance recognizing OpenShell 0.1.9's native runtime, config export emitting the current v1 format, the in-sandbox gateway kept running through tunnel stops, OpenClaw TUI pairing grants qualified for retention, and MCP state recovered from stopped Docker sandboxes.
+The train continued through 2026-12-02: e2e checks of the OpenShell 0.1.10 upgrade inputs, documentation explaining what changes in Agent Configs, rejected base-image probes identified, the Debian snapshot used for pinned zlib packages, patched cross-spawn pinned in production runtimes, reviewed lock replacements and tar sync-stream exceptions admitted by the security CI, and upgrade no longer claiming an unconfirmed sandbox was created.
 The backlog collapsed in the same week: a bulk closure wave closed 781 issues and PRs between 2026-11-15 and 2026-11-21, most without a completion reason, dropping the open count from 876 to 318 (179 issues and 139 PRs as of 2026-11-21), a triage move rather than a wave of fixes.
 
 ## Strengths
@@ -48,7 +49,7 @@ The backlog collapsed in the same week: a bulk closure wave closed 781 issues an
 
 ## Cautions
 
-- Self-declared alpha with best-effort support, and one published release as of 2026-10-12, so treat the API and blueprint format as moving.
+- Self-declared alpha with best-effort support, and no published release as of 2026-12-02 (one prerelease stood as of 2026-10-12), so treat the API and blueprint format as moving.
 - Choosing NemoClaw means choosing OpenShell: the blueprint is bound to one boundary, and the docs route custom images or non-reference workloads back to OpenShell alone.
 - The primary install is `curl | bash`, and the headline onboarding flow asks a coding agent to drive system changes, a supply-chain-sensitive pattern whose digest pinning covers only the credential helper and form, not the installer.
 - 876 open issues and PRs on an eight-month-old repository as of 2026-11-15, a support load NVIDIA reviews on a best-effort basis; the 2026-11-21 bulk closure wave cut that to 318, which lightens the queue display but not the best-effort support reality.
@@ -83,6 +84,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-11-21 - Volatile refresh: the fix train advanced through 2026-11-21 (v0.0.145 documentation prep, OpenShell 0.1.9 native-runtime recognition in e2e and MCP provenance, the v1-format config export, gateway survival through tunnel stops, TUI pairing-grant qualification, and MCP state recovery from stopped Docker sandboxes), the exactly-one-prerelease release story re-confirmed, and the open count moved from 876 to 318 behind a bulk closure wave of 781 issues and PRs closed between 2026-11-15 and 2026-11-21, most without a completion reason, with the repository pushed 2026-11-21.
 - 2026-11-22 - Volatile refresh: the fix train advanced through 2026-11-21 evening (the inference proxy reporting Ollama unhealthy when Ollama is down), the exactly-one-prerelease release story re-confirmed, with the repository pushed 2026-11-22.
 - 2026-11-25 - Volatile refresh: the fix and documentation train advanced through 2026-11-24 (e2e checks of the OpenShell 0.1.10 upgrade inputs, the Trixie security package pins refreshed, the Hermes export evidence and protoc setup repaired, and the v0 guide moved under its own product URL), the exactly-one-prerelease release story re-confirmed, open issues and PRs moving from 318 to 299, with the repository pushed 2026-11-25.
+- 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the docs home and ecosystem pages, the README, the releases record, the 385-point launch thread); the releases record now returns no release, the single ci-native-podman-e2e-2026-10-01 prerelease that stood through 2026-11-25 gone while its tag remains, so the release story is corrected from exactly one prerelease to none published, the tag list read at 170 (138 as of 2026-10-12), the fix and security-CI train recorded through 2026-12-02 (Agent Configs documentation, rejected base-image probes identified, the Debian snapshot for pinned zlib, patched cross-spawn in production runtimes, reviewed lock replacements and tar sync-stream exceptions admitted), open issues and PRs moving from 299 to 290, with the repository pushed 2026-12-02.
 
 ## See also
 
@@ -98,5 +100,5 @@ Not for production-critical assistants while the project declares alpha, or for 
 - https://docs.nvidia.com/nemoclaw/latest/about/ecosystem.html - the stack scope table and the NemoClaw-versus-OpenShell hardening comparison
 - https://raw.githubusercontent.com/NVIDIA/NemoClaw/main/README.md - the README's supported-agent list, security process, and alpha description
 - https://api.github.com/repos/NVIDIA/NemoClaw - stars, forks, issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/NVIDIA/NemoClaw/releases - the single prerelease tag record as of 2026-10-07
+- https://api.github.com/repos/NVIDIA/NemoClaw/releases - empty as of 2026-12-02 (the single prerelease record of 2026-10-07 was withdrawn)
 - https://hn.algolia.com/api/v1/items/47427027 - the 385-point launch thread of 2026-03-18, the largest of the NemoClaw submissions
