@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 created: 2026-10-04
-updated: 2026-11-25
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surface, review, open-source]
 readability: 3
@@ -90,6 +90,7 @@ Not for teams that need a supported, priced, categorized tool, and not for anyon
 - 2026-11-19 - Volatile re-verification on the pushed signal: no release after v0.5.2 (the diffr tag family unchanged), the repository stands pushed 2026-11-19, and the open-work queue reads thirteen issues and thirty-two pull requests.
 - 2026-11-22 - Volatile re-verification on the pushed signal: no desktop release after v0.5.2, the diffr tag family released 0.1.24 (November 22), the repository stands pushed 2026-11-22, and the open-work queue reads eleven issues and twenty-nine pull requests; the repository description's new "open-source canvas for thoughtful software design" tagline keeps the README's humans-and-agents pitch as the lead, so no repositioning is recorded.
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live, and repaired the Status release chain, which still closed the diffr tag family at diffr/0.1.23 (October 30) after the November 22 pass logged diffr/0.1.24 in Changes without adding it to the chain: the chain now carries diffr/0.1.24 (November 22, read-only hosts adding selection actions, marks, and margin notes to the document); no desktop release after v0.5.2.
+- 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed November 30, 2026 (MIT, not archived), the release train unchanged with v0.5.2 (November 9) the newest desktop release and diffr/0.1.24 (November 22) the newest diffr tag.
 
 ## See also
 
@@ -100,7 +101,7 @@ Not for teams that need a supported, priced, categorized tool, and not for anyon
 
 ## References
 
-- https://github.com/devdotfast/whiteboard - repository, MIT license, 3,217 stars, 158 forks, pushed through the v0.3.0 to v0.3.2 train of 2026-10-16 (stars and forks as of 2026-10-16, repository re-fetched 2026-10-22)
+- https://github.com/devdotfast/whiteboard - repository, MIT license, 3,217 stars, 158 forks, pushed through the v0.3.0 to v0.3.2 train of 2026-10-16 (stars and forks as of 2026-10-16, repository re-fetched 2026-10-22); re-fetched 2026-12-01 (pushed 2026-11-30, not archived)
 - https://api.github.com/repos/devdotfast/whiteboard/releases/tags/v0.4.0 - the October 23 release: plan-mode whiteboards with nested review boards, human board editing, themes, the TypeScript 7 language server, and the experimental-sharing move, fetched 2026-10-25
 - https://api.github.com/repos/devdotfast/whiteboard/releases/tags/v0.5.2 - the November 9 release notes: animation tours with the panel and frames moving together, streaming paint-in, the clip block with markers, scene-card forms and colors, and the stuck-toast and update-badge fix, fetched 2026-11-13
 - https://github.com/devdotfast/whiteboard/releases - the release list showing the desktop train at v0.5.2 (November 9) above v0.5.1 (November 1) and the diffr tag family (diffr/0.1.21 October 23, diffr/0.1.22 October 26, diffr/0.1.23 October 30, the model-and-effort pick and the pinned-checkout patience), re-fetched 2026-11-13, re-fetched again 2026-11-19 (v0.5.2 still the latest desktop release); re-fetched 2026-11-25 (diffr/0.1.24 of November 22 still the newest diffr tag, v0.5.2 still the newest desktop release)

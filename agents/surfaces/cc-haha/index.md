@@ -1,7 +1,7 @@
 ---
 title: cc-haha
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, source-available, claude-code]
 readability: 3
@@ -85,6 +85,7 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 - 2026-11-22 - Volatile re-verification on the pushed signal, release train unchanged at v0.7.9 with feature commits landing November 21 to 22 on the default branch (local Antigravity ACP sessions in the desktop app, Grok Official context-window alignment with per-model overrides, and turn-change cards preserved through reconnect).
 - 2026-11-25 - Volatile re-verification on the released signal, recorded v0.8.0 (November 24, a full UI rebuild on a black-and-white dual theme, Claude Code fast mode through `/fast`, context-aware prompt optimization, arrow-key history navigation, question-card image attachments, inline local audio playback, Grok Official context windows with per-model overrides, a network-security prompt switch for third-party providers, and mobile app 0.1.6) as the new latest release; the Cautions version parenthetical, which still read v0.7.0, now reads v0.8.0.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the v0.9 wave as the new latest releases: v0.9.0 (November 27, full Antigravity CLI ACP integration across desktop, H5, and mobile, multi-protocol proxies, the output-tab rebuild, and usage monitoring), v0.9.1 (November 28, Antigravity ACP deepening with /btw, contextual forks, per-turn file-change tracking, worktreeMode, and mobile Browser Use), and v0.9.2 (November 29, Antigravity CLI auto-detection, one-click update, in-app Google sign-in, and the Windows and rendering fixes); the Cautions version parenthetical now reads v0.9.2.
+- 2026-12-01 - Volatile re-verification on the pushed signal, and settled the license record the preflight flagged as unknown: the repository pushed December 1, 2026 (not archived), the release train unchanged at v0.9.2 (November 29); the LICENSE file re-fetched with the cc-haha Community Source License 1.0 text unchanged, so the source-available reading stands and GitHub's NOASSERTION license field is the expected reading of a license it cannot classify.
 
 ## See also
 
@@ -95,9 +96,9 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 
 ## References
 
-- https://github.com/NanmiCoder/cc-haha - repository, README feature list (sessions, worktrees, diff review, MCP and subagent management, Agent Teams, Computer Use, skills marketplace, IM access over eight channels, scheduled tasks), 15,023 stars and 8,609 forks as of 2026-10-16; re-fetched 2026-11-17 with the license badge reading Community Source and the README's own license section stating the source-available terms
-- https://api.github.com/repos/NanmiCoder/cc-haha - creation date 2026-03-31, language TypeScript, push date 2026-10-15, stars and forks as of 2026-10-16; re-fetched 2026-11-17 (pushed 2026-11-17, license field NOASSERTION, not archived), re-fetched again 2026-11-19 (pushed 2026-11-18, not archived) and 2026-11-25 (pushed 2026-11-24, not archived, license field still NOASSERTION)
-- https://raw.githubusercontent.com/NanmiCoder/cc-haha/main/LICENSE - the cc-haha Community Source License 1.0 text: noncommercial personal, education, research, and internal business use permitted, commercial monetization requiring a written license (relakkes@gmail.com), visible source attribution required on redistribution, historical MIT grants preserved, fetched 2026-11-17
+- https://github.com/NanmiCoder/cc-haha - repository, README feature list (sessions, worktrees, diff review, MCP and subagent management, Agent Teams, Computer Use, skills marketplace, IM access over eight channels, scheduled tasks), 15,023 stars and 8,609 forks as of 2026-10-16; re-fetched 2026-11-17 with the license badge reading Community Source and the README's own license section stating the source-available terms; re-fetched 2026-12-01 (pushed 2026-12-01, not archived)
+- https://api.github.com/repos/NanmiCoder/cc-haha - creation date 2026-03-31, language TypeScript, push date 2026-10-15, stars and forks as of 2026-10-16; re-fetched 2026-11-17 (pushed 2026-11-17, license field NOASSERTION, not archived), re-fetched again 2026-11-19 (pushed 2026-11-18, not archived) and 2026-11-25 (pushed 2026-11-24, not archived, license field still NOASSERTION); re-fetched 2026-12-01 (pushed 2026-12-01, not archived)
+- https://raw.githubusercontent.com/NanmiCoder/cc-haha/main/LICENSE - the cc-haha Community Source License 1.0 text: noncommercial personal, education, research, and internal business use permitted, commercial monetization requiring a written license (relakkes@gmail.com), visible source attribution required on redistribution, historical MIT grants preserved, fetched 2026-11-17; re-fetched 2026-12-01, the text unchanged <!-- preflight-license: unknown -->
 - https://github.com/NanmiCoder/cc-haha/releases - v0.7.5 (2026-10-20) as the latest release, after v0.7.4 (October 16), v0.7.3 and v0.7.2 (both October 15), v0.7.1 (October 11), v0.7.0 (October 8), and v0.6.8 (October 1), re-verified 2026-10-20
 - https://api.github.com/repos/NanmiCoder/cc-haha/releases/tags/v0.7.5 - the October 20 release notes: cross-session model delegation, the token-usage page redesign, the lean Agent profile, workspace document annotations, and the Gemini-on-OpenCode-Go, macOS fullscreen, and cache-hit fixes, fetched 2026-10-20
 - https://api.github.com/repos/NanmiCoder/cc-haha/releases/tags/v0.7.6 - the October 31 release notes: the native Android and iPhone apps with QR pairing over Cloudflare (mobile UI Chinese-only), sleep prevention while tasks run, scheduled-task management in chat, edit-and-resend, the OpenRouter preset, per-provider proxies, and the Agent Teams finalization fixes, fetched 2026-10-31

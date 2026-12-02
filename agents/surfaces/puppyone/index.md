@@ -1,7 +1,7 @@
 ---
 title: puppyone
 created: 2026-10-27
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, open-source, agent-context]
 readability: 3
@@ -84,6 +84,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-11-17 - Volatile re-verification on the pushed signal, release train unchanged at v0.4.4, and corrected the release-notes reading: v0.4.4's entry does carry written content, naming a Whiteboard feature with native login networking and proxy-aware sign-in through two PR titles, where the November 13 pass recorded the 0.4.x notes as build and mirror metadata only.
 - 2026-11-19 - Volatile re-verification on the pushed signal resolved per the default-branch ruling: pushed_at reads 2026-11-19 on side branches while the default branch's latest commit sits at 2026-11-11 (the v0.4.4 upload recovery), release train unchanged at v0.4.4.
 - 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live, and recorded v0.5.1 (November 28, the signed and notarized macOS build beside the first unsigned Windows bundle, its What's Changed naming the cross-platform Windows and Linux desktop architecture through PR titles) as the new latest release; the cloud pricing was restructured around Spaces (Free $0 with 5 cloud agent hours, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project Developer and Team plans retired), recorded in the Pricing section and a Price history row.
+- 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed November 30, 2026 (Apache-2.0, not archived), the release train unchanged at v0.5.1 (November 28).
 
 ## See also
 
@@ -94,7 +95,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 
 ## References
 
-- https://github.com/puppyone-ai/puppyone - repository, Apache-2.0, 1,331 stars and 124 forks as of 2026-10-27 (GitHub API)
+- https://github.com/puppyone-ai/puppyone - repository, Apache-2.0, 1,331 stars and 124 forks as of 2026-10-27 (GitHub API); re-fetched 2026-12-01 (pushed 2026-11-30, not archived)
 - https://raw.githubusercontent.com/puppyone-ai/puppyone/main/README.md - the desktop editor: formats, the agent connection table, Git tracking with redlines, the telemetry contract
 - https://www.puppyone.ai/ - the site's positioning and developer entry points (CLI, REST API, MCP, agent auth)
 - https://www.puppyone.ai/en/docs - the Context File System framing: connectors, access points, audit logs, distribution channels

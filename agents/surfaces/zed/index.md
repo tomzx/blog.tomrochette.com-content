@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -45,7 +45,7 @@ The engineering runs deep enough to swap graphics libraries mid-flight (the blad
 - **The trust file is not spotless**: a 2024 thread documented the editor downloading binaries and NPM packages without consent, and teams with strict egress policies remember.
 - Business at $30/seat still lacks SSO, SAML, and SCIM, documented as planned rather than shipped, as of 2026-10-06.
 - AI features trail the dedicated platforms; there is no Cursor-style cloud fleet here.
-- The licensing is mixed (the repository's root LICENSE file is Apache-2.0 while GitHub reports multiple licenses), so policy reviews take longer than the words "open source" suggest.
+- The licensing is mixed (there is no single root LICENSE file: LICENSE-GPL carries GPL version 3 and LICENSE-APACHE the Apache License 2.0 text, the README states the source is licensed primarily GPL-3.0-or-later with Apache-2.0 components where marked, and the GitHub API asserts no single license), so policy reviews take longer than the words "open source" suggest.
 
 ## Pricing
 
@@ -84,6 +84,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-11-22 - Volatile re-verification on the pushed and released signals: the repository pushed 2026-11-22 (not archived), the weekly train added v1.29.3 (November 20) above v1.29.2 with the v1.30.0-pre and v1.30.1-pre prereleases still on top, no release tracked at note level per this note's convention, and prices re-verified unchanged on the pricing page (Personal $0, Pro $10, Business $30; the page's other $5 figure is the Pro token-credit overage text, not a plan price).
 - 2026-11-22 - Added the MCP fact the feature matrix's MCP cell carried without a note trace: the MCP docs page (fetched this run) states Zed uses the Model Context Protocol to reach context servers with the Tools and Prompts features supported, so What it is now names MCP support and the docs page joins the references.
 - 2026-11-29 - Volatile re-verification on the pushed and released signals: the repository pushed 2026-11-29 (not archived), the weekly train shipped stable v1.30.2 (November 25, reduced GPU usage, a model picker for AI commit-message generation in the Git Panel, a hide-title-bar setting, GPT-6.1 Terra support, and faster scanning of large projects) with the v1.31.0-pre prerelease (thread-only model, profile, and thinking-effort choices in the agent pickers, an Ultrafast response speed for supported OpenAI models, and global agent skills in remote projects) above it, no release tracked at note level per this note's convention, and prices re-verified unchanged on the pricing page (Personal $0, Pro $10, Business $30).
+- 2026-12-01 - Volatile re-verification on the pushed signal, and corrected the licensing record the preflight flagged as unknown: the repository pushed December 1, 2026 (not archived), the weekly train unchanged at v1.30.2 (November 25); the root carries no single LICENSE file but LICENSE-GPL (GPL version 3) and LICENSE-APACHE (Apache License 2.0), with the README stating GPL-3.0-or-later primarily and Apache-2.0 components where marked, so the Cautions line that read a root Apache-2.0 LICENSE file now states the mixed record and the GitHub API's no-single-license reading.
 
 ## See also
 
@@ -96,7 +97,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 ## References
 
 - https://zed.dev/pricing - tiers, list+10% hosting, SSO status, re-verified 2026-11-19 (SSO, SAML, and SCIM still planned; prices unchanged since 2026-09-18; the Pro trial names GPT-6 Luna as its hosted model), re-verified again 2026-11-29 (Personal $0, Pro $10, Business $30 unchanged)
-- https://github.com/zed-industries/zed - repository scale and license, as of 2026-10-16, re-fetched 2026-11-19 (pushed 2026-11-19, not archived), re-fetched again 2026-11-29 (pushed 2026-11-29, not archived)
+- https://github.com/zed-industries/zed - repository scale and license, as of 2026-10-16, re-fetched 2026-11-19 (pushed 2026-11-19, not archived), re-fetched again 2026-11-29 (pushed 2026-11-29, not archived); re-fetched 2026-12-01 (pushed 2026-12-01, not archived; no root LICENSE file, LICENSE-GPL carrying GPL version 3 and LICENSE-APACHE the Apache License 2.0 text, the README stating GPL-3.0-or-later primarily with Apache-2.0 components where marked, the GitHub API asserting no single license) <!-- preflight-license: unknown -->
 - https://zed.dev/docs/ai/llm-providers - the BYOK provider list; the page routes provider setup through model-access paths (Zed-hosted models, API access, existing subscription, gateway, local model), re-verified 2026-11-15
 - https://zed.dev/docs/ai/mcp - MCP support for the Zed agent: Zed uses the Model Context Protocol to interact with context servers, Tools and Prompts supported, fetched 2026-11-22
 - https://news.ycombinator.com/item?id=40902826 - the 2024 auto-download consent thread

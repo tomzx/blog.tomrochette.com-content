@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -98,6 +98,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-11-19 - Volatile re-verification on the released signal, recorded the 1.147 release (November 18): Send Later scheduling of local chat requests, saved drafts, browser use against your default browser, decision-model-based model routers, HTML previews and native visuals in agent responses, customizable assisted-permission instructions, automation end dates, remotes shared as GitHub Environments, and the enterprise allowedHarnesses list permitting Claude and Codex alongside managed settings.
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live, and corrected the Local harness record against the 1.143 and 1.146 release notes: 1.143 made the Copilot harness the default for new sessions while the Local harness stayed available, and 1.146 deprecated it with removal in February 2027, where the Status prose and a Strengths bullet read that 1.143 retired it; the Copilot plans page re-verified the price ladder and credit totals unchanged.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the 1.148 release (November 25, published after the rotation pass fetched that day): faster chat response starts, active agents keeping their hosts awake, and a task getting its own Dev Container; 1.148.0 stands as the current stable above 1.147.0.
+- 2026-12-01 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 1, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 
 ## See also
 
@@ -112,7 +113,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - https://docs.github.com/en/copilot/get-started/plans - plan prices and AI credit allotments, re-verified 2026-10-20 (credit totals 1,500/7,000/20,000 unchanged, now itemized as base plus flex allowances)
 - https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github - the cloud agent and issue assignment (formerly /concepts/about-copilot-coding-agent, then /concepts/agents/cloud-agent/about-cloud-agent, moved)
 - https://github.blog/changelog/2026-09-03-reopening-copilot-business-and-enterprise-signups - the September 3, 2026 reopening announcement for self-serve Business and Enterprise sign-ups, and the prepaid-seat billing it introduced effective October 1, 2026
-- https://github.com/microsoft/vscode - MIT license and repository scale, as of 2026-10-16
+- https://github.com/microsoft/vscode - MIT license and repository scale, as of 2026-10-16; re-fetched 2026-12-01 (pushed 2026-12-01, not archived)
 - https://code.visualstudio.com/updates/v1_143 - the 1.143 release notes: the Copilot harness as the default for new sessions (the Local harness stays available, disabled only under enterprise policy requiring the Copilot harness), multi-model comparison, and worktree storage cleanup, fetched 2026-10-27 and re-fetched 2026-11-25
 - https://code.visualstudio.com/updates/v1_144 - the 1.144 release notes: Copilot Fusion GA with the 30% discount through November 30, cloud sessions and cloud automations, the Agent Host Protocol v1.0, computer use, assisted permissions GA, Copilot Memory, image generation, and connectors, fetched 2026-10-31
 - https://code.visualstudio.com/updates/v1_145 - the 1.145 release notes: remote-agent browser preview and remote canvases, mixed-harness nested sessions, cron schedules and custom agents for local automations, agent verbosity modes, attachments from anywhere with sandboxed read access, MCP app tools, managed MCP allowlist precedence, and the Local harness tool removals, fetched 2026-11-04

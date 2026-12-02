@@ -1,7 +1,7 @@
 ---
 title: Cate
 created: 2026-10-08
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source, canvas]
 readability: 3
@@ -79,6 +79,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-11-22 - Volatile re-verification on the released signal, recorded the beta train graduating to stable: v2.1.0 (November 20, shared workspace runtimes surviving restarts, encrypted device pairing over the local network or Cate Connect, SSH and WSL remote machines, an iPhone companion for chats, terminals, editors, browsers, and reviews on paired workspaces, terminal-based agents including Pi, and focus-free browser automation) and v2.1.1 (November 20, workspace-stability and canvas pan/zoom persistence fixes with related-panel agent context sharing) as the new latest stable releases, the first stable mobile surface; the default branch's latest commit sits at 2026-11-21.
 - 2026-11-25 - Volatile re-verification on the pushed signal, recorded stable v2.1.2 (November 22, Agent Review grouping edits by terminal and file with large diffs loaded in pages, browser panels deferring their first load until shown, a browser-panel scope for `cate browser tab list` and `--panel` on three more CLI commands, and Electron 45.4.1) as the new latest release, published after the previous pass fetched; the default branch merged a menus, navigation, and styling redesign on November 22 and reverted it on November 23, so the shipped 2.1.2 stands as described.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded stable v2.1.3 (November 28, terminal mouse input recovery after a reattach and panel title colors preserved while agents work) as the new latest release; the repository stands pushed 2026-11-29.
+- 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (13 answering 200): the release list unchanged with stable v2.1.3 on top and no beta train above it; the repository stands pushed November 30 and not archived.
 
 ## See also
 
@@ -89,7 +90,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 
 ## References
 
-- https://github.com/0-AI-UG/cate - repository and README (T3 Code chats, agent-aware terminals, worktree territories, the cate CLI, SSH and WSL), MIT license, 2,187 stars and 141 forks as of 2026-10-16
+- https://github.com/0-AI-UG/cate - repository and README (T3 Code chats, agent-aware terminals, worktree territories, the cate CLI, SSH and WSL), MIT license, 2,187 stars and 141 forks as of 2026-10-16; re-fetched 2026-12-01 (MIT badge and pitch unchanged, pushed 2026-11-30, not archived)
 - https://github.com/0-AI-UG/cate/releases - v2.1.1 (2026-11-20, workspace stability, canvas pan/zoom persistence, related-panel agent context) above v2.1.0 (2026-11-20, the beta train's stable graduation: shared runtimes, device pairing and Cate Connect, SSH and WSL remote machines, the iPhone companion, terminal-based agents including Pi, browser automation), fetched 2026-11-22
 - https://api.github.com/repos/0-AI-UG/cate/releases/tags/v2.1.0 - the November 20 stable release notes: shared workspaces, remote access and pairing, the iPhone companion, terminal agents, browser automation, wallpapers, and the one-time stable-upgrade import, fetched 2026-11-22
 - https://api.github.com/repos/0-AI-UG/cate/releases/tags/v2.1.1 - the November 20 patch notes: the Git-exit race and disconnect fixes, per-workspace canvas pan and zoom persistence, and related-panel agent context sharing, fetched 2026-11-22
@@ -99,4 +100,4 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - https://hn.algolia.com/api/v1/items/48265470 - the thread text and comment tree, fetched via the Algolia items API
 - https://github.com/ai-for-developers/awesome-ai-coding-tools - the awesome list that surfaced the candidate
 - https://api.github.com/repos/0-AI-UG/cate/releases/tags/v2.1.2 - the November 22 patch notes: the Agent Review speed-ups, deferred browser panel loads, the browser-panel scope for `cate browser tab list` with `--panel` on three more commands, and Electron 45.4.1, fetched 2026-11-25
-- https://api.github.com/repos/0-AI-UG/cate/releases?per_page=40 - v2.1.3 (2026-11-28, the terminal mouse-input recovery after reattach and the panel title colors preserved while agents work, connection compatibility version 2) as the latest release above v2.1.2, fetched 2026-11-29
+- https://api.github.com/repos/0-AI-UG/cate/releases?per_page=40 - v2.1.3 (2026-11-28, the terminal mouse-input recovery after reattach and the panel title colors preserved while agents work, connection compatibility version 2) as the latest release above v2.1.2, re-fetched 2026-12-01 with the list unchanged and no beta train above it

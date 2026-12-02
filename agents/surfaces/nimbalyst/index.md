@@ -1,7 +1,7 @@
 ---
 title: Nimbalyst
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -82,6 +82,7 @@ Not for terminal-first developers, and not for teams that need an independently 
 - 2026-11-22 - Volatile re-verification on the pushed signal, recorded v0.84.3 (November 21, new Codex sessions defaulting to GPT-6.2 Sol with Sol and Astra in the Codex picker, Electron 45, and macOS 13 Ventura as the new minimum with Monterey held at 0.84.2) atop the v0.84 pre-release train above stable v0.83.0; repaired this pass's status-chain drift by writing the v0.84.2 record (landed in Changes on 2026-11-19) into the Status paragraph beside v0.84.3.
 - 2026-11-25 - Volatile re-verification on the pushed signal, recorded pre-release v0.84.4 (November 23, phase toggles hiding sessions by phase in the agent mode session list, and extensions required to name a project when calling `sendPrompt` or a backend tool); stable stays at v0.83.0.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the v0.84 pre-release train graduating back to the stable tag as v0.84.5 (November 27, the roll-up of everything since v0.83.0: Git-panel branch switching with remote-only branches, Workstreams grouping peer sessions, and the collapse controls) as the new latest stable; the repository stands pushed 2026-11-29.
+- 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (10 answering 200): the release list unchanged with stable v0.84.5 on top and no pre-release above it; the HN footprint re-run at the same eleven threads with no third-party coverage; the repository stands pushed 2026-11-29 and not archived.
 
 ## See also
 
@@ -93,10 +94,10 @@ Not for terminal-first developers, and not for teams that need an independently 
 ## References
 
 - https://github.com/nimbalyst/nimbalyst - repository, README (visual editors, per-block diffs, session kanban with worktree isolation, task tracking, MCP widgets, extension SDK, iOS companion), MIT license, 1,908 stars and 304 forks as of 2026-10-16
-- https://api.github.com/repos/nimbalyst/nimbalyst - creation date 2025-10-30, language TypeScript, push date 2026-10-16, stars and forks as of 2026-10-16
+- https://api.github.com/repos/nimbalyst/nimbalyst - creation date 2025-10-30, language TypeScript, push date 2026-10-16, stars and forks as of 2026-10-16; re-fetched 2026-12-01 (pushed 2026-11-29, not archived)
 - https://nimbalyst.com/ - the product site: the editor list, the extension-system description (agent-registered providers), Teams free during beta, and the platform list
 - https://api.github.com/repos/nimbalyst/nimbalyst/releases - stable v0.83.0 (2026-11-10, Claude Fable 5.2, queued-message batching with author labels, login-shell PATH priority) above stable v0.82.8 (November 9, the roll-up with multi-project window moves and Claude in Chrome), with the v0.84 pre-release train running above it (v0.84.0 November 14, v0.84.1 November 15, v0.84.2 November 18, v0.84.3 November 21 with GPT-6.2 Sol as the Codex default and the macOS 13 minimum, re-fetched 2026-11-22)
-- https://hn.algolia.com/api/v1/search?query=nimbalyst&tags=story - the six self-submitted threads (best: 29 points December 2025; the 2026-04-30 open-source launch at 8 points), the empty-footprint evidence, fetched 2026-10-11
+- https://hn.algolia.com/api/v1/search?query=nimbalyst&tags=story - the six self-submitted threads (best: 29 points December 2025; the 2026-04-30 open-source launch at 8 points), the empty-footprint evidence, fetched 2026-10-11; re-run 2026-12-01: eleven threads, the same best at 29 points, no third-party coverage
 - https://docs.nimbalyst.com/ - the documentation index: the three modes (Files, Agent, Task), the MCP setup page, agent teams, worktrees, automations, and the Teams collaboration architecture (Cloudflare sync, per-team isolation), fetched 2026-10-11
 - https://api.github.com/repos/nimbalyst/nimbalyst/releases/tags/v0.84.4 - the November 23 pre-release notes: phase toggles in the agent mode session list and the project-naming requirement for extension `sendPrompt` and backend tool calls, fetched 2026-11-25
-- https://api.github.com/repos/nimbalyst/nimbalyst/releases?per_page=40 - stable v0.84.5 (2026-11-27, the roll-up of everything since v0.83.0: Git-panel branch switching including remote-only branches and branch creation, Workstreams grouping peer sessions, phase toggles, and collapse-all and expand-all) as the latest stable above the v0.84 pre-release train, fetched 2026-11-29
+- https://api.github.com/repos/nimbalyst/nimbalyst/releases?per_page=40 - stable v0.84.5 (2026-11-27, the roll-up of everything since v0.83.0: Git-panel branch switching including remote-only branches and branch creation, Workstreams grouping peer sessions, phase toggles, and collapse-all and expand-all) as the latest stable above the v0.84 pre-release train, re-fetched 2026-12-01 with the list unchanged
