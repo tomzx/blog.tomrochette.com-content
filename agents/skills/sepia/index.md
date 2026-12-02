@@ -1,7 +1,7 @@
 ---
 title: Sepia
 created: 2026-09-27
-updated: 2026-11-27
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, writing, humanizer, fiction]
 readability: 3
@@ -26,7 +26,7 @@ Install is `npx skills add Nanako0129/sepia -g` or a native plugin marketplace, 
 
 ## Status
 
-Active and early: 3,155 stars and 198 forks as of 2026-10-13, main holding at the v0.13.0 release (2026-11-03, still the latest tag), the repository's pushed date at 2026-11-25 on pull-request branch activity (PR #311, a docs change, opened that day), open issues and pull requests totalling seven as of 2026-11-27 (five issues and two pull requests; six as of 2026-11-16), created 2026-08-28.
+Active and early: 3,155 stars and 198 forks as of 2026-10-13, main one docs merge past the v0.13.0 release (2026-11-03, still the latest tag), the repository's pushed date at 2026-11-29 with PR #311 merged (a docs change: one calibration citation in the persona SKILL.md and one research-ledger row), open issues and pull requests totalling seven as of 2026-12-02 (five issues and two pull requests; six as of 2026-11-16), created 2026-08-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nanako0129/sepia&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ My disagreeable claim: most humanizer installs, sepia included, are plausibly wa
 - 2026-11-12 - Rotation re-verification: every cited URL re-fetched live and all claims held (the README with the same four operations and QwenPaw native packaging, the Hysen Labs review live on its November 11 snapshot, StoryScope still v6 and SlopShape still v3 at their recorded figures, the zero-HN search re-run with only unrelated stories), and the repo state re-verified unchanged (still pushed 2026-11-03, v0.13.0 still the latest tag, six open issues); no claims moved.
 - 2026-11-16 - Rotation re-verification: every cited URL re-fetched live and all claims held (the README with the same four operations and native packaging list, the Hysen Labs review live, StoryScope still v6 and SlopShape still v3, the zero-HN search re-run with only unrelated stories, the Reddit thread still 403), and the repo state re-verified unchanged (still pushed 2026-11-03, v0.13.0 still the latest tag, six open issues); no claims moved, with the Hysen Labs review URL now redirecting to its /projects path.
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched live and all claims held (the README with the same four operations and native packaging list, the Hysen Labs review live, StoryScope still v6 and SlopShape still v3, the zero-HN search re-run with only unrelated stories, the Reddit thread still 403), and main re-verified unchanged (still holding at v0.13.0 since 2026-11-03); the repository's pushed date moved to 2026-11-25 on pull-request branch activity (PR #311, a docs change, opened that day) and open issues and pull requests total seven.
+- 2026-12-02 - Volatile refresh: PR #311 (a docs change, one calibration citation in the persona SKILL.md and one research-ledger row) merged 2026-11-29, main's first move past the v0.13.0 release (still the latest tag), the pushed date now 2026-11-29 with open issues and pull requests at seven.
 
 ## See also
 
@@ -96,7 +97,7 @@ My disagreeable claim: most humanizer installs, sepia included, are plausibly wa
 
 ## References
 
-- https://api.github.com/repos/Nanako0129/sepia - 3,155 stars and 198 forks as of 2026-10-13, MIT, main holding at the v0.13.0 release with the pushed date at 2026-11-25 on pull-request branch activity, open issues and pull requests totalling seven as of 2026-11-27 (200, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27)
+- https://api.github.com/repos/Nanako0129/sepia - 3,155 stars and 198 forks as of 2026-10-13, MIT, main one docs merge past the v0.13.0 release with the pushed date at 2026-11-29 (PR #311 merged), open issues and pull requests totalling seven as of 2026-12-02 (200, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, re-fetched 2026-12-02)
 - https://api.github.com/repos/Nanako0129/sepia/releases/latest - v0.13.0 published 2026-11-03, the newest tag: the consolidated rules, the three papers (Peng et al. keep-test, Raiyan et al. time structure, Clark et al. consulted-no-rule), the check 8 validator refusal, the report-line and protected-quotation changes, and the scoped-run behavior (fetched 2026-11-07, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, still v0.13.0)
 - https://raw.githubusercontent.com/Nanako0129/sepia/main/README.md - operations, three-pass protocol, research ledger, per-platform verification limits (200, re-fetched 2026-10-25, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, same four operations and packaging list)
 - https://hysenlabs.com/en/projects/nanako0129-sepia - third-party editorial review (September 10, 2026) with critical sections on calibration and wrong-tool cases (200, re-fetched 2026-10-25, re-fetched 2026-11-12; re-fetched 2026-11-16, now a 301 to hysenlabs.com/projects/nanako0129-sepia, which serves 200; re-fetched 2026-11-27 at the /en/ address, 200)

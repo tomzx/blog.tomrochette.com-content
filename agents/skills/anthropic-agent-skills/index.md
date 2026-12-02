@@ -1,7 +1,7 @@
 ---
 title: Anthropic Agent Skills
 created: 2026-08-24
-updated: 2026-11-27
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, skills, anthropic, agent-extensions]
 readability: 3
@@ -19,13 +19,13 @@ Agent Skills is Anthropic's format for packaging reusable agent capabilities: a 
 A skill's frontmatter requires only `name` and `description`; the body holds instructions, and the folder can bundle scripts, references, and assets.
 Loading follows progressive disclosure: metadata (about 100 tokens per skill) sits in the system prompt, the body loads when the model decides the skill is relevant, and bundled files load only when referenced.
 **The same folder works across claude.ai paid plans, Claude Code (personal, project, enterprise, and plugin locations), and the API.**
-The `anthropics/skills` repository ships the spec, a template, and example skills under Apache 2.0, and since 2026-11-06 the production document skills (docx, pdf, pptx, xlsx) are Apache-2.0 too, their per-skill LICENSE.txt files moved in the repo's latest commit.
+The `anthropics/skills` repository ships the spec, a template, and example skills under Apache 2.0, and since 2026-11-06 the production document skills (docx, pdf, pptx, xlsx) are Apache-2.0 too, their per-skill LICENSE.txt files added in the repo's 2026-11-06 commit (18 per-skill LICENSE.txt files as of 2026-12-02).
 
 ## Status
 
 **Active and expanding.**
 Launched 2025-10-16; on 2025-12-18 Anthropic published the format as the open Agent Skills standard (agentskills.io), added organization-wide skill management, and opened a partner directory.
-The example repository shows 180.9k stars and 21.4k forks as of 2026-10-16 but only 64 commits as of 2026-11-17 (the newest, 2026-11-16, PR #2221, updated the docx, pptx, and xlsx skills again, a zipfile-unpack, zip -y, and validate.py and soffice.py fixes pass, the fifth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, and 11-14 doc-skills commits), which tells me it is a distribution artifact, not where the product is built.
+The example repository shows 180.9k stars and 21.4k forks as of 2026-10-16 (23.8k as of 2026-12-02) but only 65 commits as of 2026-12-02 (the newest, 2026-12-01, PR #2327, updating the claude-api skill for Claude Fable 5.2, API version 2026-10-21, and new guides, the sixth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, 11-14 doc-skills, and 11-16 doc-skills commits; before it, the newest was 2026-11-16, PR #2221, updated the docx, pptx, and xlsx skills again, a zipfile-unpack, zip -y, and validate.py and soffice.py fixes pass, the fifth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, and 11-14 doc-skills commits), which tells me it is a distribution artifact, not where the product is built.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/skills&type=date&theme=dark&legend=top-left" />
@@ -48,7 +48,7 @@ Claude Code iterates fast on top: custom commands were merged into skills, and s
 - The spec allows six frontmatter fields while Claude Code accepts roughly twenty (`context: fork`, `disable-model-invocation`, `hooks`, `model`, `paths`), so skills using them silently degrade outside Claude Code.
 - claude.ai upload and the Skills API hard-reject non-spec frontmatter, so a SKILL.md cannot carry Claude Code extensions onto those surfaces.
 - API skills require the code execution tool and run in Anthropic's container, up to 20 skills per request, which couples the format to Anthropic's runtime.
-- The repository ships no root license file, so GitHub detects no license there; the Apache-2.0 grant lives in the README and the per-skill LICENSE.txt files.
+- The repository ships no root license file, so GitHub detects no license there; the Apache-2.0 grant lives in the README and the per-skill LICENSE.txt files. (README read 2026-12-02: many skills open source under Apache 2.0 and the document skills also Apache 2.0; 18 per-skill LICENSE.txt files, the claude-api one a standard Apache License text, and still no root LICENSE file, so GitHub asserts no license) <!-- preflight-license: unknown -->
 
 ## Pricing
 
@@ -81,6 +81,7 @@ The claim I will defend: for most teams skills matter more than plugins or MCP s
 - 2026-11-17 - Volatile refresh on the repo's next push: commit 64 (2026-11-16, PR #2221) updated the docx, pptx, and xlsx skills again (zipfile unpack, zip -y, and validate.py and soffice.py fixes), the fifth content commit in the recorded lineage.
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched live and all claims held (the blog post, the engineering post, the Claude Code and API docs, and agentskills.io all live; the GitHub HTML page served 504 to this environment while the API verified the repository, main's newest commit still PR #2221 of 2026-11-16); no claims moved.
 - 2026-11-27 - Recorded Claude Code 2.1.332 adding the `PreSkillShellCommand` hook event, which fires as a skill or command loads and can refuse its inline shell commands, and skills from MCP servers in beta.
+- 2026-12-02 - Volatile refresh on the repo's first push since 2026-11-16, plus the preflight's unknown-license finding resolved: commit 65 (2026-12-01, PR #2327) updated the claude-api skill (Claude Fable 5.2, API version 2026-10-21, new guides), the sixth content commit; the license state re-read against the repository (no root LICENSE file, so GitHub asserts none, with the Apache 2.0 grant in the README's wording and 18 per-skill LICENSE.txt files) and the Cautions and Reference lines updated with the marker.
 
 ## See also
 
@@ -94,6 +95,6 @@ The claim I will defend: for most teams skills matter more than plugins or MCP s
 - https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills - progressive disclosure architecture, code execution, security guidance
 - https://code.claude.com/docs/en/skills - Claude Code surfaces: locations, bundled skills, spec versus extension frontmatter
 - https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - Claude Code's changelog (fetched 2026-11-27): the 2.1.332 entry adds the `PreSkillShellCommand` hook event, which can refuse a skill or command's inline shell commands as it loads, and skills from MCP servers in beta
-- https://github.com/anthropics/skills - example repo scale and license split, 180,927 stars as of 2026-10-13 (re-fetched 2026-11-12; re-fetched 2026-11-15, then 63 commits with last push 2026-11-14, PR #2217 updating the four document skills; re-fetched 2026-11-17, now 64 commits with last push 2026-11-16, PR #2221 updating the docx, pptx, and xlsx skills again)
+- https://github.com/anthropics/skills - example repo scale and license split, 180,927 stars as of 2026-10-13 (re-fetched 2026-11-12; re-fetched 2026-11-15, then 63 commits with last push 2026-11-14, PR #2217 updating the four document skills; re-fetched 2026-11-17, now 64 commits with last push 2026-11-16, PR #2221 updating the docx, pptx, and xlsx skills again); re-fetched 2026-12-02 through the authenticated API, now 65 commits with last push 2026-12-01, PR #2327 updating the claude-api skill, 23,810 forks, and no root license file (GitHub asserts none; the Apache 2.0 grant sits in the README and 18 per-skill LICENSE.txt files)
 - https://docs.claude.com/en/api/skills-guide - Skills API: container parameter, 20 skills per request, code execution requirement
 - https://agentskills.io/ - the extracted open standard and its client showcase
