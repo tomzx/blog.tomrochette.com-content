@@ -1,7 +1,7 @@
 ---
 title: Ordewell
 created: 2026-09-16
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, planner, multi-agent, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The planner's permissions are unusually explicit (ADR-0008): commands classify i
 ## Status
 
 Active, young, and small.
-As of 2026-11-29: 202 stars (as of 2026-10-14), 19 forks, 20 open issues and pull requests, created 2026-07-31, pushed 2026-11-28, latest release v0.14.18 on 2026-11-28, and about 13,000 npm downloads over the trailing month to 2026-11-29 across the `ordewell` and `@ordewell/cli` package names.
+As of 2026-12-02: 202 stars (as of 2026-10-14), 19 forks, 22 open issues and pull requests, created 2026-07-31, pushed 2026-12-02, latest release v0.14.18 on 2026-11-28, and about 12,100 npm downloads over the trailing month to 2026-12-02 across the `ordewell` and `@ordewell/cli` package names.
 v0.13.2 (2026-11-14) flagged an AI task whose attempt runs well past what the plan's finished AI tasks took (never under 30 minutes) or whose runner compacts its context on its own, advice the supervisor wakes on, with the runner re-receiving its brief after a compaction, retired the plan map from a task's first message in favor of briefs that name their own boundary and shared decisions, capped the planner's own reads per turn at ten calls or 60 KB by default with delegation asked for the rest, told runners to stop once their brief's done criterion holds, renamed `/handoff` to `/merge`, moved the daemon to contract 3 with a restart offer for older daemons, and added retries for transient provider errors (a 5xx, a 429, or a dropped connection).
 v0.13.1 followed the desktop announcement with per-window project switching and fixed the loop's AI check so its reported status is the verdict, failed when it confirms a problem and done only when it confirms none, closing the case where a review that found problems but reported done passed the loop and skipped the fix.
 v0.10.11 and v0.10.12 (both 2026-10-22) consolidated run and planner settings into one /settings surface with the one-value slash commands gone from the TUI and VS Code (the headless CLI keeps them), held a task_complete report until its turn closes so the tool reply reaches the runner before the verdict stops it, and kept a completion through a forced message and a message_undelivered exit so the runner's success is not discarded.
@@ -139,4 +139,4 @@ The disagreeable claim I will defend: the AI-written launch thread is not disqua
 - https://github.com/ordewell/ordewell/blob/main/docs/adr/planner-envelope/0008-planner-exploration-envelope.md - the auto/ask/refuse tiers, path confinement, and the denylist-not-sandbox concession (moved into the planner-envelope folder, re-fetched 2026-11-29)
 - https://raw.githubusercontent.com/ordewell/ordewell/main/docs/adr/planner-envelope/0036-the-planners-shell-sealed-runs-and-native-opt-in.md - sealed runs in place of refusals where the planner's sandbox can seal (fetched 2026-11-29)
 - https://news.ycombinator.com/item?id=49712276 - the launch thread: the AI-written exchange, the absorption objection, 56 points and 35 comments (re-fetched 2026-11-29)
-- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/@ordewell/cli - 6,828 downloads and the unscoped package 6,178 over the trailing month to 2026-11-29
+- https://api.npmjs.org/downloads/point/2026-11-02:2026-12-02/@ordewell/cli - 6,398 downloads and the unscoped package 5,726 over the trailing month to 2026-12-02

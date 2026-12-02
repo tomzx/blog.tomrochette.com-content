@@ -1,7 +1,7 @@
 ---
 title: It's a Plan
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, self-hosted, multi-agent, agpl]
 readability: 3
@@ -24,7 +24,7 @@ Andrii Poluosmak (the croffasia identity) maintains it under AGPL-3.0, except th
 ## Status
 
 Young, active, and climbing fast for its age.
-As of 2026-11-29: 963 stars (as of 2026-10-14), 369 forks, 83 open issues and pull requests, 62 contributors, created 2026-07-14, pushed 2026-11-29, 33 releases on a steady train, and 2,356 npm downloads over the trailing month to 2026-11-29 for @itsaplan/runner.
+As of 2026-12-02: 963 stars (as of 2026-10-14), 377 forks, 84 open issues and pull requests, 62 contributors, created 2026-07-14, pushed 2026-12-02, 33 releases on a steady train, and 2,322 npm downloads over the trailing month to 2026-12-02 for @itsaplan/runner.
 v1.13.0 (2026-11-24) brought repository issues onto the Community board: a connected GitHub, GitLab, Gitea, or Forgejo repository sends its issues to the board with one-way or two-way sync, label mapping, and copied comments; beside it came Slack direct-message notifications and Slack tools for agents, a `cancel_agent_run` MCP tool with runner 0.9.0 killing a stopped run's command, one side panel for AI chat and agent runs, and a reworked Docs tree, while Pro gained cancel and resume for runs, workflows started from the canvas or a webhook request, internal agents running a project's workflows behind an off-by-default Run workflows action, and Exa search tools.
 v1.11.0 (2026-11-14) added Pro Jira import (a Jira Cloud or Data Center project lands with its issues, comments, work logs, files, sprints, and custom fields, the hierarchy becoming initiatives and nested subtasks) and Pro HTTP tools for agents (team-created tools that call a service through a team credential, with fixed parameter values the agent never sees), while the Community edition gained calendar day and week modes with quick add, subtasks to eight levels that move with their parent, in-browser file previews for PDF, Word, Excel, PowerPoint, CSV, markdown, and text attachments, optional Web Push notifications, expiring public read-only links for documents, editable email templates, and background-job settings in God mode, fixed the medium advisory GHSA-4338-79jw-gf2w (a member with a weaker custom role could grant the default role to anyone, a second account included), and gave Pro workflow agent steps three outcomes: done, no result, or send back to an earlier agent.
 v1.12.0 (2026-11-19) added Pro Asana import (tasks, subtasks, sections, tags, custom fields, comments, dependencies, time entries, and files, with sections or a Status single-select becoming the columns and people matched by email or name) and wider Pro audit coverage (refused sign-ins with reasons, OAuth apps such as MCP clients, profile and label changes, and instance settings), while the Community edition gained color themes beside light and dark, emoji reactions on issue comments, Gitea and Forgejo pull-request links beside GitHub and GitLab, Kie and DataForSEO agent tools, and background agent runs: the run API and a run_ai_agent tool now queue a run and answer at once with its id, with get_agent_run reading the result when it ends.
@@ -126,5 +126,5 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - https://github.com/croffasia/itsaplan/releases/tag/v1.5.0 - the v1.5.0 notes: usage accounting, account deactivation, the subpath deployment mode, the better-auth security fix
 - https://api.github.com/repos/croffasia/itsaplan/releases/tags/v1.6.0 - the v1.6.0 notes: the agent invocation URL, expiring invites, allowed email domains, Microsoft 365 OAuth mail, the MCP client-visibility surface, and the breaking changes
 - https://news.ycombinator.com/item?id=49971516 - the 1-point, comment-free throwaway thread, the missing-community-footprint signal
-- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/@itsaplan/runner - 2,356 downloads over the trailing month to 2026-11-29 for the external-runner package
+- https://api.npmjs.org/downloads/point/2026-11-02:2026-12-02/@itsaplan/runner - 2,322 downloads over the trailing month to 2026-12-02 for the external-runner package
 - https://registry.npmjs.org/@itsaplan/runner/latest - the runner package at 0.9.0

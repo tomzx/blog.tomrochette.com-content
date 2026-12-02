@@ -1,9 +1,9 @@
 ---
 title: Agent Kanban
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, kanban, multi-agent, source-available, cloudflare]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, multi-agent, source-available, cloudflare]
 readability: 3
 audience_notes: >
   Engineers comparing agent-first task boards who need to know what the enforced review gate costs in ecosystem coupling.
@@ -77,6 +77,7 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 - 2026-11-08 - Rotation re-verification with every cited URL re-fetched live (repository README, task-lifecycle doc, API, releases, HN search): nothing material changed, with v1.13.4 still the newest tag, the last push still 2026-10-02, and the fork count corrected to 42.
 - 2026-11-13 - Recorded the push resumption on main (2026-11-12: a hono dependency bump, one commit) with the newest substantive commit now 2026-09-13, and refreshed counts (14 open issues); v1.13.4 still the newest tag, the release gap now nearly six months.
 - 2026-11-21 - Rotation re-verification with every cited URL re-fetched live (repository page, task-lifecycle doc, API, releases, HN search): nothing material changed, with v1.13.4 still the newest tag, the last push still 2026-11-13, and counts unchanged (42 forks, 14 open issues).
+- 2026-12-02 - Resolved the preflight license finding: the LICENSE file read and its terms stated from the text itself (FSL-1.1-ALv2, the Functional Source License 1.1 with an Apache 2.0 Future License: any purpose other than a Competing Use permitted, each version converting to Apache-2.0 on the second anniversary of its release, reported by GitHub as no SPDX assertion).
 
 ## See also
 
@@ -88,6 +89,7 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 ## References
 
 - https://github.com/saltbo/agent-kanban - README: architecture, the Realmroot and Enbor boundaries, lifecycle, skills, FSL license (fetched 2026-10-11)
+- https://raw.githubusercontent.com/saltbo/agent-kanban/main/LICENSE - the license text read 2026-12-02: the Functional Source License 1.1 with an Apache 2.0 Future License (FSL-1.1-ALv2) under a 2026 Saltbo copyright, any purpose other than a Competing Use permitted and each version converting to Apache-2.0 on the second anniversary of its release, which GitHub reports as no SPDX assertion <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/saltbo/agent-kanban/main/docs/architecture/task-lifecycle.md - the task lifecycle: compare-and-swap patches, claim provenance from verified bindings, the review gate, dependency rules
 - https://api.github.com/repos/saltbo/agent-kanban - stars, forks, dates, push date as of 2026-11-13
 - https://api.github.com/repos/saltbo/agent-kanban/releases - v1.13.4 (2026-05-19), the tagged-release gap re-confirmed 2026-11-13
