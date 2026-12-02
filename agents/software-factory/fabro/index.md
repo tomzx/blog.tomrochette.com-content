@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -21,7 +21,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-11-23 (no commit on main since 2026-11-21, the push a side branch), per the GitHub API as of 2026-11-29.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-11-23 (no commit on main since 2026-11-21, the push a side branch), per the GitHub API as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-11-14 - Refreshed the volatile lines (pushed 2026-11-13, nightly train at v0.415.0-nightly.0 of 2026-11-12); no material change.
 - 2026-11-21 - Volatile re-verification: pushed date refreshed to 2026-11-20 and the nightly train at v0.423.0-nightly.0 (2026-11-20); no material change.
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-23 (a side-branch push, main quiet since 2026-11-21) and the nightly train still at v0.423.0-nightly.0 (2026-11-20); no material change.
+- 2026-12-02 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) and all claims confirmed, including the nightly-only train (v0.423.0-nightly.0 still the newest tag, main unchanged), the pushed date (2026-11-23, a side-branch push), and the two self-submitted 7 and 6 point threads; no material change.
 
 ## See also
 
@@ -87,6 +88,6 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - https://github.com/fabro-sh/fabro - repository, feature table, example workflow, install methods, and license
 - https://docs.fabro.sh/getting-started/why-fabro - the problem framing, the DOT-graph model, and the verification layers
 - https://news.ycombinator.com/item?id=47652404 - the author's launch thread, analogs, and positioning
-- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train, v0.423.0-nightly.0 still newest as of 2026-11-29
+- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train, v0.423.0-nightly.0 still newest as of 2026-12-02
 - https://hn.algolia.com/api/v1/search?query=fabro&tags=story - the thin independent-discussion footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note

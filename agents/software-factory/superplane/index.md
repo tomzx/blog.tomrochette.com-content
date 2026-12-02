@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -21,7 +21,7 @@ The core is Apache-2.0 with integrations across source control, CI, cloud, obser
 
 ## Status
 
-Active: 7,709 stars as of 2026-10-14, 721 forks and 327 open issues as of 2026-11-29, pushed 2026-11-28 while main's newest commit is the 2026-11-27 custom-automation restoration (#9594), with the 2026-11-25 to 2026-11-27 batch unreleased (factory configuration as code #9527, workspace webhooks and webhook intake #9533, custom automations and stages #9547, runners moving tasks between stages #9565, an implementation-correctness check before merge #9455, and manual factory PR merging removed #9591), per the GitHub API as of 2026-11-29.
+Active: 7,709 stars as of 2026-10-14, 726 forks and 411 open issues as of 2026-12-02, pushed 2026-12-02, with v1.1.0 released 2026-12-02 as the second stable platform tag, cli/v1.1.0 a new CLI component tag beside runner v0.2.1 and fleet-manager v0.1.7, and main's newest commit the 2026-12-02 Codex-owner workspace sync fix (#9720) already unreleased past the tag, per the GitHub API as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superplanehq/superplane&type=date&theme=dark&legend=top-left" />
@@ -30,6 +30,7 @@ Active: 7,709 stars as of 2026-10-14, 721 forks and 327 open issues as of 2026-1
 </picture>
 
 **The positioning pivoted and the release story closed its loop: the January 2026 Show HN launched it as an open source DevOps control plane (21 points), the component train began as prereleases on 2026-10-13 and 2026-10-14 and moved past RC to stable runner tags at v0.2.1 beside fleet-manager v0.1.2 through v0.1.6, all published as container images, and v1.0.0 shipped 2026-10-27 as the first stable release, after an RC train that ran from v1.0.0-rc1 (2026-10-16) through rc9 in eleven days with a first CLI component at cli/v1.0.0-rc1 (2026-10-19).**
+**v1.1.0 (2026-12-02), the second stable platform tag, lands the formerly unreleased batch as shipped features: Factory as Code with workspace stages and automations held as YAML under `.superplane/`, edited on the board or exported, planned, and applied through the CLI and GitHub sync with automation IDs, run history, and schedules kept; custom automations with no organization opt-in that run manually, on a schedule, from webhooks (intake now generally available), or from task, workspace, or mixed triggers; custom board stages with inline rename and auto-advance; multi-repository tasks by default across GitHub and Bitbucket; a personal ChatGPT subscription for Codex runs with quota windows and remaining monthly credits shown in Settings; organization single sign-on through one OpenID Connect connection with SCIM 2.0 provisioning under an SSO license grant; and GitHub Enterprise Cloud on ghe.com with licensed Enterprise features granted per organization.**
 Its notes frame the loop this note reads it under: a task starts in Backlog, Implement runs the agent, Verify addresses pull request comments and status checks and re-runs failed checks with agent feedback, and the task reaches Done when the pull request merges.
 The repository now carries the software-factory topic and the website and docs sell one-shot routine engineering, which is the frame this note reads it under.
 
@@ -42,7 +43,7 @@ The repository now carries the software-factory topic and the website and docs s
 
 ## Cautions
 
-- **v1.0.0 is still the only stable platform tag twenty-five days later**: the first stable platform tag landed 2026-10-27 against daily main pushes (the newest main commit, a subscription-models fix of 2026-11-20, is unreleased), so tag-tracking self-hosters jump three months of main at once, and the stable train's own track record is one release; the component train holds at runner v0.2.1 and fleet-manager v0.1.7.
+- **The stable platform train is two releases old and still runs behind main**: v1.0.0 (2026-10-27) and v1.1.0 (2026-12-02) bracket five weeks of daily main pushes, so tag-tracking self-hosters still take weeks of main in one jump (the 2026-12-02 Codex-owner workspace sync fix is already unreleased past v1.1.0), and the stable train's own track record is two releases; the component train holds at runner v0.2.1 and fleet-manager v0.1.7 beside the new cli/v1.1.0 tag.
 - **Open-core split**: the /ee directory sits under a separate Enterprise Edition license, and GitHub cannot classify the result.
 - **Young platform surface**: 463 open issues and a January control-plane-to-factory pivot mean the docs story is still settling.
 - **It is broader than a factory**: workflow automation across observability and incidents puts it in workflow-platform territory too, which dilutes the factory comparison.
@@ -50,7 +51,7 @@ The repository now carries the software-factory topic and the website and docs s
 ## Pricing
 
 The engine is open source and free to self-host with community support.
-The website's plans (repriced between 2026-10-10 and 2026-11-13, as fetched 2026-11-13): Pay-as-you-go at $0 per month plus usage with 10 seats and up to 5 tasks in parallel, Starter at $20 per organization per month plus usage with unlimited parallel tasks, Team at $50 per user per month plus usage with up to 50 seats and bring-your-own API keys, and Enterprise custom with enterprise integrations, access controls, and priority support.
+The website's plans (repriced between 2026-10-10 and 2026-11-13, as fetched 2026-12-02): Pay-as-you-go at $0 per month plus usage with 10 seats and up to 5 tasks in parallel, Starter at $20 per organization per month plus usage with unlimited parallel tasks, Team at $50 per user per month plus usage with up to 50 seats and bring-your-own API keys, and Enterprise custom with enterprise integrations, access controls, and priority support.
 The former Business plan at $199 per organization per month with $50 shared monthly usage and the free OSS Projects tier no longer appear on the page.
 Usage bills through prepaid credits: provider rate plus 10 percent on SuperPlane-provided tokens, with no markup when you connect your own subscriptions or API keys.
 
@@ -88,6 +89,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-11-14 - Volatile re-verification: pushed date and open-issue count refreshed, the newest main commit now a merge-confidence running check (2026-11-13, unreleased), and no release past fleet-manager v0.1.7; no material change.
 - 2026-11-21 - Volatile re-verification: pushed date and counts refreshed (712 forks, 296 open issues), the newest main commit now the 2026-11-20 subscription-models fix for custom automations (unreleased), no release past fleet-manager v0.1.7, and the pricing page re-fetched unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom); no material change.
 - 2026-11-29 - Volatile re-verification: pushed date and counts refreshed (721 forks, 327 open issues), main's newest commit the 2026-11-27 custom-automation restoration, and the unreleased 2026-11-25 to 2026-11-27 batch recorded (factory configuration as code, workspace webhooks and webhook intake, custom automations and stages, runners moving tasks between stages, an implementation-correctness check before merge, manual factory PR merging removed); no release past fleet-manager v0.1.7 and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom).
+- 2026-12-02 - Recorded v1.1.0 (2026-12-02), the second stable platform tag: Factory as Code with workspace stages and automations as YAML under `.superplane/` applied through the CLI or GitHub sync, custom automations and custom board stages, generally available webhook intake, multi-repository tasks by default, personal ChatGPT subscriptions for Codex runs, OIDC plus SCIM single sign-on under an SSO license grant, and GitHub Enterprise Cloud support with per-organization Enterprise licensing; the only-stable-tag caution rewritten around the two-tag train with cli/v1.1.0 the newest component tag; resolved the preflight's unknown-license finding by reading the LICENSE file (Apache-2.0 with the `/ee` directory under the SuperPlane Enterprise Edition License) and marking its Reference line; counts refreshed (726 forks, 411 open issues), pushed date 2026-12-02, and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50 per user, Enterprise custom).
 
 ## See also
 
@@ -102,7 +104,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - https://github.com/superplanehq/superplane - repository, the Factory/Work order/Line/Automation/Run model, integrations, and topics
 - https://superplane.com - positioning as one-shot routine engineering work
 - https://docs.superplane.com/get-started/overview - the factory docs overview
-- https://github.com/superplanehq/superplane/blob/main/LICENSE - Apache-2.0 core with the /ee Enterprise Edition license
+- https://github.com/superplanehq/superplane/blob/main/LICENSE - Apache-2.0 core with the /ee Enterprise Edition license, read 2026-12-02 from the file itself (an Apache 2.0 grant headed by the /ee carve-out) <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=46793814 - the January 2026 Show HN as an open source DevOps control plane, 21 points
-- https://api.github.com/repos/superplanehq/superplane/releases - the release train: v1.0.0 (2026-10-27) the first stable platform tag, fleet-manager v0.1.7 (2026-10-28) the newest component tag, after the rc1-through-rc9 train and the v0.30.0 July tag (as of 2026-11-21)
+- https://api.github.com/repos/superplanehq/superplane/releases - the release train: v1.0.0 (2026-10-27) the first stable platform tag and v1.1.0 (2026-12-02) the second with its Factory as Code, custom automation, multi-repository, Codex subscription, SSO, and GitHub Enterprise Cloud notes, cli/v1.1.0 the newest component tag beside fleet-manager v0.1.7 (2026-10-28) and runner v0.2.1, after the rc1-through-rc9 train and the v0.30.0 July tag (as of 2026-12-02)
 - https://github.com/markoa - Marko Anastasov, SuperPlaneHQ and Semaphore cofounder

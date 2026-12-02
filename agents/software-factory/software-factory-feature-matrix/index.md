@@ -1,7 +1,7 @@
 ---
 title: "Software Factory Feature Matrix"
 created: 2026-08-29
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, comparison, software-factory, agentic-workflows]
 readability: 3
@@ -53,7 +53,7 @@ Zeroshot's independent reviewers are the closest neighbor, but the reviews are v
 
 **The narrow columns are candid**: SSSF's pi-only dependency versus the open agent matrix of Fluent and HAR is the single biggest reason to look past the founding member's headline ease.
 Ouroboros runs the other direction with 15 runtimes, the widest agent boundary in the category, paid for in evaluation tokens and beta churn.
-**Machinist narrows the boundary from the control-plane side: the controller never starts an agent, runner daemons dial out for preset-bounded jobs, script steps are gates an agent cannot skip, and the merge is a code-owned step gated on checks and accepted review, paid for in a redesign that moved again within a week (four harnesses, headless runs, default-on auto-merge).**
+**Machinist narrows the boundary from the control-plane side: the controller never starts an agent, runner daemons dial out for pipeline-bounded jobs (presets until the 2026-11-30 rename), script steps are gates an agent cannot skip, and the merge is a code-owned step gated on checks and accepted review, paid for in a redesign that moved again within a week (four harnesses, headless runs, default-on auto-merge).**
 The two graph-authored newcomers sit between the poles: Fabro's authorable DOT graphs are the widest process surface, paid for in nightly-only releases, and Zeroshot's fixed review loop is the tightest acceptance story, paid for in reviewer judgment rather than a deterministic gate and a four-core-harness roster with contributor-maintained adapters beside it.
 
 **The pattern has independent practitioner validation beyond this category's tools.**
@@ -94,7 +94,7 @@ The list's 2026-11-19 and 2026-11-23 commits resolve with no admissions: its san
 - Want the easiest code-owned loop on a single agent and will wire your own gates: Super Simple Software Factory.
 - Want a self-improving factory with a real final Tester and worktree isolation, pre-1.0 accepted: Fluent.
 - Want a fleet of coding agents on one repo with deterministic verification and evidence, keeping your agents: HAR.
-- Want a control plane that never starts agents, dial-in runners on your own machines, and preset-gated jobs that end in a reviewed pull request merged by code once checks pass (human merge by opt-out), early-access accepted: Machinist.
+- Want a control plane that never starts agents, dial-in runners on your own machines, and pipeline-gated jobs that end in a reviewed pull request merged by code once checks pass (human merge by opt-out), early-access accepted: Machinist.
 - Want vague briefs turned into verified code with the grading hidden from the worker, 15 runtimes and beta churn accepted: Ouroboros.
 - Want every change accepted by independent reviewer agents that can never approve their own work, on your existing Codex or Claude login: Zeroshot.
 - Want your process itself version-controlled as an authored graph with human gates and model routing, nightly releases accepted: Fabro.
@@ -140,6 +140,7 @@ The list's 2026-11-19 and 2026-11-23 commits resolve with no admissions: its san
 - 2026-11-22 - Moved three Machinist cells and one LoopForge cell on the 2026-11-22 volatile re-verifications: Machinist's agent-boundary cell to the four-harness roster with headless runs and the code-owned `machinist merge` step, its acceptance cell to the default preset's merge-once-checks-pass-and-review-accepts rule (`github.auto_merge` on by default, the opt-out leaving every pull request open), and its coding-agent cell to Claude Code, Codex, Antigravity, or Pi; LoopForge's coding-agent cell to the 2026-11-21 CodeBuddy optionalization (built-in templates and new roles still default to CodeBuddy while every picker accepts the other CLIs' models and scheduled prompts use the schedule's CLI); the boundary prose and the choosing bullet rewritten; no membership change.
 - 2026-11-25 - Moved HAR's pricing cell to the hosted team layer's Kerno Run credit pricing read on harhq.com (the Team plan at $400 per month gone, pay as you go at $1.00 a credit, Enterprise by contract, as of 2026-11-25); extended Zeroshot's delivery and isolation cells for the v17.1.1 versioned Helm chart installing a self-hosted target on Kubernetes; recorded the 2026-11-25 screening of the orchestration-flagged patched-codes/patchwork in the long-tail paragraph (a software-factory-kind ResolveIssue patchflow rejected on the CodeMachine dormancy precedent, main quiet since 2025-04-18) and the three vendor-agent listings of the same screening (Codex Cloud covered by the Codex note, Jules and the Copilot coding agent held out as vendor-hosted asynchronous agents and flagged to harnesses and executions) and the varun1505 2026-11-19 and 2026-11-23 additions in the long-tail paragraph (Andon below the bar on the Orbi coverage precedent, 5dive and codeden out of kind with orchestration and surfaces flags, the rest carrying); no membership change.
 - 2026-11-29 - Moved four LoopForge cells and two HAR cells and extended Zeroshot's delivery cell on the 2026-11-29 re-verifications: LoopForge's loop-owner, delivery, acceptance, and self-improvement cells to the v0.4.3 SOP-to-LOOP rename, LoopForge Local marked legacy, and the chat path's `mode=direct` merge; HAR's delivery cell to npm `latest` 1.31.0 beside the 2.0.0-next prereleases and its pricing cell's as-of date to the 2026-11-29 re-read (credit pricing unchanged); Zeroshot's delivery cell to the contributed Forgejo delivery adapter (v17.3.x); the loop-owner prose and choosing bullet moved to the LOOP vocabulary; no membership change.
+- 2026-12-02 - Moved two Machinist cells to the pipeline vocabulary on the 2026-11-30 rename of presets to pipelines (the agent-boundary and When-to-choose rows), with the legacy alias dated in the first.
 
 ## See also
 

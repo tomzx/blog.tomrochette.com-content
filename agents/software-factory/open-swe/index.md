@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-11-29, MIT, per the GitHub API as of 2026-11-29.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-02, MIT, per the GitHub API as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -30,7 +30,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&legend=top-left" />
 </picture>
 
-**The arc runs from framework to product: the March 2026 launch post sold Open SWE as an open-source framework capturing the internal-agent patterns of Stripe's Minions, Ramp's Inspect, and Coinbase's Cloudbot, and by November 2026 the README sells Robin, a software factory, with the rebrand carried through desktop releases (Robin Desktop v0.3.20 of 2026-11-21 the newest stable desktop tag, a nightly train above it), docs, and the CLI.**
+**The arc runs from framework to product: the March 2026 launch post sold Open SWE as an open-source framework capturing the internal-agent patterns of Stripe's Minions, Ramp's Inspect, and Coinbase's Cloudbot, and by November 2026 the README sells Robin, a software factory, with the rebrand carried through desktop releases (Robin Desktop v0.3.22 of 2026-12-01 the newest stable desktop tag after v0.3.21 of 2026-11-30, a nightly train above it), docs, and the CLI.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
 ## Strengths
@@ -74,6 +74,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-11-21 - Volatile re-verification: pushed date refreshed to 2026-11-21 and the newest stable desktop tag moved to Robin Desktop v0.3.19 (2026-11-17), grounded through the by-tag releases endpoint while the releases list stays a nightly wall; no other material change.
 - 2026-11-22 - Volatile re-verification: pushed date refreshed to 2026-11-22 and the newest stable desktop tag moved to Robin Desktop v0.3.20 (2026-11-21), grounded through the by-tag releases endpoint while the releases list stays a nightly wall; no other material change.
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-29 and Robin Desktop v0.3.20 (2026-11-21) still the newest stable tag, grounded through the by-tag endpoint (no v0.3.21) while the releases list stays a nightly wall; main's 2026-11-25 to 2026-11-29 commits are Robin review-navigation and trajectory-eval work with no loop change.
+- 2026-12-02 - Volatile re-verification: Robin Desktop moved twice past the v0.3.20 reading, to v0.3.21 (2026-11-30) and v0.3.22 (2026-12-01), both grounded through the by-tag endpoint (230 commits between v0.3.20 and v0.3.22, ending in the version bump, a signed run auth token compared on owner ids, and the approval panel above the tab page) while the releases list stays a nightly wall past desktop-v0.3.22-nightly; main's 2026-11-29 to 2026-12-02 commits are Robin Slack-thread and proactive check-in work, Grok 4.7 via LLM Gateway, the renamed robin Homebrew cask, and MDA native steering with no loop change; pushed date refreshed to 2026-12-02.
 
 ## See also
 
@@ -87,7 +88,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - https://github.com/langchain-ai/open-swe - the Robin README: the loop, deployment model, Deep Agents and LangGraph attribution, and the contribution policy
 - https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents - the March 2026 launch post: the Stripe, Ramp, and Coinbase pattern table, pluggable sandboxes, and the middleware design
 - https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md - the deployment guide: one-origin architecture, the Robin rebrand mechanics, and the repository trust model
-- https://api.github.com/repos/langchain-ai/open-swe/releases - the release train: Robin Desktop v0.3.20 (2026-11-21, by-tag) and the nightly desktop tags
-- https://api.github.com/repos/langchain-ai/open-swe/releases/tags/desktop-v0.3.20 - the stable desktop tag the releases list buries, published 2026-11-21
+- https://api.github.com/repos/langchain-ai/open-swe/releases - the release train: Robin Desktop v0.3.22 (2026-12-01, by-tag, after v0.3.21 of 2026-11-30) and the nightly desktop tags
+- https://api.github.com/repos/langchain-ai/open-swe/releases/tags/desktop-v0.3.22 - the stable desktop tag the releases list buries, published 2026-12-01 (230 commits after desktop-v0.3.20, ending in the 0.3.22 version bump, a signed run auth token with owner-id comparison, and the approval panel above the desktop tab page)
 - https://news.ycombinator.com/item?id=44838733 - the 111-point launch-day thread and its light discussion
 - https://docs.langchain.com/langsmith/python/managed-deep-agents-overview - the Managed Deep Agents runtime the README names as the deployment requirement, beta as of 2026-11-07

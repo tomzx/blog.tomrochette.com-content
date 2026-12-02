@@ -1,7 +1,7 @@
 ---
 title: "HAR"
 created: 2026-08-29
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, software-factory, harness, multi-agent, worktrees]
 readability: 3
@@ -21,7 +21,7 @@ It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-cap
 
 ## Status
 
-Active and shipping: 122 stars and 14 forks since creation on 2026-06-28, the train at v1.37.0 (2026-11-26) after v1.32.1 (2026-11-25), v1.30.0 (2026-11-20), v1.25.1 (2026-11-13), and v1.0.0 (2026-08-28, ten releases in the first week of September alone), a v2.0.0-next prerelease track beside it (next.7 on 2026-11-26), and the last main push on 2026-11-27 per the GitHub API as of 2026-11-29.
+Active and shipping: 122 stars and 14 forks since creation on 2026-06-28, the train at v1.42.0 (2026-11-30, the fifth release that day) after v1.37.0 (2026-11-26), v1.32.1 (2026-11-25), v1.30.0 (2026-11-20), v1.25.1 (2026-11-13), and v1.0.0 (2026-08-28, ten releases in the first week of September alone), a v2.0.0-next prerelease track beside it (next.11 on 2026-12-01), and the last main push on 2026-12-02 per the GitHub API as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=os-factory/har&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,8 @@ It carries a code of conduct, security policy, and a sponsor (Kerno, a runtime c
 The v1.25.2-through-v1.30.0 run (nine releases, 2026-11-15 to 2026-11-20) continues the same telemetry line and hands control to the slot: usage invariants with a check-usage sync gate and a usage-integrity line (v1.26.0 to v1.27.3, with otel-hook bumped 0.5.0 then 0.6.0 and Cursor usage carrying tokens), binding or changing a running slot's work unit (v1.28.0), a telemetry level chosen at onboarding that shows what HQ receives (v1.29.0), and a personal worktree on/off setting honoring HARNESS_USE_WORKTREE (v1.30.0).
 The v1.31.0-through-v1.32.1 run (2026-11-23 to 2026-11-25) is small and operational: pm2 is bundled and run directly instead of through npx (v1.31.0), the launcher pins a Node that satisfies the harness engines and `doctor` reports mismatches (v1.32.0), and v1.32.1 keeps every HQ sync request under the portal's size limit.
 The v1.33.0-through-v1.37.0 run (2026-11-25 to 2026-11-26) opens a factory-lines line: installed line gates offered after `har env verify` and a personal scope for factory lines (v1.34.0, v1.35.0), line gate runs recorded and factory lines synced to the portal (v1.36.0), a Kerno portal API key as the HQ connection (v1.37.0), and the harness no longer writing @AGENTS.md into CLAUDE.md (v1.33.0).
-**A v2 track is now published as prereleases: v2.0.0-next.3 through next.7 (2026-11-25 to 2026-11-26) carry Mission Control v2 and a reference ingest v2 receiver, one destination list sending records, proofs, and evidence to every receiver directly, and otel-hook as the only Claude Code source with the CLI speaking v2 only, while npm `latest` still reads 1.31.0 with 2.0.0-next.7 on `next` (as of 2026-11-29), so the 1.32-through-1.37 GitHub releases are not the npm default.**
+The v1.38.0-through-v1.42.0 run (five releases on 2026-11-30) deepens the factory-lines line: a gitignored stage overlay for personal lines (v1.38.0), personal lines resolved from the main checkout inside worktree slots (v1.39.0), `har line promote` moving a personal line to team scope (v1.40.0), line scope shown everywhere with the line list filterable by scope (v1.41.0), and `har line require` marking team lines as required (v1.42.0).
+**A v2 track is now published as prereleases: v2.0.0-next.3 through next.7 (2026-11-25 to 2026-11-26) carry Mission Control v2 and a reference ingest v2 receiver, one destination list sending records, proofs, and evidence to every receiver directly, and otel-hook as the only Claude Code source with the CLI speaking v2 only; next.8 through next.11 (2026-11-30 to 2026-12-01) harden the ingest (an evidence 501 no longer stalls an ingest queue, hosted receiver data sent only under the consent it was queued with, ingest v2 correctness, URL filters that update without a server round trip), stop agent telemetry on an HQ disconnect while dropping the 1.x cloud upload (otel-hook 0.14.1), and fix issues from the 2.0.0 acceptance run, while npm `latest` still reads 1.31.0 with 2.0.0-next.11 on `next` (as of 2026-12-02), so the 1.32-through-1.42 GitHub releases are not the npm default.**
 
 ## Strengths
 
@@ -57,7 +58,7 @@ The v1.33.0-through-v1.37.0 run (2026-11-25 to 2026-11-26) opens a factory-lines
 Apache-2.0, free, installable from npm with no license cost.
 You bring the coding agents and their subscriptions, and Mission Control runs locally on your machine.
 The core is free and Apache-2.0.
-**The hosted team layer is now branded Kerno Run and it no longer sells the per-seat Team plan (as of 2026-11-29, re-read unchanged): harhq.com describes Kerno Run as the team edition built on the same Apache-2.0 core, with the harness, gates, and contract identical and org workspaces, cost attribution, analytics, roles, alerts, and SSO added, priced pay as you go on credits at $1.00 a credit, where each verification run uses 0.2 credits and data ingestion uses 0.6 credits per million events kept for 12 months; Kerno Pro starts with a 14-day free trial with 100 credits, and Enterprise is billed by contract, with deployments in your own cloud account or VPC.**
+**The hosted team layer is now branded Kerno Run and it no longer sells the per-seat Team plan (as of 2026-12-02, re-read unchanged): harhq.com describes Kerno Run as the team edition built on the same Apache-2.0 core, with the harness, gates, and contract identical and org workspaces, cost attribution, analytics, roles, alerts, and SSO added, priced pay as you go on credits at $1.00 a credit, where each verification run uses 0.2 credits and data ingestion uses 0.6 credits per million events kept for 12 months; Kerno Pro starts with a 14-day free trial with 100 credits, and Enterprise is billed by contract, with deployments in your own cloud account or VPC.**
 The page no longer names HAR HQ or the Team and Enterprise figures this note recorded from 2026-09-18 through 2026-11-21, and it does not date the change or name the SAML, SCIM, and SLA terms the earlier tiers listed.
 
 ## Price history
@@ -100,6 +101,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-11-25 - Recorded the v1.31.0-through-v1.32.1 run (2026-11-23 to 2026-11-25): pm2 bundled and run directly instead of through npx (v1.31.0), a pinned Node that satisfies the harness engines with `doctor` reporting mismatches (v1.32.0), and HQ sync requests kept under the portal's size limit (v1.32.1); pushed date refreshed to 2026-11-25.
 - 2026-11-25 - Recorded the hosted team layer's rename to Kerno Run and its repricing on harhq.com: the Team plan at $400 per month with $100 monthly cloud credits is no longer offered, replaced by pay as you go at $1.00 a credit (0.2 credits per verification run, 0.6 credits per million ingested events), a Kerno Pro 14-day free trial of 100 credits, and Enterprise billed by contract; the Price history table gained its row.
 - 2026-11-29 - Recorded the v1.33.0-through-v1.37.0 run (2026-11-25 to 2026-11-26): factory lines with recorded line gate runs synced to the portal, a Kerno portal API key as the HQ connection, and @AGENTS.md no longer written into CLAUDE.md, beside the v2.0.0-next prerelease track (Mission Control v2, an ingest v2 receiver, otel-hook as the only Claude Code source) with npm `latest` still at 1.31.0; Kerno Run's credit pricing re-read on harhq.com unchanged; pushed date refreshed to 2026-11-27.
+- 2026-12-02 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the releases API, npm dist-tags, harhq.com, the docs site, the sponsor, and the demo) with no dead source; recorded the v1.38.0-through-v1.42.0 run (five releases on 2026-11-30: a gitignored stage overlay for personal lines, personal lines resolved from the main checkout inside worktree slots, `har line promote` to team scope, line scope shown and filterable, `har line require`) and the v2.0.0-next.8-through-next.11 ingest hardening (consent-bound hosted receiver data, telemetry stopped on an HQ disconnect, the 1.x cloud upload dropped, otel-hook 0.14.1, acceptance-run fixes) with npm `latest` still at 1.31.0 and `next` at 2.0.0-next.11; Kerno Run's credit pricing re-read on harhq.com unchanged; pushed date refreshed to 2026-12-02.
 
 ## See also
 
@@ -114,6 +116,6 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - https://github.com/os-factory/har - the repo, the `.har/` contract, and the verify-and-evidence model
 - https://harproject.dev - the documentation covering concepts, verification, MCP tools, and Mission Control
 - https://youtu.be/XKl4ZzWy7mQ - the introductory demo of the harness
-- https://github.com/os-factory/har/releases - the release cadence, v1.0.0 through v1.37.0 and the v2.0.0-next prereleases
+- https://github.com/os-factory/har/releases - the release cadence, v1.0.0 through v1.42.0 and the v2.0.0-next prereleases
 - https://kerno.io - the sponsor that tests runtime code for coding agents, grounding the verification emphasis
-- https://harhq.com - the hosted team layer's site, now titled Kerno Run, grounding the Team $400 per month and Enterprise custom tiers as of 2026-09-18 (re-verified unchanged through 2026-11-21) and the credit pricing read 2026-11-25 and re-read unchanged 2026-11-29
+- https://harhq.com - the hosted team layer's site, now titled Kerno Run, grounding the Team $400 per month and Enterprise custom tiers as of 2026-09-18 (re-verified unchanged through 2026-11-21) and the credit pricing read 2026-11-25 and re-read unchanged 2026-11-29 and 2026-12-02

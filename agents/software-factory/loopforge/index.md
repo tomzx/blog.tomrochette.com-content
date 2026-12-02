@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 891 forks and 511 open issues as of 2026-11-29, since creation on 2026-07-28, pushed 2026-11-29, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 875 forks and 595 open issues as of 2026-12-02, since creation on 2026-07-28, pushed 2026-12-02, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ Independent coverage is young and thin: a podcast walkthrough of the Compose ins
 v0.4.2 (2026-11-23) brings pure-AI decisions with custom CLI or API reviewers to assisted approval review.
 **v0.4.3 (2026-11-26) renames the SOP to LOOP across the product (Sub-LOOP nodes, the LOOP designer, built-in LOOPs) and ships what main carried on 2026-11-25: project-scoped sandbox credentials, shared execution machines with separate CLI model catalogs, Feishu and DingTalk chat bots with web-confirmed writes, and tokens for generic HTTP repositories, beside native sandboxes with per-machine repository caches; the same cycle marks LoopForge Local legacy.**
 Main past it (unreleased, 2026-11-27 to 2026-11-29) binds knowledge MCP services to workflow nodes and chat sessions, configures privileged Docker sandboxes from settings (off by default, a deliberate trust expansion for machines whose users are trusted), enables cgroup v2 delegation in privileged sandboxes, and spends most of its commits completing the English interface, per the commit history and deployment doc.
+The 2026-11-30 to 2026-12-02 unreleased batch (65 commits on main) adds conditional routing to workflows (PR #398), cron jobs that first fire at their first scheduled occurrence, online workspace root changes for runners, the GitHub CLI bundled in the default Docker images, `/api/assistant/tasks` marked legacy in favor of schedule-jobs, and member account disable and enable, with more English-interface completion, per the commit history.
 
 ## Strengths
 
@@ -77,6 +78,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-11-22 - Volatile re-verification: pushed date and counts refreshed (776 forks, 300 open issues), the release train unchanged (v0.4.1-rc.1, 2026-11-20, still the newest tag), the zero-HN search re-run and holding; recorded the 2026-11-21 CodeBuddy optionalization the README and deployment doc now carry (every model picker accepts the supported CLIs' models through CLI-prefixed IDs with CodeBuddy still the fallback default, scheduled prompts use the schedule's CLI, the platform runs without a CodeBuddy install or key once its workflows use others, and the production image bundles Codex, DeepSeek Harness, and by default CodeBuddy, optional on source builds), with the What-it-is roster line and the CodeBuddy caution rewritten.
 - 2026-11-25 - Recorded v0.4.2 (2026-11-23: assisted approval review with pure-AI decisions and custom CLI or API reviewers) as the newest tag and the unreleased main batch after it (project-scoped sandbox credentials, shared execution machines with separate CLI model catalogs, Feishu and DingTalk chat bots with web-confirmed writes, generic HTTP repository tokens); pushed date refreshed to 2026-11-25.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the deployment doc, the releases API, the product site, the explainx review, the HN search, and the varun1505 list) with no dead source; recorded v0.4.3 (2026-11-26) renaming the SOP to LOOP across the product and shipping the 2026-11-25 unreleased batch (project-scoped sandbox credentials, shared execution machines, the Feishu and DingTalk bots, generic HTTP repository tokens, native sandboxes), LoopForge Local marked legacy, the chat path's `mode=direct` merge into a shared branch, and the unreleased main batch after it (knowledge MCP services bound to nodes and sessions, privileged sandboxes configurable from settings, cgroup v2 delegation, English-interface completion); the note's vocabulary moved from SOP to LOOP and a direct-merge caution added; pushed date refreshed to 2026-11-29.
+- 2026-12-02 - Volatile re-verification: counts refreshed (875 forks, 595 open issues), pushed date 2026-12-02, and the unreleased 2026-11-30 to 2026-12-02 batch recorded (conditional workflow routing, cron first-fire at the first scheduled occurrence, online workspace root changes, the GitHub CLI bundled in the default Docker images, `/api/assistant/tasks` marked legacy, member account disable and enable) with no release past v0.4.3; resolved the preflight's unknown-license finding by reading the LICENSE file (MIT terms headed by the third-party-components notice) and marking its Reference line.
 
 ## See also
 
@@ -89,7 +91,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 
 - https://github.com/Tencent/LoopForge - repository, the chat-plus-LOOP model, executor roster, and license (GitHub API, as of 2026-11-29)
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/README.md - the LOOP node kinds, built-in LOOPs, the `mode=direct` delivery, the executor table's CLI-prefixed model IDs, LoopForge Local marked legacy, FAQ positioning against Dify and n8n, and the trendshift badge (the v0.4.3 README fetched 2026-11-29)
-- https://raw.githubusercontent.com/Tencent/LoopForge/main/LICENSE - the MIT grant with the third-party-components preamble
+- https://raw.githubusercontent.com/Tencent/LoopForge/main/LICENSE - the MIT grant with the third-party-components preamble, read 2026-12-02 from the file itself (MIT terms headed by Tencent's notice that listed third-party components keep their own licenses, which is why GitHub asserts no standard license) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/docs/deployment.md - the deployment runbook: pinned image, first-use CLI installs, the managed updater's SRI checks, the bundled-CLI list, the Choosing-an-executor section's CodeBuddy defaults, the socket-is-root paragraph, and the privileged-sandbox setting (fetched 2026-11-29)
 - https://api.github.com/repos/Tencent/LoopForge/releases - the release train, v0.4.3 (2026-11-26) newest as of 2026-11-29
 - https://loopforge.cn - the product site (Chinese): MIT, self-deployable, a self-evolving cloud delivery platform, cloud sandboxes, shared sessions, gated workflows
