@@ -1,7 +1,7 @@
 ---
 title: Sourcery
 created: 2026-08-30
-updated: 2026-11-18
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-review, ai-review, developer-tools]
 readability: 3
@@ -85,6 +85,7 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 - 2026-11-05 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, the FAQ's usage caps, and the PyPI state all unchanged (1.46.0 still latest, 23 releases); corrected the repo-liveness evidence (main quiet since September 17, the later pushed dates side branches, the 1.46.1 beta series unreleased on PyPI) and recorded the homepage customer strip growing to eight logos with Red Hat and the Linux Foundation beside the Department of Justice.
 - 2026-11-11 - Volatile re-verification: the push moved to November 10, still a side branch with main quiet since September 17 and 1.46.0 still the latest PyPI release; nothing else changed.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, the Perfectionist positioning, the FAQ's usage caps, the HN items, and the PyPI state all unchanged (1.46.0 still latest, main quiet since September 17, the last push still November 10 on a side branch); the unreleased 1.46.1 beta series has grown from v1.46.1b7 to v1.46.1b54.
+- 2026-12-02 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, the Perfectionist positioning, the SOC 2 Type II statement, the eight-logo customer strip with Red Hat and the Linux Foundation, the FAQ's usage caps (diff characters, five automatic re-reviews per PR), the HN items, and the PyPI state all unchanged (1.46.0 still latest, 23 releases, main quiet since September 17, the last push still November 10 on a side branch, the beta tags still ending at v1.46.1b54); no factual drift.
 
 ## See also
 
@@ -96,11 +97,11 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 
 ## References
 
-- https://github.com/sourcery-ai/sourcery - repo, 1,875 stars, MIT, pushed_at November 10, 2026 on side branches, main's latest commit September 17, 2026, the 1.46.1 beta tags now running to v1.46.1b54 (GitHub API, as of 2026-10-11; re-checked 2026-10-20, 2026-10-22, 2026-10-25, 2026-11-05, 2026-11-11, and 2026-11-18)
-- https://sourcery.ai/ - product page, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18 (the Perfectionist positioning, auto-approve, and SOC 2 Type II statement stand; the customer strip grew to eight logos with Red Hat and the Linux Foundation on the later fetch, still displayed 2026-11-18)
-- https://sourcery.ai/pricing/ - tiers as of 2026-10-11, re-fetched unchanged 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18
-- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, self-hosting (the former Product/Plans page redirects here), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18 (the diff-character budget and the five-re-review cap stand)
-- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 23 releases, still at 1.46.0 (September 17, 2026), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18
-- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18
-- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18
-- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, and 2026-11-18
+- https://github.com/sourcery-ai/sourcery - repo, 1,875 stars, MIT, pushed_at November 10, 2026 on side branches, main's latest commit September 17, 2026, the 1.46.1 beta tags now running to v1.46.1b54 (GitHub API, as of 2026-10-11; re-checked 2026-10-20, 2026-10-22, 2026-10-25, 2026-11-05, 2026-11-11, 2026-11-18, and 2026-12-02)
+- https://sourcery.ai/ - product page, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the Perfectionist positioning, auto-approve, and SOC 2 Type II statement stand; the customer strip grew to eight logos with Red Hat and the Linux Foundation on the later fetch, still displayed 2026-11-18)
+- https://sourcery.ai/pricing/ - tiers as of 2026-10-11, re-fetched unchanged 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
+- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, self-hosting (the former Product/Plans page redirects here), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the diff-character budget and the five-re-review cap stand)
+- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 23 releases, still at 1.46.0 (September 17, 2026), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
+- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
+- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
+- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
