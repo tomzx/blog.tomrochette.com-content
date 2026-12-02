@@ -1,7 +1,7 @@
 ---
 title: CodeNomad
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, opencode, desktop, session-cockpit, open-source]
 readability: 3
@@ -79,6 +79,7 @@ My disagreeable claim: two serious cockpits around one harness is the correct ma
 - 2026-11-22 - Volatile re-verification on the pushed signal, stable v1.1.0 unchanged with the v1.1.0-dev daily train building through November 22 (window-owned tab fixtures, workspace-record cleanup on window close, pending-badge seeding through native events); the repository stands pushed 2026-11-22 and not archived.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded stable v1.2.0 (November 28, multiple CodeNomad servers in one window, conversation permissions, live voice input and talk, Missions on native OpenCode Automations, OpenCode 2.4.2 browser tools in desktop previews, and responsiveness gains) as the new latest stable above v1.1.0, the daily train re-tagged v1.2.0-dev building through November 29; the repository stands pushed 2026-11-29 and not archived.
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (9 answering 200): recorded stable v1.2.1 (November 30, session-list fixes restoring access to nested conversations hit by a refresh error, shell-mode commands shown in the transcript, smaller desktop installers, remote OpenCode runtime management in Settings, and OpenCode 2.4.3 recommended above the 2.4.2 minimum) as the new latest stable above v1.2.0, with a v1.2.1-alpha pre-release train building since December 1; retired v1.1.0's stale new-latest clause in the Status chain; the npm month ending November 30 read 956 downloads against 881 the month before; the HN search re-run with the same absence; the repository stands pushed December 1 and not archived.
+- 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the stable train unchanged at v1.2.1 (November 30) with a v1.2.1-dev-20261201 build and three v1.2.1-alpha-20261201 prerelease tags (December 1 and 2) above it.
 
 ## See also
 

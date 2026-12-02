@@ -1,7 +1,7 @@
 ---
 title: JetBrains IDEs
 created: 2026-08-23
-updated: 2026-11-21
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, jetbrains]
 readability: 3
@@ -87,6 +87,7 @@ Not for anyone who needs an open editor or a large community ecosystem.
 - 2026-11-08 - Rotation re-verification, all cited URLs re-fetched live: the junie.jetbrains.com page exposed both plan figures again ($8.33 and $25.00, 10 and 35 AI Credits, Junie Lite), the ladder re-observed unchanged; helgilibrary.com now serves a site-wide 403 bot wall (the root included) to non-browser fetches, so the statutory-figures citation stands with the wall recorded, and the 596-point thread and the Air posts stand unchanged.
 - 2026-11-15 - Out-of-rotation re-verification after the matrix alignment check found the AGENTS.md cell tracing to nothing in this note: recorded Junie's AGENTS.md support (project-root AGENTS.md or `.junie/AGENTS.md`, the legacy `.junie/guidelines.md` still read, global `~/.junie/AGENTS.md` supported), verified against the Junie docs and the AI Assistant help page fetched this run, grounding the matrix cell.
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the junie.jetbrains.com page rendered its marketing shell without the plan figures again (the free-to-start pitch now naming Junie CLI and Junie Local), so the $8.33 and $25.00 ladder stands dated 2026-11-08, and the guidelines docs (redated November 19) and the AI Assistant help page restate the AGENTS.md discovery order this note records; the Air announcement, the Air Governance GA post ($20 Business plan unchanged), the Junie launch post, and the three threads (596, 317, and 78 points) stand; helgilibrary.com still serves its site-wide 403 bot wall, the citation standing with the wall recorded.
+- 2026-12-02 - Rotation re-verification, all eleven cited URLs re-fetched live: the 2025-results thread still reads 596 points as of 2026-12-02 (86 top-level comments); no content change.
 
 ## See also
 

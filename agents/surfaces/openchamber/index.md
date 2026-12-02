@@ -1,7 +1,7 @@
 ---
 title: OpenChamber
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
 readability: 3
@@ -94,6 +94,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-11-22 - Volatile re-verification on the released signal, recorded v2.8.0 (November 22, Leads that run a direction of work through their own sessions with a one-reply brief and digest, the OpenCode Server shared-service mode, Show notes, Run in terminal, Office attachments as original files, code-fragment comments, per-project secrets, Android share-into and Quick Settings starts, and the security-tightening pass) as the new latest release.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded v2.8.1 (November 26, grouped chat activity as the new default with replaced replies folding into one line, and the merged Git panel with inline diffs) as the new latest release above v2.8.0; repaired the Status chain's stale tail, which still read commits landing October 20, now November 29.
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (22 answering 200): recorded v2.8.2 (November 30, a much faster startup with faster session reloads and switching, the model and thinking level kept when switching between agents, reviewed-file marks shared between Changes and Walkthrough, provider removal in Settings, sessions awaiting a permission, question, or page moving up in the sidebar, lead sessions marked in the tab bar, and HTTP sign-in prompts in the browser panel) as the new latest release above v2.8.1; the repository stands pushed December 1 and not archived.
+- 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the release train unchanged at v2.8.2 (November 30).
 
 ## See also
 

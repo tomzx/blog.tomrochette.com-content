@@ -1,7 +1,7 @@
 ---
 title: Windsurf
 created: 2026-08-23
-updated: 2026-11-22
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, cognition, devin]
 readability: 3
@@ -88,6 +88,7 @@ Not for new adoption: picking a brand mid-retirement means betting on one compan
 - 2026-11-08 - Rotation re-verification, all cited URLs re-fetched live: the redirect chain re-confirmed by header, the Devin Desktop docs, both Cognition posts, the funding report, and all three threads stand, and the devin.ai/pricing route served 200 with the tier ladder unchanged (Free $0, Pro $20, Max $200, Team $80 plus $40 per full dev seat, SWE-2 still advertised), so the ladder stands re-observed 2026-11-08.
 - 2026-11-16 - Rotation re-verification, all cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com 308 to devin.ai/desktop, docs.windsurf.com 308 through /windsurf/getting-started), the Devin Desktop docs and both Cognition posts live, the funding report and all three threads (1,055, 672, and 667 points) stand, and the devin.ai/pricing route served 200 with the tier ladder unchanged (Free $0, Pro $20, Max $200, Team $80 plus $40 per full dev seat, SWE-2 still the latest model), so the ladder stands re-observed 2026-11-16.
 - 2026-11-22 - Rotation re-verification, all cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com 308 to devin.ai/desktop, docs.windsurf.com landing on docs.devin.ai/desktop/getting-started at 200), the Devin Desktop docs, both Cognition posts, the funding report, and all three threads (1,055, 672, and 667 points) stand; the devin.ai/pricing route served 200 with the four headline tier prices unchanged (Free $0, Pro $20, Max $200, Team $80, SWE-2 still advertised) but the Teams plan's $40/month per-full-dev-seat add-on no longer stated anywhere on the page, the plan now reading $80/month with up to 100 users and centralized billing, recorded in Pricing and Price history.
+- 2026-12-02 - Re-cited the Bloomberg funding report at its own URL after The Edge Malaysia's syndicated copy went dead (a 307 to its 404 page); the Bloomberg page answers 403 to scripted curl and was read in full through the web fetch path.
 
 ## See also
 
@@ -101,7 +102,7 @@ Not for new adoption: picking a brand mid-retirement means betting on one compan
 - https://cognition.com/blog/introducing-devin-desktop - the June 2, 2026 rebrand announcement
 - https://docs.devin.ai/desktop/getting-started - current product docs as Devin Desktop (package, harness, ACP, Cascade docs), now also the redirect target of docs.windsurf.com (308 through /windsurf/getting-started), re-fetched 2026-11-22
 - https://devin.ai/pricing - the Devin tier prices re-observed on 2026-11-22: the four headline prices unchanged from the 2026-09-20 baseline ($0, $20, $200, $80/month), the Teams plan's $40/month per-full-dev-seat line no longer stated (up to 100 users and centralized billing in its place), and SWE-2 still advertised as the latest model; the page also advertises Pro naming frontier models from OpenAI, Claude, Gemini, and SpaceXAI; markdown fetches 404ed on 2026-10-10, 2026-10-11, and 2026-10-22, and served 200 with the same ladder on 2026-10-12, 2026-11-01, 2026-11-08, 2026-11-16, and 2026-11-22
-- https://theedgemalaysia.com/node/816527 - Bloomberg's report via The Edge Malaysia, the $1 billion round at a $47 billion valuation, September 2, 2026
+- https://www.bloomberg.com/news/articles/2026-09-02/ai-startup-cognition-set-to-raise-around-1-billion-at-a-47-billion-value - Bloomberg's September 2, 2026 report (filed September 1 CST), the $1 billion round at about a $47 billion valuation; re-cited 2026-12-02 after The Edge Malaysia's syndicated copy began redirecting to its 404 page, read in full through the web fetch path because the page answers 403 to scripted curl
 - https://news.ycombinator.com/item?id=44536988 - the July 2025 deal-collapse and CEO-to-Google thread
 - https://news.ycombinator.com/item?id=44673296 - the early-employee equity dispute thread
 - https://news.ycombinator.com/item?id=43900877 - the May 2025 $3 billion agreement thread

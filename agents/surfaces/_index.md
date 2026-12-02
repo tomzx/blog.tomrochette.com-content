@@ -23,6 +23,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Kiro](kiro/index.md) - AWS's spec-driven agentic IDE, credits-metered, from a 50-credit free tier to $200/month.
 - [Nimbalyst](nimbalyst/index.md) - the MIT visual workspace where you and Claude Code or Codex edit the same markdown, diagrams, and code, every agent change a per-block diff.
 - [OpenChamber](openchamber/index.md) - the MIT open-source session cockpit around OpenCode, worktrees and multi-model fusion included.
+- [OpenDesign](opendesign/index.md) - the Apache-2.0 local-first design agent workspace where the coding-agent CLIs on your PATH become the design engine through skills, a read-only MCP server, and a DESIGN.md brand contract, with a credit-metered Go ladder behind it.
 - [puppyone](puppyone/index.md) - the Apache-2.0 local-first desktop editor where coding CLIs and general agents work in one plain folder under Git-tracked redlines, with an Early Access cloud context file system behind it.
 - [px0](px0/index.md) - the MIT browser IDE for reviewing AI-generated code, one static Go binary over PR diffs and instant search, handing fixes to your own harnesses.
 - [Roo Code](roo-code/index.md) - the Cline-fork VS Code extension that sunset itself in May 2026 to chase cloud agents.
@@ -66,3 +67,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-10-23 - Added Waku.
 - 2026-10-27 - Added puppyone.
 - 2026-11-17 - cc-haha's one-liner corrected to source-available after the member note's license correction (the Community Source License 1.0 adopted 2026-10-15); no membership change.
+- 2026-12-02 - Added OpenDesign.

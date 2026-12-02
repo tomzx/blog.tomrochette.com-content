@@ -1,7 +1,7 @@
 ---
 title: Visual Studio 2026
 created: 2026-10-06
-updated: 2026-11-19
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, windows]
 readability: 3
@@ -77,6 +77,7 @@ Not for cross-platform teams, and not for anyone who wants an open client or pre
 - 2026-11-06 - Rotation re-verification, all six cited URLs re-fetched live: recorded 18.11.2 (October 25, IntelliSense error strings, three security advisories, the Blazor WebAssembly F5 known issue) and 18.11.3 (October 29, security advisories including certificate validation) as the servicing releases above 18.11.1; the subscription ladder re-verified unchanged, the Copilot feature docs, the GA post, and the RAM thread (26 points) all stand.
 - 2026-11-14 - Rotation re-verification, all six cited URLs re-fetched live: recorded the November update 18.12.0 (November 10) as the current feature update, with the new Copilot Chat experience now default for eligible accounts (session modes, multiple chat tabs, trusted paths), AGENTS.md at the solution root and organization custom instructions reaching sessions through AI Customization, per-skill controls, MCP server management, AI Git conflict resolution, and Copilot Change Groups for pull-request review; the subscription ladder re-verified unchanged, and the Copilot docs, the GA post, and the RAM thread stand.
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: recorded the 18.12.1 servicing release (November 17, top bug fixes including the Hot Reload failure on executable launch profiles) above 18.12.0; the subscription ladder re-verified unchanged, and the Copilot docs, the GA post, and the RAM thread stand.
+- 2026-12-02 - Rotation re-verification, all six cited URLs re-fetched live: the release notes read this run still close the 2026 train at 18.12.1 (November 17) above 18.12.0 (November 10), no servicing release since.
 
 ## See also
 

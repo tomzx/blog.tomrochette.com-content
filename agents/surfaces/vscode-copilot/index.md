@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-01
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -99,6 +99,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live, and corrected the Local harness record against the 1.143 and 1.146 release notes: 1.143 made the Copilot harness the default for new sessions while the Local harness stayed available, and 1.146 deprecated it with removal in February 2027, where the Status prose and a Strengths bullet read that 1.143 retired it; the Copilot plans page re-verified the price ladder and credit totals unchanged.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the 1.148 release (November 25, published after the rotation pass fetched that day): faster chat response starts, active agents keeping their hosts awake, and a task getting its own Dev Container; 1.148.0 stands as the current stable above 1.147.0.
 - 2026-12-01 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 1, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
+- 2026-12-02 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 2, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 
 ## See also
 

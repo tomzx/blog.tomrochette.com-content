@@ -1,0 +1,101 @@
+---
+title: OpenDesign
+created: 2026-12-02
+updated: 2026-12-02
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
+readability: 3
+audience_notes: >
+  Engineers and technical leads who want the coding-agent CLI they already run to produce design artifacts (prototypes, decks, images, motion) instead of adopting another agent product, and anyone tracking the agent workspaces that wrap the CLIs you already pay for.
+  Assumes you know what a coding-agent CLI, MCP, and BYOK mean.
+---
+
+OpenDesign is a free, Apache-2.0, local-first design agent workspace that turns the coding-agent CLIs already on your PATH into the design engine behind prototypes, websites, decks, images, and motion graphics.
+
+**Its bet is that the agent is not the product: the `claude`, `codex`, or `cursor-agent` you already pay for becomes a designer through skills, an MCP server, and a design-system contract, and the workspace is the surface where the team reviews what it made.**
+
+## What it is
+
+A desktop app for macOS (Apple Silicon and Intel) and Windows x64, with no prebuilt Linux artifact (tracked in issue #4368), plus Docker, Sealos, and from-source installs; the nexu-io organization publishes it as open-source TypeScript under Apache-2.0, and bundled skills and templates keep their own licenses.
+It ships no agent of its own: the coding-agent CLIs on your PATH (Claude Code, Codex CLI, Cursor, VS Code and GitHub Copilot, OpenCode, OpenClaw, Antigravity, Cline, Trae, Kimi CLI, Kiro, Pi, Mistral Vibe, Hermes Agent, and more) are the engine, reached through per-agent install scripts (`od mcp install <agent>`), a stdio MCP server that is read-only by default and binds to 127.0.0.1, and one native runtime adapter (DeepSeek Harness).
+Every render reads the active package's `DESIGN.md` as the brand contract; the repository ships 151 design-system packages, 100 or more functional skills, a separate rendering-template catalog, and a plugin model where plugins carry workflows, skills carry agent behavior, templates carry rendering blueprints, and design systems carry the brand.
+A BYOK proxy exposes Anthropic, OpenAI, Azure, Google, Ollama, and SenseAudio endpoints under `/api/proxy/.../stream` when no CLI is installed, and the artifacts are HTML and CSS you hand back to an engineering agent, or PPTX, PDF, and MP4 exports.
+Projects run locally or in your own deployment, and cloud model and OpenDesign Cloud requests go to those services; the README states that product analytics and session replay are consent-gated while scrubbed safety and reliability telemetry is always on.
+
+## Status
+
+**Active, seven months old, and already past 110,000 stars, which is the number to argue with.**
+The repository was created 2026-04-28 and shows 110,664 stars, 12,472 forks, and 1,501 open issues as of 2026-12-02, with a push the same day; the organization behind it was created 2026-02-24 and describes itself as "the open-source stack for your design system".
+The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), and v0.27.2 (November 19) as the latest, a reliability patch for quota-reset and failure signals; the `od` CLI on npm is versioned separately (6.0.2).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&legend=top-left" />
+</picture>
+
+Independent coverage exists and splits two ways.
+Hacker News carried "Open Design: Use Your Coding Agent as a Design Engine" at 232 points and 92 comments on 2026-05-02, four days after the repository was created, and its top comments bracket the skepticism: one reader calls the README's voice "Claude-salesman style", and another notes the repository had 14,000 stars within a week and was gaining about 1,400 a day.
+A follow-up question thread, "Viable open source Claude Design alternative?", drew 26 points and 7 comments on 2026-05-14, where the asker found the output "nowhere near the same level of polish or consistency as Claude Design" on GPT-5.5, a second reader agreed it was decent but less polished, and the recommendations went to Google Stitch; a 1-point link post on 2026-10-13 is the only other story as of 2026-12-02.
+
+## Strengths
+
+- **No new agent to buy**: the design engine is a CLI subscription you already hold, swappable with one click, and the artifacts are plain HTML and CSS an engineering agent can continue.
+- `DESIGN.md` as a brand contract beside 151 design-system packages makes the output look like your brand by default rather than like a template.
+- The security model is conservative for a local tool: a read-only stdio MCP server bound to loopback, LAN exposure only through explicit `OD_BIND_HOST` and `OD_ALLOWED_ORIGINS`, and SSRF blocked at the proxy edge.
+- Apache-2.0 with a lineage table that names what it borrows (huashu-design, open-codesign, multica, awesome-design-md, HyperFrames, among others).
+
+## Cautions
+
+- **The star count is the marketing, and the velocity is the tell**: 110,664 stars in seven months, a README banner celebrating 100K, a "1st Collaborative AI Design Agent Workspace" headline, and an HN reader's exact-1,400-a-day observation; read the figure as reach, not as a verdict.
+- The output is design, not code: the engineering handoff is an HTML file, so this note sits among coding surfaces as the workspace that drives your coding agents, not as an IDE.
+- No prebuilt Linux desktop build, and the compatibility story is inconsistent inside one README (a table of nineteen agent clients, "16+ CLIs supported" in prose, and an image caption claiming twenty-six).
+- The paid side is credit-metered with sharp edges: credits reset every cycle with no rollover, Free-plan credits cannot fund API calls, plans upgrade mid-cycle but never downgrade, and yearly cancellations are not refunded.
+- The paid ladder is promo-heavy (first-month discounts, a doubled-credits 100K-stars offer, a Black Friday ladder in the pricing FAQ), so the prices below are a dated snapshot.
+
+## Pricing
+
+The desktop app and the self-hosted stack are free and Apache-2.0, and the agent is your own coding CLI subscription or key, so the core loop costs nothing beyond that.
+The vendor sells model credits under OpenDesign Go, one subscription for the whole team with unlimited members, free invites, and shared credits and concurrency: Go at $10 a month (first month $8, or $84 a year) for up to $220 of Coding Plan credits and 10 shared concurrent tasks, Go Plus at $20 a month (first month $16, or $168 a year) for up to $310 (up to $290 Coding Plan plus $20 Top Models) and 20 tasks, Go Pro at $100 a month (first month $80, or $840 a year) for up to $780 and 30 tasks, and Go Max at $200 a month (first month $160, or $1,680 a year) for up to $1,410 and 50 tasks, as of 2026-12-02.
+A Free plan carries no recurring credits and its credits cannot fund API calls; BYOK works on every plan including Free.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-02 | OpenDesign Go | Baseline: Free $0 (no recurring credits, none usable for API calls); Go $10/mo (first month $8, $84/yr; up to $220 Coding Plan credits, 10 shared concurrent tasks); Go Plus $20/mo (first month $16, $168/yr; up to $310, 20 tasks); Go Pro $100/mo (first month $80, $840/yr; up to $780, 30 tasks); Go Max $200/mo (first month $160, $1,680/yr; up to $1,410, 50 tasks); unlimited members on every tier. | [OpenDesign pricing](https://open-design.ai/pricing) |
+
+## Compared to
+
+- [puppyone](../puppyone/index.md): the plain-folder editor where coding CLIs and general agents work on documents and code; pick puppyone when the work is the folder's contents, OpenDesign when the deliverable is a designed artifact under a brand contract.
+- [Nimbalyst](../nimbalyst/index.md): the co-editing workspace with per-block diffs for humans and agents on markdown, diagrams, and code; Nimbalyst for review-heavy shared editing, OpenDesign for brand-contracted design generation.
+- [Whiteboard](../whiteboard/index.md): the canvas where coding agents draw their work as diagrams, traces, and diffs for human review; Whiteboard explains code, OpenDesign produces design.
+
+## Bottom line
+
+**Recommended for engineers who already run Claude Code, Codex, or Cursor and want design artifacts under their own brand contract without adopting a second agent.**
+Not for Linux desktop users, anyone who needs a write-capable agent surface for code, or teams wary of a seven-month-old project whose growth curve is its loudest feature.
+
+## Changes
+
+- 2026-12-02 - Created from the cross-category scanner handoff, admitted as a surfaces workspace on the design-os-studio line (the agent workspace that runs your own coding agents) with the star-velocity and credit-metering cautions recorded.
+
+## See also
+
+- [puppyone](../puppyone/index.md) - the folder editor that shares the your-own-agents stance with a code-and-documents deliverable
+- [Nimbalyst](../nimbalyst/index.md) - the co-editing workspace neighbor for review-heavy shared artifacts
+- [Whiteboard](../whiteboard/index.md) - the canvas where agents draw their work for human review
+- [Surface Feature Matrix](../surface-feature-matrix/index.md) - the category comparison this note joins
+
+## References
+
+- https://api.github.com/repos/nexu-io/open-design - repository metadata: Apache-2.0, created 2026-04-28, 110,664 stars, 12,472 forks, 1,501 open issues, pushed 2026-12-02, not archived
+- https://raw.githubusercontent.com/nexu-io/open-design/main/README.md - the positioning, platform table, agent compatibility table, `od mcp install`, BYOK proxy presets, security model, lineage, and license note
+- https://raw.githubusercontent.com/nexu-io/open-design/main/LICENSE - the Apache License 2.0 text
+- https://api.github.com/repos/nexu-io/open-design/releases - the v0.25 to v0.27.2 release line with dates
+- https://open-design.ai/pricing - the OpenDesign Go ladder and Free plan terms, fetched 2026-12-02
+- https://open-design.ai/ - the site's positioning and the 100K-stars Go promotion
+- https://registry.npmjs.org/od/latest - the `od` CLI package, version 6.0.2
+- https://hn.algolia.com/api/v1/search?query=open-design.ai&tags=story - the story record, fetched 2026-12-02
+- https://news.ycombinator.com/item?id=47985750 - the 232-point launch thread and its top comments
+- https://news.ycombinator.com/item?id=48140859 - the skeptical "Viable open source Claude Design alternative?" question thread

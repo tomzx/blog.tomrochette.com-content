@@ -1,7 +1,7 @@
 ---
 title: Cate
 created: 2026-10-08
-updated: 2026-12-01
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source, canvas]
 readability: 3
@@ -80,6 +80,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-11-25 - Volatile re-verification on the pushed signal, recorded stable v2.1.2 (November 22, Agent Review grouping edits by terminal and file with large diffs loaded in pages, browser panels deferring their first load until shown, a browser-panel scope for `cate browser tab list` and `--panel` on three more CLI commands, and Electron 45.4.1) as the new latest release, published after the previous pass fetched; the default branch merged a menus, navigation, and styling redesign on November 22 and reverted it on November 23, so the shipped 2.1.2 stands as described.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded stable v2.1.3 (November 28, terminal mouse input recovery after a reattach and panel title colors preserved while agents work) as the new latest release; the repository stands pushed 2026-11-29.
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (13 answering 200): the release list unchanged with stable v2.1.3 on top and no beta train above it; the repository stands pushed November 30 and not archived.
+- 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the release train unchanged at stable v2.1.3 (November 28) with no beta train above it.
 
 ## See also
 
