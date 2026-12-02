@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-11-22
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -24,6 +24,7 @@ Release 0.10.6 (September 2026) moved to a new build system on the 0.10 line, an
 ## Status
 
 Active under Mozilla.ai stewardship: created 2023-09-10, 26,232 stars as of 2026-10-14, release 0.10.6 published 2026-09-15 (still latest as of 2026-11-07), repo pushed 2026-11-05 with default-branch work syncing llama.cpp v0.8.0, re-enabling Metal in transcribefile on transcribe.cpp v0.4.1, and adding decision-model support on a /v1/systemone endpoint in CLI and chat modes (as of 2026-11-07).
+The default branch then stayed at that decision-models commit through the 2026-11-22 read, and took one fix on 2026-12-01 (a heap buffer overflow in print_image() when llamafile chat uploads a tall, narrow image, #1093), with 0.10.6 still the latest release and the repo pushed 2026-12-01 (as of 2026-12-02).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mozilla-ai/llamafile&type=date&theme=dark&legend=top-left" />
@@ -31,7 +32,7 @@ Active under Mozilla.ai stewardship: created 2023-09-10, 26,232 stars as of 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mozilla-ai/llamafile&type=date&legend=top-left" />
 </picture>
 
-The GitHub license field reads NOASSERTION because the repository combines Apache-2.0 with MIT-licensed llama.cpp changes; both Mozilla's announcement and the README badge state Apache-2.0 as the project license.
+The GitHub license field reads NOASSERTION because the LICENSE file is the short Apache 2.0 notice alone (Copyright 2023 Mozilla Foundation, no appendix text for GitHub's detector to classify), read 2026-12-02; both Mozilla's announcement and the README badge state Apache-2.0 as the project license, and the llama.cpp changes are MIT so they can move upstream.
 Development cadence is slower than the local-inference family's leaders (four releases in 2026), which is the trade of a format-stability project in a fast field.
 
 ## Strengths
@@ -71,6 +72,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 - 2026-11-03 - Rotation re-verification: every cited URL re-fetched live (repository, API, releases, README, launch post, docs hub, and the supported-systems page) with every claim held, 0.10.6 still the latest release and the repo pushed 2026-10-12 unchanged; nothing moved.
 - 2026-11-07 - Push refresh: the default branch moved 2026-11-04 to 11-05 with a llama.cpp v0.8.0 sync, a transcribefile sync to transcribe.cpp v0.4.1 that re-enabled Metal, an ARM legacy-quant fix, and decision-model support on a /v1/systemone endpoint in CLI and chat modes (#1082), making llamafile the third local-serving member here to read decision models after LocalAI and Ollama; 0.10.6 is still the latest release and no cited claim otherwise moved.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (repository page, API, commits, releases, README, launch post, docs hub, and the supported-systems page) with every claim held; pushed_at still 2026-11-09 on the side-branch push with the default branch ending at the 2026-11-05 decision-models commit, 0.10.6 still the latest release, and nothing moved.
+- 2026-12-02 - Push refresh: the default branch took one fix on 2026-12-01 (a heap buffer overflow in print_image() when llamafile chat uploads a tall, narrow image, #1093), with 0.10.6 still the latest release; the repo pushed 2026-12-01; stars stand at their 2026-10-14 verification.
 
 ## See also
 
@@ -83,9 +85,10 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 
 - https://github.com/mozilla-ai/llamafile - repository, README, licensing badge, whisperfile, and the 0.10 build-system note (fetched 200, 2026-10-07; re-fetched 2026-10-21; re-fetched 2026-11-03 unchanged; re-fetched 2026-11-22 unchanged)
 - https://api.github.com/repos/mozilla-ai/llamafile - stars, created date, push date, and the NOASSERTION license field (fetched 200, 2026-10-07; re-fetched 2026-10-14 at 26,232 stars, pushed 2026-10-12; re-fetched 2026-10-19, pushed 2026-10-12 and 0.10.6 still latest; re-fetched 2026-10-21, pushed 2026-10-12 unchanged, 0.10.6 still latest; re-fetched 2026-11-03, pushed 2026-10-12 unchanged, 0.10.6 still latest; re-fetched 2026-11-07, pushed 2026-11-05, 0.10.6 still latest; re-fetched 2026-11-12 with pushed_at moved to 2026-11-09 on a side branch while the default branch's latest commit stays the 2026-11-05 decision-models commit (checked 2026-11-12) and 0.10.6 still latest; re-fetched 2026-11-22, pushed_at still 2026-11-09 and 0.10.6 still latest).
-- https://api.github.com/repos/mozilla-ai/llamafile/commits?since=2026-11-04T00:00:00Z - the default-branch pushes behind the 2026-11-05 pushed date: the llama.cpp v0.8.0 sync (2026-11-04), the transcribefile Metal re-enable on transcribe.cpp v0.4.1, the ARM legacy-quant fix, and decision-model support on /v1/systemone in CLI and chat modes (all 2026-11-05) (fetched 200, 2026-11-07; re-checked 2026-11-22 with no default-branch commits past the 2026-11-05 decision-models commit).
+- https://api.github.com/repos/mozilla-ai/llamafile/commits?since=2026-11-04T00:00:00Z - the default-branch pushes behind the 2026-11-05 pushed date: the llama.cpp v0.8.0 sync (2026-11-04), the transcribefile Metal re-enable on transcribe.cpp v0.4.1, the ARM legacy-quant fix, and decision-model support on /v1/systemone in CLI and chat modes (all 2026-11-05) (fetched 200, 2026-11-07; re-checked 2026-11-22 with no default-branch commits past the 2026-11-05 decision-models commit). (re-fetched 2026-12-02 with one default-branch fix of 2026-12-01, the print_image() heap overflow for tall, narrow uploads)
 - https://hacks.mozilla.org/2023/11/introducing-llamafile/ - Mozilla's launch announcement: the six-OS goal, Justine Tunney's authorship, and the Apache-2.0 plus MIT split (fetched 200, 2026-10-07; re-fetched 2026-10-21; re-fetched 2026-11-03 unchanged; re-fetched 2026-11-22 unchanged)
 - https://docs.mozilla.ai/llamafile - the Mozilla.ai docs hub, pre-built llamafiles, and whisperfile surface (fetched 200, 2026-10-07; re-fetched 2026-10-21; re-fetched 2026-11-03 unchanged; re-fetched 2026-11-22 unchanged)
 - https://docs.mozilla.ai/llamafile/reference/support - the supported-systems page grounding the corrected CPU claim: AMD64 requires AVX (Intel Core 2006+ or AMD K8 2003+), with AVX2, AVX512, FMA, F16C, and VNNI conditionally enabled at runtime (fetched 200, 2026-10-21; re-fetched 2026-11-03 unchanged; re-fetched 2026-11-22 unchanged)
 - https://api.github.com/repos/mozilla-ai/llamafile/releases - the 0.10.6 release of 2026-09-15 and the 2026 cadence (fetched 200, 2026-10-07; re-fetched 2026-10-21, 0.10.6 still latest; re-fetched 2026-11-03, 0.10.6 still latest; re-fetched 2026-11-22, 0.10.6 still latest)
 - https://raw.githubusercontent.com/mozilla-ai/llamafile/HEAD/README.md - the llama.cpp plus Cosmopolitan architecture and, since this run's fetch, the 4GB Windows single-file limit where an AVX2 x64 note used to sit (fetched 200, 2026-10-07; re-fetched 2026-10-21; re-fetched 2026-11-03 unchanged; re-fetched 2026-11-22 with the 4GB Windows limit still leading)
+- https://raw.githubusercontent.com/mozilla-ai/llamafile/HEAD/LICENSE - the LICENSE file: the Apache 2.0 notice with the Mozilla Foundation copyright and no further text, the short form behind GitHub's NOASSERTION field (fetched 200, 2026-12-02). <!-- preflight-license: unknown -->

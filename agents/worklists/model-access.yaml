@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-02
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-11-29
+    last_checked: 2026-12-02
 # 40 most recent digest lines here (131 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-01 | cross-category | the anonymous GitHub API quota is shared by a wave's preflight, check_urls, and curl calls and can be spent by 08:50 UTC, so api.github.com 403s in a check_urls pass are re-read through the authenticated API before a source is called dead | the control-planes rotation slice showed nine such 403s, all live through gh api"

@@ -1,7 +1,7 @@
 ---
 title: Plano
 created: 2026-10-07
-updated: 2026-11-26
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -25,6 +25,7 @@ Katanemo Labs was acquired by DigitalOcean on April 2, 2026, with co-founder and
 ## Status
 
 Active and well resourced: 7,087 stars and 489 forks as of 2026-10-14, Apache-2.0, with releases resuming on 2026-10-24 after nearly a month's pause (0.4.38 bumped Envoy to v1.37.8 for a Brotli CVE fix and improved agent text extraction, 0.4.39 followed the same day), 0.4.39 the latest release and the repo pushed 2026-10-24 (as of 2026-10-25).
+0.4.40 then shipped 2026-11-30 (user prompt logs moved to debug in the zdr component), and the 11-30 and 12-01 default-branch pushes hardened the internal LLM egress listener to require a provider hint and reworked the CI (hurl 8 JSONPath, a seeded Plano cache, secret jobs skipped on forks), with 0.4.40 the latest release and the repo pushed 2026-12-01 (as of 2026-12-02).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=katanemo/plano&type=date&theme=dark&legend=top-left" />
@@ -76,6 +77,7 @@ My disagreeable claim: as a model-access product Plano is a side quest inside an
 - 2026-11-03 - Rotation re-verification: every cited URL re-fetched live (repository API, README, the product site, the DigitalOcean announcement, both Hacker News URLs, and the releases feed) with every claim held, 0.4.39 still the latest release and the repo pushed 2026-10-24 unchanged; the DigitalOcean post rendered navigation-only in this fetch, so the acquisition claim stands on the product site's own acquisition banner and footer from the same run.
 - 2026-11-12 - Rotation re-verification: every cited URL re-fetched live (repository API, README, the product site, the DigitalOcean announcement, both Hacker News queries, and the releases feed) with every claim held, 0.4.39 still the latest release and the repo pushed 2026-10-24 unchanged; the DigitalOcean post again rendered navigation-only, so the acquisition claim again stands on the product site's own banner and footer; nothing moved.
 - 2026-11-26 - Rotation re-verification: every cited URL re-fetched live (the repository API, the README, the product site, the DigitalOcean announcement, both Hacker News URLs, and the releases feed) with every claim held, 0.4.39 still the latest release and the repo pushed 2026-10-24 unchanged; the DigitalOcean post rendered its body text this time (Vinay Kumar, updated April 2, 2026), so the acquisition claim now stands on that page as well as the product site's own banner; nothing moved.
+- 2026-12-02 - Release refresh: 0.4.40 shipped 2026-11-30 (user prompt logs moved to debug in zdr), and the 11-30 and 12-01 default-branch pushes hardened the internal LLM egress listener to require a provider hint and reworked the CI (hurl 8 JSONPath, a seeded Plano cache, secret jobs skipped on forks), with 0.4.40 the latest release; the repo pushed 2026-12-01; stars stand at their 2026-10-14 verification.
 
 ## See also
 
