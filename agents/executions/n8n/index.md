@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -23,7 +23,7 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 ## Status
 
 **Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 61,691 forks as of 2026-11-29 on GitHub, with 28,000+ commits.
+About 207.3k stars as of 2026-10-13 and 61,722 forks as of 2026-12-02 on GitHub, with 28,000+ commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
@@ -43,7 +43,7 @@ Caveat on maturity: the agents layer is still in preview (self-hosted support ar
 
 ## Cautions
 
-- **The Sustainable Use License is not an open source license**: use is restricted to internal business purposes, and hosting n8n for others for money or white-labeling it is prohibited without a commercial agreement.
+- **The Sustainable Use License is not an open source license**: use is restricted to internal business purposes, and hosting n8n for others for money or white-labeling it is prohibited without a commercial agreement; the repository's LICENSE.md scopes the grant further (`.ee.` source files need an Enterprise License, branches other than `master` are unlicensed, and third-party components keep their own licenses, read 2026-12-02).
 - The contributor agreement gives n8n the right to relicense contributed code, so forks cannot count on today's terms.
 - Webhook conditionals fail open: if the `Only Run If` expression errors, n8n logs a warning and lets the request through, so treat it as routing, not enforcement.
 - Preview-status rough edges: agents ignore queue mode (breaking scale-out), channels need a public `WEBHOOK_URL`, and one turn equals one billed execution, so chatty agents are hard to cost-predict.
@@ -91,6 +91,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-11-20 - Refreshed the repository counters after the 2026-11-20 push (61,527 to 61,605 forks); the release train's new cuts (2.48.6 on November 19, 2.48.7 on November 20) are routine bug fixes touching no note claim.
 - 2026-11-22 - Refreshed the repository counters after the 2026-11-22 push (61,605 to 61,614 forks); the stable release train re-confirmed unchanged (n8n@2.48.7 of 2026-11-20 still the newest stable cut, with an n8n@2.49.3 prerelease on the train).
 - 2026-11-29 - Volatile re-verification after the 2026-11-29 push: the counters refreshed (61,653 to 61,691 forks) and the stable release train recorded at n8n@2.49.8 (2026-11-27, above n8n@2.49.7 of 2026-11-26) with an n8n@2.50.3 prerelease on the train; the new cuts touch no note claim.
+- 2026-12-02 - Settled the preflight license finding against the repository's LICENSE.md: the Sustainable Use License 1.0 for the `master`-branch tree outside `.ee.` source files, the Enterprise License for those files, and no license on other branches, which GitHub reports as NOASSERTION; the Enterprise carve-out added to the license caution.
 
 ## See also
 
@@ -101,11 +102,12 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 
 ## References
 
-- https://github.com/n8n-io/n8n - repository scale and fair-code licensing, as of 2026-10-13 (counters re-verified 2026-11-25)
+- https://github.com/n8n-io/n8n - repository scale and fair-code licensing, as of 2026-10-13 (counters re-verified 2026-12-02)
 - https://docs.n8n.io/build/build-and-manage-agents.md - agents feature: channels, schedules, sub-agents, preview limits, per-tool approval (re-fetched 2026-11-25; all claims unchanged)
 - https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/ - webhook trigger semantics, auth, fail-open conditional (re-fetched 2026-11-11; n8n User Auth (OAuth2) now documented beside basic, header, and JWT; re-fetched 2026-11-25)
 - https://n8n.io/pricing/ - plan tiers and execution-based billing, as of 2026-11-11 (tiers re-verified unchanged 2026-11-25)
 - https://docs.n8n.io/n8n-community-license/community-license.md - license terms and the not-open-source statement (re-fetched 2026-11-25)
+- https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md - the repository's license file: the Sustainable Use License 1.0 for the `master`-branch tree outside `.ee.` source files, the Enterprise License (LICENSE_EE.md) for those files, no license on other branches, and original licenses for third-party components, which GitHub reports as NOASSERTION (fetched 2026-12-02) <!-- preflight-license: unknown -->
 - https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-11-25)
 - https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-11-25)
 - https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-11-25)

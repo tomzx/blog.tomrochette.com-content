@@ -1,7 +1,7 @@
 ---
 title: Aeon
 created: 2026-10-08
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, scheduling, autonomous-agents]
 readability: 3
@@ -24,8 +24,10 @@ It is built by Aaron Elijah Mars (Aeon Inc), and deployment is a fork or templat
 ## Status
 
 **Active and single-maintainer.**
-773 stars as of 2026-10-13, 318 forks and 1,598 commits as of 2026-11-29, created 2026-03-04 and pushed 2026-11-28, with the default branch's head dated the same day.
-The maintainer wrote about 83% of tracked contributor commits, and there is exactly one tagged release (v0.1.0, 2026-07-09), so development is trunk-based on main.
+773 stars as of 2026-10-13, 322 forks and 1,605 commits as of 2026-12-02, created 2026-03-04 and pushed 2026-12-01, with the default branch's head dated the same day.
+The maintainer wrote about 83% of tracked contributor commits, and there are two tagged releases, v0.1.0 (2026-07-09) and the v0.1.1 security fix (2026-12-01), so development is otherwise trunk-based on main.
+The v0.1.1 cut closes GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01): a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs.
+Installers now never replace a skill that came from another source, and a skill folder `skills.lock` does not know (for example an old manual install) has to be removed by hand before reinstalling it.
 A Hacker News search returned no coverage as of 2026-11-22, and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
 The project's proof-of-work page self-reports 178 vulnerability findings across 124 repositories securing 6.0M stars (counts re-fetched 2026-11-29) with a link per fix, substantial evidence that is curated by the project itself.
 
@@ -82,6 +84,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - 2026-11-20 - Refreshed the repository counters after the 2026-11-20 push (308 to 309 forks, 1,565 to 1,572 commits, the default branch's head dated the same day) and the proof-of-work page counts (152 to 156 findings across 113 to 116 repositories securing 5.6M to 5.7M stars, page star counts dated November 18, 2026).
 - 2026-11-22 - Fully re-verified in rotation with every cited URL re-fetched, and the scheduler record corrected: the shipped `.github/workflows/scheduler.yml` defaults to a 30-minute off-peak tick (11,41 * * * *) against the docs' own stale five-minute file-table line, so the What-it-is line and the trigger strength were re-worded and both matrix cells re-dated; recorded the bundled-skill catalog at 93 skills (86 before) against `catalog/skills.json` and the README hero, and the docs' newly documented Discord and Slack inbound channels beside Telegram; the docs (nine harnesses, ten gateways), the security page (156 findings across 116 repositories securing 5.7M stars, re-fetched unchanged), the README (the $aeon token and wallet links still present, now at `.github/README.md` since the 2026-07-03 consolidation), the founder site, and the still-empty HN footprint all re-confirmed, and the counters refreshed (309 to 310 forks, 1,572 to 1,578 commits, pushed 2026-11-21 with the default branch's head dated the same day).
 - 2026-11-29 - Volatile re-verification after the 2026-11-28 push: the harness count corrected from nine to ten (the docs' harness reference now describes the ten agent CLIs behind one run-harness contract, with Droid added to the run-harness list, and the README's onboarding line says ten harnesses), the What-it-is line, the trigger strength, and the matrix lock-in cell updated; the security page counts moved (156 to 178 findings across 116 to 124 repositories securing 5.7M to 6.0M stars), the $aeon Bankr token links re-confirmed in the README, the HN footprint re-confirmed still empty, and the counters refreshed (310 to 318 forks, 1,578 to 1,598 commits, pushed 2026-11-28 with the default branch's head dated the same day).
+- 2026-12-02 - Volatile refresh after the 2026-12-01 push and release signals, and the single-release claim broke: v0.1.1 (2026-12-01) is a security-fix release closing GHSA-9fm5-78hq-cp9j (medium), where a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs, so installers now never replace a skill from another source and an unknown skill folder must be removed by hand before reinstalling; the counters refreshed (318 to 322 forks, 1,598 to 1,605 commits, pushed 2026-12-01 with the default branch's head dated the same day).
 
 ## See also
 
@@ -97,5 +100,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - https://www.aeon.fun/security - the self-reported vulnerability-disclosure record (178 findings, 124 repositories, 6.0M stars, counts re-fetched 2026-11-29)
 - https://aaronjmars.com - the founder's own description of Aeon, MiroShark, and Hyperstitions (re-fetched 2026-11-22)
 - https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search that returned no hits on the project, as of 2026-11-22
-- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 318 forks, 1,598 commits, pushed 2026-11-28; re-verified 2026-11-29) and the single v0.1.0 release (re-verified 2026-11-29)
+- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 322 forks, 1,605 commits, pushed 2026-12-01; re-verified 2026-12-02) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-02)
+- https://api.github.com/repos/aeonfun/aeon/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (fetched via the API 2026-12-02)
+- https://api.github.com/repos/aeonfun/aeon/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (fetched via the API 2026-12-02)
 - https://raw.githubusercontent.com/aeonfun/aeon/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (fetched 2026-11-29)

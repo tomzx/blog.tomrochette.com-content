@@ -1,7 +1,7 @@
 ---
 title: Switch
 created: 2026-11-19
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, chat-bridge, self-hosted]
 readability: 3
@@ -25,7 +25,7 @@ It is built by SandboxAQ (the license copyright reads SB Technology, Inc. dba Sa
 ## Status
 
 **Active, institutionally backed, and the largest chat-bridge in this category by stars, with an independent footprint of one thread.**
-4,587 stars as of 2026-11-19 (the creation baseline), 389 forks and 578 open issues and pull requests as of 2026-11-29 (GitHub API), repository created 2026-07-16 and pushed 2026-11-29.
+4,587 stars as of 2026-11-19 (the creation baseline), 406 forks and 613 open issues and pull requests as of 2026-12-02 (GitHub API), repository created 2026-07-16 and pushed 2026-12-02.
 The release train is dense for a project this age: switch-core 0.32.2 and switch-agent-controller 0.32.2 (both published 2026-11-25) still top the stable line above Switch Console 0.41.1 (2026-11-18), while the canary line moved to Console 0.42.0-canary.4 (2026-11-27) and a switch-agent-controller 0.33.0-rc.2 (2026-11-27) previews the controller release that the 0.32.2 notes point fresh installs toward, with dev builds of main publishing daily.
 The README carries a #1 Product of the Day Product Hunt badge, and the vendor's case study names Mount Sinai West's physician-led MSW Lab as a design partner, in alpha and built around the Trust product line rather than Rooms.
 The community footprint on Hacker News is one self-submitted thread (2026-08-27, 1 point, zero comments) linking the repository, so the stars carry no visible independent discussion anywhere.
@@ -79,6 +79,7 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 - 2026-11-24 - Fully re-verified with every cited URL re-fetched after the AMO listing's 2026-11-22 description named a WebSocket bridge: the five chat platforms were already on record, and the agent connection (room events over one WebSocket kept alive with pings and resumed after a drop, HTTP calls for everything else, no client library) was added from the docs' agent-connection and agent-protocol pages as two new references; the license, the product family, the docs pages, the Mount Sinai West case study, the single 1-point thread, and the signup paths all re-confirmed, the counters refreshed after the 2026-11-24 push (368 to 369 forks, 569 to 577 open issues and pull requests), and the stable release line re-confirmed unchanged.
 - 2026-11-25 - Recorded the switch-core 0.32.2 release (2026-11-25, with switch-agent-controller 0.32.2): its release notes move controllers to a new release signing key, so every deployment must upgrade through 0.32.2 or reinstall its controller, and a fresh install from that release's `install.sh` refuses its own package, added as a caution; Switch Console stays at 0.41.1 (2026-11-18), and the counters refreshed after the 2026-11-25 push (369 to 374 forks, 577 to 562 open issues and pull requests).
 - 2026-11-29 - Fully re-verified in rotation with every cited URL re-fetched: the rooms model, the five chat platforms, the Commons-Clause license and its SandboxAQ copyright line, the docs pages and their recorded move from the flintai domain, the Mount Sinai West case study, the single 1-point thread, the signup paths, and the switch-core 0.32.2 upgrade notes all re-confirmed; the agent-client line re-grounded because the protocol page no longer states that no client library exists (it now presents itself as a guide to building your own agent client), the Switch Cloud caution narrowed to the README's coming-soon badges (the home page no longer mentions Switch Cloud), the canary line recorded at Console 0.42.0-canary.4 and the controller at 0.33.0-rc.2 (both 2026-11-27, the stable line unchanged), the counters refreshed after the 2026-11-29 push (374 to 389 forks, 562 to 578 open issues and pull requests), and OpenComputer added to Compared to as the Slack-driven cloud-session counterpart.
+- 2026-12-02 - Settled the preflight license finding against the repository's LICENSE file: Apache-2.0 as limited by a Commons Clause extended to derivatives, copyright SB Technology, Inc. dba SandboxAQ, the terms the note already states, which GitHub reports as NOASSERTION.
 
 ## See also
 
@@ -89,9 +90,9 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 
 ## References
 
-- https://api.github.com/repos/sandbox-quantum/switch - counters (4,587 stars as of 2026-11-19, the creation baseline; 389 forks, 578 open issues and pull requests, created 2026-07-16, pushed 2026-11-29; re-verified 2026-11-29)
+- https://api.github.com/repos/sandbox-quantum/switch - counters (4,587 stars as of 2026-11-19, the creation baseline; 406 forks, 613 open issues and pull requests, created 2026-07-16, pushed 2026-12-02; re-verified 2026-12-02)
 - https://raw.githubusercontent.com/sandbox-quantum/switch/main/README.md - the rooms model, the five chat platforms, the any-agent claim, Console and switch-buddy onboarding, connectors, the telemetry disclosure, and the Product Hunt badge (fetched 2026-11-19, re-fetched 2026-11-24)
-- https://raw.githubusercontent.com/sandbox-quantum/switch/main/LICENSE - Apache-2.0 as limited by the Commons Clause, extended to derivatives, copyright SB Technology, Inc. dba SandboxAQ (fetched 2026-11-19, re-fetched 2026-11-24)
+- https://raw.githubusercontent.com/sandbox-quantum/switch/main/LICENSE - Apache-2.0 as limited by the Commons Clause, extended to derivatives, copyright SB Technology, Inc. dba SandboxAQ (fetched 2026-11-19, re-fetched 2026-11-24 and 2026-12-02), which GitHub reports as NOASSERTION <!-- preflight-license: unknown -->
 - https://api.github.com/repos/sandbox-quantum/switch/releases?per_page=5 - the release train: switch-core 0.32.1 and Switch Console 0.41.1 (both 2026-11-18), canary 0.42.0-canary.1 (2026-11-18), dev builds of main daily (fetched 2026-11-19, re-fetched 2026-11-24 as a hundred-item page plus releases/latest, the five newest entries then all dev builds; re-fetched 2026-11-25 as a hundred-item page: switch-core 0.32.2 and switch-agent-controller 0.32.2, both 2026-11-25, above Switch Console 0.41.1 of 2026-11-18 on the stable line)
 - https://docs.switchagents.ai/switch-rooms/internals/agent-connection - the agent connection: one WebSocket per agent client, kept alive with pings and resumed after a drop, opened with the agent API key, a reused connection_id, and the rooms to claim (fetched 2026-11-24)
 - https://docs.switchagents.ai/switch-rooms/internals/agent-protocol - the agent protocol page, a guide to building your own agent client: room events over the WebSocket and HTTP calls for everything else, SSE deprecated for older clients (the page's earlier no-client-library statement is gone; re-fetched 2026-11-29)

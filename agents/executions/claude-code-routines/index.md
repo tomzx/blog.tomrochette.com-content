@@ -1,7 +1,7 @@
 ---
 title: Claude Code routines
 created: 2026-10-06
-updated: 2026-11-21
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, executions, claude-code, scheduling]
 readability: 3
@@ -25,6 +25,7 @@ It shipped in research preview on 2026-04-14, is available on Pro, Max, Ultra, T
 **Active and invested, in research preview.**
 The docs now lead with the name scheduled tasks and keep routines in the web address, the CLI alias, and the API paths, a rename worth pricing into any script or doc that touches the feature.
 The April 2026 launch drew a 720-point Hacker News thread, and the docs record steady churn since (the CLI's `/schedule` arrived in v2.1.225, run-history inspection and the server-side org-toggle wiring in v2.1.227, with a later gate at v2.1.268).
+The v2.1.333 and v2.1.334 changelogs (2026-11-30 and 2026-12-01) carry a batch of Claude Code on the web scheduled-task work: the task list can now say a cloud task's last run failed, did not run, or needs input, one-time and custom frequencies joined the new-task dialog, a run skipped on an expired GitHub token is fixed, and most cloud tasks set up manually without a repository are now Claude Code tasks rather than Chat tasks.
 The `/fire` endpoint is still flagged experimental, though the dated beta header is now optional.
 Anthropic published free routine templates around it and third parties already sell hardened routine packs, which is community traction of a kind.
 
@@ -71,6 +72,7 @@ My disagreeable claim: shipping every account connector into an unattended run b
 - 2026-11-11 - Fully re-verified in rotation with every cited URL re-fetched: the scheduled-tasks rename, the research-preview status, the three trigger kinds with issue events and filters, the auto-mode autonomy default, the all-connectors default with write scopes, the creator-private storage and server-side org toggle, the caps (100 scheduled runs per account-hour, 30 fires per routine-hour, GitHub events dropped past the caps, no overage), the 72-hour GitHub-disconnect auto-off, the hourly floor and the 9:07 late-start advice, the fire-payload wrapping, the optional dated beta header (re-confirmed on the platform fire reference), the green-status semantics from the independent post-mortem, and the 720-point launch thread all re-confirmed unchanged.
 - 2026-11-15 - Fully re-verified in rotation with every cited URL re-fetched: the scheduled-tasks rename, the research-preview status, the three trigger kinds with issue events and filters, the auto-mode autonomy default, the all-connectors default with write scopes, the creator-private storage and server-side org toggle, the caps (100 scheduled runs per account-hour, 30 fires per routine-hour shared with Run now and one-shot re-arms, GitHub events dropped past the caps, no overage), the 72-hour GitHub-disconnect auto-off, the hourly floor and the 9:07 late-start advice, the fire-payload wrapping, the optional dated beta header (re-confirmed on the platform fire reference), the green-status semantics from the independent post-mortem, and the 720-point launch thread (720 points, 413 comments) all re-confirmed unchanged.
 - 2026-11-21 - Fully re-verified in rotation with every cited URL re-fetched: the scheduled-tasks rename, the research-preview status, the three trigger kinds with issue events and filters, the auto-mode autonomy default, the all-connectors default with write scopes, the creator-private storage and server-side org toggle, the caps, the 72-hour GitHub-disconnect auto-off, the hourly floor and the 9:07 late-start advice, the fire-payload wrapping, the optional dated beta header (the platform fire reference states the endpoint accepts requests with and without it), the green-status semantics (the docs' run-history section now states the same beside the post-mortem), and the 720-point launch thread all re-confirmed; corrected the trigger-management claim (API triggers are web-only, GitHub triggers are added from the web or the CLI at v2.1.225 or later).
+- 2026-12-02 - Fully re-verified in rotation with every cited URL re-fetched: the scheduled-tasks rename, the research-preview status, the three trigger kinds with issue events and filters, the auto-mode autonomy default, the all-connectors default with write scopes, the creator-private storage and server-side org toggle, the caps, the 72-hour GitHub-disconnect auto-off, the hourly floor and the 9:07 late-start advice, the fire-payload wrapping, the optional dated beta header, the green-status semantics, and the 720-point launch thread all re-confirmed unchanged; recorded the v2.1.333 and v2.1.334 changelog batch of Claude Code on the web scheduled-task changes (run-failed and needs-input statuses in the task list, one-time and custom frequencies, the expired-token skip fix).
 
 ## See also
 
@@ -82,8 +84,9 @@ My disagreeable claim: shipping every account connector into an unattended run b
 
 ## References
 
-- https://code.claude.com/docs/en/routines - triggers, autonomy model, limits, plan availability, and the scheduled-tasks rename (re-fetched 2026-11-21)
-- https://claude.com/resources/articles/introducing-routines-in-claude-code - the April 2026 announcement and launch limits (the former claude.com/blog path now redirects here; re-fetched 2026-11-21)
-- https://news.ycombinator.com/item?id=47768133 - the 720-point launch discussion (re-fetched 2026-11-21)
+- https://code.claude.com/docs/en/routines - triggers, autonomy model, limits, plan availability, and the scheduled-tasks rename (re-fetched 2026-12-02)
+- https://claude.com/resources/articles/introducing-routines-in-claude-code - the April 2026 announcement and launch limits (the former claude.com/blog path now redirects here; re-fetched 2026-12-02)
+- https://news.ycombinator.com/item?id=47768133 - the 720-point launch discussion (re-fetched 2026-12-02)
 - https://platform.claude.com/docs/en/api/claude-code/routines-fire - the /fire endpoint contract, token scoping, and rate limits (re-fetched 2026-11-21; the beta header optional there)
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the v2.1.333 and v2.1.334 entries (2026-11-30 and 2026-12-01): the Claude Code on the web scheduled-task changes (run-failed and needs-input statuses, one-time and custom frequencies, the expired-token skip fix, manual tasks without a repository now Claude Code tasks) (fetched 2026-12-02)
 - https://runbook.scosovan.com/claude-code-routine-reported-success-did-nothing/ - independent post-mortem on silent failures and the connector default (critical source, re-fetched 2026-11-21)

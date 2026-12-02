@@ -1,7 +1,7 @@
 ---
 title: Claude Code Action
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, claude-code, scheduling]
 readability: 3
@@ -19,13 +19,13 @@ Claude Code Action is Anthropic's official GitHub Action that runs Claude Code i
 One action (`anthropics/claude-code-action`) you wire into `.github/workflows`, installed against a GitHub App whose setup is a single `/install-github-app` command from Claude Code.
 Interactive mode fires on the trigger phrase (@claude by default, customizable) in issues, pull requests, and comments, plus optional label and assignment triggers; automation mode takes an explicit `prompt` input and runs on whatever event you attach, including cron schedules.
 It executes entirely on your own Actions runners and authenticates to Claude through an Anthropic API key, a Claude subscription, or one of the cloud providers (Amazon Bedrock, Google Vertex AI, Microsoft Foundry).
-It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x release train (v1.0.290 on 2026-11-25), with a documented migration path from the 2025 beta; the GitHub Latest badge still sits on the v1.0 announcement release of 2025-08-26.
+It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x release train (v1.0.292 on 2026-12-01), with a documented migration path from the 2025 beta; the GitHub Latest badge still sits on the v1.0 announcement release of 2025-08-26.
 
 ## Status
 
 **Active, official, and large.**
-9,497 stars as of 2026-10-13, 2,310 forks and 970 open issues and pull requests as of 2026-11-29 (GitHub API), created 2025-05-19 and pushed 2026-11-25.
-The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.290 on 2026-11-25), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
+9,497 stars as of 2026-10-13, 2,320 forks and 969 open issues and pull requests as of 2026-12-02 (GitHub API), created 2025-05-19 and pushed 2026-12-01.
+The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.292 on 2026-12-01), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
 Hacker News has no dedicated launch thread; the most substantive coverage is a February 2026 security writeup that chained an external prompt injection through a PR-title race condition (TOCTOU) into remote code execution inside the privileged workflow, rated CVSS 7.7 (high) by Anthropic and fixed only in January 2026 after a months-long remediation, and beside it a July 2025 post describing an accidental prompt injection through the action (8 points, zero comments); both are the representative failure modes for every mention-triggered agent.
 
 <picture>
@@ -95,12 +95,12 @@ My disagreeable claim: the mention workflow is the best default in this category
 ## References
 
 - https://github.com/anthropics/claude-code-action - repository, 9,497 stars, MIT license, as of 2026-10-13
-- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,310 forks, 970 open issues and pull requests, pushed 2026-11-25, created 2025-05-19; re-verified 2026-11-29)
+- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,320 forks, 969 open issues and pull requests, pushed 2026-12-01, created 2025-05-19; re-verified 2026-12-02)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/README.md - trigger detection, provider paths, v1.0 migration note, solutions catalog (re-fetched 2026-11-24)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/security.md - the RISKY flags, secret scrubbing, bubblewrap PID-namespace isolation, and bot-allowlist warnings (re-fetched 2026-11-24; the new Pull requests from forks section and the `allow_fork_prs` opt-in recorded)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/usage.md - label and phrase triggers, automation prompts, plugin inputs (re-fetched 2026-11-24, the `allow_fork_prs` input now listed)
 - https://code.claude.com/docs/en/github-actions - official docs: interactive and automation modes, write-access checks, schedule runs, CLAUDE.md standards (re-fetched 2026-11-24)
-- https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=100 - the v1.0.x release train (v1.0.290 on 2026-11-25, re-fetched 2026-11-25) and the v1.0 announcement release still carrying the Latest badge (2025-08-26, re-verified via the releases list and the releases/latest endpoint 2026-11-24)
+- https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=100 - the v1.0.x release train (v1.0.292 on 2026-12-01, re-fetched 2026-12-02) and the v1.0 announcement release still carrying the Latest badge (2025-08-26, re-verified via the releases list and the releases/latest endpoint 2026-11-24)
 - https://hn.algolia.com/api/v1/search?query=claude%20code%20github%20actions&tags=story - the coverage scan finding no dedicated launch thread (2026-10-11, re-checked 2026-11-24)
 - https://news.ycombinator.com/item?id=44527916 - the July 2025 accidental prompt-injection report (8 points, zero comments, re-fetched 2026-11-24)
 - https://johnstawinski.com/2026/02/05/trusting-claude-with-a-knife-unauthorized-prompt-injection-to-rce-in-anthropics-claude-code-action/ - the February 2026 critical writeup: external prompt injection via a PR-title TOCTOU race reaching RCE through the `bun` executable, CVSS 7.7 rated by Anthropic, the August 2025-to-January 2026 remediation timeline (fetched 2026-11-14, re-fetched 2026-11-24)
