@@ -1,7 +1,7 @@
 ---
 title: Tessl
 created: 2026-08-27
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, platform, venture-backed]
 readability: 3
@@ -18,7 +18,7 @@ Tessl is Guy Podjarny's (Snyk founder) spec-centric AI-native development platfo
 
 A hosted platform positioned around zero-maintenance, spec-centric development: you express intent as specs, the platform manages the loop around them, and since January 2026 [Skills on Tessl](https://tessl.io/blog/skills-are-software-and-they-need-a-lifecycle-introducing-skills-on-tessl/) treats agent skills as software with a lifecycle and a package manager.
 Its positioning has widened since the spec-centric launch: the site now leads with a control plane for agent context, selling a registry, review loops, and "software factories" built from skills.
-Its open-source surface is deliberately thin: the [tesslio/cli](https://github.com/tesslio/cli) helper (70 stars) exists mainly as an enablement tool, and the substance lives on tessl.io.
+Its public-code surface is deliberately thin, and none of it is open source by license: the [tesslio/cli](https://github.com/tesslio/cli) helper (70 stars) exists mainly as an enablement tool, its LICENSE.md holds "Copyright 2025 Tessl. All rights reserved" and names the software proprietary and bound by Tessl's Terms of Service with unauthorized reproduction or distribution prohibited, and the substance lives on tessl.io.
 
 ## Status
 
@@ -68,7 +68,7 @@ The credit model is subscription metering, not open source, as the raise implied
 
 **Recommended only for teams that evaluate it against a written exit plan: export what, portability where, cost at scale.**
 Not for anyone whose spec ledger is a long-lived asset they intend to own.
-The disagreeable claim I will defend: Tessl will either prove specs are buyable infrastructure or become this category's cautionary funding tale, and by its own metrics (open-source footprint near zero) it has chosen the riskiest possible position to prove it from.
+The disagreeable claim I will defend: Tessl will either prove specs are buyable infrastructure or become this category's cautionary funding tale, and by its own metrics (an open-source footprint of zero by license, its only public repository all rights reserved) it has chosen the riskiest possible position to prove it from.
 
 ## Changes
 
@@ -82,6 +82,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - 2026-11-07 - Rotation re-verification of every cited source (all alive: the platform and pricing pages still showing Free at $0 and Team at $100 per month with the same credit model, the Series A and Skills posts, the Fowler analysis, the Series A thread, and the CLI still quiet with no push since 2026-03-05); no facts changed.
 - 2026-11-14 - Rotation re-verification of every cited source (all alive: the platform and pricing pages still showing Free at $0 with 1,000 credits and Team at $100 per month with the same credit model, the Series A and Skills posts with their claims intact, the Fowler analysis, the Series A thread, and the CLI still quiet with no push since 2026-03-05); no facts changed.
 - 2026-11-29 - Rotation re-verification of every cited source (all alive: tessl.io, the pricing page, the two blog posts, the Böckeler analysis, the repository, and the founding HN thread): the CLI stays dormant at its 2026-03-05 push with no releases, and the note's claims stand as written.
+- 2026-12-02 - Settled the preflight license finding against the repository's LICENSE.md: tessl/cli is proprietary (all rights reserved, under Tessl's Terms of Service), so the CLI is now described as public code rather than an open-source surface and the zero-open-source reading of the footprint is exact.
 
 ## See also
 
@@ -96,6 +97,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - https://tessl.io/blog/announcing-our-series-a-for-ai-native-software-development - the $125M Series A announcement
 - https://tessl.io/blog/skills-are-software-and-they-need-a-lifecycle-introducing-skills-on-tessl - Skills on Tessl, January 2026
 - https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html - the third-party analysis of Kiro, Spec Kit, and Tessl
-- https://github.com/tesslio/cli - the thin open-source surface (70 stars, quiet since 2026-03-05)
+- https://github.com/tesslio/cli - the thin public-code surface (70 stars, quiet since 2026-03-05), proprietary under its LICENSE.md <!-- preflight-license: unknown -->
+- https://raw.githubusercontent.com/tesslio/cli/main/LICENSE.md - the all-rights-reserved license read 2026-12-02 (Copyright 2025 Tessl, proprietary software under Tessl's Terms of Service)
 - https://tessl.io/pricing - the Free, Team, and Enterprise tiers re-verified on 2026-11-14
 - https://news.ycombinator.com/item?id=42137464 - the 24-point Series A thread
