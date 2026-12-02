@@ -1,7 +1,7 @@
 ---
 title: "Code Review Feature Matrix"
 created: 2026-08-30
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, comparison, code-review, ai-review, developer-tools]
 readability: 3
@@ -43,7 +43,7 @@ The caution is structural: whatever judges your code can execute in your CI cont
 
 **Quality measurement arrived in 2026, and every benchmark is run by an interested party.**
 Qodo published the first vendor-run one in February (PR-Review-Bench: 580 injected issues across 100 merged PRs, seven rival tools compared, Qodo first at 60.1 percent F1, dataset public).
-GitHub launched ReviewBench on October 5, an open benchmark of 219 public PRs across 19 languages with a public leaderboard, self-serve submissions, and a published judge, built and run by the platform that sells Copilot code review, and Kodus runs two surfaces: CodeReviewBench, which scores models on Kodus's own harness with best recall under 45 percent, and a tools benchmark where Kody beats CodeRabbit, GitHub Copilot, and Cursor on every severity band.
+GitHub launched ReviewBench on October 5, an open benchmark of 219 public PRs across 19 languages with a public leaderboard, self-serve submissions, and a published judge, built and run by the platform that sells Copilot code review, and Kodus runs two surfaces: CodeReviewBench, which scores models on Kodus's own harness with best Balanced-mode recall 68.6 percent as of 2026-12-02, up from under 45 percent on the earlier fetches, and a tools benchmark where Kody beats CodeRabbit, GitHub Copilot, and Cursor on every severity band.
 A fourth arrived on October 10 from outside the reviewed tools' vendor row entirely: Agent Skills Hub, a skill-discovery site, ran sixteen of these instruments end to end on twelve small PRs with eight planted defects and found that none beat its bare Claude Code control, which matched the top score of 8 of 8 alongside four review skills, roborev, and spencermarx's open-code-review, while git-lrc could not run at all because its reviews ride a vendor server.
 None is independent of the party publishing it, and the tools benchmark's own methodology text disagrees with its results (nine selected PRs in one paragraph, 38 analyzed in the tables), so the row-level advice stands: ask where the benchmark's conflicts sit before trusting its ranking.
 
@@ -126,6 +126,7 @@ Its pricing is usage-based with a 10% platform fee on tokens, which briefly rose
 - 2026-11-24 - Recorded v1.14.1 and v1.14.2 in the OpenCodeReview maturity cell (154 releases), refreshed the OpenQodex npm figure to 6,425 trailing-month downloads (month to November 24) and the git-lrc release count to 57 (v0.6.23, November 22), priced the Qodo credit packs in its pricing cell ($30, $60, and $240 per month at the unchanged $0.015 per credit), and extended the CodeRabbit object, deployment, and CI-gating cells with Verify, the API and hosted MCP server, and Automatic Approvals; star figures untouched per the standing exemption.
 - 2026-11-26 - Recorded v1.14.3 and v1.14.4 in the OpenCodeReview maturity cell (156 releases) and v0.76.0 in the roborev maturity cell (125-plus releases), refreshed the OpenQodex npm figure to 6,853 trailing-month downloads (month to November 26) and its deployment cell with the per-repository opt-in of 0.25.0, and added SkillSpector to the CodeRabbit judge cell; the kodus and qodo volatile re-checks found no cell changes, with star figures untouched per the standing exemption.
 - 2026-11-29 - Refreshed the OpenQodex maturity cell to 30 npm versions (openqodex@0.26.0, November 26) and 7,346 trailing-month downloads (month to November 29); the cubic, qodo, and open-code-review rotation re-checks and the kodus and roborev volatile re-checks found no cell changes (qodo's credit rate and pack prices unchanged, its per-pack review estimate moving to about 19, 38, and 152 reviews), with star figures untouched per the standing exemption.
+- 2026-12-02 - Refreshed the Kodus benchmark wording in the Reading-the-matrix paragraph: CodeReviewBench's best Balanced-mode recall is 68.6 percent as of 2026-12-02 (121 confirmed bugs across 30 PRs in two review modes ranked by F2, up from under 45 percent on the earlier fetches).
 
 ## See also
 
