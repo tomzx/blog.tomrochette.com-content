@@ -3,7 +3,7 @@ title: Visual Studio 2026
 created: 2026-10-06
 updated: 2026-12-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, windows]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, microsoft, windows]
 readability: 3
 audience_notes: >
   Engineers on Windows .NET or C++ teams choosing where their agents should live.
@@ -40,7 +40,7 @@ Microsoft reports over 5,000 reported bugs fixed and 300 feature requests shippe
 ## Cautions
 
 - **Windows-only, full stop**: the cross-platform story lives in VS Code, so this surface decides nothing for macOS and Linux teams.
-- Pricing is per-user subscriptions whose first-year discounts jump at renewal (Professional standard $99.99 falling to $66.59, Enterprise standard $499.92 falling to $214.09), and Community's free license is restricted in enterprise organizations.
+- Pricing is per-user subscriptions quoted per user per month, where the standard plans are paid as one annual payment and renew at a lower rate (Professional standard $99.99 falling to $66.59, Enterprise standard $499.92 falling to $214.09), the monthly plans cost $45 and $250, and Community's free license is restricted in enterprise organizations.
 - BYOK is an early preview with recorded breaking changes between Insiders builds, and not every model supports every agent-mode capability.
 - The RAM story followed the release: a 26-point thread carried a Microsoft engineer's Reddit comment conceding the runtime historically applied one-size GC settings regardless of hardware, a small but telling window into the IDE's memory appetite.
 - The free on-ramp is narrow: Copilot Free is deliberately limited, and Copilot Pro trials were paused on April 20, 2026.
@@ -48,15 +48,17 @@ Microsoft reports over 5,000 reported bugs fixed and 300 feature requests shippe
 ## Pricing
 
 Community: $0 for individuals, open source, and academic use; in enterprise organizations (over 250 PCs or over $1 million annual revenue) use beyond those scenarios is not permitted, with up to five users otherwise.
-Professional: $45/user/month monthly, or standard at $99.99/user/month billed annually and renewing at $66.59, re-verified 2026-11-14.
-Enterprise: $250/user/month monthly, or standard at $499.92/user/month billed annually and renewing at $214.09, re-verified 2026-11-14.
+Professional: $45/user/month monthly, or standard at $99.99/user/month billed annually and renewing at $66.59, re-verified 2026-12-02.
+Enterprise: $250/user/month monthly, or standard at $499.92/user/month billed annually and renewing at $214.09, re-verified 2026-12-02.
 GitHub Copilot plans bill separately on top of the IDE.
+IDE standalone: $499 once for a perpetual license of the IDE without the subscriptions' benefits, as of 2026-12-02.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-06 | Community, Professional, Enterprise | Baseline observed: Community $0 with license limits, Professional $45/user/mo monthly or $99.99 standard annual (renews $66.59), Enterprise $250/user/mo monthly or $499.92 standard annual (renews $214.09). | [visualstudio.microsoft.com/vs/pricing](https://visualstudio.microsoft.com/vs/pricing/) |
+| 2026-12-02 | IDE standalone | First observed: $499 perpetual IDE license without the subscription benefits; the subscription ladder unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09). | [visualstudio.microsoft.com/vs/pricing](https://visualstudio.microsoft.com/vs/pricing/) |
 
 ## Compared to
 
@@ -78,6 +80,7 @@ Not for cross-platform teams, and not for anyone who wants an open client or pre
 - 2026-11-14 - Rotation re-verification, all six cited URLs re-fetched live: recorded the November update 18.12.0 (November 10) as the current feature update, with the new Copilot Chat experience now default for eligible accounts (session modes, multiple chat tabs, trusted paths), AGENTS.md at the solution root and organization custom instructions reaching sessions through AI Customization, per-skill controls, MCP server management, AI Git conflict resolution, and Copilot Change Groups for pull-request review; the subscription ladder re-verified unchanged, and the Copilot docs, the GA post, and the RAM thread stand.
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: recorded the 18.12.1 servicing release (November 17, top bug fixes including the Hot Reload failure on executable launch profiles) above 18.12.0; the subscription ladder re-verified unchanged, and the Copilot docs, the GA post, and the RAM thread stand.
 - 2026-12-02 - Rotation re-verification, all six cited URLs re-fetched live: the release notes read this run still close the 2026 train at 18.12.1 (November 17) above 18.12.0 (November 10), no servicing release since.
+- 2026-12-02 - Pricing page read: the subscription ladder re-verified unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09), the IDE standalone perpetual license at $499 recorded from the same page (Price history row), and the Cautions sentence corrected where it read renewal as a price jump (the page's renewal rates sit below the standard rates).
 
 ## See also
 
@@ -91,6 +94,6 @@ Not for cross-platform teams, and not for anyone who wants an open client or pre
 - https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes - 18.12.1 (November 17, 2026, top bug fixes including the Hot Reload failure on executable launch profiles) above 18.12.0 (November 10, 2026, the new Copilot Chat experience default for eligible accounts with session modes and multiple chat tabs, AGENTS.md and organization guidance in AI Customization, per-skill controls, MCP server management, AI Git conflict resolution, Change Groups, dump debugging with Copilot, and Debugger MCP conditional breakpoints and locals inspection) above 18.11.3 (October 29, security advisories for libcurl HTTP/2, Brotli, and certificate validation) above 18.11.2 (October 25, IntelliSense error strings, three security advisories, the Blazor WebAssembly F5 known issue) above 18.11.1 (October 20, the compose-debugging fix, the Windows SDK servicing, and C++23 IntelliSense completeness) above 18.11.0 (October 13, 2026, the new Copilot chat experience on the Copilot SDK, Hot Exit, numbered tabs, bulk conflict resolution) and the 18.10.4 security roll-up, the 18.8 to 18.10 AI feature train, and the BYOK preview with its providers and breaking changes, re-verified 2026-11-19
 - https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started - agent mode, MCP, the Plan agent, cloud agents since 18.1, custom instructions and agents, and built-in skills, re-verified 2026-10-16, re-fetched 2026-11-14 (unchanged, ms.date 2026-09-16; the page still names .github/copilot-instructions.md for custom instructions while 18.12's release notes carry the AGENTS.md support)
 - https://learn.microsoft.com/en-us/visualstudio/ide/ai-assisted-development-visual-studio - the Copilot and IntelliCode overview and the April 20, 2026 Copilot Pro trial pause, re-verified 2026-10-16, re-fetched 2026-11-14 (unchanged)
-- https://visualstudio.microsoft.com/vs/pricing/ - Community license terms and subscription prices, re-verified 2026-11-14 (ladder unchanged)
+- https://visualstudio.microsoft.com/vs/pricing/ - Community license terms, subscription prices, and the IDE standalone perpetual license, read 2026-12-02 (ladder unchanged from 2026-11-14)
 - https://devblogs.microsoft.com/visualstudio/visual-studio-2026-is-here-faster-smarter-and-a-hit-with-early-adopters/ - the November 11, 2025 GA announcement, the Intelligent Developer Environment framing, and the decoupled monthly update model, re-verified 2026-10-16, re-fetched 2026-11-14 (unchanged)
 - https://news.ycombinator.com/item?id=45229239 - the RAM-requirements thread carrying David Kean's GC-settings comment, this run's critical source, re-verified 2026-10-16, re-fetched 2026-11-14 (26 points)
