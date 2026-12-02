@@ -1,7 +1,7 @@
 ---
 title: Guardrails
 created: 2026-10-13
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, structured-outputs, validation, guardrails, python]
 readability: 3
@@ -23,7 +23,7 @@ It is made by Guardrails AI, the San Francisco company founded by Shreya Rajpal 
 
 ## Status
 
-Active but in transition: 7,524 stars, pushed 2026-11-24 (branch activity; the default branch's newest commit is still the August hub-retirement merge), release v0.11.0 (2026-08-14) the latest on a train that ran v0.9.x through v0.11.0 across 2026, and 118,908 PyPI downloads of the core package in the last month as of 2026-11-18 (re-read up from the 101,253 that had held through 2026-11-11, no release in between) (GitHub and PyPI APIs, as of 2026-11-18; the vendor's own claim of 250,000-plus monthly downloads counts the separate validator packages too).
+Active but in transition: 7,524 stars, pushed 2026-12-01 (branch activity; the default branch's newest commit is still the August hub-retirement merge), release v0.11.0 (2026-08-14) the latest on a train that ran v0.9.x through v0.11.0 across 2026, and 91,614 PyPI downloads of the core package in the last month as of 2026-12-02 (re-read down from the 118,908 of 2026-11-18, no release in between) (GitHub and PyPI APIs, as of 2026-12-02; the vendor's own claim of 250,000-plus monthly downloads counts the separate validator packages too).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guardrails-ai/guardrails&type=date&theme=dark&legend=top-left" />
@@ -75,6 +75,7 @@ The disagreeable claim I will defend: the validator-hub kind is the most durable
 - 2026-11-05 - Volatile re-verification after the pushed-date move to 2026-11-05: still branch activity, the default branch's newest commit remaining the August hub-retirement merge (2026-08-26), with the release train still topping out at v0.11.0 (2026-08-14); pushed date and as-of figures moved to 2026-11-05.
 - 2026-11-11 - Volatile re-verification after the pushed-date move to 2026-11-11: still branch activity, the default branch's newest commit remaining the August hub-retirement merge (2026-08-26), the release train still topping out at v0.11.0 (2026-08-14), and the core package's monthly PyPI figure re-read unchanged at 101,253; pushed date and as-of figures moved to 2026-11-11.
 - 2026-11-18 - Rotation re-verification, every cited URL re-fetched: the repository still pushed 2026-10-05's merge on the default branch (2026-11-18 movement is branch activity) with v0.11.0 (2026-08-14) still the latest release, the hub, sunset issue 1560 (still open), the Harvey announcement, and Snowglobe all live, the Algolia footprint unchanged (the 15-point and 2-point hits), and the core package's monthly PyPI figure re-read at 118,908 (up from the 101,253 that had held, no release in between); the material finding is that the framework's documentation has been removed from the web entirely (www.guardrailsai.com/docs redirects to a 404, docs.guardrailsai.com now serves a Snowglobe-and-blog marketing site, the how-to-guides paths 404, and the README's Docs badge points at the dead URL), so the 100-plus-LiteLLM-provider claim, whose only published grounding was the retired docs page, is re-based on the codebase (litellm remains a core dependency with a shipped integration test) and the README no longer names it; pushed date and as-of figures moved to 2026-11-18.
+- 2026-12-02 - Volatile re-verification after the pushed-date move to 2026-12-01: still branch activity with the default branch's newest commit the August hub-retirement merge, v0.11.0 still the latest release, and the core package's monthly PyPI figure re-read at 91,614 (down from 118,908, no release in between); the retired docs URL, still 404, marked as a kept dead source.
 
 ## See also
 
@@ -85,13 +86,13 @@ The disagreeable claim I will defend: the validator-hub kind is the most durable
 
 ## References
 
-- https://github.com/guardrails-ai/guardrails - repository: Apache-2.0, created 2023-01-29, 7,524 stars, pushed 2026-11-24, branch activity with the default branch's newest commit still the August hub-retirement merge (GitHub API, as of 2026-11-29)
+- https://github.com/guardrails-ai/guardrails - repository: Apache-2.0, created 2023-01-29, 7,524 stars, pushed 2026-12-01, branch activity with the default branch's newest commit still the August hub-retirement merge (GitHub API, as of 2026-12-01)
 - https://raw.githubusercontent.com/guardrails-ai/guardrails/main/README.md - the two functions, Guard and OnFailAction composition, the for_pydantic generation path, the Guardrails Server, and the July 2026 migration notice (re-fetched 2026-11-18; the README no longer names the LiteLLM integration and its Docs badge points at the retired docs URL)
 - https://guardrailsai.com/hub - the Guardrails Hub: 65 validators with risk categories and infrastructure requirements (fetched 2026-10-13; re-fetched 200 on 2026-11-18)
-- https://www.guardrailsai.com/docs - formerly the documentation introduction; as of the 2026-11-18 re-fetch it redirects to a 404 and docs.guardrailsai.com serves a Snowglobe-and-blog marketing site, the framework's documentation having been removed from the web (the dead-source record for the docs citations this note retired)
+- https://www.guardrailsai.com/docs - formerly the documentation introduction; as of the 2026-11-18 re-fetch it redirects to a 404 and docs.guardrailsai.com serves a Snowglobe-and-blog marketing site, the framework's documentation having been removed from the web (the dead-source record for the docs citations this note retired; still 404 on 2026-12-02) <!-- preflight-allow: https://www.guardrailsai.com/docs -->
 - https://raw.githubusercontent.com/guardrails-ai/guardrails/main/pyproject.toml - the LiteLLM breadth's surviving grounding: `litellm>=1.82.5,<2.0.0` as a core dependency (fetched 2026-11-18), with the integration test at tests/integration_tests/test_litellm.py
 - https://pypi.org/pypi/guardrails-ai/json - the published package, 0.11.0 (fetched 2026-10-13; re-fetched 2026-11-18, unchanged)
-- https://pypistats.org/api/packages/guardrails-ai/recent - 118,908 downloads of the core package in the last month (fetched 2026-11-18, up from the 101,253 that had held through 2026-11-11)
+- https://pypistats.org/api/packages/guardrails-ai/recent - 91,614 downloads of the core package in the last month (fetched 2026-12-02, down from the 118,908 read 2026-11-18, itself up from the 101,253 that had held through 2026-11-11)
 - https://github.com/guardrails-ai/guardrails/releases - the 2026 release train, v0.9.x through v0.11.0 (2026-08-14 latest) (re-fetched via the releases API, 2026-11-18, unchanged)
 - https://github.com/guardrails-ai/guardrails/issues/1560 - the project's own sunset notice: hub install retired, hosted remote inference cut off 2026-08-25, the critical source (re-fetched 2026-11-18, still open)
 - https://guardrailsai.com/blog/guardrails-ai-joins-harvey - the acquisition announcement (2026-09-08): co-founders joining Harvey, the 250,000-plus monthly-download claim, investor list (re-fetched 2026-11-18)

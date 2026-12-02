@@ -1,7 +1,7 @@
 ---
 title: Outlines
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash]
 readability: 3
@@ -77,6 +77,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 - 2026-11-05 - Rotation re-verification: all seven references re-fetched and live (the vLLM docs URL now 302-redirects to its extensionless path, 200, with xgrammar and guidance still the named backends and the guided_* removal note intact), repository unchanged (last pushed 2026-09-21); nothing else changed.
 - 2026-11-11 - Rotation re-verification: all seven references re-fetched and live (the vLLM docs URL now lands directly on its extensionless path, 200, with xgrammar and guidance still the named backends and the guided_* removal note intact, Outlines still named only for Rust-style regex compatibility), repository unchanged (last pushed 2026-09-21); nothing else changed.
 - 2026-11-15 - Rotation re-verification: all seven references re-fetched and live (the repository still pushed 2026-09-21, the backends feature doc still naming outlines-core, llguidance, and xgrammar, the vLLM docs unchanged on its extensionless path, the XGrammar repository active with the May 2026 XGrammar-2 release record intact); nothing else changed.
+- 2026-12-02 - Volatile re-verification after the pushed-date move to 2026-12-01: branch activity only, the default branch head still the 2026-11-25 README commit linking the live Tool-call Index (#2106) and 1.3.3 still the latest release.
 
 ## See also
 
@@ -86,7 +87,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 
 ## References
 
-- https://github.com/dottxt-ai/outlines - repo: stars, license, output types, integrations, .txt stewardship (as of 2026-10-15; re-fetched 2026-11-29 with the pushed date at 2026-11-25 on a README commit linking the live Tool-call Index, #2106, and no release past 1.3.3)
+- https://github.com/dottxt-ai/outlines - repo: stars, license, output types, integrations, .txt stewardship (as of 2026-10-15; re-fetched 2026-12-02 with the pushed date at 2026-12-01 on branch activity (the default branch head still the 2026-11-25 README commit linking the live Tool-call Index, #2106), and no release past 1.3.3)
 - https://dottxt-ai.github.io/outlines/latest/ - docs: features, pluggable backends, Normal Computing origin, Dottxt API (fetched 200, 2026-10-17; re-fetched 2026-11-11)
 - https://arxiv.org/abs/2307.09702 - the 2023 paper introducing the FSM-vocabulary index behind guided generation (fetched 200, 2026-10-17; re-fetched 2026-11-11)
 - https://docs.vllm.ai/en/latest/features/structured_outputs.html - vLLM backends (xgrammar, guidance) and removal of guided_* fields in v0.12.0 (fetched 200, 2026-10-17; re-fetched 2026-11-11, now landing directly on the extensionless path, 200)

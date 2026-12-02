@@ -1,7 +1,7 @@
 ---
 title: Nimble
 created: 2026-09-21
-updated: 2026-11-24
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, data-curation, model-evaluation]
 readability: 3
@@ -50,7 +50,7 @@ The project has kept shipping: the 2,676 training examples and the 324-example h
 ## Cautions
 
 - **The probabilities are checkpoint-dependent now: the original release's fitted temperature (2026-09-22) belongs to the `original-2676` revision, while the current 9B checkpoint and the v3 line ship T=1.0 unfitted, so thresholds must be retested per revision, and the suite still showed Jev better calibrated on 11 of 13 subsets before any refit.**
-- The repository ships no license file as of 2026-10-20 (GitHub's API reports none, and no LICENSE exists at any conventional path), so the code and the curated data are technically all rights reserved, the v1 weights are Apache-2.0, and the newer v3 and v4.1 weights are CC BY-NC 4.0, so commercial reuse stops at the first generation.
+- The repository ships no license file (first checked 2026-10-20 and still the case on 2026-12-02: GitHub's API reports none, and no LICENSE exists at any conventional path), so the code and the curated data are technically all rights reserved, the v1 weights are Apache-2.0, and the newer v3 and v4.1 weights are CC BY-NC 4.0, so commercial reuse stops at the first generation.
 - The training coverage that binds each release differs: the original checkpoint trained on 2,048-token prompts and 26 letter codes, and while the 2026-09-24 checkpoint serves 8,192 tokens and 255 choices, the training recipe documented in the repository is still the original 2,676-example, 2,048-token run, so the widened limits are less tested than the launch configuration.
 - Seven points and zero comments on HN means none of the suite's methodology has been publicly stress-tested yet; the German MASSIVE dip (3.5 points, p = 0.023) is exactly the kind of finding replication would probe.
 - On the third-party JevBench board Bespoke-Nimble-9B ranked mid-pack on the v1.2 board (60.5 overall), well behind Jev (74.4) and behind SemIf's frozen-4B readout (73.1), and then fell to 18.7 on the sealed v1.4 revision, the steepest drop JevBench measured among the named replicas, which tempers the checkpoint's standing even as the benchmark suite remains this note's crown jewel.
@@ -91,6 +91,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 - 2026-11-15 - Volatile re-verification at the pushed_at move to 2026-11-14: branch activity, the default branch's newest commits still the 2026-11-09 v4.1 additions; fetched and re-cited.
 - 2026-11-20 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-19 regeneration (327 configurations) crowd-shifted the family's unchanged scores again (v4.1 Max still fifteenth, v3 124th to 132nd, v2 165th to 178th); fetched and re-cited.
 - 2026-11-22 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-21 regeneration (346 configurations) crowd-shifted the family's unchanged scores again (v4.1 Max fifteenth to eighteenth, v3 132nd to 145th, v2 178th to 195th); fetched and re-cited.
+- 2026-12-02 - Licence re-check at the preflight finding: GitHub still asserts no licence and no LICENSE or COPYING file sits at the repository root, so the code and curated data stay all rights reserved, and the Reference line now carries the unknown-licence marker.
 
 ## See also
 
@@ -102,7 +103,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 
 ## References
 
-- https://github.com/bespokelabsai/nimble - repository: created 2026-09-18, about 2,200 stars, 175 forks, no license file, pushed 2026-11-14 on branch activity, the default branch still at the 2026-11-09 v4.1 additions (GitHub API, as of 2026-11-24)
+- https://github.com/bespokelabsai/nimble - repository: created 2026-09-18, about 2,200 stars, 175 forks, no license file (GitHub asserts none and no LICENSE or COPYING file sits at the repository root, re-checked 2026-12-02), pushed 2026-11-14 on branch activity, the default branch still at the 2026-11-09 v4.1 additions (GitHub API, as of 2026-11-24; license re-checked 2026-12-02) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/bespokelabsai/nimble/main/README.md - capabilities, contrastive curation, the 90.1% versus 93.2% holdout, the timeline (v2 into Ollama, v3's DI under-25B open lead, v4 and v4-max on the hosted API, the v4.1 release of 2026-11-05 with its API model name and Decision Index standing), the per-revision temperature story, and the latency table (re-fetched 2026-11-24, the default branch unchanged since 2026-11-09)
 - https://raw.githubusercontent.com/bespokelabsai/nimble/main/docs/PUBLIC_BENCHMARKS.md - the 13-subset human-labeled suite and its full results, caveats, and rejected-datasets list
 - https://huggingface.co/bespokelabs/Bespoke-Nimble-9B - weights: Apache-2.0, created 2026-09-18, 761 downloads (as of 2026-11-24), 242 likes (as of 2026-10-20)

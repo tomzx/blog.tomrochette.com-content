@@ -1,7 +1,7 @@
 ---
 title: Jeeves
 created: 2026-10-06
-updated: 2026-11-21
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, reasoning, open-weights]
 readability: 3
@@ -23,7 +23,7 @@ Latency is the trade: about 20 ms per request without thinking, a 1.2 s median w
 ## Status
 
 **Seven weeks old and a research result, not a product.**
-The repository was created 2026-09-29, pushed 2026-10-16, with 419 stars as of 2026-10-10 and 26 forks as of 2026-11-21.
+The repository was created 2026-09-29, pushed 2026-11-30 on branch activity (the default branch still at its 2026-10-16 head), with 419 stars as of 2026-10-10 and 25 forks as of 2026-12-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PostHog/jeeves&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 - 2026-11-05 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, the 242-point thread, the weights, Ollaya's library); the repository is unchanged since 2026-10-16, the weights refreshed to 195 downloads (the rolling counter down from 356 with no release, no trend read) and 8 likes; nothing else changed.
 - 2026-11-13 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, the 242-point thread, the weights, Ollaya's library with the jeeves:9b row live); the repository is unchanged since 2026-10-16, forks refreshed to 24, and the weights re-read at 124 downloads and 9 likes (window drift both ways, no trend read); nothing else changed.
 - 2026-11-21 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, the 242-point thread, the weights, Ollaya's library with the jeeves:9b row live); the repository is unchanged since 2026-10-16 with forks refreshed to 26, and the weights re-read at 95 downloads and 9 likes (window drift both ways, no trend read); the stale seven-day age claims in the Status header and Bottom line corrected to seven weeks.
+- 2026-12-02 - Volatile re-verification after the pushed-date move to 2026-11-30: branch activity only, the default branch still at its 2026-10-16 #11 merge with no new commit or release; forks re-read at 25.
 
 ## See also
 
@@ -91,7 +92,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 
 ## References
 
-- https://github.com/PostHog/jeeves - repository: MIT, created 2026-09-29, 429 stars, 26 forks, pushed 2026-10-16 (GitHub API, as of 2026-11-21; re-fetched 2026-11-21 unchanged)
+- https://github.com/PostHog/jeeves - repository: MIT, created 2026-09-29, 429 stars, 25 forks, pushed 2026-11-30 on branch activity with the default branch still at its 2026-10-16 head (GitHub API, as of 2026-12-02)
 - https://raw.githubusercontent.com/PostHog/jeeves/master/README.md - the benchmark tables, the LoRA-plus-pointer-head-plus-drafter architecture, CISPO training, the v2 latency table (20 ms direct, 1.2 s median gated, 1.9 s full thinking), the jeeves-fp8 weights repository, and the citation block (re-fetched 2026-11-21)
 - https://news.ycombinator.com/item?id=49891290 - the launch thread (242 points as of 2026-10-06, re-read 2026-11-21, 2026-09-29), including the copycat and social-media skepticism
 - https://huggingface.co/PostHog/jeeves - weights: Apache-2.0, created 2026-09-29, 95 downloads and 9 likes as of 2026-11-21 (Hugging Face API)

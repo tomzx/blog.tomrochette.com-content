@@ -1,7 +1,7 @@
 ---
 title: Instructor
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, structured-outputs, pydantic, validation]
 readability: 3
@@ -90,6 +90,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 - 2026-11-15 - Volatile re-verification after the pushed_at move to 2026-11-15: the default branch gained the unreleased 1.18 line's community batch (CLI, batch, token limits, provider, and DSL fixes, #3056), PyPI still at 1.17.0, and monthly downloads re-read at 9,726,757 (fetched 2026-11-15, the rolling window easing from 9,829,816 with no release in between, no trend read).
 - 2026-11-20 - Volatile re-verification after the pushed_at move to 2026-11-19: the default branch gained the unreleased 1.18 line's 2026-11-18 work (a partial-streaming optimization and the native-model migration to Luna and Haiku, #3041), PyPI still at 1.17.0, and monthly downloads re-read at 10,353,022, the rolling window rising again with no release in between (no trend read).
 - 2026-11-29 - Volatile re-verification at the release: 1.18.0 shipped 2026-11-26 (GitHub release and PyPI), carrying the unreleased line this note tracked (OpenAI Decisions support under shared provider contracts, the 2026-11-03 and 11-06 fixes, the 11-15 community batch, and the 11-18 streaming and native-model work) plus a cache mapping-key collision fix, token-budget policy separated from retry execution, provider modules owning their SDK construction and request configuration, a custom-policy retry terminal-hook fix with HTTP attempts counted, and Responses wire contracts and an offline performance baseline in the tests; the default branch's newest commit is the 2026-11-26 documentation pass (#3130); monthly downloads re-read at 10,415,422; pushed date moved to 2026-11-27.
+- 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 still the latest release with the default branch head still the 2026-11-26 documentation pass (#3130); pushed date moved to 2026-11-30 on branch activity.
 
 ## See also
 
@@ -100,7 +101,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 
 ## References
 
-- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-11-29 with pushed_at 2026-11-27 and the default branch's newest commit the 2026-11-26 documentation pass past the v1.18.0 release)
+- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-12-02 with pushed_at 2026-11-30 on branch activity and the default branch's newest commit still the 2026-11-26 documentation pass past the v1.18.0 release)
 - https://github.com/567-labs/instructor/releases/tag/v1.18.0 - the 1.18.0 release record (2026-11-26): the cache, retry, provider-module, and test changes listed in Status (fetched 2026-11-29)
 - https://python.useinstructor.com/ - official docs: from_provider interface, reasking, hooks, provider list (fetched 200, 2026-10-15; re-fetched 2026-11-01, the PydanticAI steering statement unchanged)
 - https://pypi.org/project/instructor/ - release cadence (1.18.0 uploaded 2026-11-26, the latest as of 2026-11-29, after 1.17.0 on 2026-09-09 and 1.16.0 on 2026-08-27)
