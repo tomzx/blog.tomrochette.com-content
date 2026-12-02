@@ -1,9 +1,9 @@
 ---
 title: Caleb Writes Code
 created: 2026-08-29
-updated: 2026-11-18
+updated: 2026-12-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, ai-news, model-releases, explainer]
+tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, ai-news, model-releases, explainer, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers who want a fast, visual way to track model releases and agentic-engineering concepts without reading every lab announcement.
@@ -19,13 +19,14 @@ Caleb Writes Code is the YouTube explainer channel of Caleb Eom, covering model 
 A YouTube channel started on 2025-03-16 and run by Caleb Eom, whose tagline is "part editorial, part informational on AI".
 Coverage falls into four lanes: frontier model releases (Grok, Kimi, DeepSeek, Qwen, OpenAI), AI hardware (an OpenAI inference chip, High Bandwidth Flash memory), agentic-engineering concepts ("Graph Engineering explained in 8min", "Why harness is SO expensive", "Agents are slower than LLMs?"), and industry news (OpenAI security incidents, Chinese open-model progress).
 Videos run roughly 7 to 13 minutes and use simple illustrations, matching the stated pitch of commentary backed by visuals rather than regurgitated headlines.
-He is active on X as calebfoundry, on LinkedIn, and runs a Patreon.
+He is active on X as calebfoundry and on LinkedIn.
 
 ## Status
 
-Active and fast-growing as of 2026-11-18.
-The channel's about page fetched with a browser user-agent reads 136 videos and 11,832,349 total views as of 2026-11-18 (joined 2025-03-16 confirmed), while no subscriber figure served in that fetch, so the subscriber count keeps its third-party reading: the analytics FAQ now reads 128K subscribers and 12M total views as of 2026-11-18, with its prose body still carrying the stale 84K, 93-video, two-years-inactive record.
-Uploads run about twice a week: eleven uploads in the October 13 to November 17 window, the latest "Jensen leaves NVIDIA for good..?" (2026-11-17), after "JEPA is hard.." (2026-11-13), "why Fable 5.2 is the next frontier.." (2026-11-11), "AI stocks are crashing.." (2026-11-07), and "Weight-Space Programming explained in 10min.." (2026-11-04), on top of the six October 13 to 30 uploads the last verification recorded.
+Active and fast-growing as of 2026-12-02.
+The channel's about page fetched with a browser user-agent reads 129K subscribers, 139 videos, and 12,328,562 total views as of 2026-12-02 (joined 2025-03-16 confirmed), the first fetch to serve the subscriber count directly.
+The third-party analytics page the note once read for subscribers now answers 403 to every fetcher (the link checker, a browser user-agent, and a second fetcher, all on 2026-12-02), so its figures are dropped and the channel's own page carries the counts.
+Uploads run about twice a week: fourteen uploads in the October 13 to December 1 window, the latest "Riemann Hypothesis solved, but what is it..?" (2026-12-01), after "Looped models have better reasoning..?" (2026-11-25), "P vs NP explained in 12min.." (2026-11-22, 87,241 views as of 2026-12-02), "Jensen leaves NVIDIA for good..?" (2026-11-17), "JEPA is hard.." (2026-11-13, 159,127 views as of 2026-12-02), "why Fable 5.2 is the next frontier.." (2026-11-11), "AI stocks are crashing.." (2026-11-07), and "Weight-Space Programming explained in 10min.." (2026-11-04), on top of the six October 13 to 30 uploads the last verification recorded.
 That scale was reached in under two years from the 2025-03-16 start.
 
 ## Strengths
@@ -37,15 +38,14 @@ That scale was reached in under two years from the 2025-03-16 start.
 
 ## Cautions
 
-- The channel is sponsor-dense: 12 of the last 15 upload descriptions carried a sponsor read or affiliate link as of 2026-11-18 (recounted from the feed), so treat the cuts-through-the-noise pitch as marketing and every sponsored segment as an ad first.
+- The channel is sponsor-dense: 13 of the last 15 upload descriptions carried a sponsor read or affiliate link as of 2026-12-02 (recounted from the feed, named sponsors from WisperFlow to Bluehost plus Verda top-up codes, with only the Kimi K3.1 Pro and MiMo V2.6 explainers clean), so treat the cuts-through-the-noise pitch as marketing and every sponsored segment as an ad first.
 - Explainers compress to fit the format, so verify specifics against primary sources before acting on them.
 - I found no Hacker News threads and no substantive Reddit discussions of the channel, so there is no critical community filter on its claims.
-- Third-party analytics disagree with themselves: one analytics site's prose claims two years of inactivity while its own FAQ and the channel feed show uploads days ago, so quote its numbers with care.
 
 ## Pricing
 
 Free to watch on YouTube.
-Revenue is ad and sponsor-funded, with recurring sponsor reads (DevRev, Cline, Micro Center, and others) plus a Patreon.
+Revenue is ad and sponsor-funded, with recurring sponsor reads (Micro Center, JetBrains, Firecrawl, Bluehost, and others in the current feed, plus Verda top-up codes).
 
 ## Compared to
 
@@ -80,6 +80,7 @@ Not for someone who wants tool-tested practice, reference-grade depth, or an ad-
 - 2026-10-28 - Latest upload moved to 2026-10-27 ("Kimi K3.1 Pro explained in 6min..") with four uploads between October 13 and 23 before it; sponsor ratio recounted at 12 of the last 15; the third-party analytics FAQ now reads 124K subscribers and 11M views while its prose still shows the stale record; direct channel counts keep their 2026-10-04 as-of because the channel surfaces return only a JavaScript shell today (feed and both surfaces fetched this run).
 - 2026-11-01 - Rotation re-verification, every cited URL re-fetched and live: the newest upload moved to "CUDA is hard.." (2026-10-30, about 52,000 views within two days per the feed), making six uploads in the October 13 to 30 window, and the third-party FAQ moved to 125K subscribers while its prose body still carries the stale record; direct channel counts keep their 2026-10-04 as-of (the surfaces still return only a JavaScript shell).
 - 2026-11-18 - Rotation re-verification, every cited URL re-fetched and live: five uploads since "CUDA is hard.." lift the window to eleven between October 13 and November 17, the newest "Jensen leaves NVIDIA for good..?" (2026-11-17); the channel's about page rendered to a browser user-agent this run and reads 136 videos and 11,832,349 views, the third-party FAQ moved to 128K subscribers and 12M views with its prose body still stale, and the sponsor ratio held at 12 of the last 15 (recounted from the feed).
+- 2026-12-02 - Rotation re-verification: three new uploads ("P vs NP explained in 12min..", 2026-11-22; "Looped models have better reasoning..?", 2026-11-25; and "Riemann Hypothesis solved, but what is it..?", 2026-12-01) lift the window to fourteen between October 13 and December 1; the channel's about page served 129K subscribers, 139 videos, and 12,328,562 views to a browser user-agent, so the subscriber count now reads from the channel itself; the sponsor ratio recounted at 13 of the last 15; the third-party analytics page answers 403 to every fetcher, so its reference and the caution built on it were removed, and the Pricing sponsor names were re-grounded on the current feed, with the Patreon mention dropped after the about page stopped listing one.
 
 ## See also
 
@@ -90,8 +91,7 @@ Not for someone who wants tool-tested practice, reference-grade depth, or an ad-
 
 ## References
 
-- https://www.youtube.com/@calebwritescode - the channel: identity, description, 120K subscribers, 124 videos
-- https://www.youtube.com/@calebwritescode/about - join date 2025-03-16, 11,832,349 total views and 136 videos as of 2026-11-18 (rendered to a browser user-agent fetch this run), plus the LinkedIn, X, and Patreon links
-- https://www.youtube.com/@calebwritescode/videos - the uploads tab (a direct fetch on 2026-10-04 returned only a JavaScript shell, so the RSS feed grounds the cadence)
-- https://www.youtube.com/feeds/videos.xml?channel_id=UCuU9jE4MHHEIyYMbDfUPSew - the RSS feed grounding cadence, topics, and the newest entry ("Jensen leaves NVIDIA for good..?", published 2026-11-17); it 404ed briefly on 2026-10-04 and serves again as of 2026-11-18
-- https://app.thoughtleaders.io/youtube/caleb-writes-code - third-party read on the AI niche and brand safety; its FAQ now reads 128K subscribers and 12M views (2026-11-18) while its prose body still claims the stale 84K-subscriber, 93-video, two-years-inactive record
+- https://www.youtube.com/@calebwritescode - the channel: identity, the "part editorial, part informational on AI" tagline, 129K subscribers, and 139 videos as of 2026-12-02 (rendered to a browser user-agent)
+- https://www.youtube.com/@calebwritescode/about - join date 2025-03-16, 129K subscribers, 12,328,562 total views, and 139 videos as of 2026-12-02 (rendered to a browser user-agent fetch this run), plus the LinkedIn and X links
+- https://www.youtube.com/@calebwritescode/videos - the uploads tab, which returned only a JavaScript shell on 2026-10-04 but renders the newest uploads to a browser user-agent as of 2026-12-02; the RSS feed still grounds the cadence
+- https://www.youtube.com/feeds/videos.xml?channel_id=UCuU9jE4MHHEIyYMbDfUPSew - the RSS feed grounding cadence, topics, and the newest entry ("Riemann Hypothesis solved, but what is it..?", published 2026-12-01); it 404ed briefly on 2026-10-04 and serves as of 2026-12-02
