@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+
 - 2026-12-02 | model-access | a prerelease release object can be re-tagged to a new rc name while keeping its publish time, so a train head is read from the releases listing and the tag refs together | ollama's v0.40.20-rc0 of 2026-11-28 now goes by v0.40.20-rc1 on a 2026-12-02 commit, the rc0 tag ref remaining without a release, extending the 2026-11-21 rc ruling
 - 2026-12-02 | model-access | a vendor page's plan cards and its discount table are read separately, and a model dropped from the cards while its table row stays is recorded with both readings and no price history row | experiential's DeepSeek V4 Flash off the Max and Ultra cards on 2026-12-02 while the table kept its 25%/50%/75%/$0 row, extending the 2026-11-01 cards-versus-FAQ ruling
 - 2026-12-02 | model-access | a capped read of a GitHub releases feed lists entries in the API's order, not by version, so a version gap read as absent is checked against a full authenticated listing before it is written | magnitude's 0.3.10 and 0.3.11 sat at feed positions five and six below 0.3.9 and were recorded as absent by the first pass, corrected on the continuation's full read
