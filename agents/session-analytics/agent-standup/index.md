@@ -1,7 +1,7 @@
 ---
 title: Agent Standup
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, coding-agents, visualization, open-source]
 readability: 3
@@ -24,8 +24,9 @@ The maker signs the MIT copyright line as Arthur and publishes under the DoubleG
 
 ## Status
 
-**Young and shipping daily: created 2026-10-10, at v1.53.0 on 2026-12-01, with every commit of that day describing one change.**
-454 stars, 81 forks, and 1 open issue, pushed 2026-12-01, with the npm package first published 2026-10-10 and last at 1.53.0 on 2026-12-01, as of 2026-12-01.
+**Young and shipping daily: created 2026-10-10, at v1.54.0 on 2026-12-02, with every commit of that day describing one change.**
+454 stars, 85 forks, and 2 open issues, pushed 2026-12-02, with the npm package first published 2026-10-10 and last at 1.54.0 on 2026-12-02, as of 2026-12-03.
+v1.54.0 (2026-12-02) adds a second opinion from another model: `agent-standup ask "QUESTION"` or the plugin's `/agent-standup:second-opinion` skill lets the agent ask Antigravity, Codex, Mistral Vibe, Claude with another model, any model `llm` reaches, or a command of its own, read-only with a time limit, a price cap where the tool has one, and at most ten asks per session, with the reviewer joining the call as a sub-agent named after its tool or model.
 Its commit messages are prose sentences rather than conventional-commit lines, and the four commits above the 1.53.0 landing all describe watching Antigravity write its answer.
 
 <picture>
@@ -76,6 +77,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 ## Changes
 
 - 2026-12-01 - Created from the coordinator's handoff, admitted on the independent Hacker News discussion of 2026-10-11 (48 points, 52 comments, submitted by a non-owner, with skeptical replies), with the reply-field risk, the localized-call exception to the zero-token claim, and the absence of search and export recorded; ten fetched sources.
+- 2026-12-03 - Recorded v1.54.0 (2026-12-02: a read-only second opinion from another model through `agent-standup ask` or the `/agent-standup:second-opinion` skill, with the reviewer joining the call as a sub-agent); forks 81 to 85, open issues 1 to 2, the pushed date moved to 2026-12-02, npm latest 1.54.0.
 
 ## See also
 
@@ -86,12 +88,12 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 
 ## References
 
-- https://api.github.com/repos/Atoll92/agent-standup - 454 stars, 81 forks, 1 open issue, MIT, created 2026-10-10, pushed 2026-12-01, as of 2026-12-01
+- https://api.github.com/repos/Atoll92/agent-standup - 454 stars, 85 forks, 2 open issues, MIT, created 2026-10-10, pushed 2026-12-02, as of 2026-12-03
 - https://api.github.com/repos/atoll92/agent-standup/readme - the surfaces, the five harness sections, the reply field and its stated risk, the gauges, the Sessions view, and the Halloween pack terms
-- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.53.0, published 2026-12-01
+- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.54.0, published 2026-12-02 (re-fetched 2026-12-03)
 - https://api.github.com/repos/Atoll92/agent-standup/commits - the prose-sentence commits of 2026-12-01 above the 1.53.0 landing
 - https://api.github.com/repos/atoll92/agent-standup/contents/LICENSE - the MIT text, Copyright (c) 2026 Arthur
-- https://registry.npmjs.org/@double_geste/agent-standup - 1.53.0 on 2026-12-01, first published 2026-10-10, MIT
+- https://registry.npmjs.org/@double_geste/agent-standup - 1.54.0 on 2026-12-02, first published 2026-10-10, MIT (re-fetched 2026-12-03)
 - https://atoll92.github.io/agent-standup/ - the project site the Hacker News thread links, fetched 2026-12-01
 - https://agent-standup.com/shop/ - the Halloween pack at 2 € (about US$2), fetched 2026-12-01
 - https://hn.algolia.com/api/v1/search?query=agents+in+a+stand-up+call&tags=story - the 48-point, 52-comment story of 2026-10-11 and no other hit on the name

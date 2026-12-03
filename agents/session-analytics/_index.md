@@ -33,7 +33,7 @@ Tools that turn what coding agents already record into searchable history, cost 
 - [OrcaReplay](orcareplay/index.md) - the proxy-based run recorder that captures a coding agent below the harness (model traffic, shell exit codes, file writes, MCP calls), replays the run byte-for-byte offline, and forks it from a checkpoint onto another model, 1,248 stars.
 - [Token Monitor](token-monitor/index.md) - the live desktop usage widget across 55 named AI coding tools, with provider-limit tracking, retention archiving, and self-hosted multi-device sync.
 - [TokenTracker](tokentracker/index.md) - the local token usage, cost, and limit dashboard over 48 AI coding tools with native desktop apps, widgets, and a desktop pet, plus an opt-in hosted sync and leaderboard, 2,305 stars.
-- [Tokscale](tokscale/index.md) - the terminal CLI and TUI that reads 64 named agents' local usage stores into one token and cost report, with an opt-in public leaderboard.
+- [Tokscale](tokscale/index.md) - the terminal CLI and TUI that reads 66 named agents' local usage stores into one token and cost report, with an opt-in public leaderboard.
 
 Its members are compared on shared rows in the [Session Analytics Feature Matrix](session-analytics-feature-matrix/index.md).
 

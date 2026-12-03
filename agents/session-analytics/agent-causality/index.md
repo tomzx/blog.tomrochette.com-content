@@ -1,7 +1,7 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with an in-repository
 
 ## Status
 
-Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 3 open issues, created 2026-08-15, pushed 2026-11-26 (README mascot and prose cleanup plus a LICENSING.md that aligns the AGPL-3.0-only declarations and documents commercial licensing), no release after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-11-29.
+Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 2 open issues, created 2026-08-15, pushed 2026-11-30, newest release v0.3.2 (2026-11-30: the PyPI guide gains runnable CLI and SDK examples, an illustrated Explorer tour, and OpenCode, LangGraph, PostgreSQL, and OpenRouter instructions, and the Python package metadata now declares AGPL-3.0-only, matching the npm plugin) after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-12-03.
 The registries confirm the thinness: PyPI serves 0.3.1 (uploaded the day of the release) and the OpenCode plugin 0.1.8, with 151 PyPI downloads in the week to 2026-11-18 (a rolling-window swing from the 51 the week to 2026-11-08 recorded) and 773 npm downloads in the month to 2026-11-18, up from 539 in the month to 2026-11-08 (both spikes land on release days).
 The v0.3.0 release tightened the capture contract (capture_tool now requires a provenance recorder when field sources are declared, and unattributed tool retries are rejected) and rebuilt the Explorer's failure story: the failure column shows the failure's visible declared ancestors, hidden stretches render as marked gaps, and selecting a node lights only its causal ancestors.
 The v0.3.1 and plugin-v0.1.8 releases (2026-11-16) are presentation-only: the Explorer is restyled as a night desk with a Daylight switch, the README now leads with a walkthrough of the explorer replaying the documented July 2025 Replit incident as 22 events, and the plugin release republishes that README with its runtime unchanged.
@@ -78,6 +78,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and live; the repository quiet since 2026-10-30 with no default-branch commit since the v0.3.0 release, the README and benchmarks.md unchanged (capture 1.0, cause recall 0.3, joint ancestry 0.0), and the registries unchanged (PyPI 0.3.0, plugin 0.1.7); downloads refreshed (PyPI week 136 to 51, npm month 253 to 539), and forks and open issues unchanged at 2 and 3.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live; recorded v0.3.1 and plugin-v0.1.8 (both 2026-11-16, the night-desk Explorer restyle with a Daylight switch and a README walkthrough of the Replit incident replay, the plugin a README republish with its runtime unchanged), the repository's default branch active again on 2026-11-16 and 11-17 (the restyle, the README tour, and PyPI and npm badges), the registries refreshed (PyPI 0.3.1, plugin 0.1.8), downloads refreshed (PyPI week 51 to 151, npm month 539 to 773, both release-day spikes), the benchmark file unchanged (capture 1.0, cause recall 0.3, joint ancestry 0.0), and the Hacker News footprint still zero hits.
 - 2026-11-29 - Recorded the 2026-11-26 LICENSING.md: the declarations aligned to AGPL-3.0-only and a commercial license offered by quote for closed embedding or avoiding the section 13 source offer (Pricing rewritten, the Caution extended, no published price), with no release after v0.3.1 and plugin-v0.1.8 and the 2026-11-21 and 11-26 default-branch commits limited to that file, README mascot and prose cleanup, and an agentbom CI gate; repository counts re-verified (forks 2, open issues 3, pushed 2026-11-26), triggered out of rotation by the licensing commit.
+- 2026-12-03 - Recorded v0.3.2 (2026-11-30: runnable CLI and SDK examples, an illustrated Explorer tour, and OpenCode, LangGraph, PostgreSQL, and OpenRouter instructions in the PyPI guide, with the Python package metadata declaring AGPL-3.0-only like the npm plugin); open issues 3 to 2 and the pushed date moved to 2026-11-30.
 
 ## See also
 

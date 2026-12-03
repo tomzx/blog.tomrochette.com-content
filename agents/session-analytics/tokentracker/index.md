@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -20,12 +20,13 @@ One npm package, `tokentracker-cli` (Node 20 or newer), puts a `tokentracker` co
 Counts land in a local SQLite store in 30-minute UTC buckets, and costs come from LiteLLM's public pricing catalog (2,200-plus models, refreshed daily with a 24-hour cache and a bundled offline snapshot) plus curated overrides for tools the catalog misses.
 Native apps ship for macOS (menu bar), Windows (system tray), and Linux (AppImage, deb, rpm), each bundling its own Node runtime and the dashboard in a native webview, with four desktop widgets, a desktop pet that reacts to coding activity, fifteen achievement tracks, and limit windows for eighteen providers.
 Three things are opt-in and networked: a public leaderboard and cross-device sync through TokenTracker Cloud (a hosted service with an account), a Skills tab that browses 250-plus public skills from GitHub and skills.sh and syncs them into your agents, and git commit attribution, which runs `git log` in each recent session's working directory so the Outcomes view can tie usage to commits.
-It is built by xiufengsun, who holds 1,392 of the commits against 97 for the next-largest contributor, as of 2026-11-29.
+It is built by xiufengsun, who holds 1,418 of the commits against 97 for the next-largest contributor, as of 2026-12-03.
 
 ## Status
 
-**Young and shipping at a daily clip: created 2026-04-05, with six tagged releases from 2026-11-26 to 2026-11-29, the newest v1.5.35 on 2026-11-29, after an npm package first published 2026-03-20.**
-2,305 stars, 250 forks, and 61 open issues as of 2026-11-29, pushed the same day.
+**Young and shipping at a daily clip: created 2026-04-05, with ten releases from 2026-11-26 to 2026-12-03, the newest v1.5.41 on 2026-12-03, after an npm package first published 2026-03-20.**
+2,305 stars, 255 forks, and 58 open issues as of 2026-12-03, pushed the same day.
+The Antigravity quota line moved inside two days: v1.5.38 (2026-12-02) read Antigravity limits from the official CLI status line and restored Grok sync and Claude SDK accounting, v1.5.40 (2026-12-03) showed the quota automatically through the official CLI with a copyable install command when the CLI is missing, and v1.5.41 (2026-12-03) added pacing for official CLI quota windows, Antigravity 5-hour and 7-day per-family limits in the desktop widget, usage export diagnostics preserved in Cursor automatic sync, and custom credit readings retained during outages.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xiufengsun/TokenTracker&type=date&theme=dark&legend=top-left" />
@@ -80,6 +81,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 ## Changes
 
 - 2026-11-29 - Created from the coordinator's admission handoff (the ai-for-developers list sighting), admitted on its 48-tool table, native desktop apps, and 2,305-star adoption, with the default-on telemetry, the paid cloud tier, and the empty independent footprint recorded; thirteen fetched sources.
+- 2026-12-03 - Recorded v1.5.36 to v1.5.41 (2026-12-02 and 12-03: Antigravity limits read from the official CLI status line and shown automatically, per-family limits and pacing in the desktop widget, Grok sync and Claude SDK accounting restored, pi sessions priced by routed backend, and the Cursor, limits, and Qoder fixes); forks 250 to 255, open issues 61 to 58, the pushed date moved to 2026-12-03, and the commit share refreshed (1,418 against 97).
 
 ## See also
 
@@ -99,6 +101,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.35, package first published 2026-03-20, MIT
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/tokentracker-cli - 18,800 downloads in the trailing month (one zero day), fetched 2026-11-29 via the dated-range endpoint
 - https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.35 (2026-11-29), v1.5.34 (2026-11-28), v1.5.33, v1.5.32, and v1.5.30 (2026-11-27), v1.5.28 (2026-11-26)
+- https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.41 and v1.5.40 (2026-12-03), v1.5.38 and v1.5.36 (2026-12-02), fetched 2026-12-03
 - https://api.github.com/repos/xiufengsun/TokenTracker/contributors - the xiufengsun 1,392 and minh-tg 97 commit split
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/LICENSE - the MIT license text, copyright 2026 xiufengsun
 - https://hn.algolia.com/api/v1/search?query=%22TokenTracker%22&tags=story - zero stories, the empty Hacker News footprint this note states
