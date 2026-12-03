@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -101,6 +101,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-11-29 - Recorded the terminal repository's November 24 to 28 agent batch on its default branch (the CLI ships inside warpdotdev/warp with no separate repository): agent inbox batches delivered through shared ACP followup turns (#16939, reverted the same day and reapplied November 25), a run's declared outcome kept when a later turn fails (#16971), failed MCP tool calls recorded as errors in ACP conversations (#16995), the computer-use MCP server's upload environment forwarded to Codex over ACP (#16994), the multi-agent API retaining wait run IDs (#16987), agent-sdk fixes for environment-clone retries and handoff snapshots, git identity ensured for agent runs without forge credentials (#16992), and cut-only smart trimming for macOS computer-use recordings (#17010); the CLI docs' last-updated date moved to November 23, 2026.
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): the newest feed tags remain the June 2026 prereleases and the default branch was pushed 2026-12-01.
 - 2026-12-01 - Recorded where the CLI's release notes live: the terminal changelog at docs.warp.dev, its last CLI-named entry on September 16, 2026 (the inline `/usage` command on August 19, validated custom inference endpoints shared with the terminal on September 2), with the terminal train at v0.2026.11.18.08.17 (November 19) while the GitHub feed stops at its June tags; the docs' last-updated date moved to November 30, and the Factories page no longer carries the 20 percent markup or the $10,000 free-usage figures.
+- 2026-12-03 - Rotation re-verification: the terminal changelog at docs.warp.dev re-read, its newest entry still v0.2026.11.18.08.17 (November 19, 2026) and its last Agent CLI-named entry still September 16, 2026 (the startup stop when team metadata cannot be refreshed), so the release chain is unchanged.
 
 ## See also
 
@@ -116,7 +117,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - https://www.warp.dev/pricing - tiers, credits, and enterprise features, re-checked 2026-11-20
 - https://docs.warp.dev/agents/cli - CLI overview and documentation structure
 - https://docs.warp.dev/agents/cli/quickstart.md - install methods, account requirement, self-update behavior
-- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: Warp Agent CLI items from August 13 to September 16, 2026 and the terminal train through v0.2026.11.18.08.17 (November 19, 2026), read 2026-12-01
+- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: Warp Agent CLI items from August 13 to September 16, 2026 and the terminal train through v0.2026.11.18.08.17 (November 19, 2026), read 2026-12-01 and re-read unchanged 2026-12-03
 - https://github.com/warpdotdev/warp - codebase state, AGPL-3.0 license, stars as of 2026-10-11
 - https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude - Anthropic's account of Warp's agent engineering
 - https://news.ycombinator.com/item?id=49171766 - launch thread, 111 points, community reception

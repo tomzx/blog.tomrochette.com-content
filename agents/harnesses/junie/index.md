@@ -56,7 +56,7 @@ The client is proprietary under JetBrains AI terms: the repository's `LICENSE.md
 ## Pricing
 
 Free to start: Junie Lite, a free model tier included with every JetBrains account (announced October 2, 2026), with virtually unlimited usage of a JetBrains-hosted model in JetBrains Air and the CLI ([announcement](https://junie.jetbrains.com/blog/junie-lite/)).
-JetBrains AI Pro $8.33 per user/month (annual) and AI Ultimate $25 per user/month include the credit allowances above.
+JetBrains AI Pro $8.33 per user/month (annual) and AI Ultimate $25 per user/month include the credit allowances above; the JetBrains AI store lists them at US $100.00 and US $300.00 per user per year on yearly billing, as of 2026-12-03.
 **BYOK bypasses metering at provider rates.**
 Junie Local is free: it runs inside Junie on an M5 Mac, an NVIDIA RTX Spark, or a Windows PC with a 24 GB RTX card, with the bundled model downloaded locally, no account or credits at all.
 
@@ -100,6 +100,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-01 - Recorded the installer train continuing through 4268.1 (published December 1), with 4254.1 through 4266.1 published November 29 to 30; settled the preflight license finding against the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms of Service, reported by GitHub as NOASSERTION).
 - 2026-12-03 - Recorded the installer train continuing through 4287.1 (published December 2), again without release notes attached, with 4276.1 through 4286.1 published December 1 to 2 and the 4231.5 backport build published December 2.
 - 2026-12-03 - Rotation re-verification, every cited reference live: the Junie Lite announcement (October 2, 2026), the Junie Local launch and RTX Spark posts, and the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms) re-read unchanged, and the home page still leads the free tier with Junie Lite.
+- 2026-12-03 - Re-confirmed the AI Pro and AI Ultimate prices on the rendered JetBrains AI store page that the home page's pricing links open (US $100.00 and US $300.00 per user per year on yearly billing, the $8.33 and $25 monthly figures), since the home page itself carries no plan prices, and added the store page to the references.
 
 ## See also
 
@@ -115,6 +116,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://blog.jetbrains.com/junie/2026/08/junie-local-launch/ - the Junie Local on-device launch, free with no credits
 - https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/ - the October 2026 widening: NVIDIA RTX Spark support and stable Windows on 24 GB RTX cards
 - https://github.com/JetBrains/junie - install channels, GitHub Action, license terms, 475 stars as of 2026-10-11; the LICENSE.md reserves all rights and makes use subject to the JetBrains AI Service Terms of Service (read 2026-12-01, reported by GitHub as NOASSERTION) <!-- preflight-license: unknown -->
-- https://www.jetbrains.com/junie/ - the product entry point
+- https://www.jetbrains.com/junie/ - the product page, which now redirects to junie.jetbrains.com
+- https://www.jetbrains.com/store/ai/?section=personal&billing=yearly - the JetBrains AI store page the home page's pricing links open: AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing (rendered read 2026-12-03) - the product entry point
 - https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/ - the January 2025 launch and original benchmark claim
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment

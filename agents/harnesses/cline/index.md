@@ -115,7 +115,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - https://cline.bot/ - product overview, install and star claims
 - https://cline.bot/pricing - free core, usage billing, enterprise tiers
 - https://cline.bot/cline-pass - the open-weights subscription and its labs
-- https://docs.cline.bot/ - agent overview and configuration documentation
+- https://docs.cline.bot/ - agent overview and configuration documentation; its overview describes ClinePass as a flat $9.99/month subscription offering 2-5x the usage on popular open coding models (rendered read 2026-12-03)
 - https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev - verifiable install count, 6,114,818 as of 2026-12-03, and ratings
 - https://news.ycombinator.com/item?id=43360564 - early community thread on Cline as an autonomous VS Code agent
 - https://news.ycombinator.com/item?id=48525711 - Ask HN thread on reducing Cline's token usage
