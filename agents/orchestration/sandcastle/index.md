@@ -1,9 +1,9 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
+tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
 audience_notes: >
   Engineers who want to script coding agents from their own TypeScript rather than adopt a GUI.
@@ -39,6 +39,7 @@ v0.14.1 followed on 2026-11-27, and v0.14.2 and v0.15.0 on 2026-11-30: a `{{KEY}
 The npm package now publishes 0.14.0.
 **Five months without a release while the category moved daily remains the caution this note was built on, but the 2026-11-02 pair is a feature return rather than maintenance: the sandbox provider set widened from three to nine, and the resume surface now covers six agents.**
 
+As of 2026-12-03 the train has run on to v0.18.0 (2026-12-02, `claudeCode()` taking a typed `config` for any `settings.json` key such as `permissions` or `hooks`) after v0.16.0 and v0.16.1 (2026-12-01, a `fsevents` option on `seatbelt()` and `mktemp` working inside it) and v0.17.0 (2026-12-02, `extraArgs` on every agent provider), per the GitHub releases feed.
 ## Strengths
 
 - Sandboxing is first-class, not bolted on: nine providers across native, container, and cloud classes, a documented custom-provider contract, and `noSandbox()` when you want the agent on the host.
@@ -84,6 +85,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo, README, npm still 0.14.0, the docs site, both release tags, issue #223); claims hold, v0.14.0 still the latest release, the default branch's push date refreshed to 2026-11-16 (a lint chore).
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-29 with v0.14.1 (2026-11-27) still the latest release, no factual drift.
 - 2026-12-01 - Volatile refresh: recorded v0.14.2 and v0.15.0 (both 2026-11-30) after v0.14.1 (2026-11-27), seatbelt()'s machServices option and the Object.prototype-key placeholder fix, with release prose that had recorded none of them.
+- 2026-12-03 - Volatile refresh: recorded v0.16.0 and v0.16.1 (2026-12-01), v0.17.0, and v0.18.0 (both 2026-12-02) on the train.
 
 ## See also
 

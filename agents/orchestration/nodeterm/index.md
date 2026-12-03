@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -78,6 +78,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-11-19 - Volatile refresh: recorded the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation), v0.5.1 still the latest stable, the push date refreshed to 2026-11-18.
 - 2026-11-24 - Volatile refresh: recorded v0.5.3 (2026-11-23, quote-to-chat from a conversation or terminal, a Claude subagent readable as a conversation, subagents listed under their session) as the latest stable, the installer-download badge at 20.1k (2026-11-24), the push date refreshed to 2026-11-24; the sponsor tier re-fetched unchanged.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; the push date moved to 2026-11-30 with no commit past v0.5.3 on main, and the installer badge at 21.1k (up from 20.1k on 2026-11-24).
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.5.3 (2026-11-23) still the latest release, the repository pushed 2026-12-03, and the README's Sponsor section still listing ten Founding Sponsor spots at $200 a month.
 
 ## See also
 

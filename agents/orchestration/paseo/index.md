@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -111,6 +111,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-11-29 - Volatile refresh: recorded the v0.18.0 feature minor and v0.18.1 (both 2026-11-27) as the latest releases.
 - 2026-12-01 - Volatile refresh: recorded v0.18.2 (2026-11-30, the redesigned model picker) as the latest release.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; the Hub's Free and Pro tiers unchanged, the push date moved to 2026-12-01 with main 79 commits past v0.18.2.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the Hub page's tiers re-read and unchanged (Free $0 with 50 agent runs a month, Pro $15 a seat a month), v0.18.2 still the latest stable with v0.19.0-beta.1 (2026-12-02) a prerelease, the repository pushed 2026-12-03.
 
 ## See also
 

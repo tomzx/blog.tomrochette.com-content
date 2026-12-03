@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-03 | orchestration | the pushed-only prose-bullet diff is run as a tag-presence check across every pushed-only member, and a work-list release tag absent from its note is the gap | seven same-day-after-verification releases found on 2026-12-03 (graphcode, happier, langgraph, oh-my-agent, oh-my-codex, raven, ruflo), all recorded
+- 2026-12-03 | orchestration | a preflight dead-URL finding on a deliberately kept 404 resolves with a preflight-allow marker on the citing line, comment-only, no Changes bullet | the AgentsMesh reference line in the feature matrix took the marker the note's own lines already carried
+- 2026-12-03 | orchestration | the rotation re-fetch reads the pricing page even when the release line is unchanged, and the same day caught two tier changes beside it | cloudroom re-cut its credits tiers (Free 3,000 to 1,000, Pro 50,000 to 55,000 plus 10 percent, Super 150,000 to 180,000 plus 20 percent, Ultra 500,000 to 650,000 plus 30 percent, a Business tier listed) and kortix cut its Credits range top from $50,000 to $10,000 a month with bonus credits on bigger tiers, both on 2026-12-03
 
 - 2026-12-02 | model-access | a prerelease release object can be re-tagged to a new rc name while keeping its publish time, so a train head is read from the releases listing and the tag refs together | ollama's v0.40.20-rc0 of 2026-11-28 now goes by v0.40.20-rc1 on a 2026-12-02 commit, the rc0 tag ref remaining without a release, extending the 2026-11-21 rc ruling
 - 2026-12-02 | model-access | a vendor page's plan cards and its discount table are read separately, and a model dropped from the cards while its table row stays is recorded with both readings and no price history row | experiential's DeepSeek V4 Flash off the Max and Ultra cards on 2026-12-02 while the table kept its 25%/50%/75%/$0 row, extending the 2026-11-01 cards-versus-FAQ ruling

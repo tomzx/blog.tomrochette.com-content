@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -24,6 +24,7 @@ The repo sits at 28,829 stars with 2,984 forks, created 2024-08-06; the core is 
 
 Active and shipping fast: last push 2026-11-19, `@mastra/core` 1.84.0 published to npm 2026-11-18 (experimental storageVersion 2 for durable and evented agents, runs stored as a header plus per-step rows so long runs write only deltas, an example dropping from 98 MB to 11 MB published), after 1.83.0 on 2026-11-13 (resumable agent streams on every Agent: replay caching, cross-instance observe/abort, and reconnect without killing the run, plus a built-in MCP server at `/api/mcp`), after 1.82.0 on 2026-11-04 (experimental storage-backed MCP tasks in `@mastra/mcp`, where long-running tools return a task immediately and survive restarts), after 1.80.0 on 2026-10-28 (per-resource, user-scoped OAuth connections in `@mastra/connect`) and 1.79.0 on 2026-10-21 (GitHub API, npm, as of 2026-11-19), nine releases after 1.75.0 (2026-10-07).
 As of 2026-12-01 `@mastra/core` 1.86.0 is still the newest release (2026-11-25, durable, crash-safe dataset experiments that run as durable evented workflows through `durable: true` on `startExperimentAsync()` and the server and client trigger APIs), per the GitHub releases feed.
+As of 2026-12-03 `@mastra/core` 1.87.0 (2026-12-03, tenant-aware schedules with an external tick runner through `runScheduleTick` and `SchedulesStorage.forTenant`, plus batch reads and writes on knowledge storage that the notes say drops a 20-page flush on PostgreSQL from about 950 statements to under 60) is the newest release, per the GitHub releases feed.
 Main has not stopped: 443 commits past the 1.86.0 tag through 2026-12-01, the newest fixes for DeepGram voice language and properties, custom-route request retention through production builds, Review Queue scores read from the scores store, every configured rubric criterion graded in evals, and generated default index names truncated at 63 bytes for Postgres (GitHub API, as of 2026-12-01).
 npm recorded 14,229,220 downloads of `@mastra/core` in the trailing month to 2026-11-29, the largest install base in this note set (npm API, as of 2026-12-01, after 13,046,270 for the month ending 2026-11-19, 12,149,358 for the month ending 2026-11-14, and 7,432,042 for the month ending 2026-10-27).
 Funding: $13M seed announced 2025-10-08 from 120+ investors including YC, Paul Graham, Gradient, and Guillermo Rauch, then a $22M Series A led by Spark Capital on 2026-04-09, totaling $35M (mastra.ai blog).
@@ -88,6 +89,8 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-11-27 - Volatile refresh: recorded `@mastra/core` 1.86.0 (2026-11-25, durable, crash-safe dataset experiments) as the newest release after 1.84.0.
 - 2026-11-29 - Recorded the cloud ladder's restructure, read with a renderer-capable fetch the scripted volatile pass could not: the $0 Starter tier is gone, replaced by a $0 Free tier and a $25/month Starter beside the unchanged $250 Team and custom Enterprise tiers (Price history row), with the metered-overage example re-read from the page's usage table.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded npm at 14,229,220 downloads for the month to 2026-11-29, main 443 commits past 1.86.0 through 2026-12-01, and the pricing page's four tiers unchanged.
+- 2026-12-03 - Volatile refresh: recorded `@mastra/core` 1.87.0 (2026-12-03, tenant-aware schedules and batched knowledge storage) as the newest release.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page again unreadable to the scripted pass (navigation only, also with a browser user agent), so the four tiers recorded 2026-12-01 stand unverified this run.
 
 ## See also
 

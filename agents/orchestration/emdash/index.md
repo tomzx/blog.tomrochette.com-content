@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -91,6 +91,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-11-21 - Volatile refresh: Recorded v1.2.13 (2026-11-19, an empty release body) at the head of the train.
 - 2026-11-27 - Recorded the repository retitling itself Emdash Classic with new development moved to Emdash 2.0 (cloud, early access), and the unreleased IBM Bob provider on main (merged 2026-11-23).
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (emdash.com/cloud, the Emdash 2.0 early-access page, read in full through a second client); recorded main 464 commits past v1.2.13 through 2026-12-01 with the release line unchanged.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.13 still the latest release and the repository pushed 2026-12-03 with no new tag.
 
 ## See also
 

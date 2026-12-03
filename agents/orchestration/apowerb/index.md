@@ -1,9 +1,9 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agents, self-hosted, open-core]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
 audience_notes: >
   Teams that want unattended business agents (inbox triage, reports, CRM updates) running on
@@ -36,6 +36,7 @@ Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository cre
 The independent footprint is the founder's own HN threads, a four-point Show HN with one reply and a five-point Helm-chart post, with no third-party coverage found as of 2026-10-21.
 **Three months, 135 releases, and no outside voice yet: the velocity is documented, the corroboration is not.**
 
+As of 2026-12-03 v0.2.99 (2026-12-02, the release that ships the three-commit batch, a verify smoke-test skill for code agents and a self-hosted dots.ocr provider for the Read document node, plus a formatting instruction keeping visible text in the user's language on Gemini 3.x Flash-Lite and `gemini-3.6-flash` replacing the retired `gemini-2.0-flash` for transcription) is the latest tag, with PyPI at 0.2.99 (uploaded 2026-12-02, 142 releases) and the repository pushed 2026-12-02, per the GitHub API and the PyPI JSON API.
 ## Strengths
 
 - The business-systems toolset is the deepest in its cohort: two office suites, two CRMs, an ERP, and four database families as built-in modules rather than a plugin hunt.
@@ -80,6 +81,8 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-11-19 - Volatile refresh: recorded PyPI 0.2.98 (2026-11-17, the gemini-3.6-flash audio default), the push date refreshed to 2026-11-18.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-24 with v0.2.98 (2026-11-17) still the latest release, no factual drift.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; PyPI still at 0.2.98 (2026-11-17) with 141 releases, the default branch three commits past the tag, and the repository pushed 2026-11-24.
+- 2026-12-03 - Volatile refresh: recorded v0.2.99 (2026-12-02, the three-commit batch shipped, a verify smoke-test skill and a self-hosted dots.ocr provider, with Gemini 3.x Flash-Lite language and transcription model changes) as the latest tag and PyPI release.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); PyPI read at 0.2.99 with 142 releases and the repository pushed 2026-12-02.
 
 ## See also
 

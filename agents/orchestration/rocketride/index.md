@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -72,6 +72,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 ## Changes
 
 - 2026-11-25 - Created.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); client-typescript-v1.6.0 still the last stable tag with vscode-v1.6.0-prerelease (2026-12-02) the newest prerelease and the repository pushed 2026-12-03.
 
 ## See also
 

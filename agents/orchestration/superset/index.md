@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -108,6 +108,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-11-29 - Corrected the license to MIT: the repository relicensed from Elastic License 2.0 on 2026-11-04 (commit #9356, LICENSE.md and README now MIT), a change the 2026-11-27 verification missed, caught by the preflight license check.
 - 2026-12-01 - Volatile refresh: recorded desktop-v2.0.13 and cli-v2.0.13 (both 2026-11-30) as the newest releases.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the pricing page's Team ($60, or $54 yearly) and Ultra ($200) tiers and Pro's yearly price at $16 per user/month with a Price history row, and the push to 2026-12-01 with main 9 commits past cli-v2.0.13.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free $0, Pro $20 at $16 per user a month billed yearly, Team $60 at $54 yearly, and Ultra), desktop-v2.0.13 still the latest release, the repository pushed 2026-12-03.
 
 ## See also
 

@@ -1,9 +1,9 @@
 ---
 title: Conductor
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, macos]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, orchestration, git-worktrees, macos]
 readability: 3
 audience_notes: >
   Mac-based engineers running several coding-agent sessions who are deciding whether to adopt a GUI worktree dashboard.
@@ -94,6 +94,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - 2026-11-14 - Re-verified in rotation: every cited URL re-fetched and live; the wind-down schedule stands, and the cloud's read-only window arrived on 2026-11-13 ahead of the 2026-11-20 shutdown.
 - 2026-11-21 - Rotation re-verification corrected the wind-down record: the announcement re-fetched live now reads "Plans have changed! We'll still be developing Conductor", the dated schedule (read-only 11-13, shutdown 11-20, early-2027 end) is gone from the page, the FAQ says Conductor keeps working, the homepage again carries a Download button, and the changelog shows the train never stopped past "final" 0.93.0, running through 0.98.0 (2026-11-20); Status, Cautions, Pricing, and Bottom line rewritten to the changed plan.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched (the /pricing path now serves the homepage); recorded 0.101.0 (2026-11-25, experimental multi-repo workspaces) past 0.98.0 on the changelog, the announcement text unchanged.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live; /pricing/ still redirects to the homepage (https://www.conductor.build/, a Download button and no plan table), unchanged since 2026-12-01.
 
 ## See also
 

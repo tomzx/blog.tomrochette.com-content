@@ -1,7 +1,7 @@
 ---
 title: Agno
 created: 2026-09-29
-updated: 2026-11-27
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -24,6 +24,7 @@ The repo sits at 42,559 stars with 6,100 forks, Apache-2.0, Python 3.9+ (GitHub 
 
 Active: last push 2026-11-27 (unreleased fixes on main), latest release v3.2.1 on 2026-11-17 (a session-compactions listing endpoint on `SqliteDb` and `PostgresDb`, and Task files carrying their sha) after v3.2.0 on 2026-11-12 (v3.1.12 2026-10-29, v3.1.11 2026-10-27, v3.1.10 2026-10-23), `agno` 3.2.1 on PyPI, 42,739 stars as of 2026-10-15 (GitHub API, PyPI, as of 2026-11-24).
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, v3.2.1 still the latest release, and main's unreleased batch reads: the Super Agent reading the company's rules before it records or approves work and saying when work a conversation started has ended (GitHub API).
+As of 2026-12-03 v3.3.0 (2026-12-02) is the latest release, a major whose breaking changes rename Company Product to Goal (`/company/products` moves to `/company/goals`, old REST fields return 422, and stored components using Product tool names must be updated, the Goal rename in pull request #11852) and count token scopes alongside stored roles by default unless `Authorization(trust_token_scopes=False)` is set, per the GitHub releases feed.
 v3.2.0 upgrades AgentOS to the official A2A v1.0 protocol on `a2a-sdk` 1.x, a breaking change that removes the `/v1/message:*` and `/v1/tasks:*` routes and requires upgrading Agno servers and clients together, makes external agents first-class stored components, adds direct tools, Company task-governance expansion, and database-backed AgentOS homepage metrics (release notes).
 v3.1.12 surfaced the harness agents' own permission prompts in the control plane: Claude's and Codex's native approval requests now open in the AgentOS approval UI, pausing the run there until Resolve delivers the decision back to the same native execution without replaying the prompt.
 v3.1.5 gave sandboxed agents repositories (`repository=Repository(url, branch=...)` starts every session inside that checkout) and v3.1.6 let eval `Case`s carry run arguments (`session_id`, `user_id`, `session_state`, `dependencies`, `metadata`, and knowledge filters forwarded into the run). v3.1.4 sandboxed the harness agents: `ClaudeAgent` and `CodexAgent` take a `sandbox=` parameter and run the whole harness process in an isolated per-session container, with session state that survives losing the container, host, or replica that ran the last turn.
@@ -99,6 +100,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-11-19 - Volatile refresh: Recorded v3.2.1 (2026-11-17, the session-compactions listing endpoint) as the latest release on GitHub and PyPI, the push date refreshed to 2026-11-19.
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repo API, docs, pricing page, PyPI, both release endpoints, the GA post, both HN threads); v3.2.1 still the latest release on GitHub and PyPI, the Free, Pro ($150 a month with the $30, $95, and $300 add-ons), and Enterprise tiers unchanged, the push date refreshed to 2026-11-23 with unreleased fixes on main.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v3.2.1 still the latest release; main's unreleased batch recorded (the Super Agent reading the company's rules before it records or approves work and saying when work a conversation started has ended).
+- 2026-12-03 - Volatile refresh: recorded v3.3.0 (2026-12-02, the Company Product to Goal rename and the token-scopes authorization change as breaking changes) as the latest release.
 
 ## See also
 

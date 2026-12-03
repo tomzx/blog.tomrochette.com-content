@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -79,6 +79,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 ## Changes
 
 - 2026-11-24 - Created, resolving the candidate the assistant-runtimes scan flagged as never resolved in any category, admitted on the AutoGPT autonomous-agent precedent and above the 2026-10-28 below-tier line.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v2.16 (2026-11-17) still the latest release and the repository pushed 2026-12-03 with no new tag.
 
 ## See also
 

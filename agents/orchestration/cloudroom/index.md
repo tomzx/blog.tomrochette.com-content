@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -43,6 +43,7 @@ The home page's own headline metric, that the typical user makes 84 percent more
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
 </picture>
 
+As of 2026-12-03 the gui train has run on to gui-v180 (2026-12-01, one Cloud setup per team or repo), gui-v181, gui-v182, and gui-v183 (all 2026-12-02: slash commands opening controls, long chats opening without freezing, and Cloud threads waking up quicker), with core-v0.1.137 (2026-12-01, Hermes running more reliably in Cloud) through core-v0.1.140 (2026-12-02) beside them, per the GitHub releases feed.
 ## Strengths
 
 - **Teleport is the feature no peer in this category has**: a thread starts on your Mac, moves to a cloud sandbox before you close the lid, and comes back, keeping its chat, model, and reasoning level.
@@ -61,12 +62,13 @@ The home page's own headline metric, that the typical user makes 84 percent more
 
 ## Pricing
 
-The app is free and open source under Apache-2.0, local threads are free, and model usage stays on your own Claude, Codex, or other provider plans with no markup (cloudroom.dev pricing page, as of 2026-11-24).
+The app is free and open source under Apache-2.0, local threads are free, and model usage stays on your own Claude, Codex, or other provider plans with no markup (cloudroom.dev pricing page, as of 2026-12-03).
 Hosted cloud compute is sold in Cloud Credits, where a typical hour of agent work uses about 100.
-Free costs $0 and includes 3,000 Cloud Credits a month (about 30 hours of agent work) with 7 day storage.
-Pro costs $50 a month for 50,000 credits (about 500 hours) with no queue, H100 and B200 GPUs on demand, agents awake 4 times longer, and 1 year storage.
-Super costs $150 a month for 150,000 credits (about 1,500 hours) with 2 year storage and priority support.
-Ultra costs $500 a month for 500,000 credits (about 5,000 hours) with 5 year storage and a Slack channel with the founder.
+Free costs $0 and includes 1,000 Cloud Credits a month (about 10 hours of agent work, cut from 3,000 on 2026-11-24) with 5 concurrent agents and 7 day storage.
+Pro costs $50 a month for 55,000 credits plus a 10 percent bonus (about 550 hours) with 50 concurrent agents, 20 active loops, H100 and B200 GPUs on demand, a 1:1 setup call, and 1 year storage.
+Super costs $150 a month for 180,000 credits plus a 20 percent bonus (about 1,800 hours) with 150 concurrent agents, priority Cloud capacity, 2 year storage, and priority support.
+Ultra costs $500 a month for 650,000 credits plus a 30 percent bonus (about 6,500 hours) with 500 concurrent agents, the highest Cloud priority, 5 year storage, and a Slack channel with the founder.
+A Business tier (Talk to Founder) sits above the self-serve plans with no published price.
 Yearly billing takes 17 percent off, is paid once for 12 months, and is not refunded for unused months.
 Self-hosting the core has no fee.
 
@@ -76,6 +78,7 @@ Self-hosting the core has no fee.
 | ---- | ---- | ------ | ------ |
 | 2026-10-15 | Free, Pro, Ultra | per-agent quotas read by a third-party review: Free 100 cloud agents and 25 hours every 30 days, Pro $50 a month with 1,000 agents and 300-plus hours, Ultra $500 a month with 10,000 agents and 3,000-plus hours | https://wkndagency.com/blog/cloudroom-review/ |
 | 2026-11-24 | Free, Pro, Super, Ultra | baseline: Cloud Credits replace the agent quotas and the Super tier is added, Free 3,000 credits a month, Pro $50 a month for 50,000, Super $150 a month for 150,000, Ultra $500 a month for 500,000 | https://www.cloudroom.dev/pricing |
+| 2026-12-03 | Free, Pro, Super, Ultra | Free 3,000 -> 1,000 credits a month; Pro 50,000 -> 55,000 plus 10 percent bonus; Super 150,000 -> 180,000 plus 20 percent; Ultra 500,000 -> 650,000 plus 30 percent; Business tier listed with no price | https://www.cloudroom.dev/pricing |
 
 ## Compared to
 
@@ -96,6 +99,8 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-11-27 - Volatile refresh: recorded gui-v168 (2026-11-25), gui-v169 and gui-v170 (2026-11-26, Full Access without shell-command prompts, Computer Use in cloud threads), gui-v171 (2026-11-27, the Director plugin), and core-v0.1.126 through core-v0.1.128 on the two-line train.
 - 2026-11-29 - Volatile refresh: recorded the gui/core train running to gui-v176 and core-v0.1.133 (both 2026-11-29).
 - 2026-12-01 - Volatile refresh: recorded gui-v177 and gui-v178 (both 2026-11-30) and gui-v179 (2026-12-01) with core-v0.1.134 through core-v0.1.136 (2026-11-30 to 2026-12-01) on the gui/core train.
+- 2026-12-03 - Volatile refresh: recorded gui-v180 (2026-12-01) and gui-v181 through gui-v183 (all 2026-12-02) with core-v0.1.137 through core-v0.1.140 on the gui/core train.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`), the cloudroom-core path resolving to the cloudroom repository); the pricing page re-cut its tiers since 2026-11-24, Free 3,000 to 1,000 credits a month, Pro 50,000 to 55,000 plus a 10 percent bonus, Super 150,000 to 180,000 plus 20 percent, Ultra 500,000 to 650,000 plus 30 percent, and a Business tier (Talk to Founder) listed, recorded in Pricing, Price history, and the matrix price cell.
 
 ## See also
 

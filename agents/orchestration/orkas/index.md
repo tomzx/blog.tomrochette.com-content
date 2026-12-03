@@ -1,7 +1,7 @@
 ---
 title: Orkas
 created: 2026-10-12
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, desktop, commander, byok]
 readability: 3
@@ -86,6 +86,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v2026.11.16 still the latest release; main's unreleased batch recorded (a Windows Startup folder write guard, one shared quit listener across desktop startup services, Turkish localization).
 - 2026-11-27 - Volatile refresh: recorded v2026.11.26 (2026-11-26) as the latest release after v2026.11.16.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (README through a retry after one 503); recorded the repricing (Lite, Pro, and Max cut to 1,000, 5,000, and 10,000 credits at $5.99, $16.99, and $29.99 a month, down from 5,000 at $11.99, 10,000 at $19.99, and 50,000 at $79.99, with lifetime packs from $3.99 to $1.54 per 1,000 credits) with a Price history row and the Free tier's collaboration limits, and the push to 2026-11-30 with v2026.11.26 still the latest release.
+- 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free, Lite at $5.99 a month, Pro at $16.99, and Max at 10,000 credits, checkout still in Stripe sandbox), v2026.11.26 still the latest release, the repository pushed 2026-12-02.
 
 ## See also
 

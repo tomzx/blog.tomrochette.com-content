@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -31,6 +31,7 @@ No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the i
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
 </picture>
 
+As of 2026-12-03 the daily train has run on to v0.1.81 (2026-12-02, bug fixes for iOS Safari's safe-shell chrome color and the seq parameter's parsing) after v0.1.79 and v0.1.80 (both 2026-12-01, iOS associated domains preserved and approval profiles added to the message resource graph), per the GitHub API.
 ## Strengths
 
 - The agent never leaves its owner's machine, so subscriptions, file access, and credentials stay where they already work.
@@ -71,6 +72,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 ## Changes
 
 - 2026-12-01 - Created.
+- 2026-12-03 - Volatile refresh: recorded v0.1.79 and v0.1.80 (both 2026-12-01) and v0.1.81 (2026-12-02), all bug-fix releases, on the daily train.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -38,6 +38,7 @@ Pre-1.0 (v0.9.x) despite the scale, so the API surface is still moving.
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&legend=top-left" />
 </picture>
 
+As of 2026-12-03 the train stands at v0.9.72 (2026-12-03, integration tool calls recorded through the v2 API and Sim MCP, quoting and replying to parts of a chat message, a Splunk HTTP Event Collector destination, first-class MiniMax and Qwen providers, and Sim and the mothership running in AWS GovCloud), per the GitHub releases feed.
 ## Strengths
 
 - **The license is genuinely clean**: Apache-2.0 with no SaaS-restriction fine print, which in this genre is now a differentiator after Flowise's restricted license and Dify's conditions.
@@ -102,6 +103,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repo API, releases, site, pricing page, docs, the three HN threads); recorded v0.9.65 and v0.9.66 (2026-11-23; workflows and workspace as code, Pierre's editor and diffs, MCP code mode for every caller, Redis now required with the no-Redis fallbacks removed, the PII concurrency fix), the Free, Pro, Max, and Enterprise prices unchanged, the push date refreshed to 2026-11-23.
 - 2026-11-29 - Volatile refresh: the release range recorded to v0.9.70 (2026-11-29).
 - 2026-12-01 - Volatile refresh: recorded v0.9.67 (2026-11-27) through v0.9.71 (2026-11-30) on the train and the push date to 2026-12-01.
+- 2026-12-03 - Volatile refresh: recorded v0.9.72 (2026-12-03, audit recording for integration tool calls and the open-model providers) on the train.
 
 ## See also
 
