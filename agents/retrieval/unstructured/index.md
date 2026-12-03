@@ -1,7 +1,7 @@
 ---
 title: Unstructured
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, document-parsing, rag, mcp, llm=glm-5.4]
 readability: 3
@@ -24,8 +24,8 @@ The open-source docs are one of three product tabs on the documentation site, be
 
 ## Status
 
-Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-11-30 with the default branch's latest commit an exported-embedding fix (#4777) after the 0.27.38 release commit and 495 open issues (GitHub API, as of 2026-12-01), with PyPI at 0.27.38 released 2026-11-24 across 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
-The 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
+Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-12-02 with the default branch's latest commit a deeply nested HTML warning fix (#4875) after the 0.27.39 release and 477 open issues (GitHub API, as of 2026-12-03), with PyPI at 0.27.39 released 2026-12-02 across 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
+The 0.27.39 release notes carry fixes that include an off switch for the runtime spaCy model download, image alt text kept in HTML table cells, CSV and TSV filenames read only from the local filesystem, exported embedding vectors kept independent of source elements, hOCR character confidence parsing, bounded pandoc input copies, RGB colors kept when resizing images for Tesseract, email text parts with unknown charset labels, and detected language lists kept independent per element; the 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Unstructured-IO/unstructured&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - 2026-11-25 - Rotation re-verification re-fetched every cited URL live (the repository API, README, overview page, PyPI, pepy badge, enterprise page, Transform entry, and the 2023 thread all up) and recorded three moves: PyPI 0.27.38 (2026-11-24, 250 releases) with its release-note facts, the pepy badge reading 3M downloads a month against the about 2M recorded 2026-10-11 (the Docling download ratio re-read at roughly 1.4x), and the vendor's first published hosted prices (Personal one-time $150 credit, Team $0.01 a page, Business custom, with per-page rates from $0.002 to $0.030), which adds the Price history table; corrected the README description, which no longer headlines Transform and Pipelines but carries one note steering readers to the Transform v2 API, with the thesis, What-it-is, Cautions, Pricing, and Bottom-line lines aligned, and dropped the `chunk_by_title` name, which neither the README nor the overview page carries; refreshed the repository activity (pushed 2026-11-24 with the default branch's latest commit the 0.27.38 release commit, 490 open issues).
 - 2026-11-29 - Rotation re-verification re-fetched every cited URL live (the repository API, README, overview page, PyPI, pepy badge, enterprise page, pricing page, Transform entry, and the 2023 thread all up, the README's one-note pitch and every published price unchanged) and found nothing moved: PyPI 0.27.38 remains latest across 250 releases; refreshed the repository activity (pushed 2026-11-24 with the default branch's latest commit still the 0.27.38 release commit, 500 open issues).
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-11-30 with the default branch's latest commit an exported-embedding fix, #4777, 495 open issues); PyPI still at 0.27.38.
+- 2026-12-03 - Recorded PyPI 0.27.39 (2026-12-02, 251 releases total) with its release-note facts (an off switch for the runtime spaCy model download and fixes to HTML image alt text in table cells, CSV and TSV filename reads, exported embedding vectors, hOCR confidence parsing, bounded pandoc input copies, Tesseract image colors, email charset fallbacks, and per-element language lists) and refreshed the repository activity (pushed 2026-12-02 with the default branch's latest commit a deeply nested HTML warning fix, #4875, 477 open issues).
 
 ## See also
 
@@ -105,11 +106,11 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 
 ## References
 
-- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-11-30 with the default branch's latest commit dated 2026-11-30 (an exported-embedding fix, #4777, after the 0.27.38 release commit), 495 open issues (GitHub API, as of 2026-12-01)
+- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-12-02 with the default branch's latest commit dated 2026-12-02 (a deeply nested HTML warning fix, #4875, after the 0.27.39 release), 477 open issues (GitHub API, as of 2026-12-03)
 - https://raw.githubusercontent.com/Unstructured-IO/unstructured/main/README.md - library scope, the stay-free note steering readers to the Transform v2 API with its benchmark table, container and conda install paths (re-fetched 2026-11-29)
 - https://docs.unstructured.io/open-source/introduction/overview - the vendor's own prototyping-grade framing of the library and the three-product docs split (re-fetched 2026-11-29)
-- https://pypi.org/pypi/unstructured/json - latest version 0.27.38 (2026-11-24), 250 releases, following 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.38 with 0.27.31 skipped (fetched 2026-11-29)
-- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.38 published 2026-11-24 and its release notes (fetched 2026-11-29)
+- https://pypi.org/pypi/unstructured/json - latest version 0.27.39 (2026-12-02), 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.39 with 0.27.31 skipped (fetched 2026-12-03)
+- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.39 published 2026-12-02 and its release notes (fetched 2026-12-03)
 - https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-11-29; about 2M on 2026-10-11)
 - https://unstructured.io/enterprise - the Pipelines platform pitch, carrying the Book A Demo and Get Started for Free entries (re-fetched 2026-11-29)
 - https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-29)

@@ -1,7 +1,7 @@
 ---
 title: Code-Graph-RAG
 created: 2026-10-07
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, code-retrieval, knowledge-graph, rag, llm=glm-5.4]
 readability: 3
@@ -21,13 +21,13 @@ A `cgr` CLI (PyPI `code-graph-rag`) with two components.
 The parser layer reads every source file with tree-sitter, sharpens facts with compiler frontends where a toolchain exists (libclang for C and C++, go/types for Go, opt-in Roslyn, javac, and Jedi for C#, Java, and Python), and can overlay runtime behavior by tracing a test run or pulling production eBPF profiles into the graph.
 The RAG layer turns natural language into Cypher over the graph backend, retrieves the matching code, and drives AST-based surgical patching with a diff preview.
 The graph is an embedded SQLite file by default (no server, no Docker), with Memgraph and Neo4j available as opt-in backends over the same Cypher.
-Python, TypeScript, JavaScript, Rust, Go, Java, C, C++, C#, PHP, Lua, Dart, and Julia are fully supported, with structural support for Ruby, Kotlin, Swift, Elixir, Haskell, Solidity, Bash, and Nix on a pluggable ast-grep tier, under one language-agnostic schema across a monorepo.
-Made by an independent developer, with an enterprise support and services badge on the README.
+Python, TypeScript, TSX, JavaScript, Rust, Go, Java, C, C++, C#, PHP, Lua, Dart, Julia, and Lean 4 are fully supported (Scala in development), with structural support for Ruby, Kotlin, Swift, Elixir, Haskell, Solidity, Bash, and Nix on a pluggable ast-grep tier, under one language-agnostic schema across a monorepo.
+Made by an independent developer, with an Enterprise Services section on the README offering managed cloud-hosted and on-premise or air-gapped deployments beside custom development, training, and support contracts.
 
 ## Status
 
 **Actively shipping and early: 5.2k stars in sixteen months with almost no independent discussion.**
-5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-01 with the default branch's latest commit the 0.7.180 version bump (dated 2026-12-01), with 321 open issues (GitHub API, as of 2026-12-01).
+5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-02 with the default branch's latest commit the 0.7.185 version bump (dated 2026-12-02, the main branch running five bumps past the published 0.7.180), with 316 open issues (GitHub API, as of 2026-12-03).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vitali87/code-graph-rag&type=date&theme=dark&legend=top-left" />
@@ -46,15 +46,16 @@ Two Show HNs (February and March 2026) drew 1 point each, so the star count ran 
 
 ## Cautions
 
-- **Zero independent discussion and roughly 450 open issues against 5.2k stars means the only quality evidence is the project's own demos and CI.**
+- **Zero independent discussion and roughly 320 open issues against 5.2k stars means the only quality evidence is the project's own demos and CI.**
 - The install pitch now says no database server, because the graph defaults to an embedded SQLite file; picking the Memgraph or Neo4j backend brings a separate dependency with its own licensing and operational cost back.
 - The 0.2 line landed ten point releases in its first three days, after 27 releases on the 0.1 line, ran to 0.2.24 before a 0.3 line opened on 2026-10-24, and jumped to 0.4.5 on 2026-10-30, which means churn, and the Cypher-generation quality depends on the model you attach, which no benchmark here measures.
 - Indexing is per-repo work (`cgr start --update-graph`), so freshness after agent edits needs the incremental update path to actually hold.
 
 ## Pricing
 
-Free and open source under MIT, with enterprise support and services quoted by the developer.
-Your costs are the Memgraph deployment and your own LLM bills for query answering, so no prices belong in this note and no price history table applies.
+**The library is free and open source under MIT; the plans page the README links names three tiers, Community (open source, free forever), Professional (a cloud-hosted graph database and agent, custom language support, and SLA-backed response times, priced by contact), and Enterprise (custom graph relationships and support contracts, priced by contact), sold through a fixed-price monorepo pilot.**
+No plan carries a published dollar figure, so no price history table applies.
+Your costs are the optional graph backend deployment and your own LLM bills for query answering.
 
 ## Compared to
 
@@ -64,7 +65,7 @@ Your costs are the Memgraph deployment and your own LLM bills for query answerin
 
 ## Bottom line
 
-**Recommended for monorepo teams whose retrieval questions are structural, who will operate Memgraph, and who will validate answer quality on their own repo before trusting it.**
+**Recommended for monorepo teams whose retrieval questions are structural, who will operate the graph store (embedded SQLite by default, Memgraph or Neo4j opt-in), and who will validate answer quality on their own repo before trusting it.**
 Not for concept-level search, not as a dependency-free tool, and not for anyone needing independent evidence first, because none exists.
 My disagreeable claim: this is the version of code retrieval the embeddings era skipped, and its near-zero discussion footprint says more about how few teams measure retrieval structurally than about the tool.
 
@@ -94,6 +95,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 - 2026-11-22 - Recorded the PyPI train jumping to 0.7.79 (2026-11-21, 43 releases; the 0.7 line's first catch-up publish after 0.7.1, rendering the grown NEWS entries together with the refined-code-analysis and public-surface-enforcement headlines) and refreshed the repository activity (pushed 2026-11-22 with the default branch's latest commit a reexport-caller-check PR merge, 306 open issues).
 - 2026-11-29 - Recorded the PyPI train jumping to 0.7.129 (2026-11-26, 44 releases; its notes headline a Rust engine skeleton hashing files in input order with discovery and the file plan checked against Python's walk on every index, the engine seams of design phases 1 and 2, a per-language `CGR_INDEX_ENGINE` setting that keeps every language on Python, and the tree-sitter pair at 0.27) and refreshed the repository activity (pushed 2026-11-29 with the default branch's latest commit a resource-prune memory fix PR merge, 342 open issues).
 - 2026-12-01 - Rotation re-verification re-fetched every cited URL live (the repository API through `gh api` after an unauthenticated 403, the README still grounding the embedded-SQLite default with Memgraph and Neo4j opt-in, the HN search with both Show HNs still at 1 point, PyPI) and recorded the PyPI train jumping to 0.7.180 (2026-12-01, 45 releases), whose notes headline the Rust engine compiling Go and patched C/C++ grammars on every installation, and refreshed the repository activity (pushed 2026-12-01, 321 open issues).
+- 2026-12-03 - Rotation re-verification re-fetched every cited URL live (the repository API, the README, NEWS.md, PyPI still at 0.7.180 across 45 releases, the v0.7.180 release notes, and the HN scan with both Show HNs still at 1 point) and recorded the README's fully-supported list adding TSX and Lean 4 with Scala in development, recorded the README's Enterprise Services section and the plans page it links (Community free forever, Professional and Enterprise by contact, sold through a fixed-price pilot, no published dollar figure) with the Pricing and What-it-is lines rewritten, the Cautions open-issue line aligned to 316 and the Bottom line aligned to the embedded-SQLite default, and refreshed the repository activity (pushed 2026-12-02 with the default branch's latest commit the 0.7.185 version bump, 316 open issues).
 
 ## See also
 
@@ -104,9 +106,10 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 
 ## References
 
-- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-01, 321 open issues (GitHub API, as of 2026-12-01)
-- https://raw.githubusercontent.com/vitali87/code-graph-rag/main/README.md - the two-component architecture, compiler frontends, runtime tracing, language support, the embedded SQLite default with Memgraph and Neo4j opt-in, the release-cadence table, and the enterprise services section (re-fetched 2026-11-15)
-- https://raw.githubusercontent.com/vitali87/code-graph-rag/main/NEWS.md - the feature-news ledger behind the active-maintenance claim; the four grown entries rendered into the 0.6.62 publish together with five new headlines (CommonJS renamed-property import resolution, class-field-type-retaining incremental syncs, receiver-scoped Python property reads, rejected cross-language internal import targets, and constructor attribute-field initializer handling), re-fetched 2026-11-16; the entries grown past the 0.7.1 headlines rendered into the 0.7.79 publish together with the refined-code-analysis and surface-definition headlines, re-fetched 2026-11-22
-- https://pypi.org/pypi/code-graph-rag/json - version 0.7.180 (2026-12-01), 45 releases (fetched 2026-12-01, latest; 0.7.129 of 2026-11-26 behind it at 44 releases; 0.7.79 of 2026-11-21 behind it; the 0.7 line opened 2026-11-17 at 0.7.1 with no 0.7.0 published, the 0.6 line ended at 0.6.62 (2026-11-15) with no 0.7.0 published, and the 0.5 line never published past 0.5.0 of 2026-11-03)
+- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-02, 316 open issues (GitHub API, as of 2026-12-03)
+- https://raw.githubusercontent.com/vitali87/code-graph-rag/main/README.md - the two-component architecture, compiler frontends, runtime tracing, language support, the embedded SQLite default with Memgraph and Neo4j opt-in, the release-cadence table, and the Enterprise Services section with its cloud-hosted, on-premise, and air-gapped offerings (re-fetched 2026-12-03)
+- https://raw.githubusercontent.com/vitali87/code-graph-rag/main/NEWS.md - the feature-news ledger behind the active-maintenance claim; the four grown entries rendered into the 0.6.62 publish together with five new headlines (CommonJS renamed-property import resolution, class-field-type-retaining incremental syncs, receiver-scoped Python property reads, rejected cross-language internal import targets, and constructor attribute-field initializer handling), re-fetched 2026-11-16; the entries grown past the 0.7.1 headlines rendered into the 0.7.79 publish together with the refined-code-analysis and surface-definition headlines, re-fetched 2026-11-22; re-fetched 2026-12-03 with the Lean 4 support highlight in the Latest News block
+- https://pypi.org/pypi/code-graph-rag/json - version 0.7.180 (2026-12-01), 45 releases (fetched 2026-12-01, re-verified unchanged 2026-12-03, latest; 0.7.129 of 2026-11-26 behind it at 44 releases; 0.7.79 of 2026-11-21 behind it; the 0.7 line opened 2026-11-17 at 0.7.1 with no 0.7.0 published, the 0.6 line ended at 0.6.62 (2026-11-15) with no 0.7.0 published, and the 0.5 line never published past 0.5.0 of 2026-11-03)
 - https://github.com/vitali87/code-graph-rag/releases/tag/v0.7.180 - the 0.7.180 release notes: the Rust engine compiles Go and patched C/C++ grammars on every installation with its frame enabled by default, plus handoff enhancements (fetched 2026-12-01)
-- https://hn.algolia.com/api/v1/search?query=Code-Graph-RAG%20knowledge%20graph&tags=story - the footprint scan: the cited Show HNs at 1 point each (re-fetched 2026-11-15, the query still returns the March 2026 Code-Graph-RAG Show HN at 1 point)
+- https://hn.algolia.com/api/v1/search?query=Code-Graph-RAG%20knowledge%20graph&tags=story - the footprint scan: the cited Show HNs at 1 point each (re-fetched 2026-12-03, the query still returns both Show HNs at 1 point each)
+- https://code-graph-rag.com/enterprise - the plans page the README's Enterprise Services section links: Community free forever, Professional and Enterprise by contact, sold through a fixed-price pilot (fetched 2026-12-03)
