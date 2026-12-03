@@ -1,7 +1,7 @@
 ---
 title: OpenWorker
 created: 2026-10-02
-updated: 2026-11-26
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, desktop, security, sandboxing]
 readability: 3
@@ -23,7 +23,7 @@ Every action an agent takes is governed and logged, approvals are configurable, 
 
 ## Status
 
-Early and moving fast: about 18,500 stars in its first thirteen weeks as of 2026-10-17 (created 2026-07-20), with v0.3.1 released 2026-10-05, the last push on 2026-11-25 as of 2026-11-26, and a public beta disclaimer on the README.
+Early and moving fast: about 18,500 stars in its first thirteen weeks as of 2026-10-17 (created 2026-07-20), with v0.3.1 released 2026-10-05, the last push on 2026-12-03 as of 2026-12-03, and a public beta disclaimer on the README.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=andrewyng/openworker&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 - 2026-11-08 - Recorded the skills-package distribution line opening beside the desktop releases (skills-v0.1.0-beta.2, published 2026-11-07: the openworker-apps app-building skill shipped as a SKILL.md package ZIP for Claude's skill-upload screen, accompanying the @openworkerai/build-with-sdk-skills package), with v0.3.1 confirmed still the latest desktop release and refreshed adoption numbers.
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the product site and its desktop page, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, and the Windows story corrected: the official site no longer carries the coming-soon Windows marker and now lists only a Mac download, while the README still links a Windows 10/11 build that is not yet code-signed (signing in progress), with refreshed adoption numbers and the content tag normalized to the category's assistant-runtimes.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the product site, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, the official site still listing only a Mac download beside the README's unsigned Windows build, and the README and site's new Harness SDK product line recorded (TypeScript npm package plus an embeddable Rust engine beside the desktop app).
+- 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo, releases, and contents APIs, the README, the product site, the OpenShell sandbox doc, the approval-guidance doc, the Hacker News footprint search via Algolia), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, the official site's fetched text still carrying no Windows download beside the README's unsigned Windows 10/11 build, the open-beta disclaimer and the Harness SDK line intact, and the Hacker News footprint still one 5-point thread plus a pair of 2-point follow-ups, with the push date refreshed.
 
 ## See also
 

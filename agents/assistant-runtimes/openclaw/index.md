@@ -1,7 +1,7 @@
 ---
 title: OpenClaw
 created: 2026-08-27
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, open-source, self-hosting]
 readability: 3
@@ -24,7 +24,7 @@ Security is pairing-based by default (unknown senders must be approved), and the
 ## Status
 
 The category's giant.
-391,906 stars and 82,418 forks as of 2026-10-14 since creation on 2025-11-24, pushed daily, 9,507 open issues as of 2026-12-01, npm-published.
+391,906 stars and 82,418 forks as of 2026-10-14 since creation on 2025-11-24, pushed daily, 9,664 open issues as of 2026-12-03, npm-published.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openclaw/openclaw&type=date&theme=dark&legend=top-left" />
