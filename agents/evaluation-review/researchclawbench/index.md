@@ -1,7 +1,7 @@
 ---
 title: ResearchClawBench
 created: 2026-10-28
-updated: 2026-11-25
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4]
 readability: 3
@@ -21,7 +21,7 @@ Made by the InternScience organization, MIT licensed for code and dataset, mirro
 
 ## Status
 
-Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-10-23, 195 commits, with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-09-17.
+Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-01 (two commits that day announcing the paper's acceptance at AAAI 2027), with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-09-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&theme=dark&legend=top-left" />
@@ -44,7 +44,7 @@ The paper's headline (as of v5): the strongest auto-research agent, Claude Code,
 - The judge is an unvalidated LLM: strict prompting and expert-built rubrics are the controls, but no study checks judge agreement against human reviewers, the exact check MLR-Bench ran and this benchmark has not.
 - Leaderboard entries arrive through the maintainers' own pipeline, and the public site is a client-rendered shell a fetcher cannot read, so scores are hard to audit from outside.
 - The community footprint is narrow beyond the AI-for-Science scene: no Hacker News presence at all as of 2026-10-28, and the built-in agent list skews toward the OpenClaw ecosystem the benchmark's name comes from.
-- Maintenance pace is uneven: the repository last pushed 2026-10-23 and the last announced leaderboard refresh is 2026-09-17, so the site's live-update claim rests on unannounced rebuilds.
+- Maintenance pace is uneven: the repository pushed nothing between 2026-10-28 and 2026-12-01, when its only commits announce the AAAI 2027 acceptance, and the last announced leaderboard refresh is 2026-09-17, so the site's live-update claim rests on unannounced rebuilds.
 - Running it is not free in practice: ResearchHarness batches need search, fetch, and PDF-tool credentials on top of agent and judge tokens.
 
 ## Pricing
@@ -68,6 +68,7 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and live, the zero-hit HN search re-confirmed, and the repository re-confirmed unchanged (last push 2026-10-28, the paper still at v5).
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv paper still at v5, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the zero-hit HN search), the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv abstract page, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the HN search), and the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
+- 2026-12-03 - Recorded the 2026-12-01 push: the README title and an announcement commit state the paper is accepted to AAAI 2027; refreshed the activity line and the pace caution.
 
 ## See also
 

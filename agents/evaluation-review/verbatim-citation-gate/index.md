@@ -1,7 +1,7 @@
 ---
 title: Verbatim Citation Gate
 created: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, citations, hallucination, guardrails, rag]
 readability: 3
@@ -24,7 +24,7 @@ The docs page describes the maintainer as the Palo Alto AI Research Lab, a self-
 
 ## Status
 
-Active but barely adopted: 4 stars, 3 forks, and 5 open issues as of 2026-10-13, created 2026-07-24, pushed 2026-11-21, with six releases (v0.3.3 on 2026-11-21, v0.3.2 on 2026-11-14, v0.3.1 on 2026-10-24, v0.3.0 on 2026-10-16, v0.2.0 on 2026-08-25, v0.1.0 on 2026-08-04) and CI running a tests workflow.
+Active but barely adopted: 4 stars, 3 forks, and 5 open issues as of 2026-10-13, created 2026-07-24, pushed 2026-12-03 (the 12-02 and 12-03 commits make the judge fail closed on non-string output, low confidence, and conflicting verdicts, PRs 19 and 20, and preserve quantitative notation in citation matches, PR 18), with six releases (v0.3.3 on 2026-11-21, v0.3.2 on 2026-11-14, v0.3.1 on 2026-10-24, v0.3.0 on 2026-10-16, v0.2.0 on 2026-08-25, v0.1.0 on 2026-08-04) and CI running a tests workflow.
 v0.3.1 (2026-10-24) released the three gate fixes that had sat on main since 2026-10-19 (whole-word quote matching, a balanced-JSON verdict parser, and a pytest source-path fix), and the package reached PyPI by 2026-11-21 with 0.3.2 and 0.3.3 published there (0.3.3 uploaded 2026-11-21), ending the git-URL-only distribution that had held since creation.
 v0.3.2 (2026-11-14) released the gate fixes that had sat unreleased on main: two committed 2026-11-06 (the normalization now handles signs, comparisons, thousands commas, and leading-dot decimals in numbers, and partial numbers, punctuation-only quotes, and glued ranges no longer count as found) and the 2026-11-13 set out of a third breaker panel on OpenRouter (five of six models answered, each claim reproduced first: a real quote with an unhashable id now returns misattributed instead of not_found, Unicode line breaks rejoin, and str subclasses stop raising in the verdict cache), with the CI image pin (ubuntu-24.04) that keeps the declared Python 3.9 floor under test shipping in the same release, one docs commit (a README agent-setup protocol fix) landing after it, and the 2026-11-16 operator-signs gate fix (a quote's operator signs now count) shipping in v0.3.3, which names it: `!=` normalizes to `≠`, so "x = 5" is not a quote of "x != 5" (found by the project's breaker panel, one new test, 46 passing).
 v0.3.0 adds a `span_gate` that applies the same fail-closed treatment to citations given as character offsets, rejecting unresolvable spans instead of silently clipping them, and it is the project's first outside contribution (PR 12, closing issue 9).
@@ -79,6 +79,7 @@ Not for paraphrase-tolerant citation systems, and not as a battle-tested depende
 - 2026-11-18 - Recorded the unreleased post-v0.3.2 gate fix committed 2026-11-16 (operator signs now count in the normalization, so "x = 5" is not a quote of "x != 5"); the newest release is still v0.3.2.
 - 2026-11-21 - Recorded the v0.3.3 release (2026-11-21), which ships the operator-signs gate fix tracked since 2026-11-16 (`!=` normalizes to `≠`, one new test, 46 passing), and the PyPI arrival: the package now publishes 0.3.2 and 0.3.3 there (0.3.3 uploaded 2026-11-21), ending the git-URL-only distribution, with the distribution caution rewritten.
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record still at 0.3.3 with 0.3.2 beside it, and the zero-thread HN search), nothing moved since the 2026-11-21 verification (v0.3.3 still the newest release, the default branch's last commit the release commit), and the opening install line corrected to the PyPI distribution the Status has carried since 2026-11-21.
+- 2026-12-03 - Recorded the 2026-12-02 and 12-03 judge fail-closed fixes (PRs 19 and 20) and the quantitative-notation match fix (PR 18), and refreshed the activity line: pushed moved to 2026-12-03; v0.3.3 still the newest release.
 
 ## See also
 

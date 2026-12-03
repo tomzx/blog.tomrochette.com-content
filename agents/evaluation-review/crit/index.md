@@ -1,7 +1,7 @@
 ---
 title: Crit
 created: 2026-10-12
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, code-review, human-in-the-loop, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Beyond the local loop it syncs both ways with GitHub PRs and GitLab MRs (pull re
 
 ## Status
 
-Active and steadily growing: 1,209 stars, 97 forks, and 15 open issues as of 2026-10-13, created 2026-02-16, pushed 2026-12-01 (repository-level, a side-branch push after the 11-28 dev-dependency stylelint bump, PR 1248; the default branch's latest moves are 11-24 and 11-25: a security fix sandboxing preview content so it cannot act as the daemon origin, PR 1235, quotes and comments linked both ways in code and story view with `#<comment-id>` URLs, `crit push --commit` pinning the reviewed commit, XDG base directories for config and state, the prompt no longer copied to the clipboard on Finish Review by default, and CLI comments shown on GitLab MR reviews, after the 2026-11-21 dev-dependency bump, eslint, PR 1216, after the release), with v0.24.0 released 2026-11-20 (the Excalidraw renderer with canvas preview and shareable canvas, an outside contribution from ashi-2107, plus release-audit fixes, language hints carried into shares, and prompt-validation fixes) after v0.23.3 (2026-11-13) and v0.23.2 (2026-10-31), and the author claiming a weekly release cadence.
+Active and steadily growing: 1,209 stars, 97 forks, and 15 open issues as of 2026-10-13, created 2026-02-16, pushed 2026-12-02 (repository-level, a side-branch push after the 11-28 dev-dependency stylelint bump, PR 1248, still the default branch's latest commit; the default branch's latest moves are 11-24 and 11-25: a security fix sandboxing preview content so it cannot act as the daemon origin, PR 1235, quotes and comments linked both ways in code and story view with `#<comment-id>` URLs, `crit push --commit` pinning the reviewed commit, XDG base directories for config and state, the prompt no longer copied to the clipboard on Finish Review by default, and CLI comments shown on GitLab MR reviews, after the 2026-11-21 dev-dependency bump, eslint, PR 1216, after the release), with v0.24.0 released 2026-11-20 (the Excalidraw renderer with canvas preview and shareable canvas, an outside contribution from ashi-2107, plus release-audit fixes, language hints carried into shares, and prompt-validation fixes) after v0.23.3 (2026-11-13) and v0.23.2 (2026-10-31), and the author claiming a weekly release cadence.
 v0.23.3 syncs viewed files with GitHub PRs in both directions (`crit push --viewed` ticks on GitHub what you marked viewed locally, `crit pull --viewed` brings GitHub's ticks back), with viewed marks saved in the review file so they survive restarts (PR 1150).
 
 <picture>
@@ -83,6 +83,7 @@ Not for terminal-only workflows (Hunk), not for CI gating (nothing here exits no
 - 2026-11-27 - Refreshed the activity line: the default branch moved 2026-11-24 and 11-25 (a security fix sandboxing preview content so it cannot act as the daemon origin, two-way quote-and-comment links with `#<comment-id>` URLs, `crit push --commit` pinning the reviewed commit, XDG base directories, and CLI comments on GitLab MR reviews); v0.24.0 still the newest release.
 - 2026-11-29 - Refreshed the activity line: pushed moved to 2026-11-28 on a dev-dependency stylelint bump (PR 1248); the default branch's latest moves stay 11-24 and 11-25, and v0.24.0 is still the newest release.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (repository, README, releases, crit.md, and the footprint scan, which still shows no dedicated thread), v0.24.0 (2026-11-20) still the newest release; pushed moved to 2026-12-01 on a side-branch push with the default branch's latest moves still 11-24 and 11-25.
+- 2026-12-03 - Refreshed the activity line: pushed moved to 2026-12-02 on a side-branch push with the default branch's latest commit still the 2026-11-28 stylelint bump (PR 1248); v0.24.0 still the newest release.
 
 ## See also
 
