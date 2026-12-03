@@ -21,8 +21,8 @@ It sits in this category's low-code family beside Dify and Sim, closer to the co
 
 ## Status
 
-Active and heavily maintained: 9,238 stars as of 2026-10-15, a push on 2026-11-30, release v4.8.1 on 2026-11-24 (no release notes) after v4.8.0 on 2026-11-19 (a security-hardening release: servers stay on your own machine unless given a token, file, URL, and code tools run inside clear limits, and a cloned project can no longer change your machine) after v4.7.26 (2026-11-18), v4.7.25 (2026-11-14), v4.7.24 (2026-11-05), v4.7.23 (2026-11-03), v4.7.21 (2026-10-27), v4.7.20, v4.7.19 (2026-10-26), and v4.7.17 (2026-10-23) (GitHub API, as of 2026-12-01), with `praisonaiagents` 1.8.5 on PyPI (PyPI, as of 2026-12-01, up from 1.8.1 on 2026-11-21), on a repository created 2024-03-19.
-As of 2026-12-01 the latest release is v4.8.4 (2026-11-30, a release note reading only "Release v4.8.4") after v4.8.3 (2026-11-28, another bodyless release-note title) and v4.8.2 (2026-11-25), per the GitHub releases feed.
+Active and heavily maintained: 9,238 stars as of 2026-10-15, a push on 2026-11-30, release v4.8.1 on 2026-11-24 (no release notes) after v4.8.0 on 2026-11-19 (a security-hardening release: servers stay on your own machine unless given a token, file, URL, and code tools run inside clear limits, and a cloned project can no longer change your machine) after v4.7.26 (2026-11-18), v4.7.25 (2026-11-14), v4.7.24 (2026-11-05), v4.7.23 (2026-11-03), v4.7.21 (2026-10-27), v4.7.20, v4.7.19 (2026-10-26), and v4.7.17 (2026-10-23) (GitHub API, as of 2026-12-01), with `praisonaiagents` 1.8.8 on PyPI (PyPI, as of 2026-12-03, up from 1.8.5 on 2026-12-01 and 1.8.1 on 2026-11-21), on a repository created 2024-03-19.
+As of 2026-12-03 the latest release is v4.8.7 (2026-12-02, another bodyless release-note title) after v4.8.6 and v4.8.5 (both 2026-12-01) and v4.8.4 (2026-11-30, a release note reading only "Release v4.8.4") after v4.8.3 (2026-11-28, another bodyless release-note title) and v4.8.2 (2026-11-25), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-01 - Volatile refresh: recorded v4.8.4 (2026-11-30) as the latest release.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded praison.ai's enterprise pitch (contact sales, no published price) beside the MIT framework, and the push to 2026-11-30 with main 8 commits past v4.8.4 (a thin `praisonai ui code` launcher and reused Responses conversation state).
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v4.8.7 still the latest release and the repository pushed 2026-12-02 with no new tag.
+- 2026-12-03 - Status line and matrix cell caught up to v4.8.7 (2026-12-02) after v4.8.6 and v4.8.5 (both 2026-12-01), three bodyless-note releases the 2026-12-01 volatile refresh preceded and the pushed-only signal carried; `praisonaiagents` 1.8.8 on PyPI.
 
 ## See also
 

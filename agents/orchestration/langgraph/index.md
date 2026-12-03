@@ -54,7 +54,14 @@ npm `@langchain/langgraph` served 3,725,541 downloads in the week ending 2026-10
 ## Pricing
 
 The open source core is free under MIT.
-LangChain sells LangSmith separately as the commercial layer for deployment, tracing, and management; I found no price table in the pages I checked this run, so I record none rather than guess.
+LangChain sells LangSmith separately as the commercial layer for deployment, tracing, and management; its pricing page, read with a renderer on 2026-12-03 because scripted passes return navigation only, names Developer at $0 a seat a month (one seat, up to 5K base traces a month), Plus at $39 a seat a month with unlimited seats (up to 10K base traces a month), and Enterprise at custom pricing (as of 2026-12-03).
+Traces past the included amounts pay as you go in LangChain Standard Units at $1.00 a unit (an additional trace at 0.005 units), and Agent Servers bill by resource usage, serverless or dedicated.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-03 | Developer, Plus, Enterprise | first price reading after the note's no-price-table state: Developer $0/seat/month (one seat), Plus $39/seat/month, Enterprise custom | https://www.langchain.com/pricing (rendered fetch) |
 
 ## Compared to
 
@@ -88,6 +95,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repo API, docs, releases, the npm last-week endpoint, PyPI, the HN thread); 1.2.24 still the newest release with PyPI matching, the CLI and SDK package lines unmoved, and the docs and the qodo thread as recorded; the npm week ending 2026-11-22 read 5,114,655 downloads, a step above the October band, and main's newest commit is 2026-11-20 with later pushes on other branches.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded cli==0.4.44 (2026-11-25) on the CLI line with core 1.2.24 unchanged.
 - 2026-12-03 - Volatile refresh: recorded 1.2.25 and cli==0.4.45 (both 2026-12-01) on the core and CLI lines.
+- 2026-12-03 - LangSmith pricing recorded from the script-rendered page (Developer $0 a seat, Plus $39 a seat a month, Enterprise custom; traces past the included 5K and 10K a month pay as you go in LangChain Standard Units at $1.00 a unit); Price history seeded.
 
 ## See also
 
@@ -105,3 +113,4 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - https://api.npmjs.org/downloads/point/last-week/@langchain/langgraph - 3,795,517 downloads in the week ending 2026-10-11, after 4,552,953 the week ending 2026-10-04; re-fetched 2026-11-24 at 5,114,655 for the week ending 2026-11-22
 - https://pypi.org/pypi/langgraph/json - PyPI version 1.2.15, re-fetched 2026-11-24 at 1.2.24
 - https://news.ycombinator.com/item?id=43468435 - qodo's "We chose LangGraph to build our coding agent" at 83 points, the practitioner discussion
+- https://www.langchain.com/pricing - LangSmith Developer, Plus, and Enterprise plans and the LangChain Standard Unit rates (rendered fetch, 2026-12-03)

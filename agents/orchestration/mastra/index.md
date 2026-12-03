@@ -53,7 +53,9 @@ On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple n
 ## Pricing
 
 The open-source framework is free (Apache-2.0 core, commercial-license `ee/` portions).
-The Mastra Cloud page names four tiers as of 2026-11-29 (read with a renderer-capable fetch the scripted pass could not): Free at $0, Starter at $25/month, Team at $250/month, and Enterprise at custom pricing; the $0 Starter tier the earlier ladder recorded is gone, its successor $25 Starter carrying the dedicated-project allowance, with metered overages on the page's usage table (for example $10 per additional 100K observability events and $0.25 per GB-hour of serverless egress).
+Below the tiers a Project Sizes table prices each project's hosting as of 2026-12-03: Small at $25/month (2 GB memory, 1 vCPU, 25 GB egress), Medium at $100/month (8 GB memory, 4 vCPU, 100 GB egress), and Large at $200/month (16 GB memory, 8 vCPU, 500 GB egress), always on, beside a Serverless size at free plus usage.
+The plans' shared compute is metered per month with overages at $0.25 per GB-hour and per vCPU-hour, $0.50 per connection, $0.10 per GB of egress, and $10 per 100K observability events beyond the included amounts (360 GB-hours, 40 vCPU-hours, 5 connections, 10 GB, and 100K events on Free).
+The Mastra Cloud page names four tiers as of 2026-12-03 (read with a renderer after the scripted pass returned navigation only): Free at $0, Starter at $25/month, Team at $250/month, and Enterprise at custom pricing, unchanged since the 2026-11-29 reading; the $0 Starter tier the earlier ladder recorded is gone, its successor $25 Starter carrying the dedicated-project allowance, with metered overages on the page's usage table (for example $10 per additional 100K observability events and $0.25 per GB-hour of serverless egress).
 
 ## Price history
 
@@ -62,6 +64,7 @@ The Mastra Cloud page names four tiers as of 2026-11-29 (read with a renderer-ca
 | 2026-09-29 | Cloud Starter | observed at $0/month | https://www.mastra.ai/pricing |
 | 2026-09-29 | Cloud Teams | observed at $250/month | https://www.mastra.ai/pricing |
 | 2026-11-29 | Cloud Starter | Starter moved to $25/month and a $0 Free tier took its slot; Team $250 and Enterprise custom unchanged | https://www.mastra.ai/pricing (rendered fetch) |
+| 2026-12-03 | Project Sizes | first recorded: Small $25/month, Medium $100/month, Large $200/month per always-on project, Serverless at free plus usage; the four plan tiers unchanged | https://www.mastra.ai/pricing (rendered fetch) |
 
 ## Compared to
 
@@ -91,6 +94,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded npm at 14,229,220 downloads for the month to 2026-11-29, main 443 commits past 1.86.0 through 2026-12-01, and the pricing page's four tiers unchanged.
 - 2026-12-03 - Volatile refresh: recorded `@mastra/core` 1.87.0 (2026-12-03, tenant-aware schedules and batched knowledge storage) as the newest release.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page again unreadable to the scripted pass (navigation only, also with a browser user agent), so the four tiers recorded 2026-12-01 stand unverified this run.
+- 2026-12-03 - Pricing re-read with a renderer: the four cloud tiers stand (Free $0, Starter $25, Team $250, Enterprise custom) and the Project Sizes table (Small $25, Medium $100, Large $200 a month per always-on project, Serverless free plus usage) is recorded with a Price history row.
 
 ## See also
 
@@ -102,7 +106,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 ## References
 
 - https://api.github.com/repos/mastra-ai/mastra - GitHub API (200): 28,407 stars, 2,879 forks, pushed 2026-09-29, created 2024-08-06 (as of 2026-09-29)
-- https://mastra.ai/pricing - pricing page (200): Starter $0, Teams $250/month, Enterprise custom
+- https://www.mastra.ai/pricing - pricing page (rendered 2026-12-03): Free $0, Starter $25/month, Team $250/month, Enterprise custom, and the Project Sizes table
 - https://mastra.ai/blog/seed-round - $13M seed announcement (200): YC, pg, Gradient, 120+ investors, 2025-10-08
 - https://mastra.ai/blog/series-a - $22M Series A announcement (200): Spark Capital, total $35M, platform launch, 2026-04-09
 - https://registry.npmjs.org/@mastra%2Fcore - npm metadata (200): @mastra/core 1.71.0, Apache-2.0

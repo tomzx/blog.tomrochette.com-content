@@ -49,7 +49,7 @@ As of 2026-12-03 the daily train has run on to v0.1.81 (2026-12-02, bug fixes fo
 
 ## Pricing
 
-The hosted service has a Free tier at $0 a month plus Studio and House paid plans whose prices load by script (alook.ai pricing, as of 2026-12-01).
+The hosted service has a Free tier at $0 a month (up to 3 active bots and 1 online machine), Studio at $20 a month (up to 10 active bots and 5 online machines), and House at $40 a month (up to 40 active bots and 10 online machines), the paid prices read with a renderer on 2026-12-03 after the 2026-12-01 scripted fetch could not load them (alook.ai pricing, as of 2026-12-03).
 Self-hosting is free under Apache-2.0 besides your own Cloudflare and model costs.
 
 ## Price history
@@ -57,6 +57,7 @@ Self-hosting is free under Apache-2.0 besides your own Cloudflare and model cost
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-12-01 | Free, Studio, House | recorded at admission: Free $0/month, Studio and House paid (prices script-loaded, unread on fetch) | https://alook.ai/pricing |
+| 2026-12-03 | Studio, House | first price reading: Studio $20/month (10 active bots, 5 online machines) and House $40/month (40 active bots, 10 online machines); Free $0 unchanged | https://alook.ai/pricing (rendered fetch) |
 
 ## Compared to
 
@@ -73,6 +74,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 
 - 2026-12-01 - Created.
 - 2026-12-03 - Volatile refresh: recorded v0.1.79 and v0.1.80 (both 2026-12-01) and v0.1.81 (2026-12-02), all bug-fix releases, on the daily train.
+- 2026-12-03 - Studio and House prices read with a renderer-capable fetch at $20 and $40 a month with their bot and machine allowances; Price history row.
 
 ## See also
 
@@ -89,7 +91,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - https://api.github.com/repos/alookai/alook/contributors?per_page=100 - the eight-contributor record
 - https://registry.npmjs.org/@alook/app - the version train
 - https://api.npmjs.org/downloads/point/last-month/@alook/app - the 4,463-download trailing month
-- https://alook.ai/pricing - the Free, Studio, and House plans and the bot and machine allowance rules
+- https://alook.ai/pricing - the Free, Studio ($20 a month), and House ($40 a month) plans and the bot and machine allowance rules (rendered 2026-12-03)
 - https://alook.ai/blog/alook-vs-grok-bot - the vendor's own framing against Grok Bot
 - https://alook.ai/blog/introducing-alook - the launch post
 - https://open-launch.com/reviews/alook-review-shared-chat-rooms-for-teams-and-ai-coding-agents - the one third-party hands-on review (2026-11-11)
