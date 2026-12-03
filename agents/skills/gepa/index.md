@@ -1,7 +1,7 @@
 ---
 title: GEPA
 created: 2026-10-13
-updated: 2026-11-27
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, prompt-optimization, meta-learning]
 readability: 3
@@ -23,7 +23,7 @@ Distribution is PyPI (`pip install gepa`, v0.1.4, release-tagged July 2026) with
 
 ## Status
 
-Active with an established research record: 6,973 stars and 576 forks as of 2026-10-13, 177 open issues as of 2026-11-22 and 182 as of 2026-11-27, created 2025-08-05, main unchanged since 2026-11-09 (after the 11-07 batch came a fix storing reflection proposals as plain strings and a Python 3.15 packaging batch: the core package now allows 3.15, the lockfile aligned without dependency upgrades, docs and CI updated to match), the repo's pushed_at still 2026-11-21 a side-branch push with the default branch's newest commit still the 11-09 batch (verified through the commits API 2026-11-27, open pull requests #589 through #593 updated through 2026-11-26 and none merged onto main), PyPI at 0.1.4 re-verified 2026-11-27.
+Active with an established research record: 6,973 stars and 576 forks as of 2026-10-13, 177 open issues as of 2026-11-22 and 182 as of 2026-11-27 and 189 as of 2026-12-03 (81 issues by the search API, which excludes pull requests), created 2025-08-05, main unchanged since 2026-11-09 (after the 11-07 batch came a fix storing reflection proposals as plain strings and a Python 3.15 packaging batch: the core package now allows 3.15, the lockfile aligned without dependency upgrades, docs and CI updated to match), the repo's pushed_at 2026-11-30 a side-branch push with the default branch's newest commit still the 11-09 batch (verified through the commits API 2026-11-27 and 2026-12-03, open pull requests #589 through #593 updated through 2026-11-26 and none merged onto main), PyPI at 0.1.4 re-verified 2026-11-27.
 The launch reached a 92-point Hacker News thread in July 2025, the paper was accepted to ICLR 2026 as an oral (v2 revised 2026-02-14), and the adoption trail is documented beyond Databricks' own engineering blog: the docs site's roster names Shopify, Google, Microsoft, OpenAI, Dropbox, Pydantic, and Comet ML, and GEPA ships built into DSPy.
 **The contested part is the evidence: a "Contra DSPy and GEPA" thread and the DSPy community's methodological argument over GEPA's comparison baselines are the standing critical sources, so the headline claims deserve a re-run on your own metric before adoption.**
 
