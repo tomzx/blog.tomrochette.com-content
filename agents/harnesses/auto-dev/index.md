@@ -1,9 +1,9 @@
 ---
 title: AutoDev
 created: 2026-10-13
-updated: 2026-11-22
+updated: 2026-12-03
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, harness, ide-plugin, jetbrains, vscode, kotlin]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, ide-plugin, jetbrains, vscode, kotlin]
 readability: 3
 audience_notes: >
   Engineers evaluating IDE-embedded coding agents, especially on the JetBrains side, who want to know what one maintainer's multiplatform platform bet delivers today.
@@ -23,7 +23,7 @@ AutoDev 2.0, the stable predecessor on the autodev2 branch, is the Sketch IDE-ca
 
 ## Status
 
-Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-09-25, created April 2023.
+Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-12-03 (GitHub API, as of 2026-12-03), created April 2023.
 The commit record shows a June 2026 train (IDEA plugin 0.4.2 on 2026-06-19) and a single commit on 2026-09-25, and Xiuper's releases are alpha-only (compose-v3.0.0-alpha5, February 2026).
 Distribution traction is small: the Xiuper JetBrains plugin shows 717 downloads and the stable Sketch plugin 4,661 as of 2026-11-22, and the VS Code extension about 5,547 installs (last updated December 2025, as of 2026-11-22).
 The repository moved from the unit-mesh organization to the author's personal account (the old path redirects), and the docs site still links the old location.
@@ -75,6 +75,7 @@ Not for anyone needing a large community, vendor accountability, or a non-alpha 
 - 2026-11-13 - Rotation re-verification, re-fetching every cited reference (all live): refreshed the JetBrains download counters (Xiuper 700, Sketch 4,613) and the VS Code install count (about 5,547), and confirmed the repository metadata, single-2026-09-25 commit cadence, alpha-only release record, org-to-personal redirect, and Microsoft-name-collision HN record unchanged.
 - 2026-11-17 - Rotation re-verification, re-fetching every cited reference (all live): refreshed the JetBrains download counters (Xiuper 707, Sketch 4,624), re-read the VS Code install count (about 5,547) unchanged, and confirmed the repository metadata (pushed 2026-09-25), single-2026-09-25 commit cadence, alpha-only release record, org-to-personal redirect, and Microsoft-name-collision HN record unchanged.
 - 2026-11-22 - Rotation re-verification, re-fetching every cited reference (all live): refreshed the JetBrains download counters (Xiuper 717, Sketch 4,661), re-read the VS Code install count (about 5,547) unchanged, and confirmed the repository metadata (pushed 2026-09-25), single-2026-09-25 commit cadence, alpha-only release record, org-to-personal redirect, and Microsoft-name-collision HN record unchanged; also repaired this Changes section's ordering, which had the 2026-11-17 bullet above the 2026-11-13 one against the oldest-first rule.
+- 2026-12-03 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit), with compose-v3.0.0-alpha5 (published 2026-02-07) still the newest release on the feed, against the GitHub API.
 
 ## See also
 

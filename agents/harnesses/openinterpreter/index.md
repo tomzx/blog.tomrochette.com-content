@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -25,7 +25,7 @@ The fork is documented rather than hidden: FORK_BRANDING.md defines the distribu
 
 ## Status
 
-Active and fast-moving again after roughly nineteen quiet months: 68,554 stars, 5,892 forks, and 14 open issues as of 2026-10-12, with pushes continuing through 2026-11-28 (GitHub API, as of 2026-11-27), which tells you issue intake is tightly curated.
+Active and fast-moving again after roughly nineteen quiet months: 68,554 stars, 5,892 forks, and 14 open issues as of 2026-10-12, with pushes continuing through 2026-12-03 (GitHub API, as of 2026-12-03), which tells you issue intake is tightly curated.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-11-22 - Rotation re-verification, re-fetching every cited reference (all live): rust-v0.0.61 still the newest release, the README's ten-profile `/harness` list and Kimi K3 callout unchanged, the legacy PyPI line still ending at 0.4.3 (2024-10-26), the relaunch post, fork-branding and release-notes files, and the 82/117-point threads re-confirmed, and pushes refreshed to 2026-11-22.
 - 2026-11-27 - Recorded the rust-v0.0.64 release (published November 26: a maximum yield time setting for code-mode cells and macOS binaries built on standard runners, with no model-catalog changes; 0.0.62 and 0.0.63 are not on the releases feed); refreshed the push date to 2026-11-27, against the GitHub releases API.
 - 2026-11-29 - Recorded the rust-v0.0.65 release (published November 28: MiniMax M3.1 Flash in the provider catalogs, aliases kept from overriding canonical model ids, the Goal id in thread Goal notifications, and caller policy attestation); refreshed the push date to 2026-11-28, against the GitHub releases API.
+- 2026-12-03 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit), with rust-v0.0.65 (published 2026-11-28) still the newest release on the feed, against the GitHub API.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -98,6 +98,8 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-11-27 - Recorded the installer train continuing through 4243.1 (published November 27), again without release notes attached, with the EAP 26.11.4 (4231.2) build and nightlies 4229.1 through 4241.1 published November 26.
 - 2026-11-29 - Recorded the installer train continuing through 4253.1 (published November 28), again without release notes attached, with nightlies 4244.1 through 4252.1 published November 27 to 28.
 - 2026-12-01 - Recorded the installer train continuing through 4268.1 (published December 1), with 4254.1 through 4266.1 published November 29 to 30; settled the preflight license finding against the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms of Service, reported by GitHub as NOASSERTION).
+- 2026-12-03 - Recorded the installer train continuing through 4287.1 (published December 2), again without release notes attached, with 4276.1 through 4286.1 published December 1 to 2 and the 4231.5 backport build published December 2.
+- 2026-12-03 - Rotation re-verification, every cited reference live: the Junie Lite announcement (October 2, 2026), the Junie Local launch and RTX Spark posts, and the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms) re-read unchanged, and the home page still leads the free tier with Junie Lite.
 
 ## See also
 

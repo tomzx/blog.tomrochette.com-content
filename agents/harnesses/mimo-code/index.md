@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -24,7 +24,7 @@ Provider access follows the OpenCode approach: any of 75+ providers through the 
 ## Status
 
 **Active and pre-1.0.**
-The repository was created 2026-06-10 and lists about 13.7k stars and 1.4k forks under MIT as of 2026-10-15, with 1,495 commits and a push on 2026-11-21 (GitHub API, re-checked 2026-11-22).
+The repository was created 2026-06-10 and lists about 13.7k stars and 1.4k forks under MIT as of 2026-10-15, with 1,495 commits and a push on 2026-11-30 (GitHub API, re-checked 2026-12-03).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=XiaomiMiMo/MiMo-Code&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-11-29 - Recorded the v0.1.18 release (published 2026-11-27: dynamic skill discovery without a restart, media reads split into `read_image`, `read_audio`, and `read_video`, and fixes for repeated `--model` flags, proxied or symlinked plugin installs, non-string `auth.json` metadata, and stateless OpenAI Responses reasoning blocks), with main carrying one later test commit (#2879), against the GitHub releases API and the default branch's commit list.
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live, thenewstack.io still behind its 403 bot wall and read through the alternate fetcher): v0.1.18 remains the newest release and the default branch was pushed 2026-11-30.
 - 2026-12-01 - Corrected the agent count in What it is to the two primary agents (build and plan) the docs carry, since v0.1.16 retired the legacy compose agent, which the Status section already recorded.
+- 2026-12-03 - Refreshed the push date to 2026-11-30 (the default branch's HEAD commit), with v0.1.18 (published 2026-11-27) still the newest release on the feed, against the GitHub API.
 
 ## See also
 
