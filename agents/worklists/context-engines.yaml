@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-03
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-01
+    last_checked: 2026-12-03
 # 40 most recent digest lines here (130 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-02 | cross-category | kora (runkora/kora, 105 stars) and DAEX (arul28/DAEX, 147 stars) hold on the mid-band coverage hold | kora is control-planes kind (the open-source control plane for agent factories on Kubernetes) and DAEX is surfaces kind (session sync across desktop, mobile, web, and terminal), both with zero Hacker News stories as of 2026-12-02; reopen on independent coverage or the 751-star band"

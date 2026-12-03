@@ -1,7 +1,7 @@
 ---
 title: Repomix
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, context-packing, open-source, developer-tools]
 readability: 3
@@ -28,9 +28,9 @@ It is built by Kazuki Yamada (yamadashy), sponsored by Warp and CodeRabbit.
 ## Status
 
 **Active and quietly massive.**
-28k stars (28,814) and 1.6k forks on GitHub (as of 2026-10-18), 4,942 commits as of 2026-11-29, and 607,912 npm downloads in the trailing month (2026-10-30 to 2026-11-29, summed from the range endpoint, one zero day in the window, fetched 2026-11-29).
+28k stars (28,814) and 1.6k forks on GitHub (as of 2026-10-18), 4,944 commits as of 2026-12-03, and 632,206 npm downloads in the trailing month (2026-11-02 to 2026-12-01, summed from the range endpoint, no zero day in the window, fetched 2026-12-03).
 Release v1.19.0 (2026-11-08, after 48 days at v1.18.1) moved the MCP server to the TypeScript SDK v2 negotiating the 2026-07-28 protocol, with a clean exit when the client closes stdin and an install roughly halved (171 to 84 packages), added progress notifications and cancellation for long packs (`pack_codebase`, `pack_remote_repository`, and `generate_skill`; sandbox progress messages carry the stage name only, never a host path), and fixed a set of `--compress` accuracy bugs exposed by golden tests for every supported language, alongside a round of first-time-contributor fixes.
-Main's commits since v1.19.0 are dependency maintenance plus five fixes: the tree-sitter worker count capped on Bun when compressing (merged 2026-11-14), the security check moved to a scaled worker pool with early returns on Bun (merged 2026-11-20), the handlebars dependency removed in a packaging refactor (merged 2026-11-20), fast-xml-builder replaced with an in-repo XML serializer that keeps the path of a file named `true` in the parsable-style output (merged 2026-11-21), and the security check upgraded to Secretlint v14 with its built-in recommend preset (merged 2026-11-26); no release since v1.19.0.
+Main's commits since v1.19.0 are dependency maintenance plus five fixes: the tree-sitter worker count capped on Bun when compressing (merged 2026-11-14), the security check moved to a scaled worker pool with early returns on Bun (merged 2026-11-20), the handlebars dependency removed in a packaging refactor (merged 2026-11-20), fast-xml-builder replaced with an in-repo XML serializer that keeps the path of a file named `true` in the parsable-style output (merged 2026-11-21), and the security check upgraded to Secretlint v14 with its built-in recommend preset (merged 2026-11-26), the renovate dependency bumps running through 2026-12-02; no release since v1.19.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yamadashy/repomix&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ My disagreeable claim: for small and mid repos, a Repomix pack plus a good model
 - 2026-11-21 - Corrected the post-v1.19.0 main summary again: two more commits merged 2026-11-20 (the security check moved to a scaled worker pool with early returns on Bun, and the handlebars dependency removed in a packaging refactor); the releases feed confirms no release since v1.19.0, so the note's claims stand.
 - 2026-11-24 - Corrected the post-v1.19.0 main summary again: a fourth fix merged 2026-11-21 (fast-xml-builder replaced with an in-repo XML serializer, keeping the path of a file named `true` in the parsable-style output) above the three recorded fixes, with the renovate dependency bumps running through 2026-11-23; the release feed and npm registry confirm no release since v1.19.0, so the note's other claims stand; refreshed the volatile numbers (4,932 commits, 534,110 trailing-month npm downloads summed 2026-10-25 to 2026-11-24, two zero days).
 - 2026-11-29 - Corrected the post-v1.19.0 main summary again: a fifth change merged 2026-11-26 (the security check upgraded to Secretlint v14 with its built-in recommend preset, PR #2070) above the four recorded fixes, with the renovate dependency bumps running through 2026-11-29; no release since v1.19.0; refreshed the volatile numbers (4,942 commits, 607,912 trailing-month npm downloads summed 2026-10-30 to 2026-11-29, one zero day, pushed 2026-11-29).
+- 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and intact (repomix.com, the code-compress and MCP-server guides, the repository page, the npm registry and trailing-month downloads, the release feed still listing v1.19.0 as newest, and the HN thread); main's commits since the 2026-11-29 check are renovate dependency bumps only (through 2026-12-02), so the note's claims stand; refreshed the volatile numbers (4,944 commits, 59 commits above v1.19.0, 632,206 trailing-month npm downloads summed 2026-11-02 to 2026-12-01, no zero day, pushed 2026-12-02).
 
 ## See also
 
@@ -102,8 +103,8 @@ My disagreeable claim: for small and mid repos, a Repomix pack plus a good model
 
 - https://repomix.com/ - feature overview, output formats, awards nomination, sponsors
 - https://github.com/yamadashy/repomix - stars, commits, CLI reference including --token-budget, --mcp --sandbox, watch mode
-- https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/repomix - 607,912 downloads summed for 2026-10-30 to 2026-11-29, one zero day in the window, fetched 2026-11-29 (dated-range sums per the trailing-month window rule)
-- https://api.github.com/repos/yamadashy/repomix/compare/v1.19.0...main - main's 57 commits above the v1.19.0 tag (fetched 2026-11-29)
+- https://api.npmjs.org/downloads/range/2026-11-02:2026-12-01/repomix - 632,206 downloads summed for 2026-11-02 to 2026-12-01, no zero day in the window, fetched 2026-12-03 (dated-range sums per the trailing-month window rule)
+- https://api.github.com/repos/yamadashy/repomix/compare/v1.19.0...main - main's 59 commits above the v1.19.0 tag (fetched 2026-12-03)
 - https://api.github.com/repos/yamadashy/repomix/pulls/2070 - the Secretlint v14 upgrade with the built-in recommend preset, merged to main and unreleased (fetched 2026-11-29)
 - https://repomix.com/guide/code-compress - tree-sitter compression semantics and its experimental status
 - https://repomix.com/guide/mcp-server - MCP tools (pack_codebase, grep_repomix_output) and sandbox confinement

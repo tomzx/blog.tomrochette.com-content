@@ -1,7 +1,7 @@
 ---
 title: qmd
 created: 2026-08-30
-updated: 2026-11-22
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, retrieval, local-search, open-source]
 readability: 3
@@ -79,6 +79,7 @@ Not for code-symbol search (use grep-class tools), constrained machines, or team
 - 2026-11-16 - Recorded the 2026-11-15 contributions wave joining the unreleased train (an OpenAI embeddings processor, a System One rerank integration, collection processors, and a fix keeping processor approval in the config digest) and refreshed the counts (1,953 forks, 258 open issues and PRs, pushed 2026-11-15); v2.8.3 remains the latest release.
 - 2026-11-19 - Recorded release v2.9.0 (2026-11-18) shipping the accumulated unreleased train (document processors, metadata filtering, collection-partitioned vectors, remote model support, the concurrent-indexing and MCP-shutdown hardening pass, and the MCP startup config-trust security fix), with post-release main commits reading as test hardening; forks and open issues and PRs refreshed (1,967 and 263).
 - 2026-11-22 - Recorded main's post-release 2026-11-19 to 11-20 fix (pooled embedding input kept in a single evaluation batch, pull request #1129) and refreshed the counts (1,977 forks, 268 open issues and PRs, pushed 2026-11-20); v2.9.0 remains the latest release.
+- 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and intact (the star-history chart answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved), the repository unchanged since the 2026-11-22 check (main at 8be0c42, 2026-11-20; v2.9.0 still the latest release); no figure moved.
 
 ## See also
 
