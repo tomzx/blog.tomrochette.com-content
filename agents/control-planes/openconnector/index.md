@@ -1,7 +1,7 @@
 ---
 title: OpenConnector
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agent-governance, auth-gateway, mcp, integration, access-control]
 readability: 3
@@ -22,7 +22,7 @@ The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, 
 
 ## Status
 
-Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 5 open issues, and the default branch pushed 2026-12-01.
+Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 3 open issues and pull requests as of 2026-12-03, and the default branch's newest commit on 2026-12-03 (a provider fix correcting Dropbox uploads and Doubao speech-to-text results), with the release train holding at v1.11.0 (2026-11-27).
 v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
 The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
 
@@ -66,6 +66,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 ## Changes
 
 - 2026-12-01 - Created.
+- 2026-12-03 - Refreshed the Status counters to 3 open issues and pull requests and the default branch's newest commit of 2026-12-03, with v1.11.0 holding.
 
 ## See also
 
@@ -82,5 +83,6 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/runtime-api.md - the access surfaces (MCP at /mcp, the /v1 HTTP runtime API, OpenAPI)
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/credentials.md - what the runtime stores (connections, OAuth state, runtime tokens, run logs) in SQLite, PostgreSQL, or D1
 - https://api.github.com/repos/oomol-lab/open-connector - stars, forks, open issues, creation and push dates as of 2026-12-01
+- https://api.github.com/repos/oomol-lab/open-connector/commits - default branch newest commit date as of 2026-12-03
 - https://api.github.com/repos/oomol-lab/open-connector/releases - release metadata, v1.11.0 (2026-11-27) with the private-provider and scoped-token notes
 - https://hn.algolia.com/api/v1/search?query=openconnector&tags=story - the community-footprint check as of 2026-12-01 (one 2-point self-submitted story)

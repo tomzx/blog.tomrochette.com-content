@@ -29,7 +29,7 @@ The single-maintainer paid tier, Vestige Operator, is a closed archive sold once
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 4 open issues as of 2026-12-03 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core) the latest tagged release and the default branch's latest commit on 2026-11-30.
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 4 open issues as of 2026-12-03 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core) the latest tagged release and the default branch's latest commit on 2026-12-03 (the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />
