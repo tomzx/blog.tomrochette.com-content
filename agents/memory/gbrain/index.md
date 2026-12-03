@@ -1,7 +1,7 @@
 ---
 title: GBrain
 created: 2026-10-07
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, provenance, mcp, personal-knowledge]
 readability: 3
@@ -13,7 +13,7 @@ audience_notes: >
 
 GBrain is Garry Tan's MIT-licensed personal agent-memory daemon: it stores explicit markdown pages with their sources, supports corrections and withdrawal as first-class operations, and serves the same memory to any agent over MCP, with optional semantic search, background enrichment, a typed knowledge graph, and cited synthesis.
 
-**Its bet is that an agent's memory should be an explicit, correctable record you own, not a learned embedding blob, and its proof is that the author runs it as his production brain: 155,795 pages, 24,589 people, and 5,340 companies maintained by 66 cron jobs, with a companion evals repository that publishes its own defects.**
+**Its bet is that an agent's memory should be an explicit, correctable record you own, not a learned embedding blob, and its proof is that the author runs it as his production brain, a deployment the README documented at 155,795 pages, 24,589 people, and 5,340 companies under 66 cron jobs until its December 2026 rewrite dropped the count, with a companion evals repository that publishes its own defects.**
 
 ## What it is
 
@@ -27,7 +27,7 @@ A shared-brain skill catalog lets approved editors publish memory skills beside 
 ## Status
 
 **Active, single-author-plus-contributors, and unusually eval-disciplined for a personal project.**
-30,910 stars as of 2026-10-16 (GitHub API), with the repository pushed 2026-12-01, created 2026-04-05, MIT, stars as of 2026-11-29 (GitHub API), with five or more contributors and a companion garrytan/gbrain-evals repository (439 stars as of 2026-10-16, pushed 2026-11-28) holding dated benchmark reports.
+30,910 stars as of 2026-10-16 (GitHub API), with the repository pushed 2026-12-03, created 2026-04-05, MIT, stars as of 2026-11-29 (GitHub API), with five or more contributors and a companion garrytan/gbrain-evals repository (439 stars as of 2026-10-16, pushed 2026-12-03) holding dated benchmark reports.
 The README now fronts a hosted service, gbrain.io, a YC-backed team workspace ("Built by Garry Tan") that sells the same brain as a subscription, so the deployment model is no longer self-host-only.
 The release train has continued past the September refresh to v0.60.463.0 (2026-10-26), whose headline is a security fix: a migration (v275) backfills row-level security onto every Postgres table still without it, after the four incremental-derivation tables added in v273 and some older tables could be left RLS-off, which on Supabase with the Data API on made them reachable with the anon key; v0.60.462.0 the same day fixed a fact-extraction write race that silently dropped facts when two notes saved close together named the same entity page.
 Nine further releases landed by v0.60.472.0 (2026-10-27): the notable ones are v0.60.468.0, which requires Bun 1.4.4 or newer to fix a TLS-Postgres connection that grew unbounded until a memory guard killed it (and carries the Brotli fix for CVE-2026-111497), and v0.60.470.0, which closed a hole where any database session could create an empty table named like a purge list and have purged or forgotten content stored again, with the rest covering killed-sync visibility, `--flag=value` handling, a v265 upgrade fix, and a crashed sources refresh no longer wedging the managed checkout.
@@ -56,6 +56,10 @@ The v0.60.785.0 stable cut (November 28, 18 changes) is test and tooling work: t
 
 The v0.60.787.0 (November 29, 8 changes), v0.60.789.0 (November 30, 11 changes), and v0.60.791.0 (November 30, 20 changes) stable cuts followed: the OpenClaw owner-sender skill-resolver turn, the on-by-default "Needs you this week" block that opens each session with up to five home or team records overdue or at risk (bills, renewals, deadlines, invoices), and policy enforcement, where `policy_check` with no agent policy set now answers requires_approval for an outside send, publish, or delete, and with enforcement on gbrain refuses its own outside actions the policy denies, asks about, or has no budget left for; v0.60.790.0 (November 30) and v0.60.792.0 (December 1) are prereleases, the latter gating outside actions run through OpenClaw's own tools with `gbrain policy setup --harness claude-code|codex|openclaw`.
 
+The v0.60.793.0 stable cut (December 1, 14 changes since v0.60.791.0) makes `GBRAIN_HOOKS=0` turn off only the memory hooks while the agent policy hook keeps gating tool calls, has pinned answers cite paragraphs and flag sentences that newer notes contradict, with `find_conflicts` on starter MCP sessions and two views listing where notes disagree about an entity and its dated history, tightens `gbrain dedupe auto` against false merges on shared role aliases and organization GitHub accounts, restamps embedding signatures in bounded key windows so large Postgres brains stop timing out, and makes the OpenClaw send guard's list v2 ask before mutating or firing cron jobs.
+The v0.60.794.0 stable cut (December 2, one change past v0.60.793.0: the CI test-shard weights) carries the README rewrite aimed at developers and AI-agent builders, `GBRAIN_F6=1` to extract structured facts from conversation pages as soon as they are saved or synced, budget meters and model recipes pricing Gemini 4, Gemini 3.8 Flash, Claude Fable 5.2, GPT-6.1 Terra, DeepSeek V4.1 Flash, Grok 4.7, and Muse Spark 1.3, personal skills synced across machines with owner-only follow and team skills shared through hash-bound proposals, the skill picker's full-catalog cap raised to 300, and a patched S3 storage XML parser closing a slow-input denial of service (GHSA-7cfw-w2rf-f3jc).
+The prerelease cuts v0.60.795.0 through v0.60.797.0 (December 2) and v0.60.798.0 and v0.60.799.0 (December 3) moved owner facts behind a proven speaker: facts from a conversation land on the brain's owner only when the page proves which speaker the owner is (a `speaker_owner` entry its own importer wrote, `owner_unproven` as the relink reason otherwise, v0.60.796.0), a name in the text no longer makes the owner a fact's subject, three ways a PGLite brain could lose a write or keep a rolled-back one while reporting success are refused (v0.60.796.0), Codex worker sessions another Codex launched are no longer saved as your own words and `gbrain setup` writes a short owner card beside the brain-first block (v0.60.797.0), password-manager share links carrying decryption keys in the URL fragment are redacted (v0.60.797.0), `gbrain identity backfill` and `gbrain facts relink --owner` mark older Google and iMessage pages and move owner facts without re-extracting (v0.60.798.0), and doctor defaults to a concise summary while `gbrain setup claude-code` and `gbrain setup codex` report a missing harness binary truthfully (v0.60.799.0); the optional Rust store engine opens brains in data format 20 and stays off by default.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=garrytan/gbrain&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=garrytan/gbrain&type=date&legend=top-left" />
@@ -63,7 +67,7 @@ The v0.60.787.0 (November 29, 8 changes), v0.60.789.0 (November 30, 11 changes),
 </picture>
 
 The September 9, 2026 retrieval refresh (gbrain v0.48.4.0) reports all-evidence retrieval on 449 of 470 answerable LongMemEval questions (95.53 percent) and any-evidence on 469 of 470, with the machine-readable summary, saved receipts, and a verification record published; the 433-of-500 answer-judgment count was flagged for a leak (`answer_` session ids visible to the answer model) and re-counted with opaque ids on October 4, which confirmed the retrieval numbers.
-The README's BrainBench comparison reports the graph adapter at precision@5 0.3421 and recall@5 0.9791 against 0.1917 and 0.6874 for plain hybrid retrieval.
+The README's December 2026 rewrite replaced its BrainBench comparison (graph adapter precision@5 0.3421 and recall@5 0.9791 against 0.1917 and 0.6874 for plain hybrid retrieval) with a LongMemEval table: 93.6 percent on the 500-question dev set against 89.0 percent for plain Postgres hybrid retrieval and 94.2 percent for full paste, which it calls tied with paste (minus 0.6 points, p = 0.72) at about a seventh of the answer-reader cost ($0.023 against $0.172), so the BrainBench figures are the record of the earlier README, not of the current one.
 The Hacker News record is modest: a 9-point memex launch thread (April 2026), a 5-point commentary thread (May), and a 23-point third-party visualization-skill thread (June), so the 30k stars in six months rest on the author's prominence and the eval discipline, not a community hub.
 
 ## Strengths
@@ -83,7 +87,7 @@ The Hacker News record is modest: a 9-point memex launch thread (April 2026), a 
 ## Pricing
 
 The MIT daemon stays free, with the costs being your hardware, database, keys, and any configured cloud providers.
-The hosted service, gbrain.io, sells two plans as of 2026-10-20: Personal $49/month and Teams $199/month (the whole team in one workspace at no extra seat cost, with $100 of AI credit per month).
+The hosted service, gbrain.io, sells two plans as of 2026-12-03 (the page now labels them Personal and Team): Personal $49/month and Teams $199/month (the whole team in one workspace at no extra seat cost, with $100 of AI credit per month).
 
 ## Price history
 
@@ -131,6 +135,7 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 - 2026-11-27 - Recorded the v0.60.772.0 (November 25) and v0.60.777.0 (November 26) stable cuts: chat fallback on refusal off by default, dream-cycle fact conflicts found by default, Codex registered on `serve --surface full` by default, remote MCP credentials confined to their own jobs, read-only Google scopes, and the private-skill republish repair in pack re-adoption; prerelease cuts through v0.60.778.0.
 - 2026-11-29 - Recorded the v0.60.781.0 (November 27) and v0.60.785.0 (November 28) stable cuts: page authorship recorded so remote text never reads as an imported transcript, shared-skills conventions kept in one copy, the case-only publication path refused, and the CI sharding and `config get` default fixes; prereleases through v0.60.786.0; the push dates refreshed (gbrain 2026-11-29, gbrain-evals 2026-11-28).
 - 2026-12-01 - Recorded the v0.60.787.0 (November 29), v0.60.789.0 (November 30), and v0.60.791.0 (November 30) stable cuts: the on-by-default "Needs you this week" session block, policy enforcement with `policy_check` requiring approval for outside sends, publishes, and deletes when no policy is set, and the OpenClaw owner-sender resolver turn; prereleases through v0.60.792.0 (December 1, OpenClaw tool gating and `gbrain policy setup --harness`); the push date refreshed to 2026-12-01.
+- 2026-12-03 - Recorded the v0.60.793.0 (December 1) and v0.60.794.0 (December 2) stable cuts: `GBRAIN_HOOKS=0` turning off only the memory hooks, paragraph-cited pinned answers with the conflict views and `find_conflicts`, the dedupe integrity fixes, the README rewrite, `GBRAIN_F6=1` facts on save, personal skill sync across machines, and the patched S3 XML parser, with the prereleases through v0.60.799.0 (December 3) putting owner facts behind a proven speaker (`speaker_owner`, `owner_unproven`), refusing the PGLite lost-write paths, redacting password-manager share links, and adding `gbrain identity backfill` and `facts relink --owner`; rotation re-verification with every cited URL re-fetched live (the license citation through authenticated gh api) and the rewritten README read: the 155,795-page deployment count and the BrainBench comparison it carried are gone from it, so the thesis and the Status benchmark line now record their removal beside the README's LongMemEval table and the Reference lines follow, and the pricing page is unchanged (Personal $49/mo, Team $199/mo, as of 2026-12-03); the push dates refreshed (gbrain 2026-12-03, gbrain-evals 2026-12-03).
 
 ## See also
 
@@ -143,7 +148,7 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 ## References
 
 - https://github.com/garrytan/gbrain - repository, MIT license, 30,756 stars, activity, as of 2026-10-11
-- https://raw.githubusercontent.com/garrytan/gbrain/master/README.md - the page model, corrections and withdrawal, MCP serving, the 155,795-page deployment claim, and the BrainBench comparison
+- https://raw.githubusercontent.com/garrytan/gbrain/master/README.md - the page model, corrections and withdrawal, MCP serving, the self-hosted versus hosted comparison, and the LongMemEval table (the December 2026 rewrite dropped the deployment count and the BrainBench comparison)
 - https://github.com/garrytan/gbrain-evals - the companion evals repository (436 stars) with dated benchmark reports and verification records
 - https://raw.githubusercontent.com/garrytan/gbrain-evals/main/docs/benchmarks/2026-09-09-retrieval-refresh.md - the September 9 retrieval refresh: 95.53 percent all-evidence LongMemEval retrieval, the flagged 433-of-500 answer count, and the October 4 opaque-id re-count
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.768.0 - the v0.60.768.0 stable cut and its change list (2026-11-24)
@@ -155,3 +160,4 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.463.0 - the RLS backfill release: every Postgres table guarded, the v273 derivation-table exposure named and closed (2026-10-26)
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.559.0 - the spring skill-loading release: the compact skill index, its A/B numbers, and the itemized setup and doctor changes (2026-11-03)
 - https://github.com/garrytan/gbrain/releases/tag/v0.60.791.0 - the v0.60.791.0 stable cut (published 2026-11-30), with v0.60.792.0 a prerelease on 2026-12-01
+- https://github.com/garrytan/gbrain/releases/tag/v0.60.794.0 - the v0.60.794.0 stable cut (published 2026-12-02), with v0.60.793.0 the stable cut on 2026-12-01 and prereleases through v0.60.799.0 on 2026-12-03

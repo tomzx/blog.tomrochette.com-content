@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -20,13 +20,13 @@ OpenViking is Volcengine (ByteDance)'s AGPL-3.0 context database for AI agents: 
 An open-source server under the volcengine GitHub organization, deployable self-hosted (Docker, a one-click Railway template) or as a documented enterprise private deployment, with an npm CLI (@openviking/cli), Python and Go SDKs, an MCP server for cross-session read and write, and a browser Studio demo.
 Context is organized in three layers per directory: an L0 abstract, an L1 overview, and the L2 source, so agents scan cheap summaries before loading full content.
 The three context types are resources (documents and code), memories (user preferences and experience), and agent skills, each addressable by `viking://` URI.
-Documented agent integrations cover Claude Code, Codex, Cursor, Hermes, OpenCode, DeepSeek Harness (Desktop support landed 2026-10-27), the CodeBuddy Code CLI (v0.5.3), and Antigravity (app and agy CLI, added 2026-11-16 pending release).
+Documented agent integrations cover Claude Code, Codex, Cursor, Hermes, OpenCode, DeepSeek Harness (Desktop support landed 2026-10-27), the CodeBuddy Code CLI (v0.5.3), and Antigravity (app and agy CLI, added 2026-11-16, shipped in v0.5.6), with a GitHub Copilot host added to the shared agent-hook flow on 2026-12-03 pending release.
 The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines the memory-base paradigm behind it, and a second paper's TrieHI directory-semantic index is integrated into OpenViking itself.
 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-01, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-01).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-03, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-03).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -39,8 +39,9 @@ The pending train the release notes tracked (2026-10-29 through 11-03) shipped i
 The pending post-v0.5.5 train (November 14 to 16) is the react Console's line: @openviking/react 0.1.12 shipped November 14 (HITL question parsing with ordered answers and conversation continuation, per-question validators and custom cards, drafts preserved across navigation, and themed time selection), a standalone OpenViking SuperAgent 0.5.3-preview published November 15, and the default-branch batch added Antigravity (app and agy CLI) as a host adapter, a memory fix retaining schema fields omitted from updates, a compile refactor separating configurations, scheduled runs, and snapshots, cross-runtime logging and audit policy docs, explicit session-creation serialization, and parse fixes preserving pipes in table code spans and images across sibling sections; pi branch-aware capture checkpoints and 409 responses on privacy-config lock conflicts remain pending on the default branch.
 The pending train extended again (November 16 to 17): @openviking/react 0.1.13 shipped, the skills line gained ownership and change-history tracking, same-session memory URI conflicts reconcile with partial writes preserved, the compile path bounds rollback-lock retries and recovers stale target-tag leases, and the react editor shows read-only Wiki conflict metadata.
 The pending train extended again (November 20): memory stats paginate past the single-query cap, compile acknowledges replayed cancelled tasks instead of hanging them, the react Console renders task and grep results as lists with a compact command-help layout, retrieval contract-test coverage tightened, and a local add-resource call routes to the host upload flow.
-Latest release v0.5.7 (December 1, PyPI in sync at 0.5.7): PostgreSQL persistence extends to Compile (`storage.compile_store` takes sqlite, mysql, or postgres and compile run history joins the Task view), QueueFS gains a persistent PostgreSQL backend, and the Usage and Audit logs store to PostgreSQL; the 0.5.7-preview superagent prerelease and the react 0.3.0 package shipped the day before.
+Latest release v0.5.7 (December 1, PyPI in sync at 0.5.7 as of 2026-12-03, with python-sdk 0.1.22 following on December 2): PostgreSQL persistence extends to Compile (`storage.compile_store` takes sqlite, mysql, or postgres and compile run history joins the Task view), QueueFS gains a persistent PostgreSQL backend, and the Usage and Audit logs store to PostgreSQL; the 0.5.7-preview superagent prerelease and the react 0.3.0 package shipped the day before.
 The default branch moved on past the release commit (December 1, unreleased): filesystem holder operations parallelized, frozen admin files scoped to user data policies, and public RFC6052 DNS64 targets accepted.
+The default branch ran on through December 2 and 3 (unreleased): a GitHub Copilot host on the shared agent-hook flow with every harness a thin host over one shared-lib flow, VikingBot compile conversations resumed across tasks, finite positive Redis command timeouts required (breaking-flagged), SQLite expiry scheduling storage, an opt-in gateway upstream failover with request cost estimates and a 256 MiB default body limit, ovpack streaming with v3 multi-file shards, Helm extra volumes for read-only root filesystems, AWS SDK retries for the S3FS and Git S3 clients, and a commit (#8783) moving the SDKs, plugins, framework integrations, and CLI to Apache-2.0.
 v0.5.6 (November 24) alongside python-sdk 0.1.21 and the CLI 0.5.4: PostgreSQL persistence now covers accounts, tasks, and watches so multi-node deployments share them without Redis, QueueFS keeps message order and recovery across retries and restarts, compile configuration, execution, and snapshots are split, `ov privacy run` executes external commands with privacy references resolved and sensitive values masked again in child output, MCP retrieval gains tag filters, skills gain owners and change history, and Antigravity and Qoder CLI adapters join; the pending train after it (November 23 to 24) moved OIDC verification to PyJWT, forwarded Feishu nested import options, and repaired incremental compile and empty-string ACL grants.
 
 Later on November 27 and 28 the default branch kept moving (unreleased, with the openviking-superagent 0.5.6-preview prerelease of November 25 beside v0.5.6): the built-in privacy detectors widened with the Betterleaks rules and OpenViking keys, pgvector's native or enhanced search is selected explicitly, VikingDB supports BytePlus endpoints and STS embeddings, QueueFS keeps task work consistent when an enqueue is cancelled, the snapshot log limits MySQL branches to 128 bytes and scopes the PostgreSQL indexes (two breaking-flagged fixes), the Studio manages Compile plans by compile name, and the compile state store was refactored on November 28.
@@ -48,7 +49,7 @@ Later on November 27 and 28 the default branch kept moving (unreleased, with the
 The default branch moved on November 27 (unreleased): grep and glob search across several URIs, an optional filtered KNN for pgvector, the rate-limit backoff applied on 429 responses, Compile plans managed by compile name in the studio, and an automatic output-language narrowing that landed and was reverted the same day.
 v0.5.0 adds the OpenViking Gateway (beta): a standalone proxy process on port 1935 that any model client with a configurable base URL can point at, injecting profile, memory, and skill context without plugins or prompt changes, supporting the Anthropic Messages, OpenAI Chat Completions, and OpenAI Responses protocols, and replaying injected content byte-for-byte so provider prompt caches and thinking signatures stay valid; v0.5.1 can run that gateway inside the OpenViking server itself and adds field-level privacy references, expanded batch-write options, and multimodal retrieval.
 v0.5.2 turns working memory off by default (sessions still archive raw messages and extract long-term memory, but WM and checkpoint summaries now require an explicit `enable_working_memory=true`), moves the LangChain integration into a separate `langchain-openviking` package, adds session-privacy extraction with privacy-tree MCP tools, and renames the Pi extension's tools from `viking_*` to `openviking_*`.
-Development and writing are both active: the 108-page documentation site and the project blog are current (the latest post, a three-minute evaluation test, dates to 2026-10-03).
+Development and writing are both active: the 108-page documentation site and the project blog are current (the latest post, a design piece on storing context and talking as different jobs, dates to 2026-12-02).
 The Hacker News record is a single 2-point thread from March 2026, so a 39k-star repository in nine months ran on trend cycles and ByteDance's ecosystem rather than public scrutiny.
 
 ## Strengths
@@ -61,6 +62,7 @@ The Hacker News record is a single 2-point thread from March 2026, so a 39k-star
 ## Cautions
 
 - **AGPL-3.0 is the restrictive license in this category's upper tier**: fine to run, viral if you embed the server in a hosted product, which is exactly what a "context database" invites.
+  A default-branch commit of December 2, still unreleased (#8783), moves the SDKs, plugins, framework integrations, and CLI to Apache-2.0 (sdk/python/LICENSE reads Apache 2.0 while the root LICENSE stays AGPL-3.0), so client libraries and server will ship under different licenses once it reaches a release.
 - It is three products in one store (resources, memories, skills), so its memory behavior is one subtree of a larger system, and the product documentation describes no automated contradiction or decay pass for memory content.
 - The headline retrieval gains (up to 30 percent over baselines) come from the vendor-aligned papers, and I found no independent benchmark of the product.
 - Deployment outside the managed paths (self-host, Railway, enterprise contact) is on you, and the web marketing site failed to render for me this run, so the hosted story is docs-only as of 2026-10-07.
@@ -107,6 +109,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-11-27 - Recorded the November 27 default-branch batch (grep and glob across several URIs, filtered KNN for pgvector, the 429 backoff, the output-language narrowing landed and reverted); no release after v0.5.6.
 - 2026-11-29 - Volatile re-verification: no stable release after v0.5.6 (the 0.5.6-preview superagent prerelease of November 25 noted); recorded the rest of the November 27-to-28 default-branch batch (wider privacy detectors, explicit pgvector search selection, BytePlus VikingDB endpoints, the QueueFS and snapshot-log fixes, Compile plans by name, the compile state store refactor); the push date refreshed to 2026-11-29.
 - 2026-12-01 - Recorded v0.5.7 (December 1, PyPI in sync at 0.5.7): PostgreSQL persistence extended to Compile, QueueFS, and the Usage and Audit logs, beside the 0.5.7-preview superagent prerelease and react 0.3.0 (November 30); the pending December 1 default-branch batch (pathlock parallelism, admin frozen-file scoping, DNS64 targets) noted; the push date refreshed to 2026-12-01.
+- 2026-12-03 - Rotation re-verification with every cited URL re-fetched live: no engine release after v0.5.7 (PyPI in sync at 0.5.7), python-sdk 0.1.22 (December 2, no release notes) recorded; the pending December 1-to-3 default-branch batch recorded (a GitHub Copilot host on the shared agent-hook flow, the Redis finite-timeout breaking fix, the gateway's opt-in upstream failover and cost estimates, the 256 MiB body limit, SQLite expiry scheduling storage, ovpack v3 streaming shards, Helm extra volumes, and the S3 retries) with the license split, where #8783 moves the SDKs, plugins, framework integrations, and CLI to Apache-2.0 while the root LICENSE stays AGPL-3.0 (added to Cautions); the blog's latest post corrected from 2026-10-03 to 2026-12-02; the push date refreshed to 2026-12-03.
 
 ## See also
 
@@ -122,10 +125,11 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.2 - the v0.5.2 release notes: working memory defaulting off, the LangChain package split, privacy-tree MCP tools, and the Pi tool renames
 - https://raw.githubusercontent.com/volcengine/OpenViking/main/README.md - the viking:// filesystem model, context types, Studio, and deployment paths
 - https://docs.openviking.ai/ - the L0/L1/L2 context layers, agent integrations, CLI, and the 108-page documentation map
-- https://blog.openviking.ai/ - the active project blog, latest post 2026-10-03
+- https://blog.openviking.ai/ - the active project blog, latest post 2026-12-02
 - https://arxiv.org/abs/2605.29640 - VikingMem (VLDB 26): the memory-base paradigm, temporal weighting, and the 30-percent retrieval claim
 - https://arxiv.org/abs/2606.16903 - the directory-semantic query and maintenance paper whose TrieHI index is integrated into OpenViking
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.6 - the v0.5.6 release notes (2026-11-24)
 - https://hn.algolia.com/api/v1/items/47365646 - the single HN thread (2 points, 2026-03-13), the thin-discussion record
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.7 - the v0.5.7 release notes (2026-12-01)
-- https://pypi.org/pypi/openviking/json - the PyPI record, 0.5.7 as of 2026-12-01
+- https://pypi.org/pypi/openviking/json - the PyPI record, 0.5.7 as of 2026-12-03
+- https://github.com/volcengine/OpenViking/releases/tag/python-sdk@0.1.22 - the python-sdk 0.1.22 release (published 2026-12-02, no notes)

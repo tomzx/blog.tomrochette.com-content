@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -26,7 +26,7 @@ Pipes are scheduled AI agents defined as markdown files, with YAML frontmatter p
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-01 (side branches; the default branch's last commit is 2026-11-30), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-03 (the default branch's last commit, an unreleased app bump to 2.7.195, is 2026-12-03), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -53,6 +53,9 @@ app-v2.7.173 and app-v2.7.175 (November 27) followed: the ONNX text PII redactor
 
 app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1) followed: policy-enabled raw capture now starts before SQLite on all managed installs, two days after app-v2.7.175 enabled it on managed desktops, raw uploads start on the verified recording grant with KMS-compatible RSA-OAEP envelopes, the Windows screenshot path stays independent of display capture and Windows Streaming capture keeps moving during GPU readback, local diarization alignment and STT backpressure are fixed, the legacy workflow pipes are retired with the 2.7.61 workflow-maintain migration, desktop AI Search runs on Screenpipe Auto, and managed recording setup recovers on its own; the 2.7.177 default-branch bump recorded on 2026-11-29 shipped inside this train without its own release.
 
+app-v2.7.190 (December 2) pauses Basic recording at the work domain limit: the sixth and later eligible Basic accounts on one work email domain get desktop recording paused behind a centered modal that opens Business billing and offers a manual access refresh, the app retries on its own, a native admission check blocks starts and restarts while the block stands, and existing recordings are kept; the same cut prioritizes managed support logs with a bounded disk inventory, simplifies the Workflows AI training consent, blocks Windows recording on network drives, loads hybrid accessibility payloads in the image worker for redaction, bundles Mastra for Workflows (app 2.7.189), shows recorder startup across Timeline, Memory, and Workflows, fails Enterprise policy requests over on transport failures, and falls back to OCR for slow Windows UIA providers.
+app-v2.7.192 and app-v2.7.193 (December 2) and app-v2.7.194 (December 3) followed: the V5 vision PII champion rfdetr_v112c promoted, the expired Black Friday banner removed, Enterprise upload requests failing over on transport errors, broken managed Pi installs repaired while Screenpipe runs, the last meeting join capture mode remembered, the Enterprise sync transport reused for native policy refresh, idle desktop support-log polling reduced, and Enterprise Tinfoil text redaction reliability measured, with the docs site's native PostHog analytics turned off; the default branch bumped the app to 2.7.195 on December 3, unreleased.
+
 ## Strengths
 
 - The timeline answers the questions session logs cannot: what did I see, say, and do outside the terminal.
@@ -71,6 +74,7 @@ app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1) follow
 
 Free: $0, one device, capture, search, and sharing context with AI tools.
 Basic: $21/month ($250/year billed annually), full searchable history and unlimited scheduled workflows.
+From app-v2.7.190 (2026-12-02) Basic desktop recording pauses for the sixth and later eligible Basic accounts on one work email domain until they move to Business; existing recordings stay.
 Business: $42/seat/month ($500/seat/year), personal device sync and managed seats, shared context across teammates not included.
 Enterprise: custom, scoped per deployment.
 A 50 percent first-month student discount applies, as of 2026-10-11.
@@ -81,6 +85,7 @@ Source builds follow the commercial license: personal, non-profit, and education
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-08 | Free, Basic, Business, Enterprise | Baseline: Free $0 (one device), Basic $21/mo ($250/yr), Business $42/seat/mo ($500/seat/yr), Enterprise custom; source builds free for non-commercial use. | [screenpipe.com/pricing](https://screenpipe.com/pricing) |
+| 2026-12-02 | Basic | Condition added: desktop recording pauses for the sixth and later eligible Basic accounts on the same work email domain (Business billing offered, existing recordings kept); prices unchanged. | [app-v2.7.190 notes](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.190) |
 
 ## Compared to
 
@@ -117,6 +122,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-11-27 - Recorded app-v2.7.170 (November 26): the MCP activity-summary latency and same-day bounds fix with disabled Data Sync handling, several IMAP accounts with reliable pipe triggers, join reminders through back-to-back calls, Enterprise source captures held before processing, one desktop executable per target for both editions, and the opt-in Mastra workflow runner; repaired the Status chain, which lacked the app-v2.7.143 and app-v2.7.145 (November 6) record its 2026-11-17 and 2026-11-19 bullets lean on.
 - 2026-11-29 - Recorded app-v2.7.173 and app-v2.7.175 (November 27): the multilingual ONNX PII redactor upgrade, the FFmpeg mirror, the Windows screenshot fix, raw capture on managed desktops, and the BYOK chat repair; app 2.7.177 bumped on the default branch, unreleased; the push date refreshed to 2026-11-28.
 - 2026-12-01 - Recorded app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1): policy-enabled raw capture started before SQLite on all managed installs, raw uploads on the verified recording grant with KMS-compatible envelopes, the Windows screenshot, diarization, and streaming capture fixes, the legacy workflow pipes retired, desktop AI Search on Screenpipe Auto, and the managed recording setup recovery; the unreleased 2.7.177 bump shipped inside this train; the push date refreshed to 2026-12-01.
+- 2026-12-03 - Recorded app-v2.7.190 (December 2): Basic recording pauses at the work domain limit (the sixth and later eligible Basic accounts on one work email domain, Business billing offered, existing recordings kept), recorded in Pricing and the Price history, plus the managed support-log, Windows network-drive, redaction, Mastra, and OCR-fallback changes, and app-v2.7.192 through app-v2.7.194 (December 2 to 3: the rfdetr_v112c vision PII champion, Enterprise failovers, managed Pi repair, meeting join capture mode, Tinfoil redaction measurement); rotation re-verification with every cited URL re-fetched live and the pricing page unchanged (Free $0, Basic $21/mo, Business $42/seat/mo, as of 2026-12-03); app 2.7.195 bumped on the default branch, unreleased; the push date refreshed to 2026-12-03.
 
 ## See also
 
@@ -130,7 +136,8 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - https://github.com/screenpipe/screenpipe - repository, 21,903 stars, activity, as of 2026-10-11
 - https://raw.githubusercontent.com/screenpipe/screenpipe/main/README.md - capture model, pipes and their permission model, MCP and API surfaces, positioning
 - https://raw.githubusercontent.com/screenpipe/screenpipe/main/LICENSE.md - the Screenpipe Commercial License terms (personal free, 7-day organizational evaluation, commercial paid) <!-- preflight-license: unknown -->
-- https://screenpipe.com/pricing - Free, Basic, Business, and Enterprise plans as of 2026-10-11, re-verified unchanged
+- https://screenpipe.com/pricing - Free, Basic, Business, and Enterprise plans as of 2026-10-11, re-verified unchanged 2026-12-03, with the Basic work-domain recording limit stated only in the app-v2.7.190 notes
+- https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.190 - the app-v2.7.190 notes (2026-12-02): Basic recording paused at the work domain limit, with app-v2.7.192 and app-v2.7.193 the same day and app-v2.7.194 on 2026-12-03
 - https://news.ycombinator.com/item?id=49024620 - the YC S26 Launch HN thread (88 points, 67 comments, 2026-07-23)
 - https://news.ycombinator.com/item?id=41695840 - the 2024 Show HN (218 points, 125 comments), the category's largest community record
 - https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.153 - the app-v2.7.153 change list (published 2026-11-23)

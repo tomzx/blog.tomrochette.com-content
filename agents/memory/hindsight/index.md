@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -17,7 +17,7 @@ Hindsight is Vectorize's MIT-licensed agent memory system: it retains conversati
 
 ## What it is
 
-A server (Docker, Helm, or pip with an embedded PostgreSQL) from Vectorize, Inc., exposing retain, recall, and reflect operations over REST, Python, TypeScript, and Go SDKs, and a built-in MCP server.
+A server (Docker, Helm, or pip with an embedded PostgreSQL) from Vectorize, Inc. (the repository moved from the vectorize-io organization to hindsightai on 2026-12-01, and the web addresses cut over to hindsight.ai the same day), exposing retain, recall, and reflect operations over REST, Python, TypeScript, and Go SDKs, and a built-in MCP server.
 Recall runs semantic, keyword (BM25), graph, and temporal searches in parallel, fuses them by rank, reranks with a cross-encoder, and cuts to a token budget instead of a top-k.
 A background worker consolidates overlapping facts into observations that cite their evidence with quotes and a proof count, refine instead of overwrite, and keep their history.
 Banks carry a mission, directives, and a disposition (skepticism to empathy on a 1 to 5 scale) that apply only to the reflect loop.
@@ -27,12 +27,12 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-01, stars as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-02, stars as of 2026-11-29 (GitHub API).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vectorize-io/hindsight&type=date&theme=dark&legend=top-left" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=vectorize-io/hindsight&type=date&legend=top-left" />
-  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=vectorize-io/hindsight&type=date&legend=top-left" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&legend=top-left" />
 </picture>
 
 v1.2.1 (2026-11-10) with PyPI (hindsight-api) in sync at 1.2.1 as of 2026-11-11: it shipped the tracked November 6-to-7 batch in full (add_tags and remove_tags on the document PATCH, concurrent retains of the same content storing each fact once, whole-bank export and import archives kept under the bank's storage prefix, a restore racing another into the same fresh bank refusing instead of merging, scoped entity searches reading only the entities they ask for, and staleness checks asking pages that share a filter once), plus retain tag reads and tag-list counting perf, single-id rules for banks, aliases, and mental models, the coding-agents survey starting from every host again, and the Hermes client accepting 1.x hindsight-client and hindsight-embed; before it, v1.2.0 (2026-11-03) shipped the pending determinism-and-audit line (every-tool-call response schemas with native tool calling dropped, consolidation built for small models with one answer entry per fact, a hosted decision-model provider with a sign-in command, recall rerank prune and dedup flags, and every piece of evidence carrying its dates), plus parser, embeddings, reflect, banks, metrics, admin, and Docker fixes; companion lines moved the same day, hindsight-hermes v1.2.4 and coding-agents v0.8.5 (the survey starts from every host again, with terminal-manager env and color codes kept out). Before that, v1.1.0 (2026-10-21) added server-side selection of the LLM and credentials for each call, Cloudflare Clef and OpenAI Decisions API as decision-model providers, recall ranking by the decision model when one is configured, and webhook event delivery ids, and v1.0.0 (2026-10-13) was the project's first stable major; trailing-month npm client downloads stand at 195,577 (2026-10-12 to 2026-11-11).
@@ -40,7 +40,8 @@ v0.10.3 treats memory as a past record teams can annotate with their own guidanc
 Main-branch work since v1.1.0 (2026-10-26 to 30, shipped by v1.2.0) sharpened determinism and the audit trail: BM25 score ties now break on id so repeated recalls return the same list, an MCP tool call writes one audit row instead of two, the decision-model reranker gained a prune flag while the typesafe reranker provider was deprecated in its favor, retain now stores the 'where' dimension and fails rather than silently dropping an unsplittable chunk, and the 10-28/29 train added every-tool-call response schemas (native tool calling dropped), consolidation built for small models with one answer entry per fact, a hosted decision-model provider with a sign-in command, recall rerank prune and dedup flags, the decision model seeing each memory's date, and a coding-agents v0.8.3 release; the 10-30 batch continued the same lines, the decision model no longer writing observation text itself and every piece of evidence, raw chunks included, carrying its dates the notable ones.
 The November 6-to-7 batch shipped as v1.2.1 (November 10), as recorded above, and the pending November 11-to-19 batches shipped as v1.2.2 and v1.2.3 (both November 19) with PyPI in sync at 1.2.3 and trailing-month npm client downloads at 250,530 (2026-10-20 to 11-18).
 The v1.2.2 line carried the tracked batches and added multimodal document banks behind a feature flag, token-budget search with per-bank media config, the knowledge-bank benchmark search baseline (keywords in every language with capped results, a search trace, and reflect running against the actual search results), the reflect trace showing the loop in the order it ran, provider default models refreshed to newer and cheaper ones, and the Observation Tree, a bank's observations exported as an Open Knowledge Format bundle of markdown files; v1.2.3 (November 19) makes knowledge-bank ingest survive odd, broken, and big files without failing, retrying, or running out of memory, adds Hermes's reflect_budget so reflect can stay low while recall stays mid, makes cron runs skip auto-recall with kanban workers reading without writing, and stops the control plane gzipping its graph API twice on Next 16.4.6.
-Latest release v1.3.0 (November 24) with PyPI (hindsight-api) in sync at 1.3.0 as of 2026-11-25 is the Knowledge Banks launch: document banks searched through knowledge-bank tools over MCP (one endpoint per bank), a knowledge search that can skip the reranker, per-bank MCP server instructions, LLM slots shared fairly across tenants, banks, and documents, memory times shown in the bank's timezone, a configurable recency weight, an antigravity provider driving Google's agy CLI, and knowledge-bank methods on the Python and TypeScript clients; the OpenClaw plugin (v1.2.1) and Obsidian plugin (v0.4.1, which skips notes by frontmatter tag) followed the same day.
+Latest release v1.3.1 (December 2, PyPI hindsight-api in sync at 1.3.1 as of 2026-12-03) is the org-move release: the repository moved from vectorize-io to hindsightai and the web addresses to hindsight.ai at the December 1 cutover, and it carries `search_knowledge_bank` asking for the rerank (`enable_reranking`), a Hermes plugin with page tools (search, read, list, create opt-in), per-chat settings, `mirror_builtin_memory: false`, the strict pre-compress checkpoint, dated recall lines, `recall_query_strip_patterns`, and `session_context`, retain storing an order for the task at hand as a decision rather than a standing preference and keeping a relayed page or video out of the speaker's own experience, `proof_count` on recalled observations, a keyless Hindsight Cloud config turning memory off instead of sending requests Cloud refuses, clients accepting enum values and union shapes added after the client was built, and a docs site deployed from Vercel.
+v1.3.0 (November 24) with PyPI (hindsight-api) in sync at 1.3.0 as of 2026-11-25 is the Knowledge Banks launch: document banks searched through knowledge-bank tools over MCP (one endpoint per bank), a knowledge search that can skip the reranker, per-bank MCP server instructions, LLM slots shared fairly across tenants, banks, and documents, memory times shown in the bank's timezone, a configurable recency weight, an antigravity provider driving Google's agy CLI, and knowledge-bank methods on the Python and TypeScript clients; the OpenClaw plugin (v1.2.1) and Obsidian plugin (v0.4.1, which skips notes by frontmatter tag) followed the same day.
 
 The default branch moved on (November 27, unreleased, v1.3.0 the latest release with PyPI in sync at 1.3.0 on 2026-11-29): the coding-agents plugin reaches v0.9.0 with its own evals running a live Claude Code against the plugin from this checkout, pageScope and toolGuideMoments settings for banks that are not a code repository, sessionContext putting chosen mental models and pages in context at session start, a compaction counted as a new session start, recallTags narrowing recall and reflect to the repository's own tag, the branch recorded on saved memories with a `{branch}` placeholder, and hooks that stay fast when the server is slow or unreachable; the API gains a stats summary and `detail=basic` skipping the staleness check, recall finds dates in the query by default through text2date, observations return `proof_count`, and the control plane adds Hindsight Wrapped 2026 with shares to X and LinkedIn; the `av` floor rose to 18.1.1 because PyPI yanked 18.1.0 (a double free decoding audio).
 
@@ -72,8 +73,9 @@ Enterprise: custom, with BYO-cloud, on-premises, SSO and RBAC, and up to a 99.95
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
-| 2026-10-07 | Self-hosted, Cloud, Enterprise | Baseline: self-host free (MIT), Cloud pay-as-you-go on token usage ($5 signup credit, no fixed fee), Enterprise custom. | [vectorize.io/pricing](https://vectorize.io/pricing) |
-| 2026-10-12 | Hindsight Cloud | First published per-operation rates: retain $10.00/1M tokens, recall $0.75/1M, reflect $0.05/call, Iris Extract $7.50/1M, mental-model retrieve $0.25/1M and refresh $0.05/call, storage $0.25/1M per month past 30 days; free starting credits, no fixed fee (the $5 credit line is gone). | [vectorize.io/pricing](https://vectorize.io/pricing) |
+| 2026-10-07 | Self-hosted, Cloud, Enterprise | Baseline: self-host free (MIT), Cloud pay-as-you-go on token usage ($5 signup credit, no fixed fee), Enterprise custom. | [hindsight.ai/pricing](https://hindsight.ai/pricing) |
+| 2026-10-12 | Hindsight Cloud | First published per-operation rates: retain $10.00/1M tokens, recall $0.75/1M, reflect $0.05/call, Iris Extract $7.50/1M, mental-model retrieve $0.25/1M and refresh $0.05/call, storage $0.25/1M per month past 30 days; free starting credits, no fixed fee (the $5 credit line is gone). |
+| 2026-12-03 | Hindsight Cloud | The pricing page (now at hindsight.ai/pricing) states $5 of free credit for new accounts again; the per-operation rates read as published 2026-10-12 (retain $10.00/1M tokens, recall $0.75/1M, reflect $0.05/call, Iris Extract $7.50/1M, mental-model retrieve $0.25/1M and refresh $0.05/call, knowledge search $0.002 and reranked search $0.0045 per search). | [hindsight.ai/pricing](https://hindsight.ai/pricing) | [hindsight.ai/pricing](https://hindsight.ai/pricing) |
 
 ## Compared to
 
@@ -109,6 +111,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live, and the pricing page re-read with no price change; recorded the November 26 default-branch batch: Hermes plugin v2.0.0 with Hermes system evals, a forked Claude Code session no longer re-saving its parent's history, the coding-agent fixes (write-back after compaction, Antigravity recall as a system message, Prime Agent 0.10+), PyAV 19 ingest, and the docs site moving to Vercel.
 - 2026-11-29 - Volatile re-verification: no release after v1.3.0 (PyPI in sync at 1.3.0); recorded the November 27 default-branch batch: coding-agents v0.9.0 with live evals, the pageScope, sessionContext, compaction-as-session-start, recallTags, and branch records, the stats summary and text2date defaults, Wrapped 2026, and the av floor after the PyPI yank; the push date refreshed to 2026-11-28.
 - 2026-12-01 - Volatile re-verification: no hindsight-api release after v1.3.0; recorded coding-agents v0.9.1 (December 1) fixing the v0.9.0 regressions (page scope ping-pong outside git, dsh tools outside opt-in), the reflect fix reading a Claude call sent as a JSON string, and the Coding Agents 0.9.0 blog post; the push date refreshed to 2026-12-01.
+- 2026-12-03 - Recorded v1.3.1 (December 2) and the org move: the repository now lives at hindsightai/hindsight (the vectorize-io address redirects) and the web addresses cut over to hindsight.ai on December 1, so the chart, the pricing links, and the References follow the new names; the release's knowledge-bank rerank option, the Hermes page tools, per-chat settings, and pre-compress checkpoint, retain's decision-versus-preference split, and `proof_count` recorded; the pricing page read at its new address states $5 of free credit for new accounts again (new Price history row); repaired the Status lead, which still named v1.3.0 as the latest release; the push date refreshed to 2026-12-02.
 
 ## See also
 
@@ -119,13 +122,14 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 
 ## References
 
-- https://github.com/vectorize-io/hindsight - repository, MIT license, 48,949 stars, activity, as of 2026-10-13
-- https://raw.githubusercontent.com/vectorize-io/hindsight/main/README.md - architecture, memory types, benchmark claims, the independent-reproduction statement, and install paths
-- https://hindsight.vectorize.io/ - product documentation: retain/recall/reflect, multi-strategy retrieval, observation consolidation, knowledge pages, 18 coding-agent integrations
-- https://benchmarks.hindsight.vectorize.io/ - the live benchmark site and its downloadable run artifacts (LongMemEval-S 94.6, LoCoMo 92.0, BEAM-10M 64.1), as of 2026-10-07
+- https://github.com/hindsightai/hindsight - repository, MIT license, 48,949 stars, activity, as of 2026-10-13
+- https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md - architecture, memory types, benchmark claims, the independent-reproduction statement, and install paths
+- https://hindsight.ai/oss/ - product documentation (hindsight.vectorize.io redirects here since the 2026-12-01 cutover): retain/recall/reflect, multi-strategy retrieval, observation consolidation, knowledge pages, 18 coding-agent integrations
+- https://benchmarks.hindsight.ai/ - the live benchmark site (benchmarks.hindsight.vectorize.io redirects here since 2026-12-01) and its downloadable run artifacts (LongMemEval-S 94.6, LoCoMo 92.0, BEAM-10M 64.1), as of 2026-10-07
 - https://arxiv.org/abs/2512.12818 - the paper (91.4 percent LongMemEval, 89.61 LoCoMo, December 2025) and the author list
-- https://vectorize.io/pricing - the self-host/Cloud/Enterprise ladder and the per-operation rates published in its FAQ (retain $10.00/1M, recall $0.75/1M), as of 2026-10-12
+- https://hindsight.ai/pricing - the self-host/Cloud/Enterprise ladder and the per-operation rates published in its FAQ (retain $10.00/1M, recall $0.75/1M), as of 2026-10-12
 - https://pypi.org/pypi/hindsight-api/json - hindsight-api 1.2.0 (2026-11-03), in sync with the v1.2.0 tag, the release-sync record
-- https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0 - the Knowledge Banks launch and the v1.3.0 change list (2026-11-24)
-- https://api.npmjs.org/downloads/point/last-month/@vectorize-io/hindsight-client - 169,253 trailing-month client downloads (2026-10-05 to 2026-11-04, dated-range re-fetch)
+- https://github.com/hindsightai/hindsight/releases/tag/v1.3.0 - the Knowledge Banks launch and the v1.3.0 change list (2026-11-24)
+- https://api.npmjs.org/downloads/point/last-month/@hindsightai/hindsight-client - 169,253 trailing-month client downloads (2026-10-05 to 2026-11-04, dated-range re-fetch)
 - https://hn.algolia.com/api/v1/search?query=%22hindsight%22%20agent%20memory&tags=story - the thin-discussion record (4-point Show HN 2025-12-16, 3-point milestone thread 2026-04-22, 2-point story 2026-10-05)
+- https://github.com/hindsightai/hindsight/releases/tag/v1.3.1 - the v1.3.1 release notes (published 2026-12-02): the org move to hindsightai and the hindsight.ai cutover, the knowledge-bank rerank option, and the Hermes page tools

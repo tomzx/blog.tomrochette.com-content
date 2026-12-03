@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-01, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
+4,237 stars with the repository pushed 2026-12-03, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.0.0 the latest release with PyPI in sync at 1.0.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -35,6 +35,8 @@ The default branch moved on after the November 26 addition (November 27 to 29, u
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=basicmachines-co/basic-memory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=basicmachines-co/basic-memory&type=date&legend=top-left" />
 </picture>
+
+The default branch moved on after v1.0.0 (December 1 to 3, unreleased): the README replaced its ended beta price with the current Cloud plans, the ChatGPT plugin's top-level description was shortened and memory-start left out of its bundle, and the Claude Code plugin's `bm-setup` command was renamed `bm-claude-code-setup`.
 
 The registry-lag record ended: PyPI moved to 0.24.1 on 2026-10-23, in sync with the repository's tagged releases, after two months pinned at 0.23.2.
 **The 1.0 line shipped as v1.0.0 on 2026-10-29, with PyPI in sync**: the MCP server's tools are replaced one for one by bm_* tools (bm_read, bm_write, bm_edit, bm_move, bm_delete, bm_search, bm_find, bm_list, bm_context, bm_project, bm_project_delete, bm_schema) with changed arguments, shared parameter types, and typed error refusals, note and search tools require an explicit project in multi-project setups, and the line adds bm doctor, a read-only self-test that reports real-project problems with the fixing command, plus a memory-doctor skill that teaches an agent to run it; the release also refuses note creates and updates whose path leaves the project.
@@ -68,7 +70,7 @@ The train extended on November 26 (still unreleased, PyPI at 1.0.0): trusted not
 ## Pricing
 
 Local server: free, AGPL-3.0, all data on your disk.
-Cloud: $19/month per workspace (2 members, 1,900 usage credits included, 7-day trial), as of 2026-11-08.
+Cloud: $19/month per workspace (2 members, 1,900 usage credits included, 7-day trial), as of 2026-12-03.
 Pro: $99/month (5 members, 9,900 credits, scoped API keys).
 Business: $249/month (25 members, 24,900 credits, audit logs, granular permissions), with SSO and HIPAA BAA as paid add-ons.
 Usage credits cost $0.01 each and pay for your model calls, the web app, and Basic Memory's agents; members cost nothing extra up to the plan's limit.
@@ -114,6 +116,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live, and the pricing page re-read with no price change; recorded the pending November 26 addition (trusted notes served as MCP skills); PyPI re-verified at 1.0.0.
 - 2026-11-29 - Volatile re-verification: no release after v1.0.0; recorded the pending November 27-to-29 default-branch batch (host-verified unlock of a locked note, link resolution scoped to a note write, the superseded-index and refused-promotion sync fixes, and the bounded 504 on search timeouts); the push date refreshed to 2026-11-29.
 - 2026-12-01 - Volatile re-verification: no release after v1.0.0; recorded the pending December 1 default-branch fix (wiki projector pages rewritten only when their content changes); the push date refreshed to 2026-12-01.
+- 2026-12-03 - Volatile re-verification: no release after v1.0.0; recorded the pending December 1-to-3 default-branch batch (the README replacing its ended beta price with the current Cloud plans, the ChatGPT plugin bundle changes, and the Claude Code plugin's `bm-claude-code-setup` rename); pricing re-read unchanged (Cloud $19/mo, Pro $99/mo, Business $249/mo per workspace, as of 2026-12-03); the push date refreshed to 2026-12-03.
 
 ## See also
 
