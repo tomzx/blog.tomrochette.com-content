@@ -1,7 +1,7 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
 readability: 3
@@ -21,11 +21,11 @@ The signer answers allow, deny, or ask for each call, signs the call, the decisi
 Checkpoints are C2SP signed notes that independent witnesses cosign, and `tracekit export` produces one .tkb file per run that `tracekit verify` checks offline against pinned keys, answering VERIFIED, FAILED, or UNVERIFIABLE and naming the record that changed.
 The signer-placement table is the threat model in miniature: laptop dev mode runs where the agent's own user can reach the key and records that fact, while separate-user, container, and central-HTTPS modes record stronger isolation.
 v1.5.0 (2026-10-28) adds the first cross-agent surfaces, all experimental: an A2A gateway with C2C transfer records, PCM 0.1 proof-carrying messages between agents, and tracekit graph, a graded graph of what agents did across runs, plus coding-agent hooks for goose, Qwen Code, Antigravity CLI, and Factory Droid beside the Claude Code, Codex, Cursor, Gemini CLI, and OpenCode wiring.
-The project is five weeks old (repository created 2026-09-26) from Cygnux Labs, which offers a free two-week pilot, the docs live in the repository wiki, and the team posted its own arXiv paper (2609.35659, revised 2026-10-21) describing the design and the experiments.
+The project is ten weeks old at this read (repository created 2026-09-26) from Cygnux Labs, which offers a free two-week pilot, the docs live in the repository wiki, and the team posted its own arXiv paper (2609.35659, revised 2026-10-21) describing the design and the experiments.
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 77 open issues and pull requests and the latest push on 2026-12-01 as of 2026-12-01, created 2026-09-26, with v1.8.1 (2026-11-28) the latest release after v1.8.0 (2026-11-27) and signer, approval-retry, and per-run influence work landing on the default branch after it.
+Active and very young: 138 stars and 9 forks as of 2026-10-28, with 68 open issues and pull requests and the default branch's newest commit on 2026-12-03 as of 2026-12-03, created 2026-09-26, with v1.8.1 (2026-11-28) the latest release after v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />
@@ -34,8 +34,8 @@ Active and very young: 138 stars and 9 forks as of 2026-10-28, with 77 open issu
 </picture>
 
 **The README's own boundary table is the critical read: a verified run proves the record is intact, not that every action was captured, and the log catches tail truncation and re-signing with a stolen key only when a witness holds a copy of the head, but the witness and the monitor are both experimental and no public witness is running yet.**
-The proof numbers (699 of 699 harmful calls stopped across 11 classes with one false alarm in 800, 0.91 milliseconds added per call at p99, 8 of 8 tamper attacks caught with a witness) are all self-reported, and the project's own paper concedes the sharper number: on calls written blind to the rules, the policy packs stopped or held only 211 of 420, so the paper itself calls the rules a tripwire and the signer's isolation the real boundary.
-A Hacker News search re-run 2026-10-30 returns no threads about this project; the hits are an unrelated 2011 JavaScript stack-trace library and a different repository with the same name, so the community footprint is the repository alone.
+The proof numbers (1,191 of 1,191 harmful calls stopped across 11 classes with one false alarm in 1,066 as read 2026-12-03, up from 699 of 699 at the first read, 0.91 milliseconds added per call at p99, 8 of 8 tamper attacks caught with a witness) are all self-reported, and the project's own paper concedes the sharper number: on calls written blind to the rules, the policy packs stopped or held only 211 of 420, so the paper itself calls the rules a tripwire and the signer's isolation the real boundary.
+A Hacker News search re-run 2026-12-03 returns no threads about this project; the hits are an unrelated 2011 JavaScript stack-trace library and a different repository with the same name, so the community footprint is the repository alone.
 
 ## Strengths
 
@@ -46,7 +46,7 @@ A Hacker News search re-run 2026-10-30 returns no threads about this project; th
 
 ## Cautions
 
-- Five weeks old, zero community footprint, and every security number is the project's own; nobody independent has tried to break the log.
+- Ten weeks old, zero community footprint, and every security number is the project's own; nobody independent has tried to break the log.
 - Without a witness, the two attacks that matter most (truncating the tail, re-signing with a stolen key) are exactly the ones the log cannot catch, and no public witness exists yet.
 - Placement decides everything: the laptop dev mode records `same-user` isolation, which the README itself says a knowing agent could exploit by reading the key and re-signing.
 - The name collides with an older JavaScript library and at least one other agent project, so searching for coverage takes care.
@@ -81,6 +81,7 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 - 2026-11-25 - Release train moved to v1.7.3 (2026-11-24, PyPI in step the same day, no release notes); the default branch pushed 2026-11-25 with unreleased signer work signing a subagent's calls with its agent_id on both hooks, Strands Agents 1.66 marked tested, and Browser Use 1.x reading the calls a cell or delivery names; the counters refreshed (84 open issues and pull requests).
 - 2026-11-27 - v1.8.0 tagged on the default branch (2026-11-27) with its release page pending and PyPI holding at 1.7.3, carrying CI-runner and Python 3.9 test fixes for 1.8's new tests and eval re-records over the release, with eval corpus cases for the approval-answering deny (TK-D012, #1170) landing after it; the counters refreshed (60 open issues and pull requests, pushed 2026-11-27).
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com URLs read through the authenticated API after the anonymous check hit its hourly quota), v1.8.1 (2026-11-28) confirmed on the releases page with PyPI at 1.8.1 in step, the post-1.8.1 default-branch commits (the signer-package lockfile, timed asserts scaling by machine scale) still without a release; the counters refreshed (77 open issues and pull requests, pushed 2026-12-01).
+- 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and live (the README's proof line, now 1,191 of 1,191 harmful calls stopped with one false alarm in 1,066 where the first read had 699 of 699, and its placement table, the witnesses wiki still marked experimental, the arXiv paper, PyPI, the api.github.com URLs read through the authenticated API, and the HN search still returning only the unrelated 2011 JavaScript library and the same-named 2026 tool), v1.8.1 (2026-11-28) confirmed on the releases page with PyPI at 1.8.1 in step, and the post-1.8.1 default-branch commits unreleased (notices by Discord and email, tracekit cost by agent or person, a tracekit proof summary for a pull request, experimental OpenClaw support, a resident hook helper at about 60 ms a call, and recording while the signer is down, 2026-11-29 to 2026-12-03); the counters refreshed (68 open issues and pull requests, main's newest commit 2026-12-03), and the stale five-weeks-old age in What it is and Cautions corrected to ten weeks.
 
 ## See also
 

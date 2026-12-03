@@ -1,7 +1,7 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 66 open issues as of 2026-11-29, created 2026-02-13, with the default branch's latest commit on 2026-10-28 (the 2026-11-28 repository push a side branch), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 51 open issues as of 2026-12-03, created 2026-02-13, with the default branch's latest commit on 2026-12-02 (dispatch handshake, dependency, and Docker WebSocket fixes, and a Built by Builderz README section), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - 2026-11-11 - Full rotation re-verification: every cited URL re-fetched and live (the README with the alpha warning and governance row unchanged, the orchestration guide unchanged, the changelog still holding v2.3.0 as the latest tagged release with the no-approval-policy-engine statement intact, the homepage with the Agent OS Setup package unchanged, and the HN search still returning only same-name lookalikes), and the counters refreshed (60 open issues, 134 forks, pushed 2026-11-09); no drift beyond the counters.
 - 2026-11-18 - Full rotation re-verification with a push-fact correction: every cited URL re-fetched and live (the README with the alpha warning and governance row unchanged, the orchestration guide unchanged, the changelog still holding v2.3.0 as the latest tagged release with the no-approval-policy-engine statement intact, the homepage with the Agent OS Setup package unchanged, and the HN search still returning only same-name lookalikes), the default branch's latest commit corrected to 2026-10-28 with the 2026-11-09 and 2026-11-17 repo-level pushes side branches under the standing ruling, and the counters refreshed (62 open issues, pushed 2026-11-17).
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and live (the README unchanged, the orchestration guide's Aegis flow unchanged, the changelog still holding v2.3.0 as the latest tagged release with the no-approval-policy-engine statement intact, the homepage serving, and the HN search still returning only same-name lookalikes), and the counters unchanged (62 open issues, pushed 2026-11-17); no drift.
+- 2026-12-03 - No release past v2.3.0; the default branch's newest commits (2026-12-01 and 2026-12-02) force pure-JavaScript WebSocket fallbacks in Docker, advertise the shared 3..4 protocol range in the dispatch handshake, override undici, js-yaml, and brace-expansion, and add a Built by Builderz README section; the counters refreshed (51 open issues as of 2026-12-03).
 
 ## See also
 

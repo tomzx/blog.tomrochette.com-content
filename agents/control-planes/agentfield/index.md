@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 52 open issues and the last push on 2026-11-27 as of 2026-11-29 (v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI in step at 0.1.147), repository created 2025-11-05 (the company organization in March 2025).
+Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 58 open issues and the last push on 2026-12-02 as of 2026-12-03 (v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI in step at 0.1.147), repository created 2025-11-05 (the company organization in March 2025).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-11-20 - The train left the candidate line: v0.1.146 tagged stable 2026-11-18 with PyPI publishing 0.1.146 the same day, and the candidate line reopened at v0.1.147-rc.1 (2026-11-19); the counters refreshed (36 open issues, pushed 2026-11-19).
 - 2026-11-22 - The candidate line holding at v0.1.147-rc.1 with PyPI verified in step at 0.1.146; the counters refreshed (39 open issues) with the default branch pushed 2026-11-21 on a docs-only README comparison section.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched, with medium.com serving 403 to a scripted fetch (a bot wall, not a dead page, so the citation stands) and the rest live (the repo, releases, and PyPI APIs, the site, the governance-policy docs, the about page, the pricing.md one-tier statement, and the zero-thread HN check); the candidate line ran from v0.1.147-rc.1 to rc.11 (2026-11-23) with PyPI verified holding at 0.1.146; the counters refreshed (42 open issues, pushed 2026-11-23).
+- 2026-12-03 - No release past v0.1.147; the default branch pushed 2026-12-02 with README changes repositioning the product as digital AI workers a company owns, a simpler architecture image, and a new product film; the counters refreshed (58 open issues as of 2026-12-03).
 
 ## See also
 

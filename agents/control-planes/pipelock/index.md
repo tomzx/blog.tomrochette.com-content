@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 6 open issues and pull requests, 12 contributors, created 2026-02-08, pushed 2026-11-29, and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 9 open issues and pull requests as of 2026-12-03, 12 contributors, created 2026-02-08, pushed 2026-12-03, and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 ## Changes
 
 - 2026-11-29 - Created from the coordinator handoff (the revived ai-for-developers list routed it here), profiling the Apache-2.0 agent egress firewall with its signed action receipts and the public agent-egress-bench corpus, with the receipt specification's keyholder limit and the fresh-organization and advisory record as the critical angles.
+- 2026-12-03 - No release past v3.8.0; the default branch pushed 2026-12-03 with an opt-in sending of derived context categories to checkers, checker outcomes printed to stderr in sandbox and MCP scan, and test stabilization; the counters refreshed (9 open issues and pull requests as of 2026-12-03).
 
 ## See also
 

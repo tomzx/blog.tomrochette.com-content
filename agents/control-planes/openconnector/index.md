@@ -77,7 +77,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 ## References
 
 - https://github.com/oomol-lab/open-connector - README: the runtime's surfaces, credential handling, runtime controls, deployment options, and license badge
-- https://raw.githubusercontent.com/oomol-lab/open-connector/main/LICENSE.txt - the modified Apache-2.0 terms: the hosted-service clause, the contributor terms, and the v1.9.4 Apache cutoff
+- https://raw.githubusercontent.com/oomol-lab/open-connector/main/LICENSE.txt - the modified Apache-2.0 terms: the hosted-service clause, the contributor terms, and the v1.9.4 Apache cutoff <!-- preflight-license: unknown (the LICENSE file is the OpenConnector License, a modified Apache-2.0 with the hosted-connector-service condition, as Cautions states; GitHub asserts none) -->
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/scopes.md - the scope model: immutable token scopes, per-scope connections, and store-level isolation
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/runtime-api.md - the access surfaces (MCP at /mcp, the /v1 HTTP runtime API, OpenAPI)
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/credentials.md - what the runtime stores (connections, OAuth state, runtime tokens, run logs) in SQLite, PostgreSQL, or D1

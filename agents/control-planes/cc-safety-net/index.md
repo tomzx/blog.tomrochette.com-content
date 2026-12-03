@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 2 open issues and pull requests as of 2026-11-29, created 2025-12-25, pushed 2026-11-28 with the default branch on 2026-11-28 (the v2.9.0 release commit, npm in step at 2.9.0).
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 5 open issues and pull requests as of 2026-12-03, created 2025-12-25, pushed 2026-12-03 with the default branch's newest commit on 2026-12-01 (a README sponsors line, after the v2.9.0 release commit of 2026-11-28, npm in step at 2.9.0).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 2 o
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&legend=top-left" />
 </picture>
 
-The npm package (`cc-safety-net`) is at 2.8.3 as of 2026-11-25, first published 2026-01-03 and last published 2026-11-23, so the release cadence is measured in days.
+The npm package (`cc-safety-net`) is at 2.9.0 as of 2026-12-03, first published 2026-01-03 and last published 2026-11-28, so the release cadence is measured in days.
 **A Hacker News search returns zero threads as of 2026-10-07, so ten months of growth came through npm and GitHub alone, and the missing community footprint means the security claims have no public adversarial review I could find.**
 
 ## Strengths
@@ -90,6 +90,7 @@ Not for org-scale governance, audited enforcement, or anything where a silently 
 - 2026-11-20 - npm train moved through 2.8.0 (published 2026-11-19, release v2.8.0: user policy can replace what the agent is told when a built-in rule blocks, a required `reason` plus an optional closing `intent` per rule id at user scope only, with an inline block-message editor and live preview in the policy GUI) to 2.8.1 (published 2026-11-20, release v2.8.1: version 2 rulebooks can declare `options_with_values` so a value-taking option before the subcommand still matches, and rulebook fixtures verify through the same analyzer the hook runs); the counters refreshed (3 open issues and pull requests, pushed 2026-11-20).
 - 2026-11-22 - Counters refreshed (5 open issues and pull requests); no npm release past 2.8.1 with the default branch on 2026-11-20 and the 2026-11-22 repository push a side branch.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the README, the repo and releases APIs, the docs site, the npm registry, and the zero-thread HN check); the npm train moved to 2.8.2 (2026-11-22, source installs no longer abort without lefthook or outside a Git work tree) and 2.8.3 (2026-11-23, Linux path resolution stops at the kernel's 40-symlink limit so a self-referential symlink no longer hangs the guard); the counters refreshed (3 open issues and pull requests, default branch 2026-11-23).
+- 2026-12-03 - No release past v2.9.0 with npm in step at 2.9.0 (published 2026-11-28); the default branch's newest commits (2026-11-29 to 2026-12-01) are README changes leading the Quick start with the agent install prompt and adding sponsor lines, with the 2026-12-03 repository push landing off main; the stale npm figure in What it is moved from 2.8.3 to 2.9.0, and the counters refreshed (5 open issues and pull requests as of 2026-12-03).
 
 ## See also
 

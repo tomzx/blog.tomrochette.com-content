@@ -1,7 +1,7 @@
 ---
 title: HOL Guard
 created: 2026-10-09
-updated: 2026-11-29
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The vendor is HOL, a consortium (its site lists 34 ecosystem partners and 65 pub
 
 ## Status
 
-Active and shipping fast: 879 stars and 153 forks as of 2026-10-18, with 87 open issues and pull requests and the latest push on 2026-11-29 as of 2026-11-29, created 2026-03-28, with v3.61.0 (2026-11-23, PyPI in step) the latest version tag beside the automated extension-artifacts release train.
+Active and shipping fast: 879 stars and 153 forks as of 2026-10-18, with 86 open issues and pull requests and the latest push on 2026-12-03 as of 2026-12-03, created 2026-03-28, with v3.61.0 (2026-11-23, PyPI in step) the latest version tag beside the automated extension-artifacts release train.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hashgraph-online/hol-guard&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ Not for org-scale governance (that is a control plane, not a workstation guard),
 - 2026-11-25 - Release train moved to v3.61.0 (2026-11-23, PyPI in step, 319 commits and 264 merged pull requests since v3.60.0); the coverage-contract page served again on re-fetch, reworked without the lapsed 2026-09-09 assertions, so its renewal state is left at last read 2026-11-11 pending a full re-read; the counters refreshed (74 open issues and pull requests, pushed 2026-11-25 on the default branch).
 - 2026-11-27 - The coverage-contract page read in full: the per-harness assertions are renewed, reviewed 2026-11-16 from alpha 3.60.0a106 with 17 harness assertions and expiring 2026-12-16, superseding the lapsed 2026-09-09 set, while the stable 3.59.0 entry of the same review records zero harness assertions reviewed, so the renewal is an alpha-channel one, with Muse and Paseo added beside the fifteen asserted harnesses and a Windsurf-to-Devin migration marked unsupported; the Status chain, the What it is harness line, and the lapse caution rewritten to the renewed state; the default branch moved to 2026-11-27 with managed policy provider settings applied in the decide step (#8709) and a test that the decision path never reaches a provider or the worker (#8706); the counters refreshed (79 open issues and pull requests).
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live, with the coverage-contract page serving and its alpha-channel renewal unchanged (alpha 3.60.0a106, reviewed 2026-11-16, 17 harness assertions, expiring 2026-12-16; stable 3.59.0 with zero assertions), PyPI holding at 3.61.0 in step with the latest version tag, pypistats re-read at 23,790 downloads for the month (a rolling-window swing, no trend read), the Solo, Pro, and Team prices unchanged at $4.99, $15, and $30 per month, and the HN search still returning zero Guard threads; the counters refreshed (87 open issues and pull requests, default-branch push 2026-11-29).
+- 2026-12-03 - No version tag past v3.61.0, only the automated extension-distribution prerelease train; the default branch pushed 2026-12-03 with guard containment fixes (a fed Python program naming the workspace by its absolute path), Qoder hook and review-scope fixes, and a gauntlet qualification fix; the counters refreshed (86 open issues and pull requests as of 2026-12-03).
 
 ## See also
 
