@@ -1,7 +1,7 @@
 ---
 title: "Model Benchmark Matrix"
 created: 2026-09-24
-updated: 2026-11-26
+updated: 2026-12-03
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, llm=glm-5.4, comparison, benchmarks, evaluation, model-selection]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what pass@1, a fail-to-pass test, and an agentic harness are; each row links the benchmark's own site or paper.
 ---
 
-This matrix indexes the model benchmarks an engineer actually meets on model cards, vendor blogs, and leaderboards, as of 2026-11-24, with one or two sentences per benchmark on what it evaluates and a note on how far I trust the reading.
+This matrix indexes the model benchmarks an engineer actually meets on model cards, vendor blogs, and leaderboards, as of 2026-12-03, with one or two sentences per benchmark on what it evaluates and a note on how far I trust the reading.
 It covers thirty-five benchmarks.
 The curation rule: each board has an official site or paper I fetched this run, publishes results someone other than the submitter can check, and appears in recent model comparisons.
 That rule excludes the harness benchmarks ([FrontierHarness Eval](../evaluation-review/frontierharness-eval/index.md) and [HarnessTax](../evaluation-review/harnesstax/index.md)), which hold the model constant and judge the harness instead, and decision-model boards like [JevBench](../hybrid-execution/jevbench/index.md), which live in their own category.
@@ -31,7 +31,7 @@ That rule excludes the harness benchmarks ([FrontierHarness Eval](../evaluation-
 | [SWE-Lancer](https://arxiv.org/abs/2502.12115) | 1,488 real freelance jobs from Upwork (the Expensify codebase) worth $1M in actual payouts, spanning $50 bug fixes to $32,000 features plus managerial proposal selection. | Scores map to dollars, which makes it the board for economic questions, though ICML reviewers flagged the single-repo, single-platform generalization limits. |
 | [SWE-rebench](https://swe-rebench.com/) | A continuously refreshed issue-resolution task stream harvested from new pull requests, built so training-data contamination cannot inflate scores. | The board vendors quote when a static leaderboard would flatter them, apply the never-trust-self-reported-numbers rule doubly. |
 | [Terminal-Bench](https://www.tbench.ai/) | Agentic tasks executed end to end in real terminal and container environments, scored as resolution rate with 95 percent confidence intervals, currently at version 4.1. | Co-hosted by Stanford and the Laude Institute, the board for "which model survives a shell", and the one HarnessTax used to show harness swaps move scores up to 5x. |
-| [Terminal-Bench-Science](https://www.terminal-bench-science.ai/) | AI agents doing research workflows in a terminal across five scientific domains (life, physical, earth, mathematical, and engineering sciences), 96 expert-curated tasks as of 2026-11-24 and growing toward 100+, run through Harbor and published with a canary GUID so contamination can be probed for later. | A science-domain board hosted by Stanford, Harbor, and the Laude Institute like Terminal-Bench itself, and the place to watch maker-reported launch numbers arrive before the official leaderboard: openresearch.sh's Evals page listed GPT-6.2 Astra (77.10) and Fable 5.2 (74.60) as reported, not yet on the official board, above GPT-6 Astra's official 68.10 under Codex, with each row naming its harness; the same page still counted 70 tasks where the repository README read 96, so cite the count from the repository. |
+| [Terminal-Bench-Science](https://www.terminal-bench-science.ai/) | AI agents doing research workflows in a terminal across five scientific domains (life, physical, earth, mathematical, and engineering sciences), 96 expert-curated tasks as of 2026-12-03 and growing toward 100+ (the site's 0.1 leaderboard runs 70 of them), run through Harbor and published with a canary GUID so contamination can be probed for later. | A science-domain board hosted by Stanford, Harbor, and the Laude Institute like Terminal-Bench itself, and the place to watch maker-reported launch numbers arrive before the official leaderboard: openresearch.sh's Evals page listed GPT-6.2 Astra (77.10) and Fable 5.2 (74.60) as reported, not yet on the official board, above GPT-6 Astra's official 68.10 under Codex, with each row naming its harness; the same page's rendered leaderboard is headed 0.1 over 70 tasks where the repository README reads 96 (2026-12-03), so cite the count from the repository. |
 
 ## Function-level code generation
 
@@ -129,6 +129,7 @@ When two boards rank the same models differently, the gap tells you where the mo
 - 2026-11-24 - Added Terminal-Bench-Science to the agentic software engineering group after its official site and repository README were fetched (96 expert-curated tasks across five scientific domains, run through Harbor, hosted by Stanford, Harbor, and the Laude Institute), with a reading note that maker-reported launch numbers reach aggregator pages before the official board and that the openresearch.sh Evals page's 70-task count lagged the README, moving the count to thirty-four and the intro as-of to today; every cited URL status-checked (all 35 fetched 200), the other rows' content and Terminal-Bench's homepage version not re-read, and openresearch.sh's Rankings and Evals pages kept out as ecosystem evidence (a usage telemetry ranking and an aggregator mixing maker-reported scores).
 - 2026-11-24 - Added PostTrainBench to the agentic software engineering group on its own sources (the official leaderboard at v1.2, the arXiv paper, and the repository README fetched 2026-11-24), resolving the candidate openresearch.sh's Evals page surfaced, with a reading note on the model-and-scaffold reading, the v1.1 integrity judges after Epoch AI's independent review, and the page's stale seven-benchmark footnote; count to thirty-five.
 - 2026-11-26 - Link re-verification: every cited URL re-fetched, all fetched 200 this run (the OpenAI PaperBench page included), Terminal-Bench still at 4.1 on its homepage, and the other rows' content not re-read; no fact moved, so the intro as-of stays at 2026-11-24.
+- 2026-12-03 - Handoff from the 2026-12-02 run closed through rendered fetches: Terminal-Bench-Science's task count held at 96 in the repository README while the site's leaderboard is headed 0.1 over 70 tasks, now noted in the row, and SWE-bench Pro held at 1,865 tasks from 41 repositories; the as-of clause moved to 2026-12-03.
 
 ## See also
 
@@ -141,7 +142,7 @@ When two boards rank the same models differently, the gap tells you where the mo
 ## References
 
 - https://www.swebench.com/ - SWE-bench family sizes (Lite 300, Verified 500, Multilingual 300, Multimodal 480, Full 2294), the bash-only mini-SWE-agent default view, CodeClash and ProgramBench launches (fetched 2026-09-24)
-- https://labs.scale.com/leaderboard/swe_bench_pro - SWE-bench Pro's 1,865 tasks, 41 repositories, copyleft contamination defense, launch-era 23 percent frontier scores, current leaderboard (fetched 2026-09-29; the scale.com/leaderboard/swe_bench_pro_public URL redirects here)
+- https://labs.scale.com/leaderboard/swe_bench_pro - SWE-bench Pro's 1,865 tasks, 41 repositories, copyleft contamination defense, launch-era 23 percent frontier scores, current leaderboard (fetched 2026-09-29; the scale.com/leaderboard/swe_bench_pro_public URL redirects here; rendered 2026-12-03, still 1,865 tasks across 41 repositories)
 - https://github.com/multi-swe-bench/multi-swe-bench - Multi-SWE-bench's seven languages, 1,632 instances, 68 annotators, Apache-2.0 license, NeurIPS 2025 acceptance (fetched 2026-09-24)
 - https://programbench.com/ - ProgramBench's binary-plus-docs task design, 200 tasks, 248,000 behavioral tests, 4.5 percent top resolution (fetched 2026-09-24)
 - https://arxiv.org/abs/2502.12115 - SWE-Lancer's 1,488 Upwork tasks, $1M payout mapping, IC and managerial splits, Diamond public split (fetched 2026-09-24)
@@ -169,8 +170,8 @@ When two boards rank the same models differently, the gap tells you where the mo
 - https://huggingface.co/datasets/HuggingFaceH4/MATH-500 - MATH-500's subject and level structure (fetched 2026-09-24)
 - https://epoch.ai/frontiermath - FrontierMath's tiers, unpublished problems, Open Problems and Erdős components (fetched 2026-09-24; the trailing-slash URL began 301-redirecting to this form by the 2026-11-17 fetch and the link was repointed)
 - https://lean-lang.org/eval/ - Lean eval's comparator-checked formalization benchmark, submission-based leaderboard, and the stated Aristotle handicap (fetched 2026-10-02)
-- https://www.terminal-bench-science.ai/ - Terminal-Bench-Science's self-description (research workflows across scientific domains), its Stanford, Harbor, and Laude Institute hosting, and the no-training-corpora notice (fetched 2026-11-24; the bare domain redirects here)
-- https://github.com/harbor-framework/terminal-bench-science - the README's task count (96 expert-curated tasks across five domains on 2026-11-24, growing toward 100+), expert authorship and review, Harbor-based runs, and the canary GUID behind the contamination note (fetched 2026-11-24 through the raw README)
+- https://www.terminal-bench-science.ai/ - Terminal-Bench-Science's self-description (research workflows across scientific domains), its Stanford, Harbor, and Laude Institute hosting, and the no-training-corpora notice (fetched 2026-11-24; the bare domain redirects here; rendered 2026-12-03, its leaderboard headed 0.1 over 70 tasks)
+- https://github.com/harbor-framework/terminal-bench-science - the README's task count (96 expert-curated tasks across five domains on 2026-11-24, growing toward 100+), expert authorship and review, Harbor-based runs, and the canary GUID behind the contamination note (fetched 2026-11-24 through the raw README; re-fetched 2026-12-03, the count still 96)
 - https://openresearch.sh/evals - the aggregator's Terminal-Bench Science board as read 2026-11-24 (GPT-6 Astra 68.10 under Codex as the official-board leader, maker-reported GPT-6.2 Astra 77.10 and Fable 5.2 74.60 entries above it and not yet on the official leaderboard, and a 70-task count against the README's 96)
 - https://github.com/leanprover/lean-eval - the Apache-2.0 benchmark repo and its comparator/landrun/nanoda trust chain, plus the v1 selection audit of 299 catalog problems and 1,281 accepted result records (fetched 2026-10-02)
 - https://github.com/NVIDIA/RULER - RULER's four task categories, configurable lengths, effective-versus-claimed context findings (fetched 2026-09-24)
