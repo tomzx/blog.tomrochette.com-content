@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The project was incubated inside MemVerge and is now described as community-driv
 ## Status
 
 **Active and mid-scale, with a corporate backer and no benchmark record.**
-3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-01, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-01).
+3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-03, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,8 @@ The site names Arista Networks, Hugging Face, and Duke University among trusted 
 The default branch moved again (November 19 to 23, no release after v0.4.0): store incarnations replaced by partition UUIDs from one registry per partition namespace, segment-store key-list lookups kept from scanning a whole tenant on PostgreSQL, PostgreSQL 18 in the server's test run, and the milvus extra installed in the Docker images.
 
 The default branch moved again (November 25 to 26, no release after v0.4.0): `memmachine-server prepare` creates every configured store's schema before servers start, embedders, rerankers, and language models are built without sending them a request, the contributing and maintainer guides are consolidated into CONTRIBUTING.md, and the SBOM is uploaded once.
+
+The default branch moved again (December 1 to 3, no release after v0.4.0): a segment deletion and its partition purge kept from deadlocking on PostgreSQL (#1995), and the first commit of a numbered partitions series adds `list_partitions`, which lists a partition namespace's partitions by name.
 
 ## Strengths
 
@@ -85,6 +87,7 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-11-25 - Volatile re-verification: the November 19-to-23 default-branch batch recorded (partition UUIDs from a partition registry, tenant-wide scans avoided in key-list lookups on PostgreSQL, PostgreSQL 18 tests, milvus in the Docker images); no release after v0.4.0 and the push date refreshed to 2026-11-23.
 - 2026-11-27 - Recorded the November 25-to-26 default-branch batch (`memmachine-server prepare` for store schemas, embedders and models built without a request, the consolidated contributor guide, the SBOM upload); no release after v0.4.0.
 - 2026-12-01 - Volatile re-verification: no release after v0.4.0; recorded the December 1 default-branch fix keeping a segment deletion and its partition purge from deadlocking on PostgreSQL (#1995); the push date refreshed to 2026-12-01.
+- 2026-12-03 - Volatile re-verification: no release after v0.4.0; recorded the December 3 `list_partitions` commit, the first of a numbered partitions series, and gave the December 1 PostgreSQL deadlock fix its Status paragraph; the push date refreshed to 2026-12-03.
 
 ## See also
 

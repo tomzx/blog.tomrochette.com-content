@@ -1,7 +1,7 @@
 ---
 title: Funes
 created: 2026-10-16
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, local-first, mcp, hugging-face]
 readability: 3
@@ -25,8 +25,8 @@ Beyond the four maintained integrations the surfaces are a read-only MCP server 
 ## Status
 
 **Active, young, and moving fast, with adoption that is still mostly repository stars.**
-569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-11-30, Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-01); the star figure keeps its dated baseline).
-The release train runs weekly: v1.7.0 memories compaction (2026-10-07), v1.8.0 multilingual embedder (2026-10-08), v1.9.0 GPU indexing and host binding (2026-10-14), v1.9.1 (2026-10-20) a small maintenance release, v1.10.0 (2026-11-01), v1.11.0 (2026-11-05), v1.12.0 (2026-11-10), and v1.13.0 (2026-11-26), with dacorvo holding 948 of the 1,007 recorded contributions across thirteen contributors.
+569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-12-02, Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-03); the star figure keeps its dated baseline).
+The release train runs weekly: v1.7.0 memories compaction (2026-10-07), v1.8.0 multilingual embedder (2026-10-08), v1.9.0 GPU indexing and host binding (2026-10-14), v1.9.1 (2026-10-20) a small maintenance release, v1.10.0 (2026-11-01), v1.11.0 (2026-11-05), v1.12.0 (2026-11-10), v1.13.0 (2026-11-26), and v1.14.0 (2026-12-01), with dacorvo holding 948 of the 1,007 recorded contributions across thirteen contributors.
 v1.10.0 ships the previously pending work and replaces the legacy BGE reranker with GTE modernbert: the reranker now runs whenever the pool is larger than the requested hits, which under the defaults (k 8, candidates 30) means always, and a memory's prompt language is detected at indexing time, stored, and used as a hint for query language on recall, with no reindex needed but a roughly 600 MB reranker download on first recall.
 Post-release fixes (2026-11-01 and 02) align Hub token discovery with hf-hub's rules (including a blank disable value), keep a first push owed when a memory was emptied since, and read remote row counts off the manifest for status.
 v1.11.0 (November 5) sharpens vector search with Lance's index refine, repairs an index refresh that left rows out, and bumps rmcp to 3.8.0 for MCP protocol compliance, Lance to 13.0.0, and hf-hub to 1.0.0.
@@ -41,6 +41,10 @@ The pending work shipped as v1.13.0 (November 26): secret redaction moves from `
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=huggingface/funes&type=date&legend=top-left" />
 </picture>
 
+The November 30 pending batch and the December 1 bind work shipped as v1.14.0 (December 1, no reindex): funes runs natively on Windows 10 and 11 (x86-64) with the Claude Code, Codex, and pi integrations installing there, `funes mcp` releases the embedder and the reranker after 15 idle minutes instead of holding about 1 GB per agent session (the next recall loads them again in under a second), `funes bind` checks a memory before binding the host to it so a typo or an unreadable repository no longer moves every agent, and on a bound host `funes add <agent> <memory>` refuses any memory but the bound one, with `funes bind <memory>` the one command that changes it; Metal weights are kept once in a GPU buffer and a failed integration setup says how to recover.
+
+The default branch moved on after it (December 2, unreleased): Hub requests carry the operating system in the User-Agent (the os tag dropped under `DO_NOT_TRACK`, the README listing the tags in the order funes sends them), and `funes mcp` asks the agent to recall the user's guidelines before a new action.
+
 The September 3 announcement drew two small Hacker News threads (11 and 6 points, one comment each) and little else, and as of 2026-10-16 the category's own Awesome-Agent-Memory list does not carry it, so the footprint is the repository, the published demo dataset (102,407 chunks, 1,370 downloads last month, updated 2026-11-16), and one adversarial measurement.
 The sharpest critical material is partly the project's own: RATIONALE.md reports that a batch of recall-quality enhancements (abstention thresholds, MMR diversity, near-duplicate collapse, semantic expansion, deeper pools) moved recall not at all against its labeled anchor, and that the shipped cross-encoder scored no better than the fused order at seconds per recall.
 The README discloses that every Hub request carries an anonymous install id (opt out with `DO_NOT_TRACK=1` or `FUNES_NO_TELEMETRY=1`), and the installer's checksum shares the bucket it verifies, so it does not authenticate the source.
@@ -51,7 +55,7 @@ In the announcement comments, deja's author measured funes 1.3.0 on 19,195 sessi
 - **Verbatim memory with provenance**: every hit is the passage as written, citing its session and turn, and `get` reassembles the full turn, so nothing depends on an extraction model's fidelity.
 - One memory spans four harnesses and any MCP client, and every hit names the agent it came from, so switching agents loses nothing.
 - **The Hub layer is the category's novel move**: your memory publishes as a dataset repo you own (private by default), which gives cross-machine and team recall through storage you control instead of a memory service account.
-- Publishing fails closed: credentials are redacted at index time, an always-on TruffleHog-backed gate withholds any chunk still holding a secret, and `funes scrub` cleans rows already stored.
+- Publishing fails closed: credentials are redacted by `funes push` since v1.13.0 (at index time before it, so the local memory now keeps credentials as written), an always-on TruffleHog-backed gate withholds any chunk still holding a secret, and `funes scrub` cleans rows already stored.
 
 ## Cautions
 
@@ -92,6 +96,7 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2026-11-25 - Volatile re-verification: the two default-branch commits since November 13 are chores (a rust-cache dependency bump, and a Show HN draft committed by mistake and removed); v1.12.0 stays the latest release, and the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded v1.13.0 (November 26): secret redaction moved from `funes index` to `funes push` (faster indexing, the local memory keeps credentials as written), each block type's equal share of the reranked recall pool, equal-score rank stabilization, tool-name redaction, and exit 75 on a busy memory; no reindex.
 - 2026-12-01 - Volatile re-verification: no release after v1.13.0; recorded the pending November 30 default-branch batch (MCP models released after 15 idle minutes, the shared model cache moved out of recall, Metal weights kept once in a GPU buffer); the push date refreshed to 2026-11-30.
+- 2026-12-03 - Recorded v1.14.0 (2026-12-01): native Windows 10 and 11 support with the Claude Code, Codex, and pi integrations installing there, `funes mcp` releasing the embedder and reranker after 15 idle minutes, `funes bind` checking a memory before binding, and `funes add` on a bound host refusing any memory but the bound one (no reindex); the November 30 pending batch is marked shipped; recorded the pending December 2 default-branch batch (the operating system in the Hub User-Agent, dropped under `DO_NOT_TRACK`, and the MCP server asking the agent to recall the user's guidelines before a new action); the push date refreshed to 2026-12-02.
 
 ## See also
 

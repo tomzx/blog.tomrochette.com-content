@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The company describes itself as a research lab; the repository began under found
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-01, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
+About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-02, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
 
 The default branch moved on (November 27 to 29, unreleased, server-v0.0.9 the latest release): a docs sync covering the November 25 and 26 changes, final URLs for the v5 banner and the changelog link with a permanent `/connectors` redirect, longer meta descriptions on 31 docs pages, and the orphaned Nova packages and unused root dependencies removed.
 
@@ -42,6 +42,8 @@ The community record is thin for the star count: its largest Hacker News story t
 The homepage now cites one independent academic benchmark: SWE-ContextBench (arXiv 2602.08316, February 2026), whose paper reports Supermemory best overall of four memory-retrieval frameworks on 99 related coding tasks (55.95 percent fail-to-pass, 30.30 percent resolution), a coding-agent context-reuse result rather than a replication of the three memory claims.
 The README also fronts a Supermemory Filesystem (SMFS) product line beside the API (the vendor claims 3.0x fewer tokens on Claude across its own xAFS benchmark), and the plugin list has grown to Claude Code, Cursor, Codex, OpenCode, OpenClaw, Hermes, and Muse Code.
 The default branch moved again (November 20 to 24, no release after server-v0.0.9): prompt caches kept across turns in every tools wrapper (3.2.0), in voice pipelines with recall capped at 1.5 seconds, and in the OpenAI Python SDK integration, a memory-graph fetch helper and endpoint prop (0.3.0), and docs pointing at Settings for the DPA and SOC 2 report.
+
+The default branch moved again (December 1 to 2, no release after server-v0.0.9): 404ing docs URLs redirected (#1945), the PostHog MCP and Node SDK upgraded in the MCP server (#1942), and `add_memory` marked as a non-destructive save in the MCP server (#1949).
 
 ## Strengths
 
@@ -100,6 +102,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-11-25 - Volatile re-verification: the November 20-to-24 batch recorded (prompt caches kept across turns in the tools wrappers, voice pipelines, and OpenAI SDK integration; a memory-graph fetch helper); no release after server-v0.0.9 and the push date refreshed to 2026-11-24.
 - 2026-11-29 - Volatile re-verification: no release after server-v0.0.9; the November 27-to-29 default-branch movement is docs (the v5 banner and changelog URLs, the permanent /connectors redirect, meta descriptions) and the removal of the orphaned Nova packages; the push date refreshed to 2026-11-29.
 - 2026-12-01 - Volatile re-verification: no release after server-v0.0.9; the November 30-to-December 1 default-branch movement is MCP maintenance (a unique display title on every tool, the PostHog MCP and SDK upgrades); the push date refreshed to 2026-12-01.
+- 2026-12-03 - Volatile re-verification: no release after server-v0.0.9; the December 1-to-2 default-branch movement is docs redirects for 404ing URLs, the PostHog MCP and Node SDK upgrades, and `add_memory` marked as a non-destructive save in the MCP server (#1949); the hosted plans re-read unchanged (Free $0 with $5 of usage, Pro $19, Max $100, Scale $399 per month); the push date refreshed to 2026-12-02.
 
 ## See also
 

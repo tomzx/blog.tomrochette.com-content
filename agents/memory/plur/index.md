@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-11-30 (the default branch's last commit is the November 30 v0.24.0 release), Apache-2.0, as of 2026-11-29 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-03 (the default branch moved December 2 and 3 past the November 30 v0.24.0 release), Apache-2.0, as of 2026-12-03 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 @plur-ai/core moved from 0.23.0 (published 2026-10-30) to 0.24.0 (2026-11-30; first publish 2026-03-22, npm registry); v0.23.0 ships an experimental provenance release: the history log is hash-chained (each event carries its own hash and its predecessor's, `plur verify` reports edits made outside PLUR, exit 0 clean and 1 broken with each break and fork named, 2 unreadable and never reported clean), and session manifests can be stored on Swarm through an opt-in gateway, with nothing leaving the machine unless you turn Swarm storage on and every manifest upload and check carrying the experimental notice; v0.22.0 (October 22) shipped the enterprise first-install path (`plur-enterprise init` in a new @plur-ai/plur-enterprise package: device sign-in, tool configuration, and a kept hello-memory proof through the installed MCP connection), and the project was listed in awesome-claude-code on 2026-10-13.
 v0.23.1 (November 18 as a tag, published as a GitHub release and on npm on November 19, with @plur-ai/core in sync at 0.23.1): the source-review security fixes carry a security section in the changelog, and their rules and repair entries are registered in the spec's guarantees.
 v0.24.0 (November 30, with @plur-ai/core in sync at 0.24.0): agents get the memories recall finds, so what an agent is given at the start of a prompt is recall's own ranking (the memory `plur recall` would surface), injection follows that ranking, feedback reorders recall, pins from other projects and spaces stay out, and `plur pin` manages pins, measured on a 14,000-memory test store.
-The default branch moved on after v0.24.0 (November 30, unreleased): a legacy entry that stays never holds the new key after sign-in, the planted evals re-anchored, and adapter parity work.
+The default branch moved on after v0.24.0 (November 30 to December 3, unreleased, with a 0.24.1 changelog drafted on December 3): a legacy entry that stays never holds the new key after sign-in, the planted evals re-anchored, adapter parity work, the reranker scoring in micro-batches under a 1024-token cap (#2007, the out-of-memory fix), write scopes following core's shared scope-name rule, headless memory turned on by a workspace `.plur.yaml` or a pre-written folder map while undecided folders stay off, path-store registration from an agent reserved for the owner, and the pin-marker lock wait always ending.
 Its headline benchmark claims (full LongMemEval-S recall at 97.6 percent with a reranker, and Haiku with PLUR beating Opus without it at roughly ten times less cost) are self-published, with the harness public at plur-ai/plur-bench, a pinned corpus, and reproduction explicitly invited, but I found no independent reproduction or coverage of the project as of 2026-10-14.
 The README has since broadened in three directions worth knowing before adopting: the benchmark page now reports answer accuracy separately from retrieval (60.5 percent end to end with the reranker stack, 52.0 for dumping full context, 5.5 with no memory, LLM-judged, still self-run), every engram carries an actor stamp in `provenance.origin` so a shared store shows who wrote each record, and indexing tiers by store size (plain YAML under 5,000 engrams, embedded Postgres from 5,000, a Postgres server beyond), with the caveat that the Postgres tier holds no embeddings, so semantic recall there scores in memory.
 The engram specification is at v2.1 (March 2026) and now defines optional temporal validity windows (`valid_from`, `valid_until`) for time-scoped queries and expiration, typed entity references, episodic emotional weight, usage hit/miss tracking, and append-only episode records beside the engrams.
@@ -58,7 +58,7 @@ The engram specification is at v2.1 (March 2026) and now defines optional tempor
 ## Pricing
 
 Free and open under Apache-2.0, with local search making zero API calls and costing nothing per query.
-A PLUR Enterprise tier for team scopes and remote team stores is referenced with no public price found as of 2026-10-24; v0.22.0 shipped the tier's first-install command in its own package, and a pricing page on plur.ai still does not exist (404).
+A PLUR Enterprise tier for team scopes and remote team stores is referenced with no public price found as of 2026-10-24; v0.22.0 shipped the tier's first-install command in its own package, and a pricing page on plur.ai still does not exist (404, re-checked 2026-12-03).
 
 ## Compared to
 
@@ -86,6 +86,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-11-25 - Volatile re-verification: the pushed_at movement resolved to side branches with the default branch showing no commit since the November 18 publish; v0.23.1 stays the latest release, and the push date refreshed to 2026-11-24.
 - 2026-11-29 - Volatile re-verification: the pushed_at movement to 2026-11-28 resolved to side branches with the default branch showing no commit since the November 18 publish; v0.23.1 stays the latest release, and the push date refreshed.
 - 2026-12-01 - Recorded v0.24.0 (November 30, npm in sync at 0.24.0): agents get the memories recall finds, with injection following recall's ranking, feedback reordering recall, pins from other projects and spaces kept out, and `plur pin` managing pins; the pending November 30 default-branch batch (legacy scope entries after sign-in, re-anchored evals, adapter parity) noted; repaired the Status lead, which still read 0.23.0 as current; the push date refreshed to 2026-11-30.
+- 2026-12-03 - Volatile re-verification: no release after v0.24.0 (a 0.24.1 changelog is drafted on the default branch); recorded the pending December 2-to-3 default-branch batch (the reranker micro-batching under a 1024-token cap, shared scope names for write scopes, headless memory through a workspace `.plur.yaml` or folder map with undecided folders off, owner-only path-store registration, and the pin-marker lock wait always ending); the pricing page at plur.ai still answers 404; the push date refreshed to 2026-12-03.
 
 ## See also
 

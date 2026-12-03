@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifec
 ## Status
 
 **Large and active, with adoption that outruns its discussion footprint.**
-29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API), created 2026-02-25, pushed 2026-11-30, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-01).
+29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API), created 2026-02-25, pushed 2026-11-30, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-03).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rohitg00/agentmemory&type=date&theme=dark&legend=top-left" />
@@ -44,6 +44,8 @@ The pending November 18 batch and the rest of the tracked fixes shipped as v0.9.
 **One upgrade caution comes with it: new graph retrieval indexes use a layout v0.9.33 cannot read**, so an index built by an earlier release keeps its layout until `agentmemory graph-index migrate --allow-legacy-scan`, and new indexes spread over 64 state scopes instead of one near the 1 GiB limit.
 The same release sends a bridged stdio client's `AGENT_ID` to the server (an isolated bridge filters its reads), runs reflect within a time budget and skips unchanged clusters, removes superseded and wiped memories from the search index, holds the memory lock across the delete, evict, auto-forget, and retention paths, and treats a stdout `EPIPE` on the stdio transport as a client disconnect.
 The default branch moved on after it (November 29, unreleased): the parameter retry keeps the original deadline across attempts, OpenRouter answers without content and Codex apply_patch enrichment are handled, and five bugs from stale contributor pull requests are fixed.
+
+The default branch ran on through November 30 (unreleased, no release after v0.9.34): Windows joins the unit-test run in CI with the installer paths ported (the Codex plugin archives packaged with tar, the Hermes mirror lock and the env file path adjusted, LF checkouts on every platform), and the graph retrieval index moves to a compact layout read newest first with new posting members kept ahead of linked entries (pull request #1855, the default branch's HEAD commit of 2026-11-30).
 I found no dedicated Hacker News thread through 2026-10-09 searches, so the stars came through awesome-list placement and agent registries rather than public debate, the same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and memU.
 
 ## Strengths
@@ -94,6 +96,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-11-19 - Volatile re-verification: the pending November 18 batch recorded (flow-compressed memory indexing with five contributor fixes, status-resource key counts, array concepts and files on memory_save with ttlDays forwarding, and the scoped auto-forget contradiction pass releasing image references after delete); npm re-verified in sync at 0.9.33, trailing-month downloads refreshed to 90,886 (2026-10-20 to 11-19), and the push date refreshed to 2026-11-18.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repository API, README, license and releases APIs, npm registry, dated-range npm downloads, the HN footprint search, the leaderboard), no facts changed (npm still in sync at 0.9.33, v0.9.33 still the latest release with no push after the November 18 batch, the HN search's top hits still showing no dedicated thread, the leaderboard page fetching normally with no agentmemory among its published leaders); trailing-month downloads refreshed to 95,193 (2026-10-21 to 11-19).
 - 2026-11-29 - Rotation re-verified, every cited URL re-fetched and live (the repository, README, license and releases endpoints, the npm registry and dated-range downloads, the HN footprint search, and the leaderboard); recorded v0.9.34 (November 28, npm in sync at 0.9.34): MCP over Streamable HTTP, the Orca plugin, the compress-timeout and reflect-budget settings, the graph-index layout v0.9.33 cannot read, the bridge agent identity, and the memory lock on the delete paths; npm downloads 80,612 (2026-10-30 to 2026-11-28); the pending November 29 fixes noted; the push date refreshed to 2026-11-29.
+- 2026-12-03 - Volatile re-verification: no release after v0.9.34 and no default-branch commit since 2026-11-30; recorded the pending November 29-to-30 Windows test and installer batch and the graph retrieval index's compact layout (pull request #1855); the README still lists no hosted tier; the push date confirmed at 2026-11-30.
 
 ## See also
 

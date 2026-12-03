@@ -37,7 +37,7 @@ Persistent memory for agents: the file conventions, the portable format, the cap
 - [Memvid](memvid/index.md) - Memvid's Apache-2.0 single-file memory engine: documents, embeddings, and indexes packed into one portable .mv2 file, the QR-in-video v1 now deprecated.
 - [MetaClaw](metaclaw/index.md) - the MIT meta-learning layer that evolves OpenClaw-family agents' skills and memory from conversations, dormant since June.
 - [OKF Agent Memory](okf-agent-memory/index.md) - the MIT Go implementation of Google's OKF (v0.3-conformant since v0.9.0): a git-native knowledge bundle with in-memory BM25 search, progressive disclosure, trust tiers, and a built-in MCP server, admitted when its re-review trigger fired.
-- [OpenViking](openviking/index.md) - ByteDance's AGPL context database that unifies knowledge, memory, and skills as a viking:// filesystem with layered summaries, 40.0k stars.
+- [OpenViking](openviking/index.md) - ByteDance's AGPL context database that unifies knowledge, memory, and skills as a viking:// filesystem with layered summaries (client SDKs, plugins, and CLI Apache-2.0 since December 2026), 40.0k stars.
 - [Operator Memory](operator-memory/index.md) - the BSD-3-Clause harness-agnostic documentation brain: the working agent consults and rewrites markdown specs, decisions, and indexes in three git-tracked partitions as structural phases of every task.
 - [PLUR](plur/index.md) - the Apache-2.0 local-first engine giving every wired harness one shared store of plain-text YAML engrams, with auto-injection adapters for eight coding agents.
 - [Screenpipe](screenpipe/index.md) - Negentropy Labs' source-available capture engine (YC S26): a local screen-and-audio timeline agents query over MCP, with paid commercial licensing.

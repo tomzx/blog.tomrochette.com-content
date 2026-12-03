@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 ## Status
 
 **Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-11-30 (side branches; the default branch unchanged since the November 26 release), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-01).
+2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-02 (the default branch moved December 1 and 2 past the November 26 release), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-03).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,8 @@ v0.3.0 (November 20, PyPI and npm both in sync at 0.3.0) is the hosted turn: Mem
 v0.3.1 (November 24, PyPI in sync at 0.3.1 as of 2026-11-25) brings Memanto Cloud to `memanto serve`: the local REST server stores memories on a Memanto Cloud account with the local response formats, sessions stay local, there is no fallback to a Moorcheh key, a rejected key answers 502 so clients stop re-activating in a loop, and the CLI now defaults to `https://api.memanto.ai`; auto-activate no longer loses the active agent on installs upgraded from before v0.3.0.
 
 v0.3.2 (November 26) moves the LangGraph, Langfuse, and CrewAI integrations onto Memanto Cloud, with the Moorcheh local and on-prem keys kept as a fallback, and relicenses Memanto under Apache License 2.0.
+
+The default branch moved on after it (December 1 and 2, unreleased, no release after v0.3.2): the Python, TypeScript, and Go SDKs (#2162) and the MCP server, bumped to 0.1.6 (#2161), now target hosted Memanto.
 The Claude Code integration followed on 2026-10-27 (claudecode-memanto v0.1.2): it is MCP-first now, bundling memanto-mcp so the install registers the memanto MCP server in `.mcp.json` or `~/.claude.json` with the memory tools pre-approved, matching `memanto connect`'s `--project-dir` and `--agent-id` flags; the same days added an MCP Dockerfile and llms-install.md for registry listings and connect fixes verifying agent instruction and skill paths.
 The paper claims 89.8 percent on LongMemEval and 87.1 percent on LoCoMo through Moorcheh's Information Theoretic Search engine, with datasets and a harness published on Hugging Face.
 The Hacker News record is modest: a 14-point thread in June 2026 (11 comments) and a 3-point Mem0-migration story in September.
@@ -93,6 +95,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-11-25 - Recorded v0.3.1 (November 24, PyPI in sync at 0.3.1): `memanto serve` on Memanto Cloud (local response formats, local sessions, no Moorcheh fallback, 502 on a rejected key), the CLI defaulting to api.memanto.ai, and the auto-activate upgrade fix; the push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded v0.3.2 (November 26): the LangGraph, Langfuse, and CrewAI integrations on Memanto Cloud with the local fallback kept, and the relicensing from MIT to Apache-2.0 (definition, Status, and Pricing corrected); the push date refreshed to 2026-11-27.
 - 2026-12-01 - Volatile re-verification: no release after v0.3.2 and no default-branch commit since the November 26 release (the pushed_at movement to 2026-11-30 is side branches); the push date refreshed.
+- 2026-12-03 - Volatile re-verification: no release after v0.3.2; recorded the pending December 1-to-2 default-branch batch (the Python, TypeScript, and Go SDKs and the MCP server at 0.1.6 moved to hosted Memanto); the push date refreshed to 2026-12-02.
 
 ## See also
 
