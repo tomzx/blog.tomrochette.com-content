@@ -1,16 +1,16 @@
 ---
 title: LLM Stats
 created: 2026-09-24
-updated: 2026-11-15
+updated: 2026-12-03
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, trackers-and-leaderboards, llm, benchmarks, api]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, trackers-and-leaderboards, llm, benchmarks, api]
 readability: 3
 audience_notes: >
   Engineers who want one composite leaderboard over current models, and agents that want leaderboard data through an API or MCP.
   Assumes you know what a benchmark aggregate is and why aggregating one is contested.
 ---
 
-LLM Stats is a model-comparison platform that ranks 408 canonical models on a composite "LLM Stats Score", publishes task-level leaderboards, pricing, and comparison pages, and exposes the whole dataset through a REST API and an MCP server aimed at agents.
+LLM Stats is a model-comparison platform that ranks 458 canonical models (as of 2026-12-03) on a composite "LLM Stats Score", publishes task-level leaderboards, pricing, and comparison pages, and exposes the whole dataset through a REST API and an MCP server aimed at agents.
 
 **It is the only member of this category that treats an agent, not a human, as the primary consumer of the leaderboard.**
 
@@ -23,7 +23,7 @@ It is operated by ZeroEval Inc., which describes itself as building "the indepen
 
 ## Status
 
-Actively maintained as of this 2026-11-15 re-check: the methodology page still reads score v3.1, the news page is still titled by the current day ("LLM News Today"), and the leaderboard's coverage moved to 448 canonical models (from 408 at the 2026-10-31 re-check), with Claude Fable 5.2 the new #1 at 61.1 and Claude Opus 5.5 down two positions since.
+Actively maintained as of this 2026-12-03 re-check: the methodology page still reads score v3.1, the news page is still titled by the current day ("LLM News Today (December 2026)"), and the leaderboard's coverage moved again to 458 canonical models (from 448 at the 2026-11-15 re-check and 408 at the 2026-10-31 one), with Claude Fable 5.2 still #1 at 60.6 (from 61.1), Claude Mythos 5.2 new at #2 (58.7), and Claude Opus 5.5 down one more position to #4 (58.0).
 Traction is modest but growing: two small Show HNs (3 and 7 points), 20 HN comments referencing the site, a small GitHub org (8 public repositories), and self-reported reach (people at OpenAI, Anthropic, Google, Meta, "400,000+ more") that cannot be verified.
 The corporate backing is self-displayed: a "Backed by" strip on zeroeval.com lists Y Combinator, Hugging Face, Harvard Medical, Google, and Datadog.
 
@@ -31,7 +31,7 @@ The corporate backing is self-displayed: a "Backed by" strip on zeroeval.com lis
 
 - The agent surface is the category's best: a free API tier plus MCP tools means your next session can query leaderboard data directly.
 - The uncertainty-aware, missing-is-missing scoring policy is more statistically defensible than the genre's usual single-number bravado.
-- Breadth of coverage (408 models, 50+ benchmarks claimed) with a compare tool and per-task boards for quick narrowing.
+- Breadth of coverage (458 models as of 2026-12-03, 200+ benchmarks self-reported on the about page) with a compare tool and per-task boards for quick narrowing.
 
 ## Cautions
 
@@ -72,6 +72,7 @@ My disagreeable claim: the MCP server is the most consequential feature introduc
 - 2026-10-17 - Rotation re-verification with every cited URL re-fetched live: coverage unchanged at 408 canonical models and API tiers unchanged (Community free 250/day, Builder $99/month, Commercial contract), and the operator record corrected to the about page's "two people" self-description naming co-founders Sebastian Crossa and Jonathan Chatab, with the HN launch identity (JonathanChavez) unchanged.
 - 2026-10-31 - Rotation re-verification with every cited URL re-fetched live: coverage unchanged at 408 canonical models, the methodology still v3.1 dated 2026-09-02, API tiers, quotas, and the 11 MCP tools unchanged, the about page still "two people" with both co-founders linked, the Backed by strip unchanged, and both Show HN threads and the org's eight repositories unchanged.
 - 2026-11-15 - Rotation re-verification with every cited URL re-fetched live: coverage moved to 448 canonical models (from 408) with Claude Fable 5.2 the new #1 at 61.1 and Claude Opus 5.5 down two positions, the methodology page now stamped Updated November 3, 2026 with the score version still v3.1, API tiers, quotas, and the 11 MCP tools unchanged, the about page still "two people" (the printed co-founder names replaced by an unnamed signature while the LinkedIn links keep the identities, with new self-reported figures: 200+ benchmarks, 500K+ comparisons, 200K+ users, 140+ countries), and the Backed by strip, news page, org's eight repositories, and both Show HN threads unchanged.
+- 2026-12-03 - Rotation re-verification with every cited URL re-fetched live: coverage moved again to 458 canonical models (from 448) with Claude Fable 5.2 still #1 at 60.6 (from 61.1), Claude Mythos 5.2 new at #2 (58.7), and Claude Opus 5.5 down one more position to #4 (58.0), the methodology still v3.1 stamped Updated November 3, 2026, API tiers, quotas, and the 11 MCP tools unchanged, the about page still "two people" with both LinkedIn links and the same self-reported figures, and the Backed by strip, news page, org's eight repositories, and both Show HN threads unchanged; the lede and the breadth strength, which still said 408 models, were corrected to the current count.
 
 ## See also
 
@@ -83,12 +84,12 @@ My disagreeable claim: the MCP server is the most consequential feature introduc
 
 ## References
 
-- https://llm-stats.com/ - homepage: 408 canonical models, composite score, task boards, newsletter (re-fetched 200, 2026-10-11, unchanged at 408 canonical models, leaderboard showing 1-15 of 408; re-fetched 200, 2026-10-17, still 408; re-fetched 200, 2026-10-31, still 408 with a new #1, Claude Opus 5.5 at 60.4; re-fetched 200, 2026-11-15, now 448 canonical models with Claude Fable 5.2 the new #1 at 61.1 and Opus 5.5 down two positions)
-- https://llm-stats.com/methodology/llm-stats-score - score v3.1 construction, evidence policy, limitations, 2026-09-02 modification date (re-fetched 200, 2026-10-17, still v3.1 dated 2026-09-02; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, still v3.1 per the page's structured data, the page now stamped Updated November 3, 2026)
-- https://llm-stats.com/developer - API and MCP endpoints, plan tiers and quotas, "updated within hours" claim (re-fetched 200, 2026-10-11, tiers and quotas unchanged; re-fetched 200, 2026-10-17, tiers and quotas unchanged, 11 MCP tools; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged, 11 MCP tools and all three tiers intact)
-- https://llm-stats.com/about-us - the two-person self-description with co-founders Sebastian Crossa and Jonathan Chatab linked via LinkedIn (fetched 200, 2026-09-24; re-fetched 200, 2026-10-17, now "We're two people" with both co-founders named; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, the printed names replaced by an unnamed "Co-founders, llm-stats" signature while the LinkedIn links (in/sebastiancrossa, in/jonathanchatab) keep the identities, with new self-reported figures: 200+ benchmarks, 500K+ comparisons, 200K+ users, 140+ countries)
-- https://llm-stats.com/ai-news - the news feed and self-reported reach claim (re-fetched 200, 2026-10-17, "LLM News Today" and the 400,000+ claim unchanged; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged)
-- https://zeroeval.com - ZeroEval Inc. description, product list, self-displayed "Backed by" strip (re-fetched 200, 2026-10-17, unchanged; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged)
-- https://api.github.com/orgs/zeroeval - org metadata and docs-repo activity (re-fetched 200, 2026-10-17, 8 public repositories; re-fetched 200, 2026-10-31, still 8; re-fetched 200, 2026-11-15, still 8)
-- https://news.ycombinator.com/item?id=42590841 - the January 2025 Show HN and authorship evidence (re-fetched 200, 2026-10-17, unchanged, JonathanChavez author; re-fetched 200, 2026-10-31, unchanged; re-fetched 200 via the Algolia item API, 2026-11-15, unchanged, 7 points)
-- https://news.ycombinator.com/item?id=42231372 - the November 2024 launch thread with the Cerebras coverage-gap criticism (re-fetched 200, 2026-10-17, unchanged, JonathanChavez author; re-fetched 200, 2026-10-31, unchanged; re-fetched 200 via the Algolia item API, 2026-11-15, unchanged, 3 points)
+- https://llm-stats.com/ - homepage: 408 canonical models, composite score, task boards, newsletter (re-fetched 200, 2026-10-11, unchanged at 408 canonical models, leaderboard showing 1-15 of 408; re-fetched 200, 2026-10-17, still 408; re-fetched 200, 2026-10-31, still 408 with a new #1, Claude Opus 5.5 at 60.4; re-fetched 200, 2026-11-15, now 448 canonical models with Claude Fable 5.2 the new #1 at 61.1 and Opus 5.5 down two positions; re-fetched 200, 2026-12-03, 458 canonical models, Claude Fable 5.2 still #1 at 60.6, Claude Mythos 5.2 at #2, Opus 5.5 at #4)
+- https://llm-stats.com/methodology/llm-stats-score - score v3.1 construction, evidence policy, limitations, 2026-09-02 modification date (re-fetched 200, 2026-10-17, still v3.1 dated 2026-09-02; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, still v3.1 per the page's structured data, the page now stamped Updated November 3, 2026; re-fetched 200, 2026-12-03, unchanged)
+- https://llm-stats.com/developer - API and MCP endpoints, plan tiers and quotas, "updated within hours" claim (re-fetched 200, 2026-10-11, tiers and quotas unchanged; re-fetched 200, 2026-10-17, tiers and quotas unchanged, 11 MCP tools; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged, 11 MCP tools and all three tiers intact; re-fetched 200, 2026-12-03, unchanged)
+- https://llm-stats.com/about-us - the two-person self-description with co-founders Sebastian Crossa and Jonathan Chatab linked via LinkedIn (fetched 200, 2026-09-24; re-fetched 200, 2026-10-17, now "We're two people" with both co-founders named; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, the printed names replaced by an unnamed "Co-founders, llm-stats" signature while the LinkedIn links (in/sebastiancrossa, in/jonathanchatab) keep the identities, with new self-reported figures: 200+ benchmarks, 500K+ comparisons, 200K+ users, 140+ countries; re-fetched 200, 2026-12-03, unchanged)
+- https://llm-stats.com/ai-news - the news feed and self-reported reach claim (re-fetched 200, 2026-10-17, "LLM News Today" and the 400,000+ claim unchanged; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged; re-fetched 200, 2026-12-03, unchanged, the title now "LLM News Today (December 2026)")
+- https://zeroeval.com - ZeroEval Inc. description, product list, self-displayed "Backed by" strip (re-fetched 200, 2026-10-17, unchanged; re-fetched 200, 2026-10-31, unchanged; re-fetched 200, 2026-11-15, unchanged; re-fetched 200, 2026-12-03, unchanged)
+- https://api.github.com/orgs/zeroeval - org metadata and docs-repo activity (re-fetched 200, 2026-10-17, 8 public repositories; re-fetched 200, 2026-10-31, still 8; re-fetched 200, 2026-11-15, still 8; re-fetched 200 via gh api, 2026-12-03, still 8)
+- https://news.ycombinator.com/item?id=42590841 - the January 2025 Show HN and authorship evidence (re-fetched 200, 2026-10-17, unchanged, JonathanChavez author; re-fetched 200, 2026-10-31, unchanged; re-fetched 200 via the Algolia item API, 2026-11-15, unchanged, 7 points; re-fetched 200 via the Algolia item API, 2026-12-03, unchanged, 7 points)
+- https://news.ycombinator.com/item?id=42231372 - the November 2024 launch thread with the Cerebras coverage-gap criticism (re-fetched 200, 2026-10-17, unchanged, JonathanChavez author; re-fetched 200, 2026-10-31, unchanged; re-fetched 200 via the Algolia item API, 2026-11-15, unchanged, 3 points; re-fetched 200 via the Algolia item API, 2026-12-03, unchanged, 3 points)
