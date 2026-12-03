@@ -1,7 +1,7 @@
 ---
 title: Agent Client Protocol (ACP)
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, editor-integration]
 readability: 3
@@ -37,6 +37,7 @@ The official agents list re-counted at 51 entries (2026-11-19) and now includes 
 Clients include Zed, JetBrains IDEs (beta in the 25.3 release candidates, December 2025), Neovim and Emacs plugins, VS Code extensions, and Devin Desktop.
 In this index, [OpenCode](../../harnesses/opencode/index.md) ships `opencode acp`, and [JetBrains](../../surfaces/jetbrains/index.md), [Zed](../../surfaces/zed/index.md), [Junie](../../harnesses/junie/index.md), and [Windsurf's Devin Desktop](../../surfaces/windsurf/index.md) all host agents through it.
 Remote, cloud-hosted agents are explicitly still work in progress.
+The client docs kept growing (2026-12-01 to 12-03, fetched 2026-12-03): Trek, Cerium, Ladder, and Pontia added as clients (#3011, #3020, #3007, #3004), Dirigo, RIM, a13n Harness UI, Mixdog, Hotline, and Taube and Taube Monitor to the desktop and web clients (#3023 to #3026, #3028, #3029), Crumb and a13n Harness UI to the agents list (#3021, #3010), Knovum to the Notebook and data tools (#3009), and an iOS platform and website link for AgentDeck (#3008), while the agent authentication state query RFD moved to preview (#2938) and the Rust crate read 5.6.1 on crates.io (2026-11-25) with the npm package still at 2.12.0.
 
 ## Strengths
 
@@ -99,6 +100,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 - 2026-11-24 - Rotation re-verification on the release signal: the trains moved on 2026-11-23, the stable train to v1.22.0 with schema-v1.35.0 (an unstable attribution of mcp/message requests to a session and tool call #2988, and schema fixes rejecting string payloads for v1 boolean config setters #2981 and a malformed MCP transport instead of launching it as stdio #2982) and the v2 beta train to schema-v2.0.0-beta.4 (the same unstable mcp/message attribution plus a plain-text and Markdown rendering clarification #2978); both flagship SDKs stand (Rust 5.5.1 and TypeScript 2.9.1, both published 2026-11-21, registry re-reads), the default-branch docs added Lucid to the CLI and TUI clients (#2980) and Olympus Coder to the desktop and web clients (#2977), the stable protocol stays at version 1 with v2 in Preview, the agents list re-counted at 51 as of 2026-11-24, and every cited URL re-fetched live with no dead sources.
 - 2026-11-25 - Rotation re-verification on the release signal: both flagship SDKs moved on 2026-11-24, after the last pass's registry reads, the Rust crate to 5.6.0 (adopting schema 1.22.0 and exposing the mcp/message attribution, plus MCP servers admitting or rejecting a request by its session, #525 and #526) and the TypeScript package through 2.10.0 (schema v1.35.0 and v2.0.0-beta.4, MCP-over-ACP servers requiring or rejecting a session, #369 and #370), 2.11.0 (the session rejection decided in an admit check, #372), and 2.12.0 (a cancellation signal for the attribution resolver, #374); the tagged protocol trains stand at v1.22.0 with schema-v1.35.0 and schema-v2.0.0-beta.4 (2026-11-23) with no new tag, the default-branch docs changed two registry lines without adding an agent entry (#2990) and added agy-remote-wecom to the Messaging clients (#2991), the stable protocol stays at version 1 with v2 in Preview, the agents list holds at 51, the What-it-is SDK figures moved with the trains, and every cited URL re-fetched live with no dead sources.
 - 2026-11-27 - Re-verification: the default branch stabilized the speed config option category on 2026-11-26 (its RFD moved from Preview to Completed and `speed` entered the default v1 and v2 schemas, the category the Claude and Codex adapters tag fast-mode controls with and Zed and Delta use to find them, #2997) with no new tag past v1.22.0 with schema-v1.35.0 and schema-v2.0.0-beta.4, and the client docs added Gerdr, AppuBot, and WittyCode to the desktop and web clients and WrongStack to the agents and CLI clients (#2992 to #2994, #2999); every cited URL re-fetched live with no dead sources.
+- 2026-12-03 - Re-verification on the pushed signal: the client docs added Trek, Cerium, Ladder, and Pontia as clients, Dirigo, RIM, a13n Harness UI, Mixdog, Hotline, and Taube and Taube Monitor to the desktop and web clients, Crumb and a13n Harness UI to the agents list, Knovum to the Notebook and data tools, and an iOS platform link for AgentDeck (#3004 to #3011, #3023 to #3029), the agent authentication state query RFD moved to preview (#2938), and the crates.io read moved to 5.6.1 (2026-11-25) with the npm package unchanged at 2.12.0 and no new tag past schema-v1.35.0 and schema-v2.0.0-beta.4
 
 ## See also
 

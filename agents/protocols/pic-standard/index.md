@@ -1,7 +1,7 @@
 ---
 title: PIC Standard
 created: 2026-10-11
-updated: 2026-11-22
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, protocols, agent-security, verification, provenance, open-standard]
 readability: 3
@@ -27,7 +27,7 @@ The author positions it against identity and delegation work explicitly: PIC dec
 ## Status
 
 **Pre-1.0, actively hardened, with the thinnest adoption footprint of any protocol in this category.**
-69 stars (2026-10-13), 47 forks, and 19 open issues and pull requests, created 2026-01-08, pushed 2026-11-16 (a side-branch push, the default branch quiet since 2026-11-12), as of 2026-11-22 (GitHub API).
+69 stars (2026-10-13), 48 forks, and 21 open issues and pull requests, created 2026-01-08, pushed 2026-12-02 (the #204 example commit on the default branch, its first since the 2026-11-12 MCP-guard fix and unreleased past v0.9.1), as of 2026-12-03 (GitHub API).
 PyPI shows v0.9.1 (uploaded 2026-10-14); pypistats reads 492 downloads in the trailing month as of 2026-11-22, down from the 697 recorded in October, a rolling-window swing (the corpus rule: read no trend into it) rather than a decline.
 The public thread count is one: a Show HN at 1 point (2026-01-13).
 Depth signals offset the reach signals: an independent public-material-only stress test of v0.8.3 by HERMETICUM B.C.E. S.r.l. is recorded with its findings adapted into attributed conformance vectors, external contributors landed conformance vectors and Windows CI, and the project publicly calls for co-maintainers.
@@ -82,6 +82,7 @@ My disagreeable claim: this is the protocol layer agent security actually needs,
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.9.1 (release, PyPI, the RFC anchor, the frozen canonicalization spec, and the 91-vector corpus unchanged, the HERMETICUM provenance note and the single 1-point Show HN standing), the TypeScript verifier's evidence-mode parity still open with its newest commit 2026-11-06, forks and open issues refreshed (48 forks, 20 open issues, pushed 2026-11-12), and pypistats' trailing-month figure re-read at 523 as of 2026-11-15, down from the recorded 697, a rolling-window swing read as no trend.
 - 2026-11-17 - Re-verification: the 2026-11-16 pushed_at moved by a side-branch push with the default branch quiet since 2026-11-12, whose newest default-branch commit remains the MCP-guard fix separating post-allow tool failures from PIC blocks (#201), unreleased past v0.9.1; the spec train stays at v0.9.1 and nothing else moved.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.9.1 (the release tag, PyPI, the RFC-anchored version table, the HERMETICUM provenance note, and the footprint's single 1-point Show HN all standing), the TypeScript verifier's evidence-mode parity still open (its newest commits 2026-10-10, pushed 2026-11-06), the default branch still quiet since the 2026-11-12 MCP-guard fix with the 2026-11-16 pushed_at a side branch, forks and open issues refreshed (47 forks, 19 open issues), and pypistats' trailing-month figure re-read at 492 as of 2026-11-22, another rolling-window reading taken as no trend.
+- 2026-12-03 - Re-verification on the pushed signal: the default branch moved for the first time since the 2026-11-12 MCP-guard fix with one commit on 2026-12-02, a signed-approval light-controller example with a cross-language interop bundle (#204), unreleased past v0.9.1 with the spec train unchanged; forks and open issues refreshed (48 forks, 21 open issues and pull requests)
 
 ## See also
 

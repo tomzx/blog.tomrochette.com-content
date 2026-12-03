@@ -1,7 +1,7 @@
 ---
 title: WebMCP
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-03
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, browser, w3c, agent-tools]
 readability: 3
@@ -26,7 +26,7 @@ The repository's `LICENSE.md` licenses all Reports in it under the W3C Software 
 ## Status
 
 **Active and past the flag stage, with one browser shipping and one agent consuming.**
-The repository shows 4,621 stars (2026-10-13), 149 open issues, and a push on 2026-11-29, the day the example-only `waitForToolsUntil()` commit landed on the default branch (as of 2026-12-01, GitHub API).
+The repository shows 4,621 stars (2026-10-13), 151 open issues, and a push on 2026-12-02, the day the generic tool calling explainer landed on the default branch (#375), after the 2026-12-01 spec-text commit making each `waitForToolsUntil()` call tracked separately (#400) (as of 2026-12-03, GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 - 2026-11-25 - Out-of-rotation re-verification on the pushed signal: the default branch gained two commits since the recorded 2026-11-19 revision, the 2026-11-24 revision adding the `waitForToolsUntil()` IDL and a `tools-ready` state (#373, merged 2026-11-24: an observation waits for tools to be ready up to an implementation-defined timeout, wiring the wait to `getTools()` and changing the dispatch of `toolchange` events is deferred to a follow-up, and the Document lifecycle until which tools are presumed not ready stays an open question), so the report page stamp and the newest spec-text revision both moved to 2026-11-24; #387 (2026-11-23) added the `@w3c/webmcp-polyfill` npm package to the README and the implementation-status intro, which says the polyfill provides `document.modelContext` where it is not natively available while connecting to a browser agent still needs native browser support; the implementation-status table re-confirmed for Brave (default-on from 1.102.2 expected January 5, 2027) and ChatGPT Desktop; open issues hold at 141 as of 2026-11-25.
 - 2026-12-01 - Recorded the repository's license on the preflight finding: its LICENSE.md licenses all Reports under the W3C Software and Document License (2023), which GitHub asserts no single SPDX identifier for, so the note now states the terms in its own prose
 - 2026-12-01 - Out-of-rotation re-verification on the pushed signal: the default branch gained one commit since the recorded 2026-11-24 revision, the 2026-11-29 example-only change to the `waitForToolsUntil()` text (#395, index.bs +5/-4, no API change), so the report page stamp moved to 2026-11-29 with the newest spec-text revision; open issues 149 as of 2026-12-01
+- 2026-12-03 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the default branch gained two commits since the recorded 2026-11-29 revision, a 2026-12-01 spec-text change to index.bs making each `waitForToolsUntil()` call tracked separately (#400, +19/-12) and a 2026-12-02 generic tool calling explainer (#375, generalized-tool-calling.md, +411), so the report page stamp moved to 2026-12-02 and the newest spec-text revision to 2026-12-01, with the implementation-status page unchanged since its 2026-11-23 polyfill link commit (#387) and both standards-position issues unmoved (Mozilla's open, WebKit's closed as oppose) and open issues 151 as of 2026-12-03
 
 ## See also
 
