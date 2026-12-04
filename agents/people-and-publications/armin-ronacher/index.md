@@ -1,7 +1,7 @@
 ---
 title: Armin Ronacher
 created: 2026-09-24
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, skepticism, llm-tooling, llm=glm-5.4]
 readability: 3
@@ -23,10 +23,10 @@ He also ships agent tooling himself, including the agent-stuff repository of com
 ## Status
 
 Active and near the peak of his relevance.
-As of 2026-12-02 the homepage leads with "Bob's Company" (28 November, a vignette of a small-software-company owner who vibe-codes with Claude and Codex, fires all but three of his 16 engineers after a revenue-per-employee reckoning, and finds the same tools now let others replace his niche), the newest of sixteen essays between 4 July and 28 November 2026, with "Abolish Lock Poisoning" (25 November, a Rust essay arguing mutex poisoning should go, written as the libs team discusses making non-poisoning locks the edition default) behind it, then "AI and Irontown" (9 November, a Princess Mononoke-framed essay on reconciling incompatible needs), and behind that "Custom Voices With Qwen3-TTS" (29 October, cloning and blending voices with Qwen3-TTS), "What is Codemode" (6 October), his explainer of the codemode extension layer behind pi 1.0's MCP support (sandboxed JavaScript in the harness that composes tool calls, exposes image-generation and classifier APIs, and mediates MCP servers), with "Deser: Rethinking Rust Serialization" (29 September), "Astra for Coding: Why Are We Doing This Again?" (7 September), "The Tower Keeps Rising" on vibecoding and team coordination (13 July), and "Better Models: Worse Tools" on Claude tool-call regressions (4 July) behind it.
+As of 2026-12-04 the homepage leads with "Bob's Company" (28 November, a vignette of a small-software-company owner who vibe-codes with Claude and Codex, fires all but three of his 16 engineers after a revenue-per-employee reckoning, and finds the same tools now let others replace his niche), the newest of sixteen essays between 4 July and 28 November 2026, with "Abolish Lock Poisoning" (25 November, a Rust essay arguing mutex poisoning should go, written as the libs team discusses making non-poisoning locks the edition default) behind it, then "AI and Irontown" (9 November, a Princess Mononoke-framed essay on reconciling incompatible needs), and behind that "Custom Voices With Qwen3-TTS" (29 October, cloning and blending voices with Qwen3-TTS), "What is Codemode" (6 October), his explainer of the codemode extension layer behind pi 1.0's MCP support (sandboxed JavaScript in the harness that composes tool calls, exposes image-generation and classifier APIs, and mediates MCP servers), with "Deser: Rethinking Rust Serialization" (29 September), "Astra for Coding: Why Are We Doing This Again?" (7 September), "The Tower Keeps Rising" on vibecoding and team coordination (13 July), and "Better Models: Worse Tools" on Claude tool-call regressions (4 July) behind it.
 His company shipped Pi 1.0 plus the experimental Pi Durable package on 2026-10-01, the durable harness for long-running agents that his own and Dan's recent build videos center on, so his essays and his company's releases keep moving together.
 He runs Earendil after a decade building Sentry, and is based in Vienna.
-The essays reliably reach the Hacker News front page: "996" drew 1,058 points, "Some things just take time" 853, "Before GitHub" 680, and "The Tower Keeps Rising" 558 points with 269 comments, while the Astra essay reached 456 points and 342 comments (all as of 2026-09-24), and "Bob's Company" drew 494 points and 286 comments as of 2026-12-02.
+The essays reliably reach the Hacker News front page: "996" drew 1,058 points, "Some things just take time" 853, "Before GitHub" 680, and "The Tower Keeps Rising" 558 points with 269 comments, while the Astra essay reached 456 points and 342 comments (all as of 2026-09-24), and "Bob's Company" drew 514 points and 304 comments as of 2026-12-04.
 
 ## Strengths
 
@@ -77,6 +77,7 @@ Not for daily tool churn, model news, or anyone who wants enthusiasm without inv
 - 2026-11-18 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "AI and Irontown" (2026-11-09), making fourteen between July 4 and November 9.
 - 2026-11-25 - Cadence check (feed refetched): the newest essay moved to "Abolish Lock Poisoning" (2026-11-25), a Rust essay off the agent beat, making fifteen between July 4 and November 25.
 - 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "Bob's Company" (2026-11-28), a vignette of an owner who vibe-codes, fires all but three of his engineers, and finds his niche now replaceable, making sixteen between July 4 and November 28; it drew 494 points and 286 comments on Hacker News as of 2026-12-02.
+- 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: no essay newer than "Bob's Company" (2026-11-28), which now reads 514 points and 304 comments on Hacker News as of 2026-12-04; the GitHub profile reads 26.9k followers.
 
 ## See also
 
@@ -99,6 +100,6 @@ Not for daily tool churn, model news, or anyone who wants enthusiasm without inv
 - https://lucumr.pocoo.org/2026/7/13/the-tower-keeps-rising/ - the vibecoding and shared-language essay
 - https://lucumr.pocoo.org/2026/10/6/codemode/ - the 2026-10-06 codemode explainer: sandboxed harness-side JavaScript, the brain-versus-hands split, and what MCP through codemode still gets wrong
 - https://earendil.com/posts/pi-durable/ - the Pi 1.0 and Pi Durable announcement (2026-10-01) from his own company, grounding the Status line on what Earendil shipped
-- https://github.com/mitsuhiko - profile: 26.2k followers, pinned Flask and Pi repositories, agent-stuff, Earendil affiliation
+- https://github.com/mitsuhiko - profile: 26.9k followers as of 2026-12-04, pinned Flask, Pi, Jinja, Click, and MiniJinja repositories plus agent-stuff, Earendil affiliation
 - https://hn.algolia.com/api/v1/search?query=lucumr&tags=story&hitsPerPage=10 - the Hacker News record of his essays and their point counts
 - https://hn.algolia.com/api/v1/items/49654229 - the Astra essay's 456-point, 342-comment discussion thread
