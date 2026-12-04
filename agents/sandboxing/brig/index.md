@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-02
+updated: 2026-12-04
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -23,7 +23,7 @@ Built by NOFire AI, the team behind urunc, a CNCF Sandbox project; images, boot 
 
 ## Status
 
-Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-02, Apache-2.0.
+Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-03, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=brig-sh/brig&type=date&theme=dark&legend=top-left" />
@@ -36,6 +36,7 @@ v0.5.1 shipped 2026-11-03 (an aws route preset, AWS credentials fetched through 
 The main channel's 0.5.3 prerelease builds followed on 2026-11-10 and continued through 2026-11-12 (three builds), sharing one credential CLI runner across the aws and gcp routes, dropping the secret-import hint when no Linux keyring exists, and refusing impersonated Google tokens that tokeninfo cannot name, until v0.6.0 became the newest tagged release on 2026-11-20: a breaking cut whose policy change makes a preset's git rewrites follow that preset's upstream (a route moving `github-token` to another upstream no longer rewrites github.com, with a migration path documented), credential redaction that masks secrets by their pattern and points at strings that still look random after masking, exec output bounding and VM inspection in the runtime, the first Brigfile layer (a repository's Brigfile resolves named targets whose sessions are planned with `brig plan --target`, digested against what they boot, and refused to boot without an approval), host-route mode (named endpoint routes answered at the `brig.internal` address), AWS role sessions narrowed with `--policy-arns`, and the Linux hull runtime progressing (command-line building, network inspection, and runtime-bundle record checks) with explicit refusals of what Linux hull cannot run yet.
 The channel-main train opened the 0.6.1 line the same day (two prerelease builds on 2026-11-20 after the v0.6.0 publication, a third on 2026-11-22), and main's newest commit on 2026-11-22 defaults the runtime to hvi on macOS, with v0.6.0 still the newest tagged release as of 2026-11-25.
 The 0.6.1 prerelease line added three builds between 2026-11-30 and 2026-12-01, carrying main's work through 2026-12-01: sandboxed guests named after their sandbox, `brig info` naming the AWS role of a running sandbox, verification failures naming the replaced trust policy or registry, the CLI asking the recorder for `brig exec` as it already did for `brig sh`, and secrets docs naming both sides that can spend a Claude Code login and stating that a host-side refresh spends the copy, with v0.6.0 still the newest tagged release as of 2026-12-02.
+The line added three more builds on 2026-12-03, carrying main's work through 2026-12-03: MCP servers declared in a policy (with a `nofire` preset), an MCP proxy that judges, filters, and forwards MCP messages, the broker serving MCP servers and guest services at `brig.internal` with Claude Code attaching a policy's MCP servers, a scoped AWS credential mode fetching through `GetScopedCredentials` with AWS keys imported and vend scoped by a policy file, boot assets taken from brig-sh with the runtime refusing a hull that boots hull-assets, Go 1.26.11, and a wrap fix writing a credential through the open file that was checked, with v0.6.0 still the newest tagged release as of 2026-12-04.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -86,6 +87,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-11-21 - Recorded v0.6.0 (2026-11-20, the newest tagged release: the breaking policy change making a preset's git rewrites follow its upstream, credential redaction that masks secrets by their pattern, bounded exec output and VM inspection, the Brigfile target layer with approval-gated boots and session digests, host-route mode at brig.internal, --policy-arns role-session narrowing, and the Linux hull runtime's build, inspect, and record work with explicit capability refusals), with the repository pushed 2026-11-20.
 - 2026-11-25 - Recorded the channel-main 0.6.1 prerelease line opening (builds on 2026-11-20 and 2026-11-22, v0.6.0 still the newest tagged release) and main's 2026-11-22 change defaulting the runtime to hvi on macOS, with the repository pushed 2026-11-24; rotation re-verification with every cited URL re-fetched.
 - 2026-12-02 - Recorded three more channel-main 0.6.1 prerelease builds (2026-11-30 and two on 2026-12-01) carrying main's work through 2026-12-01 (guests named after their sandbox, the AWS role of a running sandbox in brig info, verification failures naming the replaced trust policy or registry, the recorder asked for brig exec as for brig sh, and the Claude Code login secrets docs), v0.6.0 still the newest tagged release, with the repository pushed 2026-12-02.
+- 2026-12-04 - Volatile refresh: the 0.6.1 prerelease line added three builds on 2026-12-03 carrying main's work through 2026-12-03 (MCP servers declared in a policy with a `nofire` preset, an MCP proxy judging, filtering, and forwarding MCP messages, MCP servers and guest services served at `brig.internal`, a scoped AWS credential mode with policy-scoped imported keys, boot assets taken from brig-sh, and Go 1.26.11), with v0.6.0 still the newest tagged release and the repository pushed 2026-12-03.
 
 ## See also
 

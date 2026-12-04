@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-02
+updated: 2026-12-04
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, pushed 2026-12-02, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, pushed 2026-12-04, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,7 @@ v0.8.1 shipped on 2026-11-23 as the stable cut of the 0.8 line (the v0.8.0 tag c
 v0.8.2 followed on 2026-11-24, the newest published release as of 2026-11-25: the SDK switching to the cloud restart route, SDK runtime isolation options, opt-in strict host file opens and bounded patch source staging, opt-in independent file materialization for snapshots, explicit in-band relay connections for the agent surface, a strict hostname policy on UDP egress, isolated authenticated OCI caches with enforced cache-auth provenance, private storage on shared NTFS drives on Windows, a cargo-deny audit beside the locked dependency update, and `--exclude-from` on `msb image prune`; the same day's README update announces microsandbox cloud.
 v0.8.3 followed on 2026-11-26, the newest published release as of 2026-11-29: the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, and the release record carrying the microsandbox cloud README announcement.
 v0.8.4 followed on 2026-11-30, the newest published release as of 2026-12-02: `--materialize` on `msb load` in the CLI, multi-platform index digest pins accepted, snapshot checkpoint-store objects released once no snapshot uses them, agentd no longer opening an existing file bind target for writing, non-root access to fuse and tun devices, and HTTP authority enforcement scoped to hostname-admitted flows; the post-release fixes through 2026-12-02 (a Windows rename-destination name cache, a detached Windows runtime started inside a job it cannot leave, only missing host CAs appended to the guest bundle, private storage roots created regardless of umask, and the database write lock taken when a write transaction begins) are unreleased.
+The train ran on through 2026-12-04, still unreleased past v0.8.4: Ruby source and platform gems published to RubyGems, teardown races closed in stop and checkpoint cleanup, musl ioctl and control-message types on Linux, the SDK metrics stream ended when the sandbox stops, immediate database transactions scoped to sandbox startup, offline Sandboxfile checks in the CLI, the IPv6 zone kept on host nameserver addresses, a stale or released agentd refused in the filesystem, hidden xattrs read as absent so execve works on mounts, local patch and snapshot support for flat roots, queued ingress discarded during full restore, and a NixOS nix-ld troubleshooting note.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -100,6 +101,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 
 - 2026-11-29 - Volatile refresh for the release train moving: v0.8.3 (2026-11-26, the newest published release, the breaking SDK change exposing configured contexts and retained metadata, Windows TLS keys kept private on shared data drives, the release record carrying the microsandbox cloud README announcement), open issues and PRs moving from 205 to 210, with the repository pushed 2026-11-29.
 - 2026-12-02 - Recorded v0.8.4 (2026-11-30, the newest published release: --materialize on msb load, multi-platform index digest pins, snapshot checkpoint-store cleanup, agentd bind-target and fuse and tun access fixes, hostname-scoped HTTP authority enforcement) and the post-release fixes through 2026-12-02 (Windows rename and job-object containment, guest CA bundle and private storage roots, the database write lock), open issues and PRs moving from 210 to 191, with the repository pushed 2026-12-02 and the cloud pricing page re-read unchanged (Builder $20 and Teams $200 a month, as of 2026-11-25).
+- 2026-12-04 - Volatile refresh: the unreleased train advanced through 2026-12-04 past v0.8.4 (Ruby gems published to RubyGems, teardown races closed in stop and checkpoint cleanup, musl ioctl and control-message types, the SDK metrics stream ended on sandbox stop, offline Sandboxfile checks, hidden xattrs read as absent, queued ingress discarded during full restore, and a NixOS nix-ld note), with v0.8.4 still the newest release and the repository pushed 2026-12-04.
 
 ## See also
 

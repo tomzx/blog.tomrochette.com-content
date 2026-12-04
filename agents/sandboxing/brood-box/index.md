@@ -1,9 +1,9 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, isolation, kvm, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
 audience_notes: >
   Engineers who want a coding agent fenced by a hardware boundary and a mandatory
@@ -25,7 +25,7 @@ Built by Stacklok, the supply-chain security company behind ToolHive and Minder;
 
 ## Status
 
-Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-01 (branch activity; main's newest commit stays the 2026-10-21 dependency bumps), Apache-2.0.
+Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-04 (branch activity; main's newest commit stays the 2026-10-21 dependency bumps), Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-11-14 - Volatile refresh: the push advanced to 2026-11-14 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
 - 2026-11-22 - Volatile refresh: the push advanced to 2026-11-21 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
 - 2026-12-02 - Volatile refresh: the push advanced to 2026-12-01 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
+- 2026-12-04 - Volatile refresh: main quiet since the 2026-10-21 dependency bumps while the repository-level push moved to 2026-12-04 on branch activity, v0.0.25 still the newest release.
 
 ## See also
 

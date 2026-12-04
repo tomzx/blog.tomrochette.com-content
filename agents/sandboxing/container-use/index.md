@@ -1,14 +1,14 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2026-11-22
+updated: 2026-12-04
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
   in its own environment and each environment reviewable with git.
   Assumes you know what Docker containers, git worktrees, and MCP are.
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, containers, mcp, isolation, git, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, containers, mcp, isolation, git, open-source]
 ---
 
 Container Use is Dagger's Apache-2.0 Go MCP server and CLI that gives each coding agent its own containerized environment on its own git branch, so several agents work in parallel and their changes are reviewed with plain git.
@@ -21,11 +21,11 @@ An MCP server (`container-use stdio`) that any MCP-compatible agent mounts, powe
 Each environment is a fresh container plus a branch: the agent runs commands, edits files, and serves URLs inside it, while your working copy stays untouched until you merge or cherry-pick what you want.
 A companion CLI (`cu`, with `container-use` as the long form) lists environments, streams command history and logs, and drops you into an environment's terminal for direct intervention.
 The docs document configuration helpers for eighteen agent clients, including Claude Code, Codex, Cursor, Goose, GitHub Copilot, Amazon Q, Cline, Windsurf, Zed, Sourcegraph Amp, Kilo Code, Qodo Gen, Kiro, OpenCode, Warp, Gemini CLI, JetBrains Junie, and Charm Crush.
-Built by Dagger, the containers-as-CI company; the project carries an experimental stability badge.
+Built by Dagger, the containers-as-CI company; its README has carried an Archived status badge and an archive notice since 2026-12-03.
 
 ## Status
 
-Star-heavy and development-light: 4.1k stars and about 36 contributors as of 2026-10-12, created 2025-05-23, pushed 2026-11-14 (branch activity; the default branch's newest commit stays the August 2026 path-traversal fix), Apache-2.0.
+Star-heavy and development-light: 4.1k stars and about 36 contributors as of 2026-10-12, created 2025-05-23, pushed 2026-12-03 (the default branch's newest commits are the four documentation changes of 2026-12-03 that add the archive notice; the newest code change stays the August 2026 path-traversal fix), Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dagger/container-use&type=date&theme=dark&legend=top-left" />
@@ -35,8 +35,8 @@ Star-heavy and development-light: 4.1k stars and about 36 contributors as of 202
 
 The Show HN launch on 2025-06-05 drew 82 points, the category's mid-sized launch.
 The release train stopped at v0.4.2 on 2025-08-19, and no release has followed in the fifteen months since.
-2026 brought three commit days: one in February, one in June, and an August 11-12 burst of seven commits that shipped a path-traversal fix for the environment export path (issue #337); repository pushes since then are branch activity only, the newest on 2026-11-14, while the default branch has not moved since August 2026.
-**The boundary works and the docs are live, but an experimental badge, a dead release train, and a handful of 2026 commits read as a slowed project the Dagger team parked, not an actively maintained one.**
+2026 brought three commit days: one in February, one in June, and an August 11-12 burst of seven commits that shipped a path-traversal fix for the environment export path (issue #337); repository pushes since then were branch activity only through 2026-11-14, until 2026-12-03, when four documentation commits by Dagger's founder Solomon Hykes (the `shykes` account) landed on the default branch: an archive notice in the README and on the website, the website link dropped from the README, and an expired Discord invite replaced in the issue template.
+**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-04.**
 
 ## Strengths
 
@@ -47,7 +47,7 @@ The release train stopped at v0.4.2 on 2025-08-19, and no release has followed i
 
 ## Cautions
 
-- Development slowed: no release since 2025-08-19, three commit days in all of 2026, and the experimental badge still up.
+- Archived: the README declares the project unmaintained since 2026-12-03 (the GitHub archived flag not yet set as of 2026-12-04), with no release since 2025-08-19 and no maintainer committing, so plan on a fork or a replacement.
 - The container boundary shares the host kernel, and no audit or threat model is published; the August 2026 path-traversal patch shows the environment-export surface needed a security fix within living memory.
 - No documented egress policy or network controls: environments get normal container networking, unlike CubeSandbox's per-domain policy or Brood Box's profiles.
 - Requires Docker and Git on the host, with Dagger's engine doing the container work underneath.
@@ -65,7 +65,7 @@ No hosted tier or pricing page exists as of 2026-10-12.
 
 ## Bottom line
 
-**Recommended for engineers running several agents on one repository who want isolation plus a git-native review loop, and who accept an experimental project whose release train has stopped.**
+**Recommended only for engineers already running it who want isolation plus a git-native review loop and can maintain a fork, since the project archived on 2026-12-03.**
 Not for untrusted-code isolation (the kernel is shared and no egress policy exists), or for teams that require maintained releases or an audited boundary.
 
 ## Changes
@@ -76,6 +76,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API while github.com's HTML 504s from this run's fetch path, the release record still ending at v0.4.2 (2025-08-19), the four documentation pages, the 82-point launch thread); no release after v0.4.2 and the push date holds at 2026-09-21, so the stalled-train reading stands, and the documented agent-client coverage grew from fifteen to eighteen (OpenCode, Warp, Gemini CLI, JetBrains Junie, and Charm Crush joined the list).
 - 2026-11-14 - Volatile refresh for the 2026-11-14 push: branch activity only, the default branch's newest commit still the August 2026 path-traversal fix, and no release after v0.4.2, so the stalled-train reading stands.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the release record still ending at v0.4.2 (2025-08-19), the introduction, quickstart, secrets, environment-configuration, and agent-integrations pages with the eighteen documented agent clients unchanged, the 82-point launch thread); the push holds at 2026-11-14 branch activity with main's newest commit staying the August 2026 path-traversal fix, so the stalled-train reading stands, now fifteen months without a release.
+- 2026-12-04 - Recorded the archive: four documentation commits of 2026-12-03 by Dagger's founder added an Archived badge and a no-longer-maintained notice to the README and the website (no bandwidth, forks welcome, the code staying under Apache-2.0), the GitHub archived flag still unset as of 2026-12-04, moving Status, Cautions, and Bottom line off the stalled-project reading; every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 through the GitHub API, the documentation pages, the 82-point launch thread).
 
 ## See also
 
@@ -87,7 +88,8 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 
 ## References
 
-- https://github.com/dagger/container-use - repository, 4.1k stars, contributor count, dates, license, README mechanism, as of 2026-10-12
+- https://github.com/dagger/container-use - repository, 4.1k stars, contributor count, dates, license, README mechanism, as of 2026-10-12, and the README's Archived badge and archive notice since 2026-12-03
+- https://raw.githubusercontent.com/dagger/container-use/main/README.md - the README text read on 2026-12-04: the Archived badge and the no-longer-maintained notice naming Dagger's bandwidth and welcoming forks
 - https://container-use.com - documentation introduction: MCP server, Dagger containers plus git worktrees, environment model
 - https://container-use.com/quickstart.md - Docker and Git requirements, install paths, the MCP wiring
 - https://container-use.com/secrets.md - the four secret-reference schemas, in-container resolution, log and output stripping
