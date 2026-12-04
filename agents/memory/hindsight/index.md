@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -112,6 +112,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-11-29 - Volatile re-verification: no release after v1.3.0 (PyPI in sync at 1.3.0); recorded the November 27 default-branch batch: coding-agents v0.9.0 with live evals, the pageScope, sessionContext, compaction-as-session-start, recallTags, and branch records, the stats summary and text2date defaults, Wrapped 2026, and the av floor after the PyPI yank; the push date refreshed to 2026-11-28.
 - 2026-12-01 - Volatile re-verification: no hindsight-api release after v1.3.0; recorded coding-agents v0.9.1 (December 1) fixing the v0.9.0 regressions (page scope ping-pong outside git, dsh tools outside opt-in), the reflect fix reading a Claude call sent as a JSON string, and the Coding Agents 0.9.0 blog post; the push date refreshed to 2026-12-01.
 - 2026-12-03 - Recorded v1.3.1 (December 2) and the org move: the repository now lives at hindsightai/hindsight (the vectorize-io address redirects) and the web addresses cut over to hindsight.ai on December 1, so the chart, the pricing links, and the References follow the new names; the release's knowledge-bank rerank option, the Hermes page tools, per-chat settings, and pre-compress checkpoint, retain's decision-versus-preference split, and `proof_count` recorded; the pricing page read at its new address states $5 of free credit for new accounts again (new Price history row); repaired the Status lead, which still named v1.3.0 as the latest release; the push date refreshed to 2026-12-02.
+- 2026-12-04 - Reference repointed to the npm client's current name: @vectorize-io/hindsight-client, the name the README's install line carries, at 1.3.1 (published 2026-12-02) with 297,829 trailing-month downloads (2026-11-03 to 2026-12-02); the @hindsightai/hindsight-client name the line cited answers package not found as of 2026-12-04.
 
 ## See also
 
@@ -130,6 +131,6 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - https://hindsight.ai/pricing - the self-host/Cloud/Enterprise ladder and the per-operation rates published in its FAQ (retain $10.00/1M, recall $0.75/1M), as of 2026-10-12
 - https://pypi.org/pypi/hindsight-api/json - hindsight-api 1.2.0 (2026-11-03), in sync with the v1.2.0 tag, the release-sync record
 - https://github.com/hindsightai/hindsight/releases/tag/v1.3.0 - the Knowledge Banks launch and the v1.3.0 change list (2026-11-24)
-- https://api.npmjs.org/downloads/point/last-month/@hindsightai/hindsight-client - 169,253 trailing-month client downloads (2026-10-05 to 2026-11-04, dated-range re-fetch)
+- https://api.npmjs.org/downloads/point/last-month/@vectorize-io/hindsight-client - 297,829 trailing-month client downloads (2026-11-03 to 2026-12-02); the @hindsightai/hindsight-client name this line cited until 2026-12-04 answers package not found
 - https://hn.algolia.com/api/v1/search?query=%22hindsight%22%20agent%20memory&tags=story - the thin-discussion record (4-point Show HN 2025-12-16, 3-point milestone thread 2026-04-22, 2-point story 2026-10-05)
 - https://github.com/hindsightai/hindsight/releases/tag/v1.3.1 - the v1.3.1 release notes (published 2026-12-02): the org move to hindsightai and the hindsight.ai cutover, the knowledge-bank rerank option, and the Hermes page tools
