@@ -1,7 +1,7 @@
 ---
 title: Aeon
 created: 2026-10-08
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, scheduling, autonomous-agents]
 readability: 3
@@ -12,24 +12,24 @@ audience_notes: >
 
 Aeon is an MIT-licensed framework that turns a GitHub repository plus Actions into an unattended agent, firing Markdown-file skills on cron, reactive triggers, or chains through any of ten coding-agent harnesses.
 
-**Aeon has the deepest third-party unattended-agent trigger surface I have found, and the least governance: the project's own pitch, "no approval loops", is the caution.**
+**Aeon has the deepest third-party unattended-agent trigger surface I have found, and the least governance: the project's own stance, built "for the work you want done while you're away" where other tools "keep you in the loop", is the caution.**
 
 ## What it is
 
 An instance is a template copy of the aeon repo: skills (one SKILL.md prompt file each, 93 bundled), memory as committed Markdown, and an aeon.yml holding cron schedules.
-The scheduler workflow ticks every 30 minutes by default (off-peak minutes 11 and 41, tunable in scheduler.yml) and dispatches due skills to GitHub Actions, where they run through a harness adapter (Claude Code by default, plus Grok, Codex, Pi, Vibe, Kimi, fx, Cursor, Hermes, and Droid, ten in all as of 2026-11-29) against ten model gateways including a Claude subscription token.
+The scheduler workflow ticks every 30 minutes by default (off-peak minutes 11 and 41, tunable in scheduler.yml) and dispatches due skills to GitHub Actions, where they run through a harness adapter (Claude Code by default, plus Grok, Codex, Pi, Vibe, Kimi, fx, Cursor, Hermes, and Droid, ten in all as of 2026-12-04) against ten supported model providers: a Claude subscription, Anthropic API keys, and eight LLM gateways.
 Every run gets a Haiku quality score, failures file structured issues in the repo, and three consecutive failures auto-open a repair PR, which is the self-healing loop.
 It is built by Aaron Elijah Mars (Aeon Inc), and deployment is a fork or template copy, so your repo is the runtime and your secrets stay in your repo's encrypted store.
 
 ## Status
 
 **Active and single-maintainer.**
-773 stars as of 2026-10-13, 322 forks and 1,605 commits as of 2026-12-02, created 2026-03-04 and pushed 2026-12-01, with the default branch's head dated the same day.
+773 stars as of 2026-10-13, 325 forks and 1,608 commits as of 2026-12-04, created 2026-03-04 and pushed 2026-12-03, with the default branch's head a docs-sync commit dated the same day.
 The maintainer wrote about 83% of tracked contributor commits, and there are two tagged releases, v0.1.0 (2026-07-09) and the v0.1.1 security fix (2026-12-01), so development is otherwise trunk-based on main.
 The v0.1.1 cut closes GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01): a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs.
 Installers now never replace a skill that came from another source, and a skill folder `skills.lock` does not know (for example an old manual install) has to be removed by hand before reinstalling it.
-A Hacker News search returned no coverage as of 2026-11-22, and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
-The project's proof-of-work page self-reports 178 vulnerability findings across 124 repositories securing 6.0M stars (counts re-fetched 2026-11-29) with a link per fix, substantial evidence that is curated by the project itself.
+A Hacker News search returned no coverage as of 2026-12-04, and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
+The project's proof-of-work page self-reports 170 fixes shipped across 124 open-source repositories securing 6.0M GitHub stars, with 14 published CVEs (counts re-fetched 2026-12-04), substantial evidence that is curated by the project itself.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aeonfun/aeon&type=date&theme=dark&legend=top-left" />
@@ -39,23 +39,23 @@ The project's proof-of-work page self-reports 178 vulnerability findings across 
 
 ## Strengths
 
-- **The trigger surface is the category's deepest outside the vendors**: a 30-minute cron tick by default (tunable per repo), reactive triggers on run metrics (consecutive failures, success rate, last status), skill chains with parallel steps and score-gated routing, and chat inbound over Telegram, Discord, and Slack, with Telegram slash commands plus an instant webhook mode.
+- **The trigger surface is the category's deepest outside the vendors**: a 30-minute cron tick by default (tunable per repo), reactive triggers on run-state conditions kept in cron-state.json (such as consecutive failures or status changes), skill chains with parallel upstream steps feeding downstream consumers, and chat inbound over Telegram, Discord, and Slack, with Telegram slash commands plus an instant webhook mode.
 - Git is the database: memory, run state, config, and the failure tracker are committed files, so the whole agent is inspectable and revertible with git alone.
-- Ten harnesses behind one run contract and ten gateways mean a skill written once fires on any CLI, with a Claude subscription token as one of the credential options.
+- Ten harnesses behind one run contract and ten supported model providers mean a skill written once fires on any CLI, with a Claude subscription token as one of the credential options.
 - The self-healing loop (score every run, file issues, auto-repair after three failures) is the most complete automated-maintenance story in this category.
 
 ## Cautions
 
-- **The project is entangled with a crypto token**: the README links a $aeon token page and a wallet address, bundled skills move onchain funds (distribute-tokens) and deploy Uniswap v4 hooks that carry a mandatory 10 bps AeonFee, and several of the ten gateways are crypto-billed.
-- Bus factor: one maintainer, one tagged release, and no third-party documentation.
-- "No approval loops" is the design stance: auto-merge merges green PRs up to three per run, and cross-repo skills want a classic PAT with repo and workflow scopes.
+- **The project keeps a crypto token link**: the README carries a $AEON on Bankr button, and the authentication docs list Bankr as a gateway selling discounted Opus access via bankr.bot; the wallet address, the onchain fund-moving skills, and the Uniswap v4 hook fee this note recorded at creation were gone from the README, the skill-packs page, and the homepage on 2026-12-04.
+- Bus factor: one maintainer, two tagged releases five months apart (the second a security fix), and no third-party documentation.
+- Unattended by design, with a safety policy in place of approvals: the self-healing page's auto-merge skill merges green PRs that pass its safety policy (allowlisted paths, at most 500 changed lines, a clean merge), and cross-repo skills want a classic PAT with repo and workflow scopes.
 - Skill blast radius is a self-declared frontmatter hint, not a sandbox: the docs pair the hint with a CI parity check and a bwrap sandbox that covers read-only-mode skills only, so nothing technical stops a mislabeled mutating skill.
 - No independent coverage or benchmarking exists as of 2026-10-13, so every quality claim traces back to the project's own pages.
 
 ## Pricing
 
 Free and MIT-licensed; there is no Aeon tier.
-Your costs are GitHub Actions minutes (free on public repos, metered on private) plus model inference on whichever gateway you connect, and the hosted Aeon Connect dashboard is free and stores no keys.
+Your costs are GitHub Actions minutes (free on public repos, metered on private) plus model inference on whichever gateway you connect, and the hosted Aeon Connect dashboard is free, with no hosted runtime because runs happen on your own GitHub Actions.
 
 ## Compared to
 
@@ -85,6 +85,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - 2026-11-22 - Fully re-verified in rotation with every cited URL re-fetched, and the scheduler record corrected: the shipped `.github/workflows/scheduler.yml` defaults to a 30-minute off-peak tick (11,41 * * * *) against the docs' own stale five-minute file-table line, so the What-it-is line and the trigger strength were re-worded and both matrix cells re-dated; recorded the bundled-skill catalog at 93 skills (86 before) against `catalog/skills.json` and the README hero, and the docs' newly documented Discord and Slack inbound channels beside Telegram; the docs (nine harnesses, ten gateways), the security page (156 findings across 116 repositories securing 5.7M stars, re-fetched unchanged), the README (the $aeon token and wallet links still present, now at `.github/README.md` since the 2026-07-03 consolidation), the founder site, and the still-empty HN footprint all re-confirmed, and the counters refreshed (309 to 310 forks, 1,572 to 1,578 commits, pushed 2026-11-21 with the default branch's head dated the same day).
 - 2026-11-29 - Volatile re-verification after the 2026-11-28 push: the harness count corrected from nine to ten (the docs' harness reference now describes the ten agent CLIs behind one run-harness contract, with Droid added to the run-harness list, and the README's onboarding line says ten harnesses), the What-it-is line, the trigger strength, and the matrix lock-in cell updated; the security page counts moved (156 to 178 findings across 116 to 124 repositories securing 5.7M to 6.0M stars), the $aeon Bankr token links re-confirmed in the README, the HN footprint re-confirmed still empty, and the counters refreshed (310 to 318 forks, 1,578 to 1,598 commits, pushed 2026-11-28 with the default branch's head dated the same day).
 - 2026-12-02 - Volatile refresh after the 2026-12-01 push and release signals, and the single-release claim broke: v0.1.1 (2026-12-01) is a security-fix release closing GHSA-9fm5-78hq-cp9j (medium), where a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs, so installers now never replace a skill from another source and an unknown skill folder must be removed by hand before reinstalling; the counters refreshed (318 to 322 forks, 1,598 to 1,605 commits, pushed 2026-12-01 with the default branch's head dated the same day).
+- 2026-12-04 - Fully re-verified in rotation with every cited URL re-fetched after the docs site moved its detail pages off the landing page: the claims the landing page carried now sit on its sub-pages (scheduling, self-healing, harnesses, authentication, notifications, reactive triggers, chains, security), cited line by line; the crypto caution re-grounded because the wallet address, the onchain fund-moving skills, and the Uniswap v4 hook fee are gone from the README, the skill-packs page, and the homepage, leaving the README's $AEON on Bankr button and the Bankr gateway; the "no approval loops" quote replaced by the README's current wording; the gateway count corrected to ten supported model providers, eight of them gateways; the per-run auto-merge cap, the success-rate and last-status trigger list, and the score-gated chain routing dropped as no longer on their pages; the bus-factor caution and the repository reference corrected from one tagged release to two; the security page's counts refreshed (170 fixes, 124 repositories, 6.0M stars); the counters refreshed (322 to 325 forks, 1,605 to 1,608 commits, pushed 2026-12-03).
 
 ## See also
 
@@ -95,12 +96,21 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 
 ## References
 
-- https://github.com/aeonfun/aeon - repository scale, template deployment model, MIT license, single release, founder line, as of 2026-10-08 (counters re-verified 2026-11-25)
-- https://www.aeon.fun/docs - architecture, the 93-skill catalog, the 30-minute default scheduler tick, reactive triggers, chains, harnesses, and gateways (re-fetched 2026-11-22)
-- https://www.aeon.fun/security - the self-reported vulnerability-disclosure record (178 findings, 124 repositories, 6.0M stars, counts re-fetched 2026-11-29)
-- https://aaronjmars.com - the founder's own description of Aeon, MiroShark, and Hyperstitions (re-fetched 2026-11-22)
-- https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search that returned no hits on the project, as of 2026-11-22
-- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 322 forks, 1,605 commits, pushed 2026-12-01; re-verified 2026-12-02) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-02)
-- https://api.github.com/repos/aeonfun/aeon/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (fetched via the API 2026-12-02)
-- https://api.github.com/repos/aeonfun/aeon/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (fetched via the API 2026-12-02)
-- https://raw.githubusercontent.com/aeonfun/aeon/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (fetched 2026-11-29)
+- https://github.com/aeonfun/aeon - repository scale, template deployment model, MIT license, the 93-skill count, the classic PAT line, and the $AEON on Bankr button of its README, two tagged releases, founder line, as of 2026-10-08 (counters re-verified 2026-12-04)
+- https://www.aeon.fun/docs - the documentation hub, a short overview since its detail pages moved to sub-pages, each cited below (re-fetched 2026-12-04)
+- https://www.aeon.fun/docs/scheduling - the scheduler workflow ticking every 30 minutes at off-peak minutes (11,41 * * * *) by default and dispatching due skills in parallel (fetched 2026-12-04)
+- https://www.aeon.fun/docs/self-healing - Haiku scoring every run 1-5, internal issue filing, automated fix PRs, the 3-consecutive-failure trigger, and the auto-merge skill's safety policy (fetched 2026-12-04)
+- https://www.aeon.fun/docs/harnesses - ten coding-agent CLIs behind one run contract and the cross-harness parity section (fetched 2026-12-04)
+- https://www.aeon.fun/docs/auth - ten supported providers: Claude subscription OAuth, Anthropic API keys, eight LLM gateways including Bankr, and cross-repo GitHub PATs (fetched 2026-12-04)
+- https://www.aeon.fun/docs/notifications - Telegram, Discord, Slack, Email, and Buzz delivery, Telegram slash commands, and webhook delivery (fetched 2026-12-04)
+- https://www.aeon.fun/docs/reactive - reactive triggers on cron-state.json conditions such as consecutive failures or status changes (fetched 2026-12-04)
+- https://www.aeon.fun/docs/chains - skill chains as pipelines with parallel upstream skills feeding downstream consumers (fetched 2026-12-04)
+- https://www.aeon.fun/docs/security - read-only runs inside a Linux bwrap read-only root filesystem with write, git, and gh tools stripped (fetched 2026-12-04)
+- https://www.aeon.fun/security - the self-reported vulnerability-disclosure record (170 fixes shipped, 124 repositories, 6.0M stars, 14 published CVEs, counts re-fetched 2026-12-04)
+- https://aaronjmars.com - the founder's own description of Aeon, MiroShark, and Hyperstitions (re-fetched 2026-12-04)
+- https://www.aeon.fun/llms.txt - the documentation index for agents: 93 skills run in GitHub Actions with self-healing loops, no hosted runtime, and a not-affiliated disclaimer against the AEON payments network (fetched 2026-12-04)
+- https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search that returned no hits on the project, as of 2026-12-04
+- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 325 forks, 1,608 commits, pushed 2026-12-03; re-verified 2026-12-04) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-04)
+- https://api.github.com/repos/aeonfun/aeon/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (re-fetched via the API 2026-12-04)
+- https://api.github.com/repos/aeonfun/aeon/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (re-fetched via the API 2026-12-04)
+- https://raw.githubusercontent.com/aeonfun/aeon/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (re-fetched 2026-12-04)
