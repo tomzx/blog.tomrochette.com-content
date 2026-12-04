@@ -1,9 +1,9 @@
 ---
 title: Archcore
 created: 2026-10-21
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, context-engineering, decision-records, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, context-engineering, decision-records, open-source, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers who want a project's specs, decisions, and rules enforced on coding agents across several harnesses,
@@ -24,7 +24,7 @@ Documents carry their type in the filename (`rate-limiting.spec.md`, `token-buck
 
 ## Status
 
-Active and young: 71 stars and 13 forks since creation on 2026-04-05, pushed 2026-11-30, Apache-2.0, with v0.15.10 (2026-11-30) the newest: a Falsification section in prd with an advisory label check, the plugin's falsification contract, missing dispute edge check, and evidence quote dedup, Falsification placeholders required in the prd template, and the Falsification ADR accepted, extending the train past v0.15.5 with v0.15.6 (2026-11-17: the session store resolved from the nearest initialized .archcore/ above the session folder, and only init_project creating a store), v0.15.7 (the new `archcore check` command, with review's mechanical claims routed through it), v0.15.8 (proof-tracked plans, where a checked task carries a pinned proof and session start shows plan progress), and v0.15.9 (the plugin stating the proof-tracked task form where plan writes a plan and review judges one), on top of a six-release train that ran v0.15.0 through v0.15.5 on November 2 to 7 (v0.15.0 made global sources a read policy written through their project and gave every MCP tool and hook an explicit per-call project target, v0.15.1 removes hung plans in one batch on every review, v0.15.2 planned the Antigravity, Pi, Hermes, OpenClaw, and JetBrains host integrations and fixed OpenCode 2.x plugin-update authorization, v0.15.3 moved the CLI to Go 1.26.10 with Charm v2 and validates a post-tool-use write in the project the server served, v0.15.4 hardened the CLI's write paths and synced the Copilot and Codex agent copies with the list_relations wording, and v0.15.5 fixed the document-search path limit, rejecting a negative limit under search_documents for_path and stating that for_path ignores limit), following the v0.14.x line that landed the OpenCode plugin package and the spec body-cap fix, as of 2026-12-02 (GitHub API).
+Active and young: 71 stars and 13 forks since creation on 2026-04-05, pushed 2026-12-03, Apache-2.0, with v0.15.11 (2026-12-03) the newest: `archcore check` turned into a merge gate that exits 1 when the current branch added a blocking finding (a citation of a path that does not resolve, a line anchor, an absolute path from someone's machine, or a draft plan whose tasks are all done), with the JSON gaining `new`, `new_totals`, and `base`, the base branch chosen automatically, every finding counting as new in a repository with no remote, and plugin 0.15.10 and older told to update alongside the CLI, on top of v0.15.10 (2026-11-30): a Falsification section in prd with an advisory label check, the plugin's falsification contract, missing dispute edge check, and evidence quote dedup, Falsification placeholders required in the prd template, and the Falsification ADR accepted, extending the train past v0.15.5 with v0.15.6 (2026-11-17: the session store resolved from the nearest initialized .archcore/ above the session folder, and only init_project creating a store), v0.15.7 (the new `archcore check` command, with review's mechanical claims routed through it), v0.15.8 (proof-tracked plans, where a checked task carries a pinned proof and session start shows plan progress), and v0.15.9 (the plugin stating the proof-tracked task form where plan writes a plan and review judges one), on top of a six-release train that ran v0.15.0 through v0.15.5 on November 2 to 7 (v0.15.0 made global sources a read policy written through their project and gave every MCP tool and hook an explicit per-call project target, v0.15.1 removes hung plans in one batch on every review, v0.15.2 planned the Antigravity, Pi, Hermes, OpenClaw, and JetBrains host integrations and fixed OpenCode 2.x plugin-update authorization, v0.15.3 moved the CLI to Go 1.26.10 with Charm v2 and validates a post-tool-use write in the project the server served, v0.15.4 hardened the CLI's write paths and synced the Copilot and Codex agent copies with the list_relations wording, and v0.15.5 fixed the document-search path limit, rejecting a negative limit under search_documents for_path and stating that for_path ignores limit), following the v0.14.x line that landed the OpenCode plugin package and the spec body-cap fix, as of 2026-12-04 (GitHub API).
 The CLI is written in Go, per the project's own v0.15.3 release notes, README Go 1.26+ badge, and dev-branch source tree (328 Go files); the default main branch carries the TypeScript plugins and docs, which is what its earlier language stats alone showed.
 
 <picture>
@@ -53,7 +53,7 @@ It entered this category's scan as the skills worker's 2026-10-20 cross-category
 ## Pricing
 
 Free and open source under Apache-2.0.
-No paid tier is published anywhere in the repo, site, or docs, as of 2026-10-21.
+No paid tier is published anywhere in the repo, site, or docs, as of 2026-12-04 (the site's structured data offers the software at $0).
 
 ## Compared to
 
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: naming the guilty side (code-wrong or spec
 - 2026-11-15 - Rotation re-verification of every cited source (all alive): the release train stands at v0.15.5 with the repository pushed 2026-11-07, and the HN footprint still holds only unrelated ARM hits; meaning otherwise unchanged.
 - 2026-11-21 - Recorded the v0.15.6 through v0.15.9 releases (2026-11-17 to 19: the session store resolved from the nearest initialized .archcore/ above the session folder, the new archcore check command routing review's mechanical claims through it, and proof-tracked plans whose checked tasks carry pinned proofs with plan progress on session start).
 - 2026-12-02 - Recorded the v0.15.10 release (2026-11-30: a Falsification section in prd with an advisory label check, the plugin's falsification contract with a missing dispute edge check and evidence quote dedup, Falsification placeholders required in the prd template, and the Falsification ADR accepted) and refreshed the status date.
+- 2026-12-04 - Rotation re-verification of every cited source (all alive): recorded the v0.15.11 release (2026-12-03: `archcore check` as a merge gate exiting 1 on a blocking finding the branch added, with `new`, `new_totals`, and `base` in its JSON, an automatic base branch, and plugin 0.15.10 and older updated alongside the CLI), the org still at 8 public repositories, the default branch still TypeScript and Shell, the four commands and the import path standing on the site and docs, and the HN footprint still holding only unrelated ARM hits.
 
 ## See also
 
@@ -95,5 +96,5 @@ The disagreeable claim I will defend: naming the guilty side (code-wrong or spec
 - https://archcore.ai/ - the project site: positioning, install script, integrations list, and the code-wrong/spec-wrong framing
 - https://docs.archcore.ai/guides/commands/ - the command reference: typed documents, plugin hosts, MCP access, CLI split
 - https://archcore.ai/how-to-use/ - the MCP-plus-hooks connection model and the CLAUDE.md/AGENTS.md import path
-- https://api.github.com/repos/archcore-ai/archcore/releases - the release train through v0.15.10 (2026-11-30), fetched 2026-12-02
+- https://api.github.com/repos/archcore-ai/archcore/releases - the release train through v0.15.11 (2026-12-03), fetched 2026-12-04
 - https://hn.algolia.com/api/v1/search?query=archcore&hitsPerPage=5 - the footprint check: no thread about the product, only unrelated ARM hits
