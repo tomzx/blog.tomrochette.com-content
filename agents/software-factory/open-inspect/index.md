@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-02, MIT, per the GitHub API as of 2026-12-02.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-03, MIT, per the GitHub API as of 2026-12-04.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-02, 
 The missing community footprint is itself the signal this note states, and the documentation is the counterweight: the security model, getting-started, and setup guides read as production runbooks, down to credential scoping, enforcement modes, and break-glass read paths.
 Main moved after the 2026-11-22 reading, with no release tag: since 2026-11-23 a personal access token can start and steer a session through the MCP server's `get_session`, `create_session`, and `send_prompt` (stopping, archiving, and pull request creation still refuse tokens), a Slack routing rule can start a session with no repository (2026-11-24), and Cloudflare Workers deploy separately from Terraform, per the changelog.
 **Main's 2026-11-29 to 2026-12-02 batch (still no release tag) builds the hosted MCP series and the model layer: clients sign in with OAuth (hosted MCP, part 3 of 6) and can stop, archive, rename, and read child sessions from MCP (part 2 of 6), a new GitHub event cancels the automation run in progress and PR-event runs post a commit status, a model provider catalog with reported connection status replaces hard-coded providers (parts 1 and 2 of 8), spend is charted per day by source, Haiku 5.5 and new models arrive with retired ones removed, and the web app runs on the EC2 instance as an opt-in container, per the changelog and commit history.**
+**Main's 2026-12-02 and 2026-12-03 batch (still no release tag) continues both series: a remote MCP server using each user's OAuth connection needs only its URL, the issuer and resource read from the server's own metadata (changelog, 2026-12-03), hosted MCP part 4 of 6 marks apps' tokens in Access tokens, MCP exposes cost and reliability analytics with a Reliability tab for failed turns and 30 days of spend and failures shown per automation, Claude subagent tokens count toward turn usage, and sandboxes move to agent-browser 0.45.0, per the changelog and commit history.**
 
 ## Strengths
 
@@ -77,6 +78,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched (repository, getting-started guide, releases API, the Ramp builders post, and the Hacker News search) with no dead source; pushed date refreshed to 2026-11-24, the release list still empty, and the zero-coverage reading holding (seven unrelated hits); recorded the unreleased 2026-11-23 and 2026-11-24 additions from the changelog: token-driven session start and steering through the MCP server, Slack routing rules that start sessions with no repository, and a separate Cloudflare Worker deploy step.
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-27, the release list still empty, and the unreleased 2026-11-25 to 2026-11-27 additions recorded from the commit history (MCP tools served from the control plane at /mcp, the first of a hosted-MCP series, a per-automation time budget override, bounded concurrent runs per automation, and cancelling an in-flight review when a new one starts); no material change.
 - 2026-12-02 - Volatile re-verification: pushed date refreshed to 2026-12-02, the release list still empty, and the unreleased 2026-11-29 to 2026-12-02 additions recorded from the changelog and commit history (hosted MCP OAuth sign-in and session controls, a new GitHub event cancelling the run in progress, commit statuses from PR-event runs, a model provider catalog with connection status, spend per day by source, Haiku 5.5 and new models, the web app on EC2 as an opt-in container); no change to the loop.
+- 2026-12-04 - Volatile re-verification: pushed date refreshed to 2026-12-03, the release list still empty, and the 2026-12-02 and 2026-12-03 additions recorded from the changelog and commit history (OAuth issuer and resource discovery for remote MCP servers, hosted MCP part 4 of 6, cost and reliability analytics in MCP with a Reliability tab and 30-day spend and failure views, Claude subagent tokens in turn usage, agent-browser 0.45.0 in sandboxes); no loop change.
 
 ## See also
 

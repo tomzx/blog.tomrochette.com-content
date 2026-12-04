@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -21,7 +21,7 @@ The core is Apache-2.0 with integrations across source control, CI, cloud, obser
 
 ## Status
 
-Active: 7,709 stars as of 2026-10-14, 726 forks and 411 open issues as of 2026-12-02, pushed 2026-12-02, with v1.1.0 released 2026-12-02 as the second stable platform tag, cli/v1.1.0 a new CLI component tag beside runner v0.2.1 and fleet-manager v0.1.7, and main's newest commit the 2026-12-02 Codex-owner workspace sync fix (#9720) already unreleased past the tag, per the GitHub API as of 2026-12-02.
+Active: 7,709 stars as of 2026-10-14, 727 forks and 450 open issues as of 2026-12-04, pushed 2026-12-04, with v1.1.0 released 2026-12-02 as the second stable platform tag, cli/v1.1.0 a new CLI component tag beside runner v0.2.1 and fleet-manager v0.1.7, and main's newest commit the 2026-12-03 fix hiding pull request feedback from stage active runs (#9797), unreleased past the tag, per the GitHub API as of 2026-12-04.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superplanehq/superplane&type=date&theme=dark&legend=top-left" />
@@ -32,6 +32,7 @@ Active: 7,709 stars as of 2026-10-14, 726 forks and 411 open issues as of 2026-1
 **The positioning pivoted and the release story closed its loop: the January 2026 Show HN launched it as an open source DevOps control plane (21 points), the component train began as prereleases on 2026-10-13 and 2026-10-14 and moved past RC to stable runner tags at v0.2.1 beside fleet-manager v0.1.2 through v0.1.6, all published as container images, and v1.0.0 shipped 2026-10-27 as the first stable release, after an RC train that ran from v1.0.0-rc1 (2026-10-16) through rc9 in eleven days with a first CLI component at cli/v1.0.0-rc1 (2026-10-19).**
 **v1.1.0 (2026-12-02), the second stable platform tag, lands the formerly unreleased batch as shipped features: Factory as Code with workspace stages and automations held as YAML under `.superplane/`, edited on the board or exported, planned, and applied through the CLI and GitHub sync with automation IDs, run history, and schedules kept; custom automations with no organization opt-in that run manually, on a schedule, from webhooks (intake now generally available), or from task, workspace, or mixed triggers; custom board stages with inline rename and auto-advance; multi-repository tasks by default across GitHub and Bitbucket; a personal ChatGPT subscription for Codex runs with quota windows and remaining monthly credits shown in Settings; organization single sign-on through one OpenID Connect connection with SCIM 2.0 provisioning under an SSO license grant; and GitHub Enterprise Cloud on ghe.com with licensed Enterprise features granted per organization.**
 Its notes frame the loop this note reads it under: a task starts in Backlog, Implement runs the agent, Verify addresses pull request comments and status checks and re-runs failed checks with agent feedback, and the task reaches Done when the pull request merges.
+The unreleased batch after v1.1.0 (commits of 2026-12-02 and 2026-12-03, no release past the tag) builds on it: an Update docs stage for Codex moved after Verify, Codex assignment with reusable rotation, automation runs shown inline in the task popup and on factory stages, fleet selection for automations, YAML-managed factory settings read-only with owners and connections kept out of workspace YAML, GPT-6.2 offered for Codex subscriptions, and MCP credentials revoked on a password change, per the commit history.
 The repository now carries the software-factory topic and the website and docs sell one-shot routine engineering, which is the frame this note reads it under.
 
 ## Strengths
@@ -90,6 +91,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-11-21 - Volatile re-verification: pushed date and counts refreshed (712 forks, 296 open issues), the newest main commit now the 2026-11-20 subscription-models fix for custom automations (unreleased), no release past fleet-manager v0.1.7, and the pricing page re-fetched unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom); no material change.
 - 2026-11-29 - Volatile re-verification: pushed date and counts refreshed (721 forks, 327 open issues), main's newest commit the 2026-11-27 custom-automation restoration, and the unreleased 2026-11-25 to 2026-11-27 batch recorded (factory configuration as code, workspace webhooks and webhook intake, custom automations and stages, runners moving tasks between stages, an implementation-correctness check before merge, manual factory PR merging removed); no release past fleet-manager v0.1.7 and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom).
 - 2026-12-02 - Recorded v1.1.0 (2026-12-02), the second stable platform tag: Factory as Code with workspace stages and automations as YAML under `.superplane/` applied through the CLI or GitHub sync, custom automations and custom board stages, generally available webhook intake, multi-repository tasks by default, personal ChatGPT subscriptions for Codex runs, OIDC plus SCIM single sign-on under an SSO license grant, and GitHub Enterprise Cloud support with per-organization Enterprise licensing; the only-stable-tag caution rewritten around the two-tag train with cli/v1.1.0 the newest component tag; resolved the preflight's unknown-license finding by reading the LICENSE file (Apache-2.0 with the `/ee` directory under the SuperPlane Enterprise Edition License) and marking its Reference line; counts refreshed (726 forks, 411 open issues), pushed date 2026-12-02, and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50 per user, Enterprise custom).
+- 2026-12-04 - Volatile re-verification: pushed date and counts refreshed (727 forks, 450 open issues), main's newest commit the 2026-12-03 fix hiding pull request feedback from stage active runs (#9797), and the unreleased batch after v1.1.0 recorded (an Update docs stage and reusable-rotation assignment for Codex, automation runs on factory stages and in the task popup, read-only YAML-managed factory settings, fleet selection for automations, GPT-6.2 for Codex subscriptions, MCP credentials revoked on password change); no release past v1.1.0; the pricing page re-fetched unchanged (Starter $20 per organization per month up to 10 seats, Team $50 per user per month, Enterprise custom).
 
 ## See also
 

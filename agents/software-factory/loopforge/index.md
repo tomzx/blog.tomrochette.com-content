@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 875 forks and 595 open issues as of 2026-12-02, since creation on 2026-07-28, pushed 2026-12-02, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 885 forks and 624 open issues as of 2026-12-04, since creation on 2026-07-28, pushed 2026-12-04, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -39,6 +39,7 @@ v0.4.2 (2026-11-23) brings pure-AI decisions with custom CLI or API reviewers to
 **v0.4.3 (2026-11-26) renames the SOP to LOOP across the product (Sub-LOOP nodes, the LOOP designer, built-in LOOPs) and ships what main carried on 2026-11-25: project-scoped sandbox credentials, shared execution machines with separate CLI model catalogs, Feishu and DingTalk chat bots with web-confirmed writes, and tokens for generic HTTP repositories, beside native sandboxes with per-machine repository caches; the same cycle marks LoopForge Local legacy.**
 Main past it (unreleased, 2026-11-27 to 2026-11-29) binds knowledge MCP services to workflow nodes and chat sessions, configures privileged Docker sandboxes from settings (off by default, a deliberate trust expansion for machines whose users are trusted), enables cgroup v2 delegation in privileged sandboxes, and spends most of its commits completing the English interface, per the commit history and deployment doc.
 The 2026-11-30 to 2026-12-02 unreleased batch (65 commits on main) adds conditional routing to workflows (PR #398), cron jobs that first fire at their first scheduled occurrence, online workspace root changes for runners, the GitHub CLI bundled in the default Docker images, `/api/assistant/tasks` marked legacy in favor of schedule-jobs, and member account disable and enable, with more English-interface completion, per the commit history.
+The 2026-12-02 to 2026-12-04 unreleased batch (48 commits on main, v0.4.3 still the newest tag) adds a conversation turn outline navigator to chat (PR #1762), a preflight of auto-shared assets and blockers before a shared schedule publishes (PR #1773), clarification agreed in a conversation carried into the LOOP run (PR #1777), the assistant's 200-message conversation limit removed (PR #1744), directly bound roles shared with a LOOP and role unshare guarded (PR #1741), multiple frontend repositories for previews (PR #1643), idle sandboxes reclaimed after checkpoint failures (PR #1776), an earlier owner's agent stopped in the Docker sandbox before a taken-over run resumes (PR #1801), and the 2026-12-02 LOOP approval, execution machine, and project credentials batch (#1692) reverted the next day (PR #1774), per the commit history.
 
 ## Strengths
 
@@ -79,6 +80,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-11-25 - Recorded v0.4.2 (2026-11-23: assisted approval review with pure-AI decisions and custom CLI or API reviewers) as the newest tag and the unreleased main batch after it (project-scoped sandbox credentials, shared execution machines with separate CLI model catalogs, Feishu and DingTalk chat bots with web-confirmed writes, generic HTTP repository tokens); pushed date refreshed to 2026-11-25.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the deployment doc, the releases API, the product site, the explainx review, the HN search, and the varun1505 list) with no dead source; recorded v0.4.3 (2026-11-26) renaming the SOP to LOOP across the product and shipping the 2026-11-25 unreleased batch (project-scoped sandbox credentials, shared execution machines, the Feishu and DingTalk bots, generic HTTP repository tokens, native sandboxes), LoopForge Local marked legacy, the chat path's `mode=direct` merge into a shared branch, and the unreleased main batch after it (knowledge MCP services bound to nodes and sessions, privileged sandboxes configurable from settings, cgroup v2 delegation, English-interface completion); the note's vocabulary moved from SOP to LOOP and a direct-merge caution added; pushed date refreshed to 2026-11-29.
 - 2026-12-02 - Volatile re-verification: counts refreshed (875 forks, 595 open issues), pushed date 2026-12-02, and the unreleased 2026-11-30 to 2026-12-02 batch recorded (conditional workflow routing, cron first-fire at the first scheduled occurrence, online workspace root changes, the GitHub CLI bundled in the default Docker images, `/api/assistant/tasks` marked legacy, member account disable and enable) with no release past v0.4.3; resolved the preflight's unknown-license finding by reading the LICENSE file (MIT terms headed by the third-party-components notice) and marking its Reference line.
+- 2026-12-04 - Volatile re-verification: counts refreshed (885 forks, 624 open issues), pushed date 2026-12-04, and the unreleased 2026-12-02 to 2026-12-04 batch recorded (a conversation turn outline navigator, shared-schedule preflight, the 200-message conversation limit removed, multiple frontend repositories for previews, sandbox reclamation and take-over fixes, and the #1692 approval, execution machine, and project credentials batch reverted); v0.4.3 still the newest tag.
 
 ## See also
 

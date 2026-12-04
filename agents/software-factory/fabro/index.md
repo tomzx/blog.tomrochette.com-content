@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -21,7 +21,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-11-23 (no commit on main since 2026-11-21, the push a side branch), per the GitHub API as of 2026-12-02.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-11-23 (main's newest commit dated 2026-11-20, the push a side branch), per the GitHub API as of 2026-12-04.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -29,7 +29,7 @@ Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&legend=top-left" />
 </picture>
 
-**Every tagged release is a nightly prerelease (v0.423.0-nightly.0 of 2026-11-20 the newest), the Homebrew tap serves fabro-nightly, and no stable release exists.**
+**Every release since June 2026 is a nightly prerelease (v0.423.0-nightly.0 of 2026-11-20 still the newest, as of 2026-12-04), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
 The independent footprint is two self-submitted Show HN threads at 7 and 6 points, where the author names Stripe's Minions and Factory.ai Droids as the analogs and positions Fabro as the open, own-your-toolchain alternative.
 
 ## Strengths
@@ -41,7 +41,7 @@ The independent footprint is two self-submitted Show HN threads at 7 and 6 point
 
 ## Cautions
 
-- **Nightly-only distribution**: no stable tag exists, so production users track a moving prerelease train.
+- **Nightly-only distribution**: the newest full release is v0.254.0 (2026-06-04) and every release since is a nightly prerelease, so production users track a moving prerelease train.
 - Thin independent footprint: two self-submitted single-digit threads and no third-party evaluation.
 - Cloud isolation means a Daytona dependency, and local runs give it up.
 - The DOT dialect is Fabro-specific, so a team's accumulated graph library is process lock-in.
@@ -75,6 +75,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-11-21 - Volatile re-verification: pushed date refreshed to 2026-11-20 and the nightly train at v0.423.0-nightly.0 (2026-11-20); no material change.
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-23 (a side-branch push, main quiet since 2026-11-21) and the nightly train still at v0.423.0-nightly.0 (2026-11-20); no material change.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) and all claims confirmed, including the nightly-only train (v0.423.0-nightly.0 still the newest tag, main unchanged), the pushed date (2026-11-23, a side-branch push), and the two self-submitted 7 and 6 point threads; no material change.
+- 2026-12-04 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source; corrected the nightly-only claim (the releases API marks 11 releases from v0.5.0 through v0.254.0 of 2026-06-04 as full releases, with every release since a nightly prerelease, v0.423.0-nightly.0 of 2026-11-20 still the newest tag and main unchanged), with main's quiet date read as its HEAD commit's 2026-11-20 (the earlier line said 2026-11-21), the pushed date (2026-11-23, a side-branch push), and the two self-submitted 7 and 6 point threads confirmed.
 
 ## See also
 
@@ -88,6 +89,6 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - https://github.com/fabro-sh/fabro - repository, feature table, example workflow, install methods, and license
 - https://docs.fabro.sh/getting-started/why-fabro - the problem framing, the DOT-graph model, and the verification layers
 - https://news.ycombinator.com/item?id=47652404 - the author's launch thread, analogs, and positioning
-- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train, v0.423.0-nightly.0 still newest as of 2026-12-02
+- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.423.0-nightly.0 still newest as of 2026-12-04
 - https://hn.algolia.com/api/v1/search?query=fabro&tags=story - the thin independent-discussion footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note
