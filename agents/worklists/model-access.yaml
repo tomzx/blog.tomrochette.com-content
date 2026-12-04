@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-04
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-02
+    last_checked: 2026-12-04
 # 40 most recent digest lines here (156 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-03 | cross-category | a Wayback CDX range query can take 45 seconds and read ERR or 503 inside a batched liveness pass, so a web.archive.org finding is retried solo before a source is called dead | trackers-and-leaderboards' five ai-release-tracker preflight findings and the livebench capture-inventory line all answered 200 on solo retries on 2026-12-03"
