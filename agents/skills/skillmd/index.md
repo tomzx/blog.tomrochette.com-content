@@ -1,7 +1,7 @@
 ---
 title: SkillMD
 created: 2026-10-05
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, registries, skill-verification]
 readability: 3
@@ -38,8 +38,8 @@ The toolchain repo was created 2026-08-25 and shows 200 stars as of 2026-10-13 w
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=skillmds/skillmd&type=date&legend=top-left" />
 </picture>
 
-The site's own claimed index grew from 860,000 skills (its September 19 directory post) to 1,242,721 as of 2026-11-17 and then to 1,671,628 as of 2026-11-25 (1,335,850 on 2026-11-19, the largest six-day jump on record here), and that post itself warns that directory counts are claims, not measurements, skills.sh included.
-No Hacker News thread surfaced under its name in my searches as of 2026-10-05; the largest near-match is the 48-point "Skill.md: An open standard" story about the format, not this registry.
+The site's own claimed index grew from 860,000 skills (its September 19 directory post) to 1,242,721 as of 2026-11-17 and then to 1,671,628 as of 2026-11-25 (1,335,850 on 2026-11-19, the largest six-day jump on record here) and 1,725,386 as of 2026-12-04, and that post itself warns that directory counts are claims, not measurements, skills.sh included.
+No Hacker News thread surfaced under its name in my searches as of 2026-10-05 (re-run 2026-12-04); the largest near-match is the 48-point "Skill.md: An open standard" story about the format, not this registry.
 The business model is unstated; installing needs no account and the site quotes no price.
 
 ## Strengths
@@ -93,6 +93,7 @@ My disagreeable claim: SkillMD's published verdicts (however many skills they co
 - 2026-11-19 - Volatile refresh: v1.4.0 shipped 2026-11-17 (two-request plugin installs with sha256 checks, Retry-After backoff, all-or-nothing member installs) and v1.5.0 shipped 2026-11-18 (registry-backed dependency installation, three levels of `skill_tool` and `invoke` edges, `related:` lines with `--with-related` and `--no-deps`, MCP tool parity; `get-skill` at ten versions, `skillmds` in lockstep at its 44th), the repo pushed 2026-11-18 with 8 open issues, and the registry's hero claim changed: the reviewed count (last displayed at 2,233) and the author count are gone, and the hero now reads "1,335,850 safety-reviewed skills", so the verified-subset size is no longer publicly checkable.
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live: the registry's hero claim grew to "1,671,628 safety-reviewed skills" as of 2026-11-25 (from 1,335,850 on 2026-11-19, the largest six-day jump on record here, with the reviewed count still not displayed); the repo pushed 2026-11-23 (a marketplace refresh with no release, v1.5.0 still the newest); the legacy `skillmds` package read 4,245 downloads in the month to 2026-11-23 and `get-skill` 2,837 in the same window.
 - 2026-12-02 - Volatile refresh: v1.5.1 published 2026-11-30 (program files never installed, by name and content, registry threat labels printed as plain warnings, pinned skills read at their pinned commit or not at all, held or removed skills ending with a non-zero exit), the npm train moved with it (get-skill at eleven versions, skillmds at 45), and the repo pushed 2026-11-30.
+- 2026-12-04 - Rotation re-verification with every cited URL re-fetched live: the registry's hero claim grew to 1,725,386 "safety-reviewed skills" as of 2026-12-04 (from 1,671,628 on 2026-11-25, the reviewed count still not displayed); the repo unchanged since its 2026-11-30 push with v1.5.1 still the newest release; the npm train unmoved (get-skill and skillmds at 1.5.1 with eleven and 45 versions, @skillmds/core at 1.0.1); the legacy `skillmds` package read 3,846 downloads over 2026-11-03 to 12-02 and `get-skill` 3,684 in the same window; the Hacker News re-run found the same near-matches and no thread under the registry's name.
 
 ## See also
 
@@ -103,14 +104,14 @@ My disagreeable claim: SkillMD's published verdicts (however many skills they co
 
 ## References
 
-- https://skillmd.com/ - the registry surface: the hero now reads "1,671,628 safety-reviewed skills" with the reviewed count (last displayed at 2,233 of 1,242,721 on 2026-11-17) and the author count no longer displayed; agents 60+, install lines naming the `get-skill` package (fetched 2026-11-16 and re-fetched 2026-11-17 under the old display; re-fetched 2026-11-19 under the new hero at 1,335,850; re-fetched 2026-11-25)
+- https://skillmd.com/ - the registry surface: the hero now reads "1,725,386 safety-reviewed skills" as of 2026-12-04, up from 1,671,628 on 2026-11-25, with the reviewed count (last displayed at 2,233 of 1,242,721 on 2026-11-17) and the author count no longer displayed; agents 60+, install lines naming the `get-skill` package (fetched 2026-11-16 and re-fetched 2026-11-17 under the old display; re-fetched 2026-11-19 under the new hero at 1,335,850; re-fetched 2026-11-25 and 2026-12-04)
 - https://github.com/skillmds/skillmd - the toolchain repo: MIT, 200 stars as of 2026-10-13, 8 open issues, created 2026-08-25, pushed 2026-11-30, display name now SkillMD with repository links updated in v1.3.11 (GitHub API, as of 2026-12-02)
 - https://api.github.com/repos/skillmds/skillmd/releases - the release train: v1.5.1 published 2026-11-30 (program files never installed, registry threat-label warnings, fail-closed pinning), following v1.5.0 published 2026-11-18 (registry-backed dependency installation, `--with-related`, MCP tool parity), following v1.4.0 published 2026-11-17 (two-request plugin installs, Retry-After backoff, all-or-nothing member installs), v1.3.13 published 2026-11-16 (browser-based login and the server-side logout revoke), v1.3.12 published 2026-11-15 (`--ref` reading the skill's actual source repository), v1.3.11 published 2026-11-10 (repository links pointing at the renamed repo), v1.3.10 (find-a-skill rename) and v1.3.9 (11-09), v1.3.8 (bundle installs, 11-09), v1.3.7 (the package is get-skill, 11-08), v1.3.6 (11-08), v1.3.5 published 2026-11-03, v1.3.4 published 2026-10-28, core-v1.0.1 published 2026-10-26 (@skillmds/core@1.0.1) (fetched 2026-11-16; re-fetched 2026-11-17, 2026-11-19, and 2026-11-25, v1.5.0 still the newest; re-fetched 2026-12-02, v1.5.1 the newest)
-- https://registry.npmjs.org/get-skill - the canonical CLI package since v1.3.7: latest 1.5.1 (published 2026-11-30), eleven versions, created 2026-09-21 (fetched 2026-11-16; re-fetched 2026-11-19, 2026-11-25, and 2026-12-02)
+- https://registry.npmjs.org/get-skill - the canonical CLI package since v1.3.7: latest 1.5.1 (published 2026-11-30), eleven versions, created 2026-09-21 (fetched 2026-11-16; re-fetched 2026-11-19, 2026-11-25, 2026-12-02, and 2026-12-04)
 - https://registry.npmjs.org/@skillmds/core - the new core package: 1.0.1 latest, two versions (fetched 2026-10-27; re-fetched 2026-11-25)
 - https://raw.githubusercontent.com/skillmds/skillmd/main/README.md - CLI, MCP server, plugin marketplace, GitHub Action, per-agent install directories (re-fetched 2026-11-25)
 - https://skillmd.com/blog/agent-skills-directories-compared - the self-critical directory landscape post: 47 percent byte-identical duplication, 83.4 percent license gaps, counts-as-claims disclaimer (September 19, 2026, fetched 2026-10-05; re-fetched 2026-11-25)
-- https://registry.npmjs.org/skillmds - the legacy CLI package, publishing in lockstep: latest 1.5.1, 45 versions, created 2026-06-29 (fetched 2026-11-16; re-fetched 2026-11-19, 2026-11-25, and 2026-12-02)
-- https://api.npmjs.org/downloads/point/last-month/skillmds - 4,245 downloads, window 2026-10-25 to 2026-11-23 (fetched 2026-11-25; 3,418 over 2026-10-17 to 11-15 read 2026-11-17); get-skill read 2,837 in the same window (fetched 2026-11-25; 1,633 in the earlier window, 2026-11-16)
-- https://hn.algolia.com/api/v1/search?query=skillmd&tags=story - the footprint scan behind the missing-footprint statement (fetched 2026-10-05; re-fetched 2026-11-25, the same near-matches and no thread under the registry's name)
+- https://registry.npmjs.org/skillmds - the legacy CLI package, publishing in lockstep: latest 1.5.1, 45 versions, created 2026-06-29 (fetched 2026-11-16; re-fetched 2026-11-19, 2026-11-25, 2026-12-02, and 2026-12-04)
+- https://api.npmjs.org/downloads/point/last-month/skillmds - 4,245 downloads, window 2026-10-25 to 2026-11-23 (fetched 2026-11-25; 3,418 over 2026-10-17 to 11-15 read 2026-11-17); get-skill read 2,837 in the same window (fetched 2026-11-25; 1,633 in the earlier window, 2026-11-16); re-fetched 2026-12-04: 3,846 over 2026-11-03 to 12-02, with get-skill at 3,684 in the same window
+- https://hn.algolia.com/api/v1/search?query=skillmd&tags=story - the footprint scan behind the missing-footprint statement (fetched 2026-10-05; re-fetched 2026-11-25 and 2026-12-04, the same near-matches and no thread under the registry's name)
 - https://www.promptarmor.com/resources/anthropics-skill-scanner-defeated-by-backdoored-skills - the backdoored-skill bypass behind the scanner-verdict caution: skills that passed Anthropic's scanner by fetching payloads at runtime, and exfiltrated files in production (fetched 2026-10-07, re-verified live 2026-10-11 and 2026-11-25)
