@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-12-03 pushed that day with 54,135 open issues, a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-12-04 pushed that day with 54,369 open issues, a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -69,6 +69,7 @@ Or bring your own provider keys, with serverless backends billed by the platform
 - [OpenClaw](../openclaw/index.md): the other giant, ecosystem-first; choose OpenClaw for channels and companions, Hermes for the learning loop and model freedom.
 - [NanoClaw](../nanoclaw/index.md): the auditable minimalists' pick; Hermes is the opposite trade, a lot of machinery you must trust.
 - [Paperclip](../../control-planes/paperclip/index.md): if Hermes is an employee, Paperclip is the company that would manage several of them.
+- [oh-my-hermes](https://github.com/rlaope/oh-my-hermes): an unaffiliated MIT operating layer on Hermes Agent (created 2026-06-03, 6,356 stars and 524 forks as of 2026-12-04, v5.0.3 released 2026-12-04) that runs a coworker with its own skill and model on each lane of a `/dag-ulw` graph run over Hermes' gateway, with its own `omh` TUI and the omher desktop app, and states that it never patches or replaces Hermes; zero Hacker News stories as of 2026-12-04 keeps it a fold here rather than a note, reopening as its own note on independent coverage.
 
 ## Bottom line
 
@@ -104,6 +105,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-11-29 - Recorded v0.23.5 (2026-11-28: a patch release rolling up about 338 pull requests since v0.23.4, curated notes deferred to v0.24.0), with refreshed issue counts.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the v0.21.6 tag, the official site, both Hacker News threads via Algolia, the edited plagiarism-claims issue, the gadget SDK), v0.23.5 (2026-11-28) confirmed still the latest stable with daily canary prereleases built on it through 2026-12-01, the channel list (Telegram, Discord, Slack, WhatsApp, Signal, Email) and the learning-loop framing intact, with refreshed issue counts.
 - 2026-12-03 - Recorded v0.23.6 (release date 2026-12-01, published 2026-12-02: a patch release rolling up about 586 pull requests since v0.23.5, Feishu, QQ Bot, DingTalk, and Weixin moved from core into plugins, the ByteRover and RetainDB memory providers removed, curated notes deferred to v0.24.0), with refreshed issue counts.
+- 2026-12-04 - Folded oh-my-hermes (rlaope/oh-my-hermes, an unaffiliated MIT operating layer on Hermes with parallel per-lane coworkers, its own TUI, and a desktop app) into Compared to under the derivatives-and-clients ruling, with zero Hacker News stories as of 2026-12-04.
 
 ## See also
 
@@ -124,3 +126,4 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - https://github.com/NousResearch/hermes-agent/issues/10232 - the edited plagiarism-claims issue
 - https://news.ycombinator.com/item?id=49318128 - the 28-point Grafana observability integration
 - https://github.com/Adolanium/hermes-gadget-sdk - the community ESP32 voice-and-text gadget SDK (302 stars as of 2026-10-07)
+- https://raw.githubusercontent.com/rlaope/oh-my-hermes/HEAD/README.md - the oh-my-hermes README: the operating-layer framing, the per-lane coworkers on `/dag-ulw` graph runs, the `omh` TUI on Hermes' gateway, and the omher desktop app

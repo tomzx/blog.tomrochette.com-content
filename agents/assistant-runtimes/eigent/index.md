@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-01
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -18,7 +18,7 @@ Eigent is an Apache-2.0, Electron-based desktop app for building and running AI 
 
 A TypeScript Electron frontend over a Python FastAPI backend, organized as Space, Session, Task, with two modes: a single-agent harness and a multi-agent Workforce where specialized workers execute in parallel (built on the founder's CAMEL-AI framework).
 Tools include an extensive MCP integration catalog, a skills system, browser and terminal toolkits, and human-in-the-loop escalation; automations cover scheduled, event, and app triggers.
-Model-agnostic: BYOK cloud APIs, Eigent Cloud credits, or local models via Ollama, vLLM, LM Studio, and SGLang; full self-hosting with a local backend is documented.
+Model-agnostic: BYOK cloud APIs, Eigent Cloud credits, or local models via Ollama, vLLM, and LM Studio (the README's local-model line names those three as of 2026-12-04, so SGLang is dropped); full self-hosting with a local backend is documented.
 macOS (Intel and Apple Silicon), Windows, and Linux.
 By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; funding undisclosed.
 
@@ -71,7 +71,7 @@ Ten percent of subscriptions is pledged to CAMEL-AI.org.
 
 - [OpenWork](../openwork/index.md): the larger, OpenCode-based Cowork alternative with an MCP portability story; choose Eigent for true multi-agent workforces and the permissive license, OpenWork for ecosystem and skills portability.
 - [OpenClaw](../openclaw/index.md): the messaging-first always-on assistant; choose OpenClaw for phone-driven personal assistance, Eigent for desktop-supervised work on files and tasks.
-- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's help center now bills the product as "Claude Cowork is now just Claude", rolling out gradually); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
+- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's product page now bills the product as "Claude Cowork is now just Claude", rolling out to Pro, Max, and Ultra first, and its help center describes the new Claude experience that combines chat and Cowork); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
 
 ## Bottom line
 
@@ -96,6 +96,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread via Algolia, both Claude Cowork pages), recorded v1.0.8 (2026-11-17, the Home rail, a spaces-and-sessions Home with search across everything, and the conversation timeline made the default as a readable task log), and the Free card's 1,000-registration-credits line returned to the pricing page (Price history row) while the paid tiers (Plus $19.99, Pro $99.99), the 7-day trials, the annual options, and the Teams-coming-soon state stayed unchanged, and the GAIA-correction thread and the Claude-just-Claude comparison baseline intact, with refreshed adoption numbers.
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread via Algolia, both Claude Cowork pages), v1.0.8 (2026-11-17) confirmed still the latest release, and the Free card's 16-supported-models line replacing the 1,000-registration-credits bonus it stated on 2026-11-18 (Price history row) while the paid tiers (Plus $19.99, Pro $99.99), the 7-day trials, the annual options, and the Teams-coming-soon state stayed unchanged, with the GAIA-correction thread and the Claude-just-Claude comparison baseline intact and refreshed adoption numbers.
 - 2026-12-01 - Recorded v1.0.9 (2026-11-30, a system performance upgrade with no feature notes), with pricing re-checked unchanged (Plus $19.99, Pro $99.99, the 7-day trials), the open issue count and the last push date refreshed.
+- 2026-12-04 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread via Algolia, both Claude Cowork pages), v1.0.9 (2026-11-30) confirmed still the latest release, the Free card's 16-supported-models line, the paid tiers (Plus $19.99, Pro $99.99), the 7-day trials, the annual toggle marked 2 months free, and Teams coming soon unchanged, the GAIA-correction thread intact, the "Claude Cowork is now just Claude" wording re-attributed from the help center to the product page (the help center now describes the new Claude experience combining chat and Cowork), and SGLang dropped from the local-model line the README no longer names.
 
 ## See also
 
@@ -111,5 +112,5 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - https://www.eigent.ai/pricing - the tiers and credits for the pricing rows
 - https://www.eigent.ai/about - the company and CAMEL-AI relationship
 - https://news.ycombinator.com/item?id=44736010 - the corrected GAIA claim and astroturfing flag, the critical source
-- https://claude.com/product/cowork - the Cowork comparison baseline
-- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center stating Claude Cowork is now just Claude
+- https://claude.com/product/cowork - the Cowork comparison baseline, its latest-news banner stating "Claude Cowork is now just Claude" and rolling out to Pro, Max, and Ultra with more plans to follow
+- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center describing the new Claude experience that combines chat and Cowork, rolling out to Pro, Max, and Ultra plans
