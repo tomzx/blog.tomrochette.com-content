@@ -17,7 +17,7 @@ bb is an MIT-licensed agentic IDE built to control, customize, and automate itse
 ## What it is
 
 A local-first IDE organized around threads: work runs in threads you follow live, steer at any point, or hand to another agent, each in its own worktree.
-It drives the provider CLIs you already authenticated (Claude Code, Codex, Cursor, Pi, OpenCode, Grok Build, oh-my-pi, Hermes Agent, and more), so model access stays on your own subscriptions and bb adds no billing layer.
+It drives the provider CLIs you already authenticated (Claude Code, Codex, Pi, OpenCode, Grok Build, oh-my-pi, Hermes Agent, Google Antigravity's `agy`, Vercel Labs' fx, and more), so model access stays on your own subscriptions and bb adds no billing layer.
 Almost anything in the app is prompt-changeable, and the flagship features are themselves plugins: the GitHub integration, agent memory, scheduled jobs, and remote access.
 The `bb spawn` CLI is open to any program, so a cron job, a shell script, or a Telegram bot can start a thread that waits in your sidebar.
 It is free and MIT end to end, installed as a macOS (Apple Silicon) desktop build or anywhere via `npx bb-app@latest`, with Linux and Windows builds in alpha and a nightly channel alongside.
@@ -84,6 +84,7 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed December 1, 2026 (MIT, not archived), the release train unchanged at desktop-v0.50.1 (November 18).
 - 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the release train unchanged at desktop-v0.50.1 (November 18).
 - 2026-12-04 - Volatile re-verification on the released signal, recorded desktop-v0.51.0 (December 2, worktree threads starting on an already set-up worktree, multi-repository projects, archived threads moving into cold storage, Google Antigravity and Vercel Labs' fx joining the built-in agents and Grok Build replacing Cursor, and fewer server crashes and stalls) as the current latest stable above desktop-v0.50.1, its notes in the changelog's 0.51.0 entry, and v0.49.0's stale latest-stable clause retired in the Status chain; the repository pushed December 4 (MIT, not archived).
+- 2026-12-04 - Corrected the What it is roster of built-in provider CLIs against the bb-app README's provider table and the 0.51.0 changelog: Cursor dropped (its existing threads show their provider as unavailable), Grok Build, Google Antigravity's `agy` (1.5 or newer), and Vercel Labs' fx added, and the package README added to References; the matrix's Kind and BYOK cells and the category index one-liner name no roster and stand unchanged.
 
 ## See also
 
@@ -103,3 +104,4 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - https://api.github.com/repos/MGrin/awesome-bb-plugins - the directory repository: 65 stars, pushed 2026-11-03, not archived (GitHub API, as of 2026-11-13)
 - https://hn.algolia.com/api/v1/search?query=%22agent%20IDE%22%20builds%20itself&tags=story - the search that found no story about bb, the missing-footprint evidence, re-fetched 2026-11-07 (still only an unrelated Agentastic.dev hit)
 - https://raw.githubusercontent.com/get-bb/bb/main/CHANGELOG.md - the changelog's 0.51.0 entry (December 2, worktree threads on an existing worktree, multi-repository projects, cold storage for archived threads, Antigravity and fx as built-in agents with Grok Build replacing Cursor), read 2026-12-04
+- https://raw.githubusercontent.com/get-bb/bb/main/packages/bb-app/README.md - the bb-app README: the provider table (codex, claude-code, pi, opencode, grok, hermes-agent, antigravity with `agy` 1.5 or newer, and fx; Grok Build installed fresh or converted from the Cursor CLI with `cursor-agent update --channel grok`) and the native skill-root list (Codex, Claude Code, Pi, OpenCode, omp, Grok Build, Hermes Agent, Antigravity, fx), read 2026-12-04
