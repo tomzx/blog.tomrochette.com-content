@@ -1,9 +1,9 @@
 ---
 title: Valen
 created: 2026-10-13
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, decision-model, open-weights, multimodal]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, decision-model, open-weights, multimodal]
 readability: 3
 audience_notes: >
   Engineers routing cheap structured decisions off large models who want an open-weights, vision-capable option they can retrain themselves.
@@ -33,7 +33,7 @@ On 2026-10-21 the project shipped a documentation site with a web chat and a fre
 On 2026-10-22 the repository added a validated vLLM serving plugin and deployment guides (a pinned candidate container for GPU validation, vLLM image startup commands in both READMEs), extending the serving story beyond the ONNX and GGUF exports.
 On 2026-10-16 the repository added a public Decision Index adapter and reproduction guides: `evaluation/decision_index` wraps the official Decision Index reproduction kit (pinned to revision f5a6e4f, frozen suite 0.3, verified before any model loads), making Valen the first Jev-family member to ship a first-party adapter to that protocol.
 The team's 1.5 release post (2026-11-09) quotes the board's vision track for the 27B: 82.9 on the public Vision track, the highest of 83 vision entrants on its 11 November snapshot, and a full Vision score of 73.3 that placed fifth on the vision board.
-The board's 2026-11-12 regeneration (301 configurations) had replaced the family's 1.0 rows with five Valen-Decision-1.5 rows (the 27B forty-seventh at 65.21, the 9B ninety-eighth at 55.85, the 4B 130th at 49.87, the 2B 181st at 37.97, and the 0.8B 227th at 27.60), and the 2026-11-21 regeneration (346 configurations, fetched 2026-11-22) crowd-shifted them at unchanged scores to fifty-fifth, 115th, 152nd, 215th, and 264th, so the 1.5 line's 27B still sits above the vendor's Jev 1.14 (seventy-ninth at 60.24) where the 1.0 rows sat far below it.
+The board's 2026-11-12 regeneration (301 configurations) had replaced the family's 1.0 rows with five Valen-Decision-1.5 rows (the 27B forty-seventh at 65.21, the 9B ninety-eighth at 55.85, the 4B 130th at 49.87, the 2B 181st at 37.97, and the 0.8B 227th at 27.60), and the 2026-11-21 regeneration (346 configurations, fetched 2026-11-22) crowd-shifted them at unchanged scores to fifty-fifth, 115th, 152nd, 215th, and 264th, and the 2026-12-04 regeneration (364 configurations, fetched 2026-12-04) to sixty-first, 127th, 166th, 231st, and 282nd, so the 1.5 line's 27B still sits above the vendor's Jev 1.14 (eighty-seventh at 60.24 on the same regeneration) where the 1.0 rows sat far below it.
 **The footprint is the thinnest in its family: a single 2-point Hacker News post and no third-party coverage found, so every quality claim is currently the team's own.**
 The 0-open-issue count reflects age, not maturity.
 
@@ -95,6 +95,7 @@ Not for production routing without independent evaluation, or for anyone needing
 - 2026-11-15 - Volatile re-verification at the 1.5 line's export releases: v0.4.1 (2026-11-14) replaced the GGUF repositories' initial BF16 container files with F32 and Q8_0 text files plus the vision file for all five sizes (each with a MANIFEST.json carrying hashes and measured differences against the native model), shipped the gguf-runtime 0.1.0-to-0.2.0 source patch in serving/gguf, added ONNX cuda-fp16 and web-portable export variants, made the vLLM and SGLang plugins serve 1.5 with bbox answers, fixed fine-tuning to inherit full_attention_mask and the grounding head (#49), and added a Banking77 reliability study; v0.4.2 (2026-11-15) made merge_checkpoint.py export a LoRA fine-tune of a 1.5 model (the trained grounding head saved with the weights, export validation running shared_state, package versions in the manifest, sdpa without flash-attn) and pointed the fine-tuning recipes and the VisualDecisionBench evaluation default at the 1.5 checkpoints; pushed date moved to 2026-11-15.
 - 2026-11-22 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-11-15, v0.4.2 and gguf-runtime-v0.2.0 still the newest releases, 1 open issue), the documentation site, release post, JevalKit and its leaderboard, the Hugging Face org and per-size repositories, the demo Space, and the lineage post all holding, and the Decision Index's 2026-11-21 regeneration (346 configurations, fetched 2026-11-22) crowd-shifted the family's five unchanged-score 1.5 rows (27B forty-seventh of 301 to fifty-fifth of 346, the 9B to 115th, the 4B to 152nd, the 2B to 215th, the 0.8B to 264th) while the vendor's Jev 1.14 crowd-shifted to seventy-ninth, the 27B's above-vendor standing intact; fetched and re-cited.
 - 2026-12-02 - Volatile re-verification after the 2026-11-30 push (no release past v0.4.2): one default-branch commit, a README addition of the Valen Team Discord, with the repository otherwise unchanged; pushed date moved to 2026-11-30.
+- 2026-12-04 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-04 regeneration (364 configurations) crowd-shifted the five 1.5 rows at unchanged scores (27B fifty-fifth to sixty-first, 9B 115th to 127th, 4B 152nd to 166th, 2B 215th to 231st, 0.8B 264th to 282nd) while the vendor's Jev 1.14 moved seventy-ninth to eighty-seventh, so the 27B stays above it; fetched and re-cited.
 
 ## See also
 
@@ -114,6 +115,7 @@ Not for production routing without independent evaluation, or for anyone needing
 - https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard - the JevalKit leaderboard Space (fetched 2026-10-24)
 - https://valen-team.github.io/ - the documentation site and web chat, with the free-API and quota statements (fetched 2026-10-24)
 - https://github.com/Valen-Team/Valen/blob/main/evaluation/decision_index/README.md - the Decision Index adapter guide: official kit pinned at f5a6e4f, frozen suite 0.3, suite verification before model load (first fetched 2026-10-17 at the pre-transfer Liuziyu77 path, which redirects; re-fetched at the team path 2026-11-14)
+- https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 board's five Valen-Decision-1.5 rows (27B sixty-first at 65.21, 9B 127th at 55.85, 4B 166th at 49.87, 2B 231st at 37.97, 0.8B 282nd at 27.60, against Jev 1.14's 60.24; regenerated 2026-12-04, fetched 2026-12-04)
 - https://huggingface.co/Valen-Team - the Hugging Face org holding the model cards, datasets, and the per-size ONNX and GGUF repositories of the Valen-Decision-1.5 line (the fifteen 1.5 repositories fetched 2026-11-11)
 - https://huggingface.co/Valen-Team/Valen-4B - the flagship model card with usage and reported results
 - https://huggingface.co/datasets/Valen-Team/VisualDecisionBench - the published evaluation set behind the benchmark claims
