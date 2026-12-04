@@ -1,0 +1,115 @@
+---
+title: Athas
+created: 2026-12-04
+updated: 2026-12-04
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
+readability: 3
+audience_notes: >
+  Engineers choosing a lightweight native editor that runs the coding-agent CLIs they already pay for.
+  Assumes you know what an agent CLI is and what bring-your-own-key pricing means.
+---
+
+Athas is an AGPL-3.0 code editor written in Rust and drawn on the GPU through GPUI, the framework Zed is built on, with Git, a terminal, LSP, and Vim keybindings built in and coding agents such as Claude Code, Codex, and Gemini CLI running beside its own agent.
+
+**Athas bets that a native editor can run every agent you already pay for without growing into an IDE, and that you will pay it for sync and hosted AI rather than for the editor itself.**
+
+## What it is
+
+**A native editor with agents treated as workbench residents, not a panel**: sessions belong to projects, sit in the sidebar beside them, and keep their own tabs and tools.
+It is a desktop editor for macOS, Windows, and Linux from Athas Industries, the organization behind the athas.dev site, and every release up to 0.17.0 was a React and TypeScript interface inside a Tauri window.
+Version 0.19.0 (November 24, 2026) replaced that with one Rust codebase on GPUI, with no web view and no JavaScript runtime, one process holding projects, sessions, editor, terminal, and agents.
+The agent story has two halves.
+The built-in Athas Agent runs on included Pro credit, your own provider keys, an Ollama model, or a custom OpenAI-compatible endpoint.
+External agents you already pay for run beside it, with the home page listing Codex, Claude Code, Gemini CLI, GitHub Copilot, Antigravity, OpenCode, Qwen Code, and Kimi CLI, the ACP ones such as Claude Code joining as agent sessions that review the changes they make.
+Athas installs supported agents as managed tools from Integrations, reuses a binary you already installed globally, writes an ACP wrapper it can run, and shows a permission prompt before an agent edits a file or runs a command.
+The built-in agent loads project instructions from AGENTS.md, CLAUDE.md, .athas/rules, and .cursor/rules.
+Around the agents sit the editor parts: language servers and diagnostics, inline git blame and diffs, hunk staging, branches and worktrees, GitHub pull requests and issues, database and Docker tools, a debugger, a built-in browser, and remote projects over SSH and WSL.
+It installs from a shell script, a Homebrew cask, APT and DNF repositories, or release packages with SHA256 checksums.
+The AGPL-3.0 license comes with a Contributor License and Feedback Agreement that lets the project distribute under other terms, such as the Mac App Store or commercial editions.
+
+## Status
+
+**Active on a fast train, with a native rewrite ten days old and no independent coverage.**
+The repository was created 2025-06-21 and shows 3,313 stars and 274 forks as of 2026-12-04, with 93 releases of which 44 are stable, 57 contributors listed, and 14 open issues.
+The latest stable is v0.20.0 (December 1, 2026) above v0.19.1 (November 26) and the rewrite release v0.19.0 (November 24), whose notes carry the details while the two later entries are title-only lines.
+The home page counts 59 integrations and 38,899 downloads as of 2026-12-04, both vendor counters.
+The footprint is the product's own pitch, three times over: one Hacker News thread at 17 points and 14 comments (2025-11-23) and two 0-point resubmissions of the same title four days later, plus a directory page and a release-notes mirror, with no third-party review found in this run's search.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=athasdev/athas&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=athasdev/athas&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=athasdev/athas&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- **The agent-agnostic sidebar is the reason to pick it over an IDE**: eight external agents are listed on the home page, and your own keys or an existing Claude Code or Codex subscription run in the free tier.
+- The native rewrite is measurable in the maker's own before-and-after: opening a 1,370-file project went from 2.61 s to 1.07 s and idle memory from 243 MB to 88 MB between 0.18.0-beta.2 and 0.19.0-beta.1 on the same Mac.
+- Free for commercial use under AGPL-3.0, with LSP, Vim mode, Git, and the terminal included at $0.
+- Telemetry is documented in two tiers, what the app always sends and what it sends only when enabled, with a log of what is sent.
+
+## Cautions
+
+- **Every performance number is the maker's own measurement**, run on the maker's Mac against the maker's previous build, and no independent benchmark surfaced.
+- The Hacker News record is three submissions of the site's own pitch line, and the sharpest reply asked why "agentic AI editing" was described in the present tense before the roadmap had begun implementing it.
+- Hosted AI is a credit meter: hosted models cost their API list price plus 10% on every plan, so the Pro tier's $20 of credit buys less than $20 of list-price API time.
+- The rewrite is days old: the 0.19 announcement carries a what-is-still-rough section, and the blog's beta post warned that Windows installers were not signed.
+- Third-party pages already disagree with the vendor: one directory lists a Plus plan at $10 that the official pricing page does not show, as of 2026-12-04.
+- AGPL-3.0 with a contributor agreement that reserves other licensing terms; fine for use, worth reading before you embed it in a product.
+
+## Pricing
+
+Free at $0 with your own AI keys or your Claude Code or Codex subscription, free for commercial use, as of 2026-12-04.
+Pro is $20 per month for settings sync and sharing, $20 of AI credit every month, cloud agents that open pull requests, preview links for local apps, and your GitHub repos in Athas on the web.
+Team Pro is $40 per seat per month with a two-seat minimum, adding $40 of shared AI credit per seat, members, roles, and invites, one bill, and priority support in a Slack channel.
+Yearly billing is two months free, and the Enterprise tier is sold by demo with no price stated.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-04 | Free, Pro, Team Pro | First observed: Free $0 with your own keys, Pro $20 per month, Team Pro $40 per seat per month (two-seat minimum); Enterprise by demo. | https://athas.dev/pricing |
+
+## Compared to
+
+- [Zed](../zed/index.md): the other Rust-and-GPUI editor, with its own agent platform and a longer record; Athas is the lighter editor that runs other vendors' agents.
+- [Waku](../waku/index.md): the Rust-and-GPUI desktop app driving nine agent CLIs from one keyboard-first timeline; Waku is the agent timeline, Athas is the editor around it.
+- [puppyone](../puppyone/index.md): the local-first desktop editor where coding CLIs work in one folder; puppyone is files-first and free, Athas sells hosted AI and cloud agents as paid tiers.
+- [VS Code + Copilot](../vscode-copilot/index.md): the default surface with the extension ecosystem; Athas is the native bet against it, without a web-tech extension platform.
+
+## Bottom line
+
+**Recommended for engineers who want a light native editor and already pay for an agent CLI.**
+Not for anyone who needs signed Windows installers today, an extension ecosystem, or a tool with independent reviews behind it.
+My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a subscription whose main ingredient is markup, and the free tier is the product.
+
+## Changes
+
+- 2026-12-04 - Created from the andyrewlee list candidate routed to this category, admitted at 3,313 stars above the coverage band with the maker-only footprint stated.
+
+## See also
+
+- [Zed](../zed/index.md) - the Rust-and-GPUI editor whose UI framework Athas rebuilt on
+- [Waku](../waku/index.md) - the other native Rust desktop app built around agent CLIs
+- [puppyone](../puppyone/index.md) - the local-first desktop editor that stays free and single-folder
+- [VS Code + Copilot](../vscode-copilot/index.md) - the default editor surface Athas positions against
+
+## References
+
+- https://github.com/athasdev/athas - repository and README: the Rust and GPUI pitch, the feature list (agents, Git, LSP, Vim, terminal, database viewers, collaboration, enterprise policy controls), install paths, and the AGPL-3.0 license with the Contributor License and Feedback Agreement; 3,313 stars and 274 forks as of 2026-12-04
+- https://api.github.com/repos/athasdev/athas - creation date 2025-06-21, push date 2026-12-03, AGPL-3.0, 14 open issues, 57 listed contributors, read 2026-12-04
+- https://api.github.com/repos/athasdev/athas/releases/tags/v0.19.0 - the November 24, 2026 rewrite notes: Rust on GPUI, about 220 ms to first frame and roughly 120 MB on an M4 with a Rust workspace, agents in the workbench, read 2026-12-04
+- https://api.github.com/repos/athasdev/athas/releases?per_page=100 - v0.20.0 (2026-12-01) above v0.19.1 (2026-11-26) and v0.19.0 (2026-11-24), 93 releases with 44 stable, read 2026-12-04
+- https://athas.dev - the home page: v0.20.0, the 3,313-star, 59-integration, and 38,899-download counters, the eight external agents, worktrees and multi-root workspaces, and the Ollama and own-keys composer choices, fetched 2026-12-04
+- https://athas.dev/pricing - the Free, Pro, and Team Pro tiers, the credit terms (hosted models at list price plus 10%), and the yearly billing note, fetched 2026-12-04
+- https://athas.dev/blog/athas-on-gpui - the November 20, 2026 engineering post by Mehmet Özgül: the Tauri-versus-GPUI measurements and the unsigned Windows installer note at the beta, fetched 2026-12-04
+- https://athas.dev/docs - the documentation index: the AI-and-agents, Git-worktree, remote-connection (SSH and WSL), collaboration, and enterprise-control sections, fetched 2026-12-04
+- https://athas.dev/docs/ai-providers - the providers page: default and feature models, personal keys for OpenAI, Anthropic, OpenRouter, Gemini, and xAI stored locally, Ollama with on-device execution, and a custom OpenAI-compatible endpoint, rendered 2026-12-04
+- https://athas.dev/docs/external-agents - the external agents page: managed installation through the integrations catalog with an ACP adapter and wrapper, reuse of a globally installed binary, what agents can do, permission prompts, and when an agent will not start, rendered 2026-12-04
+- https://athas.dev/docs/telemetry - the telemetry page's sections: what Athas always sends, what it sends when enabled, what it does not send, crash reporting, and the telemetry log, with usage telemetry excluding file contents, prompt and chat text, terminal contents, and secrets, rendered 2026-12-04
+- https://athas.dev/docs/agent-context - the built-in agent's instruction sources: AGENTS.md, CLAUDE.md, .athas/rules, and .cursor/rules, with cross-project user rules under Settings, rendered 2026-12-04
+- https://athas.dev/enterprise - the Enterprise page sold by demo: signed updates, policy-driven integration management, and the SSO roadmap, fetched 2026-12-04
+- https://news.ycombinator.com/item?id=46021356 - the 17-point, 14-comment thread of 2025-11-23 with the present-tense and lighter-on-resources critiques, its counts read through the Firebase API on 2026-12-04
+- https://hn.algolia.com/api/v1/search?query=athas.dev&tags=story - the footprint search: six hits, one the product's own thread and the rest unrelated, fetched 2026-12-04
+- https://ai.dosa.dev/tools/athas - a directory page carrying a Plus plan at $10 that the official pricing page does not list, read 2026-12-04 through the run's web search

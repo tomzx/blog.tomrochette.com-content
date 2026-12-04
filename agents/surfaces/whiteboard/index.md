@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 created: 2026-10-04
-updated: 2026-12-01
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surface, review, open-source]
 readability: 3
@@ -91,6 +91,7 @@ Not for teams that need a supported, priced, categorized tool, and not for anyon
 - 2026-11-22 - Volatile re-verification on the pushed signal: no desktop release after v0.5.2, the diffr tag family released 0.1.24 (November 22), the repository stands pushed 2026-11-22, and the open-work queue reads eleven issues and twenty-nine pull requests; the repository description's new "open-source canvas for thoughtful software design" tagline keeps the README's humans-and-agents pitch as the lead, so no repositioning is recorded.
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live, and repaired the Status release chain, which still closed the diffr tag family at diffr/0.1.23 (October 30) after the November 22 pass logged diffr/0.1.24 in Changes without adding it to the chain: the chain now carries diffr/0.1.24 (November 22, read-only hosts adding selection actions, marks, and margin notes to the document); no desktop release after v0.5.2.
 - 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed November 30, 2026 (MIT, not archived), the release train unchanged with v0.5.2 (November 9) the newest desktop release and diffr/0.1.24 (November 22) the newest diffr tag.
+- 2026-12-04 - Volatile re-verification on the pushed signal: the repository pushed December 3, 2026 (MIT, not archived), the release train unchanged with v0.5.2 (November 9) the newest desktop release and diffr/0.1.24 (November 22) the newest diffr tag.
 
 ## See also
 

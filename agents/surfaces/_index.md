@@ -10,6 +10,7 @@ readability: 3
 
 The editors and IDEs where agents meet your code, from AI-native platforms and agentic IDEs to the neutral defaults, with the acquisitions and sunsets recorded where they happened.
 
+- [Athas](athas/index.md) - the AGPL-3.0 code editor in Rust on GPUI (Zed's renderer) with a built-in agent and external agents from Claude Code to Gemini CLI, free with your own keys and a $20 Pro tier for hosted AI, sync, and cloud agents.
 - [bb](bb/index.md) - the MIT agent IDE that builds itself, where threads in worktrees are driven from a desktop app, web app, CLI, and HTTP API by the provider CLIs you already run.
 - [Cate](cate/index.md) - the MIT infinite-canvas desktop workspace where agent terminals become colored worktree territories reporting working, waiting, or finished.
 - [cc-haha](cc-haha/index.md) - the Claude Code desktop workbench (source-available under the Community Source License since October 2026) packing sessions, worktrees, diff review, MCP and subagent management, a skills marketplace, IM remote access, and native mobile apps into one app.
@@ -68,3 +69,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-10-27 - Added puppyone.
 - 2026-11-17 - cc-haha's one-liner corrected to source-available after the member note's license correction (the Community Source License 1.0 adopted 2026-10-15); no membership change.
 - 2026-12-02 - Added OpenDesign.
+- 2026-12-04 - Added Athas.

@@ -1,9 +1,9 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
 audience_notes: >
   Engineers who care about editor latency and want AI optional rather than mandatory.
@@ -86,6 +86,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-11-29 - Volatile re-verification on the pushed and released signals: the repository pushed 2026-11-29 (not archived), the weekly train shipped stable v1.30.2 (November 25, reduced GPU usage, a model picker for AI commit-message generation in the Git Panel, a hide-title-bar setting, GPT-6.1 Terra support, and faster scanning of large projects) with the v1.31.0-pre prerelease (thread-only model, profile, and thinking-effort choices in the agent pickers, an Ultrafast response speed for supported OpenAI models, and global agent skills in remote projects) above it, no release tracked at note level per this note's convention, and prices re-verified unchanged on the pricing page (Personal $0, Pro $10, Business $30).
 - 2026-12-01 - Volatile re-verification on the pushed signal, and corrected the licensing record the preflight flagged as unknown: the repository pushed December 1, 2026 (not archived), the weekly train unchanged at v1.30.2 (November 25); the root carries no single LICENSE file but LICENSE-GPL (GPL version 3) and LICENSE-APACHE (Apache License 2.0), with the README stating GPL-3.0-or-later primarily and Apache-2.0 components where marked, so the Cautions line that read a root Apache-2.0 LICENSE file now states the mixed record and the GitHub API's no-single-license reading.
 - 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (not archived), the weekly train unchanged at v1.30.2 (November 25) with v1.31.0-pre above it.
+- 2026-12-04 - Volatile re-verification on the pushed and released signals: the repository pushed December 4, 2026 (not archived), the weekly train shipped stable v1.31.0 (December 2, thread-only choices in the Zed Agent's model, profile, and thinking-effort pickers, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering) with v1.32.0-pre above it.
 
 ## See also
 

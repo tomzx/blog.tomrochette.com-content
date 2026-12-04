@@ -1,9 +1,9 @@
 ---
 title: OpenChamber
 created: 2026-08-24
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
 readability: 3
 audience_notes: >
   Engineers running several coding-agent sessions in parallel who want one surface to steer them.
@@ -95,6 +95,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded v2.8.1 (November 26, grouped chat activity as the new default with replaced replies folding into one line, and the merged Git panel with inline diffs) as the new latest release above v2.8.0; repaired the Status chain's stale tail, which still read commits landing October 20, now November 29.
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (22 answering 200): recorded v2.8.2 (November 30, a much faster startup with faster session reloads and switching, the model and thinking level kept when switching between agents, reviewed-file marks shared between Changes and Walkthrough, provider removal in Settings, sessions awaiting a permission, question, or page moving up in the sidebar, lead sessions marked in the tab bar, and HTTP sign-in prompts in the browser panel) as the new latest release above v2.8.1; the repository stands pushed December 1 and not archived.
 - 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the release train unchanged at v2.8.2 (November 30).
+- 2026-12-04 - Rotation re-verification with every cited URL re-fetched live: the release list unchanged with v2.8.2 (November 30) on top; the repository stands pushed December 4 and not archived, its default branch's latest commit dated December 4; all fifteen cited release tags answer with their stated dates; the August Hacker News thread stands at 190 points and 93 comments; the README's Support badge and the homepage's link to Patreon still carry the donation funding the Pricing section dates to September.
 
 ## See also
 
@@ -107,11 +108,11 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 ## References
 
 - https://openchamber.dev/ - features, surfaces, privacy model, FAQ
-- https://github.com/openchamber/openchamber - source, repository scale, as of 2026-10-16; re-fetched 2026-12-01 (pushed 2026-12-01, MIT, not archived)
+- https://github.com/openchamber/openchamber - source, repository scale, as of 2026-10-16; re-fetched 2026-12-01 (pushed 2026-12-01, MIT, not archived); re-fetched 2026-12-04 (pushed 2026-12-04, MIT, not archived, Support badge linking patreon.com/openchamber)
 - https://github.com/openchamber/openchamber/releases/tag/v2.5.1 - the October 23, 2026 release: the new git hosts, stacked pull requests, the usage-limit fallback, GitHub Enterprise, the Tailscale tunnels, and the Electron 44.9.3 and bundled-OpenCode-2.1.3 updates, fetched 2026-10-25
 - https://api.github.com/repos/openchamber/openchamber/releases/tags/v2.5.3 - the October 28, 2026 release notes: snippets, agent image generation, background auto-review, and header tabs, fetched 2026-10-31
 - https://api.github.com/repos/openchamber/openchamber/releases/tags/v2.8.0 - the November 22, 2026 release notes: Leads, the OpenCode Server shared-service mode, Show notes activity mode, Run in terminal, Office documents as original attachments, code-fragment comments, per-project secret storage, Android share-into and Quick Settings session starts, and the security tightening (directory-link file writes, login attempt limits, origin checks), fetched 2026-11-22
-- https://api.github.com/repos/openchamber/openchamber/releases?per_page=40 - v2.8.2 (2026-11-30, faster startup and session switching, the model and thinking level kept across agents, reviewed-file marks in Changes and Walkthrough, provider removal, lead sessions marked in tabs) as the latest release above v2.8.1 (2026-11-26, grouped chat activity as the new default with replaced replies folding into one line naming what woke the agent, and the merged Git panel showing changed files with inline diffs) above v2.8.0 (2026-11-22), fetched 2026-12-01
+- https://api.github.com/repos/openchamber/openchamber/releases?per_page=40 - v2.8.2 (2026-11-30, faster startup and session switching, the model and thinking level kept across agents, reviewed-file marks in Changes and Walkthrough, provider removal, lead sessions marked in tabs) as the latest release above v2.8.1 (2026-11-26, grouped chat activity as the new default with replaced replies folding into one line naming what woke the agent, and the merged Git panel showing changed files with inline diffs) above v2.8.0 (2026-11-22), fetched 2026-12-01, re-fetched 2026-12-04 with the list unchanged
 - https://api.github.com/repos/openchamber/openchamber/releases/tags/v2.7.2 - the November 15, 2026 release notes: share pages with link and PIN answers returning into the session, agent timer waits up to 24 hours, person-like browser control including embedded frames, Android home screen widgets, the folder-trust leak fix, and the bundled OpenCode 2.3.0 update, fetched 2026-11-15
 - https://api.github.com/repos/openchamber/openchamber/releases/tags/v2.7.1 - the November 12, 2026 release notes: extensions on the phone with workspace tabs, unified conversation search with message search on by default, and the Memory organize pass with Undo and rule moves into AGENTS.md or a skill, fetched 2026-11-13
 - https://api.github.com/repos/openchamber/openchamber/releases/tags/v2.7.0 - the November 8, 2026 release notes: the /new-extension extension builder, Office documents in the file viewer with editable tables, read-only SQLite, Parquet, zip, and Jupyter viewers, run buttons on shell blocks, the Session Totals card, and gt CLI Gitea sign-in, fetched 2026-11-08
@@ -125,4 +126,4 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - https://github.com/openchamber/openchamber/releases/tag/v2.2.0 - the October 8, 2026 release (the Issues and PRs board, environment variables, Azure and Bedrock connections, cache-preserving routing); v2.1.1 of October 4 sits just below it
 - https://github.com/openchamber/openchamber/releases/tag/v2.1.1 - the October 4, 2026 release (GitLab support, references picker, git identities, worktree cleanup)
 - https://docs.openchamber.dev/ - install and configuration documentation
-- https://news.ycombinator.com/item?id=49233448 - the August 2026 launch discussion
+- https://news.ycombinator.com/item?id=49233448 - the August 2026 launch discussion (190 points and 93 comments, re-read 2026-12-04)

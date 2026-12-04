@@ -1,9 +1,9 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-11-29
+updated: 2026-12-04
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
 audience_notes: >
   Engineers who used or evaluated Continue as an open-source Copilot alternative, and anyone studying how the extension-generation assistants ended.
@@ -82,6 +82,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-11-19 - Volatile re-verification on the pushed signal, metadata-only: the repository pushed November 18 with the read-only notice and Apache-2.0 license field standing, no product movement.
 - 2026-11-22 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-20 while the default branch's latest commit sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-11-29 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-28 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
+- 2026-12-04 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-12-03 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 
 ## See also
 

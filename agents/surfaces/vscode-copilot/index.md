@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -41,6 +41,7 @@ Release 1.145 (November 4) reaches the remote machines and finishes the Local ha
 Release 1.145.2 (November 6) and 1.145.3 (November 10) are the servicing patches above it, and Release 1.146 (November 11): the Local harness is deprecated with removal set for February 2027 (functionally frozen until then, the enterprise keep-local setting retiring with it), Inbox mode (experimental) gives the Agents window one triage view of sessions needing attention across projects with dismiss, hold, and snooze, chat windows (preview) give chats their own rearrangeable windows, extensions install and uninstall inside the Agents window with marketplace search and pre-install warnings about unsupported contributions, model comparison adds Copilot Fusion as a compare, judge, or synthesizer option and experimental agent-run evaluations, canvases gain permission prompts and restore-without-prompt continuity, the Copilot harness now works in virtual repositories, Copilot CLI sessions hand off into VS Code through `/code` (experimental), Skills over MCP (SEP-2640) arrives in preview, permission prompts default to domain-, command-, and directory-specific allowances, and sandboxed sessions can mask environment variables with placeholder substitution toward approved hosts.
 Release 1.147 (November 18) is the current stable: Send Later (experimental) schedules local chat requests for a later time from the send menu or by asking the agent, with drafts keeping multiple unsent requests with their workspace, agent, and configuration; browser use (preview) lets agents drive your default browser through the Copilot browser extension; decision-model-based model routers arrive (a gpt-6-luna-decisions decision model matching requests to routes defined in `~/.agents/model-routers/`); HTML previews and experimental native visuals render inline in agent responses; assisted permissions accept your own safe-and-ask instructions; automations gain agent-guided creation and end dates; remote environments are shareable as GitHub Environments; and enterprise `vscode.allowedHarnesses` permits Claude and Codex alongside managed settings, with macOS Ventura and Sonoma and 32-bit ARM Linux deprecated.
 Release 1.148 (November 25) keeps agent work moving when you step away: chat responses start faster, active agents can keep their hosts awake, and a task can get its own Dev Container.
+Release 1.149 (December 2) keeps the editor core moving: opt-in GPU-accelerated rendering for smoother scrolling and faster, lighter syntax highlighting through WebAssembly, a PDF preview with text search, outline navigation, zoom, and side-by-side diffs in Source Control, model routers created and managed without writing YAML, Dev Containers that reuse Git credentials and continue editor chats, a different base branch for comparing agent work, and secrets detection catching unstructured credentials in agentic security reviews.
 
 ## Strengths
 
@@ -100,6 +101,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the 1.148 release (November 25, published after the rotation pass fetched that day): faster chat response starts, active agents keeping their hosts awake, and a task getting its own Dev Container; 1.148.0 stands as the current stable above 1.147.0.
 - 2026-12-01 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 1, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 - 2026-12-02 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 2, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
+- 2026-12-04 - Volatile re-verification on the released signal, recorded 1.149.0 (December 2, opt-in GPU-accelerated rendering and faster syntax highlighting, an in-editor PDF preview, model routers without YAML, Dev Container and review-base improvements, and agentic secrets detection) as the current stable above 1.148.0; microsoft/vscode pushed December 4 (MIT, not archived).
 
 ## See also
 
@@ -122,4 +124,5 @@ Not for teams that want the editor itself to come with strong opinions.
 - https://code.visualstudio.com/updates/v1_147 - the 1.147 release notes: Send Later scheduling of local chat requests with saved drafts, browser use against your default browser, decision-model-based model routers, HTML previews and native visuals in agent responses, assisted-permission instructions, automation end dates, remote environments shared as GitHub Environments, and the enterprise allowedHarnesses list permitting Claude and Codex alongside managed settings, fetched 2026-11-19
 - https://api.github.com/repos/microsoft/vscode/releases - the release tags: 1.147.0 (November 18, 2026) as the current stable above 1.146.0 (November 11), 1.145.3 (November 10), 1.145.2 (November 6), and 1.145.0 (November 4), re-fetched 2026-11-19; re-fetched 2026-11-29 with 1.148.0 (November 25) as the current stable above 1.147.0
 - https://code.visualstudio.com/updates/v1_148 - the 1.148 release notes: keeping agent work moving when you step away, with faster chat response starts, active agents keeping their hosts awake, and per-task Dev Containers, fetched 2026-11-29
+- https://code.visualstudio.com/updates/v1_149 - the December 2, 2026 release notes: opt-in GPU-accelerated rendering and WebAssembly syntax highlighting, the PDF preview, model routers without YAML, the Dev Container and review-base changes, and agentic secrets detection, fetched 2026-12-04
 - https://news.ycombinator.com/item?id=44031432 - coding-agent launch discussion with early skepticism

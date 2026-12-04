@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -26,7 +26,7 @@ Projects run locally or in your own deployment, and cloud model and OpenDesign C
 
 **Active, seven months old, and already past 110,000 stars, which is the number to argue with.**
 The repository was created 2026-04-28 and shows 110,664 stars, 12,472 forks, and 1,501 open issues as of 2026-12-02, with a push the same day; the organization behind it was created 2026-02-24 and describes itself as "the open-source stack for your design system".
-The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), and v0.27.2 (November 19) as the latest, a reliability patch for quota-reset and failure signals; the `od` CLI on npm is versioned separately (6.0.2).
+The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), v0.27.2 (November 19, a reliability patch for quota-reset and failure signals), and v0.27.3 (December 2, all nine Cloud image models in the picker including Seedream 5.5, Seedream 5.0 Flash, and the GPT Image 2.6 Flare and Sunburst pair, a larger Cloud image and video catalog, previews restored in the design library, and desktop sign-in and quitting fixes) as the latest; the `od` CLI on npm is versioned separately (6.0.2).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 ## Changes
 
 - 2026-12-02 - Created from the cross-category scanner handoff, admitted as a surfaces workspace on the design-os-studio line (the agent workspace that runs your own coding agents) with the star-velocity and credit-metering cautions recorded.
+- 2026-12-04 - Volatile re-verification on the released signal, recorded v0.27.3 (December 2, more Cloud image models in the picker with a larger Cloud image and video catalog, design-library previews restored, and desktop sign-in and quitting fixes) as the latest release above v0.27.2; the repository pushed December 4 (Apache-2.0, not archived).
 
 ## See also
 
