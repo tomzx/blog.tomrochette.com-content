@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -86,6 +86,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-11-18 - Recorded v1.20.0 (2026-11-17, the browser extension rebuilt into a full sidebar chat with right-click add-context for text and images), with refreshed adoption numbers.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the docs site and Pro overview, the pricing page, the Show HN thread via the Algolia items API), v1.20.0 (2026-11-17) confirmed still the latest release, the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged, and the launch thread (368 points), the Magic free-tier commitment, the citation and sandbox critiques, and the docs changelog cadence back through v1.6.0 all intact, with refreshed adoption numbers.
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs site, the Pro overview, the pricing page, the Show HN thread via the Algolia items API), v1.20.0 (2026-11-17) confirmed still the latest release, the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged, the launch thread (368 points) and the docs changelog cadence back through v1.6.0 intact, and the Pro overview's fetched text carrying no Magic free-tier sentence this run (that commitment not re-read), with the issue figure refreshed.
+- 2026-12-04 - Browser read of the Pro overview: the Magic free-tier commitment intact (the Pro features are opt-in, always carry a free-usage tier, need no payment or signup, and whatever is free today stays free).
 
 ## See also
 

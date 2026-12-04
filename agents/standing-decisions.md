@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-04 | harnesses | Olympus Coder carries its 2026-12-03 thin-record rejection after the AMO directory listed it | 18 stars as of 2026-12-04 (17 on 2026-12-03)
+- 2026-12-04 | orchestration | the andyrewlee additions of 2026-12-03 and 2026-12-04 resolve without admission at coordinator level, apart from the three candidates routed to surfaces and harnesses | Termexo (122 stars) holds on the 100 to 751 coverage hold with two self-submitted 2-point stories; Agent Duel (98), agy-hq (61), Yardlet (49), AccordAgents (39), Fleetlayer (34), CodeAny (29), InstaADE (25), and agent-feed (4) reject on the thin-record line under 100 stars; InsForge (13,381 stars) rejects as out of kind (a backend platform the coding agent provisions for the application it builds, not a tool in the agent's own workflow)
+- 2026-12-04 | cross-category | grafana/k6, the owner's 2026-12-03 star, is out of scope on the service-testing line of 2026-11-29 | 32,467 stars as of 2026-12-04 for a load-testing tool with no LLM subject, like e2e before it (a test of service performance, not a judge of agent output)
 - 2026-12-03 | automated-research | a catalogue count that rises by less than the number of new folders is read against the history's supersession entry before the count is said to include every new paper | openai/math: ten new preprints folders against a count up by nine, the superseded November 23 paper outside the 730
 - 2026-12-03 | automated-research | same-day releases of one result by two labs are read against each other by merge timestamp in UTC and by each repository's own dating, never by calendar day alone | OpenAI's VP ≠ VNP pull request merged 01:30 UTC on November 24 (dated November 23 in its history, obtained November 6) against Anthropic's vp-vnp merge at 21:43 UTC on November 23
 - 2026-12-03 | automated-research | a client-rendered newsroom's post URL is read from the anchor preceding the item's title in the listing's HTML, so a listed post is read the same run rather than carried as unread | harmonic-aristotle: the "2,843 Frames and Not One Less" card resolves to /news/celeste-classic-speedrun/, a slug naming neither the title nor the date

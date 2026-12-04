@@ -1,7 +1,7 @@
 ---
 title: OpenWorker
 created: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, desktop, security, sandboxing]
 readability: 3
@@ -82,6 +82,7 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the product site and its desktop page, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, and the Windows story corrected: the official site no longer carries the coming-soon Windows marker and now lists only a Mac download, while the README still links a Windows 10/11 build that is not yet code-signed (signing in progress), with refreshed adoption numbers and the content tag normalized to the category's assistant-runtimes.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the product site, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, the official site still listing only a Mac download beside the README's unsigned Windows build, and the README and site's new Harness SDK product line recorded (TypeScript npm package plus an embeddable Rust engine beside the desktop app).
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo, releases, and contents APIs, the README, the product site, the OpenShell sandbox doc, the approval-guidance doc, the Hacker News footprint search via Algolia), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease still newest, the OpenShell 0.1.2 pin and the approval-guidance model intact, the official site's fetched text still carrying no Windows download beside the README's unsigned Windows 10/11 build, the open-beta disclaimer and the Harness SDK line intact, and the Hacker News footprint still one 5-point thread plus a pair of 2-point follow-ups, with the push date refreshed.
+- 2026-12-04 - Browser read of the home and desktop pages: both list only the Mac download (download.openworker.com/mac), with no Windows or Linux build on either page.
 
 ## See also
 
@@ -94,7 +95,8 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 ## References
 
 - https://github.com/andrewyng/openworker - repository, MIT license, stars, beta disclaimer, use cases, and the governed-by-design section as of 2026-11-14
-- https://openworker.com/ - product positioning, download platforms, and the specialist-coworker framing (the site lists only a Mac download as of 2026-11-14)
+- https://openworker.com/ - product positioning, download platforms, and the specialist-coworker framing (the site lists only a Mac download as of 2026-12-04)
+- https://openworker.com/desktop - the desktop download page, listing only the Mac build as of 2026-12-04
 - https://github.com/andrewyng/openworker/releases - the v0.3.0 release (2026-09-30) and v0.3.1 (2026-10-05, still latest as of 2026-11-14), the ghcr.io CLI image and the OpenShell 0.1.2 pin anchoring the version claims
 - https://github.com/andrewyng/openworker/blob/main/docs/openshell.md - the NVIDIA OpenShell sandbox integration behind the isolation claims
 - https://github.com/andrewyng/openworker/blob/main/docs/approval-guidance.md - the approval model behind the governance claims
