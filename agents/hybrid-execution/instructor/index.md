@@ -1,7 +1,7 @@
 ---
 title: Instructor
 created: 2026-08-24
-updated: 2026-12-02
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, structured-outputs, pydantic, validation]
 readability: 3
@@ -25,7 +25,7 @@ It also streams partial objects, iterates lists, exposes hooks for logging and m
 ## Status
 
 **Active and mainstream.**
-The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and PyPI shows release 1.18.0 uploaded 2026-11-26, following 1.17.0 on September 9 and 1.16.0 on August 27, in a cadence of monthly-plus releases stretching back to 2023; the pushed date has moved to 2026-11-27, where the default branch's newest commit is the 2026-11-26 documentation pass (search metadata and clarified Python guides, #3130) past the release (GitHub API, as of 2026-11-29).
+The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and PyPI shows release 1.18.0 uploaded 2026-11-26, following 1.17.0 on September 9 and 1.16.0 on August 27, in a cadence of monthly-plus releases stretching back to 2023; the pushed date has moved to 2026-12-03 on branch activity, where the default branch's newest commit is still the 2026-11-26 documentation pass (search metadata and clarified Python guides, #3130) past the release (GitHub API, as of 2026-12-04).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=567-labs/instructor&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and P
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=567-labs/instructor&type=date&legend=top-left" />
 </picture>
 
-The README claims 3M+ monthly downloads and use inside OpenAI, Google, Microsoft, and AWS teams; PyPI counters with roughly 10.4M downloads over the last month as of 2026-11-29 (10,415,422, the rolling window easing from the 10,353,022 of 2026-11-20 with the 1.18.0 release in between, no trend read; the window had risen from the 9,726,757 of 2026-11-15 after easing from the 9,829,816 of 2026-11-14 following the flat 8,516,567 stretch that followed the steep September slide from roughly 22M), so the README claim remains conservative.
+The README claims 3M+ monthly downloads and use inside OpenAI, Google, Microsoft, and AWS teams; PyPI counters with roughly 10.5M downloads over the last month as of 2026-12-04 (10,525,607, the rolling window rising from the 10,415,422 of 2026-11-29 with no release in between, no trend read; the 2026-11-29 figure had risen from the 10,353,022 of 2026-11-20 with the 1.18.0 release in between; the window had risen from the 9,726,757 of 2026-11-15 after easing from the 9,829,816 of 2026-11-14 following the flat 8,516,567 stretch that followed the steep September slide from roughly 22M), so the README claim remains conservative.
 OpenAI publicly credited Instructor as inspiration for its native SDK structured-output helpers at the August 2024 Structured Outputs launch, and the project's own README now steers agent use cases to PydanticAI, the Pydantic team's agent runtime.
 The 1.18 line, consolidated on the main branch since 2026-10-10 and released as 1.18.0 on 2026-11-26, adds OpenAI Decisions support under shared provider contracts, extending the validate-and-retry layer to the vendor's bounded-decision endpoint alongside the structured-output surfaces; the release also lists a cache mapping-key collision fix, token-budget policy separated from retry execution, provider modules owning their SDK construction and request configuration, a fix to custom-policy retry terminal hooks with HTTP attempts counted, Responses wire contracts and a reproducible offline performance baseline in the tests, and the 1.17.1 streaming and GenAI documentation consolidation.
 
@@ -91,6 +91,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 - 2026-11-20 - Volatile re-verification after the pushed_at move to 2026-11-19: the default branch gained the unreleased 1.18 line's 2026-11-18 work (a partial-streaming optimization and the native-model migration to Luna and Haiku, #3041), PyPI still at 1.17.0, and monthly downloads re-read at 10,353,022, the rolling window rising again with no release in between (no trend read).
 - 2026-11-29 - Volatile re-verification at the release: 1.18.0 shipped 2026-11-26 (GitHub release and PyPI), carrying the unreleased line this note tracked (OpenAI Decisions support under shared provider contracts, the 2026-11-03 and 11-06 fixes, the 11-15 community batch, and the 11-18 streaming and native-model work) plus a cache mapping-key collision fix, token-budget policy separated from retry execution, provider modules owning their SDK construction and request configuration, a custom-policy retry terminal-hook fix with HTTP attempts counted, and Responses wire contracts and an offline performance baseline in the tests; the default branch's newest commit is the 2026-11-26 documentation pass (#3130); monthly downloads re-read at 10,415,422; pushed date moved to 2026-11-27.
 - 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 still the latest release with the default branch head still the 2026-11-26 documentation pass (#3130); pushed date moved to 2026-11-30 on branch activity.
+- 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 still the latest release with the default branch head still the 2026-11-26 documentation pass (#3130), the README's PydanticAI steering and the docs' from_provider interface unchanged, and monthly downloads re-read at 10,525,607 (from 10,415,422 on 2026-11-29, no release in between, no trend read); pushed date moved to 2026-12-03 on branch activity.
 
 ## See also
 
@@ -101,10 +102,10 @@ Not for teams that need agents, evals, or hard latency budgets.
 
 ## References
 
-- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-12-02 with pushed_at 2026-11-30 on branch activity and the default branch's newest commit still the 2026-11-26 documentation pass past the v1.18.0 release)
+- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-12-04 with pushed_at 2026-12-03 on branch activity and the default branch's newest commit still the 2026-11-26 documentation pass past the v1.18.0 release)
 - https://github.com/567-labs/instructor/releases/tag/v1.18.0 - the 1.18.0 release record (2026-11-26): the cache, retry, provider-module, and test changes listed in Status (fetched 2026-11-29)
-- https://python.useinstructor.com/ - official docs: from_provider interface, reasking, hooks, provider list (fetched 200, 2026-10-15; re-fetched 2026-11-01, the PydanticAI steering statement unchanged)
-- https://pypi.org/project/instructor/ - release cadence (1.18.0 uploaded 2026-11-26, the latest as of 2026-11-29, after 1.17.0 on 2026-09-09 and 1.16.0 on 2026-08-27)
-- https://pypistats.org/api/packages/instructor/recent - the monthly download figure (10,353,022 as of 2026-11-20, rising again from the 9,726,757 of 11-15; fetched 2026-11-20)
-- https://simonwillison.net/2024/Aug/6/openai-structured-outputs/ - independent record that OpenAI credited Instructor as inspiration for its SDK helpers (fetched 200, 2026-10-15; re-fetched 2026-11-01)
-- https://platform.openai.com/docs/guides/structured-outputs - the native strict mode that changed Instructor's niche (fetched 200, 2026-10-15; re-fetched 2026-11-01)
+- https://python.useinstructor.com/ - official docs: from_provider interface, reasking, hooks, provider list (fetched 200, 2026-10-15; re-fetched 2026-12-04, the PydanticAI steering statement unchanged)
+- https://pypi.org/project/instructor/ - release cadence (1.18.0 uploaded 2026-11-26, the latest as of 2026-12-04, after 1.17.0 on 2026-09-09 and 1.16.0 on 2026-08-27)
+- https://pypistats.org/api/packages/instructor/recent - the monthly download figure (10,525,607 as of 2026-12-04, rising from the 10,415,422 of 11-29 with no release in between; fetched 2026-12-04)
+- https://simonwillison.net/2024/Aug/6/openai-structured-outputs/ - independent record that OpenAI credited Instructor as inspiration for its SDK helpers (fetched 200, 2026-10-15; re-fetched 2026-12-04)
+- https://platform.openai.com/docs/guides/structured-outputs - the native strict mode that changed Instructor's niche (fetched 200, 2026-10-15; re-fetched 2026-12-04)

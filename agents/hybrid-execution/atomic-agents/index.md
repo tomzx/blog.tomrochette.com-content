@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-11-24
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -84,6 +84,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-11-15 - Volatile re-verification at the v2.16.0 release (2026-11-14): the default `AgentConfig.model` moved to `gpt-5.6-terra` (the old default gpt-5-mini sits on OpenAI's deprecation list with a 2026-12-11 shutdown), an agent's mode comes from its Instructor client with a mismatch warning (#293), ChatHistory capacity validation tightened with oversize snapshots trimmed at load (#356), media on exclude=True fields no longer sent (#359), MCP endpoint URLs keep their query strings and pass through /mcp- or /sse-suffixed paths as given (#364), and failed Assembler clones and tool copies clean up for retry (#350); PyPI now at 2.16.0, pushed date moved to 2026-11-14.
 - 2026-11-18 - Volatile re-verification at the 2026-11-17 point releases: v2.16.1 fixes a tracing privacy leak (failed calls wrote raw exception messages and stack traces into span events, and Pydantic validation errors quote the rejected input, so hidden tool arguments could reach traces recorded by 2.15.0 and 2.16.0), and v2.16.2 validates `max_context_tokens` as positive-or-None, makes `TokenCounter.count_text()` count text alone (token budgets calibrated earlier drop by the wrapping overhead), and stops MCP server arguments named `tool_name`, `resource_name`, or `prompt_name` from being overwritten; PyPI now at 2.16.2, pushed date moved to 2026-11-17.
 - 2026-11-24 - Volatile re-verification after the 2026-11-22 push (no release past v2.16.2): recorded the unreleased default-branch batch that landed after the v2.16.2 publish on 2026-11-17 (an MCP fix preserving recursive schemas and explicit object data (#389), schema resolution through generic component subclasses (#348), dropping the user turn when an agent run fails (#481), and sub-day datetime shifts (#353)) and the 2026-11-22 publication-process change keeping version bumps local behind a reviewed publication plan (#500); pushed date moved to 2026-11-22.
+- 2026-12-04 - Rotation re-verification: every cited URL re-fetched and live, the repository still pushed 2026-11-22 with no new commit or release, v2.16.2 (2026-11-17) still the latest release, PyPI and the documentation site both still at 2.16.2; nothing material moved.
 
 ## See also
 
@@ -94,8 +95,8 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 
 ## References
 
-- https://github.com/Eigenwise/atomic-agents - repository, MIT license, component model, and the Instructor-plus-Pydantic foundation (fetched 2026-10-22, re-fetched 2026-11-24 with the pushed date moved to 2026-11-22)
-- https://api.github.com/repos/Eigenwise/atomic-agents - stars, created date, and push date for the as-of status (fetched 2026-10-22, re-fetched 2026-11-24)
-- https://eigenwise.github.io/atomic-agents/ - the framework documentation: schema-bounded components, provider integrations, the Atomic Assembler CLI, and example projects (fetched 200, 2026-10-17; re-fetched 2026-11-24, the site at 2.16.2)
-- https://pypi.org/pypi/atomic-agents/json - the published package version 2.16.2 (fetched 2026-10-22, re-fetched 2026-11-24)
-- https://api.github.com/repos/Eigenwise/atomic-agents/releases - the v2.12.1 through v2.15.0 releases of 2026-10-19 to 10-21 and the release cadence (fetched 2026-10-22, re-fetched 2026-11-24 with v2.16.2 (2026-11-17) still the latest release, v2.16.1 and v2.16.2 published the same day)
+- https://github.com/Eigenwise/atomic-agents - repository, MIT license, component model, and the Instructor-plus-Pydantic foundation (fetched 2026-10-22, re-fetched 2026-12-04 with the pushed date still 2026-11-22)
+- https://api.github.com/repos/Eigenwise/atomic-agents - stars, created date, and push date for the as-of status (fetched 2026-10-22, re-fetched 2026-12-04)
+- https://eigenwise.github.io/atomic-agents/ - the framework documentation: schema-bounded components, provider integrations, the Atomic Assembler CLI, and example projects (fetched 200, 2026-10-17; re-fetched 2026-12-04, the site at 2.16.2)
+- https://pypi.org/pypi/atomic-agents/json - the published package version 2.16.2 (fetched 2026-10-22, re-fetched 2026-12-04)
+- https://api.github.com/repos/Eigenwise/atomic-agents/releases - the v2.12.1 through v2.15.0 releases of 2026-10-19 to 10-21 and the release cadence (fetched 2026-10-22, re-fetched 2026-12-04 with v2.16.2 (2026-11-17) still the latest release, v2.16.1 and v2.16.2 published the same day)
