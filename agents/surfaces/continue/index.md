@@ -99,7 +99,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing), re-fetched again 2026-11-29 (pushed November 28, not archived, the default branch's latest commit still 2026-07-21)
 - https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread, re-verified 2026-10-16
 - https://news.ycombinator.com/item?id=49398366 - the August 2026 "dead, alternatives?" thread, re-verified 2026-10-16
-- https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-10-16
-- https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), fetched 2026-11-16
-- https://docs.continue.dev/customize/rules - the rules system: rules managed in `.continue/rules`, with no AGENTS.md support documented, fetched 2026-11-16
+- https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-12-05
+- https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), re-verified 2026-12-05
+- https://docs.continue.dev/customize/rules - the rules system: rules managed in `.continue/rules`, with no AGENTS.md support documented, re-verified 2026-12-05
 - https://marketplace.visualstudio.com/items?itemName=Continue.continue - install count and rating, as of 2026-12-05 (4,661,488 installs; the 3.2 average rating stands dated 2026-10-27)

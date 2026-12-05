@@ -14,6 +14,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [bb](bb/index.md) - the MIT agent IDE that builds itself, where threads in worktrees are driven from a desktop app, web app, CLI, and HTTP API by the provider CLIs you already run.
 - [Cate](cate/index.md) - the MIT infinite-canvas desktop workspace where agent terminals become colored worktree territories reporting working, waiting, or finished.
 - [cc-haha](cc-haha/index.md) - the Claude Code desktop workbench (source-available under the Community Source License since October 2026) packing sessions, worktrees, diff review, MCP and subagent management, a skills marketplace, IM remote access, and native mobile apps into one app.
+- [Claudian](claudian/index.md) - the MIT Obsidian plugin embedding Claude Code, Codex, Grok Build, Antigravity CLI, OpenCode V2, Pi, and DeepSeek Harness with the vault as the agents' working directory, with projects that share a memory file and agents that message each other.
 - [Codeg](codeg/index.md) - the Apache-2.0 workspace that aggregates every agent's sessions into one searchable, transferable layer, with a self-hosted server option and native iOS and Android clients.
 - [CodeNomad](codenomad/index.md) - the MIT desktop-and-browser cockpit for OpenCode V2, with worktree sessions, SideCars, voice input, and phone remote control through an OpenTunnel relay.
 - [Continue](continue/index.md) - the open-source Copilot alternative across VS Code, JetBrains, and CLI, acquired by Cursor in June 2026, now read-only.
@@ -28,6 +29,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [puppyone](puppyone/index.md) - the Apache-2.0 local-first desktop editor where coding CLIs and general agents work in one plain folder under Git-tracked redlines, with an Early Access cloud context file system behind it.
 - [px0](px0/index.md) - the MIT browser IDE for reviewing AI-generated code, one static Go binary over PR diffs and instant search, handing fixes to your own harnesses.
 - [Roo Code](roo-code/index.md) - the Cline-fork VS Code extension that sunset itself in May 2026 to chase cloud agents.
+- [sidekick.nvim](sidekick-nvim/index.md) - the Apache-2.0 Neovim plugin pairing Copilot LSP next-edit suggestions with a terminal for AI CLIs such as Claude, Codex, Gemini, and Grok, with no release since March 2026.
 - [Trae](trae/index.md) - ByteDance's AI IDE, repriced in September 2026 to a $20/$60/$200 ladder, SOLO mode and cloud tasks included, telemetry questions attached.
 - [Vibeyard](vibeyard/index.md) - the MIT desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI, whose kanban cards spawn and close sessions and whose inspector tracks cost and context live.
 - [Visual Studio 2026](visual-studio-2026/index.md) - Microsoft's Windows IDE gone AI-native, Copilot agent mode with MCP, cloud agents, and a BYOK preview, Community free to $250/month Enterprise.
@@ -70,3 +72,5 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-11-17 - cc-haha's one-liner corrected to source-available after the member note's license correction (the Community Source License 1.0 adopted 2026-10-15); no membership change.
 - 2026-12-02 - Added OpenDesign.
 - 2026-12-04 - Added Athas.
+- 2026-12-05 - Added Claudian.
+- 2026-12-05 - Added sidekick.nvim.

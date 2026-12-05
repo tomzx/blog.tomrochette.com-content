@@ -1,0 +1,100 @@
+---
+title: Claudian
+created: 2026-12-05
+updated: 2026-12-05
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
+readability: 3
+audience_notes: >
+  Developers who keep notes in Obsidian and want coding agents to work on them.
+  Assumes you already have a subscription or API key for at least one coding agent CLI, such as Claude Code or Codex, and know what MCP and a system prompt are.
+---
+
+Claudian is Yishen Tu's MIT-licensed Obsidian plugin that embeds Claude Code, Codex, Grok Build, Antigravity CLI, OpenCode V2, Pi, and DeepSeek Harness as coding agents working directly inside a vault.
+
+## What it is
+
+The vault becomes the agent's working directory, so file reads and writes, search, bash, and multi-step workflows all run on your notes.
+A sidebar chat with tabs hosts the sessions, either as a single pane or as a dual pane with a persistent session manager beside the chat.
+Inline Edit rewrites selected text or text from the cursor with a word-level diff preview.
+Projects group sessions that share one set of instructions and one memory file, and the agents in a project can find, read, and message each other.
+Cross-session messaging gives agents three tools (`claudian_list_destinations`, `claudian_send_message`, `claudian_read_session`) to hand off a task, consult a session that already has the context, or start a new session on any enabled provider.
+Slash commands and skills, @mentions of vault files and other sessions, a temporary Side Chat (`/side` or `/btw`), and a Zen Mode composer round out the chat surface.
+MCP servers connect through each coding agent's native CLI-managed MCP configuration.
+An experimental Plugin API lets other Obsidian plugins send prompts to sessions, stop them, and read their replies, and 2.3.51 moved those actions behind an Advanced toggle.
+Collaboration left the plugin for a standalone one, Claudian Collab.
+It needs at least one of the seven harnesses installed, a compatible subscription or API provider, Obsidian 1.13.0 or newer, and a desktop (macOS, Linux, or Windows), and it installs from Obsidian Community Plugins under the id `realclaudian`.
+Under the hood each agent has its own adaptor: the Claude Agent SDK for Claude Code, the Codex app-server over JSON-RPC, ACP for Antigravity CLI and Grok Build, HTTP for OpenCode, RPC for Pi, and DeepSeek Harness's native Remote adaptor.
+
+## Status
+
+**Claudian is the most downloaded multi-agent host this category has recorded, 2.9M downloads on the Obsidian directory as of 2026-12-05, and nothing independent has reviewed it.**
+Active: 16,181 stars and 1,122 forks as of 2026-12-05, 1,752 commits, created 2025-12-05, with pushes on December 5 and the latest release 2.3.51 on December 3, five commits behind main.
+Releases land on consecutive days, 2.3.50 on December 2 and 2.3.51 on December 3, each with written notes.
+The repository counted 27 open issues and 16 open pull requests as of 2026-12-05.
+Zero project Hacker News stories as of 2026-12-05: a search for the plugin name on Hacker News returns only the Claudian letters and unrelated posts, and the Obsidian-qualified search returns nothing, so the footprint is the directory counter and the repository alone.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=YishenTu/claudian&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=YishenTu/claudian&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=YishenTu/claudian&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- **Seven agent backends sit behind one chat surface, each through its own adaptor, so a task can move from Claude Code to Codex without leaving the vault.**
+- Projects give sessions a shared memory file and a Project section in their system prompt, and the cross-session tools make a handoff to another agent a first-class action rather than a prompt trick.
+- Desktop only, no telemetry beacons, and network activity limited to provider work, configured MCP endpoints, provider SDK and CLI calls, and a 127.0.0.1-only listener for OpenCode, DeepSeek, and Grok sessions.
+- Every release carries written notes tied to pull requests, and dependency security bumps such as the cross-spawn 7.1.2 bump in 2.3.50 land on the same train.
+
+## Cautions
+
+- **Nothing independent verifies the experience: zero Hacker News stories and no third-party review found this run, so 16,181 stars and 2.9M downloads are the only adoption evidence.**
+- The plugin owns no model access: you need a subscription or API provider for one of the seven harnesses, and each agent's permission model applies inside your notes.
+- Your vault is the working directory, so agents read, write, search, and run bash with your own permissions.
+- The Plugin API is experimental, and collaboration now needs a second plugin.
+- The README carries affiliate links to Kimi (`kimi.com` and `platform.kimi.ai` with an `aff=claudian` parameter), so its provider pointers are not neutral.
+- The roster is still moving ("and more to come"), and 2.3.51 had to restore model discovery against an alpha DeepSeek Harness (0.2.3-alpha.3).
+
+## Pricing
+
+Free and MIT licensed, with no paid tier.
+You pay the embedded agents' providers (Anthropic, OpenAI, xAI, Google, or the providers configured in OpenCode, Pi, or DeepSeek Harness) through your own subscriptions or API keys.
+
+## Compared to
+
+- [Vibeyard](../vibeyard/index.md) - a desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI behind a kanban; choose it for a code repository, and Claudian when the working material is a note vault.
+- [puppyone](../puppyone/index.md) - an agent editor whose Agents panel drives your own CLIs beside a design MCP server; choose it for code and design work in an editor.
+- [Waku](../waku/index.md) - a keyboard-first desktop app driving nine agent CLIs from one timeline; choose it for a keyboard-driven workflow over code.
+- [claude-obsidian](../../memory/claude-obsidian/index.md) - the memory category's Claude Code plugin that builds a knowledge graph from a folder of sources; it is a plugin for one agent, where Claudian is a host for seven.
+
+## Bottom line
+
+Recommended for developers who live in Obsidian and want several coding agents to work on their notes with a shared project memory.
+Not for anyone who needs a mobile surface, cloud agents, or independent coverage before adopting.
+
+## Changes
+
+- 2026-12-05 - Created.
+
+## See also
+
+- [Vibeyard](../vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs, the closest code-first counterpart.
+- [puppyone](../puppyone/index.md) - the agent editor member whose Agents panel drives your own CLIs.
+- [Claude Code](../../harnesses/claude-code/index.md) - the harness Claudian embeds through the Agent SDK.
+- [OpenCode](../../harnesses/opencode/index.md) - the harness Claudian reaches over its HTTP server.
+- [Pi](../../harnesses/pi/index.md) - the harness Claudian drives over RPC.
+
+## References
+
+- https://github.com/YishenTu/claudian - the README: the seven-harness roster, the feature list, requirements, privacy and data use, and the provider adaptors, fetched 2026-12-05
+- https://raw.githubusercontent.com/YishenTu/claudian/main/manifest.json - version 2.3.51, minimum app version 1.13.0, desktop only, author Yishen Tu
+- https://github.com/YishenTu/claudian/blob/main/LICENSE - the MIT license text
+- https://github.com/YishenTu/claudian/releases/tag/2.3.51 - the December 3 release notes (the Plugin API actions behind an Advanced toggle, the DeepSeek Harness model discovery fix)
+- https://github.com/YishenTu/claudian/releases - the release list (2.3.50 on December 2 with background tasks across providers)
+- https://github.com/YishenTu/claudian/blob/main/docs/projects.md - the Projects guide: shared instructions, the memory file, and the Project section of the system prompt
+- https://github.com/YishenTu/claudian/blob/main/docs/cross-session-messaging.md - the three cross-session tools and what an agent does with them
+- https://community.obsidian.md/plugins/realclaudian - the community plugin directory page (2.9M downloads as of 2026-12-05)
+- https://api.github.com/repos/YishenTu/claudian - stars, forks, creation date, license, and the latest push, read 2026-12-05
+- https://hn.algolia.com/api/v1/search?query=claudian&tags=story - the search whose hits are the Claudian letters and unrelated posts, the missing-footprint evidence, fetched 2026-12-05
+- https://hn.algolia.com/api/v1/search?query=claudian%20obsidian&tags=story - the Obsidian-qualified search that returned zero stories, fetched 2026-12-05
