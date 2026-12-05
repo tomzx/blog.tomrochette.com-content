@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-12-02
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -34,6 +34,7 @@ The default branch then stayed at that decision-models commit through the 2026-1
 
 The GitHub license field reads NOASSERTION because the LICENSE file is the short Apache 2.0 notice alone (Copyright 2023 Mozilla Foundation, no appendix text for GitHub's detector to classify), read 2026-12-02; both Mozilla's announcement and the README badge state Apache-2.0 as the project license, and the llama.cpp changes are MIT so they can move upstream.
 Development cadence is slower than the local-inference family's leaders (four releases in 2026), which is the trade of a format-stability project in a fast field.
+Release 0.10.7 then published 2026-12-04, the first release since 0.10.6, its notes listing documentation for the API server and built-in tools, a unified /stats across both chat backends, an Agentfile at version 0.0000001, and a draft llama.cpp update, with the repo pushed 2026-12-04 (as of 2026-12-05).
 
 ## Strengths
 
@@ -73,6 +74,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 - 2026-11-07 - Push refresh: the default branch moved 2026-11-04 to 11-05 with a llama.cpp v0.8.0 sync, a transcribefile sync to transcribe.cpp v0.4.1 that re-enabled Metal, an ARM legacy-quant fix, and decision-model support on a /v1/systemone endpoint in CLI and chat modes (#1082), making llamafile the third local-serving member here to read decision models after LocalAI and Ollama; 0.10.6 is still the latest release and no cited claim otherwise moved.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (repository page, API, commits, releases, README, launch post, docs hub, and the supported-systems page) with every claim held; pushed_at still 2026-11-09 on the side-branch push with the default branch ending at the 2026-11-05 decision-models commit, 0.10.6 still the latest release, and nothing moved.
 - 2026-12-02 - Push refresh: the default branch took one fix on 2026-12-01 (a heap buffer overflow in print_image() when llamafile chat uploads a tall, narrow image, #1093), with 0.10.6 still the latest release; the repo pushed 2026-12-01; stars stand at their 2026-10-14 verification.
+- 2026-12-05 - Release refresh: 0.10.7 released 2026-12-04, the first release since 0.10.6 of 2026-09-15 (documentation for the API server and built-in tools, a unified /stats across both chat backends, an Agentfile at version 0.0000001, and a draft llama.cpp update), so 0.10.6 is no longer the latest release; the repo pushed 2026-12-04.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Bifrost
 created: 2026-10-07
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, gateway, self-hosted]
 readability: 3
@@ -33,6 +33,7 @@ Core v1.17.1 followed 2026-11-30 (thinking no longer stripped on prefix binding 
 </picture>
 
 The repo description no longer carries the "50x faster than LiteLLM" comparison it had at creation: re-fetched 2026-10-18 it sells "10,000+ models", "under 200µs of overhead at 5k RPS", and MCP Code Mode, while the docs and README still carry the 11-microsecond vendor benchmark; its Show HN threads stayed small (3 points in December 2025), so the adoption case is stars, Docker pulls, and the Trendshift badge rather than independent load-testing.
+The 2026-12-03 evening and 12-05 default-branch pushes then refactored the transports handlers (constructors returning errors, write-triggered hook errors surfaced, one saved-but-not-loaded answer on reload) and fixed the Anthropic provider to keep each thinking run in place on the non-streaming response path, beside dependency bumps and a main-into-dev backmerge, with no release past the 2026-12-02 tags and the repo pushed 2026-12-05 (as of 2026-12-05).
 
 ## Strengths
 
@@ -82,6 +83,7 @@ Not for the broadest provider matrix or the largest community, where LiteLLM sti
 - 2026-11-29 - Release train refresh: core v1.17.0, transports v2.7.0, the ent-v2.7.0-base enterprise docs tag, and a plugin wave (telemetry v1.9.9, semanticcache v1.7.9, routing v1.4.1, prompts v1.1.19, otel v1.6.9, modelcatalogresolver v1.1.19, mocker v1.6.19, maxim v1.7.19, logging v1.13.0, jsonparser v1.6.19, governance v1.12.4) landed across 2026-11-27 morning, transports v2.7.0 adding Gemini and Vertex Responses serving through Google's Interactions API, per-key and per-alias service tiers, MCP OAuth client-credentials and AWS SigV4 auth, MCP OAuth issuer URLs on several hostnames, and MCP progress notifications; the 11-27 to 11-28 default-branch pushes added an Anthropic responses flow, five community MCP library entries, a managed virtual key budget display fix, and a live-store refactor batch; the repo pushed 2026-11-29; stars stand at their 2026-10-16 verification.
 - 2026-12-02 - Release train refresh: core v1.17.1 (2026-11-30, thinking no longer stripped on prefix binding 400s and block_binding forwarded to Azure) and helm-chart-v2.1.51 (2026-12-01, the chart for Bifrost v2.1.51), with the 12-01 default-branch pushes adding a Bedrock invoke safeguard, preserved repeated passthrough request headers, a Bedrock reasoning-effort fix to Kimi and GLM, an app-label tooltip on truncated log cells, and a confirm step before revealing or copying a virtual key's secret; the repo pushed 2026-12-01; stars stand at their 2026-10-16 verification.
 - 2026-12-04 - Release train refresh: core v1.18.0 and transports v2.8.0 (2026-12-02, OpenAI models served by Vertex's openai publisher on the Responses API, a virtual_key_id on the Warp config schema, and a bound-thinking-block retry on Anthropic and Bedrock) with the telemetry v1.9.10, semanticcache v1.7.10, routing v1.4.2, and prompts v1.1.20 plugins tagged the same day; the repo pushed 2026-12-03; stars stand at their 2026-10-16 verification.
+- 2026-12-05 - Push refresh: the 2026-12-03 evening and 12-05 default-branch pushes refactored the transports handlers (constructors returning errors, write-triggered hook errors surfaced, one saved-but-not-loaded answer on reload) and fixed the Anthropic provider to keep each thinking run in place on the non-streaming response path (#10648), beside dependency bumps (filelock 4.3.2, pion/dtls v3.1.16, Dependabot-flagged npm packages), an examples fix pinning the revops-copilot base images by digest, and a main-into-dev backmerge, with no release past the 2026-12-02 tags; the repo pushed 2026-12-05.
 
 ## See also
 

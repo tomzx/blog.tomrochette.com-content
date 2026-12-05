@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -36,6 +36,7 @@ The 2026-11-27 default-branch batch, published as 0.3.7 at 09:32 UTC that day, f
 The Launch HN post on 2026-09-30 drew 194 points and 99 comments.
 The product pivoted: the same domain hosted "Magnitude: A coding agent that runs on open models" in June 2026 before the team turned the engine underneath it into the product.
 The founders told the launch thread that a hybrid inference cloud with per-token billing is planned, with the free engine underneath.
+CLI 0.3.17 then published 2026-12-04, a patch attributing host-memory allocation and admission refusals on discrete GPUs to host staging instead of device memory and routing synchronous reclaim to the refusing store, so 0.3.17 is the latest stable release, with the repo pushed 2026-12-05 (as of 2026-12-05).
 
 ## Strengths
 
@@ -88,6 +89,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 - 2026-11-29 - Release train refresh: 0.3.7 published 2026-11-27 morning as the six fixes the 2026-11-27 check found versioned and unpublished, then 0.3.8 published 2026-11-28 (Magnitude Picks and Hugging Face sign-in and accept-terms actions on gated cards in Explore, 30-day monthly download counts, OpenCode desktop installations detected in harness connections when `opencode` is not on PATH, a per-request `cache_salt` confining KV prefix cache reuse and in-flight prefill sharing to same-salt requests, and Vulkan and Metal inference stability fixes), so CLI 0.3.8 is the latest stable release with the default branch quiet past its version commit; the repo pushed 2026-11-29; stars stand at their 2026-10-24 verification.
 - 2026-12-02 - Release train refresh: CLI 0.3.9 (2026-11-30), 0.3.10 (2026-11-30, pre-staged target inference runtime bundles), 0.3.11 (2026-12-01, a BlockAttnRes multi-domain prefill history fix), then 0.3.12, 0.3.13, and 0.3.14 (2026-12-01, stabilized chat kernel optimization, a Vulkan GLSL empty-struct fix, and a Windows WDDM CUDA streamed-MoE fix), 0.3.10 and 0.3.11 listed below 0.3.9 in the feed's ordering, so 0.3.14 is the latest stable release, and the 12-02 default-branch pushes collapsed the dual catalog into a unified LocalModel with a read-only Explore overlay, fixed a Windows libtemplates AST race, guarded in-kernel CUDA parks, and preempted mid-load switches in the residency manager; the repo pushed 2026-12-02; stars stand at their 2026-10-24 verification.
 - 2026-12-04 - Release train refresh: CLI 0.3.15 (2026-12-03, a Windows WDDM CUDA hang fix and fallback throughput on streamed MoE models) and 0.3.16 (2026-12-04, full Qwen4 support, qwen4-35b-a3b in the release model catalog with calibrated NVFP4 weights, DFlash2 speculative decoding, and Unsloth GGUF quants), so 0.3.16 is the latest stable release; the vendor pages not re-read; the repo pushed 2026-12-04; stars stand at their 2026-10-24 verification.
+- 2026-12-05 - Release refresh: CLI 0.3.17 (2026-12-04, host-memory allocation and admission refusals on discrete GPUs attributed to host staging instead of device memory, with synchronous reclaim routed to the refusing store), so 0.3.17 is the latest stable release; the vendor pages not re-read; the repo pushed 2026-12-05.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: LiteLLM
 created: 2026-09-27
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -37,6 +37,7 @@ Since then v1.112.0 went stable 2026-12-01 (the latest stable release and PyPI l
 Since 2026-06-29 only the four most recent stable minor lines receive patches, a policy the company states is a direct cost of that cadence.
 **In March 2026 the project's PyPI publishing credentials were compromised: poisoned 1.82.7 and 1.82.8 wheels shipped a credential stealer and were quarantined within about a day (PYSEC-2026-2).**
 The release notes record supply-chain hardening in response to a later incident: after "the Oct 21 incident (#47826)" the project replaced the cosign key that signs its Docker images, and releases since then carry pinned-key cosign verification instructions (as of 2026-11-07).
+v1.112.2 then patched the stable line 2026-12-04 and v1.108.25 patched the LTS line the same day, with v1.113.0-rc.2 (2026-12-05) the newest prerelease beside v1.114.0-dev.1 (2026-12-04), and the repo pushed 2026-12-05 (as of 2026-12-05).
 
 ## Strengths
 
@@ -104,6 +105,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 - 2026-11-29 - Release train refresh: the v1.108 LTS line patched to v1.108.20 (2026-11-27, 7 PRs, 3 fixed) and v1.108.21 (2026-11-28, 6 PRs, 1 fixed), v1.111.1 (2026-11-29, 3 PRs, 1 fixed) patched the stable line with PyPI latest moving to 1.111.1, and v1.113.0-dev.2 (2026-11-28) and v1.112.0-rc.2 (2026-11-29) hold the prerelease train with v1.112.0 not yet stable; the 11-29 default-branch pushes carry native JWT auth in the Rust gateway (a caller's JWT read for team, membership, and user through the auth store and mapped to a key), the standard logging payload delivered natively, native streams cut short by client or provider charged as Python does, thinking and web search priced on the native messages route, and a key's max budget named in x-litellm-key-max-budget; the repo pushed 2026-11-29; stars stand at their 2026-10-16 verification.
 - 2026-12-02 - Release train refresh: v1.112.0 went stable 2026-12-01 and took PyPI latest (1.112.0 of 2026-12-01), v1.108.22 patched the LTS line 2026-12-02, v1.113.0-rc.1 holds the prerelease train, and the 12-02 default-branch pushes carry an image attachment in the guardrail test playground, store_prompts_in_spend_logs served natively, a cross-spawn bump clearing osv-scan, and the together_ai MiniMax-M3 removal date moved to 2026-11-07 in the cost map; the repo pushed 2026-12-02; stars stand at their 2026-10-16 verification.
 - 2026-12-04 - Release train refresh: v1.112.1 (2026-12-02) is the latest stable release and PyPI latest, v1.108.23 (2026-12-02) and v1.108.24 (2026-12-03) patched the LTS line, and v1.114.0-dev.1 (2026-12-04) is the newest prerelease published beside v1.113.0-rc.1; the repo pushed 2026-12-04; stars stand at their 2026-10-16 verification.
+- 2026-12-05 - Release refresh: v1.112.2 (2026-12-04) is the latest stable release, v1.108.25 (2026-12-04) patched the LTS line, and v1.113.0-rc.2 (2026-12-05) is the newest prerelease; the repo pushed 2026-12-05.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -37,6 +37,7 @@ A Hacker News search this run returned no stories about the product, so the foot
 On 2026-10-04 the DevPass page announced its first devaluation: from October 15, 2026 the monthly allowance falls from 3x to 2x the plan price.
 The cut landed on schedule: at the 2026-10-12 and 2026-10-14 re-checks every plan card still read 3x usage, and on 2026-10-16 every card reads 2x, with the page's Plan-changes section stating the new daily caps, tighter premium weekly caps, and updated Reset Pass benefits apply from October 15 even inside existing billing cycles.
 The 12-03 and 12-04 default-branch pushes booked every refund on a charge, added a credit note for enterprise refunds, lifted the enterprise free plan to 3 seats, and added step-5 on Together AI and ergo-1.0 on Inference.net, with v1.28.0 still the latest release and the repo pushed 2026-12-04 (as of 2026-12-04).
+The 2026-12-05 default-branch pushes then added master-key expiry and a roll endpoint, an org-wide maximum API key lifetime, member and team budgets in the master API, Hetzner and AtlasCloud (Grok 4.5) providers, qwen4-35b-a3b on Alibaba, an admin block on blocked members' solo orgs, and a legal chore naming Polar Lights LLC as licensor, with v1.28.0 still the latest release and the repo pushed 2026-12-05 (as of 2026-12-05).
 
 ## Strengths
 
@@ -102,6 +103,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (the home page, both pricing pages, the DevPass product page, the Q2 roundup, the repo API and releases, the LICENSE, and the self-ranking plans post); the pricing page, stamped November 29, 2026, now reads 1 rate-limited free model on the Free tier against the 3 this note recorded, carries no top-up bounds in its text while its FAQ states "no seats, no minimums, no subscription", and no longer carries the Lounge chat-plan rows, so the free-tier change is recorded in Pricing with a price history row and the Lounge prices stand at their 2026-10-14 read; the 5% fee, free BYOK, 1.5% card fee, the $0.01-per-1M retention price (now stated Enterprise-only), DevPass $29/$79/$179 at 2x with Lite's $58 usage value, daily pacing, fair-use, Reset Pass, and refund rows all re-verified unchanged, the 2x multiplier back in the fetchable DevPass text after its 2026-11-27 absence; the repo pushed 2026-11-29 with the 11-28 and 11-29 default-branch pushes (SSO, keys, and guardrails hardening, dashboard audit fixes, the fallback spec mapping, xAI realtime audio-only billing, share OG image validation, and the Anvil-to-Mezair rebrand) and v1.27.0 still the latest release; stars stand at their 2026-10-16 verification.
 - 2026-12-02 - Release train refresh: v1.28.0 landed 2026-11-30 (CI dropping the autofix and PR-title workflows, an admin fix allowing a base URL on any provider key), the 12-02 default-branch pushes counted Gemini thoughts once with tool-use tokens in the total, let free models pass usage limits, logged capped Airside probe output, added a daily catalogue verification toggle, and added glm-5.4 on z.ai, with the DevPass prices, the 2x usage value, the pacing and fair-use shares, the 5% fee, and the 1 rate-limited free model unchanged, so no price history row; the repo pushed 2026-12-02; stars stand at their 2026-10-16 verification.
 - 2026-12-04 - Push refresh: refunds booked on every charge, credit notes for enterprise refunds, the enterprise free plan lifted to 3 seats, and step-5 on Together AI and ergo-1.0 on Inference.net added on the default branch, with v1.28.0 still the latest release; the repo pushed 2026-12-04; stars stand at their 2026-10-16 verification.
+- 2026-12-05 - Push refresh: master-key key expiry and a roll endpoint, an org-wide maximum API key lifetime, member and team budgets in the master API, Hetzner and AtlasCloud (Grok 4.5) providers, qwen4-35b-a3b on Alibaba, an admin block on blocked members' solo orgs, and a legal chore naming Polar Lights LLC as licensor on the default branch, with v1.28.0 still the latest release; the repo pushed 2026-12-05.
 
 ## See also
 
