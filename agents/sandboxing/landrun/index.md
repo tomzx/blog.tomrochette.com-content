@@ -1,7 +1,7 @@
 ---
 title: Landrun
 created: 2026-10-09
-updated: 2026-11-22
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, landlock, linux, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Zouuup (Zoup on Hacker News), with no agent-specific features: it is a g
 
 ## Status
 
-Large footprint, development resumed: 2,316 stars as of 2026-10-13, 0 open issues as of 2026-11-22, created 2025-03-21, with v0.2.0 (2026-11-21, the ABI v10 UDP release) the newest after the long 0.1.x train.
+Large footprint, development resumed: 2,316 stars as of 2026-10-13, 0 open issues as of 2026-12-05, created 2025-03-21, with v0.2.0 (2026-11-21, the ABI v10 UDP release) the newest after the long 0.1.x train.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Zouuup/landrun&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not as an agent boundary by itself: no egress policy, no audit trail, no profile
 - 2026-11-07 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, the 518-point launch thread, the author's supply-chain post, the release record); v0.1.17 remains the newest release with no commit to main since 2026-10-16, the resumed-train and unreleased-ABI-10 readings stand, and the Compared-to Fence entry updated for the parent's quiet train.
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, the 518-point launch thread, the author's supply-chain post, the release record); v0.1.17 remains the newest release with no commit to the repository since 2026-10-16, the resumed-train and unreleased-ABI-10 readings stand, and open issues moved from three to four.
 - 2026-11-22 - Out-of-rotation re-verification recording v0.2.0 (2026-11-21, the newest release: the Landlock ABI v11 target carrying the ABI v10 UDP bind and connect restrictions and port ranges as a breaking UDP default, strict mode checking each option against the kernel ABI, stderr reporting of every unenforced restriction, port-flag validation fixing v0.1.17's silent wrapping, and statically linked binaries with SHA256SUMS and provenance attestations), every cited URL re-fetched and alive (repository, README, the launch thread, the supply-chain post, the release record), with open issues at zero and the repository pushed 2026-11-21.
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, and 0 open issues as of 2026-12-05.
 
 ## See also
 

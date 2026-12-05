@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-04
+updated: 2026-12-05
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -23,7 +23,7 @@ This is a research artifact with a release train of daily `v0.1.0-dev` prereleas
 
 ## Status
 
-Young, institutional, and quiet in public: 400 stars, pushed 2026-12-04, created 2026-08-27.
+Young, institutional, and quiet in public: 400 stars, pushed 2026-12-05, created 2026-08-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&theme=dark&legend=top-left" />
@@ -32,6 +32,7 @@ Young, institutional, and quiet in public: 400 stars, pushed 2026-12-04, created
 </picture>
 
 Daily dev prereleases have cut continuously since late September 2026, the newest on 2026-12-04 (the automated cuts carry no notes beyond the commit hash); the 2026-12-03 and 2026-12-04 train upgrades the guest kernel from Linux 6.18.38 to 7.3.7, rebases the OpenVMM pin onto microVM v9.1 over upstream main with the packed-completion-notification, unicast ARP neighbor-probe, and Windows share-entry creator fixes pinned, and has CI measure an AMD performance series per backend, require Intel runners for the platform jobs, and split the Windows CLI tests in two shards; the 2026-11-08 train pinned OpenVMM's wait for a guest TSC offset within its bound (with the clock-design and roadmap documentation following) and measuring the nvx-rs host code the KVM microVM scenarios reach in CI.
+Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
 ## Strengths
@@ -80,6 +81,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-11-25 - Volatile refresh: the automated daily prerelease train advanced to 2026-11-25 (commits pinning the OpenVMM refusals of an idle VP restore with the user-mode APIC and of out-of-range host VPs per socket) and the repository pushed 2026-11-25; the research-preview reading is unchanged.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the benchmark methodology, the architecture-guide index, the non-goals list still ruling out firmware boot, non-x86 guests, nested virtualization, CPU and memory hotplug, and live migration, the release train, the 4-point HN thread); the daily prerelease train advanced to 2026-12-02 (distro bindings held at version 1 with layer digest verification left to the control plane, checksum manifests written with LF line endings, a Windows run deleting its log during an abandonment check, and performance baselines updated) and the repository pushed 2026-12-02; the research-preview reading is unchanged.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the benchmark methodology, the architecture-guide index, the non-goals list still ruling out firmware boot, non-x86 guests, nested virtualization, CPU and memory hotplug, and live migration, the release train, the 4-point HN thread); the daily prerelease train advanced to 2026-12-04 (the guest kernel upgraded from Linux 6.18.38 to 7.3.7, the OpenVMM pin rebased onto microVM v9.1 with the packed-completion, unicast ARP, and Windows share-entry fixes, and CI changes measuring AMD series, requiring Intel runners, and splitting the Windows CLI tests) and the repository pushed 2026-12-04; the research-preview reading is unchanged.
+- 2026-12-05 - Volatile refresh: the daily prerelease train advanced to 2026-12-05 with three cuts (the guest agent's agent client, a failed exec cancelling the workload it abandons, agent state checked before mapping validation, the OpenVMM pin restoring virtio queue settings, and processor timekeeping test coverage), with the repository pushed 2026-12-05.
 
 ## See also
 

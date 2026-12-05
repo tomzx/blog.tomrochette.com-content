@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-04
+updated: 2026-12-05
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -23,7 +23,7 @@ Built by NOFire AI, the team behind urunc, a CNCF Sandbox project; images, boot 
 
 ## Status
 
-Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-03, Apache-2.0.
+Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-05, Apache-2.0 except for the separately licensed `enterprise/` directory that v0.7.0 added.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=brig-sh/brig&type=date&theme=dark&legend=top-left" />
@@ -37,6 +37,7 @@ The main channel's 0.5.3 prerelease builds followed on 2026-11-10 and continued 
 The channel-main train opened the 0.6.1 line the same day (two prerelease builds on 2026-11-20 after the v0.6.0 publication, a third on 2026-11-22), and main's newest commit on 2026-11-22 defaults the runtime to hvi on macOS, with v0.6.0 still the newest tagged release as of 2026-11-25.
 The 0.6.1 prerelease line added three builds between 2026-11-30 and 2026-12-01, carrying main's work through 2026-12-01: sandboxed guests named after their sandbox, `brig info` naming the AWS role of a running sandbox, verification failures naming the replaced trust policy or registry, the CLI asking the recorder for `brig exec` as it already did for `brig sh`, and secrets docs naming both sides that can spend a Claude Code login and stating that a host-side refresh spends the copy, with v0.6.0 still the newest tagged release as of 2026-12-02.
 The line added three more builds on 2026-12-03, carrying main's work through 2026-12-03: MCP servers declared in a policy (with a `nofire` preset), an MCP proxy that judges, filters, and forwards MCP messages, the broker serving MCP servers and guest services at `brig.internal` with Claude Code attaching a policy's MCP servers, a scoped AWS credential mode fetching through `GetScopedCredentials` with AWS keys imported and vend scoped by a policy file, boot assets taken from brig-sh with the runtime refusing a hull that boots hull-assets, Go 1.26.11, and a wrap fix writing a credential through the open file that was checked, with v0.6.0 still the newest tagged release as of 2026-12-04.
+v0.7.0 became the newest tagged release on 2026-12-04: a breaking cut that removes the flat policy form (a policy file with name, desc, and egress at the top level no longer loads, and a run bound to it is refused, with the rewrite documented in docs/migration.md), and it ships the 0.6.1 prerelease work plus the Brig Enterprise module under its own license, a login token store with `brig login` and `brig logout`, browser and device-code sign-in, host enrollment and leases that bind a run to its host's policy, a terminal relay and session recorder, a Control Room reporter, passthrough routes with `request.body` rules checked on `/v1/messages`, a CiliumNetworkPolicy renderer, RFC 10073 ML-DSA-87 signature verification, and a pi profile; channel-main opened the 0.7.1 line the same day with two builds pinning cosign v2 in the release workflow and the Linux runtime bundle at rc24.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -54,10 +55,12 @@ The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introductio
 - Two sandboxes on a shared network can reach each other by the project's own measurements, and v0.4.0 made isolated networks the default for new sandboxes on hvi and Linux (vz, qemu, and the claude-desktop profile stay shared), while the docs warn the shared-network answer is not a stable property.
 - The credential model has stated sharp edges: Brig's stored copy of a Claude refresh token is less protected than the original keychain item, and `files:` bindings bypass the denylist by design.
 - Intel Macs are unsupported, and macOS 14 needs fallback variables.
+- Brig Enterprise has shipped in the repository since v0.7.0 under a license that grants no rights and publishes no terms as of 2026-12-05, so anything importing `enterprise/` (brig login, host leases, the terminal relay, the session recorder) waits on NOFire AI.
 
 ## Pricing
 
-Free and open source under Apache-2.0; the costs are local compute and image pulls.
+The core is free and open source under Apache-2.0; the costs are local compute and image pulls.
+Since v0.7.0 (2026-12-04) the repository also carries Brig Enterprise under the separate NOFire AI Enterprise License, which as of 2026-12-05 grants no right to use, copy, modify, build, or distribute it and says NOFire AI will publish the terms under which it is available later (contact NOFire AI for permission until then), so there is no price or tier to quote yet.
 No hosted tier or pricing page exists as of 2026-10-06.
 
 ## Compared to
@@ -88,6 +91,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-11-25 - Recorded the channel-main 0.6.1 prerelease line opening (builds on 2026-11-20 and 2026-11-22, v0.6.0 still the newest tagged release) and main's 2026-11-22 change defaulting the runtime to hvi on macOS, with the repository pushed 2026-11-24; rotation re-verification with every cited URL re-fetched.
 - 2026-12-02 - Recorded three more channel-main 0.6.1 prerelease builds (2026-11-30 and two on 2026-12-01) carrying main's work through 2026-12-01 (guests named after their sandbox, the AWS role of a running sandbox in brig info, verification failures naming the replaced trust policy or registry, the recorder asked for brig exec as for brig sh, and the Claude Code login secrets docs), v0.6.0 still the newest tagged release, with the repository pushed 2026-12-02.
 - 2026-12-04 - Volatile refresh: the 0.6.1 prerelease line added three builds on 2026-12-03 carrying main's work through 2026-12-03 (MCP servers declared in a policy with a `nofire` preset, an MCP proxy judging, filtering, and forwarding MCP messages, MCP servers and guest services served at `brig.internal`, a scoped AWS credential mode with policy-scoped imported keys, boot assets taken from brig-sh, and Go 1.26.11), with v0.6.0 still the newest tagged release and the repository pushed 2026-12-03.
+- 2026-12-05 - Recorded v0.7.0 (2026-12-04, the newest tagged release: the breaking removal of the flat policy form, the Brig Enterprise module under the separate NOFire AI Enterprise License, the login token store with brig login and logout, browser and device-code sign-in, host leases binding a run to its host's policy, the terminal relay and session recorder, the Control Room reporter, passthrough routes with request.body rules, a CiliumNetworkPolicy renderer, and a pi profile), channel-main opening the 0.7.1 line the same day with two builds, and Pricing and Cautions updated for the enterprise license's unpublished terms.
 
 ## See also
 
@@ -99,7 +103,9 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 ## References
 
 - https://github.com/brig-sh/brig - repository, README, platform table, install, verification defaults
-- https://github.com/brig-sh/brig/releases - the v0.2.0, v0.3.0, channel-main, and channel-experimental release record
+- https://github.com/brig-sh/brig/releases - the release record through v0.7.0 (2026-12-04), channel-main, and channel-experimental
+- https://github.com/brig-sh/brig/releases/tag/v0.7.0 - the v0.7.0 release record of 2026-12-04 (the breaking removal of the flat policy form, the feature and fix list)
+- https://raw.githubusercontent.com/brig-sh/brig/main/enterprise/LICENSE - the NOFire AI Enterprise License over enterprise/ as of 2026-12-05
 - https://brig.sh/docs/quickstart/ - the doctor/run/stop workflow, the execution envelope, host support
 - https://brig.sh/docs/security/ - the boundary claims, measured shared-network results, credential limits, and trust assumptions
 - https://hn.algolia.com/api/v1/items/49802729 - the 9-point Show HN launch by NOFire AI's founder
