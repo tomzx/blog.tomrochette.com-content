@@ -20,7 +20,8 @@ A TypeScript daemon (`@getpaseo/cli` or Docker) manages agent processes, worktre
 It wraps each provider's own CLI rather than reimplementing it, so your subscriptions, configs, and MCP servers keep working.
 Four native integrations (Claude Code, Codex, OpenCode, Pi) plus an in-app ACP catalog of roughly 36 more agents, including Cursor CLI, Gemini CLI, Goose, and Factory Droid.
 No telemetry, no forced login, agents run locally; a Hub layer for GitHub, Slack, and Discord triggers and team access is self-hostable today.
-Apache-2.0 (with a custom copyright notice), by Mohamed Boudra, an independent solo maintainer, with development supported by GitHub Sponsors.
+The README's Skills section adds three skills that teach an agent to drive Paseo itself (handoff, advisor, and committee), installed with `npx skills add getpaseo/paseo`.
+Apache-2.0 except for third-party components that keep their own licenses (a preamble above the license text that GitHub's API reports as NOASSERTION), by Mohamed Boudra, an independent solo maintainer, with development supported by GitHub Sponsors.
 
 ## Status
 
@@ -115,6 +116,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the Hub page's tiers re-read and unchanged (Free $0 with 50 agent runs a month, Pro $15 a seat a month), v0.18.2 still the latest stable with v0.19.0-beta.1 (2026-12-02) a prerelease, the repository pushed 2026-12-03.
 - 2026-12-05 - Volatile refresh: recorded v0.19.0 and v0.19.1 (both 2026-12-03, provider switching mid-chat, then steer-by-default messaging) on the stable line.
 - 2026-12-05 - Rotation re-verified: every cited page re-read; the hosted Hub page read with a browser repeats Free at $0 for one seat and 50 agent runs a month and Pro at $15 per seat a month with unlimited runs and no seat cap; the Hub docs state both plans include managed GitHub, Linear, Slack, Discord, schedules, and inbound webhooks; the supported-providers page lists Antigravity over ACP, Claude Code, Codex, fx, GitHub Copilot, Hoplite, Muse Code, Oh My Pi, OpenCode, and Pi beside custom providers.
+- 2026-12-05 - Recorded the README's three Paseo skills (handoff, advisor, and committee; the repository carries no loop skill) and made the license line precise: the LICENSE file opens with a third-party components preamble above the Apache-2.0 text, the reason GitHub's API reports NOASSERTION.
 
 ## See also
 
@@ -127,6 +129,8 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 ## References
 
 - https://github.com/getpaseo/paseo - repository, architecture, license, adoption numbers <!-- preflight-license: unknown -->
+- https://raw.githubusercontent.com/getpaseo/paseo/main/LICENSE - the copyright line and the third-party components preamble above the Apache-2.0 text, read 2026-12-05
+- https://raw.githubusercontent.com/getpaseo/paseo/main/README.md - the Skills section: the handoff, advisor, and committee skills, read 2026-12-05
 - https://paseo.sh - product claims, platforms, privacy posture
 - https://paseo.sh/docs/supported-providers - the native and ACP-catalog agent list
 - https://paseo.sh/docs/hub/hosted - the commercial layer's status

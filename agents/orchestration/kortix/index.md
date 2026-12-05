@@ -60,6 +60,7 @@ The independent record is thin: Hacker News carries six stories naming it, none 
 - A self-hosted install is not a disconnected one, because agent sandboxes run on the provider you configure (Platinum by default) and the stack pulls its images from Docker Hub.
 - The evidence is the vendor's: the parallel-scale claim, the case studies, and the SOC 2 Type I line all come from Kortix's own README, and the one third-party assessment I found notes that approval rules are off until you set them and that it has not tested the product.
 - Expect positioning and pricing to move again, after Suna, the reverted operating-system rebrand, CompanyOS, and the per-seat to credits switch all landed inside eighteen months.
+- The next pivot is already bannered on kortix.com ("New: Loopmaxxing. Add a software factory to your repo with 1 prompt"): a sibling pitch whose open piece is a reference-loop template to read and adapt (kortix-ai/software-factory, 2 stars and no license file as of 2026-12-05) that still calls Kortix open source at the retired kortix-ai/suna address.
 
 ## Pricing
 
@@ -102,6 +103,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-05 - Volatile refresh: recorded v0.16.12 (2026-12-03) and the 0.17.x train's v0.17.0 (2026-12-04, Kortix Bot teammates and event triggers) and v0.17.1 (2026-12-05); the matrix status cell moved to the 0.17.x train.
 - 2026-12-05 - Rotation re-verified: every cited URL live (the api.github.com citations through `gh api`); the pricing page re-read and unchanged since 2026-12-03 apart from the FAQ's bonus schedule now recorded in full (5 percent from $100 a month rising to 30 percent from $7,500); the Hacker News query re-read at six stories naming Suna or Kortix once a company post and a job ad are counted, none above 4 points; the Yahoo Finance release and the directory listing standing.
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: the changelog pages shifted as the release history grew, so the v0.14.0 notes (2026-10-16: one credits plan, Enterprise as a feature layer, trials gone) now sit on page 5 above the v0.13.51 notes and page 4 holds v0.14.4 to v0.14.14; the Outcomes guide now states goals are experimental and off by default under a Workspace feature flag; the security page states SOC 2 Type I with no other certification and carries a banner for Loopmaxxing, a vendor software factory; the contributor counts moved to 8,756 and 2,403; PR 11093 stands merged 2026-10-29.
+- 2026-12-05 - Recorded the vendor's Loopmaxxing banner on kortix.com and its reference-loop template (kortix-ai/software-factory, 2 stars, no license file) as a Cautions line.
 
 ## See also
 
@@ -128,3 +130,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - https://finance.yahoo.com/news/kortix-relaunches-bring-open-source-180000954.html - the 2025-11-18 relaunch press release naming the founders and the April 2025 launch of Suna.
 - https://theindependentai.com/tool/kortix - the third-party directory assessment: Elastic License 2.0 reading, the white-label condition, approval rules off until set, and no hands-on test, checked 2026-11-13.
 - https://hn.algolia.com/api/v1/search?query=Kortix&hitsPerPage=20 - the six Hacker News stories naming Suna or Kortix on the 2026-12-05 re-read, none above 4 points.
+- https://kortix.com - the home page banner for Loopmaxxing, read 2026-12-05
+- https://loopmaxxing.sh/ - the Loopmaxxing page that kortix.com/loopmaxxing redirects to: agents set up by one prompt on Claude Code, Codex, Cursor, OpenCode, or pi and started by triggers, read 2026-12-05
+- https://api.github.com/repos/kortix-ai/software-factory - the reference-loop template repository: 2 stars, no license, created 2026-11-10, as of 2026-12-05
+- https://raw.githubusercontent.com/kortix-ai/software-factory/main/README.md - the template README's closing line, which calls Kortix open source at the retired kortix-ai/suna address

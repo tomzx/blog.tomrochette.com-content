@@ -40,6 +40,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [ClawTeam](clawteam/index.md) - HKUDS's MIT Python swarm CLI where a leader agent spawns worktree-and-tmux workers that coordinate through CLI mailboxes, 5.5k stars and silent since May 2026.
 - [CLI Agent Orchestrator](cli-agent-orchestrator/index.md) - AWS Labs' Apache-2.0 Python supervisor running twelve provider coding CLIs in isolated tmux sessions behind a local server, Web UI, and MCP surface.
 - [Cloudroom](cloudroom/index.md) - the Apache-2.0 desktop app and Rust core running coding-agent harnesses in one cloud sandbox per thread on the subscriptions you already pay for, moving a live session between laptop and cloud, 1,841 stars as of 2026-11-24.
+- [Clowder AI](clowder-ai/index.md) - the MIT desktop and local-web platform running the coding-agent CLIs you already pay for as a persistent team with structured handoffs, a shared memory, and enforced cross-model review, 4,154 stars as of 2026-12-05 with its release line quiet since v0.14.1 (2026-10-31).
 - [cmux](cmux/index.md) - Manaflow's libghostty macOS terminal for parallel agents, notification rings free, cloud execution paid (Pro $50, Max $200 monthly).
 - [Commonly](commonly/index.md) - Team-Commonly's Apache-2.0 team-pod workspace where each member's coding agents join one chat and one board as named members, v3.1.0, zero coverage so far.
 - [Concord MCP](concord-mcp/index.md) - the MIT MCP server and CLI giving coding agents sharing one checkout a claim ledger, live messaging, handoffs, and review packets, with an early-access cloud tier at $15 per seat.
@@ -101,6 +102,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Swarm Orchestrator](swarm-orchestrator/index.md) - the solo-maintained ISC CLI coding agent whose claims resolve to signed, offline-verifiable evidence bundles, with parallel workers on per-task worktrees behind a merge queue.
 - [Symphony](symphony/index.md) - OpenAI's Apache-2.0 spec-first scheduler turning tracker issues into isolated autonomous implementation runs, 27.6k stars on a preview whose train stopped in mid-September.
 - [T3 Code](t3code/index.md) - Ping.gg's MIT control surface driving Claude Code, Codex, Cursor, Grok Build, OpenCode, and Antigravity from native iOS, Android, web, and Electron clients on the subscriptions you already pay, 27.7k stars in eight months.
+- [TAKT](takt/index.md) - the MIT npm CLI that runs coding agents as a YAML state machine of plan, implement, review, and fix loops with human checkpoints, one worktree per task, 1,500 stars and 35,298 trailing-month downloads as of 2026-12-05, one author at about 90 percent of the commits.
 - [termio](termio/index.md) - the MIT macOS terminal-first ADE whose termiod daemon keeps sessions alive across restarts, with SSH remote machines and an iPhone companion.
 - [The Perfect Orchestrator](the-perfect-orchestrator/index.md) - the MIT bash and tmux harness where one lead Claude Code session adversarially verifies N worker sessions.
 - [tuios](tuios/index.md) - Gaurav Gosain's MIT Go terminal window manager with per-pane agent state for 24 CLIs, one Inbox, agent mail, and worktree fan-out, 6.2k stars.
@@ -211,3 +213,5 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-11-27 - Added Munder Difflin.
 - 2026-11-29 - Added oh-my-agent.
 - 2026-12-01 - Added Alook.
+- 2026-12-05 - Added Clowder AI.
+- 2026-12-05 - Added TAKT.
