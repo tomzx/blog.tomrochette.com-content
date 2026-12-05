@@ -1,0 +1,92 @@
+---
+title: AntOmniEvo
+created: 2026-12-05
+updated: 2026-12-05
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
+readability: 3
+audience_notes: >
+  Engineers with a tunable file tree (a skill directory, a pipeline config, an algorithm file) and a cheap evaluator, weighing a framework-run evolution loop against a hand-rolled one.
+  Assumes you know what propose, evaluate, and select loops are and why an evaluator you write is the whole judge of what survives.
+---
+
+AntOmniEvo is an Apache-2.0 auto-evolution framework from the ant-research organization that optimizes any system you can express as a directory of tunable files, with a coding-agent proposer editing the files and an evaluator you write deciding what good means.
+
+**It is the category's strictest division of labor in an evolution loop: you define the system, the evaluator, the data, and the artifact schema, the framework runs selection and persistence, and agents do the editing, so the evaluator you write is the only judge of what survives.**
+
+## What it is
+
+You provide five things once: a System (how to run your system on one evaluation instance), an Evaluator (a 0 to 1 score whose criteria is the optimization objective), train and validation instances, a TunableArtifactSchema mapping your system's tunable parts onto a directory, and the starting artifacts.
+The framework runs the loop: scheduling, budgets, selection and elimination, and persistence into a CandidateStore that is interruptible and resumable.
+A coding-agent Proposer reads failure trajectories, locates the file to edit, and lands a structured change as a new candidate's artifacts; the run delivers the best candidate's directory, which you can diff, review, and deploy, with a change lineage tying each edit to the failure evidence behind it.
+It fits any system expressible as tunable files with a repeatable, cheap evaluation: agent skill, harness, memory, or extension directories, a workflow's `pipeline.json` plus node scripts, or a single-file algorithm, and the system under optimization need not contain an LLM.
+Per-scenario Agent Skills drive the experiment setup through your coding agent, the docs are bilingual (English and Chinese), and the README cites the Mara Chain paper (arXiv 2609.35855, submitted 2026-09-25), which refines rejected candidates into stepping stones under a fixed chain depth and Pareto-filtered Top-N selection, measured on AppWorld skill optimization, TerminalBench 2.1 harness optimization, and MuSiQue retrieval-pipeline optimization.
+
+## Status
+
+Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 74 commits on the default branch from September 15 to November 17 (the newest a proposer fix recording empty artifact additions and deletions, merged November 17), last pushed 2026-11-17, 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
+Six contributors appear in the list, jacklv111 holding 59 of the commits.
+The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
+The companion repository for the paper's experiment scripts, before-and-after artifacts, and datasets (ant-research/AntOmniEvoDatasetsAndScripts) carried 0 stars, no license, and no description at this reading, pushed 2026-11-05.
+The README carries no results table; the numbers live in the authors' paper.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ant-research/AntOmniEvo&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ant-research/AntOmniEvo&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ant-research/AntOmniEvo&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- The evaluator is code you write, so the objective is explicit and the loop cannot move it: selection is the framework's deterministic machinery.
+- The deliverable is a directory you can diff and review, with a change lineage attributing every edit to failure evidence, rather than a prompt buried in a context.
+- It works on any tunable file tree: agent skills and harnesses, pipeline configs and node code, and single-file algorithms.
+- Interruptible and resumable through the CandidateStore, with budgets and selection inside the framework.
+- Bilingual docs and per-scenario setup skills shorten the wiring.
+
+## Cautions
+
+- The evaluator is the whole judge: one that misses a behavior lets the loop overfit what it scores, and the stated fit condition (a repeatable, reasonably cheap evaluation) excludes most open-ended research tasks.
+- The gains are the authors' own: the Mara Chain paper is the one the README asks to be cited, and it reports its own runs, with no independent replication surfaced in this run's searches.
+- No tag and no release, a default branch quiet since 2026-11-17 at this reading, and one contributor holding most of the commits.
+- The companion repository for the paper's scripts and artifacts is unlicensed at 0 stars, so the paper's runs are not packaged for others to repeat yet.
+- The proposer must be a coding agent, so a run's cost is your agent's token spend over a population of candidates.
+
+## Pricing
+
+Free and Apache-2.0.
+A run costs your own coding-agent usage and compute, with no paid tier, so pricing does not apply beyond your provider usage.
+
+## Compared to
+
+- [CORAL](../coral/index.md): the Human-Agent Society multi-agent evolution framework that partitions coding agents into grader-isolated worktree islands and shares wins through persistent memory; choose CORAL for coding agents in worktrees, and AntOmniEvo when the thing to optimize is a file tree with an evaluator you can write.
+- [AutoContext](../autocontext/index.md): the recursive self-improvement harness whose promotion gate keeps only context and training changes that beat the incumbent on matched, replayed trials; choose it for a serving system's context and weights, and AntOmniEvo for skills, prompts, and pipeline files.
+- [Karpathy Autoresearch](../karpathy-autoresearch/index.md): the founding three-file keep-or-revert loop; choose it for one script and one validation curve, and AntOmniEvo when candidates need a population, budgets, and resumability.
+
+## Bottom line
+
+**Recommended for teams with a tunable file tree and a cheap, repeatable evaluator who want the evolution loop's bookkeeping written for them. Not for anyone whose notion of good cannot be scored by code, or who wants a released package with independent evidence behind it.**
+
+## Changes
+
+- 2026-12-05 - Created.
+
+## See also
+
+- [CORAL](../coral/index.md) - the multi-agent evolution framework over coding agents in worktrees
+- [AutoContext](../autocontext/index.md) - the self-improvement harness for a serving system's context and weights
+- [Karpathy Autoresearch](../karpathy-autoresearch/index.md) - the founding keep-or-revert loop this framework generalizes
+- [Reef](../reef/index.md) - the serving layer that gates self-improvement releases on evaluator-accepted receipts
+- [Automated research](../_index.md) - the category index
+
+## References
+
+- https://api.github.com/repos/ant-research/AntOmniEvo - repository: 1,242 stars, 129 forks, 1 open issue, created 2026-09-15, pushed 2026-11-17, Apache-2.0, Python, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvo/readme - the README: the division of labor, the tunable artifact forms, the skills and docs tables, the paper link, and the license (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvo/commits?per_page=100 - the 74 default-branch commits from 2026-09-15 to 2026-11-17, the newest the proposer empty-artifact fix merged November 17 (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvo/contents/LICENSE - the Apache License 2.0 text (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvo/contributors?per_page=100 - six contributors: jacklv111 at 59 commits, WaveLi123 at 5 (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvoDatasetsAndScripts - the companion repository for the paper's scripts, artifacts, and datasets: 0 stars, no license, pushed 2026-11-05 (fetched 200 through the authenticated API, 2026-12-05)
+- https://raw.githubusercontent.com/ant-research/AntOmniEvo/main/docs/when-to-use.md - the fit conditions and the three tunable-artifact forms (fetched 200, 2026-12-05)
+- https://arxiv.org/abs/2609.35855 - the Mara Chain paper's abstract page: submitted 2026-09-25, six authors, the stepping-stone refinement of rejected candidates, and the three benchmarks (fetched 200, 2026-12-05)
+- https://hn.algolia.com/api/v1/search?query=AntOmniEvo&tags=story&hitsPerPage=6 - the zero-story footprint (fetched 200, 2026-12-05)
