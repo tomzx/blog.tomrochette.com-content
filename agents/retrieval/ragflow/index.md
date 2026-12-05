@@ -1,7 +1,7 @@
 ---
 title: RAGFlow
 created: 2026-10-06
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, agents, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in 
 
 ## Status
 
-Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-03 with the default branch's latest commit an ingestor server refactor (#23121) and 1,358 open issues (GitHub API, as of 2026-12-03), with 4.1M Docker pulls (ragflow-stats badge, re-verified 2026-11-29).
+Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-05 with the default branch's latest commit more syncer commands for the CLI (#23194) and 1,322 open issues (GitHub API, as of 2026-12-05), with 4.1M Docker pulls (ragflow-stats badge, re-verified 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&theme=dark&legend=top-left" />
@@ -97,6 +97,7 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - 2026-11-29 - Refreshed the repository activity (pushed 2026-11-27 with the default branch's latest commit a login-command refactor, 1,349 open issues), re-confirmed v1.0.0 still latest, and re-verified the Docker-pulls badge unchanged at 4.1M and the advisory list unchanged at eight.
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-12-01 with the default branch's latest commit a dataset-parser options cleanup, #23025, 1,364 open issues); the latest release is still v1.0.0.
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 with the default branch's latest commit an ingestor server refactor, #23121, 1,358 open issues); the latest release is still v1.0.0.
+- 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit more syncer commands for the CLI, #23194, 1,322 open issues); the latest release is still v1.0.0.
 
 ## See also
 
@@ -107,7 +108,7 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 
 ## References
 
-- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-03, 1,358 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-03)
+- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-05, 1,322 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-05)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (re-verified unchanged 2026-11-17)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues (re-verified unchanged 2026-11-17)
 - https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, and 2026-11-29; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)

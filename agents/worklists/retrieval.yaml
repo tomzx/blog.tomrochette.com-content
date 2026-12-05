@@ -3,9 +3,9 @@ category: retrieval
 generated: 2026-12-05
 mapped_sources:
   - repo: Yigtwxx/awesome-rag-production
-    last_checked: 2026-12-03
+    last_checked: 2026-12-05
   - repo: Danielskry/Awesome-RAG
-    last_checked: 2026-12-03
+    last_checked: 2026-12-05
 governing_questions:
   - id: q4
     summary: should Haystack become a third framework column

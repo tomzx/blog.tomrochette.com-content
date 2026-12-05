@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-03 with the default branch's latest commit a Gemini embedding default-dimension mismatch fix merge (#4852), with 234 open issues (GitHub API, as of 2026-12-03).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-05 with the default branch's latest commit a dependency-group bump merge (#4889), with 254 open issues (GitHub API, as of 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 - 2026-11-29 - Rotation re-verification re-fetched every cited URL live (the README with its news timeline still ending at the July 2026 entry, the arXiv page, PyPI 1.5.8 across 97 releases, the v1.5.8 release notes, the LearnOpenCV guide, and the Algolia query still returning the cited 82-point thread all unchanged), corrected the paper's venue to Findings of EMNLP 2025 (anthology ID 2025.findings-emnlp.569), since the EMNLP 2025 main volume holds no LightRAG paper and neither the arXiv page nor the README names a venue, and refreshed the open-issue count from 239 to 290, aligned across sections, with the push date at 2026-11-29; PyPI 1.5.8 remains latest.
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-12-01 with the default branch's latest commit a Redis init-cancel cleanup merge, #4794, 232 open issues); PyPI still at 1.5.8.
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 with the default branch's latest commit a Gemini embedding default-dimension mismatch fix merge, #4852, 234 open issues); PyPI still at 1.5.8.
+- 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit a python-minor-patch dependency-group bump merge, #4889, 254 open issues); PyPI still at 1.5.8.
 
 ## See also
 
@@ -101,7 +102,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-03 with the default branch's latest commit dated 2026-12-03 (a Gemini embedding default-dimension mismatch fix merge, #4852), 234 open issues (GitHub API, as of 2026-12-03)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-05 with the default branch's latest commit dated 2026-12-05 (a python-minor-patch dependency-group bump merge, #4889), 254 open issues (GitHub API, as of 2026-12-05)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-verified unchanged 2026-11-29, the news timeline still ending at the July 2026 entry)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
