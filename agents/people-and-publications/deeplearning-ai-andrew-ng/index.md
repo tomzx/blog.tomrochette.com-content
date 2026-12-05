@@ -1,9 +1,9 @@
 ---
 title: Andrew Ng (The Batch, DeepLearning.AI)
 created: 2026-08-29
-updated: 2026-11-15
+updated: 2026-12-05
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, education, agents, agentic-ai]
+tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, education, agents, agentic-ai, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers and managers who want a weekly, educator-curated read on the AI landscape plus a concrete path to learn agentic development.
@@ -22,8 +22,8 @@ His [agentic AI course](https://learn.deeplearning.ai/courses/agentic-ai) and [A
 
 ## Status
 
-Active and highly influential as of 2026-11-15.
-The Batch publishes weekly, with the latest issue (379, "GPT-6 Cyber Versus Linux, The Problem With LLM-Powered Search, LLMs Edit Model Weights, Agentic Doc Retrieval") on [2026-11-13](https://www.deeplearning.ai/the-batch/issue-379), his letter urging engineers to build an agent harness and announcing the open-source OpenWorker Harness SDK, after issue 378 (2026-11-06, whose data point has LinkedIn crediting AI with helping create 2 million jobs), the Halloween special issue 377 (2026-10-30, weighing AI fears from rogue agent swarms to detector witch hunts against the engineering fixes), and issue 374 (2026-10-09, whose letter argues agents are about to drive transaction volumes and data-center build-outs across the economy, his paperreview.ai agent alone making 5,000 to 10,000 web-search calls a day, and tool calls rather than tokens often the bottleneck), and the AI Engineering Skills Map letter is dated 2026-08-14.
+Active and highly influential as of 2026-12-05.
+The Batch publishes weekly, with the latest issue (382, "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics") on [2026-12-04](https://www.deeplearning.ai/the-batch/issue-382), his letter announcing the "Agent Harness Engineering" short course, which teaches the basics of building an agent harness in about an hour inside a Practice Build environment where a separate AI guide watches and suggests, after issue 381 (2026-11-27, a Thanksgiving letter on the pressure to keep learning as AI raises the pace of work), issue 380 (2026-11-20, his letter on Jensen Huang resigning from Nvidia), issue 379 ([2026-11-13](https://www.deeplearning.ai/the-batch/issue-379), his letter urging engineers to build an agent harness and announcing the open-source OpenWorker Harness SDK), and issue 378 (2026-11-06, whose data point has LinkedIn crediting AI with helping create 2 million jobs), the Halloween special issue 377 (2026-10-30, weighing AI fears from rogue agent swarms to detector witch hunts against the engineering fixes), and issue 374 (2026-10-09, whose letter argues agents are about to drive transaction volumes and data-center build-outs across the economy, his paperreview.ai agent alone making 5,000 to 10,000 web-search calls a day, and tool calls rather than tokens often the bottleneck), and the AI Engineering Skills Map letter is dated 2026-08-14.
 DeepLearning.AI reports courses taught to millions of learners and positions itself as the canonical AI education path.
 
 ## Strengths
@@ -43,13 +43,15 @@ DeepLearning.AI reports courses taught to millions of learners and positions its
 ## Pricing
 
 The Batch newsletter is free.
-DeepLearning.AI short courses are mostly free, while Coursera specializations and certificates are paid ($49/month or $399/year as of 2026-06 review).
+DeepLearning.AI short courses are mostly free, while Coursera specializations and certificates are paid ($49/month or $399/year as of 2026-06 review, a figure Coursera's page serves only inside its purchase flow, so a browser user-agent fetch and a rendered read on 2026-12-05 both found no price to confirm it).
+On DeepLearning.AI's own platform, the Machine Learning Specialization is priced through the DeepLearning.AI Pro membership at $30 a month billed monthly or $25 a month billed annually, as of 2026-12-05.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-06 | Coursera specializations | Baseline: The Batch and most short courses free; Coursera specializations and certificates $49/mo or $399/yr. | [Coursera DeepLearning.AI specialization](https://www.coursera.org/specializations/deep-learning) |
+| 2026-12-05 | DeepLearning.AI Pro (Machine Learning Specialization on DeepLearning.AI) | Added: $30/mo billed monthly or $25/mo billed annually; the Coursera $49/mo or $399/yr baseline keeps its 2026-06 as-of date, Coursera's page showing no price to a browser-UA or rendered fetch. | [DeepLearning.AI ML Specialization](https://www.deeplearning.ai/courses/machine-learning-specialization/) |
 
 ## Compared to
 
@@ -83,6 +85,8 @@ Not for a practitioner who wants deep technical detail, frontier-labs nuance, or
 - 2026-10-26 - Batch recency refreshed to issue 376 (2026-10-23, "Meta's Muse Wonder and Spark Open, Educational Use of ChatGPT, Reflection's Partnership with Nvidia"), after issue 375 (2026-10-16); both issue URLs fetched this run.
 - 2026-10-31 - Batch recency refreshed to issue 377 (2026-10-30, "Zombie Agents, Vampire Models, Witch Hunts, and the Mummy's Curse: AI Fears for Halloween 2026"); issue URL fetched this run.
 - 2026-11-15 - Rotation re-verification, every cited URL re-fetched and live: Batch recency refreshed to issue 379 (2026-11-13, the letter on building agent harnesses and the OpenWorker Harness SDK), after issue 378 (2026-11-06); issue URLs fetched this run.
+- 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: Batch recency refreshed to issue 382 (2026-12-04, the letter announcing the "Agent Harness Engineering" short course), after issue 381 (2026-11-27) and issue 380 (2026-11-20, the letter on Jensen Huang's resignation from Nvidia); issue URLs fetched this run.
+- 2026-12-05 - Coursera price source retried as the 2026-12-04 wave asked: a browser user-agent fetch and a rendered Chromium read both load the specialization page, and neither its markup nor its body text carries a price, so the $49 a month or $399 a year baseline keeps its 2026-06 as-of date; DeepLearning.AI's own Machine Learning Specialization page prices the course through its Pro membership ($30 a month billed monthly, $25 a month billed annually as of 2026-12-05), added to Pricing, Price history, and References.
 
 ## See also
 
@@ -95,10 +99,14 @@ Not for a practitioner who wants deep technical detail, frontier-labs nuance, or
 
 - https://www.deeplearning.ai/the-batch - the weekly newsletter and his letters
 - https://www.deeplearning.ai/the-batch/issue-377 - issue 377 (2026-10-30): the Halloween special on AI fears, grounding the recency claim
-- https://www.deeplearning.ai/the-batch/issue-379 - issue 379 (2026-11-13): the letter on building agent harnesses and the OpenWorker Harness SDK open-sourcing, the current recency anchor
+- https://www.deeplearning.ai/the-batch/issue-382 - issue 382 (2026-12-04): the letter announcing the "Agent Harness Engineering" short course, the current recency anchor
+- https://www.deeplearning.ai/the-batch/issue-381 - issue 381 (2026-11-27): the Thanksgiving letter on the pressure to keep learning
+- https://www.deeplearning.ai/the-batch/issue-380 - issue 380 (2026-11-20): the letter on Jensen Huang resigning from Nvidia
+- https://www.deeplearning.ai/the-batch/issue-379 - issue 379 (2026-11-13): the letter on building agent harnesses and the OpenWorker Harness SDK open-sourcing, the recency anchor until issue 382
 - https://www.deeplearning.ai/the-batch/issue-376 - issue 376 (2026-10-23): the Meta's Muse, ChatGPT-in-education, and Nvidia-partnership items
 - https://www.deeplearning.ai/the-batch/issue-374 - issue 374 (2026-10-09): the letter on agents driving compute and transaction-volume growth, with the paperreview.ai tool-call figures
 - https://learn.deeplearning.ai/courses/agentic-ai - the Agentic AI course and its four design patterns
 - https://www.deeplearning.ai/the-batch/tag/deeplearning-ai-news - the AI Engineering Skills Map announcement
-- https://www.coursera.org/specializations/deep-learning - Coursera's page for the DeepLearning.AI specialization, grounding that the specializations and certificates are paid (the $49/month or $399/year figure keeps its 2026-06 as-of date, since Coursera renders prices client-side)
+- https://www.coursera.org/specializations/deep-learning - Coursera's page for the DeepLearning.AI specialization, grounding that the specializations and certificates are paid (the $49/month or $399/year figure keeps its 2026-06 as-of date: Coursera renders prices client-side, and a browser user-agent fetch and a rendered Chromium read on 2026-12-05 both loaded the page with no price in its markup or body text)
+- https://www.deeplearning.ai/courses/machine-learning-specialization/ - DeepLearning.AI's own page for the Machine Learning Specialization, whose FAQ prices it through the DeepLearning.AI Pro membership ($30/mo billed monthly, $25/mo billed annually) as of 2026-12-05
 - https://news.ycombinator.com/item?id=11461370 - the Ask HN thread on whether Coursera courses are worth paying for, grounding the caution that certificates do not substitute for shipped work (replaces a zenvanriel.com review that now 404s with no archive)

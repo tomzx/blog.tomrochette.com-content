@@ -1,9 +1,9 @@
 ---
 title: AI Jason
 created: 2026-08-29
-updated: 2026-11-15
+updated: 2026-12-05
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, context-engineering, agents, practitioner]
+tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, context-engineering, agents, practitioner, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers who prefer watching over reading to pick up practical, working agent and AI-app workflows, especially around context and building production agents.
@@ -22,10 +22,10 @@ He is a VC-backed start-up founder who says he has shipped production AI agents 
 
 ## Status
 
-Active but quiet as of 2026-11-15.
-The channel shows 233K subscribers and 103 videos as of 2026-10-04; the same third-party analytics site reports 235K subscribers, still 103 videos, and 9.3M total views, its page last verified 2026-11-14.
-Uploads had run two to three a month, but the channel has published nothing since 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos"), re-confirmed as the newest RSS entry on 2026-11-15, so the quiet stretch now runs nearly eight weeks.
-The channel's RSS feed is unreliable: it 404ed on 2026-10-04, served on 2026-10-05, and 404ed again on 2026-10-21 before serving again on 2026-10-31, so upload claims rest on the uploads tab and third-party counts rather than the feed.
+Active but quiet as of 2026-12-05.
+The channel's about page reads 236K subscribers, 103 videos, and 9,332,180 total views as of 2026-12-05, served to a browser user-agent with the hl=en parameter; the third-party stats page agrees at 236K subscribers, still 103 videos, and 9.3M total views as of December 2026.
+Uploads had run two to three a month, but the channel has published nothing since 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos"), re-confirmed as the newest RSS entry on 2026-12-05, so the quiet stretch now runs over ten weeks.
+The channel's RSS feed is unreliable: it 404ed on 2026-10-04, served on 2026-10-05, and 404ed again on 2026-10-21 before serving on every check since 2026-10-31, so the feed grounds the cadence when it serves and the channel's own about page grounds the counts.
 The channel is fully monetized, with past sponsors including Canva, Figma, and Vercel.
 
 ## Strengths
@@ -45,7 +45,14 @@ The channel is fully monetized, with past sponsors including Canva, Figma, and V
 ## Pricing
 
 Free to watch on YouTube.
-The AI Builder Club community is paid, and he sells a Claude Code playbook; past sources list Canva, Figma, and Vercel as sponsors.
+The AI Builder Club community is paid at $37 a month as of 2026-12-05 at aibuilderclub.com, whose pricing page counts 1,281 builders, while the Skool listing the channel description links shows the same price beside a notice that the community migrated.
+He also sells a Claude Code playbook; past sources list Canva, Figma, and Vercel as sponsors.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-05 | AI Builder Club (monthly) | Baseline: $37/mo, the first price this note records; the community moved from Skool to aibuilderclub.com. | [AI Builder Club pricing](https://www.aibuilderclub.com/pricing) |
 
 ## Compared to
 
@@ -80,6 +87,8 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - 2026-10-22 - Full re-verification, rotation: all cited URLs refetched and live; the RSS feed serves again (after its 2026-10-21 404) and still lists the 2026-09-23 video as newest, and the third-party stats still report 234K subscribers and 103 videos, so no upload or scale claim moved.
 - 2026-10-31 - Rotation re-verification, every cited URL re-fetched and live (the thoughtleaders analytics page bot-blocks plain fetches but serves through a browser client): the RSS feed serves and still lists the 2026-09-23 video as newest, and the third-party stats moved to 235K subscribers with the video count steady at 103 and 9.3M total views.
 - 2026-11-15 - Rotation re-verification, every cited URL re-fetched and live (both analytics pages served plain this run, with the five Top 5 video titles verified through YouTube's oEmbed endpoint): the RSS feed serves and still lists the 2026-09-23 video as newest, so the quiet stretch is recorded as nearly eight weeks, and the third-party figures held at 235K subscribers and 103 videos (9.3M views).
+- 2026-12-05 - Rotation re-verification: the subscriber, video, and view counts now read from the channel's own about page (236K subscribers, 103 videos, and 9,332,180 views as of 2026-12-05), the third-party stats moved to 236K subscribers with the video count steady at 103 and 9.3M views, the RSS feed serves and still lists the 2026-09-23 video as newest so the quiet stretch runs over ten weeks, and the five Top 5 video titles were verified through YouTube's oEmbed endpoint; the thoughtleaders analytics page answers 403 to every fetcher, so its reference is removed under the 2026-12-02 ruling.
+- 2026-12-05 - Added the AI Builder Club price: $37 a month at aibuilderclub.com with 1,281 builders as of 2026-12-05, seeding the Price history table; the Skool listing the channel description links shows the same price and a notice that the community migrated.
 
 ## See also
 
@@ -90,10 +99,11 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 
 ## References
 
-- https://www.youtube.com/@AIJasonZ - the channel with subscriber count and video catalog
+- https://www.youtube.com/@AIJasonZ/about?hl=en - the channel's about page, which served 236K subscribers, 103 videos, and 9,332,180 total views in its content fields to a browser user-agent as of 2026-12-05
 - https://www.youtube.com/@AIJasonZ/videos - the channel's uploads tab (a direct fetch renders only a JavaScript shell, so the RSS feed grounds the cadence)
-- https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw - the channel's RSS feed, channel id resolved from the channel page's metadata on 2026-10-05; the feed flapped with 404s on 2026-10-04 and 2026-10-21, served again on 2026-10-31 and on 2026-11-15, each time listing the 2026-09-23 video as newest
+- https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw - the channel's RSS feed, channel id resolved from the channel page's metadata on 2026-10-05; the feed flapped with 404s on 2026-10-04 and 2026-10-21, served again on 2026-10-31, on 2026-11-15, and on 2026-12-05, each time listing the 2026-09-23 video as newest
 - https://www.ai-jason.com/ - his site and email list
-- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-11-14 with 235K subscribers, still 103 videos, and 9.3M views
-- https://app.thoughtleaders.io/youtube/ai-jason - third-party analytics on the channel's scale and content focus
-- https://offers.hubspot.com/claude-code-playbook - his product, documenting the production-agent framing and background
+- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-12-05 with 236K subscribers, still 103 videos, and 9.3M views, and its sponsor line naming Canva, Figma, and Vercel
+- https://offers.hubspot.com/claude-code-playbook - his product, documenting the production-agent framing and background, including his account of being a VC-backed founder with 3+ years shipping production AI agents and a former Head of Product at Relevance AI
+- https://www.aibuilderclub.com/pricing - the AI Builder Club pricing page, $37 a month with 1,281 builders as of 2026-12-05
+- https://www.skool.com/ai-builder-club/about - the Skool listing the channel description links, showing $37 a month and a notice that the community migrated to aibuilderclub.com
