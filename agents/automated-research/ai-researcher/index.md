@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -71,6 +71,7 @@ Not for anyone needing a runnable, maintained system: the repository is research
 - 2026-11-08 - Rotation re-verification: all six references re-fetched and live, dormancy (last push still 2025-10-16) and the missing license file both confirmed.
 - 2026-11-21 - Rotation re-verification: all six references re-fetched and live, dormancy (last push still 2025-10-16) and the missing license file both confirmed again.
 - 2026-11-24 - Volatile re-verification: recorded the November 23, 2026 merge of pull request #103, the first commit on main since October 16, 2025, a collaborator's maintenance pass (restored imports, Windows-compatible template filenames, terminal and Docker fixes, and removal of hardcoded credentials including an OpenAI key reported open since March 14, 2026, with revocation still unconfirmed), and moved the push date.
+- 2026-12-05 - Rotation re-verification: all eight references re-fetched and live, with main quiet since the November 23 maintenance merge, the root listing still without a license file, and the disclosure report still open; the production-version pointer read in the repository description, and the README reference line corrected to say so.
 
 ## See also
 
@@ -81,11 +82,11 @@ Not for anyone needing a runnable, maintained system: the repository is research
 
 ## References
 
-- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars, NeurIPS 2025 description, last push 2025-10-16, no license detected (as of 2026-10-11); the root listing still carries no license file (re-read 2026-12-01) <!-- preflight-license: unknown -->
-- https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, communities, and production-version pointer (fetched 200, 2026-10-11)
-- https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-10-11)
-- https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-10-11)
-- https://api.github.com/repos/HKUDS/AI-Researcher/contents/ - the root file listing confirming no LICENSE file (fetched 200, 2026-10-11)
-- https://hn.algolia.com/api/v1/search?query=%22AI-Researcher%22 - the search returning no relevant threads (fetched 200, 2026-10-11)
-- https://github.com/HKUDS/AI-Researcher/pull/103 - the November 23, 2026 maintenance merge: the startup, Windows, terminal, and Docker fixes and the credential removal (fetched 200, 2026-11-24)
-- https://github.com/HKUDS/AI-Researcher/issues/85 - the March 14, 2026 responsible-disclosure report of the exposed key, still open (fetched 200, 2026-11-24)
+- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars, NeurIPS 2025 description, last push 2025-10-16, no license detected (as of 2026-10-11); the root listing still carries no license file (re-read 2026-12-01 and 2026-12-05) <!-- preflight-license: unknown -->
+- https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, the NeurIPS Spotlight news, and the communities; the production-version pointer sits in the repository description, not the README, at the 2026-12-05 re-read (fetched 200, 2026-10-11 and 2026-12-05)
+- https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-10-11 and 2026-12-05)
+- https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-10-11 and 2026-12-05)
+- https://api.github.com/repos/HKUDS/AI-Researcher/contents/ - the root file listing confirming no LICENSE file (fetched 200, 2026-10-11 and 2026-12-05)
+- https://hn.algolia.com/api/v1/search?query=%22AI-Researcher%22 - the search returning no relevant threads (fetched 200, 2026-10-11 and 2026-12-05)
+- https://github.com/HKUDS/AI-Researcher/pull/103 - the November 23, 2026 maintenance merge: the startup, Windows, terminal, and Docker fixes and the credential removal (fetched 200, 2026-11-24 and 2026-12-05)
+- https://github.com/HKUDS/AI-Researcher/issues/85 - the March 14, 2026 responsible-disclosure report of the exposed key, still open (fetched 200, 2026-11-24 and 2026-12-05)

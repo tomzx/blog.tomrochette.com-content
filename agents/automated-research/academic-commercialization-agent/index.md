@@ -1,7 +1,7 @@
 ---
 title: Academic Commercialization Assessment Agent
 created: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, evidence-grounding]
 readability: 3
@@ -23,7 +23,7 @@ The stated audience is technology transfer offices, founders, and investors, and
 
 ## Status
 
-Active: 813 stars and 129 forks as of 2026-12-01, last pushed 2026-12-03 with thirteen merged changes landing on December 3 alone (pull requests 545, 582, 631, 642, 643, 654 to 657, 659, 662, 668, and 670: keyboard focus restored and kept across the web app's settings dialog, report feedback, the run list, and paged Sources results, the New analysis button named in the collapsed sidebar, numbered report steps and nested list items rendered as lists in web reports, unreadable scorecards explained in Compare, and claim-workflow gaps closed) after the five of November 30 and December 1 (pull requests 628 through 641), and a release train at v1.0.0 (July 19), v2.0.0 (August 25), and v2.1.0 (October 17, 2026).
+Active: 813 stars and 129 forks as of 2026-12-01, last pushed 2026-12-05 with thirty commits landing from the afternoon of December 3 to the morning of December 5 (the decision conclusion of the first deepseek report read once, start times on run rows sharing a topic, and link-checker option validation, pull requests 644, 675, and 669; unknown weight profiles and stagger values refused before a run or benchmark starts, 674 and 682; the December 4 accessibility batch, thirteen pull requests (661 and 681 to 713), raising small-text contrast to 4.5:1 in both themes, stopping looping animations under reduced motion, keeping score and run indicators visible in forced colors, applying the saved theme before first paint, enlarging interface text with the browser's font size setting, printing a run's whole report, adding a skip link and a contents list, laying out run topics in their own writing direction, and keeping Canadian dollars apart from US dollars in market figures; and the December 5 batch, eleven pull requests (708 to 744), laying out Arabic reports right to left, rejecting unknown language values and invalid dates, adding a browser journey comparing two runs, clearing passwords from the admin console, announcing report feedback status updates, and listing market figures written as $4.5B or $500M), after the thirteen merged changes of December 3 (pull requests 545, 582, 631, 642, 643, 654 to 657, 659, 662, 668, and 670) and the five of November 30 and December 1 (pull requests 628 through 641), and a release train at v1.0.0 (July 19), v2.0.0 (August 25), and v2.1.0 (October 17, 2026), the latest.
 The community is one dominant author with helpers: shuxiachai holds 1,349 of the commits, four other contributors hold between 10 and 31 each, and the README credits API costs to a sponsor (Infistar).
 The footprint is thin for the star count: zero Hacker News stories on two Algolia searches (2026-12-01), and the web results beyond GitHub are directory listings (gitbuyer, SkillsLLM, and beam for AI, which records a single maintainer) and one Threads bookmark post.
 The README's measured-results section is the project's own criticism: the first held-out cohort found TRL scores compressed toward 7, under-scoring mature technologies, and the v2.1.0 release notes answer it with a clearer disclosure of what the market score can and cannot show.
@@ -67,6 +67,7 @@ Free and MIT; the hosted workbench needs a free account on top of your own LLM a
 
 - 2026-12-01 - Created.
 - 2026-12-03 - Volatile re-verification: recorded the thirteen December 3 merges (keyboard focus and web-report rendering fixes, claim-workflow gap closures, and the newcomer claim rules), with v2.1.0 still the latest release.
+- 2026-12-05 - Volatile re-verification: recorded the thirty commits from the afternoon of December 3 to the morning of December 5 (CLI input validation, the December 4 accessibility batch of thirteen pull requests, and the December 5 right-to-left reports and admin-console fixes), with v2.1.0 still the latest release.
 
 ## See also
 
@@ -83,6 +84,7 @@ Free and MIT; the hosted workbench needs a free account on top of your own LLM a
 - https://api.github.com/repos/shuxiachai/academic-commercialization-agent/contents/LICENSE - the MIT license text, Copyright 2026 Jason Chai (fetched 200, 2026-12-01)
 - https://api.github.com/repos/shuxiachai/academic-commercialization-agent/contributors - the author concentration: shuxiachai at 1,349 commits, four other contributors between 10 and 31 (fetched 200, 2026-12-01)
 - https://api.github.com/repos/shuxiachai/academic-commercialization-agent/commits?since=2026-12-01T00:00:00Z&per_page=40 - the December 1-3 main commits behind the push-date and batch reading (fetched 200 through the authenticated API, 2026-12-03)
+- https://api.github.com/repos/shuxiachai/academic-commercialization-agent/commits?since=2026-12-03T00:00:00Z&per_page=80 - the forty-four December 3-5 main commits, the thirty after the December 3 morning refresh behind the push-date and batch reading, newest 09:14 UTC December 5 (fetched 200 through the authenticated API, 2026-12-05)
 - https://academic-agent.cc - the hosted workbench: free account, own LLM and search keys, six agents, cited reports (fetched 200, 2026-12-01)
 - https://academic-agent.cc/samples - the sample reports readable without an account or keys (fetched 200, 2026-12-01)
 - https://hn.algolia.com/api/v1/search?query=%22academic%20commercialization%22&tags=story - the zero-story Hacker News footprint (fetched 200, 2026-12-01)

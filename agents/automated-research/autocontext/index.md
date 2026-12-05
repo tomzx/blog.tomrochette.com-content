@@ -1,9 +1,9 @@
 ---
 title: AutoContext
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, self-improvement, context-bundles, eval-gated-promotion, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, context-bundles, eval-gated-promotion, open-source]
 readability: 3
 audience_notes: >
   Engineers who run agents against measurable tasks and want the improvement loop itself governed, plus researchers comparing promotion gates across self-improving harnesses.
@@ -23,8 +23,8 @@ The `train` surface closes the loop's second leg: it distills verifier-scored tr
 
 ## Status
 
-Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, and 2026-12-02 pushed_at movements are side-branch work per the 2026-11-07 ruling), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-11-29.
-Jay Scambler wrote 2,231 of the repository's roughly 2,303 commits, and Grey Haven markets itself as an applied AI venture studio.
+Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, and 2026-12-02 pushed_at movements are side-branch work per the 2026-11-07 ruling), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-12-05.
+Jay Scambler wrote 2,231 of the repository's 2,303 commits, and Grey Haven markets itself as an applied AI venture studio.
 The train is live: 35 PyPI releases through 0.18.0 (2026-09-16) and 47 npm versions through 0.19.1 (2026-10-26), with the docs site's changelog last updated 2026-08-26.
 
 <picture>
@@ -73,6 +73,7 @@ Not for anyone expecting independently verified performance claims, and not as a
 - 2026-11-20 - Rotation re-verification: all references re-fetched and live, with main quiet since the November 7 milestone 20 merge (the 2026-11-18 pushed_at is side-branch work per the 2026-11-07 ruling), the contributor counts moved to 2,231 of roughly 2,303, PyPI still at 0.18.0 with the README's 0.19.1 pin still unresolvable, npm still at 0.19.1, and the docs changelog still at August 26.
 - 2026-11-29 - Volatile re-verification: the 2026-11-25 pushed_at movement checked against the default branch, no commit on main since November 7, side-branch work per the standing rule; status otherwise unchanged.
 - 2026-12-03 - Volatile re-verification: the 2026-12-02 pushed_at movement checked against the default branch, no commit on main since November 7, side-branch work per the standing rule; PyPI still at 0.18.0 and npm at 0.19.1; status otherwise unchanged.
+- 2026-12-05 - Rotation re-verification: all twelve references re-fetched and live, with main quiet since the November 7 merge and the 2026-12-02 pushed_at movement still side-branch work; PyPI still at 0.18.0 with the README's 0.19.1 pin unresolvable, npm still at 0.19.1, the docs changelog still at August 26, and the commit split read at 2,231 of 2,303.
 
 ## See also
 
@@ -84,15 +85,15 @@ Not for anyone expecting independently verified performance claims, and not as a
 
 ## References
 
-- https://api.github.com/repos/greyhaven-ai/autocontext - repository metadata: Apache-2.0, Python, 1,309 stars, 115 forks, created 2026-02-11, last push 2026-11-05 on main (fetched 200, 2026-11-05 and 2026-11-20; pushed_at and the empty main commit list since November 29 read through the authenticated API 2026-12-03)
-- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/README.md - the loop definition, surfaces table, provider matrix, install pins, and what's-new section (fetched 200, 2026-11-05 and 2026-11-20)
-- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/docs/context-bundles.md - the bundle lifecycle, the eight promotion requirements, the false-promotion budget, and the negative-result ledger (fetched 200, 2026-11-05 and 2026-11-20)
-- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/autocontext/docs/case-study-recursive-loop.md - the closed-loop case study and its self-reported +41.9 percent and +7.4 percent figures (fetched 200, 2026-11-05 and 2026-11-20)
-- https://api.github.com/repos/greyhaven-ai/autocontext/commits?since=2026-11-05T00:00:00Z&per_page=30 - the November 5-7 CPU milestones 18-20 behind this refresh: measured joint controls, budget-limited search landscapes with rebalanced CI shards, and the robustness campaign (fetched 200, 2026-11-07)
-- https://autocontext.ai/docs - the documentation site (fetched 200, 2026-11-05 and 2026-11-20)
-- https://autocontext.ai/docs/changelog - the changelog with the August 26 registry-status table (fetched 200, 2026-11-05 and 2026-11-20)
-- https://pypi.org/pypi/autocontext/json - 35 releases, latest 0.18.0 on 2026-09-16; the README's 0.19.1 pin returned 404 (fetched 200 and 404, 2026-10-28 and 2026-11-20)
-- https://registry.npmjs.org/autoctx - 47 versions, latest 0.19.1 on 2026-10-26, created 2026-03-12 (fetched 200, 2026-11-07 and 2026-11-20)
-- https://api.github.com/repos/greyhaven-ai/autocontext/contributors - five contributors with jayscambler at 2,231 of roughly 2,303 commits (fetched 200, 2026-11-05 and 2026-11-20)
-- https://api.github.com/orgs/greyhaven-ai - the organization: Grey Haven, applied AI engineering, greyhaven.ai (fetched 200, 2026-11-05 and 2026-11-20)
-- https://hn.algolia.com/api/v1/items/47372119 - the lone Hacker News story, 2 points, zero comments, 2026-03-14 (fetched 200, 2026-11-05 and 2026-11-20)
+- https://api.github.com/repos/greyhaven-ai/autocontext - repository metadata: Apache-2.0, Python, 1,309 stars, 115 forks, created 2026-02-11, last push 2026-11-05 on main (fetched 200, 2026-11-05 and 2026-11-20; pushed_at and the empty main commit list since November 29 read through the authenticated API 2026-12-03 and 2026-12-05)
+- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/README.md - the loop definition, surfaces table, provider matrix, install pins, and what's-new section (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/docs/context-bundles.md - the bundle lifecycle, the eight promotion requirements, the false-promotion budget, and the negative-result ledger (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/autocontext/docs/case-study-recursive-loop.md - the closed-loop case study and its self-reported +41.9 percent and +7.4 percent figures (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://api.github.com/repos/greyhaven-ai/autocontext/commits?since=2026-11-05T00:00:00Z&per_page=30 - the November 5-7 CPU milestones 18-20 behind this refresh: measured joint controls, budget-limited search landscapes with rebalanced CI shards, and the robustness campaign (fetched 200, 2026-11-07 and 2026-12-05)
+- https://autocontext.ai/docs - the documentation site (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://autocontext.ai/docs/changelog - the changelog with the August 26 registry-status table (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://pypi.org/pypi/autocontext/json - 35 releases, latest 0.18.0 on 2026-09-16; the README's 0.19.1 pin returned 404 (fetched 200 and 404, 2026-10-28, 2026-11-20 and 2026-12-05; 0.19.1 absent from the releases map on the last read)
+- https://registry.npmjs.org/autoctx - 47 versions, latest 0.19.1 on 2026-10-26, created 2026-03-12 (fetched 200, 2026-11-07, 2026-11-20 and 2026-12-05)
+- https://api.github.com/repos/greyhaven-ai/autocontext/contributors - five contributors with jayscambler at 2,231 of roughly 2,303 commits (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://api.github.com/orgs/greyhaven-ai - the organization: Grey Haven, applied AI engineering, greyhaven.ai (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
+- https://hn.algolia.com/api/v1/items/47372119 - the lone Hacker News story, 2 points, zero comments, 2026-03-14 (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
