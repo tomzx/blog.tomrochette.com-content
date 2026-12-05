@@ -1,7 +1,7 @@
 ---
 title: Kodus
 created: 2026-08-30
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -109,6 +109,7 @@ My disagreeable take: I trust a reviewer whose business model survives zero toke
 - 2026-11-29 - Volatile re-verification: no release after the November 22 batch; main's unreleased fix batch of November 28 (pull requests #2793 to #2805: review-sandbox hold fixes, per-minute LLM limit waits, BYOK reasoning and MiniMax fixes, self-hosted compose values, Forgejo @kody replies) recorded in Status; pushed_at moved to November 29 on side branches with main's latest commit November 28; prices re-fetched unchanged and benchmark figures unchanged.
 - 2026-12-02 - Volatile re-verification: recorded the November 30 batch (2.2.19, web-1.2.16, selfhosted-2.2.13, mcp-manager-2.1.9: the prompt sized by the diffs actually sent, an answer-only-on-explicit-mention setting, an on-PR explanation when Kody skips an unlicensed author, the check concluded as skipped when the organization's API key is out of credits, line-less rule findings kept at PR level, and the CLI's --fail-on message moved to stderr); the November 25 and November 28 batches remain unreleased; pushed_at moved to December 2 with main's latest commit December 2 (the #2858 web dependencies merge); prices re-fetched unchanged (Community free, Teams BYOK $10 monthly and $8 annual, Enterprise custom); settled the pre-flight license finding by reading license.md (AGPL-3.0 outside the Enterprise Code, the Kodus Enterprise Code License under ee/ and .ee. files, NOASSERTION on GitHub) and citing it in References; benchmark re-read: CodeReviewBench now scores 121 confirmed bugs across the same 30 PRs in two review modes ranked by F2 (best Balanced recall 68.6 percent, Kimi K3.1 Pro, 27 models measured, against 95 bugs and 44.2 percent on the earlier fetches), and the tools benchmark is unchanged (Kody 30 of 38, Cursor 22, Copilot 20, CodeRabbit 15).
 - 2026-12-04 - Volatile re-verification: no release after the November 30 batch; main's unreleased merges of December 2 and 3 recorded in Status (the #2870 workflow fix, the #2871 Git-connections QA pass, the #2841 CSV export, the #2883 test sharding); pushed_at moved to December 4 on side branches with main's latest commit December 3; prices re-fetched unchanged (Community free, Teams BYOK $10 monthly and $8 annual, Enterprise custom); benchmark re-read: CodeReviewBench now scores 236 confirmed bugs across the same 30 PRs with best Balanced recall 53.8 percent and best Heavy recall 58.9 percent (Kimi K3.1 Pro), a gold set grown again from the 121 bugs and 68.6 percent read on 2026-12-02, and the tools benchmark is unchanged (Kody 30 of 38, Cursor 22, Copilot 20, CodeRabbit 15).
+- 2026-12-05 - Volatile re-verification: no release after the November 30 batch, 2.2.19 still the latest release; main's latest commit December 5 (the #2900 merge).
 
 ## See also
 

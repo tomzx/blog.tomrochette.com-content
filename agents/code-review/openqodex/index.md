@@ -1,7 +1,7 @@
 ---
 title: OpenQodex
 created: 2026-10-11
-updated: 2026-12-02
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -109,6 +109,7 @@ My disagreeable take: the completeness contract is the actual invention here, be
 - 2026-11-26 - Rotation re-verification plus volatile re-check: recorded openqodex@0.22.2 (November 24, computed Express mount prefixes kept and golangci-lint failing on an untypeable Go module), openqodex@0.23.0 (November 24, a chosen Codex reviewer model and reasoning effort), openqodex@0.24.0 (November 24, the reviewer list moved into each project's config with the personal reviewer keys no longer read), and openqodex@0.25.0 (November 25, opt-in per repository through a settings file and one-line agent notes), taking npm to 29 versions; added the caution that the README's on-by-default anonymous usage data contradicts the product page's no-telemetry pledge; npm reads 6,853 over the trailing month to November 26, with the backfill lifting the prior window's 6,425 to 7,420; every cited URL re-fetched live; pushed_at moved to November 26 on side branches with main's latest commit November 25 (the 0.25.0 release merge).
 - 2026-11-29 - Volatile re-verification: recorded openqodex@0.26.0 (November 26, the 30th npm version: review results that say what was read and why a review did not complete, the `nothing_to_review` status for binary, rename, and mode-only changes, and `reasonCode`, `filesExamined`, `hunksExamined`, and `neighbourhood` on every result) in Status; npm reads 7,346 over the trailing month to November 29, with the backfill lifting the prior window's 6,853 to 7,679; the product page now redirects to openqodex.com with the no-telemetry pledge still displayed; pushed_at moved to November 28 on side branches with main's latest commit November 26 (the 0.26.0 release merge); eval numbers unchanged.
 - 2026-12-02 - Volatile re-verification: recorded openqodex@0.27.0 (December 1, the 31st npm version: `finishedFiles` and `unfinishedFiles` on a library review's result, with patches to staged-review finder refusals, early-stopping git commands, the code graph memory bound, `init`'s instruction replacement, and scanner message paths); pushed_at moved to December 1 with main's latest commit December 1 (the 0.27.0 release merge); eval re-read: the shadowclone results page holds (OpenQodex 12 of 39 known defects, 31 percent recall, 86 percent of findings judged genuine, last of four configurations) and the Hacker News thread is unchanged at 6 points.
+- 2026-12-05 - Volatile re-verification: openqodex@0.27.0 still the latest release (32 GitHub releases, the 31st npm version) with main's latest commit December 5 (the #518 mcp-registry merge); npm reads 8,297 downloads for the month to December 4, and the matrix maturity cell caught up with the 31st version recorded here on 2026-12-02.
 
 ## See also
 

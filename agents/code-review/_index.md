@@ -22,6 +22,7 @@ Where machines judge pull requests: the review bots, the open-source reviewers, 
 - [OpenCodeReview](open-code-review/index.md) - Alibaba's hybrid reviewer where deterministic pipelines pick and rule-check what the LLM agent judges, precision over recall.
 - [OpenQodex](openqodex/index.md) - Qodex.ai's Apache-2.0 pre-push reviewer: pinned scanners plus a separate Claude Code or Codex process, free on your own agent subscription.
 - [OpenReview](openreview/index.md) - Vercel Labs' dormant beta: a self-hosted @mention review bot on Vercel Sandbox, a bare README MIT claim with no license file, quiet since March 2026.
+- [OpenSwarm](openswarm/index.md) - the solo MIT agentic CI/CD gate that reviews, fixes, and re-reviews a diff behind a three-way exit code, the Linear-backed orchestrator daemon it launched as now optional.
 - [Qodo](qodo/index.md) - the open-core reviewer, MIT PR-Agent you can self-host or paid Qodo Merge, both sides covered by Kudelski's exploit research.
 - [roborev](roborev/index.md) - Wes McKinney's MIT background review daemon that reviews every commit with your own coding agents and holds findings in a ledger until addressed.
 - [Sourcery](sourcery/index.md) - the MIT-lineage static-analysis tool turned proprietary AI reviewer, free for open source and $12 for private repos.
@@ -45,3 +46,4 @@ Its members are compared on shared rows in the [Code Review Feature Matrix](code
 - 2026-10-16 - Added multi.
 - 2026-10-24 - Added Gito.
 - 2026-11-21 - Added cubic.
+- 2026-12-05 - Added OpenSwarm.

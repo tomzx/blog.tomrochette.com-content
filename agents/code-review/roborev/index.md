@@ -1,7 +1,7 @@
 ---
 title: roborev
 created: 2026-10-06
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -102,6 +102,7 @@ My disagreeable take: the PR is a legacy interface for agent-written code, and c
 - 2026-11-29 - Volatile re-verification: v0.76.0 still the latest published release; the Unreleased changelog entry grew to fold low-severity and unlikely findings in `review --wait`, `job wait`, `job show`, and the TUI (`--all` or `e` to show them, `--from-skill` invocations keeping every finding) beside the scheduled-analysis default; main's latest commit moved to November 28 (#1868, deprecated search.embeddings.api_key_env handling) and pushed_at to November 29 on side branches; prices and eval figures unchanged.
 - 2026-12-02 - Volatile re-verification: recorded v0.77.0 (published December 1: synthesized PR comments folding nit and unlikely findings behind expandable folds, the same fold in `job show` and the TUI, queue and finish timing in the TUI, custom review types on Gemini through `agy`, the `schema_version` export pin, and project labels on retained Codex runs), taking the train to 126-plus releases with no newer Unreleased entry on main; the push and main's latest commit both moved to December 2 (#1892, a kenn-io dependency update).
 - 2026-12-04 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page), now with prebuilt wheels on PyPI; an Unreleased changelog entry is back with only a `--server` daemon upgrade note while main has merged unlisted work since December 2 (timed-out reviews moved to the backup agent, review waits kept alive through daemon outages, repository management in the Settings page, benchmark flagging in review prompts); the push and main's latest commit both moved to December 4 (#1924).
+- 2026-12-05 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page); main's latest commit December 5 (the #1921 sync fix).
 
 ## See also
 
