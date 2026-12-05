@@ -164,6 +164,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-03 - Recorded kimi-k2.7-code's main listing back above its host floor at $0.63/$3.50 per million tokens (cache hits $0.15) on Inceptron's int4 row over CoreWeave's int4 floor at $0.60/$3.00 (cache hits $0.12), on 6 endpoints, against OpenRouter's model list and endpoints API.
 - 2026-12-04 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.9.0 (published December 3: `/workspace`, OSC 7577 session resume reporting, `/lab` as the primary Lab command with Beta and Experimental tiers, structured `hookSpecificOutput` for external hooks, and a fullscreen terminal UI by default) and the desktop line reaching 1.6.0 (published December 3: skill pills in drafts and workspace switching in the account menu).
 - 2026-12-05 - Recorded the OpenRouter reading: kimi-k3.1-pro's main listing moved back up to $0.2530/$8.80 (cache reads $0.18), the price of Wafer's mxfp4 row, from $0.2403/$8.4023 on November 27, above the Relace fp4 floor at $0.2403/$8.1523 with Doubleword's mxfp4 row the cheapest output at $1.34/$6.70 and the roster at 34 endpoints; kimi-k3's output leg trimmed from $16.00 to $15.90 with the input floor still on Relace's fp4 row and the output floor back on Chutes; kimi-k2.7-code held at $0.63/$3.50; appended the two Price history rows and moved the Pricing sentence to the 2026-12-05 reading. Rotation re-verification: every cited reference re-fetched and holding.
+- 2026-12-05 - Corrected the kimi-cli Reference annotation, which dated the last push to 2026-12-01: the GitHub API reads 2026-09-22, as Status already did, and the archived repository's README names `MoonshotAI/kimi-code` as its successor.
 
 ## See also
 
@@ -175,7 +176,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 ## References
 
 - https://github.com/MoonshotAI/kimi-code - the canonical repository: license, features, subagents, ACP
-- https://github.com/MoonshotAI/kimi-cli - the original repository and its Apache-2.0 history, last pushed 2026-12-01 and shown archived by the GitHub API as of 2026-10-07
+- https://github.com/MoonshotAI/kimi-cli - the original repository and its Apache-2.0 history, last pushed 2026-09-22 and shown archived by the GitHub API as of 2026-12-05, its README naming `MoonshotAI/kimi-code` as the successor
 - https://moonshotai.github.io/kimi-code/en/ - official documentation
 - https://www.kimi.com/code/docs/ - product docs, login paths, and the Node.js migration notice naming the old CLI as unmaintained
 - https://frontierharness.org - the independent pass-rate and cost-per-task numbers

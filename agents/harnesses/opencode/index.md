@@ -17,7 +17,7 @@ OpenCode is the open-source (MIT), provider-neutral coding agent from Anomaly: a
 
 ## What it is
 
-The `opencode` TUI ships build and plan agents (Tab to switch), a general subagent, `/init` generating an AGENTS.md, `/undo` and `/redo` of agent changes, and shareable conversation links.
+The `opencode` TUI ships build and plan agents (Tab to switch), a general subagent, `/undo` and `/redo` of agent changes, and shareable conversation links.
 **One codebase also produces a desktop app, a VS Code extension, a web view, an SDK, a server, and `opencode acp`, which hosts the agent inside ACP-speaking editors (Zed, JetBrains, Neovim) unchanged.**
 One third party builds on the SDK: OpenAgents' `@openagentsinc/agent` package is, per its README, an embedded coding-agent engine over `@opencode/sdk/effect`, and its desktop app runs on that package.
 Providers are configured by API key; OpenCode Zen is the team's curated, tested model gateway.
@@ -91,6 +91,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-03 - Recorded the v2 train reaching v2.4.3 and v2.4.4 (published November 29 and December 3): Automations in Desktop listing scheduled and event-driven automations across servers with pause, resume, and delete, 11 new themes with WCAG 2.2 contrast calibration and the OpenMono default font, then custom model responses in HTTP hooks through `event.response`, pop-out Settings with a swatch theme picker, session jumps by ID and `opencode://session/<id>` deep links, and each model's recommended API from models.dev on by default, with the v1.x train still at v1.19.6, against the repository's releases feed.
 - 2026-12-05 - Recorded v2.4.5 (published December 4): MCP servers survive dropped connections (their tools stay available and reconnect on the next call, and new sessions start from each server's saved tool list) and a new Question UI in Desktop, against the repository's releases feed. Rotation re-verification: every cited reference re-fetched and holding.
 - 2026-12-05 - Re-sourced the build and plan agents sentence (switched with the Tab key) to the repository README, added the agents docs page as a Reference, and recorded OpenAgents' `packages/agent` as a coding-agent engine over `@opencode/sdk/effect`, per its README.
+- 2026-12-05 - Removed the `/init` clause from What it is: the TUI docs page fetched 2026-12-05 lists its slash commands without it, and neither the README nor the docs index, rules, agents, and CLI pages render the command.
 
 ## See also
 
