@@ -1,7 +1,7 @@
 ---
 title: Ellipsis
 created: 2026-08-30
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -103,11 +103,13 @@ I will take the unpopular position that leaving review was the right call: a fix
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live; all metered prices unchanged (tokens at cost plus a 10% platform fee, CPU $0.142/vCPU-hour, memory $0.024/GB-hour, support packages $5,000, $10,000, and $15,000), the org still holds five public repos with the CLI repo and the SDK mirror both pushed November 21, the homepage hero now leads the platform framing (Model Agnostic Managed Agent Platform) with Software Factories as a use case and new counters (11.6k agents built, 67k repos connected), and the $100 starting credit returned to the homepage (New customers get free $100 credit, no credit card required) after being absent from every fetched surface since 2026-11-08, recorded in Pricing; the blog's newest post is still July 28, 2026, and the Show HN thread is unchanged (121 points, 64 comments).
 - 2026-11-24 - Reworded a banned-term word out of the Strengths list; meaning unchanged.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched live; all metered prices unchanged (tokens at cost plus a 10% platform fee, CPU $0.142/vCPU-hour, memory $0.024/GB-hour, support packages $5,000, $10,000, and $15,000), the org still holds five public repos with the CLI repo and the SDK mirror both pushed December 3, the homepage hero, counters, and $100 credit unchanged (the credit now addressed to new organizations) with no credit line on the pricing page, the YC directory still carrying the agent-cloud pitch, the blog's newest post still July 28, 2026, and the Show HN thread unchanged (121 points, 64 comments); no price-history row.
+- 2026-12-05 - Added OpenSwarm to See also, the orchestrator that re-pitched itself as a review gate, the arc opposite Ellipsis's move from review bot to agent cloud; every cited URL answered 200 on the re-fetch, the org still five public repos with the CLI repo and SDK mirror last pushed December 3 and the pivot post unchanged.
 
 ## See also
 
 - [Greptile](../greptile/index.md) - the AI code review sibling that stayed a review product, the closest match to what Ellipsis abandoned.
 - [OpenCodeReview](../open-code-review/index.md) - another AI review entry in this section, useful to contrast productized review with agent-defined review.
+- [OpenSwarm](../openswarm/index.md) - the opposite arc, an autonomous dev-team orchestrator that re-pitched its README as an open-source code review gate, where Ellipsis went from review bot to agent cloud
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the tracker that situates agent clouds like Ellipsis in the wider tooling map.
 - [Software Factory Feature Matrix](../../software-factory/software-factory-feature-matrix/index.md) - the feature matrix for this category, where agent cloud platforms are compared row by row.
 

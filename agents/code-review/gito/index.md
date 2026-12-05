@@ -1,7 +1,7 @@
 ---
 title: Gito
 created: 2026-10-24
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -76,12 +76,14 @@ My disagreeable take: a stateless reviewer with no server and no telemetry is th
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live; the release state unchanged (v4.5.0 still latest, 40 PyPI releases, still pushed October 1), the README and setup guide unchanged, the homepage live, the demo pull request still closed, the Show HN thread still 2 points with zero comments, and the fork count moved from 42 to 46 with open issues and pull requests steady at 61; the fork refresh recorded in Status.
 - 2026-11-24 - Volatile re-verification: the push moved to November 23, main's two newest commits being a CI change that skips Dependabot pull requests in the code review workflow and a pip Dependabot bump, with the release state unchanged (v4.5.0 still latest, 40 PyPI releases); the fork count moved from 46 to 45 and open issues and pull requests from 61 to 64, the volatile counts refreshed in Status and Cautions.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched live; the release state unchanged (v4.5.0 still latest, 40 PyPI releases, still pushed November 23), the README, setup guide, and homepage unchanged, the demo pull request still closed, and the Show HN thread still 2 points with zero comments; the fork count moved from 45 to 46 with open issues and pull requests steady at 64, the volatile counts refreshed in Status.
+- 2026-12-05 - Added OpenSwarm to See also, the pull request gate that fixes, re-reviews, and blocks on an exit code against Gito's stateless review pass; every cited URL answered 200 on the re-fetch and the release state is unchanged (v4.5.0 still latest, 40 PyPI releases, main's newest commit still the November 23 dependabot merge).
 
 ## See also
 
 - [Kodus](../kodus/index.md) - the larger open-source BYOK reviewer in this category
 - [OpenCodeReview](../open-code-review/index.md) - the Apache-2.0 pipeline reviewer, precision over recall
 - [roborev](../roborev/index.md) - the commit-time reviewer running your own local agents
+- [OpenSwarm](../openswarm/index.md) - the pull request gate that fixes confirmed findings in sandboxes, re-reviews, and blocks on an exit code once deterministic checks pass, where Gito is the stateless reviewer posting findings as pull request comments
 - [Code Review Feature Matrix](../code-review-feature-matrix/index.md) - where Gito now sits among the category's members
 - [Rethinking Code Review in the Age of LLMs](../../../rethinking-code-review-in-the-age-of-llms/index.md) - what review is for when agents write the code
 

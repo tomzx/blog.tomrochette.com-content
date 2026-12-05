@@ -103,12 +103,14 @@ My disagreeable take: the PR is a legacy interface for agent-written code, and c
 - 2026-12-02 - Volatile re-verification: recorded v0.77.0 (published December 1: synthesized PR comments folding nit and unlikely findings behind expandable folds, the same fold in `job show` and the TUI, queue and finish timing in the TUI, custom review types on Gemini through `agy`, the `schema_version` export pin, and project labels on retained Codex runs), taking the train to 126-plus releases with no newer Unreleased entry on main; the push and main's latest commit both moved to December 2 (#1892, a kenn-io dependency update).
 - 2026-12-04 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page), now with prebuilt wheels on PyPI; an Unreleased changelog entry is back with only a `--server` daemon upgrade note while main has merged unlisted work since December 2 (timed-out reviews moved to the backup agent, review waits kept alive through daemon outages, repository management in the Settings page, benchmark flagging in review prompts); the push and main's latest commit both moved to December 4 (#1924).
 - 2026-12-05 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page); main's latest commit December 5 (the #1921 sync fix).
+- 2026-12-05 - Added OpenSwarm to See also, the pull request gate whose verdict is an exit code against roborev's per-commit background daemon; every cited URL answered 200 on the re-fetch, v0.77.0 still the latest release and main's newest commit still #1921.
 
 ## See also
 
 - [CodeRabbit](../coderabbit/index.md) - the hosted incumbent whose vendor-cloud trade roborev refuses
 - [OpenCodeReview](../open-code-review/index.md) - the other self-hosted, bring-your-own-agent reviewer
 - [Greptile](../greptile/index.md) - hosted whole-repo context as the opposite answer to the same problem
+- [OpenSwarm](../openswarm/index.md) - the pull request gate that fixes and re-reviews before it blocks, keeping its verdict in an exit code, where roborev reviews every commit in the background and keeps findings in a ledger
 - [Code Review Feature Matrix](../code-review-feature-matrix/index.md) - where roborev now sits in the category
 - [Code Review Without Reading the Code](../../../code-review-without-reading-the-code/index.md) - the corpus case for machine-scale review
 

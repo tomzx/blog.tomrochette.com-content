@@ -63,7 +63,7 @@ Atlas Cloud is the sponsor and ships as a built-in adapter, and the benchmark ru
 ## Compared to
 
 - [multi](../multi/index.md): the pure second-opinion play, several model families in parallel with findings sorted by corroboration; OpenSwarm runs one reviewer on a provider you pick and wraps it in a gate that can fix and verify.
-- [Gito](../gito/index.md): the one-file Action reviewer with any provider and little else to install; OpenSwarm brings the fix-and-re-review loop and the deterministic check, at the price of a far larger surface.
+- [Gito](../gito/index.md): the stateless any-provider Action reviewer with little else to install; OpenSwarm brings the fix-and-re-review loop and the deterministic check, at the price of a far larger surface.
 - [roborev](../roborev/index.md): review on every commit inside the loop with a findings ledger; OpenSwarm gates the pull request instead and keeps the verdict in the exit code.
 
 ## Bottom line
@@ -75,6 +75,7 @@ My disagreeable take: the exit-code discipline (2 means the gate did not run) is
 ## Changes
 
 - 2026-12-05 - Created after the 1shiharat/awesome-agent-clients walk of 2026-12-05 routed the repository here at 872 stars, above the 751-star coverage band; twelve sources fetched this run, with the self-submitted Show HN thread read as the community-footprint signal.
+- 2026-12-05 - Corrected the Gito line in Compared to, from "one-file Action reviewer" to "stateless any-provider Action reviewer": the Gito README and setup guide fetched this run describe a stateless CI-workflow reviewer and never call the Action one file.
 
 ## See also
 
