@@ -19,13 +19,16 @@ HarnessTax is an academic benchmark study from UC Berkeley and the Arena team th
 A study by Melissa Z. Pan, Shuo Yang, Negar Arabzadeh, Wei-Lin Chiang, Ion Stoica, and Matei Zaharia of UC Berkeley and the Arena team, published free on the web with its data in a public GitHub Pages repository.
 Each pair runs 30 randomly sampled tasks per benchmark, three attempts per task, scored by each benchmark's official evaluator, with 95 percent confidence intervals from 10,000 bootstrap resamples and a fixed September 1, 2026 direct-API price list.
 The design crosses harnesses and models on purpose: three harnesses, seven models, a 100-agent-turn cap, and each harness's native high-effort configuration, so the harness effect can be separated from the model effect statistically rather than by holding one constant.
-The authors promise a public release of profiling traces, and the repository carries no license as of 2026-10-16.
+The traces the authors promised are published now, as a trace viewer, a download, and a Hugging Face dataset, while the repository itself carries no license as of 2026-12-05.
 
 ## Status
 
-New and already the most-discussed artifact in this category's week: the study surfaced on Hacker News on 2026-09-16 and drew 233 points and 98 comments as of 2026-10-11.
+New and already the most-discussed artifact in this category's week: the study surfaced on Hacker News on 2026-09-16 and drew 233 points and 99 comments as of 2026-12-05.
 The repository was created 2026-09-14 and pushed 2026-12-05 (a trace viewer mounted at /traces and two dashboard-build republications on 2026-12-04 from AgentBRANE cb8067f31 and 3e448d27f, with trace-viewer and home-page commits through 2026-12-05, after the 2026-11-19 republication that followed the four-republication burst of 2026-11-18 evening, continuing the 2026-11-13 pair, the 2026-11-12 pair, the 2026-11-09 to 11-10 trio, and the 2026-11-08 pair), with 1 star, because the study page is the artifact and the code is just its vehicle, and its GitHub description now brands it AgentBRANE, a benchmark dashboard for harness-and-model pairs.
 The traces are published now: the trace viewer at harnesstax.github.io/traces (live as of 2026-12-05) describes a dataset of 11,887 coding-agent runs in Claude Code, Codex, Pi, and Cursor CLI on SWE-bench and Terminal-Bench, with traces and costs, and the page holds 8,167 runs on 193 tasks, all the runs of the paper's end-to-end study and its Cursor CLI study.
+The home page rebuilt around that figure now leads with Token Accountant, a local tool that reads the session logs Claude Code, Codex, and Pi already keep and prints where a session's tokens and dollars went, with no network calls.
+Its install lines name a PyPI package and a GitHub repository (HarnessTax/harnesstax) that both answered not found on 2026-12-05, so I read it as announced rather than installable.
+The study has carried its own arXiv paper since 2026-12-03, which widens the matrix to eight models and four benchmarks (adding Terminal-Bench 4.0 and Terminal-Bench Science) and keeps the finding: for a fixed model the harness moves cost far more than success, Claude Code costing 2.1x Pi on Terminal-Bench 4.0 with Claude Fable 5 at no statistically detectable success gap.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HarnessTax/HarnessTax.github.io&type=date&theme=dark&legend=top-left" />
@@ -44,10 +47,10 @@ The traces are published now: the trace viewer at harnesstax.github.io/traces (l
 
 ## Cautions
 
-- Two benchmarks only, both open-source and possibly in the models' training data, a limitation the authors flag themselves.
+- The headline study ran two benchmarks only, both open-source and possibly in the models' training data, a limitation the authors flag themselves; the December paper adds Terminal-Bench 4.0 and Terminal-Bench Science, open benchmarks too.
 - Three harnesses cover a small slice of the harnesses FrontierHarness Eval runs, so nothing here ranks the wider field.
 - The tax framing drew the thread's sharpest pushback: heavier harnesses carry security and permission machinery (sandboxing, approval classifiers) that a four-tool harness omits, so cost parity is not risk parity.
-- The profiling traces are promised but not published, and the repository has no license.
+- The repository has no license, and the published dataset carries split terms: CC BY 4.0 for the authors' part, each benchmark's own license for its tasks, and a notice barring training on the runs.
 
 ## Pricing
 
@@ -85,6 +88,7 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live (the study site, its repository, both harness-variance arXiv studies, Terminal-Bench, the SWE-bench Lite page, and the launch thread, still 233 points), and no AgentBRANE republication after 2026-11-19 (no commit since); the profiling traces remain unpublished.
 - 2026-12-01 - License provenance: the repository's tree re-checked (no license file), resolving the pre-flight's unknown-license finding.
 - 2026-12-05 - Corrected the traces claim: the site now publishes a trace viewer at /traces (a dataset of 11,887 coding-agent runs with traces and costs, 8,167 runs on 193 tasks on the page, as of 2026-12-05) after two 2026-12-04 dashboard republications and a home-page rebuild around the blog's Pareto figure, and refreshed the activity line: pushed moved to 2026-12-05.
+- 2026-12-05 - Out-of-rotation re-verification after the site rebuild: retired the promised-not-published caution in What it is and Cautions (the traces now ship as a viewer, a download, and a CC BY 4.0 dataset under split terms), recorded the study's own arXiv paper of 2026-12-03 (eight models, four benchmarks) and the Token Accountant page (its PyPI package and GitHub repository not public on 2026-12-05), and moved the Hacker News count to 99 comments.
 
 ## See also
 
@@ -97,6 +101,10 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 
 - https://harnesstax.github.io/ - the study, its findings, and its methodology
 - https://harnesstax.github.io/traces - the trace viewer: a dataset of 11,887 coding-agent runs with traces and costs, 8,167 runs on 193 tasks on the page, as of 2026-12-05
+- https://arxiv.org/abs/2612.05657 - the study's own paper, published 2026-12-03: eight models in three production harnesses on four benchmarks, fetched 2026-12-05
+- https://harnesstax.github.io/accountant/ - the Token Accountant page: what it reads, the no-network claim, and the Terminal-Bench 4.0 worked example, rendered 2026-12-05
+- https://huggingface.co/datasets/melissapan/harnesstax - the downloadable dataset behind the trace viewer, public and last modified 2026-12-03, read 2026-12-05
+- https://harnesstax.github.io/traces/terms/ - the dataset's terms: CC BY 4.0 for the authors' part, benchmark licenses kept, and the do-not-train notice, rendered 2026-12-05
 - https://github.com/HarnessTax/HarnessTax.github.io - the public repository holding the site and the study data; no LICENSE file in the tree, re-checked 2026-12-01 <!-- preflight-license: unknown -->
 - https://arxiv.org/abs/2605.27922 - the Harness-Bench study (submitted 2026-05-27, revised v2 2026-10-15), fetched 2026-10-06, refetched 2026-10-19
 - https://arxiv.org/abs/2610.04433 - the What Does a Harness Buy study (submitted 2026-10-03), fetched 2026-10-06

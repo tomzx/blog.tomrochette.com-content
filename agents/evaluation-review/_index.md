@@ -24,6 +24,7 @@ Where quality control lives in the agent workflow: CI gates, dashboards, machine
 - [Kiln](kiln/index.md) - Chesterfield Laboratories' local-first desktop eval workbench where non-engineers rate outputs and the ratings become judge metrics, fine-tuning sets, and optimization targets.
 - [Kitaru](kitaru/index.md) - ZenML's Apache-2.0 replay-based eval platform: recorded or imported production sessions re-executed against your next change, human-pinned judgments calibrating the evaluators, the catching cohort becoming the CI gate, 308 stars as of 2026-10-14.
 - [Langfuse](langfuse/index.md) - the MIT-core tracing and eval platform, 35.8k stars as of 2026-10-13, inside ClickHouse since January with the proprietary ee/ split as the caution.
+- [Millennium Harness](millennium-harness/index.md) - the model-free Lean 4 and Dafny proof gate from the Formal-Verification-RSI repository, which counts a solution only when the frozen specification kept its meaning and the kernel accepted the proof, its audit and in-loop results self-published by one contributor.
 - [MLR-Bench](mlr-bench/index.md) - the NUS-led NeurIPS 2025 D&B benchmark scoring AI research agents over 201 workshop tasks with MLR-Judge, a rubric-based two-model LLM panel validated against expert reviewers, whose headline finding is fabricated results in 8 of 10 coding-agent tasks.
 - [Phoenix](phoenix/index.md) - Arize's OTel-native observability and eval platform, self-hostable under an Elastic license.
 - [Plannotator](plannotator/index.md) - the local review surface that turns your annotations on agent plans and diffs into the agent's next instruction.
@@ -69,3 +70,4 @@ Its members are compared on shared rows in the [Evaluation and Review Feature Ma
 - 2026-11-18 - Added τ²-bench.
 - 2026-11-22 - Added SlopCodeBench.
 - 2026-11-24 - Added SkillEvaluator.
+- 2026-12-05 - Added Millennium Harness.
