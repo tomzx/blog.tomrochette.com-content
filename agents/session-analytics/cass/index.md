@@ -1,0 +1,95 @@
+---
+title: cass
+created: 2026-12-05
+updated: 2026-12-05
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
+readability: 3
+audience_notes: >
+  Engineers whose coding-agent sessions are spread across many harnesses and who want one search box over all of them, callable by their next agent session as well as by hand.
+  Assumes you know that each coding agent stores its sessions in its own format under your home directory.
+---
+
+cass (coding agent session search) is a free Rust TUI and CLI that indexes the local session history of more than 30 coding agents into one searchable timeline.
+
+**It is the category's widest cross-agent search and the one built to be called by agents as well as people; its license is MIT only for most of the world, because a rider grants OpenAI and Anthropic no rights at all, and the README that documents it runs to 4,291 lines.**
+
+## What it is
+
+cass normalizes the stores of more than 30 agents (Codex, Claude Code, Gemini CLI, Cline, OpenCode, Amp, Cursor, ChatGPT, Aider, the Pi variants, GitHub Copilot in chat and CLI form, OpenClaw, and more) into one archive with a common schema, then indexes it for search-as-you-type.
+It runs as a TUI for people and, for agents, as a CLI in robot or JSON mode, where the README's recipe says never to run bare `cass` because it opens the TUI.
+Search has three modes, lexical, semantic, and hybrid, with hybrid the product default; semantic inference runs a pure-Rust MiniLM model from local weights once that model is installed, and an OpenAI-compatible external service is an explicit opt-in that sends selected archive text.
+It ships as a single binary through an install script, a Homebrew tap, or Scoop, and Jeffrey Emanuel holds the copyright under an MIT license with a rider.
+
+## Status
+
+**Shipping weekly: created 2025-11-21, at v0.11.0 on 2026-11-05, with main's newest commit on 2026-12-05.**
+1,324 stars, 156 forks, and 34 open issues, with 9 contributors, as of 2026-12-05.
+v0.11.0 keeps search answering while a lexical rebuild runs, stops `cass timeline` running out of memory, redacts credentials in exports by default, and makes `cass index --watch` store and publish new work it used to strand; it also moves the archive schema from v22 to v23 on first open.
+The crates.io crate under the name `coding-agent-search` stopped at 0.7.0 on 2026-08-25, so the script and the tap are the current install paths.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Dicklesworthstone/coding_agent_session_search&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Dicklesworthstone/coding_agent_session_search&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Dicklesworthstone/coding_agent_session_search&type=date&legend=top-left" />
+</picture>
+
+Its Show HN of 2025-12-03, "Coding Agent Session Search (Cass)", reached 3 points and one comment, in which a reader asked the author how his code quality and agent work had changed after giving agents the tool.
+The thread holds that question and no answer, so the benefit claim rests on the author's own account.
+The one Hacker News search I ran surfaced that thread and a neighboring project's thread, and no independent review of cass.
+
+## Strengths
+
+- One index over the fragmented stores (JSONL, SQLite, markdown logs) of more than 30 agents, which is the breadth this category keeps scoring.
+- Robot and JSON modes come with a documented recipe (capabilities, scoped read-only retrieval, per-agent source exclusion), so the searcher can be the next session rather than you.
+- The engine answers in under 60 ms by the README's account, with edge n-gram prefix matching and tokenization that understands snake_case, hyphens, and code symbols.
+- Local by default: nothing phones home, and semantic search runs on a local model.
+
+## Cautions
+
+- The license rider names OpenAI, Anthropic, their affiliates, and anyone acting for them as restricted parties and grants them no rights; GitHub cannot classify the result (NOASSERTION), and a field-of-use restriction is not open source by the OSI definition.
+- The sub-60 ms figure is the engine's query time; the README puts a one-shot `cass search --robot` at roughly a second of archive open and integrity preflight on a 10 GB archive.
+- The README runs to 4,291 lines, and the agent recipe carries timeouts, `maintenance-required` responses, and warnings against bare `cass`, which is operational weight no sibling here imposes.
+- Schema moves arrive with releases (v22 to v23 in v0.11.0), and the crate on crates.io lags GitHub by four minor versions.
+- A raw-fidelity export contains credentials by the README's own warning; the default export redacts them since v0.11.0.
+- Footprint is thin for its stars: one 3-point self-submitted story, 34 open issues, and no review I could find.
+
+## Pricing
+
+Free, with no paid tier; the license is MIT except for the rider's restricted parties, who receive no license.
+
+## Compared to
+
+- [ctx](../ctx/index.md): the session search with built-in blame attribution; cass indexes more agents and adds robot mode, but maps no line or commit back to a session.
+- [Memex](../memex/index.md): the search TUI with resume-in-place and an MCP server; cass searches the same kind of history without re-entering a session.
+- [agentsview](../agentsview/index.md): the indexer with a web UI across 60-plus formats; cass is the terminal-first search tool where agentsview is the report tool.
+
+## Bottom line
+
+**Recommended for an engineer with years of sessions spread over many agents who wants one search box over all of them and a next session that can query it.**
+Not for anyone at OpenAI or Anthropic, or acting for them, whom the license rider excludes, nor for anyone who wants a short manual.
+
+## Changes
+
+- 2026-12-05 - Created from the surfaces pass and the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 1,324 stars above the zero-coverage band on a 3-point self-submitted Show HN; the OpenAI/Anthropic license rider, the stale crates.io crate, the external-embedding opt-in, and the v0.11.0 schema move recorded; eleven fetched sources.
+
+## See also
+
+- [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
+- [ctx](../ctx/index.md) - the session search with the blame attribution cass lacks
+- [Memex](../memex/index.md) - the search TUI that re-enters the session it finds
+- [agentsview](../agentsview/index.md) - the web-UI indexer over the same fragmented stores
+
+## References
+
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search - 1,324 stars, 156 forks, license NOASSERTION, created 2025-11-21, pushed 2026-12-05, as of 2026-12-05
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/readme - the provider list, the install paths, the robot-mode recipe, the search modes, the local and external embedding options, the export modes, and the one-shot overhead note
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/license - the MIT text with the OpenAI/Anthropic rider, Copyright (c) 2026 Jeffrey Emanuel <!-- preflight-license: unknown -->
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/releases/latest - v0.11.0, published 2026-11-05, and its schema and redaction notes
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contents/Cargo.toml - the crate name coding-agent-search at version 0.11.0
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-05
+- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 34 open issues
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contributors?per_page=100&anon=1 - 9 contributors
+- https://api.github.com/repos/Dicklesworthstone/homebrew-tap - the Homebrew tap the README's install line uses, pushed 2026-12-05
+- https://crates.io/api/v1/crates/coding-agent-search - 0.7.0 as the newest of 15 versions, last updated 2026-08-25, 589 downloads
+- https://hn.algolia.com/api/v1/items/46130481 - the self-submitted Show HN of 2025-12-03, 3 points, and the one comment asking what changed

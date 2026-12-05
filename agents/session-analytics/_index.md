@@ -10,14 +10,20 @@ readability: 3
 
 Tools that turn what coding agents already record into searchable history, cost reports, and audits, plus the ones that watch the sessions as they happen.
 
+- [abtop](abtop/index.md) - the btop-style terminal monitor of live Claude Code, Codex CLI, and OpenCode sessions, with tokens, context fill, rate limits, child processes, and open ports, read-only and with no history.
 - [Agent Analytics](agent-analytics/index.md) - the agent-readable web analytics layer, tracker events in your own D1 or SQLite (or its cloud), queried through skill, MCP, CLI, or HTTP.
+- [Agent Flow](agent-flow/index.md) - the live node-graph view of a Claude Code or Codex session in VS Code or the browser, with tool calls, branching, sub-agents, a timeline, and a file attention heatmap, carrying default-on telemetry in the npx build only.
+- [Agent Sessions](agent-sessions/index.md) - the local-first macOS app that browses, searches, and resumes session history from 16 agent formats, with a Quota Meter in the notch and an API-rate price estimate per session.
 - [Agent Standup](agent-standup/index.md) - the live animated team call over the session files Claude Code, Codex, Mistral Vibe, Cowork, and Antigravity already write, each agent one tile with a status (working, waiting on another agent, needs you), with a 12-hour Sessions view, a context gauge, and an off-by-default tmux reply field, 454 stars.
 - [Agent-Causality](agent-causality/index.md) - the AGPL causal event-graph recorder for OpenCode and LangGraph runs, slicing failures to their declared capture-time causes and replaying registered decisions with changed inputs.
+- [agentacct](agentacct/index.md) - the local-first dashboard and TUI that turns coding-agent session logs into task receipts, with recorded steps, checks, tokens, and estimated cost, and a Reported-versus-Verified split on every outcome.
 - [AgentMeasure](agentmeasure/index.md) - the local evidence-discipline auditor that checks Codex and Claude Code session records for duplicates, retry chains, and response conflicts, marks what the logs cannot decide as UNPROVABLE, and re-counts AI support-billing exports against published vendor rules, 218 stars; renamed Verovo 2026-10-30 with buyer-side charge and delivery verification now the headline and the session checks demoted to developer diagnostics; now at 1.2.0 (2026-12-01, a telemetry adapter), reframed as agent economic measurement 2026-11-29.
 - [agents-observe](agents-observe/index.md) - the live dashboard for Claude Code and Codex sessions, hooks feeding a local server, multi-agent trees and cost breakdowns in real time.
 - [agentsview](agentsview/index.md) - the local-first indexer for roughly 60 agents' session files, retrospective search and token-cost reporting in one SQLite store.
 - [AgentTrace](agenttrace/index.md) - the local Rust TUI and CLI that audits session cost, tokens, latency, failures, and health across about 13 coding-agent formats, with CI gates.
+- [Agenttrail](agenttrail/index.md) - the local observability map that shows which components, files, and tasks each Claude Code or Codex session touches, drawn from a PLAN.md file, git, and local logs, in the browser or beside agents in Herdr.
 - [ax](ax/index.md) - the local agent-experience graph that ingests six harnesses' sessions, skills, git history, and GitHub PRs into an embedded DuckDB graph, with recall, per-branch cost, skill scoring, cost routing, and a retro improve loop, 121 stars.
+- [cass](cass/index.md) - the Rust TUI and CLI that indexes and searches session history from more than 30 coding agents into one timeline, with lexical, semantic, and hybrid search and robot/JSON output for agents.
 - [ccusage](ccusage/index.md) - the zero-install CLI that turns twenty coding agents' local usage files into daily-to-session cost reports, the incumbent every tool here benchmarks against.
 - [Claude Code Agent Monitor](claude-code-agent-monitor/index.md) - the local live control room over Claude Code, Cursor, and Codex sessions, native hooks plus transcript discovery, with cost tracking, config inspection, and launch-and-resume control, 1,072 stars.
 - [claude-devtools](claude-devtools/index.md) - the local desktop DevTools that reconstruct Claude Code sessions from ~/.claude logs, with per-turn token attribution across seven context categories, tool-call inspection, and subagent trees.
@@ -63,3 +69,9 @@ Its members are compared on shared rows in the [Session Analytics Feature Matrix
 - 2026-11-29 - Added OrcaReplay.
 - 2026-11-29 - Added TokenTracker.
 - 2026-12-01 - Added Agent Standup.
+- 2026-12-05 - Added abtop.
+- 2026-12-05 - Added Agenttrail.
+- 2026-12-05 - Added cass.
+- 2026-12-05 - Added Agent Flow.
+- 2026-12-05 - Added Agent Sessions.
+- 2026-12-05 - Added agentacct.
