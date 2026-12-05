@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-08-22
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, developer-tools]
 readability: 3
@@ -88,6 +88,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-11-24 - Replaced the stale docs fact (a v2 banner) with the docs site defaulting to V2, marked latest, with a V1 switcher and a Migrate from V1 page, and moved the matrix scheduled-runs cell from host apps to the built-in automations.
 - 2026-11-29 - Recorded the v2 train reaching v2.4.2 (published November 26): a system prompt written for GPT-6.2 Sol and Astra and the `gpt-latest` aliases, Esc taking back your last message before the model has written anything, `generate_image` and `generate_video` moved inside Code Mode so their definitions stop adding about 700 tokens to every request, and upgrade notes narrowing "Always allow" for a web fetch to that site, automations continuing after a failed run, and sends to an archived session unarchiving it; then the default branch's November 27 to 29 batch (66 commits on November 27 alone): automations shipped in the desktop app with the cron fix, the Rust client's `/find` in session and provider-order port, tools calling other tools through `context.tool.call`, native Windows machine workers, pooled MCP connections shared across equivalent configs, multi-language V2 docs, and the workerd machine-link work; the v1.x train stays at v1.19.6, against the repository's releases feed and the default branch's merge titles.
 - 2026-12-03 - Recorded the v2 train reaching v2.4.3 and v2.4.4 (published November 29 and December 3): Automations in Desktop listing scheduled and event-driven automations across servers with pause, resume, and delete, 11 new themes with WCAG 2.2 contrast calibration and the OpenMono default font, then custom model responses in HTTP hooks through `event.response`, pop-out Settings with a swatch theme picker, session jumps by ID and `opencode://session/<id>` deep links, and each model's recommended API from models.dev on by default, with the v1.x train still at v1.19.6, against the repository's releases feed.
+- 2026-12-05 - Recorded v2.4.5 (published December 4): MCP servers survive dropped connections (their tools stay available and reconnect on the next call, and new sessions start from each server's saved tool list) and a new Question UI in Desktop, against the repository's releases feed. Rotation re-verification: every cited reference re-fetched and holding.
 
 ## See also
 
@@ -102,7 +103,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 
 - https://opencode.ai/docs/ - the V2 (latest) docs: install through opencode.ai/v2/install or the `@opencode/cli` npm package, the built-in build and plan agents, commands, providers (the V1 docs sit behind the site's V1 switcher, as of 2026-11-24)
 - https://opencode.ai/docs/migrate-v1/ - the V1 to V2 migration page: V1 plugins do not run in V2, and the V2 curl installer replaces the V1 binary
-- https://api.github.com/repos/anomalyco/opencode/releases - the v1 and v2 release trains, v2.4.4 newest and v1.19.6 the v1 head (both fetched 2026-12-03)
+- https://api.github.com/repos/anomalyco/opencode/releases - the v1 and v2 release trains, v2.4.5 newest and v1.19.6 the v1 head (both fetched 2026-12-05)
 - https://github.com/anomalyco/opencode - repository scale, MIT license, desktop builds, as of 2026-10-12
 - https://github.com/anomalyco/opencode/pull/18186 - the March 2026 Anthropic legal-request removals
 - https://cy.md/opencode-rce/ - CVE-2026-22812 disclosure with versions and mitigations
