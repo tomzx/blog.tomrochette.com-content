@@ -19,6 +19,7 @@ The terminal and CLI agents that carry the model into your repository: the platf
 - [Avante.nvim](avante-nvim/index.md) - the Apache-2.0 Neovim plugin running a Cursor-style agentic loop in the editor with bring-your-own providers, 18.2k stars and a 300-point launch thread behind it.
 - [Bullet](bullet/index.md) - TryBullet's closed-source YC S26 latency bet, free today, with a published 479-of-500 SWE-bench run.
 - [Claude Code](claude-code/index.md) - Anthropic's everywhere-at-once harness, the platform benchmark and the token-cost cautionary tale.
+- [Claude Code IDE for Emacs](claude-code-ide-for-emacs/index.md) - the GPL-3.0 package embedding the Claude Code CLI in an Emacs side-window and bridging buffers, selections, diagnostics, and ediff to it over MCP, 1.7k stars and a 782-point third-party thread behind it, still self-described as early development with no tagged release.
 - [Cline](cline/index.md) - the open-source agent that outgrew its VS Code extension into CLI, kanban, and SDK, 6 million installs deep.
 - [Codex](codex/index.md) - OpenAI's ChatGPT-included agent, the Apache-2.0 big-lab CLI individuals can still just run.
 - [Command Code](command-code/index.md) - the ex-Langbase closed harness whose taste-1 model learns your conventions, credit plans from $1 a month built on open models.
@@ -107,3 +108,4 @@ Its members are compared on shared rows in the [Harness Feature Matrix](harness-
 - 2026-10-27 - Added Autohand Code CLI.
 - 2026-10-28 - Added SWE-agent.
 - 2026-11-29 - Added Octomind.
+- 2026-12-05 - Added Claude Code IDE for Emacs.
