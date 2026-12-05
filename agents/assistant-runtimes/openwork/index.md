@@ -1,7 +1,7 @@
 ---
 title: OpenWork
 created: 2026-08-30
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, desktop, open-source]
 readability: 3
@@ -23,7 +23,7 @@ By different-ai (Benjamin Shafii), YC-backed.
 
 ## Status
 
-Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 388 open issues and PRs with the last push on 2026-12-04 as of 2026-12-04.
+Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 390 open issues and PRs with main last committed on 2026-12-04 and a later push landing off it on 2026-12-05, as of 2026-12-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=different-ai/openwork&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 
 </picture>
 
 v0.18.42 on 2026-09-02 (signed Windows installers) through v0.18.54 on 2026-09-25, multiple releases per week, then v0.18.55 and v0.18.56 on 2026-10-03 after a week-long pause, v0.18.57 on 2026-10-07, v0.18.58 on 2026-10-13, v0.18.59 on 2026-10-20, v0.18.60 on 2026-10-22, v0.18.61 and v0.18.62 on 2026-10-23 (pop-out computer view and floating browser windows, then OneDrive and SharePoint file support), and v0.18.63 on 2026-10-26 (importing Claude chats and Claude Code sessions into a workspace from Settings, connected files on OpenCode v2 with Google Drive, OneDrive, and SharePoint saving edits back and Gmail draft attachments, and computer use on Windows), and v0.18.64 on 2026-11-03 (public, Cloud, and enterprise Electron builds split onto separate artifact names and updater manifests, with Windows installers now signed using Microsoft Artifact Signing), and v0.18.65 on 2026-11-05 (the same build split continuing: public artifacts on the openwork-* convention, Cloud artifacts requiring sign-in without enterprise activation, and separate updater manifests per build type), and v0.18.66 on 2026-11-10 (the split formalized: enterprise artifacts named openwork-enterprise-* beside the public and Cloud conventions, each build type on its own updater manifest, and Windows installers signed using Microsoft Artifact Signing), and v0.18.67 landing 2026-11-13 (the AI Gateway rollout completing: Auth and Security, config import and export, gateway API keys for other tools, custom OpenAI-compatible providers, and Smart Routers now available to every organization including self-hosted deployments, TrueFoundry joining the provider picker directly, and organizations that had not enabled Auth and Security gaining 30-day session limits plus admin identity re-confirmation after 15 minutes for sensitive actions), and v0.18.68 landing 2026-11-18 carrying the same build-split conventions (public artifacts on the openwork-* naming convention, Cloud artifacts on openwork-cloud-* requiring sign-in without enterprise activation, enterprise artifacts on openwork-enterprise-*, separate updater manifests per build type, and Windows installers signed using Microsoft Artifact Signing) v0.18.69 and v0.18.71 landing 2026-11-19 carrying the same build-split conventions (v0.18.70 has no published release), and v0.18.72 landing 2026-11-23 (teams importing custom skills from Claude or GitHub and moving skills as ZIP files with their supporting files, suggested commands run straight from chat, clearer AI Gateway setup and sign-in, Workbot offering every app the admin set up, and SSO requirements no longer blocking agents, Workbot, and Automations) v0.18.73 landing 2026-11-25 carrying the same build-split conventions (public artifacts on the openwork-* naming convention, Cloud artifacts requiring sign-in without enterprise activation, enterprise artifacts on openwork-enterprise-* while keeping the standard app identity, separate updater manifests per build type, and Windows installers signed using Microsoft Artifact Signing), and v0.18.74, v0.18.75, and v0.18.76 landing 2026-11-30, 2026-12-01, and 2026-12-04 carrying the same build-split conventions with no further notes.
-**It outlived its launch-week skepticism, but the founder still carries 2,911 of the top contributors' roughly 4,000 commits.**
+**It outlived its launch-week skepticism, and the commit concentration the first reading showed has eased: the founder's account carries 884 of 7,588 commits across 86 contributors as of 2026-12-05, against the 2,911 of roughly 4,000 recorded earlier, with the most prolific account now someone else's at 1,363.**
 
 ## Strengths
 
@@ -93,7 +93,7 @@ It churned a twenty-fourth time by 2026-11-22: the two add-ons returned to the p
 
 ## Compared to
 
-- Claude Cowork: polished, closed, subscription-tied with managed security, and as of 2026-09-16 merging into Claude chat itself, which narrows the workflow gap OpenWork was built for (Anthropic's help center now bills the product as "Claude Cowork is now just Claude", rolling out gradually); choose OpenWork for parity workflows without vendor or model lock-in.
+- Claude Cowork: polished, closed, subscription-tied with managed security, and as of 2026-09-16 merging into Claude chat itself, which narrows the workflow gap OpenWork was built for (Anthropic's Cowork product page now bills the product as "Claude Cowork is now just Claude", rolling out to Pro, Max, and Ultra plans); choose OpenWork for parity workflows without vendor or model lock-in.
 - [Superset](../../orchestration/superset/index.md): the developer-IDE side of the same open wave; choose Superset for coding workflows, OpenWork for files-and-skills knowledge work beyond code.
 - [Eigent](../eigent/index.md): the multi-agent workforce desktop; choose OpenWork for the OpenCode ecosystem and MCP portability, Eigent for visual multi-agent teams.
 
@@ -150,6 +150,8 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-11-26 - Rotation re-verification: every cited URL re-fetched live (repo, README, the releases API and the v0.18.42 tag page, the product site, the pricing page, the launch thread, Anthropic's help center article), recorded v0.18.73 (2026-11-25, the build-split conventions carried: public, Cloud, and enterprise artifact names, separate updater manifests, signed Windows installers), with pricing re-checked unchanged (the twenty-fourth-churn state holds) and refreshed adoption numbers.
 - 2026-12-01 - Resolved the preflight license finding: the root LICENSE and the `ee/LICENSE` EE License read, the directory split stated from the texts (subscription for production use, the five-user, 30-day evaluation, and development-or-testing exceptions, MIT on each version's second anniversary, FSL-1.1 history), and the Reference line marked resolved; recorded v0.18.74 and v0.18.75 (2026-11-30 and 2026-12-01, the build-split conventions carried) with the open issue count and the last push date refreshed.
 - 2026-12-04 - Recorded v0.18.76 (2026-12-04, the build-split conventions carried: public, Cloud, and enterprise artifacts on separate updater manifests), with refreshed issue counts.
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched live (the repo, README, and both license files, the releases API and the v0.18.42 tag page, the product site, the pricing page, the launch thread, and Anthropic's help center article), v0.18.76 (2026-12-04) confirmed still the latest release, pricing unchanged from the twenty-fourth churn (Team $10 per user per month, the annual Enterprise tier with its 60-day opt-out, and both add-ons on the page), with the open issue count and the last commit date refreshed; re-attributed the "Claude Cowork is now just Claude" wording to Anthropic's Cowork product page, the help center article now describing the new Claude experience combining chat and Cowork.
+- 2026-12-05 - Corrected the Status commit-concentration claim: the contributors API read on 2026-12-05 attributes 884 of 7,588 commits across 86 contributors to the founder's account (benjaminshafii), with the most prolific account at 1,363, against the earlier reading of 2,911 of roughly 4,000.
 
 ## See also
 
@@ -169,4 +171,5 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - https://api.github.com/repos/different-ai/openwork/releases - the release tags through v0.18.76 (2026-12-04; v0.18.70 has no published release)
 - https://github.com/different-ai/openwork/releases/tag/v0.18.42 - release cadence and installer signing
 - https://news.ycombinator.com/item?id=46612494 - the launch thread with the security-boundary questions
-- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center stating Claude Cowork is now just Claude
+- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center article, which on 2026-12-05 describes the new Claude experience combining chat and Cowork, the "now just Claude" banner wording having moved to the product page
+- https://claude.com/product/cowork - the Cowork product page carrying the "Claude Cowork is now just Claude" banner, read 2026-12-05
