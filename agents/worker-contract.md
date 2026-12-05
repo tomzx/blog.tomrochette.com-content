@@ -5,7 +5,7 @@ build:
   publishResources: false
 title: Worker contract
 created: 2026-10-16
-updated: 2026-11-07
+updated: 2026-12-05
 status: finished
 tags: [agents]
 readability: 0
@@ -88,7 +88,7 @@ Set `updated:` to the run date on any revision.
 
 - First person, one sentence per line, no em- or en-dashes.
 - Never the words shape, honest, load bearing; avoid "real" in new prose (existing uses are documented exceptions; leave them).
-- Internal links per the depth rules: same category `../<slug>/index.md`, other categories `../<category>/<slug>/index.md`, own category index `../_index.md`; verify every target exists on disk before adding it.
+- Internal links per the depth rules: same category `../<slug>/index.md`, other categories `../../<category>/<slug>/index.md` (the depth the corpus and `verify_section.py` use; the rule line in `agents/AGENTS.md` still reads `../<category>/`, the open question at queue line 149), own category index `../_index.md`; verify every target exists on disk before adding it.
 - External links must be durable and canonical, and every URL you cite must have been fetched in this run.
 
 ## Turn budget
