@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,11 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-05 | skills | a domain skill suite rejects on the standing pack exclusion below the pack-scale band, and a single-purpose plugin skill on the single-skill exclusion | aklofas/kicad-happy (1,860 stars as of 2026-12-05, KiCad electronics design), neuralinitiative/claude-dnd-skill (183), Christian-Katzmann/app-it (219)
+- 2026-12-05 | skills | career-ops holds under the pack exclusion pending the q11/q20 ruling with its non-engineering subject named | career-ops-hq/career-ops at 86,536 stars and 15,813 forks as of 2026-12-05, a job-search skill and plugin for Claude Code
+- 2026-12-05 | evaluation-review | Caliper holds under the 100 to 751 coverage hold as evaluation-review kind (a skill-evaluation harness running an agent k times with and without a skill) | edonadei/caliper at 240 stars and 26 forks as of 2026-12-05, MIT, one self-submitted 3-point Show HN of 2026-06-28; reopen on independent coverage
+- 2026-12-05 | orchestration | OrchestKit holds under the 100 to 751 coverage hold as a team-of-roles layer over coding agents on the 2026-11-29 line, its skills face a pack that stays out of the skills scope | yonatangross/orchestkit at 315 stars and 41 forks as of 2026-12-05, 115 skills, 36 agents, and 163 hooks; reopen on independent coverage
+- 2026-12-05 | cross-category | Threadbear holds under the 100 to 751 coverage hold as orchestration kind (a desktop thread runner over several coding-agent CLIs), its coverage maker-authored | mikecann/threadbear at 232 stars and 283 forks as of 2026-12-05, MIT, created 2026-10-26; reopen on independent coverage
 - 2026-12-04 | harnesses | OpenAgents (OpenAgentsInc/openagents) holds under the 100 to 751 coverage hold with no independent coverage, its desktop app's embedded OpenCode SDK engine ecosystem evidence for the opencode note | 471 stars and 65 forks as of 2026-12-04, Apache-2.0, created 2023-11-07, pushed 2026-12-04; the 367-point interconnects.ai story of 2026-06-23 names neither the project nor its site and the other stories belong to other projects; reopen on independent coverage
 - 2026-12-04 | harnesses | Bello (Makson179/Bello) holds under the 100 to 751 coverage hold as a multi-role wrapper over the codex and claude-code members, on the 2026-10-30 wrapper-tooling-on-a-member mechanism | 451 stars and 57 forks as of 2026-12-04, MIT, created 2026-05-24, pushed 2026-12-02, a supervisor, reviewer, adversary, and log distiller around a coder on Codex, Claude Code, or an API provider, its catalog entry the founder's own pull request #1091 and zero Hacker News stories; reopen on independent coverage
 - 2026-12-04 | surfaces | a handoff naming N members for a cross-member sentence is checked with one grep of the category before writing, and a member whose cited source is already fetched in the run joins the sentence while the rest are flagged | antigravity's terms caution gained bb beside the three named members (codeg, nimbalyst, athas) on the 0.51.0 changelog read; cate, cc-haha, openchamber, opendesign, and px0 also mention Antigravity and were not re-read
