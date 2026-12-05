@@ -1,7 +1,7 @@
 ---
 title: "The Tells Are Structural"
 created: 2026-09-02
-updated: 2026-11-26
+updated: 2026-12-05
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, ai, llm, writing, evaluation, llm=glm-5.4]
 readability: 3
@@ -95,6 +95,7 @@ If you review other people's writing, read structure rather than vocabulary; a d
 - 2026-11-19 - Re-fetched all eight cited sources, every one 200, with the StoryScope, human-detector, LAMP, and slop-study figures unchanged and the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact with further structural rules beside them; the star figures left untouched per the stars exemption, and the intro's re-verification date re-dated to this run's fetch.
 - 2026-11-21 - Re-fetched all eight cited sources, every one 200, with the StoryScope, human-detector, LAMP, and slop-study figures unchanged and the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact with further structural rules beside them; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-19 since no fact moved.
 - 2026-11-26 - Re-fetched all eight cited sources, every one 200 (the two repositories re-verified through the GitHub API, both live and unarchived), with the StoryScope figures re-checked on the paper's full text (61,608 stories, 304 features, 93.2 percent narrative-only detection, 93.9 percent after style editing, the rarity percentiles, and the gap figures), the human-detector's 1-of-300 majority vote, the LAMP seven-category taxonomy and 1,057 paragraphs on the abstract with the 18-writer count on the paper's full text, and the slop-study wording unchanged, and the no-ai-slop ruleset's six structural rule ids intact; the star figures left untouched per the stars exemption, and the intro's re-verification date re-dated to this run's fetch.
+- 2026-12-05 - Re-fetched all eight cited sources, every one 200 (the two repositories re-verified through the GitHub API, both live and unarchived), with the StoryScope figures re-checked on the paper's full text (61,608 stories, 304 features, 93.2 percent narrative-only detection), the human-detector's 1-of-300 majority vote and the LAMP seven-category taxonomy and 1,057 paragraphs on their abstracts, the slop-study wording unchanged, and the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 
 ## See also
 
