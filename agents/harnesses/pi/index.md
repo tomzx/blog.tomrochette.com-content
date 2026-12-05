@@ -26,7 +26,7 @@ Since Pi 1.0 the same repository also ships Pi Durable, an experimental durable-
 
 ## Status
 
-Active and ascending: 115,267 stars, 14,681 forks, 335 open issues and PRs as of 2026-10-15.
+Active and ascending: 115,267 stars and 14,681 forks as of 2026-10-15, and 332 open issues and PRs as of 2026-12-05 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=earendil-works/pi&type=date&theme=dark&legend=top-left" />

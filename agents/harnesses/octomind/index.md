@@ -1,7 +1,7 @@
 ---
 title: Octomind
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
 readability: 3
@@ -35,7 +35,7 @@ Active on a daily release train: 0.76.7 on December 1, 2026, after 0.76.4 throug
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
 </picture>
 
-The footprint is small: 659 stars and 92 forks as of 2026-11-29, 6,919 total crate downloads with 948 in the recent window as of 2026-11-29, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
+The footprint is small: 659 stars and 92 forks as of 2026-11-29, 6,954 total crate downloads with 920 in the recent window as of 2026-12-05, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
 Its one Hacker News thread, self-submitted on November 3, 2026, drew 56 points and 39 comments, and the discussion was mostly skeptical: the README read as generated copy, the benchmark read as outdated, and several commenters asked whether token savings matter next to quality.
 The evidence behind the token thesis is octobench, a benchmark the maker built and ran: 25 fail-to-pass tasks harvested from merged pull requests across five languages, graded by each project's held-out tests plus a judge, with per-case artifacts and a reproduction guide published.
 On the July 30, 2026 run, octomind with glm-5.2 solved 24 of 25 for $63.43 against Claude Code with Opus 5 at 23 of 25 for $81.79, Codex with gpt-5.6-sol at 21 of 25 for $14.86, and OpenCode with the same glm-5.2 at 19 of 25 for $129.54.
@@ -98,7 +98,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - https://github.com/Muvon/octomind - repository, README, Apache-2.0 license, stars, forks, and contributors as of 2026-11-29
 - https://octomind.run/product/octomind - product page: providers, runtime modes, tap registry
 - https://octomind.run/docs/ - documentation index
-- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-11-29
+- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-12-05
 - https://raw.githubusercontent.com/Muvon/octobench/8aa39684ff6103782aacb1bd79ea98e96e50d6cf/BENCHMARK.md - the per-case benchmark table (results updated 2026-07-30)
 - https://octomind.run/blog/coding-agent-benchmark-real-prs - the benchmark methodology post (July 31, 2026, updated October 22, 2026)
 - https://octomind.run/pricing - hub credits and cloud plans as of 2026-11-29

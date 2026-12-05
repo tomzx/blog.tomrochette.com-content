@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -34,7 +34,7 @@ The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and w
 </picture>
 
 Releases run monthly on the v1.x line: v1.29.0 (July 26, 2026), v1.30.0 (August 26), v1.31.0 (September 26, which added Anthropic prompt caching, auto titles, retry caps, and `.nanocoderignore`), and v1.32.0 (November 4, which taught the ACP agent to honor the `mcpServers` an editor sends on session new, load, and resume with session-scoped stdio and HTTP servers that never touch your own MCP configuration, moved ACP extension requests onto the `_` prefix ACP reserves for custom methods, and reported `mcpCapabilities` from `initialize`).
-The npm package did 11,661 downloads in npm's trailing-month window (October 21 to November 20) as of 2026-11-20 (read through a dated-range query).
+The npm package did 13,784 downloads in npm's trailing-month window (November 5 to December 4) as of 2026-12-05 (read through a dated-range query).
 The Hacker News footprint is near zero: a 1-point Show HN in August 2025 and a 1-point thread for the VS Code sidebar in July 2026, so its growth is word-of-mouth and search, not launch-thread gravity.
 Main after v1.32.0 carried no newer tagged release as of 2026-11-27, and its November 26 titles read: a grounded, verified `/review` with a deep tier and a headless CLI (#2417), and auto-compacted and malformed-retry model calls recorded in `/usage` and `/stats` (#2391).
 
@@ -48,7 +48,7 @@ Main after v1.32.0 carried no newer tagged release as of 2026-11-27, and its Nov
 ## Cautions
 
 - **The repo ships an MIT `LICENSE.md` (copyright 2026 Nano Collective) that GitHub's detector does not classify, reporting NOASSERTION, and the npm metadata declares MIT too**, so package and repository agree on MIT and the caution is the unclassified file, not a missing one (corrected 2026-12-01 from an earlier wrong reading that the repository shipped no license file).
-- Adoption is thin against its surface: 2.5k stars as of 2026-10-09 and 7.5k monthly npm downloads as of 2026-11-06 means the 30-provider roster and skills system rest on a small user base and its own documentation.
+- Adoption is thin against its surface: 2.5k stars as of 2026-10-09 and 13.8k monthly npm downloads as of 2026-12-05 means the 30-provider roster and skills system rest on a small user base and its own documentation.
 - No independent evaluation exists; its claims are its docs, and the near-zero discussion footprint means no critical source has stress-tested it yet.
 - The collective depends on volunteer and sponsor capacity (one named sponsor), and its adjacent alpha projects (Roster, Sentinel) share the same maintainers.
 
@@ -104,7 +104,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/vscode-extension.md - the native VS Code sidebar extension over ACP
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/configuration/providers/ollama.md - the local-engine provider documentation pattern (seven local engines listed in the providers index)
 - https://registry.npmjs.org/@nanocollective%2Fnanocoder - latest build 1.32.0 published 2026-11-04 and the MIT license declaration (verified via the registry API, 2026-11-20)
-- https://api.npmjs.org/downloads/point/2026-10-21:2026-11-20/@nanocollective/nanocoder - 11,661 downloads, window October 21 to November 20, as of 2026-11-20
+- https://api.npmjs.org/downloads/point/2026-11-05:2026-12-04/@nanocollective/nanocoder - 13,784 downloads, window November 5 to December 4, as of 2026-12-05 (dated-range query)
 - https://github.com/Nano-Collective/nanocoder/releases - v1.29.0 through v1.32.0 with publication dates (verified via the GitHub API, re-checked 2026-11-20)
 - https://nanocollective.org - the collective's principles, sponsor list, project family, and contributor counts
 - https://hn.algolia.com/api/v1/search?query=nanocoder&tags=story - the near-zero HN footprint (1-point threads of 2025-08-08 and 2026-07-31), cited as the adoption signal

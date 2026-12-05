@@ -34,7 +34,7 @@ Before v0.24.0 was tagged, main's November 27 titles read: a server serving pull
 </picture>
 
 The HN footprint is thin: the top thread (the Databricks announcement, June 2026) reached 15 points with 4 comments, and resubmits stayed at 1 to 6 points.
-The 1,856 open issues against 10.7k stars, both as of 2026-10-12, read as heavy use plus heavy traffic, under an alpha badge the README still wears.
+The 2,722 open issues and pull requests (GitHub API, as of 2026-12-05) against 10.7k stars (as of 2026-10-12) read as heavy use plus heavy traffic, under an alpha badge the README still wears.
 
 ## Strengths
 

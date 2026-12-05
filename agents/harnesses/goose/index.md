@@ -21,6 +21,9 @@ goose is an open-source (Apache-2.0) general-purpose AI agent written in Rust, s
 goose runs on macOS, Linux, and Windows as a native app, or as a CLI in terminal workflows, or embedded via its API.
 It talks to 15+ providers (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Bedrock, and more), and can reuse your existing Claude, ChatGPT, or Gemini subscriptions through ACP rather than requiring keys.
 70+ extensions connect through MCP, recipes package repeatable workflows, and a goose 2.0 beta reworks the architecture and clients.
+Project context comes from `.goosehints` and `AGENTS.md` files, which goose loads at every directory level by default.
+Hooks follow the Open Plugins hooks specification: shell scripts that run when lifecycle events fire, with a `PreToolUse` hook configurable to deny the tool call when it fails, and every hook belongs to a plugin directory, which can carry skills, hooks, or both.
+A VS Code extension, documented under Experimental and in active development, talks to goose over ACP.
 
 ## Status
 
@@ -45,7 +48,7 @@ Block contributed goose at the AAIF's formation on December 9, 2025, alongside A
 
 ## Cautions
 
-- **Generalist first, coder second**: fewer of the coding-specific conveniences (repo-map editing, IDE-grade grounding) than the coding-native harnesses.
+- **Generalist first, coder second**: fewer of the coding-specific conveniences (repo-map editing, and IDE integration only through an experimental VS Code extension) than the coding-native harnesses.
 - The 2.0 architecture rewrite plus the org migration means churn; the move announcement itself lists broken links, redirects, and CI as open migration work.
 - Adoption claims beyond the launch thread are thinly sourced; treat the "60% of Block" number as unverified by Block itself.
 - Community discussion volume is modest relative to star count.
@@ -85,6 +88,7 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - 2026-11-27 - Recorded the v1.61.1 release (published November 26: tool approval state dropped from imported sessions to prevent automatic tool execution on session load, session imports carrying local extensions and goose mode, and dotenv removed from the desktop app); refreshed the push date to 2026-11-26, against the GitHub releases API.
 - 2026-12-03 - Refreshed the push date to 2026-12-02 (the default branch's HEAD commit), with v1.61.1 (published 2026-11-26) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Recorded v1.62.0 (published December 4) with an empty release body, its 45 commits since v1.61.1 read through the compare API: a daily new-model check for goose's supported providers, Z.AI thinking levels sent instead of token budgets, and a cookie update for RUSTSEC-2026-0594; refreshed the push date to 2026-12-04. Rotation re-verification: every cited reference re-fetched and holding.
+- 2026-12-05 - Sourced three feature-matrix cells the note did not carry: `.goosehints` beside `AGENTS.md` as the default context files at every directory level, hooks following the Open Plugins hooks specification (a failed `PreToolUse` hook can deny the tool call), and the VS Code extension documented as experimental, with four docs pages added as References.
 
 ## See also
 
@@ -102,3 +106,7 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - https://news.ycombinator.com/item?id=42879323 - the January 2025 launch thread (249 points, 68 comments)
 - https://news.ycombinator.com/item?id=48279117 - the "60% of Block" coverage, a weak-sourced claim worth marking
 - https://api.github.com/repos/aaif-goose/goose/compare/v1.61.1...v1.62.0 - the 45 commits under v1.62.0's empty release body (fetched 2026-12-05)
+- https://goose-docs.ai/docs/guides/context-engineering/using-goosehints - `.goosehints` beside `AGENTS.md` as the default context files loaded at every directory level (fetched 2026-12-05)
+- https://goose-docs.ai/docs/guides/context-engineering/hooks - hooks following the Open Plugins hooks specification, living in plugin directories, with a failed `PreToolUse` hook able to deny the tool call (fetched 2026-12-05)
+- https://goose-docs.ai/docs/guides/context-engineering/plugins - a plugin provides skills, hooks, or both (fetched 2026-12-05)
+- https://goose-docs.ai/docs/experimental/vs-code-extension - the VS Code extension, marked experimental and in active development, speaking ACP (fetched 2026-12-05)
