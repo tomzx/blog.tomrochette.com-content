@@ -1,7 +1,7 @@
 ---
 title: Semble
 created: 2026-08-30
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools]
 readability: 3
@@ -26,7 +26,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
 ## Status
 
 **Young, active, and unusually well received for a search tool.**
-6,212 stars as of 2026-10-17 and 296 forks as of 2026-11-29 since the repo appeared on 2026-04-06, with the last push 2026-11-28 and v0.8.0 released 2026-11-28 (the search root now honoring `.git/info/exclude`), following v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-11-29).
+6,212 stars as of 2026-10-17 and 296 forks as of 2026-12-05 since the repo appeared on 2026-04-06, pushed 2026-12-04 (an unreleased change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), with v0.8.0, released 2026-11-28 (the search root now honoring `.git/info/exclude`), still the latest release, following v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
 </picture>
 
-124,907 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-11-29; the prior readings were 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
+123,084 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-05; the prior readings were 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
 The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up threads in April; a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
 
 ## Strengths
@@ -85,6 +85,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-11-16 - Full rotation re-verification: every cited URL re-fetched and intact (the repository and README, the v0.7.1 through v0.7.3 release tags, the 445-point launch thread, the PyPI package page, PyPIstats, the Hugging Face model page, and the benchmarks README with its NDCG@10 methodology); no release since v0.7.3 and no push since 2026-11-08; refreshed the trailing-month PyPI figure (105,728, was 97,003 held from 2026-11-05 through 2026-11-11 before arriving as a jump) and the fork count (291); the no-paid-plan claim is unchanged.
 - 2026-11-21 - Full rotation re-verification: every cited URL re-fetched and intact (the repository and README, the v0.7.1 through v0.7.3 release tags, the 445-point launch thread, the PyPI package page, PyPIstats, the Hugging Face model page, and the benchmarks README with its NDCG@10 methodology); no release since v0.7.3 and no push since 2026-11-08; refreshed the trailing-month PyPI figure (113,859) and the fork count (295); the no-paid-plan claim is unchanged.
 - 2026-11-29 - Recorded release v0.7.4 (2026-11-25: the embedding model switched to blink-code-16m with int8 quantization) and release v0.8.0 (2026-11-28: the search root now honors `.git/info/exclude`), updating the What it is section's embedding-model name to match; refreshed the trailing-month PyPI figure (124,907) and the fork count (296, pushed 2026-11-28); the no-paid-plan claim is unchanged.
+- 2026-12-05 - Recorded main's unreleased 2026-12-04 change emitting literal Unicode in the CLI and MCP JSON output (#340), which the pull request says can save context tokens for agents that consume raw snippets directly, with v0.8.0 still the latest release; the trailing-month PyPI figure refreshed (123,084).
 
 ## See also
 
@@ -95,14 +96,15 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 
 ## References
 
-- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), stars and activity as of 2026-11-29
+- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), stars and activity as of 2026-12-05
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.8.0 - the v0.8.0 release notes: the search root honoring `.git/info/exclude` (fetched 2026-11-29)
+- https://api.github.com/repos/MinishLab/semble/pulls/340 - the unreleased change emitting literal Unicode in the CLI and MCP JSON output, merged to main 2026-12-04 (fetched 2026-12-05)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (fetched 2026-11-29)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.3 - the v0.7.3 release notes: the in-process chunking fallback when the worker pool fails (fetched 2026-11-11)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.2 - the v0.7.2 release notes: the generated skill description made valid YAML (fetched 2026-11-05)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.1 - the v0.7.1 release notes: the skill option, the opt-in MCP HTTP transport, and the Hub-download error fix (fetched 2026-10-30)
 - https://news.ycombinator.com/item?id=48169874 - the 445-point launch thread, including the founders' no-agent-level-claim statement and the baseline criticisms (verified via the Algolia items API)
 - https://pypi.org/project/semble/ - the package surface, version 0.6.2 (fetched 2026-10-06)
-- https://pypistats.org/api/packages/semble/recent - 124,907 downloads in the trailing month as of 2026-11-29 (113,859 on 2026-11-21, 105,728 on 2026-11-16, 97,003 held from 2026-11-05 through 2026-11-11 before that)
+- https://pypistats.org/api/packages/semble/recent - 123,084 downloads in the trailing month as of 2026-12-05 (124,907 on 2026-11-29, 113,859 on 2026-11-21, 105,728 on 2026-11-16, 97,003 held from 2026-11-05 through 2026-11-11 before that)
 - https://huggingface.co/minishlab/blink-code-16m - the embedding model the index runs on since v0.7.4, replacing potion-code-16M-v2 (fetched 200, 2026-11-29)
 - https://github.com/MinishLab/semble/blob/main/benchmarks/README.md - benchmark methodology, NDCG@10, and the token-efficiency setup

@@ -1,7 +1,7 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2026-11-24
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
 readability: 3
@@ -22,8 +22,8 @@ The project page reports the efficiency results from the paper's auto-research b
 
 ## Status
 
-Young and active: 3,479 stars as of 2026-10-18, 304 forks and 96 open issues as of 2026-11-24, created 2026-09-02, main newest-committed 2026-11-20 with the repository's 2026-11-23 pushed date reading as off-main activity, MIT licensed, with work continuing toward a Pi v1 baseline.
-On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; nothing of v2 is released yet and the branch is experimental; re-checked 2026-11-24, the branch's newest commit is still that announcement, since merged to main, and no v2 release exists.
+Young and active: 3,479 stars as of 2026-10-18, 306 forks and 97 open issues as of 2026-12-05, created 2026-09-02, main newest-committed 2026-11-20 with the repository's pushes since then reading as chart updates on a star-history branch (pushed 2026-12-05), MIT licensed, with work continuing toward a Pi v1 baseline.
+On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; nothing of v2 is released yet and the branch is experimental; re-checked 2026-12-05, the branch has moved past the announcement merged to main on 2026-11-20, carrying three later commits that add the Pi extension with Codex and Claude Code proxies (2026-11-24), review fixes for unfinished cheap turns, restarts, and keep-warm after key adoption (2026-11-25), and a package merge (2026-11-28), and no v2 release exists.
 On 2026-10-14 the repository gained an official SoL-Pi skill packaging a Claude Code and Codex hand-off, with a News section of visual examples; it hands the ideas to other agents' sessions rather than porting the mechanisms off Pi.
 **The attention record is thin for the star count: three small Hacker News posts in September 2026 (3, 2, and 2 points) plus a 1-point October Show HN for a third-party harness that applies the method, so the stars ride the NV Labs name and the awesome-list circuit rather than debate.**
 It extends unmodified Pi rather than forking it, which distinguishes it from the rejected third-Pi-derivative family in the harnesses category.
@@ -44,8 +44,8 @@ It extends unmodified Pi rather than forking it, which distinguishes it from the
 
 ## Cautions
 
-- Pi-only for now: every shipped mechanism is implemented against one harness, so teams elsewhere get ideas, not code; the v2 announcement names full Codex and Claude Code support, but that is unreleased branch work.
-- Young (created 2026-09-02) with 96 open issues already as of 2026-11-24, so the extension surface is still settling.
+- Pi-only for now: every shipped mechanism is implemented against one harness, so teams elsewhere get ideas, not code; the v2 announcement names full Codex and Claude Code support, but that is unreleased branch work whose Codex and Claude Code proxies reached the branch on 2026-11-24.
+- Young (created 2026-09-02) with 97 open issues already as of 2026-12-05, so the extension surface is still settling.
 - The efficiency claims come from the authors' own auto-research benchmarks, reproduced by nobody independent yet, and the HN footprint is three small posts plus one third-party adopter's Show HN.
 - Compaction and paging change what the model sees, so behavior differences are possible even when token counts improve.
 - The paper's loops are research workflows; ordinary feature work may never hit the loop lengths where the wins appear.
@@ -77,6 +77,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-11-19 - Full rotation re-verification: every cited URL re-fetched and intact (repository, paper abstract, NVIDIA project page, the Pi harness repo, and the HN footprint search, the four-mechanism structure and benchmark claims unchanged); the 2026-11-19 push again resolved as non-default-branch activity with main quiet since 2026-10-18; the HN footprint grew to four small posts (3, 2, 2, and 1 points); forks and open issues refreshed (303 and 91).
 - 2026-11-20 - Recorded the README news announcing SoL-Pi v2 in development on the sol-pi-v2-exp branch (more robust than v1, full Codex and Claude Code support, the Ultra agent-swarm mode; branch verified to exist), the first main-branch commit since 2026-10-18; the Pi-only caution softened to name the announced v2 support as unreleased branch work; the activity date refreshed to the 2026-11-20 push.
 - 2026-11-24 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README's v2 news and four-mechanism table, the paper abstract, the NVIDIA project page, the Pi harness repository, and the HN search); the 2026-11-23 pushed signal resolved as off-main activity with main newest-committed 2026-11-20, and the sol-pi-v2-exp branch still ends at the 2026-11-20 announcement with no v2 release; corrected the Headroom descriptions in Compared to and See also (Headroom is the reversible compress-then-retrieve layer; receipts are Entroly's design), the HN count (three SoL-Pi posts plus a 1-point third-party harness Show HN that applies the method, not four SoL-Pi posts), the HN reference URL to the Algolia API query that grounds it, and the rotted month-old age phrase in Bottom line; forks and open issues refreshed (304 and 96).
+- 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README's v2 news and four-mechanism table, the paper abstract, the NVIDIA project page, the Pi harness repository, and the HN search, the three SoL-Pi posts plus the 1-point Grist Show HN unchanged); corrected the v2 branch claim, since sol-pi-v2-exp has moved past the 2026-11-20 announcement merged to main with three later commits adding the Pi extension with Codex and Claude Code proxies (2026-11-24), review fixes (2026-11-25), and a package merge (2026-11-28), still with no v2 release; the 2026-12-05 pushed signal resolved as chart updates on a star-history branch with main newest-committed 2026-11-20; forks and open issues refreshed (306 and 97).
 
 ## See also
 
@@ -88,9 +89,10 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 
 ## References
 
-- https://github.com/NVlabs/SoL-Pi - repository, MIT license, stars, forks, push activity, and the four-mechanism structure as of 2026-11-24
-- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README news carrying the 2026-11-20 SoL-Pi v2 announcement (v2 on the sol-pi-v2-exp branch, Codex and Claude Code support, Ultra) and the four-mechanism table (re-fetched 2026-11-24)
-- https://arxiv.org/abs/2609.20519 - the paper grounding the four mechanisms and the auto-research benchmark claims
+- https://github.com/NVlabs/SoL-Pi - repository, MIT license, stars, forks, push activity, and the four-mechanism structure as of 2026-12-05
+- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README news carrying the 2026-11-20 SoL-Pi v2 announcement (v2 on the sol-pi-v2-exp branch, Codex and Claude Code support, Ultra) and the four-mechanism table (re-fetched 2026-12-05)
+- https://api.github.com/repos/NVlabs/SoL-Pi/compare/main...sol-pi-v2-exp - the v2 branch's three commits not on main (the 2026-11-24 Pi extension with Codex and Claude Code proxies, the 2026-11-25 review fixes, the 2026-11-28 package merge), with no v2 release (fetched 2026-12-05)
+- https://arxiv.org/abs/2609.20519 - the paper grounding the four mechanisms and the auto-research benchmark claims (re-fetched 2026-12-05)
 - https://nvlabs.github.io/SoL-Pi/ - the NVIDIA project page with the reported efficiency results
 - https://github.com/earendil-works/pi - the Pi harness SoL-Pi extends without forking
-- https://hn.algolia.com/api/v1/search?query=SoL-Pi&tags=story - the thin community footprint: three small SoL-Pi posts (3, 2, and 2 points, September 2026) plus a 1-point October 2026 Show HN for the Grist harness, a third-party adopter of the method (query re-checked 2026-11-24)
+- https://hn.algolia.com/api/v1/search?query=SoL-Pi&tags=story - the thin community footprint: three small SoL-Pi posts (3, 2, and 2 points, September 2026) plus a 1-point October 2026 Show HN for the Grist harness, a third-party adopter of the method (query re-checked 2026-12-05)
