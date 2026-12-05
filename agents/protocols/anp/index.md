@@ -1,9 +1,9 @@
 ---
 title: Agent Network Protocol (ANP)
 created: 2026-10-05
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, protocols, interoperability, decentralized-identity, multi-agent]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, decentralized-identity, multi-agent]
 readability: 3
 audience_notes: >
   Engineers tracking agent-to-agent interoperability who want to know whether the
@@ -81,6 +81,7 @@ My disagreeable claim: if autonomous agents on the open web ever emerge, ANP's D
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 with 1.0 and 1.1 archived and the meta-protocol and payment drafts open, the footprint scan still finds the same three stories at 2, 1, and 1 points, the OSSA survey stands unchanged, the default branch carries zero commits since 2026-10-31 (the 2026-11-09 pushed_at still a side-branch push), and the companion `anp` implementation was pushed 2026-11-13 on maintenance work.
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 with 1.0 and 1.1 archived, the nine messaging profiles (P6 still a candidate), and the meta-protocol and payment drafts open, the footprint scan still finds the same three stories at 2, 1, and 1 points, the OSSA survey URL stands, the default branch stays quiet since 2026-10-31 (the 2026-11-09 pushed_at still a side-branch push), the companion `anp` repo still pushed 2026-11-13, and the README now carrying an unreleased DID-based authorization draft (ANP-05, v0.7) beside the meta-protocol and payment drafts; the What-it-is draft list moved with the sighting, and forks refreshed to 113 as of 2026-11-19.
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the footprint scan still finds the same three stories at 2, 1, and 1 points, the default branch stays quiet since 2026-10-22 (its HEAD commit, Remove scheduled workflow triggers) with the 2026-11-09 pushed_at unchanged and still a side-branch push, the companion anp repo pushed 2026-11-13, and forks 113 and open issues 25 as of 2026-12-03
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched live with no dead sources (the org API line answered 403 to the scripted fetch and 20 repositories through the GitHub API); the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the footprint scan still finds the same three stories at 2, 1, and 1 points, the default branch stays quiet since 2026-10-22 with the 2026-11-09 pushed_at unchanged and still a side-branch push, the companion anp repo pushed 2026-11-13, and forks 113 and open issues 25 as of 2026-12-05
 
 ## See also
 

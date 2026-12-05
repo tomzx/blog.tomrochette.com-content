@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-03 and its newest default-branch commit on 2026-12-03, roughly eleven and a half months after launch (GitHub API, as of 2026-12-03).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-05 and its newest default-branch commit on 2026-12-05, roughly eleven and a half months after launch (GitHub API, as of 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,7 @@ The same 2026-11-05 to 11-06 wave added a user-facing a2ui agent skill and an ll
 The default branch then followed through 2026-11-26 on another unreleased batch: the basic catalog Modal rendered in the top layer (#3808), Angular universal mode keeping component host elements and native outlet mounting (#4396), `create_a2ui_part` adding the version to a message that lacks one (#4416), and the A2A and ADK bindings widened to accept a2a-sdk 1.x (the pin moved to `>=0.3.0,<2`, with compatibility helpers for the 0.3 pydantic and 1.x protobuf A2A types and a CI job on 1.x, #4418), unreleased at that point, the last stretch before the tagged train moved on 2026-12-01 (next paragraph), with the spec hub's version table unchanged at its 2026-11-27 read (v1.0 current, v0.9.1 previous).
 The tagged train moved on 2026-12-01 for the first time since the 2026-11-23 wave: Swift 0.13.0 (`v0.13.0+swift`, 19:46 UTC; breaking: `RPCHandler` evaluates nested `@call` objects and `${...}` template expressions inside `callRendererFunction.callFunction.args` under the agent's caller boundary instead of the renderer's, and the limit of 5 on nested function calls is removed from message validation in favor of the global depth limit of 50), cli-v0.6.0 (20:23; breaking: requires the Dart `a2ui_core` `^0.10.0`, because `a2ui_cli` exposes its types in its public API), and a 23:52 Python wave with a2ui-core 0.8.0 (breaking: the v0.9.1 server-to-client schema gets its own `$id`, the nesting limit of 5 removed, and each message's depth counted from 0 inside batch lists), a2ui-agent-sdk 0.13.0 (catalogs resolved from the v0.9.1 capabilities entry with a v0.9 fallback, and inline catalogs whose local `#...` `$ref` pointers do not resolve rejected), and the ADK and A2A bindings at 0.4.0 and 0.5.0 (release notes, fetched 2026-12-03).
 The default branch then removed the legacy Kotlin agent SDK (#4493, 2026-12-02) and added an experimental `a2ui-agent-experimental` package with a decision kernel and five decision tracks (#4473, #4474, and #4496, 2026-12-03), unreleased.
+It then carried an unreleased batch on 2026-12-04 and 12-05: a per-call `validationConfig` and `MessageProcessor.catalogs` in the Python and Swift cores (#4584 and #4585, made core requirements by the blueprints, #4582), one conformance case runner shared across the core, A2A, and ADK harnesses (#4587), and a release-notes Generator/Critic skill with an `api_surface.py` (#4524), with the tagged train unchanged at the 2026-12-01 wave.
 
 ## Strengths
 
@@ -99,6 +100,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - 2026-11-25 - Re-verification: the repository pushed 2026-11-24 through 11-25 on an unreleased default-branch fix batch with the tagged release train unchanged (the 2026-11-23 wave, cli-v0.5.0 still the newest tag) and the spec hub's version table re-confirmed (v1.0 current, v0.9.1 previous): the function-call nesting limit of 5 removed from payload validation (#4296), the agent caller boundary enforced on nested `callRendererFunction` arguments (#4336), the v0.9.1 schemas given their own `$id`s and capabilities keyed under v0.9.1 (#3975 and #3135), a catalog fix rejecting unresolvable inline local references with a warning on dropped ids (#4367), and README site links and a five-stage roadmap (#4394); the Status section moved with the batch.
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched live with no dead sources, the spec hub's version table re-confirmed (v1.0 current, v0.9.1 previous), and the tagged release train unchanged (the 2026-11-23 wave, cli-v0.5.0 still the newest tag); the repository pushed 2026-11-27 with the default branch through 2026-11-26 on an unreleased batch (the basic catalog Modal in the top layer #3808, Angular universal mode mounting #4396, a defaulted message version in `create_a2ui_part` #4416, and the A2A and ADK bindings widened to a2a-sdk 1.x #4418); the Status section moved with the batch.
 - 2026-12-03 - Re-verification on the pushed signal: the tagged release train moved on 2026-12-01 for the first time since the 2026-11-23 wave, with Swift 0.13.0 (v0.13.0+swift: nested `@call` objects and template expressions evaluated under the agent's caller boundary and the limit of 5 on nested function calls removed), cli-v0.6.0 (requires Dart a2ui_core ^0.10.0), and a Python wave of a2ui-core 0.8.0, a2ui-agent-sdk 0.13.0, a2ui-adk 0.4.0, and a2ui-a2a 0.5.0; the default branch then removed the legacy Kotlin agent SDK (#4493) and added an experimental a2ui-agent-experimental package (#4473), and the spec hub's version table is left at its 2026-11-27 read
+- 2026-12-05 - Re-verification on the pushed signal: the tagged release train is unchanged at the 2026-12-01 wave (GitHub's latest release still python/a2ui-adk/v0.4.0, published 2026-12-01) and the default branch carried an unreleased batch on 2026-12-04 and 12-05 (a per-call `validationConfig` and `MessageProcessor.catalogs` in the Python and Swift cores, #4584 and #4585, made core requirements by the blueprints #4582; one conformance case runner shared across the core, A2A, and ADK harnesses #4587; and a release-notes Generator/Critic skill with an `api_surface.py` #4524); the spec hub's version table is left at its 2026-11-27 read
 
 ## See also
 

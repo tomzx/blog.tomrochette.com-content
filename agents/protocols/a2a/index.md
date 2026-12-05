@@ -1,7 +1,7 @@
 ---
 title: Agent2Agent Protocol (A2A)
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, multi-agent]
 readability: 3
@@ -87,6 +87,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - 2026-11-25 - Re-verification: the official CLI's release train moved to v0.5.0 (2026-11-19, published the afternoon after the last pass's fetch: a contact book and agent discovery hooks, OAuth sign-in and `a2a auth` commands, and discovery of AI Catalog agents alongside agent cards), which the 2026-11-19 pass still recorded at v0.4.0; the repository pushed 2026-11-24 on one docs-only commit (a Rust SDK page added to the documentation, #2442), and the spec stays at v1.0.1 (still the newest release tag).
 - 2026-11-29 - Re-verification: the repository's default branch carries three more docs-only commits (2026-11-25: a dead partner link fixed #2522, docs published through GitHub Actions with other repositories mountable #2476, and Homebrew trust documented #2529) with the 2026-11-27 pushed_at a side-branch push, the spec stays at v1.0.1 (still the newest release tag), and the official CLI's release train still ends at v0.5.0 (2026-11-19); the CLI reference line caught up to v0.5.0, which the 2026-11-25 bullet had recorded while the reference still read v0.4.0.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec stays at v1.0.1 (still the newest release tag), the official CLI's release train still ends at v0.5.0 (2026-11-19), the default branch carries five more docs-only commits (2026-11-29 and 11-30: partner and integration listings for Emboss #2343, DSR Corporation #2402, crosswalk #2435, ipvolt #2518, and Heym #2533), and the a2a-sdk trailing-month figure moved to 14,523,367 as of 2026-12-01, the first move off the 11,359,775 reading that held from 2026-10-07 through the 2026-11-12 re-read
+- 2026-12-05 - Re-verification on the pushed signal: the default branch carries one dependency commit since the 2026-12-01 rotation (the click floor raised to 8.5.1, #2550, 2026-12-04), the spec stays at v1.0.1 (still the newest release tag) and the official CLI's release train still ends at v0.5.0 (2026-11-19), and the a2a-sdk trailing-month figure moved to 14,638,754 as of 2026-12-05
 
 ## See also
 
