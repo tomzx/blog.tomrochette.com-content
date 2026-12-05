@@ -1,7 +1,7 @@
 ---
 title: HarnessTax
 created: 2026-09-18
-updated: 2026-12-01
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, coding-agents]
 readability: 3
@@ -24,7 +24,8 @@ The authors promise a public release of profiling traces, and the repository car
 ## Status
 
 New and already the most-discussed artifact in this category's week: the study surfaced on Hacker News on 2026-09-16 and drew 233 points and 98 comments as of 2026-10-11.
-The repository was created 2026-09-14 and pushed 2026-11-19 (a dashboard-build republication that day after the four-republication burst of 2026-11-18 evening, continuing the 2026-11-13 pair, the 2026-11-12 pair, the 2026-11-09 to 11-10 trio, and the 2026-11-08 pair; the profiling traces remain unpublished), with 1 star, because the study page is the artifact and the code is just its vehicle, and its GitHub description now brands it AgentBRANE, a benchmark dashboard for harness-and-model pairs.
+The repository was created 2026-09-14 and pushed 2026-12-05 (a trace viewer mounted at /traces and two dashboard-build republications on 2026-12-04 from AgentBRANE cb8067f31 and 3e448d27f, with trace-viewer and home-page commits through 2026-12-05, after the 2026-11-19 republication that followed the four-republication burst of 2026-11-18 evening, continuing the 2026-11-13 pair, the 2026-11-12 pair, the 2026-11-09 to 11-10 trio, and the 2026-11-08 pair), with 1 star, because the study page is the artifact and the code is just its vehicle, and its GitHub description now brands it AgentBRANE, a benchmark dashboard for harness-and-model pairs.
+The traces are published now: the trace viewer at harnesstax.github.io/traces (live as of 2026-12-05) describes a dataset of 11,887 coding-agent runs in Claude Code, Codex, Pi, and Cursor CLI on SWE-bench and Terminal-Bench, with traces and costs, and the page holds 8,167 runs on 193 tasks, all the runs of the paper's end-to-end study and its Cursor CLI study.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HarnessTax/HarnessTax.github.io&type=date&theme=dark&legend=top-left" />
@@ -83,6 +84,7 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-11-20 - Recorded the 2026-11-19 dashboard-build republication (01:33 UTC, from AgentBRANE build f8e0500d4, after the 11-18 evening four-republication burst) in the activity line; the profiling traces remain unpublished.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live (the study site, its repository, both harness-variance arXiv studies, Terminal-Bench, the SWE-bench Lite page, and the launch thread, still 233 points), and no AgentBRANE republication after 2026-11-19 (no commit since); the profiling traces remain unpublished.
 - 2026-12-01 - License provenance: the repository's tree re-checked (no license file), resolving the pre-flight's unknown-license finding.
+- 2026-12-05 - Corrected the traces claim: the site now publishes a trace viewer at /traces (a dataset of 11,887 coding-agent runs with traces and costs, 8,167 runs on 193 tasks on the page, as of 2026-12-05) after two 2026-12-04 dashboard republications and a home-page rebuild around the blog's Pareto figure, and refreshed the activity line: pushed moved to 2026-12-05.
 
 ## See also
 
@@ -94,6 +96,7 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 ## References
 
 - https://harnesstax.github.io/ - the study, its findings, and its methodology
+- https://harnesstax.github.io/traces - the trace viewer: a dataset of 11,887 coding-agent runs with traces and costs, 8,167 runs on 193 tasks on the page, as of 2026-12-05
 - https://github.com/HarnessTax/HarnessTax.github.io - the public repository holding the site and the study data; no LICENSE file in the tree, re-checked 2026-12-01 <!-- preflight-license: unknown -->
 - https://arxiv.org/abs/2605.27922 - the Harness-Bench study (submitted 2026-05-27, revised v2 2026-10-15), fetched 2026-10-06, refetched 2026-10-19
 - https://arxiv.org/abs/2610.04433 - the What Does a Harness Buy study (submitted 2026-10-03), fetched 2026-10-06

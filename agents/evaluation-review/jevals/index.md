@@ -1,7 +1,7 @@
 ---
 title: Jevals
 created: 2026-10-06
-updated: 2026-11-25
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, guardrails, jev, decision-models, python, llm=glm-5.4]
 readability: 3
@@ -33,7 +33,7 @@ It comes from OpenLayer (the openlayer-ai organization), is alpha, MIT, Python 3
 </picture>
 
 The self-run bench (September 2026, v0.1.4) measures one request per trace: $0.03 per 1,000 samples on Jev versus $2.60 for Ragas on gpt-4.1-mini, p50 244ms and p95 371ms.
-The independent checks cut both ways: LangChain's experiment found 92x to 913x lower score variance than GPT and Claude judges at $0.00035 per call, while JevBench's independent run puts Jev at small-model accuracy with calibration that varies by task; the JevBench board itself moved to benchmarkheaven.com after the note's first pass, where Jev appears as an unranked reference (capability 77.1 for Jev 1.13.0) beside 269 ranked open-weights systems as of 2026-11-25, with TypeSafe's current Jev 1.14.0 (capability 75.0, available since 2026-10-14) added as a second unranked reference row.
+The independent checks cut both ways: LangChain's experiment found 92x to 913x lower score variance than GPT and Claude judges at $0.00035 per call, while JevBench's independent run puts Jev at small-model accuracy with calibration that varies by task; the JevBench board itself moved to benchmarkheaven.com after the note's first pass, where Jev appears as an unranked reference (capability 77.1 for Jev 1.13.0, read 2026-11-25) beside 269 ranked open-weights systems in the board's header, a count the header still carried on 2026-12-05, with TypeSafe's current Jev 1.14.0 (capability 75.0, read 2026-11-25, available since 2026-10-14) added as a second unranked reference row; the board's release log has since moved to v1.8.25 (2026-12-04, five unranked rows) past v1.8.24 (2026-11-28, two hosted APIs added priced but unranked) and v1.8.23 (2026-11-27, three unranked rows), and its FAQ states 251 ranked open-weights models in v1.8.25, a count at odds with its own header.
 Red Hat's AI Safety team bench is the sharpest outside check: its October 2026 comparison found decision models like Jev do not reliably outperform an LLM-as-a-judge, a pre-trained predictive model, or open source decision models on speed or accuracy.
 
 ## Strengths
@@ -84,6 +84,7 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 - 2026-11-08 - Refreshed the activity line: the default branch moved 2026-11-07 with a CI dependency bump (the github-actions group, PR 16), PyPI re-confirmed at 0.1.4.
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live (the repository API, README, PyPI, the Show HN thread, the LangChain experiment, the JevBench board, the JevBench repository, and the Red Hat bench), the repository re-confirmed unchanged (last push 2026-11-07), PyPI re-confirmed at 0.1.4, and the JevBench board refreshed from 235 to 261 ranked open-weights systems with both Jev rows still unranked references.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the Red Hat article answers 403 to one client and serves in full to another), the default branch re-confirmed unchanged (latest commit 2026-11-07, the repository-level 2026-11-23 push leaving it there), PyPI re-confirmed at 0.1.4, and the JevBench board refreshed from 261 to 269 ranked open-weights systems (board v1.8.20, updated 2026-11-22) with both Jev rows still unranked references (capability 77.1 for Jev 1.13.0 and 75.0 for Jev 1.14.0).
+- 2026-12-05 - Board-drift pass: the JevBench board re-read at v1.8.25 (release log: v1.8.23 on 2026-11-27, v1.8.24 on 2026-11-28, v1.8.25 on 2026-12-04), its header still counting 269 ranked open-weights systems while its FAQ states 251, both counts recorded with the capability figures left at their 2026-11-25 read; both Jev rows still unranked references.
 
 ## See also
 
@@ -99,6 +100,6 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 - https://pypi.org/pypi/jevals/json - PyPI 0.1.4 (published 2026-09-20), MIT, alpha classifier
 - https://hn.algolia.com/api/v1/items/49780849 - the 47-point Show HN thread (2026-09-20) and the author's answers on backends
 - https://www.langchain.com/blog/jev-agent-evals-langsmith - the independent LangChain experiment: 92x to 913x lower variance, $0.00035/call, 100% binary oracle match across 500 repetitions
-- https://benchmarkheaven.com/jev-models - the canonical JevBench board since the jevbench.xyz domain went dark: 269 ranked systems, Jev 1.13.0 and 1.14.0 as unranked reference rows, as of 2026-11-25
+- https://benchmarkheaven.com/jev-models - the canonical JevBench board since the jevbench.xyz domain went dark: 269 ranked open-weights systems in the header with the FAQ stating 251 for v1.8.25, Jev 1.13.0 and 1.14.0 as unranked reference rows, as of 2026-12-05
 - https://github.com/fstandhartinger/jevbench - the JevBench repository: methodology, versioned releases, and the canonical-board pointer
 - https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails - the critical Red Hat AI Safety bench: decision models do not reliably outperform LLM-as-a-judge or predictive baselines
