@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-05
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-04
+    last_checked: 2026-12-05
 # 40 most recent digest lines here (136 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-04 | cross-category | an npm dated-range download figure can rise after its month closes, so a re-read records both reads with their dates instead of silently replacing the first | codenomad's month ending 2026-11-30 read 956 on 2026-12-01 and 1,029 on 2026-12-04, and the month ending 2026-11-07 read 881 on 2026-11-07 and 946 on 2026-12-04"

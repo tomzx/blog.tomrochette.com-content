@@ -1,7 +1,7 @@
 ---
 title: PDD Kit
 created: 2026-10-23
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, product-model, agent-skills, open-source, llm=glm-5.4]
 readability: 3
@@ -25,8 +25,8 @@ Made by Itai Gendler, who dogfoods it: the repository's own `product-model/` des
 
 ## Status
 
-Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-03 from side-branch pushes, as of 2026-12-04 (GitHub API), MIT, solo steward.
-The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 1,017 downloads last month (the 2026-11-03 to 2026-12-02 window, re-read 2026-12-04, down from 2,258), so adoption still rides the star count.
+Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-05 from side-branch pushes (the renovate dependency-update branch), as of 2026-12-05 (GitHub API), MIT, solo steward.
+The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 957 downloads last month (the 2026-11-05 to 2026-12-04 window, re-read 2026-12-05, down from 1,017 on 2026-12-04 and 2,258 before that), so adoption still rides the star count.
 It ships a complete docs site (pdd-kit.dev) with a reasoned blog, and the steward's SDD critique (2026-10-06) names OpenSpec, spec-kit, and Kiro directly, arguing their specs describe the change while the product stays scattered.
 It entered this category's scan as the Engineering4AI awesome list's Development Frameworks entry, listed there as BusinessLens until the 2026-10-21 rename to pdd-kit; a 2026-10-13 sweep had rejected the repository under its old name below the bar, and the rebrand, the shipped site, and continued daily development re-listed it.
 
@@ -79,6 +79,7 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - 2026-11-12 - Volatile refresh: the default branch sits at the v0.40.0 release commit (2026-11-06) while pushed_at moved to 2026-11-12 on side branches, and the npm trailing-month figure moved to 2,648.
 - 2026-11-21 - Rotation re-verification of every cited source (all alive, the footprint check unchanged at one 1-point submission plus an unrelated 2-pointer): the default branch still sits at the v0.40.0 release commit with pushed_at moved to 2026-11-20 on side branches, and the npm trailing-month figure moved to 2,258.
 - 2026-12-04 - Volatile refresh: pushed_at moved to 2026-12-03 on side branches with the default branch still at the v0.40.0 release commit, and the npm trailing-month figure fell from 2,258 to 1,017.
+- 2026-12-05 - Rotation re-verification of every cited source (all alive, the footprint check unchanged at one 1-point submission plus an unrelated 2-pointer): pushed_at moved to 2026-12-05 on the renovate dependency branch with the default branch still at the v0.40.0 release commit, the npm package unchanged at nine versions with v0.40.0 the latest, and the npm trailing-month figure fell from 1,017 to 957.
 
 ## See also
 
@@ -95,6 +96,6 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - https://pdd-kit.dev/docs/product-model - the resource types, coverage.md, the lint contract, and the present-tense doctrine
 - https://pdd-kit.dev/blog/pdd-and-spec-driven-development - the steward's SDD critique (2026-10-06) grounding the product-versus-change thesis
 - https://registry.npmjs.org/pdd-toolkit - the npm package: v0.40.0, nine versions, MIT, first published 2026-10-13
-- https://api.npmjs.org/downloads/point/last-month/pdd-toolkit - 1,017 downloads last month (2026-11-03 to 2026-12-02 window), as of 2026-12-04
-- https://api.github.com/repos/itai-gendler/pdd-kit - stars, forks, creation and push dates as of 2026-10-23 (pushed 2026-11-06 re-read 2026-11-07)
+- https://api.npmjs.org/downloads/point/last-month/pdd-toolkit - 957 downloads last month (2026-11-05 to 2026-12-04 window; 1,017 on 2026-12-04), as of 2026-12-05
+- https://api.github.com/repos/itai-gendler/pdd-kit - stars, forks, creation and push dates as of 2026-10-23 (pushed 2026-11-06, re-read 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=pdd-kit&hitsPerPage=5 - the footprint check: one 1-point submission, no third-party coverage
