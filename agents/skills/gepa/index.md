@@ -1,7 +1,7 @@
 ---
 title: GEPA
 created: 2026-10-13
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, prompt-optimization, meta-learning]
 readability: 3
@@ -23,7 +23,7 @@ Distribution is PyPI (`pip install gepa`, v0.1.4, release-tagged July 2026) with
 
 ## Status
 
-Active with an established research record: 6,973 stars and 576 forks as of 2026-10-13, 177 open issues as of 2026-11-22 and 182 as of 2026-11-27 and 189 as of 2026-12-03 (81 issues by the search API, which excludes pull requests), created 2025-08-05, main unchanged since 2026-11-09 (after the 11-07 batch came a fix storing reflection proposals as plain strings and a Python 3.15 packaging batch: the core package now allows 3.15, the lockfile aligned without dependency upgrades, docs and CI updated to match), the repo's pushed_at 2026-11-30 a side-branch push with the default branch's newest commit still the 11-09 batch (verified through the commits API 2026-11-27 and 2026-12-03, open pull requests #589 through #593 updated through 2026-11-26 and none merged onto main), PyPI at 0.1.4 re-verified 2026-11-27.
+Active with an established research record: 6,973 stars and 576 forks as of 2026-10-13, 177 open issues as of 2026-11-22 and 182 as of 2026-11-27 and 189 as of 2026-12-03 and 194 as of 2026-12-05 (81 issues by the search API, which excludes pull requests), created 2025-08-05, main unchanged since 2026-11-09 (after the 11-07 batch came a fix storing reflection proposals as plain strings and a Python 3.15 packaging batch: the core package now allows 3.15, the lockfile aligned without dependency upgrades, docs and CI updated to match), the repo's pushed_at 2026-11-30 a side-branch push with the default branch's newest commit still the 11-09 batch (verified through the commits API 2026-11-27, 2026-12-03, and 2026-12-05, open pull requests now numbered through #607 and updated through 2026-12-05 with none merged onto main), PyPI at 0.1.4 re-verified 2026-11-27 and 2026-12-05.
 The launch reached a 92-point Hacker News thread in July 2025, the paper was accepted to ICLR 2026 as an oral (v2 revised 2026-02-14), and the adoption trail is documented beyond Databricks' own engineering blog: the docs site's roster names Shopify, Google, Microsoft, OpenAI, Dropbox, Pydantic, and Comet ML, and GEPA ships built into DSPy.
 **The contested part is the evidence: a "Contra DSPy and GEPA" thread and the DSPy community's methodological argument over GEPA's comparison baselines are the standing critical sources, so the headline claims deserve a re-run on your own metric before adoption.**
 
@@ -78,6 +78,7 @@ Not for anyone without an evaluator (GEPA amplifies whatever the metric measures
 - 2026-11-16 - Rotation re-verification: every cited URL re-fetched live and all claims held (the arXiv abstract, the docs site, PyPI still at 0.1.4, the 92-point launch thread, and the Contra thread at its recorded reading), the default branch unchanged since 2026-11-09, open issues moved to 166; no claims moved.
 - 2026-11-22 - Volatile refresh: main unchanged since 2026-11-09 with the repo's 2026-11-21 pushed_at moving on side-branch activity (verified through the commits API), open issues moved up to 177, and PyPI re-verified at 0.1.4.
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched live and all claims held (the paper still v2, the docs site live, the 92-point and 5-point Hacker News threads live, PyPI still at 0.1.4 through its JSON API after the project page served a JavaScript challenge, the GitHub HTML page serving 504 while the API verified the repository), main unchanged since 2026-11-09 with the 11-21 pushed date still a side-branch push; no claims moved.
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched live and all claims held (the paper still v2 and an ICLR 2026 oral, the docs site live with its vendor roster and its post on automatically learning skills for coding agents, PyPI still at 0.1.4 through its JSON API, the 92-point and 5-point Hacker News threads live), with the docs site now served at gepa.dev and the cited GitHub Pages address redirecting there; main unchanged since 2026-11-09 with the 11-30 pushed date still a side-branch push, open issues at 194 (81 by the search API); no claims moved beyond the address.
 
 ## See also
 
@@ -89,9 +90,9 @@ Not for anyone without an evaluator (GEPA amplifies whatever the metric measures
 
 ## References
 
-- https://github.com/gepa-ai/gepa - repository, MIT license, stars, push activity, and the any-text-parameter scope as of 2026-11-22 (pushed_at 2026-11-21 on side branches with main still at 2026-11-09, 177 open issues)
-- https://arxiv.org/abs/2507.19457 - the GEPA paper grounding the reflective-prompt-evolution and Pareto-selection claims, accepted to ICLR 2026 as an oral (v2 revised 2026-02-14; re-fetched 2026-11-16)
-- https://gepa-ai.github.io/gepa/ - the documented API, examples, and the auto-learned coding-agent skills claim (re-fetched 2026-11-16)
-- https://pypi.org/project/gepa/ - the PyPI distribution, version 0.1.4 (2026-07-15), MIT (re-fetched 2026-11-16 and 2026-11-22, still 0.1.4)
-- https://news.ycombinator.com/item?id=44744331 - the 92-point July 2025 launch thread (re-fetched 2026-11-16, still 92 points)
-- https://news.ycombinator.com/item?id=46331945 - the Contra DSPy and GEPA thread, the standing critical source on the comparison methodology (re-fetched 2026-11-16)
+- https://github.com/gepa-ai/gepa - repository, MIT license, stars, push activity, and the any-text-parameter scope as of 2026-12-05 (pushed_at 2026-11-30 on side branches with main still at 2026-11-09, 194 open issues by open_issues_count and 81 by the search API)
+- https://arxiv.org/abs/2507.19457 - the GEPA paper grounding the reflective-prompt-evolution and Pareto-selection claims, accepted to ICLR 2026 as an oral (v2 revised 2026-02-14; re-fetched 2026-11-16 and 2026-12-05)
+- https://gepa.dev/ - the documented API, examples, and the auto-learned coding-agent skills claim, the site's address since the cited https://gepa-ai.github.io/gepa/ began redirecting there (re-fetched 2026-11-16; 2026-12-05 at gepa.dev)
+- https://pypi.org/project/gepa/ - the PyPI distribution, version 0.1.4 (2026-07-15), MIT (re-fetched 2026-11-16, 2026-11-22, and 2026-12-05 through the JSON API, still 0.1.4)
+- https://news.ycombinator.com/item?id=44744331 - the 92-point July 2025 launch thread (re-fetched 2026-11-16 and 2026-12-05, still 92 points)
+- https://news.ycombinator.com/item?id=46331945 - the Contra DSPy and GEPA thread, the standing critical source on the comparison methodology (re-fetched 2026-11-16 and 2026-12-05, still 5 points)

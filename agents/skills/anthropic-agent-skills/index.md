@@ -1,7 +1,7 @@
 ---
 title: Anthropic Agent Skills
 created: 2026-08-24
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, skills, anthropic, agent-extensions]
 readability: 3
@@ -25,7 +25,7 @@ The `anthropics/skills` repository ships the spec, a template, and example skill
 
 **Active and expanding.**
 Launched 2025-10-16; on 2025-12-18 Anthropic published the format as the open Agent Skills standard (agentskills.io), added organization-wide skill management, and opened a partner directory.
-The example repository shows 180.9k stars and 21.4k forks as of 2026-10-16 (23.8k as of 2026-12-02, 23,915 as of 2026-12-04) but only 65 commits as of 2026-12-04, the repository's 2026-12-03 pushed_at a side-branch push with main unchanged (the newest, 2026-12-01, PR #2327, updating the claude-api skill for Claude Fable 5.2, API version 2026-10-21, and new guides, the sixth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, 11-14 doc-skills, and 11-16 doc-skills commits; before it, the newest was 2026-11-16, PR #2221, updated the docx, pptx, and xlsx skills again, a zipfile-unpack, zip -y, and validate.py and soffice.py fixes pass, the fifth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, and 11-14 doc-skills commits), which tells me it is a distribution artifact, not where the product is built.
+The example repository shows 180.9k stars and 21.4k forks as of 2026-10-16 (23.8k as of 2026-12-02, 23,915 as of 2026-12-04, 23,972 as of 2026-12-05) but only 66 commits as of 2026-12-05, main pushed 2026-12-04 (the newest, PR #2335, updating the claude-api skill again with a harness-audit guide for finding agent harness code written for older models, an image-resizing and coordinate-mapping guide, and expanded C#, Go, Java, and PHP SDK examples, the seventh content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, 11-14 doc-skills, 11-16 doc-skills, and 12-01 claude-api commits; before it, the newest was 2026-12-01, PR #2327, updating the claude-api skill for Claude Fable 5.2, API version 2026-10-21, and new guides, the sixth content commit, and before that 2026-11-16, PR #2221, updated the docx, pptx, and xlsx skills again, a zipfile-unpack, zip -y, and validate.py and soffice.py fixes pass, the fifth content commit after the 10-09 claude-api, 10-28 mcp-builder, 11-06 license, and 11-14 doc-skills commits), which tells me it is a distribution artifact, not where the product is built.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/skills&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ The example repository shows 180.9k stars and 21.4k forks as of 2026-10-16 (23.8
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=anthropics/skills&type=date&legend=top-left" />
 </picture>
 
-Claude Code iterates fast on top: custom commands were merged into skills, and skill behavior changed across v2.1.196 through v2.1.218 (subagent execution, bundled-skill overrides, frontmatter parsing), and the changelog's 2.1.332 entry adds the `PreSkillShellCommand` hook event, which fires as a skill or command loads and can refuse its inline shell commands, plus skills from MCP servers in beta, listed as `server:skill` in the `/` menu; the changelog has since reached 2.1.336, where the skill entries are fixes apart from 2.1.335, which lets cloud sessions load the plugins and mods in a repository's `.claude/skills` and fails a hook there that reaches out of its plugin's folder with `../`, which can block shell commands.
+Claude Code iterates fast on top: custom commands were merged into skills, and skill behavior changed across v2.1.196 through v2.1.218 (subagent execution, bundled-skill overrides, frontmatter parsing), and the changelog's 2.1.332 entry adds the `PreSkillShellCommand` hook event, which fires as a skill or command loads and can refuse its inline shell commands, plus skills from MCP servers in beta, listed as `server:skill` in the `/` menu; the changelog has since reached 2.1.337, whose first entry adds Run in background for a running skill in Desktop, cloud, and Remote Control sessions (not on third-party providers), with `background: false` in its frontmatter keeping it in the conversation, after 2.1.335, which lets cloud sessions load the plugins and mods in a repository's `.claude/skills` and fails a hook there that reaches out of its plugin's folder with `../`, which can block shell commands, and 2.1.336, where the skill entries are fixes.
 
 ## Strengths
 
@@ -83,6 +83,7 @@ The claim I will defend: for most teams skills matter more than plugins or MCP s
 - 2026-11-27 - Recorded Claude Code 2.1.332 adding the `PreSkillShellCommand` hook event, which fires as a skill or command loads and can refuse its inline shell commands, and skills from MCP servers in beta.
 - 2026-12-02 - Volatile refresh on the repo's first push since 2026-11-16, plus the preflight's unknown-license finding resolved: commit 65 (2026-12-01, PR #2327) updated the claude-api skill (Claude Fable 5.2, API version 2026-10-21, new guides), the sixth content commit; the license state re-read against the repository (no root LICENSE file, so GitHub asserts none, with the Apache 2.0 grant in the README's wording and 18 per-skill LICENSE.txt files) and the Cautions and Reference lines updated with the marker.
 - 2026-12-04 - Volatile refresh on the pushed signal: the repository's 2026-12-03 pushed_at is a side-branch push, main still at PR #2327 (2026-12-01) with 65 commits and forks at 23,915 as of 2026-12-04; Claude Code's changelog has reached 2.1.336, whose 2.1.335 entry lets cloud sessions load the plugins and mods in a repository's `.claude/skills`, with a hook reaching out of its plugin's folder through `../` failing there.
+- 2026-12-05 - Rotation re-verification with every cited URL re-fetched live and all claims held (the launch post, the engineering post, the Claude Code skills docs with the same extension frontmatter, the Skills API guide now served under platform.claude.com, agentskills.io, and the GitHub page): commit 66 (2026-12-04, PR #2335) updated the claude-api skill again (a harness-audit guide, an image-coordinates guide, expanded C#, Go, Java, and PHP SDK examples), the seventh content commit, with forks at 23,972; Claude Code's changelog reached 2.1.337, which adds Run in background for a running skill, off on third-party providers and kept in the conversation by `background: false` in its frontmatter.
 
 ## See also
 
@@ -92,10 +93,10 @@ The claim I will defend: for most teams skills matter more than plugins or MCP s
 
 ## References
 
-- https://claude.com/blog/skills - launch announcement (2025-10-16) and the 2025-12-18 open-standard update
+- https://claude.com/blog/skills - launch announcement (2025-10-16) and the 2025-12-18 open-standard update (re-fetched 2026-12-05, now redirecting to claude.com/resources/articles/skills, the dates unchanged)
 - https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills - progressive disclosure architecture, code execution, security guidance
-- https://code.claude.com/docs/en/skills - Claude Code surfaces: locations, bundled skills, spec versus extension frontmatter
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - Claude Code's changelog (fetched 2026-11-27): the 2.1.332 entry adds the `PreSkillShellCommand` hook event, which can refuse a skill or command's inline shell commands as it loads, and skills from MCP servers in beta
-- https://github.com/anthropics/skills - example repo scale and license split, 180,927 stars as of 2026-10-13 (re-fetched 2026-11-12; re-fetched 2026-11-15, then 63 commits with last push 2026-11-14, PR #2217 updating the four document skills; re-fetched 2026-11-17, now 64 commits with last push 2026-11-16, PR #2221 updating the docx, pptx, and xlsx skills again); re-fetched 2026-12-02 through the authenticated API, now 65 commits with last push 2026-12-01, PR #2327 updating the claude-api skill, 23,810 forks, and no root license file (GitHub asserts none; the Apache 2.0 grant sits in the README and 18 per-skill LICENSE.txt files)
-- https://docs.claude.com/en/api/skills-guide - Skills API: container parameter, 20 skills per request, code execution requirement
-- https://agentskills.io/ - the extracted open standard and its client showcase
+- https://code.claude.com/docs/en/skills - Claude Code surfaces: locations, bundled skills, spec versus extension frontmatter (re-fetched 2026-12-05, unchanged)
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - Claude Code's changelog (fetched 2026-11-27): the 2.1.332 entry adds the `PreSkillShellCommand` hook event, which can refuse a skill or command's inline shell commands as it loads, and skills from MCP servers in beta (re-fetched 2026-12-05, the 2.1.337 entry adding Run in background for a running skill, with `background: false` in its frontmatter keeping it in the conversation)
+- https://github.com/anthropics/skills - example repo scale and license split, 180,927 stars as of 2026-10-13 (re-fetched 2026-11-12; re-fetched 2026-11-15, then 63 commits with last push 2026-11-14, PR #2217 updating the four document skills; re-fetched 2026-11-17, now 64 commits with last push 2026-11-16, PR #2221 updating the docx, pptx, and xlsx skills again); re-fetched 2026-12-02 through the authenticated API, now 65 commits with last push 2026-12-01, PR #2327 updating the claude-api skill, 23,810 forks, and no root license file (GitHub asserts none; the Apache 2.0 grant sits in the README and 18 per-skill LICENSE.txt files); re-fetched 2026-12-05 through the authenticated API, now 66 commits with last push 2026-12-04, PR #2335 updating the claude-api skill, 23,972 forks, and the same license state
+- https://docs.claude.com/en/api/skills-guide - Skills API: container parameter, 20 skills per request, code execution requirement (re-fetched 2026-12-05, now redirecting to platform.claude.com/docs/en/build-with-claude/skills)
+- https://agentskills.io/ - the extracted open standard and its client showcase (re-fetched 2026-12-05, now redirecting to agentskills.io/home)

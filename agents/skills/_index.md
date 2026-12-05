@@ -10,7 +10,7 @@ readability: 3
 
 The reusable capability format and its ecosystem: the open skill format spec, the vendor-neutral packaging envelope over it, the vendor implementations, the harness mechanisms, the optimizers, the security scanners, the registries and curated packs, and the hosted-execution marketplace.
 
-- [Agent Plugins](agent-plugins/index.md) - the vendor-neutral packaging standard bundling Agent Skills and MCP servers into one portable plugin.json folder, from a Vercel-proposed five-vendor TSC.
+- [Agent Plugins](agent-plugins/index.md) - the vendor-neutral packaging standard bundling Agent Skills and MCP servers into one portable plugin.json folder, from a Vercel-proposed TSC of five launch vendors, six since Google DeepMind joined on 2026-12-05.
 - [Agent Skills open standard](agent-skills-open-standard/index.md) - the agentskills.io spec for SKILL.md capability directories.
 - [Agent-Native](agent-native/index.md) - Builder.io's curated pack of 26 skills plus the app framework they bridge to, the discipline skills portable to any harness.
 - [Anthropic Agent Skills](anthropic-agent-skills/index.md) - Anthropic's SKILL.md folder format for reusable agent capabilities.
