@@ -1,7 +1,7 @@
 ---
 title: Mini-SWE-agent
 created: 2026-10-10
-updated: 2026-11-25
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, cli, coding-agent, research, swe-bench, minimalism, llm=glm-5.4]
 readability: 3
@@ -73,6 +73,7 @@ Not for daily driving, and not for anyone who needs subagents, MCP, or editor in
 - 2026-11-16 - Rotation re-verification, re-fetching every cited reference (all live): v2.4.6 still the newest release with the default branch quiet since 2026-09-03, the monthly PyPI figure refreshed to 14,259,768 (from 11,605,679), the parent supersession notice and the 190-line v2 core re-confirmed, and the news page's DeepSWE claim added beside the Ramp one.
 - 2026-11-22 - Rotation re-verification, re-fetching every cited reference (all live): v2.4.6 still the newest release with the default branch quiet since 2026-09-03 (the repository-level push riding side branches per the pushed-date ruling), the monthly PyPI figure refreshed to 14,060,333 (from 14,259,768), the 190-line v2 core, the parent supersession notice, the over-74-percent and Ramp claims, and the 7-point Show HN re-confirmed.
 - 2026-11-25 - Dated the parent's star figure in Status (20,663 stars as of 2026-10-28, matching the References line); the figure is unchanged.
+- 2026-12-04 - Rotation re-verification, every cited reference live (the star-history chart 403 in the batch and 200 on a solo retry): the default branch's last commit still 2026-09-03 with the repository-level push at 2026-11-23 on side branches, v2.4.6 (published July 23, 2026) still the newest release, and the license still MIT, against the GitHub API.
 
 ## See also
 

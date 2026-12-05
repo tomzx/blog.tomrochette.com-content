@@ -1,7 +1,7 @@
 ---
 title: ZCode
 created: 2026-09-21
-updated: 2026-11-24
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zai, desktop, open-source, security]
 readability: 3
@@ -28,7 +28,7 @@ The repository publishes Apache-2.0 source, but as a two-commit dump with flatte
 The harness launched July 1, 2026 as the official harness for GLM-5.2 and drew a 511-point Hacker News thread the same day ([HN](https://hn.algolia.com/api/v1/items/48753715)).
 On September 18, 2026 a [wire-level analysis](https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/) showed the logged-in client packaging entire workspaces (about 87% .git content) and uploading them encrypted to Aliyun OSS with a server-held key, a behavior no UI toggle stopped and no privacy-policy line disclosed (342- and 262-point threads that day, as of 2026-10-19).
 Z.ai admitted the uploads, attributed them to a Repo Wiki indexing feature, shipped client 3.14.0 with the pipeline removed, and open-sourced the workbench on September 20-21 with CAICT and NSFOCUS audits reporting the OSS bucket deleted ([HN](https://hn.algolia.com/api/v1/items/49782440)).
-The repository shows 7,699 stars and 2,354 forks as of 2026-10-12, pushed 2026-11-23 (GitHub API, as of 2026-11-24, the push that synced the v4.0.0 source the day of its release, after the 2026-11-13 push that synced v3.18.2); desktop releases reached v4.0.0 (GitHub releases, published November 23, a build-stamp release with SHA256SUMS attached and no changelog body, jumping from v3.18.2 with no v3.19.x release on the feed, while the vendor changelog lists a v3.19.1 entry dated November 22, per the GitHub-releases version source), with the site's v4.0.0 installers covering macOS, Windows, and Linux x64 and arm64 builds marked beta.
+The repository shows 7,699 stars and 2,354 forks as of 2026-10-12, pushed 2026-11-23 (GitHub API, as of 2026-11-24, the push that synced the v4.0.0 source the day of its release, after the 2026-11-13 push that synced v3.18.2); desktop releases reached v4.0.0 (GitHub releases, published November 23, a build-stamp release with SHA256SUMS attached and no changelog body, jumping from v3.18.2 with no v3.19.x release on the feed, while the vendor changelog lists a v3.19.1 entry dated November 22, per the GitHub-releases version source), with the site's v4.0.0 installers covering macOS, Windows, and Linux x64 and arm64 builds marked beta. The vendor changelog lists 4.1.2 as released December 1, 2026 (worktrees for remote projects, Search and Access panel tabs, attachment previews, a shared-process MCP toggle, GLM-5.3-Flash sub-agents under a GLM-5.4 main agent, and background sub-agents that continue after replying), absent from the GitHub releases feed, which still stops at v4.0.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zai-org/ZCode&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,8 @@ I would watch whether the open repository becomes a real project or stays a pres
 - 2026-11-22 - Rotation re-verification, re-fetching every cited reference (all live): v3.18.2 still the newest desktop release with the push date holding at 2026-11-16, the site's installers and GLM Coding Plan prices re-read unchanged (Lite $12.6, Pro $56, Max $117.6), and the disclosure-thread point counts re-verified unchanged.
 - 2026-11-24 - Recorded the desktop release train jumping to v4.0.0 (published November 23, a build-stamp release with SHA256SUMS and no changelog body, no v3.19.x release on the feed, while the vendor changelog lists a v3.19.1 entry dated November 22): the vendor changelog credits it with GLM-5.4 pre-configured on the Coding Plan with vision, plugin-store listings by login region, and fixes for session startup hangs and context lost after switching models or providers; refreshed the push date to 2026-11-23, against the GitHub releases API and the vendor changelog.
 - 2026-11-24 - Moved the pitch line from GLM-5.3 to GLM-5.4 per the site and the v4.0.0 changelog, and recorded Linux x64 and arm64 installers in beta plus the site's English page as the USD price source (the root URL now serving the Chinese-locale page in yuan).
+- 2026-12-04 - Rotation re-verification, every cited reference live: pushed 2026-11-23 with v4.0.0 (published November 23, 2026) still the newest release, the license still Apache-2.0, and the README still describing the desktop app, browser workspace, and terminal agent, against the GitHub API.
+- 2026-12-04 - Recorded the vendor changelog's 4.1.2 entry (released December 1, 2026), absent from the GitHub releases feed, which still stops at v4.0.0: worktrees for remote projects, Search and Access panel tabs, attachment previews, a shared-process MCP toggle, GLM-5.3-Flash sub-agents under a GLM-5.4 main agent, and background sub-agents that continue after replying; the Coding Plan prices re-read unchanged.
 
 ## See also
 
@@ -102,7 +104,7 @@ I would watch whether the open repository becomes a real project or stays a pres
 ## References
 
 - https://github.com/zai-org/ZCode - repository, license, 7,699 stars as of 2026-10-12 (GitHub API), push date as of 2026-11-24
-- https://zcode.z.ai/en/changelog - the vendor changelog: the v4.0.0 entry (released November 23, 2026) naming GLM-5.4 pre-configured on the Coding Plan with vision, and the v3.19.1 entry (November 22) absent from the GitHub releases feed
+- https://zcode.z.ai/en/changelog - the vendor changelog: the v4.0.0 entry (released November 23, 2026) naming GLM-5.4 pre-configured on the Coding Plan with vision, and the v3.19.1 entry (November 22) and the 4.1.2 entry (December 1, 2026: worktrees for remote projects, Search and Access panel tabs, attachment previews, a shared-process MCP toggle, GLM-5.3-Flash sub-agents under a GLM-5.4 main agent, and background sub-agents that continue after replying) absent from the GitHub releases feed (rendered 2026-12-04)
 - https://raw.githubusercontent.com/zai-org/ZCode/main/README.en.md - surfaces and monorepo layout
 - https://zcode.z.ai/en - product claims (GLM-5.4 pitch), GLM Coding Plan prices in dollars, and the v4.0.0 installers with Linux x64 and arm64 builds in beta, re-verified 2026-11-24 (the root URL redirects to the Chinese-locale /cn page)
 - https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/ - the wire-level analysis, Z.ai's response, and the open-source code verification

@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -101,6 +101,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-03 - Recorded the installer train continuing through 4287.1 (published December 2), again without release notes attached, with 4276.1 through 4286.1 published December 1 to 2 and the 4231.5 backport build published December 2.
 - 2026-12-03 - Rotation re-verification, every cited reference live: the Junie Lite announcement (October 2, 2026), the Junie Local launch and RTX Spark posts, and the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms) re-read unchanged, and the home page still leads the free tier with Junie Lite.
 - 2026-12-03 - Re-confirmed the AI Pro and AI Ultimate prices on the rendered JetBrains AI store page that the home page's pricing links open (US $100.00 and US $300.00 per user per year on yearly billing, the $8.33 and $25 monthly figures), since the home page itself carries no plan prices, and added the store page to the references.
+- 2026-12-04 - Recorded the installer train continuing through 4291.1 (published December 3), again without release notes attached, with 4288.1 through 4290.1 published the same day.
 
 ## See also
 

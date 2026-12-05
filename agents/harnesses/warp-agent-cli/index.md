@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-12-03
+updated: 2026-12-04
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -36,7 +36,7 @@ Vendor traction is real: the terminal repository counts about 65.5k stars as of 
 </picture>
 
 The CLI itself ships as a managed binary with no separate public repository.
-Its release notes ride the terminal's changelog at docs.warp.dev rather than GitHub: the CLI-named entries run from August 13 to September 16, 2026 (an inline `/usage` command showing plan, credit usage, and billing links on August 19, validated file-backed custom inference endpoints shared with the terminal on September 2), none since, while the terminal train itself reached v0.2026.11.18.08.17 on November 19, 2026 and the GitHub releases feed stops at its June 2026 tags.
+Its release notes ride the terminal's changelog at docs.warp.dev rather than GitHub: the CLI-named entries run from August 13 to September 16, 2026 (an inline `/usage` command showing plan, credit usage, and billing links on August 19, validated file-backed custom inference endpoints shared with the terminal on September 2), none since, while the terminal train itself reached v0.2026.12.02.08.21 on December 2, 2026 (the changelog section dated December 3) and the GitHub releases feed stops at its June 2026 tags.
 Warp has also opened a Factories line: factories-as-code cloud software factories (factory.yaml defining repos, agents, models, and approval gates) with evals, benchmarks, and self-improvement loops, now in early access with published pricing (pay-as-you-go factory usage at a 20% markup with no subscription, factory credits inside the Build, Max, and Business tiers) and up to $10,000 in free usage for select teams as of 2026-09-22; on 2026-12-01 the page still asked for early-access requests but no longer carried the markup or the free-usage figures, offering a call with a Factories specialist and free credits to teams of ten or more instead.
 The line has one field report: WarpBench (September 2, 2026), a 30-task internal benchmark built by replaying Warp's own past factory runs, tested Opus 5, GPT-5 Sol, Gemini 3.7, Grok 4.6, and GLM 5.3 Flash on the Warp Agent harness and cut Warp's internal factory cost per completed PR from about $80 to about $30, with merge rate flat and internal task-compliance scores up from 69% to 87%, before a broader run promoted GPT-5.6 Sol to default implementation agent.
 The benchmark run itself cost $2,130.57, and the $80-to-$30 figure is unreplicated vendor self-report, which third-party coverage flags as still needing outside proof.
@@ -102,6 +102,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-01 - Rotation re-verification, re-fetching every cited reference (all live): the newest feed tags remain the June 2026 prereleases and the default branch was pushed 2026-12-01.
 - 2026-12-01 - Recorded where the CLI's release notes live: the terminal changelog at docs.warp.dev, its last CLI-named entry on September 16, 2026 (the inline `/usage` command on August 19, validated custom inference endpoints shared with the terminal on September 2), with the terminal train at v0.2026.11.18.08.17 (November 19) while the GitHub feed stops at its June tags; the docs' last-updated date moved to November 30, and the Factories page no longer carries the 20 percent markup or the $10,000 free-usage figures.
 - 2026-12-03 - Rotation re-verification: the terminal changelog at docs.warp.dev re-read, its newest entry still v0.2026.11.18.08.17 (November 19, 2026) and its last Agent CLI-named entry still September 16, 2026 (the startup stop when team metadata cannot be refreshed), so the release chain is unchanged.
+- 2026-12-04 - Recorded the terminal train reaching v0.2026.12.02.08.21 (December 2, 2026), the changelog's newest section, with its last Agent CLI-named entry still September 16, 2026 (v0.2026.09.16.08.27) and the GitHub feed still stopped at its June tags.
 
 ## See also
 
@@ -117,7 +118,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - https://www.warp.dev/pricing - tiers, credits, and enterprise features, re-checked 2026-11-20
 - https://docs.warp.dev/agents/cli - CLI overview and documentation structure
 - https://docs.warp.dev/agents/cli/quickstart.md - install methods, account requirement, self-update behavior
-- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: Warp Agent CLI items from August 13 to September 16, 2026 and the terminal train through v0.2026.11.18.08.17 (November 19, 2026), read 2026-12-01 and re-read unchanged 2026-12-03
+- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: Warp Agent CLI items from August 13 to September 16, 2026 and the terminal train through v0.2026.12.02.08.21 (December 2, 2026), read 2026-12-01 and re-read unchanged 2026-12-03
 - https://github.com/warpdotdev/warp - codebase state, AGPL-3.0 license, stars as of 2026-10-11
 - https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude - Anthropic's account of Warp's agent engineering
 - https://news.ycombinator.com/item?id=49171766 - launch thread, 111 points, community reception
