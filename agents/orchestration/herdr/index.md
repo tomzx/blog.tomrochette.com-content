@@ -1,7 +1,7 @@
 ---
 title: herdr
 created: 2026-10-10
-updated: 2026-11-27
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal-multiplexer, rust, agent-automation, session-persistence]
 readability: 3
@@ -29,6 +29,9 @@ The ecosystem around it is small but real: the vendor's separate engine reposito
 The record above stops at the TUI repository, and the product has since become two: the Herdr TUI (this note's subject, its releases ending at v0.9.5 of 2026-10-14 with the default branch's latest commit on 2026-11-19) and the Herdr desktop app, a separate program built on the herdr-core runtime (`hc`) that shares no agents with the TUI (herdr.dev, fetched 2026-11-27).
 The app's changelog runs 0.1.12 (2026-11-02, agents on macOS running fully apart from the app), 0.1.16 (2026-11-14, a warning when a remote Linux machine would stop agents on disconnect, needing herdr-core 0.1.21), 0.1.17 (2026-11-22), and 0.1.18 (2026-11-24, closing a tab no longer ending agents started with `--outlive-parent`), with SSH machines, Tailscale included, joined through `hc machine add` and their agents kept running while the laptop sleeps; herdrdev/herdr-app shows 3,567 stars as of 2026-11-27 and herdr-core was pushed 2026-11-26 (GitHub API).
 The Hacker News footprint is the category's largest: a 404-point, 178-comment thread in July 2026, a 281-point YC announcement thread in August, and a 166-point launch thread in June.
+
+Six third-party clients surfaced by the agent-clients walk extend the same ecosystem, all as of 2026-12-05 (GitHub API): shepherdr (eliasstravik/shepherdr, 1,200 stars, MIT), a different repository from Sheprd, runs coding agents across machines from a phone, tablet, or desktop; herdr-reviewr (persiyanov/herdr-reviewr, 1,047 stars, MIT) reviews a diff in a terminal pane and sends the comments back to the agent; and herdr-annotate (plannotator/herdr-annotate, 814 stars, MIT) annotates terminal text and agent replies.
+herdr-remote (dcolinmorgan/herdr-remote, 458 stars) and herdr-mobile-relay (0cv/herdr-mobile-relay, 397 stars), both under licenses GitHub cannot assert, monitor and approve agents from a phone, and herdr-board (nelsonPires5/herdr-board, 201 stars, no license file) is a kanban of prompts dispatched to agents.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=herdrdev/herdr&type=date&theme=dark&legend=top-left" />
@@ -80,6 +83,7 @@ My disagreeable claim: **herdr is the first column in this category whose produc
 - 2026-11-12 - Rotation re-verification (every cited URL re-fetched live: repo API, README, releases, both docs pages, both blog posts, HN search, herdr-core, herduck); no factual drift, the default branch's latest commit still 2026-10-29 with later repository pushes on side branches, v0.9.5 still the latest stable.
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo API, README, releases, both docs pages, both blog posts, the HN search and thread, herdr-core, herduck); no drift, v0.9.5 (2026-10-14) still the latest release and the default branch quiet since 2026-10-29.
 - 2026-11-27 - Recorded the two-product split the note was missing (the Herdr desktop app on herdr-core, its changelog at 0.1.18 of 2026-11-24 with agents outliving the app since 0.1.12 and remote machines through `hc machine add`; herdr-app at 3,567 stars as of 2026-11-27) beside the TUI's v0.9.5 release record, and folded Sheprd (sheprd-labs/sheprd, 2,385 stars as of 2026-11-27), the unaffiliated Rust and GPUI desktop client, into Compared to on the derivatives-and-clients ruling.
+- 2026-12-05 - Recorded six third-party Herdr clients and derivatives from the agent-clients walk (shepherdr, herdr-reviewr, herdr-annotate, herdr-remote, herdr-mobile-relay, herdr-board) in Status as ecosystem evidence, with stars as of 2026-12-05.
 
 ## See also
 
@@ -108,3 +112,9 @@ My disagreeable claim: **herdr is the first column in this category whose produc
 - https://herdr.dev/ - the homepage naming the TUI and the desktop app as separate programs that share no agents, fetched 2026-11-27
 - https://github.com/sheprd-labs/sheprd - the unaffiliated desktop client: backends, platforms, and the unaffiliated notice, as of 2026-11-27
 - https://news.ycombinator.com/item?id=48756578 - the 404-point thread, the "exactly like tmux" critique, and the zmx counterpoint
+- https://api.github.com/repos/eliasstravik/shepherdr - shepherdr: description, stars, forks, license, and push date, as of 2026-12-05
+- https://api.github.com/repos/persiyanov/herdr-reviewr - herdr-reviewr: description, stars, forks, license, and push date, as of 2026-12-05
+- https://api.github.com/repos/plannotator/herdr-annotate - herdr-annotate: description, stars, forks, license, and push date, as of 2026-12-05
+- https://api.github.com/repos/dcolinmorgan/herdr-remote - herdr-remote: description, stars, forks, license, and push date, as of 2026-12-05
+- https://api.github.com/repos/0cv/herdr-mobile-relay - herdr-mobile-relay: description, stars, forks, license, and push date, as of 2026-12-05
+- https://api.github.com/repos/nelsonPires5/herdr-board - herdr-board: description, stars, license, and push date, as of 2026-12-05

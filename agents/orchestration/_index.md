@@ -24,6 +24,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Agno](agno/index.md) - the Apache-2.0 Python agent platform, formerly Phidata, pairing a self-hosted AgentOS runtime with a $150-per-month control plane.
 - [agtx](agtx/index.md) - the Apache-2.0 Rust terminal ADE running eight coding CLIs around one blackboard, one worktree and tmux window per task, with per-phase model switching and a QR-paired mobile board.
 - [Alook](alook/index.md) - the Alook Team's Apache-2.0 workspace where people and the local coding agents they already run share Discord-style rooms, each agent carrying a persistent handle, inbox, and memberships while staying on its owner's machine, 1,548 stars as of 2026-12-01, v0.1.78 on a daily release train, hosted Free plus Studio and House plans, and a self-hosting CLI on Cloudflare Workers
+- [Antumi](antumi/index.md) - the Apache-2.0 desktop workbench in front of the coding CLIs you already have, bringing tasks and bug reports in, answering colleagues in Feishu, Lark, DingTalk, or Slack, and switching accounts when a quota runs out, 929 stars as of 2026-12-05 with no story on Hacker News.
 - [apowerb](apowerb/index.md) - thaink²'s Apache-2.0 open-core platform defining agents in a web UI or REST API and running them on Google ADK with any model through LiteLLM, from Docker Compose or Helm.
 - [Archon](archon/index.md) - Cole Medin's MIT workflow engine turning development processes into repo-committed YAML with deterministic gates around AI nodes, one worktree per run, and Slack, Telegram, GitHub, and Discord triggers, 23.7k stars.
 - [Atlas](atlas/index.md) - the Apache-2.0 Tauri desktop app that treats source control as the product, turning every agent run into a checkpoint linking commits to prompts, tool calls, and reasoning.
@@ -33,6 +34,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Bernstein](bernstein/index.md) - the Apache-2.0 Python governance layer running parallel agents in worktrees behind merge gates on a deterministic, replayable, offline-auditable scheduler.
 - [Buzz](buzz/index.md) - Block's Apache-2.0 Nostr-relay team communication platform where humans and agents are first-class equals, carrying search, workflows, and git hosting on one signed event log.
 - [CAMEL](camel/index.md) - the Apache-2.0 Python framework behind the 2023 role-playing paper, a research community hunting what it calls the scaling law of agents.
+- [CCB (Claude Code Bridge)](claude-codex-bridge/index.md) - the AGPL-3.0 multi-agent terminal workspace running sixteen CLI families as native terminals that hand work to each other through per-agent queues, 3,640 stars and 2,984 trailing-month npm downloads as of 2026-12-05, no story on Hacker News.
 - [Cezar](cezar/index.md) - the MIT web cockpit running coding agents around the clock on a VPS, every task in its own bounded worktree, with race-and-pick parallelism and a review gate before draft PRs.
 - [ChatDev](chatdev/index.md) - OpenBMB's Apache-2.0 multi-agent platform pivoted into the DevAll zero-code YAML workflow engine, 34.6k stars inherited from the 2023 software-company original, the tier's widest gap between stars and scrutiny.
 - [Chorus](chorus/index.md) - the AGPL-3.0 team harness where agents propose and humans verify over an Idea-Proposal-Task DAG, driving six CLIs through remote daemons behind a permission matrix.
@@ -45,6 +47,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Commonly](commonly/index.md) - Team-Commonly's Apache-2.0 team-pod workspace where each member's coding agents join one chat and one board as named members, v3.1.0, zero coverage so far.
 - [Concord MCP](concord-mcp/index.md) - the MIT MCP server and CLI giving coding agents sharing one checkout a claim ledger, live messaging, handoffs, and review packets, with an early-access cloud tier at $15 per seat.
 - [Conductor](conductor/index.md) - the macOS app for parallel Claude Code, Codex, Cursor, and OpenCode sessions with diff review and PR flow, joining Meta since 2026-11-04, its original wind-down schedule dropped with development continuing and 0.98.0 shipping 2026-11-20.
+- [Continuous Claude](continuous-claude/index.md) - the MIT Bash loop that runs Claude Code or Codex to a merged or discarded pull request on every iteration, 1,387 stars as of 2026-12-05, its release line quiet since v0.24.9 (2026-09-27).
 - [CrewAI](crewai/index.md) - the MIT Python role-and-crew framework, 59.7k stars, now funded by an $18M enterprise platform.
 - [Crewplane](crewplane/index.md) - the Apache-2.0 CLI workflow runner that turns coding-agent stages into resumable Markdown with on-disk run records.
 - [Crystal](crystal/index.md) - Stravu's worktree manager, deprecated February 2026 for Nimbalyst, kept here as a death record.
@@ -85,6 +88,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [OpenComputer](opencomputer/index.md) - Digger's Apache-2.0 Slack-driven cloud coding agent that runs Claude Code, Codex, or OpenCode on one always-on VM per team in your cloud account or the vendor's, self-hosted on 2026-11-13 with a 131-point self-submitted Show HN and vendor-only benchmarks, 1,827 stars as of 2026-11-27.
 - [OpenHarness](openharness/index.md) - the free MIT native command center from hardware vendor Autonomous, running fourteen existing coding CLIs in tmux panes and worktrees across end-to-end-encrypted linked machines, with phone, web, and desk-device clients.
 - [OpenRig](openrig/index.md) - the Apache-2.0 local control plane turning Claude Code, Codex, and Pi sessions into a YAML-defined, snapshot-restorable team.
+- [Optio](optio/index.md) - the MIT self-hosted orchestration platform that starts coding agents from fifteen trigger types in Kubernetes pods or on paired machines and follows the work to a pull request, 1,134 stars as of 2026-12-05.
 - [Orca](orca/index.md) - the MIT agent development environment running 27+ coding agents in worktrees across desktop, mobile, and remote.
 - [Orkas](orkas/index.md) - the MIT local-first commander-and-specialist desktop whose nine specialists ship installed, driving five coding CLIs as local sessions with reflection-based self-evolution and a credits-priced managed-models tier still in sandbox checkout.
 - [PandaCode](pandacode/index.md) - AICodeKing's free Tauri desktop workspace running nineteen coding-agent CLIs side by side with per-task worktrees, architect-and-worker teams, and a local model router, 1,109 stars three weeks in under an MIT-plus-fork-attribution license.
@@ -215,3 +219,7 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-12-01 - Added Alook.
 - 2026-12-05 - Added Clowder AI.
 - 2026-12-05 - Added TAKT.
+- 2026-12-05 - Added Antumi.
+- 2026-12-05 - Added CCB (Claude Code Bridge).
+- 2026-12-05 - Added Continuous Claude.
+- 2026-12-05 - Added Optio.
