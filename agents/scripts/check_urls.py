@@ -8,23 +8,51 @@ adds a few hundred bytes instead of page bodies.
 
 Usage:
   agents/scripts/check_urls.py URLS_FILE [URLS_FILE ...]
+  agents/scripts/check_urls.py NOTE.md [NOTE.md ...]
   agents/scripts/check_urls.py --urls-file - < urls.txt
   agents/scripts/check_urls.py https://example.com/a https://example.com/b
 
-  URLS_FILE holds one URL per line; comments (#) and blanks are skipped.
-  Or pass URLs as arguments, or pipe them on stdin with `-`.
+  URLS_FILE holds one URL per line. A markdown note or any other text file
+  works too: every http(s) URL in it is checked, so a rotation slice is one
+  call over its note files. Lines starting with # are skipped. Or pass URLs
+  as arguments, or pipe text on stdin with `-`.
 
 Output: `status<TAB>url` per URL on stdout, sorted by status then URL, plus a
 one-line summary on stderr. Status is the final HTTP code after redirects, or
 `ERR` when the request failed and `DEAD` for 404/410.
 """
-import argparse, sys
+import argparse, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 DEAD = {404, 410}
+URL_RE = re.compile(r"https?://[^\s<>\"'`\[\]|]+")
+TRAILING = ".,;:!?'\""
+
+
+def tidy(url):
+    """Drop the sentence punctuation and unbalanced closing brackets a prose line leaves on a URL."""
+    while url:
+        last = url[-1]
+        unbalanced = (last == ")" and url.count(")") > url.count("(")) or \
+                     (last == "]" and url.count("]") > url.count("["))
+        if last in TRAILING or unbalanced:
+            url = url[:-1]
+        else:
+            break
+    return url
+
+
+def urls_in(text):
+    """Every URL in a piece of text, one per line; lines starting with # are comments."""
+    out = []
+    for line in text.splitlines():
+        if line.strip().startswith("#"):
+            continue
+        out.extend(tidy(m.group(0)) for m in URL_RE.finditer(line))
+    return out
 
 
 def collect(files, args, use_stdin):
@@ -33,16 +61,16 @@ def collect(files, args, use_stdin):
         if path == "-":
             use_stdin = True
             continue
-        with open(path, encoding="utf-8") as f:
-            for line in f:
-                s = line.strip()
-                if s and not s.startswith("#"):
-                    urls.append(s)
+        if URL_RE.fullmatch(path):
+            urls.append(path)
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                urls.extend(urls_in(f.read()))
+        except OSError as e:
+            sys.exit(f"not a file or a URL: {path} ({e.strerror})")
     if use_stdin and not sys.stdin.isatty():
-        for line in sys.stdin:
-            s = line.strip()
-            if s and not s.startswith("#"):
-                urls.append(s)
+        urls.extend(urls_in(sys.stdin.read()))
     seen, out = set(), []
     for u in urls:
         if u not in seen:
