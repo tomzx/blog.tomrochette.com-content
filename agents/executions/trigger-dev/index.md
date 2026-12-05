@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -20,12 +20,12 @@ Trigger.dev is an Apache-2.0 developer platform where you write agent and workfl
 You write tasks in a `trigger` folder of your codebase, deploy them with the CLI, and Trigger.dev runs them with no timeouts, automatic retries, queues, and per-run observability.
 Triggering comes from your backend code (`tasks.trigger()`), from other tasks (`triggerAndWait`), from batches of up to 1,000 runs, from durable cron schedules with IANA timezones, and, since 2026-10-26, from inbound webhooks in public beta.
 The agents story is code, not canvas: documented guides cover the Vercel AI SDK and the Claude Agent SDK, and chat agents stream to your frontend with human-in-the-loop tool approvals.
-It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.1 (December 2).
+It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.3 (December 4).
 
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,557 forks as of 2026-12-04, pushed 2026-12-04, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,559 forks as of 2026-12-05, pushed 2026-12-04, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -55,7 +55,7 @@ v4.9.0 (2026-12-01) changes a default in a minor cut: sandbox tasks restrict out
 
 ## Pricing
 
-Cloud plans bill a monthly base plus usage: Free at $0 with $5 monthly credits, 20 concurrent runs, and 10 schedules; Hobby at $10/month with $10 credits and 50 concurrent runs; Pro at $50/month with $50 credits, 200+ concurrent runs, and 1,000+ schedules; Enterprise custom (as of 2026-10-20).
+Cloud plans bill a monthly base plus usage: Free at $0 with $5 monthly credits, 20 concurrent runs, and 10 schedules; Hobby at $10/month with $10 credits and 50 concurrent runs; Pro at $50/month with $50 credits, 200+ concurrent runs, and 1,000+ schedules; Enterprise custom (as of 2026-12-05).
 Usage bills per second of compute by machine size (Micro at $0.0000169 per second to Large 2x at $0.00068) plus $0.000025 per run invocation, and checkpointed waits do not count toward compute.
 Self-hosting the Apache-2.0 platform is free but unsupported and, per the caution above, without checkpoints.
 
@@ -96,6 +96,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-11-29 - Fully re-verified in rotation with every cited URL re-fetched: the pricing tiers (Free $0, Hobby $10, Pro $50, Enterprise custom, per-second compute from $0.0000169 to $0.00068 plus $0.000025 per run) re-verified unchanged with no new price-history row, the self-hosted cloud-only feature table (checkpoints, warm starts, auto-scaling) and the v3 end-of-life cliff, the trigger surface (batches to 1,000, delays, TTLs, idempotency keys, debounce), the cron timezone and window behavior with the free-plan hourly floor, the public-beta webhooks launch page (more than 40 providers, signature checks, duplicate detection, up to 25 agents per event), the v4.8.9 ClickHouse retention change, and the three HN launch threads (162, 745, and 172 points) all re-confirmed; the release train re-confirmed unchanged (v4.8.10 of 2026-11-23 still the newest cut) and the counters refreshed after the 2026-11-28 push (1,540 to 1,553 forks).
 - 2026-12-02 - Recorded v4.9.0 (2026-12-01): sandbox tasks restrict outbound network access by default, with `sandbox.network` as the opt-in, added to the self-hosting caution; the counters refreshed (1,556 forks, pushed 2026-12-02).
 - 2026-12-04 - Recorded v4.9.1 (2026-12-02), which adds Secret Proxy support to `trigger env set` (a task sees only a placeholder, swapped into the request headers allowed for that secret), moving the current-version claim from v4.9.0 (December 1); the counters refreshed (1,557 forks, pushed 2026-12-04).
+- 2026-12-05 - Recorded v4.9.2 and v4.9.3 (both 2026-12-04), moving the current-version claim from v4.9.1 (December 2): v4.9.2 lets `dev`, `env`, `runs`, `tasks trigger`, and other CLI commands take an environment API key in `TRIGGER_ACCESS_TOKEN` so they run without a personal login, and v4.9.3 adds `trigger.dev dev list` plus server-side changes (scheduled fires reading a cached environment lookup, and per-member storage paths in development environments); the plan tiers and compute rates re-verified unchanged, so no price-history row; the counters refreshed (1,557 to 1,559 forks, pushed 2026-12-04).
 
 ## See also
 
@@ -107,10 +108,12 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 ## References
 
 - https://github.com/triggerdotdev/trigger.dev - repository scale, Apache-2.0 license, deployment model, as of 2026-10-13 (counters verified via the GitHub API the same run)
-- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,557 forks, pushed 2026-12-04, created 2022-11-30; re-verified 2026-12-04) and the Apache-2.0 license
-- https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.9.1 release (2026-12-02, re-fetched 2026-12-04, its notes adding Secret Proxy support to `trigger env set`, where a task sees only a placeholder that is swapped into the request headers allowed for that secret) above the helm-v4.9.1 tag, the v4.9.0 release (2026-12-01, its notes highlighting restricted-by-default outbound network access for sandbox tasks), the helm-v4.9.0 tag, and the v4.8.10 and v4.8.9 releases (both 2026-11-23, the page interleaving the helm tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches
+- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,559 forks, pushed 2026-12-04, created 2022-11-30; re-verified 2026-12-05) and the Apache-2.0 license
+- https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.9.3 and v4.9.2 releases (both 2026-12-04, interleaved with their helm tags, re-fetched 2026-12-05) above the v4.9.1 release (2026-12-02, its notes adding Secret Proxy support to `trigger env set`, where a task sees only a placeholder that is swapped into the request headers allowed for that secret) above the helm-v4.9.1 tag, the v4.9.0 release (2026-12-01, its notes highlighting restricted-by-default outbound network access for sandbox tasks), the helm-v4.9.0 tag, and the v4.8.10 and v4.8.9 releases (both 2026-11-23, the page interleaving the helm tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches
+- https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.2 - the v4.9.2 release notes: `dev`, `dev archive`, `env`, `runs`, `tasks trigger`, `webhooks secret`, and `report` now accept an environment API key in `TRIGGER_ACCESS_TOKEN`, so they run without a personal login (fetched via the API 2026-12-05)
+- https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.3 - the v4.9.3 release notes: `trigger.dev dev list` for active dev branches, and server changes (scheduled fires reading a cached environment lookup, per-member storage paths in development environments) (fetched via the API 2026-12-05)
 - https://trigger.dev/ - product surface, the agents pitch, the Apache-2.0 and self-hosting statements (re-fetched 2026-11-24: the Webhooks beta changelog banner has left the page, Webhooks now appears as a product surface, and the API Hero Ltd company footer is still there)
-- https://trigger.dev/pricing - plan tiers, per-second machine rates, and the per-run invocation fee, as of 2026-10-11 (tiers re-verified unchanged 2026-11-24)
+- https://trigger.dev/pricing - plan tiers, per-second machine rates, and the per-run invocation fee, as of 2026-10-11 (tiers and compute rates re-verified unchanged 2026-12-05)
 - https://trigger.dev/docs/triggering - trigger functions, batches, delays, TTLs, idempotency keys, and debounce (re-fetched 2026-11-24)
 - https://trigger.dev/docs/tasks/scheduled - cron schedules, IANA timezones, load-spreading windows, and the free-plan hourly floor (re-fetched 2026-11-24)
 - https://trigger.dev/docs/self-hosting/overview - the self-hosted feature gap (no checkpoints, warm starts, or auto-scaling) and v3 end of life, the vendor's own table (critical source, re-fetched 2026-11-24)

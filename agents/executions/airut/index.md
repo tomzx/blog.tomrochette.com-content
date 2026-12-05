@@ -1,7 +1,7 @@
 ---
 title: Airut
 created: 2026-10-11
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, email, slack, claude-code, self-hosted]
 readability: 3
@@ -25,8 +25,8 @@ A companion `airut-sandbox` CLI and `airutorg/sandbox-action` extend the same co
 ## Status
 
 **Young, active, and nearly invisible.**
-84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-12-04 (GitHub API), created 2026-02-03 and pushed 2026-12-03, with the default branch's latest commit the same day's dependency bump (#717), after the 2026-11-26 ed25519-sha256 DKIM signature verification (#716), a further hardening of the same email surface the 0.28.0 release tightened.
-PyPI carries 0.28.0 (published 2026-11-12), the first release since 0.27.1 and a security-focused one (a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 354 downloads in the trailing month (as of 2026-12-04).
+84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-12-05 (GitHub API), created 2026-02-03 and pushed 2026-12-03, with the default branch's latest commit the same day's dependency bump (#717), after the 2026-11-26 ed25519-sha256 DKIM signature verification (#716), a further hardening of the same email surface the 0.28.0 release tightened.
+PyPI carries 0.28.0 (published 2026-11-12), the first release since 0.27.1 and a security-focused one (a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 363 downloads in the trailing month (as of 2026-12-05).
 The community footprint is three self-posted Show HN threads (2, 1, and 2 points, zero comments, February through March 2026), so there is no independent coverage or adoption evidence, and that absence is itself the signal for a project with this much documentation depth.
 
 <picture>
@@ -93,11 +93,11 @@ My disagreeable claim: at 84 stars this is the least proven member of the catego
 ## References
 
 - https://github.com/airutorg/airut - repository, 84 stars as of 2026-10-11, MIT license, description, as of 2026-10-11 (re-fetched 2026-11-07)
-- https://api.github.com/repos/airutorg/airut - exact counters (84 stars as of 2026-11-05, 3 forks, 1 open issue, pushed 2026-12-03 with the default branch's head the same day, created 2026-02-03; re-verified 2026-12-04)
+- https://api.github.com/repos/airutorg/airut - exact counters (84 stars as of 2026-11-05, 3 forks, 1 open issue, pushed 2026-12-03 with the default branch's head the same day, created 2026-02-03; re-verified 2026-12-05)
 - https://api.github.com/repos/airutorg/airut/releases?per_page=2 - the release train: v0.28.0 (2026-11-12, the security-focused cut described in its release notes) above v0.27.1 (2026-10-24), as of 2026-11-18
 - https://raw.githubusercontent.com/airutorg/airut/main/README.md - the channel model, sandbox architecture, scheduled tasks, dashboard, CI sandbox action, and the dogfooding claim (re-fetched 2026-11-18)
 - https://pypi.org/pypi/airut/json - the PyPI package at 0.28.0, "Sandboxed Claude Code over email and Slack" (re-fetched 2026-11-18)
-- https://pypistats.org/api/packages/airut/recent - 354 trailing-month downloads (as of 2026-12-04)
+- https://pypistats.org/api/packages/airut/recent - 363 trailing-month downloads (as of 2026-12-05)
 - https://airut.org - the project site: the message-to-deploy pitch and the surrogate-credential walkthrough (re-fetched 2026-11-18)
 - https://hn.algolia.com/api/v1/search?query=airut&tags=story - the three self-posted Show HN threads (2, 1, and 2 points, zero comments), the footprint record as of 2026-11-18 (re-fetched)
 - https://news.ycombinator.com/item?id=46947714 - the first Show HN thread, "Sandboxed Claude Code sessions over email" (2026-02-09, 2 points, zero comments, re-fetched 2026-11-18)
