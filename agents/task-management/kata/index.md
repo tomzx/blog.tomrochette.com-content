@@ -1,7 +1,7 @@
 ---
 title: Kata
 created: 2026-10-11
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, local-first, cli, mcp, open-source]
 readability: 3
@@ -26,9 +26,9 @@ Kenn Software LLC maintains it under MIT, with documentation at katatracker.com.
 ## Status
 
 Active and on a steady release cadence.
-As of 2026-12-04: 464 stars (as of 2026-10-14), 61 forks, 118 open issues and pull requests, created 2026-04-30, pushed 2026-12-04, latest release v0.24.0 on 2026-11-27, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
+As of 2026-12-05: 464 stars (as of 2026-10-14), 62 forks, 125 open issues and pull requests, created 2026-04-30, pushed 2026-12-05, latest release v0.24.0 on 2026-11-27, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
 v0.24.0 (2026-11-27) got hub changes to direct spokes in milliseconds through held event watches instead of waits of up to 30 seconds, let a replica that joined through a credential provider switch between read_only and collaborate by editing its intent, kept a catalog daemon's bearer token in an owner-only token file, linked issues across projects that share an audience, and reworked the web UI: a resizable sidebar replacing the desktop top bar with the theme choice in Settings, the task list kept in view beside the open task with column sorting and resizing, a task edited in its own view with a Won't do completion, and a project pick in the New task dialog.
-Main carries an unreleased block since v0.24.0 (changelog last edited 2026-12-01): members choose which company cron jobs their own adapters execute (spoke and relay daemons defaulting to `none`, an upgrade requirement for operators who run jobs locally), cron schedule presets in the TUI job form, one batched read of every active project's aliases on daemon API 0.77.0 or newer, and `kata notify --no-replace` and `--clear --if-from <actor>` for requests a recipient still holds.
+Main carries an unreleased block since v0.24.0 (the changelog folded the block into a 0.25.0 section dated 2026-12-04, with no tag as of 2026-12-05, and main has since added, outside the changelog, a search that follows a shared embedding server listing Kata, the embedding provider in search status, and host principals in close history): members choose which company cron jobs their own adapters execute (spoke and relay daemons defaulting to `none`, an upgrade requirement for operators who run jobs locally), cron schedule presets in the TUI job form, one batched read of every active project's aliases on daemon API 0.77.0 or newer, and `kata notify --no-replace` and `--clear --if-from <actor>` for requests a recipient still holds.
 Merged since 2026-12-02 and still unreleased: a default time zone and backups set in Settings, agent-hook install and uninstall previews with `--dry`, federation fixes (relay search artifacts fetched sixteen at a time, a refused runner lease retried, a spoke reported ahead of a restored hub), non-blocking daemon startup during Postgres migrations, and two DOMPurify security updates.
 
 <picture>
@@ -97,6 +97,7 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - 2026-11-29 - Recorded v0.24.0 (2026-11-27: hub changes reaching direct spokes in milliseconds through held event watches, a credential-provider replica switching between read_only and collaborate, a catalog daemon bearer token kept in an owner-only file, cross-project issue links, and the web UI rework with a resizable sidebar, the task list beside the open task, in-view task editing with a Won't do completion, and a project pick in New task) and refreshed counts (60 forks, 109 open issues and pull requests, pushed 2026-11-29); v0.24.0 now the newest release.
 - 2026-12-02 - Rotation re-verification with every cited URL re-fetched live (repository, site, the changelog with its unreleased block, the v0.19.0 tag notes, the agent workflows doc, API, releases, the HN search still returning only fuzzy unrelated hits, the chart): recorded main's unreleased work since v0.24.0 (a per-member cron execution policy with spoke and relay daemons defaulting to none, TUI cron presets, a batched project-alias read on daemon API 0.77.0, and notify --no-replace and --clear --if-from) and refreshed counts (61 forks, 119 open issues and pull requests, pushed 2026-12-02); the README no longer carries the section-loader count, so the note's seventeen was dropped, with the 18-harness hook table intact; v0.24.0 still the newest release.
 - 2026-12-04 - Recorded main's unreleased work merged since 2026-12-02 (a default time zone and backups set in Settings, agent-hook install and uninstall previews with --dry, federation fixes for relay search fetches, refused runner leases, and a spoke ahead of a restored hub, non-blocking daemon startup during Postgres migrations, two DOMPurify security updates) and refreshed counts (61 forks, 118 open issues and pull requests, pushed 2026-12-04); v0.24.0 still the newest release.
+- 2026-12-05 - Recorded the changelog folding its unreleased block into a 0.25.0 section dated 2026-12-04 (no tag yet) and main's work since (a search that follows a shared embedding server listing Kata, the embedding provider in search status, and host principals in close history); refreshed counts (62 forks, 125 open issues and pull requests, pushed 2026-12-05).
 
 ## See also
 
@@ -112,6 +113,6 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - https://raw.githubusercontent.com/kenn-io/kata/main/docs/changelog.md - release history: v0.20.0 (2026-10-23) and v0.19.0 (2026-10-17) with their upgrade notes, and the unreleased block last edited 2026-12-01, re-fetched 2026-12-02
 - https://api.github.com/repos/kenn-io/kata/releases/tags/v0.19.0 - the v0.19.0 notes: sync targets, federation sharing, claims with TTL, MCP tools, upgrade requirements
 - https://raw.githubusercontent.com/kenn-io/kata/main/docs/workflows/agents.md - the agent contract, the 18-harness hook coverage table, teammate and inbox workflows, MCP setup
-- https://api.github.com/repos/kenn-io/kata - stars, forks, dates, MIT license as of 2026-12-04
+- https://api.github.com/repos/kenn-io/kata - stars, forks, dates, MIT license as of 2026-12-05
 - https://api.github.com/repos/kenn-io/kata/releases - v0.23.0 (2026-11-09), v0.22.0 (2026-11-05), v0.21.0 (2026-11-04), and the release cadence, re-fetched 2026-12-02
 - https://hn.algolia.com/api/v1/search?query=katatracker&tags=story - zero story hits as of 2026-10-25, the missing HN footprint

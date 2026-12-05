@@ -1,7 +1,7 @@
 ---
 title: AgentRQ
 created: 2026-10-13
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, mcp, human-in-the-loop, self-hosted]
 readability: 3
@@ -22,7 +22,7 @@ A companion Chrome extension carries the board into the browser; the README carr
 
 ## Status
 
-Active and modest: 1,152 stars as of 2026-10-14, 86 forks, and 4 open issues and pull requests as of 2026-12-04, created 2026-03-24, pushed 2026-12-04, with a dual licence since v0.13.0: the repository stays AGPL-3.0-only with a binary-only commercial licence from Contextual, Inc., while the agentrqd server daemon, its installers, and the agentrq-ws CLI are published under Apache-2.0.
+Active and modest: 1,152 stars as of 2026-10-14, 86 forks, and 4 open issues and pull requests as of 2026-12-05, created 2026-03-24, pushed 2026-12-05, with a dual licence since v0.13.0: the repository stays AGPL-3.0-only with a binary-only commercial licence from Contextual, Inc., while the agentrqd server daemon, its installers, and the agentrq-ws CLI are published under Apache-2.0.
 The v0.11.1 to v0.11.3 train (2026-10-15 and 2026-10-16) added a native-ACP reasoning-level picker and refactored the ACP link layer into a protocol-neutral agentlink package, v0.12.0 (2026-10-17) fixed SQL-injection and tool-spoofing holes in the ACP tool-call path, made the acp-gateway speak only native ACP v1, and added health and readiness probes with S3-shared TLS certificates, v0.12.1 (2026-10-18) landed the per-task plan rows pinned above the chat plus native-ACP notices, resource-link file handoffs, and Claude plugin manifest fixes, and v0.13.0 (2026-10-18) shipped the server as one binary with the web app built in and made the supervisor workspace clear context by default.
 v0.13.1 (2026-10-21) shipped the MCP text attachments and pointed the task tool at the agentrq-ws CLI for them alongside dependency security patches, and v0.13.2 (2026-10-23) added a per-user MCP connections and machines-online view for the operator and quieted native and web-push notifications for agent thoughts, plans, and usage.
 v0.13.3 and v0.13.4 (both 2026-10-24) rebuilt the README around animated scenes in place of screenshots, added a Task Timeline feature row and Machine Info tiles with a CPU meter, made enrollment start serving so setup drops the serve step, fixed one-line task titles and the phone title model, and patched dependency advisories in dompurify, vitest, and electron.
@@ -39,6 +39,8 @@ v0.20.0 (2026-12-02) removed the Electron app, a breaking change that leaves the
 v0.20.1 (2026-12-02) let workspaces share a git-sync branch without deleting each other's files and took gorilla/websocket's fix for a weak mask key.
 v0.21.0 (2026-12-04) rebuilt the agent side of a task: one lane per agent, a task that names its agent goes to that agent alone and starts it when it is not running, each reply names its agent, model, and level, a running task's model and effort can be switched, and a task can be handed to another agent from its reply box, while ACP sessions now survive reconnects and restarts, carry on after a cut-off turn, and stream a native agent's answer, reasoning, and tool calls as they are written, and a shared WebMCP site may offer up to 256 tools.
 v0.21.1 (2026-12-04) was a round of interface fixes on that train, with live tool calls counted from the last reply and the trajectory naming a reply's agent, model, and effort.
+v0.21.2 (2026-12-04) streamed live tool output and diff in the trajectory, let the enrol command name a private npm or PyPI registry, and gave agentrqd `--npm-registry` and `--pypi-index` flags for agent installs.
+v0.22.0 and v0.22.1 (both 2026-12-05) moved the backend onto controllers that hand the interface entities rather than stored rows, checked by a contract test against openapi.yaml, beside an optional list of other hosts the web app is served at, a Jira site input so a hook links an Automation task to its issue, a notification when the agent needs you, the GitHub hook firing `dependabot.alert`, and patches for DOMPurify, glob, and golang.org/x/net advisories.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentrq/agentrq&type=date&theme=dark&legend=top-left" />
@@ -48,7 +50,7 @@ v0.21.1 (2026-12-04) was a round of interface fixes on that train, with live too
 
 **The independent record exists but is small: a 6-point Show HN from April 2026, a 2-point follow-up discussion, and little third-party coverage since, so the realtime claim rests on the README's own captures rather than field reports.**
 Nine open issues and pull requests against an active branch suggests either a quiet user base or fast triage; the README does not say which.
-The count stood at two as of 2026-11-01, three as of 2026-11-12, four as of 2026-11-13, three as of 2026-11-14, three as of 2026-11-21, two as of 2026-11-22, four as of 2026-11-25, two as of 2026-11-29, five as of 2026-12-02, and four as of 2026-12-04.
+The count stood at two as of 2026-11-01, three as of 2026-11-12, four as of 2026-11-13, three as of 2026-11-14, three as of 2026-11-21, two as of 2026-11-22, four as of 2026-11-25, two as of 2026-11-29, five as of 2026-12-02, four as of 2026-12-04, and four as of 2026-12-05.
 
 ## Strengths
 
@@ -108,6 +110,7 @@ Not for AGPL-constrained teams, or anyone needing repository-native task storage
 - 2026-11-29 - Rotation re-verification with every cited URL re-fetched live (repository, product site, README with the dual-licence section unchanged, the Chrome Web Store listing, releases, the 6-point Show HN); recorded the v0.19.0 through v0.19.17 train (2026-11-25 to 2026-11-29: A2UI cards in Pano docs, the one-command Windows desktop install, a revocable supervisor server token, a Scheduled kanban column, editable presets, the v2 and v3 title models covering 13 languages, GitLab and GitHub Actions short links, skill imports from GitLab including private projects, account settings, a daily-capped data export, and CPU and memory in the machines list) and refreshed counts (85 forks, 2 open issues and pull requests, pushed 2026-11-29); v0.19.17 now the newest release.
 - 2026-12-02 - Recorded the v0.19.18 through v0.19.25 train (2026-11-29 to 2026-12-02: the built-in Sentry and repository-filtered pr.labeled GitHub hooks, agentrqd through an HTTP CONNECT proxy, math drawn with no extension, /name loading skill:// directly, a workspace's skills and memory pushed to a git branch, and a settings page per team workspace) and refreshed counts (86 forks, 5 open issues and pull requests, pushed 2026-12-02); v0.19.25 now the newest release.
 - 2026-12-04 - Recorded v0.20.0 through v0.21.1 (2026-12-02 to 2026-12-04: the Electron app removed and the Tauri app installed as AgentRQ, workspaces sharing a git-sync branch, one lane per agent with replies naming their agent, model, and level, a task handed to another agent from its reply box, a running task's model and effort switched, ACP sessions kept across reconnects and restarts, and up to 256 tools on a shared WebMCP site) and refreshed counts (86 forks, 4 open issues and pull requests, pushed 2026-12-04); v0.21.1 now the newest release.
+- 2026-12-05 - Recorded v0.21.2 and the v0.22.0 and v0.22.1 pair (2026-12-04 to 2026-12-05: live tool output and diff in the trajectory, private npm and PyPI registries for agent installs, a backend moved onto controllers and entities with a contract test against openapi.yaml, other allowed hosts for the web app, a Jira site input for hooks, a notification when the agent needs you, the dependabot.alert GitHub hook, and the DOMPurify, glob, and x/net patches) and refreshed counts (86 forks, 4 open issues and pull requests, pushed 2026-12-05).
 
 ## See also
 
