@@ -73,6 +73,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: the repository still dormant since the October 2 push (not archived, v0.1.20 still latest, 154 combined open issues and pull requests on the API count), the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,035 followers, 844 public repositories), and the wakujs/waku name-collision caution standing at 6,492 stars.
 - 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live: the repository still dormant since the October 2 push (not archived, v0.1.20 still latest, 155 combined open issues and pull requests on the API count), the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,065 followers, 847 public repositories), and the wakujs/waku name-collision caution standing at 6,496 stars.
 - 2026-12-05 - Volatile re-verification on the pushed signal: pushed_at reads December 4, 2026 while the default branch's latest commit still sits at the October 2 bump commit and the branch heads and tags read all predate it, so the dormant record stands with v0.1.20 (October 2) the latest release (GPL-3.0, not archived).
+- 2026-12-05 - Added agent-shell to See also, the Emacs host of 25 agent CLIs over the Agent Client Protocol.
 
 ## See also
 
@@ -80,6 +81,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - [CodeNomad](../codenomad/index.md) - the deep-one-harness alternative this note's width contrasts with
 - [cc-haha](../cc-haha/index.md) - the single-vendor workbench at the other end of the breadth axis
 - [Surface Feature Matrix](../surface-feature-matrix/index.md) - the category comparison this note joins
+- [agent-shell](../agent-shell/index.md) - the Emacs member hosting 25 agent CLIs in native buffers over the Agent Client Protocol, another neutral host for the CLIs Waku drives.
 
 ## References
 

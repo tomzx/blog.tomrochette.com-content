@@ -68,6 +68,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-05 - Added Horizon to See also, the Linux and macOS terminal board that spreads shells and agent CLIs across an infinite canvas.
 
 ## See also
 
@@ -75,6 +76,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - [agent-shell](../agent-shell/index.md) - the Emacs member that hosts agents over the same protocol.
 - [Waku](../waku/index.md) - the desktop member driving nine agent CLIs.
 - [ACP](../../protocols/acp/index.md) - the protocol that lets the terminal stay replaceable.
+- [Horizon](../horizon/index.md) - the GPU-rendered terminal board that spreads shells and agent CLIs across an infinite canvas on Linux and macOS, the counterpart to this Windows fork.
 
 ## References
 

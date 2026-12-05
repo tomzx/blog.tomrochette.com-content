@@ -1,7 +1,7 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source]
 readability: 3
@@ -80,12 +80,14 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: the repository (pushed 2026-11-13, MIT, not archived), the README with the vibeyard-ctl section and the coming-soon providers still unshipped, the release train at v0.3.10 and v0.3.9 (November 13) above v0.3.8, the HN search still returning the lone 2-point Show HN among vineyard noise, and the Show HN thread all stand.
 - 2026-11-22 - Volatile re-verification on the released signal, recorded v0.3.11 (November 21, current-project scope in global session search, the missing-/usr/bin/python3 hooks and status-line fixes, and improved Claude Code hook session state with plan usage limits) as the new latest release, the train's first written feature notes since the ten-week pause; the coming-soon providers remain unshipped.
 - 2026-11-29 - Volatile re-verification on the pushed signal, release train unchanged at v0.3.11 with feature work landing November 26 on the default branch (replacing a profile's statusLine now asks first, with the consent stored per config directory) and Windows test fixes; the repository stands pushed 2026-11-26 and not archived.
+- 2026-12-05 - Added Mysti to See also, the VS Code extension member running 16 provider adapters behind its own coordinator.
 
 ## See also
 
 - [OpenChamber](../openchamber/index.md) - the session cockpit incumbent this note joins as a challenger
 - [Cate](../cate/index.md) - the canvas neighbor solving the same supervision problem spatially
 - [Whiteboard](../whiteboard/index.md) - the review-side canvas that complements the run-side cockpit
+- [Mysti](../mysti/index.md) - the VS Code extension member running 16 provider adapters behind its own coordinator, where Vibeyard wraps the agent CLIs in a desktop IDE.
 - [Surface Feature Matrix](../surface-feature-matrix/index.md) - the category comparison this note joins
 
 ## References

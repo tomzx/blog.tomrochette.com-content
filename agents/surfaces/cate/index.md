@@ -1,7 +1,7 @@
 ---
 title: Cate
 created: 2026-10-08
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source, canvas]
 readability: 3
@@ -82,6 +82,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (13 answering 200): the release list unchanged with stable v2.1.3 on top and no beta train above it; the repository stands pushed November 30 and not archived.
 - 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (MIT, not archived), the release train unchanged at stable v2.1.3 (November 28) with no beta train above it.
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live: the release list unchanged with stable v2.1.3 (November 28) on top and no beta train above it; the repository's pushed_at reads December 3 with the default branch's latest commit the v2.1.3 release commit of November 28, not archived; repaired the Status chain's closing commit clause, which still read November 23; the 65-point launch thread, the client-rendered homepage shell, and the surfacing awesome list all stand.
+- 2026-12-05 - Added Horizon to See also, the GPU-rendered terminal board on the same infinite-canvas idea.
 
 ## See also
 
@@ -89,6 +90,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - [OpenChamber](../openchamber/index.md) - the list-shaped answer to the same parallel-agent supervision problem
 - [T3 Code](../../orchestration/t3code/index.md) - the six-harness control surface embedded as Cate's chat panel
 - [Zed](../zed/index.md) - the native-performance editor contrast
+- [Horizon](../horizon/index.md) - the GPU-rendered terminal board on the same infinite-canvas idea, shells and agent TUIs rather than editors and chats.
 
 ## References
 

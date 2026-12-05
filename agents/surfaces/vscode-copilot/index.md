@@ -105,6 +105,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-02 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 2, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 - 2026-12-04 - Volatile re-verification on the released signal, recorded 1.149.0 (December 2, opt-in GPU-accelerated rendering and faster syntax highlighting, an in-editor PDF preview, model routers without YAML, Dev Container and review-base improvements, and agentic secrets detection) as the current stable above 1.148.0; microsoft/vscode pushed December 4 (MIT, not archived).
 - 2026-12-05 - Volatile re-verification on the pushed signal: the repository pushed December 5, 2026 (MIT, not archived), the stable train unchanged at 1.149.0 (December 2); the plans page re-read with plan prices unchanged, a Copilot access option recorded (the feature and model eligibility of Enterprise at $0 a seat with a GitHub Enterprise Cloud license or $10 a user a month for Copilot Standalone, no included allowance, the Business and Enterprise transition voluntary), and the paid individual credits shown as base plus Flex allotment with the totals unchanged, the Price history row appended.
+- 2026-12-05 - Added Intelligent Terminal to See also, the same vendor's Windows Terminal fork with an ACP agent pane.
 
 ## See also
 
@@ -112,6 +113,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - [my-ai-workflow](../../../my-ai-workflow/index.md) - rotating tools instead of marrying one
 - [Managing Many Concurrent LLM Agent Sessions](../../../managing-many-llm-agent-sessions/index.md) - the workload the Agents window exists for
 - [OpenCode](../../harnesses/opencode/index.md) - the harness that also treats editors as replaceable hosts
+- [Intelligent Terminal](../intelligent-terminal/index.md) - the same vendor's Windows Terminal fork with an ACP agent pane, the terminal-side counterpart to this editor.
 
 ## References
 

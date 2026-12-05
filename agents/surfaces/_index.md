@@ -22,6 +22,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Cursor](cursor/index.md) - Anysphere's AI-native editor platform, acquired by SpaceX in August 2026, with OpenAI's proposed November 12 model shutoff temporarily extended past the date.
 - [Delta](delta/index.md) - Zed Industries' multiplayer agent environment on DeltaDB, thread plus worktree plus in-thread review, in public beta with PRs replaced.
 - [Google Antigravity](antigravity/index.md) - Google's free multi-agent platform (2.0, IDE, CLI, SDK), generous tier, incident-heavy first year.
+- [Horizon](horizon/index.md) - the MIT GPU-accelerated terminal board in Rust that places shells, seven coding-agent CLIs, browsers, and VNC viewers on an infinite canvas, Linux and macOS only, its newest release four months behind the default branch.
 - [Intelligent Terminal](intelligent-terminal/index.md) - the MIT experimental Windows Terminal fork whose agent pane hosts any ACP-compatible agent CLI, GitHub Copilot the default, a local transport layer that stores no conversation history, Windows 10 2004 or later only.
 - [JetBrains IDEs](jetbrains/index.md) - the analysis-heavy IDEs whose AI layer, AI Assistant plus Junie, is removable and provider-agnostic.
 - [Kiro](kiro/index.md) - AWS's spec-driven agentic IDE, credits-metered, from a 50-credit free tier to $200/month.
@@ -80,3 +81,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-12-05 - Added agent-shell.
 - 2026-12-05 - Added Intelligent Terminal.
 - 2026-12-05 - Added Mysti.
+- 2026-12-05 - Added Horizon.
