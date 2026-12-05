@@ -1,9 +1,9 @@
 ---
 title: Waku
 created: 2026-10-23
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, desktop, open-source, multi-agent]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, desktop, open-source, multi-agent]
 readability: 3
 audience_notes: >
   Engineers who run several agent CLIs and want one native desktop window over them,
@@ -72,6 +72,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-11-14 - Rotation re-verification, all seven cited URLs re-fetched live: the repository (still dormant since the October 2 push, not archived), the README, waku.sh, the v0.1.20 latest release, the Show HN thread (39 points), and the wakujs/waku name-collision caution all stand; the author record refreshed to about 14,000 followers and 843 public repositories.
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: the repository still dormant since the October 2 push (not archived, v0.1.20 still latest, 154 combined open issues and pull requests on the API count), the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,035 followers, 844 public repositories), and the wakujs/waku name-collision caution standing at 6,492 stars.
 - 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live: the repository still dormant since the October 2 push (not archived, v0.1.20 still latest, 155 combined open issues and pull requests on the API count), the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,065 followers, 847 public repositories), and the wakujs/waku name-collision caution standing at 6,496 stars.
+- 2026-12-05 - Volatile re-verification on the pushed signal: pushed_at reads December 4, 2026 while the default branch's latest commit still sits at the October 2 bump commit and the branch heads and tags read all predate it, so the dormant record stands with v0.1.20 (October 2) the latest release (GPL-3.0, not archived).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -80,6 +80,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 
 - 2026-12-02 - Created from the cross-category scanner handoff, admitted as a surfaces workspace on the design-os-studio line (the agent workspace that runs your own coding agents) with the star-velocity and credit-metering cautions recorded.
 - 2026-12-04 - Volatile re-verification on the released signal, recorded v0.27.3 (December 2, more Cloud image models in the picker with a larger Cloud image and video catalog, design-library previews restored, and desktop sign-in and quitting fixes) as the latest release above v0.27.2; the repository pushed December 4 (Apache-2.0, not archived).
+- 2026-12-05 - Volatile re-verification on the pushed signal: pushed_at reads December 5, 2026 while the default branch's latest commit is dated December 3 (Apache-2.0, not archived), the release train unchanged at v0.27.3 (December 2).
 
 ## See also
 

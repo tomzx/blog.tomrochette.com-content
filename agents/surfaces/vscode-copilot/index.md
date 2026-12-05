@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -59,14 +59,16 @@ Release 1.149 (December 2) keeps the editor core moving: opt-in GPU-accelerated 
 
 ## Pricing
 
-Copilot Free ($0), Student (free), Pro $10/month, Pro+ $39/month, Max $100/month, Business $19/seat, Enterprise $39/seat, as of 2026-09-27, re-verified 2026-10-20.
-Paid individual plans carry 1,500 (Pro), 7,000 (Pro+), or 20,000 (Max) monthly AI credits.
+Copilot Free ($0), Student (free), Pro $10/month, Pro+ $39/month, Max $100/month, Business $19/seat, Enterprise $39/seat, as of 2026-09-27, re-verified 2026-12-05.
+Paid individual plans carry 1,500 (Pro), 7,000 (Pro+), or 20,000 (Max) monthly AI credits, shown as a base plus a Flex allotment on the 2026-12-05 reading (1,000 plus 500, 3,900 plus 3,100, and 10,000 plus 10,000) with the totals unchanged.
+Copilot access, read the same day, provides the same feature and model eligibility as Copilot Enterprise at $0 a seat for users with a GitHub Enterprise Cloud license or $10 a user a month for Copilot Standalone, with no included credit allowance, while Copilot Business and Enterprise remain supported and the transition is voluntary.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-09-18 | Copilot plans | Baseline: Free $0, Student free, Pro $10/mo, Pro+ $39/mo, Max $100/mo, Business $19/seat, Enterprise $39/seat; paid individual plans carry 1,500/7,000/20,000 monthly AI credits. | [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans) |
+| 2026-12-05 | Copilot access | Copilot access added: the feature and model eligibility of Enterprise at $0 a seat with a GitHub Enterprise Cloud license or $10 per user a month for Copilot Standalone, no included allowance, Business and Enterprise remaining supported with the transition voluntary; the paid individual credits shown as base plus Flex allotment (Pro 1,000 + 500, Pro+ 3,900 + 3,100, Max 10,000 + 10,000) with the totals unchanged at 1,500/7,000/20,000. | [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans) |
 
 ## Compared to
 
@@ -102,6 +104,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-01 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 1, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 - 2026-12-02 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 2, 2026 (MIT, not archived), the stable train unchanged at 1.148.0 (November 25).
 - 2026-12-04 - Volatile re-verification on the released signal, recorded 1.149.0 (December 2, opt-in GPU-accelerated rendering and faster syntax highlighting, an in-editor PDF preview, model routers without YAML, Dev Container and review-base improvements, and agentic secrets detection) as the current stable above 1.148.0; microsoft/vscode pushed December 4 (MIT, not archived).
+- 2026-12-05 - Volatile re-verification on the pushed signal: the repository pushed December 5, 2026 (MIT, not archived), the stable train unchanged at 1.149.0 (December 2); the plans page re-read with plan prices unchanged, a Copilot access option recorded (the feature and model eligibility of Enterprise at $0 a seat with a GitHub Enterprise Cloud license or $10 a user a month for Copilot Standalone, no included allowance, the Business and Enterprise transition voluntary), and the paid individual credits shown as base plus Flex allotment with the totals unchanged, the Price history row appended.
 
 ## See also
 

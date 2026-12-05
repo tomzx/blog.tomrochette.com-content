@@ -1,7 +1,7 @@
 ---
 title: cc-haha
 created: 2026-10-11
-updated: 2026-12-02
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, source-available, claude-code]
 readability: 3
@@ -87,6 +87,7 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 - 2026-11-29 - Volatile re-verification on the pushed signal, recorded the v0.9 wave as the new latest releases: v0.9.0 (November 27, full Antigravity CLI ACP integration across desktop, H5, and mobile, multi-protocol proxies, the output-tab rebuild, and usage monitoring), v0.9.1 (November 28, Antigravity ACP deepening with /btw, contextual forks, per-turn file-change tracking, worktreeMode, and mobile Browser Use), and v0.9.2 (November 29, Antigravity CLI auto-detection, one-click update, in-app Google sign-in, and the Windows and rendering fixes); the Cautions version parenthetical now reads v0.9.2.
 - 2026-12-01 - Volatile re-verification on the pushed signal, and settled the license record the preflight flagged as unknown: the repository pushed December 1, 2026 (not archived), the release train unchanged at v0.9.2 (November 29); the LICENSE file re-fetched with the cc-haha Community Source License 1.0 text unchanged, so the source-available reading stands and GitHub's NOASSERTION license field is the expected reading of a license it cannot classify.
 - 2026-12-02 - Volatile re-verification on the released signal, recorded v0.9.3 (December 1, notes written in Chinese: a natural-language DIY theme workshop with hot-reload skins and portable skin packages, Antigravity CLI read-only MCP session bridging and isolated worktree sessions with title sync, the cc-haha brand unified across surfaces with a cc-haha CLI alias, launch-at-startup and horizontal tab scrolling, and the mobile app at 0.1.9) as the new latest; the repository pushed December 1, 2026 (not archived).
+- 2026-12-05 - Rotation re-verification with every cited URL answering live: the LICENSE file still carries the cc-haha Community Source License 1.0 text, the release train unchanged at v0.9.3 (December 1), and the Hacker News search still returns zero stories; the repository pushed December 4, 2026 (not archived).
 
 ## See also
 

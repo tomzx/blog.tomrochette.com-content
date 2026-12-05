@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -16,7 +16,7 @@ Continue was an Apache-2.0 open-source coding agent shipped as a VS Code extensi
 
 ## What it is
 
-**One config-driven agent across three surfaces**: the VS Code extension (4,566,614 marketplace installs as of 2026-11-16), a JetBrains plugin, and a CLI, all configured through YAML with rules, MCP servers, and any model provider you point it at.
+**One config-driven agent across three surfaces**: the VS Code extension (4,661,488 marketplace installs as of 2026-12-05), a JetBrains plugin, and a CLI, all configured through YAML with rules, MCP servers, and any model provider you point it at.
 Local models were a first-class path, with official guides for [Ollama](https://docs.continue.dev/guides/ollama-guide) and for running fully offline.
 The final 2.x releases (2.0.0 and 2.1.0, both tagged 2026-06-19) removed anonymous telemetry and pulled out authentication entirely, leaving a self-hostable codebase with no account anywhere.
 
@@ -25,7 +25,7 @@ The final 2.x releases (2.0.0 and 2.1.0, both tagged 2026-06-19) removed anonymo
 Dead as an independent, by acquisition.
 The [homepage](https://www.continue.dev/) reads "Continue was acquired by Cursor", announced 2026-06-15 (the [HN thread](https://news.ycombinator.com/item?id=48548758) dates it).
 The README states the repository "is no longer actively maintained and is read-only for all users", a notice that still stands even though the repo API recorded metadata pushes as recently as November 2026.
-As of 2026-10-16 the repo shows about 36.2k stars (36,230) and 5.5k forks (5,479), the docs remain online, and the marketplace extension still installs at a 3.2 average rating (as of 2026-10-27) with the install counter at 4,566,614 as of 2026-11-16.
+As of 2026-10-16 the repo shows about 36.2k stars (36,230) and 5.5k forks (5,479), the docs remain online, and the marketplace extension still installs at a 3.2 average rating (as of 2026-10-27) with the install counter at 4,661,488 as of 2026-12-05.
 The frozen docs' feature list is the as-they-were surface record: Agent, Chat, Edit, and Autocomplete modes plus the Continue CLI, with rules managed in `.continue/rules`, no AGENTS.md support documented, and no cloud-agent, session-grid, scheduled-work, or mobile-remote surface anywhere in them.
 
 <picture>
@@ -83,6 +83,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-11-22 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-20 while the default branch's latest commit sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-11-29 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-28 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-12-04 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-12-03 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
+- 2026-12-05 - Rotation re-verification with every cited URL answering live: the homepage still reads "Continue was acquired by Cursor", the README notice that the repository is no longer actively maintained and is read-only still stands, and the acquisition thread still reads 10 points; the marketplace counter refreshed to 4,661,488 installs on the item page (the gallery API reading 4,660,467 with a 3.14 average over 199 ratings and 2.1.0 of June 19 the last publish); pushed_at reads December 3, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
 
 ## See also
 
@@ -101,4 +102,4 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-10-16
 - https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), fetched 2026-11-16
 - https://docs.continue.dev/customize/rules - the rules system: rules managed in `.continue/rules`, with no AGENTS.md support documented, fetched 2026-11-16
-- https://marketplace.visualstudio.com/items?itemName=Continue.continue - install count and rating, as of 2026-11-16 (4,566,614 installs; the 3.2 average rating stands dated 2026-10-27)
+- https://marketplace.visualstudio.com/items?itemName=Continue.continue - install count and rating, as of 2026-12-05 (4,661,488 installs; the 3.2 average rating stands dated 2026-10-27)

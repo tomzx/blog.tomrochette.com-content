@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -51,7 +51,7 @@ The engineering runs deep enough to swap graphics libraries mid-flight (the blad
 
 Personal is $0 forever, with unlimited use through your own keys or external agents (the page no longer states a free-tier edit-prediction count, where 2,000 accepted predictions stood on the 2026-09-18 reading).
 Pro is $10/month with unlimited edit predictions and $5 of tokens included, with usage beyond at API list price plus 10%.
-Business is $30/seat/month for org model policies, data governance, and spend visibility, as of 2026-11-07 (rotation re-verification, prices unchanged; SSO, SAML, and SCIM still documented as planned).
+Business is $30/seat/month for org model policies, data governance, and spend visibility, as of 2026-12-05 (rotation re-verification, prices unchanged; SSO, SAML, and SCIM still documented as planned).
 
 ## Price history
 
@@ -87,6 +87,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-01 - Volatile re-verification on the pushed signal, and corrected the licensing record the preflight flagged as unknown: the repository pushed December 1, 2026 (not archived), the weekly train unchanged at v1.30.2 (November 25); the root carries no single LICENSE file but LICENSE-GPL (GPL version 3) and LICENSE-APACHE (Apache License 2.0), with the README stating GPL-3.0-or-later primarily and Apache-2.0 components where marked, so the Cautions line that read a root Apache-2.0 LICENSE file now states the mixed record and the GitHub API's no-single-license reading.
 - 2026-12-02 - Volatile re-verification on the pushed signal: the repository pushed December 2, 2026 (not archived), the weekly train unchanged at v1.30.2 (November 25) with v1.31.0-pre above it.
 - 2026-12-04 - Volatile re-verification on the pushed and released signals: the repository pushed December 4, 2026 (not archived), the weekly train shipped stable v1.31.0 (December 2, thread-only choices in the Zed Agent's model, profile, and thinking-effort pickers, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering) with v1.32.0-pre above it.
+- 2026-12-05 - Rotation re-verification with every cited URL answering live: the pricing page still reads Personal $0, Pro $10 a month with $5 of tokens included and usage beyond at API list price plus 10%, and Business $30 a seat a month; the weekly train unchanged at v1.31.0 (December 2) with v1.32.0-pre cut beside it on December 2; the repository pushed December 5, 2026 (not archived).
 
 ## See also
 

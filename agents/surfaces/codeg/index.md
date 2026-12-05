@@ -1,7 +1,7 @@
 ---
 title: Codeg
 created: 2026-10-11
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, agentic-development-environments, open-source]
 readability: 3
@@ -87,6 +87,7 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 - 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed December 1, 2026 (Apache-2.0, not archived), the release train unchanged at v0.50.1 (November 29).
 - 2026-12-02 - Volatile re-verification on the released signal, recorded v0.50.2 (December 1, the Antigravity CLI installable from agent settings, Antigravity plans and sub-agents as cards with Antigravity as a personal assistant coordinator, drag-to-reorder agents, a mobile open-tabs switcher, and a macOS menu bar crash fix) as the new latest; the repository pushed December 1, 2026 (Apache-2.0, not archived).
 - 2026-12-04 - Volatile re-verification on the released signal, recorded v0.51.1 (December 3, assistant messages opening files and links in a side drawer, assistants no longer dropping their work after answering, and Qoder and ZCode launch fixes) as the new latest release above v0.51.0 (December 3, personal assistants out of beta with your words passed along unchanged and handed-out work as one live card, Codex follow-up turns streaming live, and every bundled agent updated) above v0.50.2; the repository pushed December 3 (Apache-2.0, not archived).
+- 2026-12-05 - Volatile re-verification on the pushed signal: the repository pushed December 5, 2026 (Apache-2.0, not archived), the release train unchanged at v0.51.1 (December 3).
 
 ## See also
 
