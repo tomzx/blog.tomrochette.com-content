@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -21,7 +21,7 @@ The core is Apache-2.0 with integrations across source control, CI, cloud, obser
 
 ## Status
 
-Active: 7,709 stars as of 2026-10-14, 727 forks and 450 open issues as of 2026-12-04, pushed 2026-12-04, with v1.1.0 released 2026-12-02 as the second stable platform tag, cli/v1.1.0 a new CLI component tag beside runner v0.2.1 and fleet-manager v0.1.7, and main's newest commit the 2026-12-03 fix hiding pull request feedback from stage active runs (#9797), unreleased past the tag, per the GitHub API as of 2026-12-04.
+Active: 7,709 stars as of 2026-10-14, 729 forks and 418 open issues and pull requests (256 issues by the search API) as of 2026-12-05, pushed 2026-12-04 (main's newest commit; the 2026-12-05 pushed_at a push landing off main), with v1.1.0 released 2026-12-02 as the second stable platform tag, cli/v1.1.0 a new CLI component tag beside runner v0.2.1 and fleet-manager v0.1.7, and main's newest commit the 2026-12-04 Elastic alert payload extraction (#9779), unreleased past the tag, per the GitHub API as of 2026-12-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superplanehq/superplane&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-11-29 - Volatile re-verification: pushed date and counts refreshed (721 forks, 327 open issues), main's newest commit the 2026-11-27 custom-automation restoration, and the unreleased 2026-11-25 to 2026-11-27 batch recorded (factory configuration as code, workspace webhooks and webhook intake, custom automations and stages, runners moving tasks between stages, an implementation-correctness check before merge, manual factory PR merging removed); no release past fleet-manager v0.1.7 and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50, Enterprise custom).
 - 2026-12-02 - Recorded v1.1.0 (2026-12-02), the second stable platform tag: Factory as Code with workspace stages and automations as YAML under `.superplane/` applied through the CLI or GitHub sync, custom automations and custom board stages, generally available webhook intake, multi-repository tasks by default, personal ChatGPT subscriptions for Codex runs, OIDC plus SCIM single sign-on under an SSO license grant, and GitHub Enterprise Cloud support with per-organization Enterprise licensing; the only-stable-tag caution rewritten around the two-tag train with cli/v1.1.0 the newest component tag; resolved the preflight's unknown-license finding by reading the LICENSE file (Apache-2.0 with the `/ee` directory under the SuperPlane Enterprise Edition License) and marking its Reference line; counts refreshed (726 forks, 411 open issues), pushed date 2026-12-02, and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50 per user, Enterprise custom).
 - 2026-12-04 - Volatile re-verification: pushed date and counts refreshed (727 forks, 450 open issues), main's newest commit the 2026-12-03 fix hiding pull request feedback from stage active runs (#9797), and the unreleased batch after v1.1.0 recorded (an Update docs stage and reusable-rotation assignment for Codex, automation runs on factory stages and in the task popup, read-only YAML-managed factory settings, fleet selection for automations, GPT-6.2 for Codex subscriptions, MCP credentials revoked on password change); no release past v1.1.0; the pricing page re-fetched unchanged (Starter $20 per organization per month up to 10 seats, Team $50 per user per month, Enterprise custom).
+- 2026-12-05 - Volatile re-verification: pushed date and counts refreshed (729 forks, 418 open issues and pull requests, 256 issues by the search API), main's newest commit the 2026-12-04 Elastic alert payload extraction (#9779) with the 2026-12-05 pushed_at a push landing off main, and the unreleased batch after v1.1.0 extended (a PR-opened workspace trigger, new pull requests imported into Codex, Bitbucket Cloud factory YAML sync, the stage board redesign made standard, finished run summaries revealed once, and the task outcome removed from stage run history); no release past v1.1.0; the pricing page re-fetched unchanged (Pay-as-you-go, Starter $20 per organization per month up to 10 seats, Team $50 per user per month, Enterprise custom).
 
 ## See also
 

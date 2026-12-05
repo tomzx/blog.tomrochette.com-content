@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-04, MIT, per the GitHub API as of 2026-12-04.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-05, MIT, per the GitHub API as of 2026-12-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-29 and Robin Desktop v0.3.20 (2026-11-21) still the newest stable tag, grounded through the by-tag endpoint (no v0.3.21) while the releases list stays a nightly wall; main's 2026-11-25 to 2026-11-29 commits are Robin review-navigation and trajectory-eval work with no loop change.
 - 2026-12-02 - Volatile re-verification: Robin Desktop moved twice past the v0.3.20 reading, to v0.3.21 (2026-11-30) and v0.3.22 (2026-12-01), both grounded through the by-tag endpoint (230 commits between v0.3.20 and v0.3.22, ending in the version bump, a signed run auth token compared on owner ids, and the approval panel above the tab page) while the releases list stays a nightly wall past desktop-v0.3.22-nightly; main's 2026-11-29 to 2026-12-02 commits are Robin Slack-thread and proactive check-in work, Grok 4.7 via LLM Gateway, the renamed robin Homebrew cask, and MDA native steering with no loop change; pushed date refreshed to 2026-12-02.
 - 2026-12-04 - Volatile re-verification: Robin Desktop moved to v0.3.23 (2026-12-03), grounded through the by-tag endpoint (106 commits since v0.3.22: a one-approval migration from Claude Code and Codex, a run's estimated cost shown while it runs, human review required for agent prompt changes, Corridor retired, and merge-queue fixes) while the releases list stays a nightly wall; pushed date 2026-12-04; no loop change.
+- 2026-12-05 - Volatile re-verification: pushed date refreshed to 2026-12-05 with the 2026-12-04 and 2026-12-05 main commits recorded (Robin review chat, ask-about-lines, and walkthrough views tracked, reviewer auto-assignment outcomes measured, a Slack thread left untouched when Slack refuses a request, squash proofs warmed before the merge queue is claimed, merge queue status in PR hover cards, a failed suite rerun after a compatible main advance, superseded validations cancelled, stacked squashes and queue prefixes validated, and the desktop version bumped to 0.3.24 on main, not yet tagged); Robin Desktop stays at v0.3.23 and the releases list a nightly wall; no loop change.
 
 ## See also
 

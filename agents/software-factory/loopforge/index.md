@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 885 forks and 624 open issues as of 2026-12-04, since creation on 2026-07-28, pushed 2026-12-04, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 897 forks and 637 open issues and pull requests (226 issues by the search API) as of 2026-12-05, since creation on 2026-07-28, pushed 2026-12-05, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the deployment doc, the releases API, the product site, the explainx review, the HN search, and the varun1505 list) with no dead source; recorded v0.4.3 (2026-11-26) renaming the SOP to LOOP across the product and shipping the 2026-11-25 unreleased batch (project-scoped sandbox credentials, shared execution machines, the Feishu and DingTalk bots, generic HTTP repository tokens, native sandboxes), LoopForge Local marked legacy, the chat path's `mode=direct` merge into a shared branch, and the unreleased main batch after it (knowledge MCP services bound to nodes and sessions, privileged sandboxes configurable from settings, cgroup v2 delegation, English-interface completion); the note's vocabulary moved from SOP to LOOP and a direct-merge caution added; pushed date refreshed to 2026-11-29.
 - 2026-12-02 - Volatile re-verification: counts refreshed (875 forks, 595 open issues), pushed date 2026-12-02, and the unreleased 2026-11-30 to 2026-12-02 batch recorded (conditional workflow routing, cron first-fire at the first scheduled occurrence, online workspace root changes, the GitHub CLI bundled in the default Docker images, `/api/assistant/tasks` marked legacy, member account disable and enable) with no release past v0.4.3; resolved the preflight's unknown-license finding by reading the LICENSE file (MIT terms headed by the third-party-components notice) and marking its Reference line.
 - 2026-12-04 - Volatile re-verification: counts refreshed (885 forks, 624 open issues), pushed date 2026-12-04, and the unreleased 2026-12-02 to 2026-12-04 batch recorded (a conversation turn outline navigator, shared-schedule preflight, the 200-message conversation limit removed, multiple frontend repositories for previews, sandbox reclamation and take-over fixes, and the #1692 approval, execution machine, and project credentials batch reverted); v0.4.3 still the newest tag.
+- 2026-12-05 - Volatile re-verification: counts refreshed (897 forks, 637 open issues and pull requests, 226 issues by the search API), pushed date 2026-12-05, and two unreleased batches recorded from the commit history, the 2026-12-04 fixes (runner commands copied on plain HTTP, Classic Codex role instructions loaded, the DeepSeek Harness default model and OpenCode reasoning variants preserved, models required for the Pi, OpenCode, and Kimi roles, Claude Code Bearer gateway credentials) and the 2026-12-05 batch (an English experience made consistent across the workbench, clarification, and LOOP workflows with the language switch exposed, MR-delivery artifact discovery kept working across collations, explicit LOOP selection kept when saving a direct requirement, and LOOP callbacks routed over the project network); v0.4.3 still the newest tag.
 
 ## See also
 
