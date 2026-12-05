@@ -1,7 +1,7 @@
 ---
 title: Agent Barn
 created: 2026-11-05
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, multi-tenant, kubernetes, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -27,7 +27,7 @@ Built by AAI Labs, a company in Vilnius, Lithuania.
 
 ## Status
 
-Active and young: 111 stars and 7 forks, with 17 open issues and pull requests as of 2026-12-03, created 2026-05-05, with the default branch's latest commit on 2026-12-01 (the 2026-12-03 repository push landing off main) and the release train holding at v0.26.0 (2026-11-24) after v0.24.0 and v0.25.0 (2026-11-23), v0.23.0 (2026-11-19), and v0.22.0 (2026-11-11).
+Active and young: 111 stars and 7 forks, with 16 open issues and pull requests as of 2026-12-05, created 2026-05-05, with the default branch's latest commit on 2026-12-04 (the staging promotion behind v0.27.1) and the release train moving through v0.27.0 (2026-12-03) to v0.27.1 (2026-12-04, a fix keeping Agent Barn's compulsory tools on scheduled jobs and a model-unavailable banner wording change) after v0.26.0 (2026-11-24), v0.24.0 and v0.25.0 (2026-11-23), v0.23.0 (2026-11-19), and v0.22.0 (2026-11-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aai-labs/agent-barn&type=date&theme=dark&legend=top-left" />

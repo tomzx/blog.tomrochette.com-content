@@ -1,7 +1,7 @@
 ---
 title: HOL Guard
 created: 2026-10-09
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The vendor is HOL, a consortium (its site lists 34 ecosystem partners and 65 pub
 
 ## Status
 
-Active and shipping fast: 879 stars and 153 forks as of 2026-10-18, with 86 open issues and pull requests and the latest push on 2026-12-03 as of 2026-12-03, created 2026-03-28, with v3.61.0 (2026-11-23, PyPI in step) the latest version tag beside the automated extension-artifacts release train.
+Active and shipping fast: 879 stars and 153 forks as of 2026-10-18, with 85 open issues and pull requests and the latest push on 2026-12-05 as of 2026-12-05, created 2026-03-28, with v3.61.0 (2026-11-23, PyPI in step) the latest version tag beside the automated extension-artifacts release train.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hashgraph-online/hol-guard&type=date&theme=dark&legend=top-left" />

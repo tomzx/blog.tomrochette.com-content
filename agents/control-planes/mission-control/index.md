@@ -1,7 +1,7 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 51 open issues as of 2026-12-03, created 2026-02-13, with the default branch's latest commit on 2026-12-02 (dispatch handshake, dependency, and Docker WebSocket fixes, and a Built by Builderz README section), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 23 open issues as of 2026-12-05, down from 51 on 2026-12-03 after 24 pull requests and 5 issues closed since, created 2026-02-13, with the default branch's latest commit on 2026-12-05 (the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, after the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />

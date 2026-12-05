@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 58 open issues and the last push on 2026-12-02 as of 2026-12-03 (v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI in step at 0.1.147), repository created 2025-11-05 (the company organization in March 2025).
+Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 63 open issues and the last push on 2026-12-03 as of 2026-12-05 (the v0.1.148-rc.1 release-candidate commit on the default branch since; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI in step at 0.1.147), repository created 2025-11-05 (the company organization in March 2025).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />

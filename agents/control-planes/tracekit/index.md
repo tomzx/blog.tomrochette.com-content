@@ -1,7 +1,7 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The project is ten weeks old at this read (repository created 2026-09-26) from C
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 68 open issues and pull requests and the default branch's newest commit on 2026-12-03 as of 2026-12-03, created 2026-09-26, with v1.8.1 (2026-11-28) the latest release after v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after it.
+Active and very young: 138 stars and 9 forks as of 2026-10-28, with 82 open issues and pull requests and the default branch's newest commit on 2026-12-04 as of 2026-12-05 (a TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />

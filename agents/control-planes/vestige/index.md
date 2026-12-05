@@ -1,7 +1,7 @@
 ---
 title: Vestige
 created: 2026-10-17
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, memory, open-source, llm=glm-5.4]
 readability: 3
@@ -29,7 +29,7 @@ The single-maintainer paid tier, Vestige Operator, is a closed archive sold once
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 4 open issues as of 2026-12-03 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core) the latest tagged release and the default branch's latest commit on 2026-12-03 (the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line).
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 3 open issues as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades) the latest tagged release after v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core), and the default branch's latest commit on 2026-12-04 (a merge wiring the playground links, after the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />

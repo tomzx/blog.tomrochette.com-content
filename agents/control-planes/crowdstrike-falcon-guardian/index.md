@@ -1,7 +1,7 @@
 ---
 title: CrowdStrike Falcon Guardian
 created: 2026-10-04
-updated: 2026-11-21
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, governance, security]
 readability: 3
@@ -26,7 +26,7 @@ There is no public repo, no version number, and no public price; distribution is
 New and vendor-controlled: announced at Fal.Con 2026 (September 2026), expanded at Fal.Con Europe 2026-11-03 with the AI gateway, agent-level hooks, and the kill switch live per the vendor's announcement blog.
 The vendor kept building the layer after Europe: a dedicated Falcon AI Gateway explainer (2026-11-13) and an announced Fiddler acquisition (2026-11-03) meant to deliver Falcon Observe for AI agent observability, both vendor-supplied.
 The 99 percent prompt-attack efficacy and sub-100-millisecond latency claims that carried the launch page no longer appear on it as of 2026-11-07 (the page was reworked around the Europe announcements); no independent test of any efficacy figure has appeared.
-The product page now carries named customers (Cogentrix, TaxSlayer), and detection is attributed to SafeMind models built with NVIDIA, all vendor-supplied.
+The product page carries a named customer (Cogentrix) and attributes detection to SafeMind, CrowdStrike's family of frontier AI security models, all vendor-supplied; TaxSlayer and the NVIDIA build attribution, both on the page at the 2026-11-21 read, no longer appear as of 2026-12-05.
 Community response started skeptical: the r/crowdstrike thread asks what happens to agents that do not run on managed endpoints and reads the product as sensor-bound, which is the objection this category's endpoint-anchored entrants always face.
 
 ## Strengths
@@ -70,6 +70,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - 2026-11-07 - Full rotation re-verification with drift: the product page and solution page were reworked for the Fal.Con Europe 2026-11-03 announcements, the 99 percent and sub-100-millisecond claims no longer appear on either page, the Falcon AI Gateway is now generally available and included with Guardian, agent-level hooks are available for Claude Code, OpenAI Codex, GitHub Copilot, OpenCode, and Cursor, an AI kill switch shipped at gateway enforcement, cloud coverage and the Claude Cowork integration are pre-beta, and named customers and the SafeMind-with-NVIDIA attribution were added; the launch blog (September 1) unchanged, the docs path still a client-rendered shell, the Reddit thread still 403 to scripted fetch, and the Fal.Con Europe advances blog added as a reference.
 - 2026-11-14 - Full rotation re-verification: every reference re-fetched and live, no drift (the product page still carrying the gateway GA, the five-agent hooks, the live kill switch with per-agent-type gateway enforcement as coming soon, Agent Graph, the SafeMind attribution, and the Cogentrix and TaxSlayer customer stories; the launch blog and the Fal.Con Europe advances blog unchanged; the docs path still a client-rendered shell; the Reddit thread still 403 to scripted fetch).
 - 2026-11-21 - Full rotation re-verification: every reference re-fetched and live with the recorded claims re-grounded (the Reddit thread still 403 to scripted fetch, the docs path still a client-rendered shell), and two vendor posts surfaced in the re-fetch and added as references: the Fiddler acquisition announcement (2026-11-03, Falcon Observe for AI agent observability) and the Falcon AI Gateway explainer (2026-11-13), whose statement that the gateway acts only on routed traffic and cannot stop local processes is now a caution.
+- 2026-12-05 - Full rotation re-verification: every reference re-fetched (the Reddit thread 403 to scripted fetch, as before), the Fal.Con Europe claims re-grounded on the announcement post and the gateway explainer, and the product page re-read with drift: Cogentrix and SafeMind remain while TaxSlayer and the NVIDIA attribution no longer appear as of 2026-12-05.
 
 ## See also
 
