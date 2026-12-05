@@ -10,6 +10,7 @@ readability: 3
 
 The editors and IDEs where agents meet your code, from AI-native platforms and agentic IDEs to the neutral defaults, with the acquisitions and sunsets recorded where they happened.
 
+- [agent-shell](agent-shell/index.md) - the GPL-3.0 Emacs package running 25 agent CLIs, Claude Code and Gemini CLI included, in native buffers over the Agent Client Protocol with no terminal emulation, MELPA its release channel and no tagged release.
 - [Athas](athas/index.md) - the AGPL-3.0 code editor in Rust on GPUI (Zed's renderer) with a built-in agent and external agents from Claude Code to Gemini CLI, free with your own keys and a $20 Pro tier for hosted AI, sync, and cloud agents.
 - [bb](bb/index.md) - the MIT agent IDE that builds itself, where threads in worktrees are driven from a desktop app, web app, CLI, and HTTP API by the provider CLIs you already run.
 - [Cate](cate/index.md) - the MIT infinite-canvas desktop workspace where agent terminals become colored worktree territories reporting working, waiting, or finished.
@@ -21,8 +22,10 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Cursor](cursor/index.md) - Anysphere's AI-native editor platform, acquired by SpaceX in August 2026, with OpenAI's proposed November 12 model shutoff temporarily extended past the date.
 - [Delta](delta/index.md) - Zed Industries' multiplayer agent environment on DeltaDB, thread plus worktree plus in-thread review, in public beta with PRs replaced.
 - [Google Antigravity](antigravity/index.md) - Google's free multi-agent platform (2.0, IDE, CLI, SDK), generous tier, incident-heavy first year.
+- [Intelligent Terminal](intelligent-terminal/index.md) - the MIT experimental Windows Terminal fork whose agent pane hosts any ACP-compatible agent CLI, GitHub Copilot the default, a local transport layer that stores no conversation history, Windows 10 2004 or later only.
 - [JetBrains IDEs](jetbrains/index.md) - the analysis-heavy IDEs whose AI layer, AI Assistant plus Junie, is removable and provider-agnostic.
 - [Kiro](kiro/index.md) - AWS's spec-driven agentic IDE, credits-metered, from a 50-credit free tier to $200/month.
+- [Mysti](mysti/index.md) - the Apache-2.0 VS Code extension running Claude Code, Codex, Gemini CLI, and 13 other adapters plus its own coordinator in one conversation with explicit then handoffs, a beta by its own readiness checklist.
 - [Nimbalyst](nimbalyst/index.md) - the MIT visual workspace where you and Claude Code or Codex edit the same markdown, diagrams, and code, every agent change a per-block diff.
 - [OpenChamber](openchamber/index.md) - the MIT open-source session cockpit around OpenCode, worktrees and multi-model fusion included.
 - [OpenDesign](opendesign/index.md) - the Apache-2.0 local-first design agent workspace where the coding-agent CLIs on your PATH become the design engine through skills, a read-only MCP server, and a DESIGN.md brand contract, with a credit-metered Go ladder behind it.
@@ -74,3 +77,6 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-12-04 - Added Athas.
 - 2026-12-05 - Added Claudian.
 - 2026-12-05 - Added sidekick.nvim.
+- 2026-12-05 - Added agent-shell.
+- 2026-12-05 - Added Intelligent Terminal.
+- 2026-12-05 - Added Mysti.
