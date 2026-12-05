@@ -10,6 +10,7 @@ readability: 3
 
 Governance above the harness: policy, permissions, approvals, budgets, trust, settlement, and audit between agent intent and execution.
 
+- [Agent Autoloop](agent-autoloop/index.md) - the MIT zero-dependency kernel that wakes locally installed CLI agents on cron schedules and webhook events, suspends each run at zero cost until you answer an approval card on Feishu, Slack, Discord, or the desktop, and stops agent-returned chains at 8 hops.
 - [Agent Barn](agent-barn/index.md) - the Apache-2.0 self-hosted control plane that runs chat-coworker agents as pods on your own Kubernetes cluster, with per-agent cost attribution, org and per-agent access roles, and audit trails.
 - [Agent Control](agent-control/index.md) - the Apache-2.0 control plane from Galileo Technologies, carried into Cisco and Splunk by the May 2026 acquisition, that turns any Python or TypeScript function into a governed decision point with a @control() decorator and remotely managed policy.
 - [AgentField](agentfield/index.md) - the Apache-2.0 agent-backend control plane that turns Python, Go, and TypeScript functions into governed REST endpoints, with DID identity, tag policy, approvals, cost caps, and offline-verifiable receipts in the free build.
@@ -67,3 +68,4 @@ Its members are compared on shared rows in the [Control Planes Feature Matrix](c
 - 2026-11-05 - Added Agent Barn.
 - 2026-11-29 - Added Pipelock.
 - 2026-12-01 - Added OpenConnector.
+- 2026-12-05 - Added Agent Autoloop.

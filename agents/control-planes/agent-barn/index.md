@@ -78,6 +78,7 @@ Not for teams that need per-command approval on the default runtime today, a sta
 - 2026-11-25 - Release train moved through v0.24.0 and v0.25.0 (both 2026-11-23, staging merges) to v0.26.0 (2026-11-24: Hermes agents can chat on a client's self-hosted Slack workspace through a Custom Slack integration); the counters holding (21 open issues and pull requests) with the default branch on 2026-11-24.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the site and its Kubernetes guide, the OECD.AI catalogue entry, and the HN search); the default branch moved to 2026-11-26 with unreleased Hermes agents answering on WhatsApp through a phone linked by QR code (#416) and no release past v0.26.0; the counters refreshed (18 open issues and pull requests).
 - 2026-12-03 - No release past v0.26.0; the default branch's newest commits (2026-12-01, merges from staging keeping agent status current, alerting on unusual activity, and agent summaries, with the 2026-12-03 repository push landing off main); the counters refreshed (17 open issues and pull requests as of 2026-12-03).
+- 2026-12-05 - Release train moved through v0.27.0 (2026-12-03: organization-owned workflows run by agents, approval steps to approve, request changes, or reject between agent steps, and Hermes multi-persona and OpenClaw multiplexing changes) to v0.27.1 (2026-12-04: compulsory tools kept on scheduled jobs); the counters refreshed (16 open issues and pull requests as of 2026-12-05).
 
 ## See also
 
@@ -90,7 +91,7 @@ Not for teams that need per-command approval on the default runtime today, a sta
 
 - https://github.com/aai-labs/agent-barn - README: architecture, quickstart, runtimes, capabilities table, analytics disclosure, license
 - https://api.github.com/repos/aai-labs/agent-barn - stars, forks, issues, creation and push dates as of 2026-11-05
-- https://api.github.com/repos/aai-labs/agent-barn/releases - the v0.20.x to v0.21.0 release train
+- https://api.github.com/repos/aai-labs/agent-barn/releases - the v0.20.x to v0.27.1 release train
 - https://agentbarn.dev - product site: the one-control-plane framing, runtime choice, and self-hosting promise
 - https://agentbarn.dev/guides/self-hosting/deploy-kubernetes - the production deployment guide: services deployed, cluster prerequisites, and what Helmfile brings up
 - https://oecd.ai/en/catalogue/tools/agent-barn - the OECD.AI catalogue entry, the independent third-party description this note cites
