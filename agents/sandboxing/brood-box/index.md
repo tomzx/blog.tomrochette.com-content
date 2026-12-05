@@ -6,14 +6,14 @@ status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
 audience_notes: >
-  Engineers who want a coding agent fenced by a hardware boundary and a mandatory
-  per-file diff review before anything lands on their workspace.
+  Engineers who want a coding agent fenced by a hardware boundary, with every change
+  passing a diff engine before it lands and an opt-in per-file review.
   Assumes you know what a microVM, KVM, and copy-on-write snapshots are.
 ---
 
-Brood Box is Stacklok's experimental Apache-2.0 Go CLI that runs coding agents inside libkrun microVMs against a copy-on-write snapshot of your workspace, then flushes changes back only after you approve a per-file diff.
+Brood Box is Stacklok's experimental Apache-2.0 Go CLI that runs coding agents inside libkrun microVMs against a copy-on-write snapshot of your workspace, then passes changes back through a per-file diff engine when the agent exits, with interactive approval of each file behind the opt-in `--review` flag.
 
-**Its distinguishing feature is the review gate: the VM stops before review begins, and a SHA-256 differ with flush-time hash re-verification stands between everything the agent did and your actual files.**
+**Its distinguishing feature is the diff engine in the flush path: a SHA-256 differ with flush-time hash re-verification stands between everything the agent did and your actual files, and with `--review` the VM stops before review begins so the agent cannot modify files while you decide.**
 
 ## What it is
 
@@ -40,7 +40,7 @@ I found no Hacker News thread for the project (the Algolia query for "brood box"
 
 ## Strengths
 
-- The review gate is structural: the VM stops before the diff renders, so the agent cannot modify files while you review, and flush-time re-hashing guards the window between diff and write.
+- The diff engine is structural: flush-time re-hashing guards the window between diff and write, and with `--review` on, the VM stops before the diff renders so the agent cannot modify files while you review.
 - Tighten-only workspace config: a repo cannot widen egress, disable review, switch to direct mode, or negate the always-excluded secret patterns (.env, *.pem, .ssh/, .aws/).
 - The egress firewall is DNS-aware with a locked profile that reaches the LLM provider only, plus --allow-host entries by hostname.
 - Vendor depth: Stacklok maintains ToolHive, and MCP servers proxy into the VM through it rather than being installed inside.
@@ -59,13 +59,13 @@ No hosted tier or pricing page exists as of 2026-10-12.
 
 ## Compared to
 
-- [Microsandbox](../microsandbox/index.md): the same libkrun family as an embeddable runtime where agents spawn their own sandboxes; choose Brood Box when a mandatory human diff gate is the point.
+- [Microsandbox](../microsandbox/index.md): the same libkrun family as an embeddable runtime where agents spawn their own sandboxes; choose Brood Box when a diff engine between agent and workspace is the point, and switch `--review` on for the human gate.
 - [Brig](../brig/index.md): the other vendor-backed workstation microVM, with broader platform coverage and measured security docs; Brig targets parallel per-agent VMs, Brood Box one reviewed session at a time.
 - [Yolobox](../yolobox/index.md): the container-grade shortcut with sudo inside; Brood Box costs a VM boot but gives the agent its own kernel.
 
 ## Bottom line
 
-**Recommended for engineers on Apple Silicon or KVM Linux who want a hardware boundary plus a mandatory human diff gate before agent changes touch the workspace.**
+**Recommended for engineers on Apple Silicon or KVM Linux who want a hardware boundary plus a diff engine in the flush path; add `--review` when you want a human gate on each file.**
 Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig does), or for anyone requiring an audited or community-reviewed boundary.
 
 ## Changes
@@ -79,12 +79,12 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-11-22 - Volatile refresh: the push advanced to 2026-11-21 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
 - 2026-12-02 - Volatile refresh: the push advanced to 2026-12-01 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
 - 2026-12-04 - Volatile refresh: main quiet since the 2026-10-21 dependency bumps while the repository-level push moved to 2026-12-04 on branch activity, v0.0.25 still the newest release.
-- 2026-12-05 - Recorded v0.0.26 (2026-12-04, the newest release after 81 days: the day's dependency merge burst, ToolHive to v0.76.0, go-microvm to v0.0.46, go-task to v3.55.0, and the OpenTelemetry Go modules to v1.48.0, plus the October .claude.json persistence change), ending the main-quiet reading. Rotation re-verification: every cited URL re-fetched and alive (repository and README with the workspace modes, egress firewall, and security model, the release records through v0.0.26, the ToolHive repository, the Algolia query still returning zero stories).
+- 2026-12-05 - Recorded v0.0.26 (2026-12-04, the newest release after 81 days: the day's dependency merge burst, ToolHive to v0.76.0, go-microvm to v0.0.46, go-task to v3.55.0, and the OpenTelemetry Go modules to v1.48.0, plus the October .claude.json persistence change), ending the main-quiet reading. Rotation re-verification: every cited URL re-fetched and alive (repository and README with the workspace modes, egress firewall, and security model, the release records through v0.0.26, the ToolHive repository, the Algolia query still returning zero stories); the README's workspace modes read line by line show the interactive per-file review is opt-in behind `--review` while the default snapshot mode flushes the differ's changes back when the agent exits, so the definition, the thesis sentence, the audience notes, the bottom line, the Strengths bullet, the Microsandbox entries in Compared to and See also, the category index one-liner, and the matrix cells moved from a mandatory review to a mandatory diff engine.
 
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
-- [Microsandbox](../microsandbox/index.md) - the libkrun neighbor with an embeddable runtime instead of a review gate
+- [Microsandbox](../microsandbox/index.md) - the libkrun neighbor with an embeddable runtime instead of a diff engine in the flush path
 - [Brig](../brig/index.md) - the other vendor-backed workstation microVM sandbox
 - [Yolobox](../yolobox/index.md) - the container-grade alternative when a VM is more than you need
 

@@ -16,7 +16,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [aigate](aigate/index.md) - the fourteen-star kernel-enforced wrapper, kept as the reference design for small-scale OS-level agent sandboxing.
 - [ArtifactFS](artifact-fs/index.md) - Cloudflare's FUSE driver that mounts big repos in seconds, the provisioning layer sandboxes need before isolation matters.
 - [Brig](brig/index.md) - NOFire AI's per-agent microVM sandbox for Apple Silicon and Linux, the category's most detailed published security claims and cosign-verified boot assets.
-- [Brood Box](brood-box/index.md) - Stacklok's review-gated libkrun microVM runner, changes land only after a per-file diff of a copy-on-write snapshot.
+- [Brood Box](brood-box/index.md) - Stacklok's libkrun microVM runner, changes land only through a per-file diff engine on a copy-on-write snapshot, with interactive review opt-in.
 - [Clawk](clawk/index.md) - the disposable-VM workstation tool, the agent gets its own Linux machine instead of yours, pre-1.0 on macOS.
 - [Container Use](container-use/index.md) - Dagger's MCP server giving each agent a container on its own git branch, the parallel-workflow entry archived by its README on 2026-12-03 after a release train that stopped in August 2025.
 - [CubeSandbox](cubesandbox/index.md) - Tencent's E2B-compatible RustVMM/KVM microVM sandbox, sub-60ms boots, its traction built on launch announcements rather than community discussion.

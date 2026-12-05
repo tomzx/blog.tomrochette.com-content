@@ -20,7 +20,8 @@ A Rust core with an installable CLI (curl script, Homebrew, Nix flake) plus Go, 
 The session sandbox uses kernel primitives, and the broker wraps each controlled tool in a command policy of its own: the tool does not inherit the session's broad grants, working-directory access, raw credential paths, or network access unless its profile says so.
 Profiles can chain policies (git may call ssh under a chained policy while direct ssh from the agent stays denied) and route credentials through an L7-filtering proxy that enforces which API methods and paths a token may touch.
 The project also advertises an immutable cryptographic audit chain and atomic rollback, and the registry namespace moved from `always-further` to `nolabs-ai` in the run-up to 1.0.
-Apache-2.0, built by the Sigstore team, with an OpenSSF Best Practices badge and testimonials from staff and principal security engineers at Datadog and Okta on the README.
+Apache-2.0, built by the Sigstore team, with an OpenSSF Best Practices badge on the README.
+The README carried testimonials from staff and principal security engineers at Datadog and Okta when this note was created and no longer does as of 2026-12-05, so no named user is on a record I can cite.
 
 ## Status
 
@@ -41,7 +42,7 @@ The train continued through 2026-11-23: a TypeSafe API endpoint for network poli
 The train ran on through 2026-12-02: file-open approvals resolved concurrently on Linux, command-backed token stores for OAuth, ambiguous paths allowed for catch-all endpoint rules, advisory platform inheritance resolved with a local profile allowed to extend the assigned profile in advisory mode, explicit empty bodies preserved during TLS interception, the proxy's single header line limit raised to 32 KiB, operations documentation and Kubernetes manifests, device identity preserved across unenrollment, command-only route hosts kept out of the session allowlist, a configurable remote approval view, a profile's `CLAUDE_CONFIG_DIR` kept for Claude Code profiles, and listed non-token paths forwarded on capture hosts.
 Main after the cut through 2026-12-03 carries only the release chores, so nothing sits unreleased past v0.83.0 as of 2026-12-04.
 Main still ends at the 2026-12-03 release chores as of 2026-12-05, the later push being branch activity.
-**Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, the advisory record, and named enterprise testimonials rather than public debate.**
+**Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, and the advisory record rather than public debate, with the enterprise testimonials the README once carried gone as of 2026-12-05.**
 
 ## Strengths
 
@@ -87,7 +88,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-11-25 - Volatile refresh: the post-release train advanced through 2026-11-23 (a TypeSafe API endpoint for network policy, proxied commands run in the session network namespace, the breaking proxy refactor normalizing endpoint rule paths through EndpointPath, and platform enrollment and audit delivery fixes), v0.82.0 still the newest release, open issues and PRs moving from 308 to 317, with the repository pushed 2026-11-25.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index, the 4-point Show HN); the post-release train advanced through 2026-12-01 (concurrent file-open approvals on Linux, command-backed OAuth token stores, catch-all endpoint rules on ambiguous paths, advisory platform inheritance and local-profile extension, empty bodies preserved in TLS interception, the 32 KiB header line limit, operations docs and Kubernetes manifests, device identity across unenrollment), v0.82.0 still the newest release, the advisory record re-checked at fifteen with nothing new, open issues and PRs moving from 317 to 312, with the repository pushed 2026-12-01, and the releases reference line extended to v0.82.0.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index, the 4-point Show HN); recorded v0.83.0 (published 2026-12-03, the stable cut of the post-v0.82.0 train: Linux mount namespace isolation with host IPC masking, opt-in session authentication on internal sockets, NEP-0011 for a macOS Endpoint Security gate, and the signed-policy, approval, proxy, and platform work recorded in Status), a sixteenth advisory published 2026-12-03 (low severity, unauthenticated named supervisor sockets allowing cross-sandbox use), nothing unreleased past the cut, and open issues and PRs moving from 312 to 317, with the repository pushed 2026-12-03.
-- 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index now at seventeen, the 4-point Show HN); recorded the seventeenth advisory (published 2026-12-04, high severity: a seccomp notification race bypassing Linux network and Unix socket policies on nono before 0.83.0, patched in 0.83.0, no CVE assigned as of 2026-12-05), main still ending at the 2026-12-03 release chores with the 2026-12-05 push being branch activity, and open issues and PRs at 326 as of 2026-12-05.
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index now at seventeen, the 4-point Show HN); recorded the seventeenth advisory (published 2026-12-04, high severity: a seccomp notification race bypassing Linux network and Unix socket policies on nono before 0.83.0, patched in 0.83.0, no CVE assigned as of 2026-12-05), main still ending at the 2026-12-03 release chores with the 2026-12-05 push being branch activity, and open issues and PRs at 326 as of 2026-12-05; the README read line by line keeps the OpenSSF badge and the pre-1.0 API note but no longer carries the Datadog and Okta testimonials or the namespace-migration notice, so the What-it-is sentence, the Hacker News sentence, and the repository reference line were corrected.
 
 ## See also
 
@@ -98,7 +99,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 
 ## References
 
-- https://github.com/nolabs-ai/nono - repository, mechanism, testimonials, OpenSSF badge, namespace-migration notice
+- https://github.com/nolabs-ai/nono - repository, mechanism, OpenSSF badge, and pre-1.0 API note; the testimonials and namespace-migration notice it carried at creation are gone as of 2026-12-05, the README's last change being its 2026-10-16 introduction rewrite
 - https://docs.nono.sh/ - the CLI, Rust core, and Go/TypeScript/Python SDK surface
 - https://api.github.com/repos/nolabs-ai/nono - stars, open issues, creation and push dates as of 2026-10-07
 - https://api.github.com/repos/nolabs-ai/nono/releases - the v0.77.0 through v0.83.0 release record
