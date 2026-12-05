@@ -78,7 +78,7 @@ Basic: $21/month ($250/year billed annually), full searchable history and unlimi
 From app-v2.7.190 (2026-12-02) Basic desktop recording pauses for the sixth and later eligible Basic accounts on one work email domain until they move to Business; existing recordings stay.
 Business: $42/seat/month ($500/seat/year), personal device sync and managed seats, shared context across teammates not included.
 Enterprise: custom, scoped per deployment.
-A 50 percent first-month student discount applies, as of 2026-10-11.
+An academic discount of 50 percent off the first month applies, as of 2026-12-05.
 Source builds follow the commercial license: personal, non-profit, and educational use free, organizational evaluation 7 days.
 
 ## Price history
@@ -125,6 +125,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-01 - Recorded app-v2.7.178 and app-v2.7.182 (November 30) and app-v2.7.183 (December 1): policy-enabled raw capture started before SQLite on all managed installs, raw uploads on the verified recording grant with KMS-compatible envelopes, the Windows screenshot, diarization, and streaming capture fixes, the legacy workflow pipes retired, desktop AI Search on Screenpipe Auto, and the managed recording setup recovery; the unreleased 2.7.177 bump shipped inside this train; the push date refreshed to 2026-12-01.
 - 2026-12-03 - Recorded app-v2.7.190 (December 2): Basic recording pauses at the work domain limit (the sixth and later eligible Basic accounts on one work email domain, Business billing offered, existing recordings kept), recorded in Pricing and the Price history, plus the managed support-log, Windows network-drive, redaction, Mastra, and OCR-fallback changes, and app-v2.7.192 through app-v2.7.194 (December 2 to 3: the rfdetr_v112c vision PII champion, Enterprise failovers, managed Pi repair, meeting join capture mode, Tinfoil redaction measurement); rotation re-verification with every cited URL re-fetched live and the pricing page unchanged (Free $0, Basic $21/mo, Business $42/seat/mo, as of 2026-12-03); app 2.7.195 bumped on the default branch, unreleased; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Recorded app-v2.7.196, app-v2.7.200, and app-v2.7.201 (December 3), app-v2.7.202, app-v2.7.203, and app-v2.7.204 (December 4), and app-v2.7.207 (December 5): the rfdetr_v114b and multilingual text redaction models promoted, personal cloud sync on the unified Enterprise uploader, Enterprise auth-rejection backoff, the AI gateway's Cloudflare native fallback, PostHog DOM autocapture and session recording off, restricted `api_key` deep links, the MCP CORS and tool path validation, Enterprise support logs over OTLP, and throttled background polling, with nothing pending after app-v2.7.207; rotation liveness pass over every cited URL; the push date refreshed to 2026-12-05.
+- 2026-12-05 - Rotation claim-level re-read: the README positioning sentence, comparison table, and telemetry FAQ re-read unchanged, and the pricing page's first-month discount re-read under its own wording, an academic discount of 50 percent off the first month.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -27,7 +27,7 @@ The company (YC S24) was founded by Taranjeet Singh and Deshraj Yadav, previousl
 **Active and the adoption leader.**
 The repository shows about 67.3k stars as of 2026-10-16 and 2,674 commits as of 2026-10-22.
 
-The repository was last pushed 2026-11-27 (GitHub API, as of 2026-11-29), and the default branch's five commits since 2026-11-20 are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
+The repository's default branch was last pushed 2026-11-27 (GitHub API, as of 2026-12-05; pushed_at reads 2026-12-04 from side branches), and the default branch's five commits since 2026-11-20 are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&theme=dark&legend=top-left" />
@@ -97,6 +97,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, no dead sources), no facts changed (the BYOK pricing FAQ still shows the 50,000-adds/10,000-retrievals post-window limits with Starter and Pro no longer sold to new accounts, DolphinBench's harness still dormant since its September 23 push); the default branch sits quiet since the November 6 security fixes with no release after ts-v3.3.1.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, the HN thread on a second attempt), no facts changed (the pricing FAQ's 50,000-adds/10,000-retrievals BYOK limits and the no-longer-sold Starter and Pro wording unchanged, DolphinBench's harness still dormant); the only default-branch commit since the last verification is the November 18 reasoning-model classification fix treating bare gpt-5-* and gpt-6* ids as reasoning models, with no release after ts-v3.3.1.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); the pricing page served its plans only in the JSON-LD structured data on this fetch (Hobby $0, Starter $19, Pro $249, unchanged) with the visible text not rendering, so the pricing FAQ's BYOK figures stay on their 2026-11-20 reading; recorded the November 23-to-27 default-branch movement as Dependabot security sweeps and a README update with no release after v2.2.1 and ts-v3.3.1.
+- 2026-12-05 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1 and no default-branch commit since 2026-11-27 (the pushed_at movement to 2026-12-04 is side branches); the push date refreshed.
 
 ## See also
 
