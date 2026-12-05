@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -31,7 +31,7 @@ Model calls go from the harness straight to your own provider, so Cloudroom does
 Active on a near-daily release train: gui-v167 and core-v0.1.124 both published 2026-11-25 (subagents nesting six levels deep), after gui-v166 and core-v0.1.123 on 2026-11-24 (side chats picking their own agent and model, and the Cloudroom Agent plugin keeping a plan-limited Claude Code or Codex thread going on open source models), gui-v165 and core-v0.1.122 also on 2026-11-24 (cloud agents reach Windows PCs), after v164 on 2026-11-23, v163 on 2026-11-22, v161 and v162 on 2026-11-21, v159 and v160 on 2026-11-19, and v158 on 2026-11-18, with the default branch pushed 2026-11-25 (GitHub API, as of 2026-11-25).
 Since then the train has run through gui-v179 (2026-12-01, Teleport working inside monorepos) after gui-v177 and gui-v178 (both 2026-11-30, a parent agent hearing once when a subagent goes silent, and Codex running again on Linux), with core-v0.1.134 through core-v0.1.136 (2026-11-30 to 2026-12-01), past gui-v176 and core-v0.1.133 (both 2026-11-29), past gui-v168 (2026-11-25, Cloudroom Connect listing every phone and computer connected), gui-v169 and gui-v170 (both 2026-11-26, Full Access no longer stopping Claude Code for shell-command questions, and cloud threads using the Mac's Computer Use), and gui-v171 (2026-11-27, the Director plugin that wakes on a timer and reads stopped threads) shipped beside core-v0.1.126 and core-v0.1.127 (both 2026-11-26) and core-v0.1.128 (2026-11-27, `room-cli provider models` listing Antigravity models), per the GitHub releases feed as of 2026-12-01.
 The repository was created 2026-09-17 and stands at 1,841 stars with 318 forks and 82 open issues as of 2026-11-24.
-It is a solo project with help: the owner accounts for 210 of the top contributors' commits against 3 for the next (GitHub API, as of 2026-11-24).
+It is a solo project with help: the owner accounts for 234 of the top contributors' commits against 3 for the next (GitHub API, as of 2026-12-05).
 The site says Cloudroom is built by David Ondrej and a small team who previously built DeepAPI and the open-source Immortal Agents project, and that he runs a YouTube channel about AI with over 400,000 subscribers, so the launch audience is the founder's own.
 The repository was first published as `davidondrej/cloudroom-core`, the path the launch comment linked, and that path now resolves to `davidondrej/cloudroom`.
 **The independent record is one 2-point Hacker News story with a single comment (the submitter's own launch video link, 2026-10-17) and one third-party review that stress-tests the founder's claims and found no outside test of them.**
@@ -44,6 +44,7 @@ The home page's own headline metric, that the typical user makes 84 percent more
 </picture>
 
 As of 2026-12-03 the gui train has run on to gui-v180 (2026-12-01, one Cloud setup per team or repo), gui-v181, gui-v182, and gui-v183 (all 2026-12-02: slash commands opening controls, long chats opening without freezing, and Cloud threads waking up quicker), with core-v0.1.137 (2026-12-01, Hermes running more reliably in Cloud) through core-v0.1.140 (2026-12-02) beside them, per the GitHub releases feed.
+As of 2026-12-05 the gui train has run on to gui-v184 (2026-12-03) and gui-v185, gui-v186, and gui-v187 (all 2026-12-04, Antigravity error cards explaining Google outages and paused accounts, then a sign-in button in the chat when a Cloud Claude Code login stops mid-thread, with Hermes offering sign-in or a pasted API key in the chat), with core-v0.1.141 and core-v0.1.142 (both 2026-12-03) through core-v0.1.144 (2026-12-04) beside them, per the GitHub releases feed.
 ## Strengths
 
 - **Teleport is the feature no peer in this category has**: a thread starts on your Mac, moves to a cloud sandbox before you close the lid, and comes back, keeping its chat, model, and reasoning level.
@@ -101,6 +102,8 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-01 - Volatile refresh: recorded gui-v177 and gui-v178 (both 2026-11-30) and gui-v179 (2026-12-01) with core-v0.1.134 through core-v0.1.136 (2026-11-30 to 2026-12-01) on the gui/core train.
 - 2026-12-03 - Volatile refresh: recorded gui-v180 (2026-12-01) and gui-v181 through gui-v183 (all 2026-12-02) with core-v0.1.137 through core-v0.1.140 on the gui/core train.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`), the cloudroom-core path resolving to the cloudroom repository); the pricing page re-cut its tiers since 2026-11-24, Free 3,000 to 1,000 credits a month, Pro 50,000 to 55,000 plus a 10 percent bonus, Super 150,000 to 180,000 plus 20 percent, Ultra 500,000 to 650,000 plus 30 percent, and a Business tier (Talk to Founder) listed, recorded in Pricing, Price history, and the matrix price cell.
+- 2026-12-05 - Volatile refresh: recorded gui-v184 (2026-12-03) and gui-v185 through gui-v187 (all 2026-12-04) with core-v0.1.141 through core-v0.1.144 on the gui/core train.
+- 2026-12-05 - Rotation re-verified: every cited URL live and re-read (the api.github.com citations through `gh api`); the pricing tiers unchanged since 2026-12-03, the README's 7-harnesses-over-4-protocols count and the docs' twelve cloud-capable harnesses with Cursor and Grok local only both standing, Teleport's five harnesses, the 84 percent contribution claim, the 400,000-subscriber channel, the single 2-point Hacker News story, and the third-party review's 2026-10-15 price snapshot; the preflight's dead-URL finding on that review answered this run to curl and the text fetcher, so the citation stays; the default branch pushed 2026-12-04 with 101 open issues.
 
 ## See also
 

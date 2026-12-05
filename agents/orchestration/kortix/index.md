@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -31,13 +31,14 @@ The stack is TypeScript with a `dev` default branch, the license is Elastic Lice
 Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-11-25 (agents signing in to websites with a login the person fills in and the sandbox browser types, dictation on web, desktop, and mobile billed per second of audio in credits, artifact folders, stateless sandboxes the default on every deployment, and Kortix in Chrome and Network-Enforced Secrets on in every workspace) after v0.16.4 on 2026-11-22 (Kortix in Chrome public on the Chrome Web Store, configuration commits naming their author) after v0.16.2 (2026-11-20), v0.16.1 (2026-11-19), and v0.16.0 (2026-11-18), with the default branch pushed 2026-11-27 (GitHub API, as of 2026-11-25).
 As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
 As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
+As of 2026-12-05 the train has left 0.16.x, with v0.16.12 (2026-12-03) landing after v0.16.10 and then v0.17.0 (2026-12-04, Kortix Bot teammates with one shared chat per bot in early access, every trigger recast as an event with its own Events page, and one library for apps and artifacts) and v0.17.1 (2026-12-05, a managed workspace repository movable to your own GitHub, GitLab, or Bitbucket account with its history, reverting a merged change request, and spend shown per member and model), per the GitHub releases feed.
 The repository was created 2024-10-05 and stands at 20,789 stars with 3,477 forks and 80 open issues as of 2026-11-24.
 Its top contributor is the founder's account at 8,526 commits, beside an `agent-kortix` account at 2,217 and one other person above 3,000 (GitHub API, as of 2026-11-24).
 **The identity is two pivots old in eighteen months: it launched in April 2025 as Suna, a generalist open-source agent, and became Kortix CompanyOS through pull request #11093, merged 2026-10-29.**
 The old `kortix-ai/suna` path now resolves to the CompanyOS repository.
 An earlier rebrand to "the open-source AI Operating System" landed on 2026-10-04 and was reverted the same day, per the v0.13.51 release notes.
 The v0.14.0 release of 2026-10-16 replaced per-seat plans with one credits plan and made Enterprise a feature layer, so the commercial model moved twice in the same month as the name.
-The independent record is thin: Hacker News carries four stories about it, none above 4 points (Suna's 2025-04-22 submission, a 2025-05-22 Show HN at 1 point, a 2025-06-29 post at 4 points, and a 2-point "Kortix" story on 2026-07-08), the 2025-11-18 relaunch announcement is a company press release carried on Yahoo Finance, and the rest is directory listings.
+The independent record is thin: Hacker News carries six stories naming it, none above 4 points (Suna's 2025-04-22 submission, a 2025-05-22 Show HN at 1 point, a company post of 2025-05-27 and a job ad of 2025-06-21 at 1 point each, a 2025-06-29 post at 4 points, and a 2-point "Kortix" story on 2026-07-08), the 2025-11-18 relaunch announcement is a company press release carried on Yahoo Finance, and the rest is directory listings.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
@@ -64,7 +65,7 @@ The independent record is thin: Hacker News carries four stories about it, none 
 
 As of 2026-12-03 the cloud product has three plans.
 Free costs $0 and includes 500 credits a month on your first workspace, with models on your own API key or ChatGPT subscription and no card needed.
-Credits runs from $50 a month (5,000 credits) to $10,000 a month (1,300,000 credits) at 100 credits per dollar for the first tier, with bigger tiers buying more credits per dollar (the FAQ names a 5 percent step and the slider shows a 10 percent bonus at $200 a month, about 2,010 hours), where the range's top was $50,000 a month (5,000,000 credits) on 2026-11-24 and the default 2 vCPU, 4 GB, 20 GB agent computer uses about 11 credits an hour; members are unlimited, unused credits roll over one month, and top-ups never expire.
+Credits runs from $50 a month (5,000 credits) to $10,000 a month (1,300,000 credits) at 100 credits per dollar for the first tier, with bigger tiers buying more credits per dollar (the FAQ names a 5 percent step from $100 a month rising to 30 percent from $7,500, and the slider shows a 10 percent bonus at $200 a month, about 2,010 hours), where the range's top was $50,000 a month (5,000,000 credits) on 2026-11-24 and the default 2 vCPU, 4 GB, 20 GB agent computer uses about 11 credits an hour; members are unlimited, unused credits roll over one month, and top-ups never expire.
 Model usage is billed separately: your own API keys are free for the first $1,000 a month and then carry a 5 percent fee paid from credits, and Kortix-managed models (DeepSeek, GLM) cost the provider's base price plus a 5.5 percent platform fee.
 Enterprise is custom-priced and adds SAML SSO, SCIM directory sync, advanced RBAC, audit logs, Cloud, VPC, or on-prem deployment, an SLA, and a DPA.
 Self-hosting carries no fee to Kortix; you pay the sandbox compute provider and the model provider.
@@ -98,6 +99,8 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-01 - Volatile refresh: recorded v0.16.8 (2026-11-30, Environments in kortix.yaml) and v0.16.9 (2026-12-01, 500-model custom providers) as the latest releases and the default branch's batch past them.
 - 2026-12-03 - Volatile refresh: recorded v0.16.10 (2026-12-02, chat mentions and simpler agent questions) as the latest release.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's Credits range now ends at $10,000 a month (1,300,000 credits) with bonus credits on bigger tiers, cut from $50,000 (5,000,000 credits) on 2026-11-24, recorded in Pricing, Price history, and the matrix price cell.
+- 2026-12-05 - Volatile refresh: recorded v0.16.12 (2026-12-03) and the 0.17.x train's v0.17.0 (2026-12-04, Kortix Bot teammates and event triggers) and v0.17.1 (2026-12-05); the matrix status cell moved to the 0.17.x train.
+- 2026-12-05 - Rotation re-verified: every cited URL live (the api.github.com citations through `gh api`); the pricing page re-read and unchanged since 2026-12-03 apart from the FAQ's bonus schedule now recorded in full (5 percent from $100 a month rising to 30 percent from $7,500); the Hacker News query re-read at six stories naming Suna or Kortix once a company post and a job ad are counted, none above 4 points; the Yahoo Finance release and the directory listing standing.
 
 ## See also
 
@@ -123,4 +126,4 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - https://kortix.com/security - the vendor's security page: one isolated machine per session, merge deny-by-default for agents, SAML 2.0 and SCIM, and the SOC 2 Type I claim.
 - https://finance.yahoo.com/news/kortix-relaunches-bring-open-source-180000954.html - the 2025-11-18 relaunch press release naming the founders and the April 2025 launch of Suna.
 - https://theindependentai.com/tool/kortix - the third-party directory assessment: Elastic License 2.0 reading, the white-label condition, approval rules off until set, and no hands-on test, checked 2026-11-13.
-- https://hn.algolia.com/api/v1/search?query=Kortix&hitsPerPage=20 - the four Hacker News stories about Suna and Kortix, none above 4 points.
+- https://hn.algolia.com/api/v1/search?query=Kortix&hitsPerPage=20 - the six Hacker News stories naming Suna or Kortix on the 2026-12-05 re-read, none above 4 points.

@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -50,7 +50,7 @@ A third major version that moves agent-run code into disposable gVisor sandboxes
 ## Cautions
 
 - **It acts without asking**: shell commands, file changes, browser and desktop actions, and scheduled tasks run with no approval step, Tool Access defaults to allow, and the Infection Check audit ships disabled (third-party review, evidence checked 2026-11-04).
-- The security record is long and third-party-reported: a keyword search of the National Vulnerability Database returns twelve CVE records for Agent Zero since April 2025 (path traversal, server-side request forgery, stored cross-site scripting, insecure permissions, and in the two newest, published 2026-11-30 against versions up to 2.16, a missing authentication check in the API middleware and a protection failure in the infection-check gate), the ten on record as of 2026-11-24 assigned by VulDB, MITRE, or VulnCheck, and the same review found no vendor advisory for them.
+- The security record is long and third-party-reported: a keyword search of the National Vulnerability Database returns thirteen CVE records for Agent Zero since April 2025 (path traversal, server-side request forgery, stored cross-site scripting, insecure permissions, and in the two published 2026-11-30 against versions up to 2.16, a missing authentication check in the API middleware and a protection failure in the infection-check gate, and in the newest, CVE-2026-143808, published 2026-12-03 against versions up to 2.16, the API middleware's missing authentication again, with a public exploit and no vendor response), the ten on record as of 2026-11-24 assigned by VulDB, MITRE, or VulnCheck, and the same review found no vendor advisory for them.
 - A 2025-06-27 write-up found the Web UI had no login by default and a cross-site request forgery path that uploaded files into the container as root; the README's Docker command now binds to localhost, and the install guide says never to expose the instance without authentication.
 - A user reported in issue #1474 (opened 2026-04-08, closed 2026-07-08) that clear-text passwords reached the logs and persisted chat histories on v1.7.
 - The README's own safety model says to keep it in Docker and never mount your whole home directory, and the A0 CLI connector is a deliberate bridge onto your machine, read-only or read-write.
@@ -81,6 +81,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-11-24 - Created, resolving the candidate the assistant-runtimes scan flagged as never resolved in any category, admitted on the AutoGPT autonomous-agent precedent and above the 2026-10-28 below-tier line.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v2.16 (2026-11-17) still the latest release and the repository pushed 2026-12-03 with no new tag.
 - 2026-12-03 - NVD keyword search re-read: twelve CVE records, up from ten on 2026-11-24, the two additions (CVE-2026-138389 and CVE-2026-138390, both against versions up to 2.16) published 2026-11-30; the D grade and the HN record stand.
+- 2026-12-05 - Rotation re-verified: every cited URL live; the NVD keyword search re-read at thirteen CVE records, up from twelve on 2026-12-03, the addition (CVE-2026-143808, against versions up to 2.16) published 2026-12-03, a missing authentication flaw in the API middleware with a public exploit; the D grade (49.7 of 100) stands, the Hacker News search re-read at six stories naming the project and none above 3 points, and v2.16 (2026-11-17) still the latest release with the default branch pushed 2026-12-05.
 
 ## See also
 
@@ -111,8 +112,8 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - https://www.agent-zero.ai/p/docs/installation/ - the Docker command bound to localhost and the rule never to expose the instance without Web UI authentication.
 - https://www.agent-zero.ai/p/token - the A0T token on Base, sponsorship, and governance.
 - https://www.agent-zero.ai/p/community/api-dashboard/about/ - the LLM API proxy: A0T staking unlocks Venice.ai model access.
-- https://hn.algolia.com/api/v1/search?query=%22Agent%20Zero%22&tags=story&hitsPerPage=30 - the five Hacker News stories about the project, 1 to 3 points each with no comments.
+- https://hn.algolia.com/api/v1/search?query=%22Agent%20Zero%22&tags=story&hitsPerPage=30 - the Hacker News stories naming the project, six on the 2026-12-05 re-read at 1 to 3 points (three framework posts at 3, a Docker Linux system post at 2, a computer-use post at 1 with one comment, and a third-party starter template at 1).
 - https://www.anchorterminal.com/tools/agent-zero - the third-party review grading it D (49.7 of 100): no approval step, Tool Access defaulting to allow, Infection Check disabled, the update check, and third-party CVEs with no vendor advisory, evidence checked 2026-11-04.
 - https://julian-b.xyz/posts/agentZeroSecurityWriteup.html - the 2025-06-27 security write-up: no login by default on the Web UI and cross-site request forgery file uploads into the container (fetched in full through a second client after the first returned 403).
 - https://api.github.com/repos/agent0ai/agent-zero/issues/1474 - the user report of clear-text credentials in logs and persisted histories on v1.7, opened 2026-04-08 and closed 2026-07-08.
-- https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=agent-zero - the National Vulnerability Database keyword search returning twelve CVE records as of 2026-12-03 (ten on 2026-11-24; CVE-2026-138389 and CVE-2026-138390 published 2026-11-30).
+- https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=agent-zero - the National Vulnerability Database keyword search returning thirteen CVE records as of 2026-12-05 (ten on 2026-11-24, twelve on 2026-12-03; CVE-2026-138389 and CVE-2026-138390 published 2026-11-30, CVE-2026-143808 published 2026-12-03).

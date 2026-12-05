@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -17,6 +17,7 @@ Happier is an open-source, self-hostable control room that runs teams of 100-plu
 ## What it is
 
 A desktop app (macOS, Windows, Linux), iOS and Android apps, and a web client, all attached to a CLI and daemon you install on your own machines.
+Sessions sync through the hosted Happier Cloud relay or one you self-host, encrypted end to end either way, and the relay stores and forwards content it cannot read (README, as of 2026-12-05).
 Sessions are E2E encrypted and can spawn subagents across agents: Claude asks Codex for a review, Codex delegates to Claude subagents, and you can switch agents mid-session.
 Seventeen agents ship built in (Claude Code, Codex, OpenCode, Gemini CLI, Auggie, Qwen Code, Kimi, Kilo, Kiro, Devin, Pi, GitHub Copilot, Cursor, Grok, FX, Droid, Antigravity), thirty-plus more are claimed, and anything that speaks ACP adds from settings.
 You approve, steer, review diffs, and commit from whichever device is in your hand, riding your existing agent subscriptions.
@@ -27,7 +28,8 @@ By the happier-dev org, repository created 2025-12-16, MIT licensed, docs at doc
 Active: 2,102 stars, 209 forks, and 212 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-25, with the v0.2.22 line shipping across the ui-web, ui-mobile, and ui-desktop tracks on 2026-11-17 (stack at v0.2.21 the same day), 100-plus releases on parallel dev tracks and the train pushing daily. Main, pushed 2026-11-25, carries a release materialized as 2026-11-25.1 with no new GitHub tag, beside an unreleased Claude fix that correlates prompt echoes before terminal injection (GitHub API, as of 2026-11-25).
 As of 2026-12-01 the v0.2.26 line has shipped across web and desktop: ui-web-v0.2.26 (2026-11-30), ui-desktop-v0.2.26, and server-v0.2.26 (both 2026-12-01, ACP replies staying with the messages that prompted them and fresh reasoning no longer merging into an earlier answer), with the stable pointers moving 2026-12-01, after the v0.2.25 line across ui-web, ui-mobile, ui-desktop, and server (all 2026-11-30, sharing Pi's native terminal, continuing the last Pi session, and resuming sessions in the background from the CLI) and the v0.2.24 line (ui-web, ui-mobile, and ui-desktop on 2026-11-28, server on 2026-11-29), with cli-v0.2.25 released 2026-12-01 (GitHub releases feed).
 As of 2026-12-03 the v0.2.27 line has opened with ui-mobile-v0.2.27 (2026-12-02, the native Markdown crash fix from the urgent December 1 update folded in) and ui-web-v0.2.27, while stack-v0.2.27-preview.1 (2026-12-03) announces the preview channel no longer receives updates (switch to Stable or Dev) and ui-web-v0.2.27-dev.437 (2026-12-03) is a nightly dev build, per the GitHub releases feed.
-The `@happier-dev/cli` npm package (first version 2026-02-21) is at latest 0.2.21 (npm, as of 2026-11-19, up from 0.2.20 on 2026-11-12), with 3,624 downloads in October 2026.
+As of 2026-12-05 the feed's newest entries are server-v0.2.28-preview.1 and server-v0.2.28-dev.1 (both 2026-12-03, prereleases whose notes announce that the preview channel no longer receives updates) above the v0.2.27 line's ui-mobile-v0.2.27 and ui-web-v0.2.27 (both 2026-12-02), with the default branch pushed 2026-12-05 and 345 open issues and pull requests (GitHub API).
+As of 2026-12-05 the `@happier-dev/cli` npm package reads 61 versions since its first (0.1.0-preview.72.1, 2026-02-13), npm latest at 0.2.26 (published 2026-12-02, up from 0.2.21 on 2026-11-19) with the next tag at 0.2.27-preview.1, and October 2026 downloads answering 4,234 on re-read (3,624 on 2026-11-19; npm registry and downloads API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&theme=dark&legend=top-left" />
@@ -35,23 +37,37 @@ The `@happier-dev/cli` npm package (first version 2026-02-21) is at latest 0.2.2
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />
 </picture>
 
-Zero independent coverage found: a Hacker News story search returns no thread about the project as of 2026-11-19, so the footprint is the repository, the CLI downloads, and the docs site itself.
+Zero independent coverage found: a Hacker News story search returns no thread about the project as of 2026-12-05, so the footprint is the repository, the CLI downloads, and the docs site itself.
 
 ## Strengths
 
 - **Cross-agent subagent spawning is the differentiator: sessions that hand work between CLIs answer the multi-model workflow most multiplexers leave to you.**
-- The E2E-encrypted, self-hosted design keeps session content off a vendor relay, unlike the hosted-relay mobile clients.
+- Sessions stay end-to-end encrypted whether they sync through your own relay or the hosted Happier Cloud one, which the README says stores and forwards content it cannot read.
 - Device continuity is thorough: switch agents mid-session, pick up the same session from phone, desktop, or browser.
 
 ## Cautions
 
-- No independent coverage at all as of 2026-11-19; adoption evidence is the star count and CLI downloads, both young.
+- No independent coverage at all as of 2026-12-05; adoption evidence is the star count and CLI downloads, both young.
 - The CLI sits at 0.2.x on a daily dev train, so expect churn and occasional breaking moves.
+- The preview channel stopped receiving updates with the stack-v0.2.27-preview.1 and server-v0.2.28-preview.1 notes of 2026-12-03, which tell `hprev` users to switch to Stable or Dev, while the README and the release-channels docs still present preview as one of three live channels.
 - The "teams of 100+ agents" scale claim has no published third-party benchmark behind it.
 
 ## Pricing
 
-Free and open source under MIT, self-hosted.
+The self-hosted relay is free under the MIT license, with history, file, and people limits you set yourself, and your agents keep using your own subscriptions (happier.dev plans page, as of 2026-12-05).
+A hosted Happier Cloud relay sells plans that buy longer session history.
+Free costs $0 with every feature, sessions kept 60 days after their last activity, up to 50 pins, and subagent transcripts for 7 days.
+Lite costs $2.99 a month for sessions kept 90 days, 100 pins, transcripts for 14 days, and the Supporter Pack.
+Plus costs $6.99 a month for sessions kept a year, 500 pins, transcripts for 30 days, and the Supporter Pack.
+The Supporter Pack costs from $3 monthly or once and adds a supporter number, a pass and badge in the app, and an optional listing on the supporters wall, and Lite on Happier Cloud includes it.
+The page adds that nothing changes until everyone on Happier Cloud has had 30 days' notice in the app.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-11-01 | self-hosted | no paid tier found at creation; the app free and open source under MIT | https://happier.dev/ |
+| 2026-12-05 | Happier Cloud Free, Lite, Plus | hosted plans listed at Free $0, Lite $2.99 a month, and Plus $6.99 a month, with a Supporter Pack from $3, first seen on the rotation re-fetch | https://happier.dev/plans |
 No paid tier found as of 2026-11-01; you bring your existing agent subscriptions.
 
 ## Compared to
@@ -63,7 +79,7 @@ No paid tier found as of 2026-11-01; you bring your existing agent subscriptions
 ## Bottom line
 
 **Recommended for engineers running many agents across several machines who want encrypted phone steering without a vendor relay.**
-Not for board-and-worktree workflows, which it does not model, and not for anyone who needs a battle-tested 1.0.
+Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README does not describe.
 
 ## Changes
 
@@ -76,6 +92,7 @@ Not for board-and-worktree workflows, which it does not model, and not for anyon
 - 2026-11-29 - Volatile refresh: recorded the v0.2.24 line shipping across web, mobile, and desktop (2026-11-28) with server-v0.2.24 (2026-11-29).
 - 2026-12-01 - Volatile refresh: recorded the v0.2.25 line (ui-web, ui-mobile, ui-desktop, and server, all 2026-11-30) and the v0.2.26 line (ui-web 2026-11-30, ui-desktop and server 2026-12-01) with cli-v0.2.25 (2026-12-01).
 - 2026-12-03 - Volatile refresh: recorded the v0.2.27 line opening with ui-mobile-v0.2.27 (2026-12-02, the Markdown crash fix folded in) and ui-web-v0.2.27, stack-v0.2.27-preview.1 (2026-12-03) retiring the preview channel, and a v0.2.27 dev nightly, releases the pushed-only signal carried.
+- 2026-12-05 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations through `gh api`); recorded the server-v0.2.28 preview and dev prereleases (2026-12-03) whose notes retire the preview channel (Caution added), npm latest 0.2.26 across 61 versions since 2026-02-13 with October 2026 downloads re-read at 4,234, the README's start-a-session-in-its-own-worktree capability replacing the no-worktree reading, and the Plans page's paid tiers (Happier Cloud Free, Lite $2.99 and Plus $6.99 a month, Supporter Pack from $3) recorded in Pricing, a new Price history table, and the matrix cells.
 
 ## See also
 
@@ -89,8 +106,9 @@ Not for board-and-worktree workflows, which it does not model, and not for anyon
 - https://api.github.com/repos/happier-dev/happier - stars, license, activity, and creation date as of 2026-11-01
 - https://raw.githubusercontent.com/happier-dev/happier/HEAD/README.md - the control-room model, supported agents, encryption, and install paths
 - https://api.github.com/repos/happier-dev/happier/releases?per_page=100 - the 100-release dev train
-- https://registry.npmjs.org/@happier-dev/cli - the CLI package, 50 versions, latest 0.2.21 (as of 2026-11-19)
-- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@happier-dev/cli - October 2026 downloads (3,624)
+- https://registry.npmjs.org/@happier-dev/cli - the CLI package, 61 versions with latest 0.2.26 and next 0.2.27-preview.1 (as of 2026-12-05; 50 versions and latest 0.2.21 on 2026-11-19)
+- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@happier-dev/cli - October 2026 downloads (3,624 on 2026-11-19, 4,234 on re-read 2026-12-05)
 - https://happier.dev/ - the product site
 - https://docs.happier.dev/releases - the release channels documentation
 - https://hn.algolia.com/api/v1/search?query=happier&tags=story&hitsPerPage=20 - the zero-story Hacker News footprint as of 2026-11-01
+- https://happier.dev/plans - the Happier Cloud Free, Lite, and Plus plans and the Supporter Pack, as of 2026-12-05.

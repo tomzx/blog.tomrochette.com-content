@@ -1,7 +1,7 @@
 ---
 title: Agentlas OS
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, hub, orchestrator, local-first, host-embedded]
 readability: 3
@@ -22,6 +22,7 @@ Beside the hub it ships Agent Mail (an inbox and draft-review flow for the orche
 ## Status
 
 Active and young: 1,583 stars, a push on 2026-11-21, and releases os-v1.2.100 and v1.2.100 (both 2026-11-28) after os-v1.2.99 on 2026-11-17 (memory rules 1.17.0: what a person says about their own life kept as a `fact` every agent of theirs uses, `preference` scoped to how one agent answers them, and a `boundary` object accepted by `memory.record` and the ticket schema) after os-v1.2.98 on 2026-11-15 (the memory-layout release: memory kept in four places, personal, agent, project, and session, read across with one recall rule, `memory.record` writes by the working model, agent folders under `~/.agentlas/agents`, and a Windows long-path fix) after v1.2.97 on 2026-11-13 after v1.2.95 on 2026-11-09 (an `os-v1.2.96` tag the same day), v1.2.88 on 2026-11-07, and v1.2.86 on 2026-11-06 (v1.2.71 was October 29, v1.2.70 October 27, and v1.2.67 October 20, when Hub search candidates began carrying their own listing taglines) as of 2026-11-19 (GitHub API, releases), on a repository created 2026-06-04.
+As of 2026-12-05 the engine line has moved to os-v1.2.101 and os-v1.2.102 (both 2026-12-04), the first replacing the old fourteen public commands with three (`/agentlas-build`, `/agentlas-cloud`, and `/agentlas-network`) in every host adapter, each rendered from one registry, and the second discontinuing Agentlas Terminal, which the engine no longer lists as a product host or generates a shell adapter for, in favor of Agentlas Desktop (GitHub releases feed).
 Beside the engine line the README now fronts a desktop product: Agentlas Desktop, a macOS, Windows, and Linux app distributed through the separate agentlas-desktop-releases repository, whose release list sits at 2.0.11 (2026-11-22), with an Android phone app on Google Play, an iOS app promised, and a self-reported 12,000-plus desktop downloads claim, the README commits of 2026-11-21 having retitled the pitch around this "2.0 desktop app" and "2.0 phone app" (README re-fetched 2026-11-22).
 The project site now frames Agentlas 2.0 as a research preview you reserve a spot for, while listing Agentlas Desktop v2.0.11 as the current release (agentlas.cloud, as of 2026-11-24).
 
@@ -82,6 +83,7 @@ Not for locked-down machines where an installer that rewrites host configuration
 - 2026-11-22 - Volatile refresh: recorded the desktop push, the 2026-11-21 README commits retitling the pitch around the Agentlas Desktop 2.0 app (agentlas-desktop-releases at 2.0.11, 2026-11-22) and the 2.0 phone app on Google Play, plus the affiliate partner banner and the self-reported 12,000-plus download claim, the engine release line unmoved at os-v1.2.99.
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repository, the desktop distribution repository, site, the desktop page, the installer script, the release list); the engine line unmoved at os-v1.2.99 (2026-11-17) and the desktop list at 2.0.11 (2026-11-22), the installer and README claims as recorded, and the push date refreshed to 2026-11-21; the desktop page's URL now redirects to agentlas.cloud/studio, which pitches Agentlas 2.0 as a research preview.
 - 2026-11-29 - Volatile refresh: recorded os-v1.2.100 and v1.2.100 (both 2026-11-28) as the latest releases.
+- 2026-12-05 - Volatile refresh: recorded os-v1.2.101 and os-v1.2.102 (both 2026-12-04, three public commands replacing fourteen, then Agentlas Terminal discontinued) as the latest releases; the matrix status cell caught up from os-v1.2.99.
 
 ## See also
 

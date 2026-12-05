@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -35,8 +35,10 @@ Main has not stopped for Classic: 464 commits past v1.2.13 (2026-11-19) through 
 </picture>
 
 The v1.2.13 release shipped 2026-11-19 with an empty body, after v1.2.12 the same day (Emdash 2.0 waitlist signups routed through emdash.com with named failure reasons, and Emdash v0 imports made reliable in one transaction), after v1.2.11 (2026-11-06), after v1.2.10 (2026-10-30), v1.2.9 (2026-10-23), v1.2.8 (2026-10-10), and v1.2.7 (2026-09-27), six days after v1.2.6 (2026-09-21), which itself followed v1.2.5 (2026-09-18) by three days; v1.2.5 added multiple accounts per integration and custom agent executable selection.
+v1.2.14 (2026-12-03) shows subagents as their own chats, adds the IBM Bob agent and a per-project branch prefix, and moves Emdash to Electron 45, which requires macOS 13 or later (GitHub releases feed, as of 2026-12-05).
+SSH machines need a newer workspace server, which the app's Machines settings install, a step that restarts that server and stops plain terminals and mid-reply chats while agents running in tmux keep running; v1.2.15-canary.103 (2026-12-03) and v1.2.16-canary.104 (2026-12-05) sit above it as prereleases.
 As of 2026-11-27 the repository titles itself Emdash Classic (README title and description, homepage emdash.com/classic), and that page says the open-source app stays available and keeps getting fixes while new development has moved to Emdash 2.0, a cloud product for whole teams in early access behind a waitlist.
-The open-source line's head is still v1.2.13, and main carries an unreleased IBM Bob provider merged 2026-11-23.
+The open-source line's head is v1.2.14 since 2026-12-03, which shipped the IBM Bob provider that main had carried unreleased since 2026-11-23.
 Its February 2026 Show HN reached 206 points with 71 comments.
 Founders Arne and Raban described the business model as a possible bundled agent subscription plus enterprise, funded by YC W26; cloud workspaces and enterprise tiers are contact-sales today.
 
@@ -92,6 +94,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-11-27 - Recorded the repository retitling itself Emdash Classic with new development moved to Emdash 2.0 (cloud, early access), and the unreleased IBM Bob provider on main (merged 2026-11-23).
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (emdash.com/cloud, the Emdash 2.0 early-access page, read in full through a second client); recorded main 464 commits past v1.2.13 through 2026-12-01 with the release line unchanged.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.13 still the latest release and the repository pushed 2026-12-03 with no new tag.
+- 2026-12-05 - Volatile refresh: recorded v1.2.14 (2026-12-03, subagents as their own chats, the IBM Bob agent, Electron 45 requiring macOS 13 or later, and the SSH workspace-server update) as the latest release, with two canary prereleases above it; the matrix status cell caught up from v1.2.13.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -30,6 +30,7 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 The release train runs two product lines recorded 2026-11-25: `omnarad`, the daemon line, at v0.2.27 (2026-11-20, canonical binaries built from one commit; the v0.2.26 pair landed 2026-11-19, after v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17, after v0.2.23 on 2026-11-13, after v0.2.22 earlier the same day, v0.2.21 on 2026-11-12, v0.2.20 on 2026-11-10, v0.2.19 on 2026-11-09, v0.2.17 on 2026-11-04, v0.2.16 on 2026-11-03, v0.2.15 on 2026-10-30, v0.2.14 on October 29 with its canonical daemon binaries, v0.2.13 on October 28, and v0.2.12 on October 27), and `cluster`, a separate line at v0.2.27 on 2026-11-20 (canonical images from the same commit, after the v0.2.26 pair on 2026-11-19, v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17 and v0.2.23 on 2026-11-13, v0.2.22 earlier that day and v0.2.21 on 2026-11-12, v0.2.19 on 2026-11-09 and v0.2.18 on 2026-11-09), both lines having moved on from the v0.2.2 tags they shared on 2026-10-10 (GitHub releases, as of 2026-11-25), and all postdating the `cli` line's last tag (cli-v1.0.11, 2026-09-12).
 As of 2026-11-27 both lines have tagged twice since: the v0.2.28 pair (2026-11-25, the GitHub assign-pull-request tool) and the v0.2.29 pair (2026-11-26, reconcile-defaults output grouped), per the GitHub releases feed.
 As of 2026-12-03 both lines have tagged four more times, the v0.2.30 pair (2026-12-01), the v0.2.31 pair (2026-12-02), and the v0.2.32 and v0.2.33 pairs (both 2026-12-03), each an auto-generated canonical binaries and images note with no feature description, per the GitHub releases feed.
+As of 2026-12-05 both lines have tagged once more, the v0.2.34 pair (2026-12-04, OpenRouter costs recovered for cut-off model calls, a web warning that code mode exposes tools to the machine, and macOS 13 or later required by the daemon binaries), per the GitHub releases feed.
 Neither line has tagged since, while main, pushed 2026-11-25, carries an unreleased batch: organization and project budgets with estimated model costs (#809, 2026-11-24), a GitHub assign-pull-request tool (#864), and a 401 in place of a 503 when an injected machine token is missing (#866) (GitHub API, as of 2026-11-25).
 
 <picture>
@@ -101,6 +102,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-11-27 - Recorded Open Managed Agents (openma-ai/open-managed-agents, rejected 2026-11-26) in Compared to as the description-level twin, per the 2026-11-26 cross-category handoff.
 - 2026-11-27 - Volatile refresh: recorded the v0.2.28 pair (2026-11-25, the GitHub assign-pull-request tool leaving the unreleased batch) and the v0.2.29 pair (2026-11-26) on both lines.
 - 2026-12-03 - Volatile refresh: recorded the v0.2.30 through v0.2.33 pairs (2026-12-01 to 2026-12-03) on both lines, all auto-generated notes.
+- 2026-12-05 - Volatile refresh: recorded the v0.2.34 pair (2026-12-04) on both lines.
 
 ## See also
 
