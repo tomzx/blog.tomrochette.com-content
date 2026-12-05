@@ -53,6 +53,10 @@ The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 20
 
 Framework: free, MIT.
 LlamaParse as of 2026-11-19 (re-verified unchanged 2026-12-05): Pay-as-you-go $0/month with 10,000 credits/month and $1.50 per 1,000 credits beyond, Pro $500/month with 400,000 credits then $1.25 per 1,000 plus a limited-time one-time bonus of 800k credits listed at $1,000 for business-email domains, Enterprise custom with volume discounts and single-tenant deployment.
+A page costs credits by parse tier, 1 on Fast, 3 on Cost-effective, 10 on Agentic, and 25 on Agentic Plus, the four tiers every plan includes.
+That is $1.50, $4.50, $15.00, and $37.50 per 1,000 pages on pay-as-you-go and $1.25, $3.75, $12.50, and $31.25 on Pro (both as of 2026-12-05).
+Extract, Classify, and Split use credits too, and re-parsing a cached file costs nothing.
+The page's Europe region page, at /pricing/europe, carries the same dollar figures (read 2026-12-05).
 The Starter tier ($50/month with 40,000 credits) that this note tracked since September no longer appears on the pricing page, and the $1.25 per 1,000 rate that used to be the blanket pay-as-you-go price is now the Pro plan's overage rate.
 **You can use the OSS framework forever without LlamaParse; you just stop receiving the maintained parsing and managed index parts.**
 
@@ -102,6 +106,7 @@ That claim is arguable, which is the point.
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-12-01 with the default branch's latest commit a google-genai finish-reasons fix, 1,634 open issues); the latest tagged release is still v0.14.26 and llama-index-core still 0.14.26 on PyPI.
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 at the repository level with the default branch's latest commit a dev-lock dependency drop, #24678, 1,667 open issues); the latest tagged release is still v0.14.26.
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-04 at the repository level, a push off main, with the default branch's latest commit still the dev-lock dependency drop of 2026-12-02, #24678, and 1,691 open issues counting pull requests); the latest tagged release is still v0.14.26, and LlamaParse's pay-as-you-go and Pro tiers re-verified unchanged, with the page's regional and per-page credit tables left for the next full read.
+- 2026-12-05 - Recorded the per-page credit table the pricing page states beside its tiers: Fast 1, Cost-effective 3, Agentic 10, and Agentic Plus 25 credits a page, which is $1.50 to $37.50 per 1,000 pages on pay-as-you-go and $1.25 to $31.25 on Pro, with the Europe region page carrying the same dollar figures and no tier price moved.
 
 ## See also
 
@@ -116,6 +121,7 @@ That claim is arguable, which is the point.
 - https://github.com/run-llama/liteparse - the open-source Rust parser sibling, 12,824 stars (as of 2026-10-11), Apache-2.0, pushed 2026-12-04 (GitHub API, as of 2026-12-05)
 - https://docs.llamaindex.ai/en/stable/ - framework documentation structure: RAG pipeline, agents, workflows, LlamaParse (re-verified live 2026-11-19; the docs root still carries the LlamaCloud-is-now-LlamaParse rename banner)
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter (tree-sitter) and Chunker (Chonkie) node parsers (re-verified unchanged 2026-11-19)
-- https://www.llamaindex.ai/pricing - LlamaParse tiers as of 2026-11-19 (re-fetched 2026-12-05 with the pay-as-you-go and Pro tiers restated unchanged): Pay-as-you-go $0 (10k credits/mo, then $1.50 per 1,000), Pro $500/mo (400k credits, then $1.25 per 1,000, limited-time 800k-credit bonus), Enterprise custom, Starter no longer listed (previously recorded 2026-09-18, 2026-10-13, and 2026-11-03 with the Starter tier present)
+- https://www.llamaindex.ai/pricing - LlamaParse tiers as of 2026-11-19 (re-fetched 2026-12-05 with the pay-as-you-go, Pro, and Enterprise tiers restated unchanged and the per-page credit table read: Fast 1, Cost-effective 3, Agentic 10, and Agentic Plus 25 credits a page): Pay-as-you-go $0 (10k credits/mo, then $1.50 per 1,000), Pro $500/mo (400k credits, then $1.25 per 1,000, limited-time 800k-credit bonus), Enterprise custom, Starter no longer listed (previously recorded 2026-09-18, 2026-10-13, and 2026-11-03 with the Starter tier present)
+- https://www.llamaindex.ai/pricing/europe - the pricing page's Europe region page, carrying the same dollar figures as the US page (fetched 2026-12-05)
 - https://news.ycombinator.com/item?id=40739982 - critical framework-RAG discussion naming LlamaIndex, with the LangChain CEO response
 - https://news.ycombinator.com/item?id=44225930 - Chonkie launch with benchmark claims against LlamaIndex and LangChain chunking

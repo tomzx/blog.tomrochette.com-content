@@ -52,8 +52,9 @@ The displacement is the story: Docling, this category's current default, has 4.4
 ## Pricing
 
 The library is free under Apache-2.0.
-The hosted service moved from sign-in-only and quote-only pricing to a public pricing page (read 2026-11-29): Personal with a one-time $150 free credit and top-ups from $50, Team at $0.01 a page with a shared workspace and API keys and no free credit, and Business custom-quoted, with processing drawn from a prepaid balance.
+The hosted service moved from sign-in-only and quote-only pricing to a public pricing page (read 2026-11-29, re-verified unchanged 2026-12-05): Personal with a one-time $150 free credit and top-ups from $50, Team at $0.01 a page with a shared workspace and API keys and no free credit, and Business custom-quoted, with processing drawn from a prepaid balance.
 The published per-page rates for documents and images are $0.010 (Balanced, the default), $0.015 (Best), $0.002 (Fast), $0.020 (Hi-Res), and $0.030 (VLM), with audio at $0.015 a minute and video at $0.045 a minute (a video with sound draws the audio line too, $0.060 a minute).
+The page's rate tables file Balanced and Best under a New Strategies heading and Fast, Hi-Res, and VLM under a Legacy Strategies heading (read 2026-12-05).
 
 ## Price history
 
@@ -97,6 +98,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-11-30 with the default branch's latest commit an exported-embedding fix, #4777, 495 open issues); PyPI still at 0.27.38.
 - 2026-12-03 - Recorded PyPI 0.27.39 (2026-12-02, 251 releases total) with its release-note facts (an off switch for the runtime spaCy model download and fixes to HTML image alt text in table cells, CSV and TSV filename reads, exported embedding vectors, hOCR confidence parsing, bounded pandoc input copies, Tesseract image colors, email charset fallbacks, and per-element language lists) and refreshed the repository activity (pushed 2026-12-02 with the default branch's latest commit a deeply nested HTML warning fix, #4875, 477 open issues).
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit an empty token sequence fix in the overlap analysis, #4803, 478 open issues); PyPI still at 0.27.39.
+- 2026-12-05 - Re-read the pricing page in full: the Personal, Team ($0.01 a page), and Business plans and every document, image, audio, and video rate are unchanged, and the page's rate tables file Balanced and Best under New Strategies and Fast, Hi-Res, and VLM under Legacy Strategies.
 
 ## See also
 
@@ -114,6 +116,6 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.39 published 2026-12-02 and its release notes (fetched 2026-12-03)
 - https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-11-29; about 2M on 2026-10-11)
 - https://unstructured.io/enterprise - the Pipelines platform pitch, carrying the Book A Demo and Get Started for Free entries (re-fetched 2026-11-29)
-- https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-29)
+- https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-29, re-fetched 2026-12-05, where Balanced and Best sit under New Strategies and Fast, Hi-Res, and VLM under Legacy Strategies)
 - https://transform.unstructured.io/ - the Transform MCP entry, serving a Keycloak login wall (re-verified 2026-11-25)
 - https://hn.algolia.com/api/v1/items/36616799 - the 141-point thread (2023-07-06) with the PDFMiner and Camelot quality critique (re-fetched 2026-11-25, 141 points)
