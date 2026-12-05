@@ -43,7 +43,7 @@ The vendor also publishes a scaffolder (`codeatelier-governance recipe agt`) tha
 - Just Postgres: no Redis, Kafka, ClickHouse, sidecar, or background worker, so adoption cost is close to zero for a team already on Postgres.
 - Fail-closed enforcement by default (cost, scope, and gates raise), while observation surfaces warn and continue, which is the right asymmetry.
 - A written threat model that names the bypasses (direct client calls, subprocesses, tool calls inside LLM responses) rather than hiding them.
-- EU AI Act Article 12 evidence export and a self-approval prevention design show the compliance audience is being taken seriously.
+- EU AI Act Article 12 evidence export shows the compliance audience is being taken seriously.
 
 ## Cautions
 
@@ -52,6 +52,7 @@ The vendor also publishes a scaffolder (`codeatelier-governance recipe agt`) tha
 - Scope enforcement gates the LLM call, not the tool calls returned inside the response, so a determined agent can still execute a disallowed tool unless you enforce at the tool layer too.
 - Tampering is detected only when verification runs; a database administrator with key control can still replace the chain, as the threat model admits.
 - v0.6.2 flipped several defaults to fail-closed and broke callers, so read the upgrade notes before following an older tutorial.
+- The SDK does not prevent self-approval: gates block on single-use HMAC-bound tokens but never check the approver's identity, so route approval to a human outside the agent's control, as the README and the v0.5.0 changelog entry state.
 
 ## Pricing
 
@@ -79,6 +80,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-11-08 - Full rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues, v0.7.3 of 2026-06-02 with 11 releases, dormant since 2026-07-23), and the site's overview and quickstart pages carrying the same Article 12 countdown banner still frozen at its June setting; no drift.
 - 2026-11-15 - Full rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues, v0.7.3 with 11 releases, dormant since 2026-07-23 with the default branch's last commit still 2026-07-23), the changelog still holding the AGT recipe scaffolder notes, and the site's overview and quickstart pages serving with the Article 12 framing intact; no drift.
 - 2026-11-21 - Full rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues, v0.7.3 with 11 releases, dormant since 2026-07-23), the production-branch changelog still holding its unreleased halt-path and chain-verification notes, and the overview page's Article 12 banner still frozen at its June reading (62 days to a bind date now past); no drift.
+- 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and live (the chart URL 200 on a solo retry), the governance and quickstart pages and the repository and PyPI unchanged (v0.7.3 with 11 releases, 0 open issues, dormant since 2026-07-23), the production-branch changelog still holding its unreleased halt-path notes and the four fail-closed default flips of v0.6.2, and one correction: the Strengths claim of a self-approval prevention design was wrong, since the README and the v0.5.0 changelog entry state the SDK does not gate on approver identity, so the claim moved to Cautions as a limit.
 
 ## See also
 

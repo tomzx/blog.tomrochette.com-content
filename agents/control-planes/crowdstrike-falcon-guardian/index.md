@@ -27,7 +27,9 @@ New and vendor-controlled: announced at Fal.Con 2026 (September 2026), expanded 
 The vendor kept building the layer after Europe: a dedicated Falcon AI Gateway explainer (2026-11-13) and an announced Fiddler acquisition (2026-11-03) meant to deliver Falcon Observe for AI agent observability, both vendor-supplied.
 The 99 percent prompt-attack efficacy and sub-100-millisecond latency claims that carried the launch page no longer appear on it as of 2026-11-07 (the page was reworked around the Europe announcements); no independent test of any efficacy figure has appeared.
 The product page carries a named customer (Cogentrix) and attributes detection to SafeMind, CrowdStrike's family of frontier AI security models, all vendor-supplied; TaxSlayer and the NVIDIA build attribution, both on the page at the 2026-11-21 read, no longer appear as of 2026-12-05.
-Community response started skeptical: the r/crowdstrike thread asks what happens to agents that do not run on managed endpoints and reads the product as sensor-bound, which is the objection this category's endpoint-anchored entrants always face.
+Community response started skeptical: the r/crowdstrike thread of 2026-09-02 (24 upvotes and 3 comments as of 2026-12-05) has its top comment asking what happens to agents that do not run on the endpoint and reading the product as sensor related, which is the objection this category's endpoint-anchored entrants always face.
+Two replies read the layering instead (AIDR plus the new AI gateway under a single Guardian SKU, and telemetry CrowdStrike already collects).
+The page answers 403 to every fetcher, so the thread was read through a search result on 2026-12-05, as it was at creation.
 
 ## Strengths
 
@@ -71,6 +73,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - 2026-11-14 - Full rotation re-verification: every reference re-fetched and live, no drift (the product page still carrying the gateway GA, the five-agent hooks, the live kill switch with per-agent-type gateway enforcement as coming soon, Agent Graph, the SafeMind attribution, and the Cogentrix and TaxSlayer customer stories; the launch blog and the Fal.Con Europe advances blog unchanged; the docs path still a client-rendered shell; the Reddit thread still 403 to scripted fetch).
 - 2026-11-21 - Full rotation re-verification: every reference re-fetched and live with the recorded claims re-grounded (the Reddit thread still 403 to scripted fetch, the docs path still a client-rendered shell), and two vendor posts surfaced in the re-fetch and added as references: the Fiddler acquisition announcement (2026-11-03, Falcon Observe for AI agent observability) and the Falcon AI Gateway explainer (2026-11-13), whose statement that the gateway acts only on routed traffic and cannot stop local processes is now a caution.
 - 2026-12-05 - Full rotation re-verification: every reference re-fetched (the Reddit thread 403 to scripted fetch, as before), the Fal.Con Europe claims re-grounded on the announcement post and the gateway explainer, and the product page re-read with drift: Cogentrix and SafeMind remain while TaxSlayer and the NVIDIA attribution no longer appear as of 2026-12-05.
+- 2026-12-05 - The r/crowdstrike thread re-read through a search result after the page answered 403 to every fetcher (curl with a browser user agent, its .json endpoint, a pullpush mirror, and two fetch tools): the endpoint objection confirmed, the two replies and the thread's footprint recorded, and the Status sentence and reference line dated.
 
 ## See also
 
@@ -85,7 +88,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - https://www.crowdstrike.com/en-us/blog/falcon-guardian-defines-next-generation-of-ai-security/ - launch blog defining discovery, governance, data protection, runtime security, investigation, and response as the product's scope, fetched 2026-10-04.
 - https://www.crowdstrike.com/en-us/solutions/ai-detection-and-response/ - the AIDR solution page grounding the endpoint-telemetry connection claim, fetched 2026-10-04.
 - https://docs.crowdstrike.com/help/falcon-guardian - official documentation path (200, client-rendered application shell; content not extractable by script this run).
-- https://www.reddit.com/r/crowdstrike/comments/1w5ovkv/crowdstrike_falcon_guardian_secure_ai_agents/ - the skeptical community thread on endpoint-bounded coverage (403 to scripted fetch; content read via search this run).
+- https://www.reddit.com/r/crowdstrike/comments/1w5ovkv/crowdstrike_falcon_guardian_secure_ai_agents/ - the skeptical community thread of 2026-09-02 on endpoint-bounded coverage (the page 403s to scripted fetches on every run, to curl with a browser user agent, to its .json endpoint, and to a second fetcher; content read via search at creation and again on 2026-12-05).
 - https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-ai-security-and-safety-falcon-guardian/ - the Fal.Con Europe 2026-11-03 announcement grounding the gateway GA, the agent hooks, the AI kill switch, the pre-beta cloud coverage, and the SafeMind attribution.
 - https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/ - the 2026-11-13 gateway explainer grounding the GA and inclusion-with-Guardian claim and stating the gateway acts only on routed traffic, not local processes.
 - https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-fiddler/ - the 2026-11-03 Fiddler acquisition announcement grounding the Falcon Observe AI-agent-observability direction.
