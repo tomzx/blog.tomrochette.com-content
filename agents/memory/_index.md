@@ -29,7 +29,7 @@ Persistent memory for agents: the file conventions, the portable format, the cap
 - [Letta](letta/index.md) - the MemGPT creators' memory-first platform, agent plus cloud tier.
 - [LongMemory](longmemory/index.md) - CaviraOSS's Apache-2.0 temporal memory engine: immutable, provenance-carrying memories in SQLite with point-in-time recall and governed scopes, self-hosted with MCP and a dashboard.
 - [mem0](mem0/index.md) - the hosted and self-hostable memory layer across vector, graph, and key-value backends.
-- [Memanto](memanto/index.md) - Moorcheh's MIT memory agent that manages a fleet's memory on a schedule: 13 typed categories, contradiction review, policy expiry, and OKF markdown export.
+- [Memanto](memanto/index.md) - Moorcheh's Apache-2.0 memory agent that manages a fleet's memory on a schedule: 13 typed categories, contradiction review, policy expiry, and OKF markdown export.
 - [MemMachine](memmachine/index.md) - MemVerge's Apache-2.0 memory layer pairing graph-stored episodic memory with SQL-stored profile memory, self-hosted or on a free cloud account.
 - [Memoryfields](memoryfields/index.md) - Cal Paterson's portable memory-as-file-format spec, markdown pages plus a deletable vector index, the files-over-pipelines argument in RFC form.
 - [MemOS](memos/index.md) - MemTensor's Apache-2.0 memory OS with official OpenClaw, Hermes, and DeepSeek Harness plugins, a Neo4j-plus-Qdrant self-host, and a hosted API listing $19 and $286 tiers as launch-free.

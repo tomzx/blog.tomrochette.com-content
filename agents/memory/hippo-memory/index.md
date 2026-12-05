@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -92,6 +92,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2026-11-29 - Volatile re-verification: no release after v3.19.0; recorded the pending November 27-to-29 default-branch batch (the Hermes Agent memory provider, roadmap Part XXVII, the Claude Code to Codex and Cursor handoff doc, own audit rows for members and viewers, the write gate before row changes); the push date refreshed to 2026-11-29.
 - 2026-12-01 - Recorded v3.20.0 (November 29), v3.21.0 (November 30), and v3.22.0 (November 30, npm in sync at 3.22.0): one hippo agent plugin serving Claude Code, VS Code, and the Copilot CLI as an Agent Plugins 1.0 plugin, `hippo github backfill` signing in as a GitHub App with a repository-scoped installation token replaced before it expires, and a revert commit or CODEOWNERS change becoming a memory linked to the commit; the pending December 1 default-branch batch (session links and delivery confirmations, docker and FTS reads) noted; npm downloads 13,335 (2026-11-01 to 2026-11-30); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Rotation re-verification with every cited URL re-fetched live (the api.github.com citations through authenticated gh api): the commercial edition priced, Team at £15 a developer a month billed yearly (10 developers minimum), Enterprise from £30 a developer a month (£12,000 a year minimum), and a £2,500 90-day pilot for up to 50 developers (new Price history row, Pricing rewritten from the plans page); no release after v3.22.0 (npm in sync at 3.22.0, 13,111 downloads from 2026-11-03 to 2026-12-02); the pending December 1-to-2 default-branch batch extended with the lessons view, the Claude prompt hook answered from the running server, and LoCoMo-Plus rows; the push date refreshed to 2026-12-02.
+- 2026-12-05 - Rotation re-verification with every cited URL re-fetched live (the GitHub citations through authenticated gh api), the plans page re-read unchanged (Free £0, Team £15 a developer a month billed yearly, Enterprise from £30, the £2,500 90-day pilot) and npm in sync at 3.22.0; no default-branch commit since 2026-12-03 and no release after v3.22.0, no facts changed; the benchmarks and eval pages checked at liveness only.
 
 ## See also
 

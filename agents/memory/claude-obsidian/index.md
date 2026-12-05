@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-11-29
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 ## Status
 
 **Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-10-25, MIT, as of 2026-10-28 (GitHub API).
+15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-03, MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,9 @@ Everything stays local: no cloud database, no telemetry, and web research or any
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&legend=top-left" />
 </picture>
 
-Latest release v3.0.1 (2026-10-21) restored the plugin name `claude-obsidian` after the same-day v3.0.0 had renamed it `agricidaniel-obsidian`, with the marketplace rename map migrating installs back; v2.2.0 shipped 2026-09-10.
+Latest release v3.1.0 (December 3) makes the vault harder to break and safer to share with AI: saves survive crashes and synced folders (WSL2, SMB, iCloud) with stale locks cleaned up safely and long-running vaults prunable instead of slowing down, note text is kept out of the model's instructions, hidden control characters are stripped, private network addresses are blocked for capture, and the ingest and lint workers can no longer run shell commands.
+It also brings Google Antigravity and ZCode into the setup script, has Gemini CLI share `~/.agents/skills/` with Codex, teaches BM25 search Arabic with links resolving across composed and decomposed Unicode file names (the search index rebuilds once on upgrade, schema 2 to 3), fixes Python 3.9 imports, and runs CI on Linux, macOS, and Windows; every fix prepared for 3.0.2 is included, so there is no 3.0.2.
+v3.0.1 (2026-10-21) restored the plugin name `claude-obsidian` after the same-day v3.0.0 had renamed it `agricidaniel-obsidian`, with the marketplace rename map migrating installs back; v2.2.0 shipped 2026-09-10.
 The README's own badges celebrate a GitHub-trending-repository-of-the-day placement, and the install surface links a paid marketing community, so the distribution story is trending pages and social channels.
 I found no Hacker News thread of its own and no independent writeup through 2026-10-28 searches, so 15.9k stars in six months ran entirely on the Obsidian PKM audience, the category's stars-ahead-of-discussion pattern at its largest ratio.
 
@@ -78,6 +80,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (repository API, README, CHANGELOG, install guide, releases API, the Karpathy gist, and the HN Algolia footprint scan), no facts changed: v3.0.1 (2026-10-21) is still the latest release, the repository is still quiet since its 2026-10-25 push, and the footprint scan still returns the same two loose matches with no thread of the plugin's own.
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (all seven reachable, no dead sources), no facts changed: v3.0.1 remains the latest release, the repository quiet since its 2026-10-25 push, and the footprint scan unchanged.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repository API, README, CHANGELOG, install guide, releases API, the Karpathy gist, and the HN Algolia footprint scan), no facts changed: v3.0.1 remains the latest release, the repository quiet since its 2026-10-25 push.
+- 2026-12-05 - Recorded v3.1.0 (December 3): crash-safe saves over synced folders, note text kept out of model instructions with shell commands blocked in the ingest and lint workers, Google Antigravity and ZCode in the setup script, Arabic BM25 with a one-time index rebuild, and the Python 3.9 import fix, folding in the fixes prepared for 3.0.2; the Status lead moved from v3.0.1 and the push date refreshed to 2026-12-03.
 
 ## See also
 

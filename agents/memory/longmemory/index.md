@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-01
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 ## Status
 
 **Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-01, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
+4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-05, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
@@ -39,6 +39,7 @@ Its benchmark harness publishes manifests and fails closed on incomplete dataset
 The README has grown well past the released npm train: it now documents multilingual recall (script detection, code switching, transliteration), an `answer_from_evidence` adapter making at most one model call over validated citations, governed assets (Chat Memory, Skills, LLM-Wiki, CodeGraph), a project-memory CLI with skill matching and asset loadouts, an Agent Plugins 1.0 bundle for OpenClaw, plugins and packs for Claude Code, Codex and ChatGPT desktop, Gemini CLI, Cline, Continue, LibreChat, Dify, and Flowise, and deployment targets for DigitalOcean, Vercel, and Windows, while npm moved to 2.1.0 on November 26 after 1.3.3 since August 31, so the docs-side surface of the past three months now has a release behind it.
 
 The default branch moved on November 26 (an Antigravity integration joined the integration set with a shared `_shared/longmemory` skill, team-memory and local-install docs were added, a plugin marketplace file landed, and the version was bumped to 2.1.0), and npm followed the same day at 2.1.0.
+The default branch moved on after v2.0.1 (December 1 to 5, no release): dashboard fixes page the memories list through the timeline API and request compact timeline data for the overview panels, and pull request #244 (fix(dashboard): fetch filtered timeline pages and summaries) merged on December 5.
 v2.0.1, the first GitHub release object since v1.3.0 (December 2025), was published November 28: its notes list the MCP STDIO protocol-violation and PostgreSQL parameter fixes, temporal graph support in the MCP tools, per-request transport for MCP SDK 1.27+, the Supermemory v3 documents list API in the migrator, MiniMax as an AI provider for chat and embeddings, Docker reliability with documented compose usage, multilingual simhash collision fixes across the JS and Python sides, and dashboard build repairs, beside docs fixes for the Python and Node SDK package names in the getting-started guide.
 Two verification gaps carried into this run: the PyPI distribution the README instructs you to install (`longmemory-sdk`) returned 404 again on 2026-11-11 (as on every check since 2026-10-08), and the push drought broke again on 2026-11-09 and 10 with a community claims fix (PR #222 keeps claims on every line of a note, not just the first) and the contributor README refresh, while the npm train stayed frozen at 1.3.3 until November 26.
 
@@ -84,6 +85,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-11-27 - Recorded the pending November 26 batch (an Antigravity integration with a shared skill, team-memory and local-install docs, a plugin marketplace file, the version bumped to 2.1.0, all unreleased); the push date refreshed to 2026-11-26.
 - 2026-11-29 - Recorded the release train resuming: npm moved from 1.3.3 to 2.1.0 on November 26, and the v2.0.1 GitHub release (published November 28) carries the MCP STDIO and PostgreSQL fixes, temporal graph MCP tools, the Supermemory v3 migration, MiniMax, and the Docker and dashboard repairs; the frozen-at-1.3.3 claims in What it is, Status, Cautions, and References corrected; the PyPI `longmemory-sdk` 404 re-confirmed; the push date refreshed to 2026-11-28.
 - 2026-12-01 - Volatile re-verification: no release after v2.0.1; recorded the pending November 30-to-December 1 default-branch batch (project state serialized across writes and reused across control-mode MCP requests, skill and asset writes embedded before their turn, conflicting event reuse rejected with the summary, timeline, and Hopfield behavior aligned, a failed connector sync recorded, the findable-memories fix merged as #224); the push date refreshed to 2026-12-01.
+- 2026-12-05 - Volatile re-verification: no release after v2.0.1; recorded the pending December 1-to-5 default-branch batch (dashboard paging and compact timeline data, and #244, fix(dashboard): fetch filtered timeline pages and summaries); the push date refreshed to 2026-12-05.
 
 ## See also
 

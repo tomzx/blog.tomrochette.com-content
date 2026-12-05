@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,9 +23,10 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-03 from side branches with the default branch unchanged (as of 2026-12-03), and v1.6.11 (November 26) the latest stable release with PyPI in sync at 1.6.11 (re-verified 2026-12-03).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-04 with the default branch moved December 3 to 4 (as of 2026-12-05), and v1.6.12 (December 4) the latest stable release with PyPI in sync at 1.6.12 (re-verified 2026-12-05).
 
-The default branch moved on after the v1.6.11 release (November 27 to 28, unreleased): the Hermes plugin at 1.4.4 with its runtime venv imports isolated from the host, the MCP package bumped to 0.5.10, and the MCP release workflow set to run on dev as well.
+v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
+The default branch moved on after the v1.6.11 release (November 27 to 28, before v1.6.12): the Hermes plugin at 1.4.4 with its runtime venv imports isolated from the host, the MCP package bumped to 0.5.10, and the MCP release workflow set to run on dev as well.
 The README now carries a BEAM benchmark table with self-run scores: 0.79 at 100K tokens under fixed hybrid retrieval and 0.67 as an exploratory result at 10M tokens with question-type routing, each with stated methodology, limits, and an acknowledged reproduction gap for the distributed 10M ingestion, which moves the project from comparisons-only to published self-run numbers.
 The same README fronts a Postgres path that runs the whole memory layer on one Postgres instance as a demo feature (the production version is a licensed product).
 
@@ -117,6 +118,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-11-29 - Volatile re-verification: no release after v1.6.11 (PyPI in sync at 1.6.11); recorded the pending November 27-to-28 default-branch batch (Hermes plugin 1.4.4 with isolated runtime venv imports, MCP 0.5.10, the MCP release workflow on dev); the push date refreshed to 2026-11-29.
 - 2026-12-01 - Volatile re-verification: no release after v1.6.11 and no default-branch commit since the recorded November 27-to-28 batch (the pushed_at movement to 2026-12-01 is side branches); the push date refreshed.
 - 2026-12-03 - Volatile re-verification: no release after v1.6.11, PyPI still at 1.6.11, and no default-branch commit since the recorded November 27-to-28 batch (the pushed_at movement to 2026-12-03 is side branches); the cloud pricing page re-read unchanged (Standard $0 with 100M tokens included, Premium $99 per month, Enterprise BYOC); the push date refreshed.
+- 2026-12-05 - Recorded v1.6.12 (December 4): first-class Azure Blob Storage, tighter rules on which database types may live on object stores, the default graph conversion skipped when no database exists, safer Postgres graph upgrades, Slack and Asana connector fixes, BEAM and LoCoMo reports under evals/, and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12); the Status lead moved from v1.6.11 and the push date refreshed to 2026-12-04.
 
 ## See also
 

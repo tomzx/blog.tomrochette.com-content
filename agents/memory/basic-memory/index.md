@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-03, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
+4,237 stars with the repository pushed 2026-12-04, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.0.0 the latest release with PyPI in sync at 1.0.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -36,6 +36,7 @@ The default branch moved on after the November 26 addition (November 27 to 29, u
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=basicmachines-co/basic-memory&type=date&legend=top-left" />
 </picture>
 
+The default branch moved on again (December 4, unreleased, PyPI still at 1.0.0): the v1.1.0 changelog entry was added to the docs, the CLI stops installing and upgrading with `--prerelease=allow` and announces minor releases instead of auto-installing them, transient OpenAI embedding failures are classified as retryable 503s with a new `semantic_embedding_timeout` setting, and the embedding 503 hint points at `mode='text'`.
 The default branch moved on after v1.0.0 (December 1 to 3, unreleased): the README replaced its ended beta price with the current Cloud plans, the ChatGPT plugin's top-level description was shortened and memory-start left out of its bundle, and the Claude Code plugin's `bm-setup` command was renamed `bm-claude-code-setup`.
 
 The registry-lag record ended: PyPI moved to 0.24.1 on 2026-10-23, in sync with the repository's tagged releases, after two months pinned at 0.23.2.
@@ -117,6 +118,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-11-29 - Volatile re-verification: no release after v1.0.0; recorded the pending November 27-to-29 default-branch batch (host-verified unlock of a locked note, link resolution scoped to a note write, the superseded-index and refused-promotion sync fixes, and the bounded 504 on search timeouts); the push date refreshed to 2026-11-29.
 - 2026-12-01 - Volatile re-verification: no release after v1.0.0; recorded the pending December 1 default-branch fix (wiki projector pages rewritten only when their content changes); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Volatile re-verification: no release after v1.0.0; recorded the pending December 1-to-3 default-branch batch (the README replacing its ended beta price with the current Cloud plans, the ChatGPT plugin bundle changes, and the Claude Code plugin's `bm-claude-code-setup` rename); pricing re-read unchanged (Cloud $19/mo, Pro $99/mo, Business $249/mo per workspace, as of 2026-12-03); the push date refreshed to 2026-12-03.
+- 2026-12-05 - Volatile re-verification: no release after v1.0.0 (PyPI at 1.0.0); recorded the pending December 4 default-branch batch (the v1.1.0 changelog entry, the CLI no longer installing or upgrading with `--prerelease=allow` and announcing minor releases instead of auto-installing them, transient embedding failures classified as retryable 503s with `semantic_embedding_timeout`); the push date refreshed to 2026-12-04.
 
 ## See also
 

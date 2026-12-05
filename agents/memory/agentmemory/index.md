@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -97,6 +97,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repository API, README, license and releases APIs, npm registry, dated-range npm downloads, the HN footprint search, the leaderboard), no facts changed (npm still in sync at 0.9.33, v0.9.33 still the latest release with no push after the November 18 batch, the HN search's top hits still showing no dedicated thread, the leaderboard page fetching normally with no agentmemory among its published leaders); trailing-month downloads refreshed to 95,193 (2026-10-21 to 11-19).
 - 2026-11-29 - Rotation re-verified, every cited URL re-fetched and live (the repository, README, license and releases endpoints, the npm registry and dated-range downloads, the HN footprint search, and the leaderboard); recorded v0.9.34 (November 28, npm in sync at 0.9.34): MCP over Streamable HTTP, the Orca plugin, the compress-timeout and reflect-budget settings, the graph-index layout v0.9.33 cannot read, the bridge agent identity, and the memory lock on the delete paths; npm downloads 80,612 (2026-10-30 to 2026-11-28); the pending November 29 fixes noted; the push date refreshed to 2026-11-29.
 - 2026-12-03 - Volatile re-verification: no release after v0.9.34 and no default-branch commit since 2026-11-30; recorded the pending November 29-to-30 Windows test and installer batch and the graph retrieval index's compact layout (pull request #1855); the README still lists no hosted tier; the push date confirmed at 2026-11-30.
+- 2026-12-05 - The Agent Memory Leaderboard site answered 522 on the 2026-12-05 check (about 19 seconds on a plain and a browser fetch, after the 2026-12-04 timeouts) and the Wayback availability lookup offered no snapshot; the reference stays on its 2026-11-29 reading, marked for the pre-flight as a citation kept on purpose; no release after v0.9.34 and no default-branch commit since 2026-12-03.
 
 ## See also
 
@@ -115,4 +116,4 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - https://registry.npmjs.org/@agentmemory/agentmemory - npm at 0.9.30, in sync with the GitHub release
 - https://api.npmjs.org/downloads/point/last-month/@agentmemory/agentmemory - 35,107 trailing-month downloads (2026-09-10 to 2026-10-09)
 - https://hn.algolia.com/api/v1/search?query=agentmemory&tags=story - the footprint scan finding no dedicated thread (2026-10-09), the stars-ahead-of-discussion record
-- https://agentmemoryleaderboard.ai/ - the independent academic-consortium leaderboard whose published first-cycle commercial leaders do not include this system (the site was unreachable at the 2026-10-11 check, fetched normally on 2026-10-19 and at the 2026-11-29 rotation read, and timed out again at the 2026-12-04 check, 60 seconds with no bytes on the script path and 45 seconds in a browser; Cycle 2 is underway as of the 2026-11-29 read)
+- https://agentmemoryleaderboard.ai/ - the independent academic-consortium leaderboard whose published first-cycle commercial leaders do not include this system (the site was unreachable at the 2026-10-11 check, fetched normally on 2026-10-19 and at the 2026-11-29 rotation read, and timed out again at the 2026-12-04 check, 60 seconds with no bytes on the script path and 45 seconds in a browser; Cycle 2 is underway as of the 2026-11-29 read; on 2026-12-05 the site answered 522, about 19 seconds to a 16-byte error body on both a plain and a browser fetch, and the Wayback availability lookup returned no snapshot, so the claim rests on the 2026-11-29 read) <!-- preflight-allow: https://agentmemoryleaderboard.ai/ -->

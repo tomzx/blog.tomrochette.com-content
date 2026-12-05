@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-03 (the default branch moved November 30 to December 3 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-03).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-04 (the default branch moved November 30 to December 4 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -44,6 +44,7 @@ The vendor's site claims SOTA numbers (LoCoMo 93.05, LongMemEval 83.00, HaluMem 
 The pending line extended (November 20 to 24, no release after v1.7.1): an opt-in raw input log for `/add` whose entries can be deleted with their memories, smartcomment execution tracing in memtrace, NVIDIA NIM documented as an `[llm]` endpoint, a LoCoMo results page, LLM replies repaired for code fences and trailing commas with a 503 on an unusable reply, clusters re-discovered under the deletion lock, and files removed mid-read treated as absent.
 
 The pending line shipped as v1.8.0 (November 25, PyPI in sync at 1.8.0): every route refuses a request carrying another site's `Origin` or arriving under a public domain name, `file://` content items are refused until a directory is allowed, keyword search reads its table once per query, vector search uses a 1-bit index re-ranked on the stored vectors, a search waits for open-file headroom instead of failing (so concurrent searches no longer run the server out of file descriptors), every accepted `/memory/add` is kept in a raw input log that is now on by default, and MemTrace execution tracing ships as an optional extra; on a 4-core, 8 GB server holding 169k memories `hybrid` search sustains 14 to 16 requests per second against under 4 in 1.7.1 and `keyword` 120 to 140 against 70, and the upgrade needs a setting for a web UI on another origin, a forwarding reverse proxy, or `file://` clients, rebuilds the vector index once, and wants a store indexed with the `nltk` tokenizer rebuilt.
+The pending line grew again (December 3 to 4, no release after v1.8.0): embeddings route through named providers (#678) shared across chat tasks (#674), the memory root is private to its owner (#652), skill filters use one array-intersection predicate with agent filters resolved through case lineage (#689, #680), upstream errors are classified and returned with their detail (#679), kana tokens keep character bigrams in the tokenizer (#662), configured credentials stay out of output (#677), and a memory lifecycle invariants and test map document landed (#639).
 The pending line grew after v1.8.0 (November 30 to December 3, no release): private-address URI fetches blocked and knowledge ids scoped, the input log kept private to its owner with retention applied to idle scopes at startup and session input cleared before memory deletion, deleted owners redacted from the input log and device-add requests audited in it, a portable memory export, verify, and import in the CLI (#655), erased traces and deferred export in memtrace, site-local `fec0::/10` addresses refused in URI fetches, named providers shared across chat tasks, the whole purge attempt counted toward the run budget, and configured credentials kept out of output (#677, the default branch's HEAD commit of 2026-12-03).
 
 I found no Hacker News thread through 2026-10-09 searches, so the 13k stars rest on the vendor's channels and plugin ecosystems, the same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and memU.
@@ -100,6 +101,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-11-29 - Volatile re-verification: no release after v1.8.0 (PyPI in sync at 1.8.0) and no default-branch commit since the November 25 release commit; the push date refreshed to 2026-11-29 (side branches).
 - 2026-12-01 - Volatile re-verification: no release after v1.8.0; recorded the pending November 30-to-December 1 default-branch batch (private-address URI fetches blocked and knowledge ids scoped, the input log kept private to its owner with retention applied to idle scopes at startup, session input cleared before memory deletion); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Volatile re-verification: no release after v1.8.0; recorded the pending December 2-to-3 default-branch batch (deleted owners redacted and device-add requests audited in the input log, portable memory export, verify, and import in the CLI, erased traces and deferred export in memtrace, site-local addresses refused in URI fetches, named providers shared across chat tasks, the purge budget, and configured credentials kept out of output) and gave the November 30-to-December 1 batch its Status paragraph; the push date refreshed to 2026-12-03.
+- 2026-12-05 - Volatile re-verification: no release after v1.8.0; recorded the pending December 3-to-4 default-branch batch (named embedding providers, the memory root private to its owner, skill filter and case-lineage fixes, upstream error classification, the credential redaction fix, and the lifecycle invariants document); the push date refreshed to 2026-12-04.
 
 ## See also
 
