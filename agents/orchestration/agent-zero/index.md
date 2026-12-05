@@ -82,6 +82,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v2.16 (2026-11-17) still the latest release and the repository pushed 2026-12-03 with no new tag.
 - 2026-12-03 - NVD keyword search re-read: twelve CVE records, up from ten on 2026-11-24, the two additions (CVE-2026-138389 and CVE-2026-138390, both against versions up to 2.16) published 2026-11-30; the D grade and the HN record stand.
 - 2026-12-05 - Rotation re-verified: every cited URL live; the NVD keyword search re-read at thirteen CVE records, up from twelve on 2026-12-03, the addition (CVE-2026-143808, against versions up to 2.16) published 2026-12-03, a missing authentication flaw in the API middleware with a public exploit; the D grade (49.7 of 100) stands, the Hacker News search re-read at six stories naming the project and none above 3 points, and v2.16 (2026-11-17) still the latest release with the default branch pushed 2026-12-05.
+- 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: every claim stands (the README's localhost-bound Docker command, MIT statement, and A0 CLI connector; the MIT LICENSE under an Agent Zero, s.r.o. header; the installation guide's reminder never to expose the instance without Web UI authentication; the Linux Foundation profile's no-commercial-plans remark; the 2025-06-27 CSRF write-up; issue 1474 opened 2026-04-08 and closed 2026-07-08); AGENTS.md's stack line now names a Python 3.13 agent execution runtime beside the 3.12+ framework, and the README's install paths lead with A0 Launcher v1.11 and A0 Install.
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - https://api.github.com/repos/agent0ai/agent-zero - repository metadata: created 2024-06-10, pushed 2026-11-23, 19,966 stars, 3,901 forks, 187 open issues, license detected NOASSERTION, as of 2026-11-24.
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/README.md - the Linux-workspace pitch, the install paths, the Multi-Agent Cooperation section, Projects, the A0 CLI connector, the safety model, and the MIT statement.
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/LICENSE - the MIT text headed "Agent Zero, s.r.o.", which GitHub does not classify. <!-- preflight-license: unknown -->
-- https://raw.githubusercontent.com/agent0ai/agent-zero/main/AGENTS.md - the stack line (Python 3.12+ framework, Flask, Alpine.js, LiteLLM, Socket.IO).
+- https://raw.githubusercontent.com/agent0ai/agent-zero/main/AGENTS.md - the stack line (Python 3.12+ framework, Python 3.13 agent execution runtime, Flask, Alpine.js, LiteLLM, Socket.IO).
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/docs/guides/agent-profiles.md - Agent Profiles as repeatable roles for a chat, and the bundled profiles left unchanged under /a0/agents.
 - https://api.github.com/repos/agent0ai/agent-zero/releases?per_page=8 - the release feed, v2.16 (2026-11-17) back to v2.9 (2026-08-12), with the v2.15 and v2.16 notes.
 - https://api.github.com/repos/agent0ai/agent-zero/contributors?per_page=8 - the two-account commit split (3clyp50 1,395, frdel 1,051, linuztx 139).

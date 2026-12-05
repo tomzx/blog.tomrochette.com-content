@@ -77,7 +77,7 @@ Self-hosting the core has no fee.
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
-| 2026-10-15 | Free, Pro, Ultra | per-agent quotas read by a third-party review: Free 100 cloud agents and 25 hours every 30 days, Pro $50 a month with 1,000 agents and 300-plus hours, Ultra $500 a month with 10,000 agents and 3,000-plus hours | https://wkndagency.com/blog/cloudroom-review/ |
+| 2026-10-15 | Free, Pro, Ultra | per-agent quotas read by a third-party review: Free 100 cloud agents and 25 hours every 30 days, Pro $50 a month with 1,000 agents and 300-plus hours, Ultra $500 a month with 10,000 agents and 3,000-plus hours | https://wkndagency.com/blog/cloudroom-review/ <!-- preflight-allow: https://wkndagency.com/blog/cloudroom-review/ --> |
 | 2026-11-24 | Free, Pro, Super, Ultra | baseline: Cloud Credits replace the agent quotas and the Super tier is added, Free 3,000 credits a month, Pro $50 a month for 50,000, Super $150 a month for 150,000, Ultra $500 a month for 500,000 | https://www.cloudroom.dev/pricing |
 | 2026-12-03 | Free, Pro, Super, Ultra | Free 3,000 -> 1,000 credits a month; Pro 50,000 -> 55,000 plus 10 percent bonus; Super 150,000 -> 180,000 plus 20 percent; Ultra 500,000 -> 650,000 plus 30 percent; Business tier listed with no price | https://www.cloudroom.dev/pricing |
 
@@ -104,6 +104,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`), the cloudroom-core path resolving to the cloudroom repository); the pricing page re-cut its tiers since 2026-11-24, Free 3,000 to 1,000 credits a month, Pro 50,000 to 55,000 plus a 10 percent bonus, Super 150,000 to 180,000 plus 20 percent, Ultra 500,000 to 650,000 plus 30 percent, and a Business tier (Talk to Founder) listed, recorded in Pricing, Price history, and the matrix price cell.
 - 2026-12-05 - Volatile refresh: recorded gui-v184 (2026-12-03) and gui-v185 through gui-v187 (all 2026-12-04) with core-v0.1.141 through core-v0.1.144 on the gui/core train.
 - 2026-12-05 - Rotation re-verified: every cited URL live and re-read (the api.github.com citations through `gh api`); the pricing tiers unchanged since 2026-12-03, the README's 7-harnesses-over-4-protocols count and the docs' twelve cloud-capable harnesses with Cursor and Grok local only both standing, Teleport's five harnesses, the 84 percent contribution claim, the 400,000-subscriber channel, the single 2-point Hacker News story, and the third-party review's 2026-10-15 price snapshot; the preflight's dead-URL finding on that review answered this run to curl and the text fetcher, so the citation stays; the default branch pushed 2026-12-04 with 101 open issues.
+- 2026-12-05 - Preflight finding resolved: the WKND Agency review's URL is dead (not 200, and the Wayback Machine holds no snapshot), so it stays on purpose as the citation of a page read 2026-10-29, marked for the preflight on its Reference and Price history lines.
 
 ## See also
 
@@ -133,4 +134,4 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - https://www.cloudroom.dev/about - the team paragraph (David Ondrej, DeepAPI, Immortal Agents, the 400,000-subscriber channel) and the vendor's first-free-cloud-agents claim.
 - https://www.cloudroom.dev/changelog - the per-version notes, v165 (2026-11-24) back to v160 (2026-11-19), with the pull request counts.
 - https://hn.algolia.com/api/v1/search?query=Cloudroom&hitsPerPage=30 - the single Hacker News story (2 points, 1 comment, 2026-10-17) and its comment linking the launch video and the cloudroom-core path.
-- https://wkndagency.com/blog/cloudroom-review/ - the 2026-10-29 third-party review: the founder's launch claim, the 2026-10-15 pricing snapshot, the security-page reading, and the finding of no outside test.
+- https://wkndagency.com/blog/cloudroom-review/ - the 2026-10-29 third-party review: the founder's launch claim, the 2026-10-15 pricing snapshot, the security-page reading, and the finding of no outside test; dead as of 2026-12-05 (not 200 and no Wayback Machine snapshot), kept on purpose as the citation of a page read on 2026-10-29. <!-- preflight-allow: https://wkndagency.com/blog/cloudroom-review/ -->

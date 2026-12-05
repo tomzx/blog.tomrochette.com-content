@@ -1,7 +1,7 @@
 ---
 title: Orkas
 created: 2026-10-12
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, desktop, commander, byok]
 readability: 3
@@ -52,7 +52,7 @@ The site claims thousands of users and 100-plus agents and skills; both figures 
 ## Pricing
 
 Free to download at $0 a month with project collaboration for up to 5 shared projects and 100 MB of cloud storage; BYO keys are always available, and services on your own key use no Orkas credits.
-Paid tiers buy monthly credits and collaboration features as of 2026-12-01: Lite 1,000 credits a month at $5.99 on the auto-renewing subscription or $6.99 for one month, Pro 5,000 credits at $16.99 or $17.99, and Max 10,000 credits at $29.99 or $30.99, each with up to 50 shared projects and 50 members per project and 1 GB, 5 GB, and 10 GB of cloud storage, plus lifetime credit packs from $3.99 per 1,000 credits down to $1.54 per 1,000 at 50,000.
+Paid tiers buy monthly credits and collaboration features as of 2026-12-05: Lite 1,000 credits a month at $5.99 on the auto-renewing subscription or $6.99 for one month, Pro 5,000 credits at $16.99 or $17.99, and Max 10,000 credits at $29.99 or $30.99, each with up to 50 shared projects and 50 members per project and 1 GB, 5 GB, and 10 GB of cloud storage, plus lifetime credit packs from $3.99 per 1,000 credits down to $1.54 per 1,000 at 50,000.
 Checkout is still in Stripe sandbox dev mode, test cards only, no charges processed, as of 2026-12-01.
 
 ## Price history
@@ -87,6 +87,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-11-27 - Volatile refresh: recorded v2026.11.26 (2026-11-26) as the latest release after v2026.11.16.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (README through a retry after one 503); recorded the repricing (Lite, Pro, and Max cut to 1,000, 5,000, and 10,000 credits at $5.99, $16.99, and $29.99 a month, down from 5,000 at $11.99, 10,000 at $19.99, and 50,000 at $79.99, with lifetime packs from $3.99 to $1.54 per 1,000 credits) with a Price history row and the Free tier's collaboration limits, and the push to 2026-11-30 with v2026.11.26 still the latest release.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free, Lite at $5.99 a month, Pro at $16.99, and Max at 10,000 credits, checkout still in Stripe sandbox), v2026.11.26 still the latest release, the repository pushed 2026-12-02.
+- 2026-12-05 - Rotation re-verified: every cited page re-read; the pricing page read with a browser repeats the 2026-12-01 cut (Lite 1,000 credits a month at $5.99, Pro 5,000 at $16.99, Max 10,000 at $29.99, and $6.99, $17.99, and $30.99 for one month, lifetime packs from $3.99), the Hacker News query still finds no thread, only orca stories, and the site still offers managed Orkas models beside BYO keys.
 
 ## See also
 

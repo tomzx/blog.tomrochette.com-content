@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -83,6 +83,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; PyPI still at 0.2.98 (2026-11-17) with 141 releases, the default branch three commits past the tag, and the repository pushed 2026-11-24.
 - 2026-12-03 - Volatile refresh: recorded v0.2.99 (2026-12-02, the three-commit batch shipped, a verify smoke-test skill and a self-hosted dots.ocr provider, with Gemini 3.x Flash-Lite language and transcription model changes) as the latest tag and PyPI release.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); PyPI read at 0.2.99 with 142 releases and the repository pushed 2026-12-02.
+- 2026-12-05 - Rotation depth re-read: the third-party pages stand; the founder's Hacker News thread still reads 4 points with his own comment and one reply, and the editions page still draws the open-core boundary with the commercial bricks absent, not disabled.
 
 ## See also
 

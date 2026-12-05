@@ -1,7 +1,7 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
@@ -21,8 +21,8 @@ Twelve engines work side by side in one office, and API keys and local models (O
 Every agent has its own folder, memory, and mailbox, and agents talk through the hive, a local git repository of plain files where an agent writes to its outbox and only the app commits.
 Michael, the orchestrator, takes your request, assigns and routes the work, and puts what needs you (spend, deletions, a change of scope) in an Ask me queue, while a circuit breaker watches every agent for loops, error storms, and runaway spend beside a token cap per agent.
 The office is a deterministic simulation that uses no tokens once designed, schedules and webhooks start work on their own, Slack threads send work in, and a Sandbox Office runs agents on their own copy of a project inside a small Linux machine.
-It is an Electron and TypeScript app for macOS 12+, Windows 10/11, and a modern Linux desktop, made by Chaitanya Giri, an individual developer based in India, who sells the paid editions through harnessmd.com (README fetched 2026-11-27; privacy policy effective 2026-11-11).
-The site lists iOS and Android, but on a phone it offers only a link that sends the download to your computer (site, as of 2026-11-27).
+It is an Electron and TypeScript app for macOS 12+, Windows 10/11, and a modern Linux desktop, made by Chaitanya Giri, an individual developer based in India, who sells the paid editions through harnessmd.com (README fetched 2026-12-05; privacy policy effective 2026-12-01).
+The site says there is no phone app yet, and on a phone it offers Slack and a link that sends the download to your computer (site, as of 2026-12-05).
 
 ## Status
 
@@ -35,7 +35,7 @@ Active and founder-dominated: 10,011 stars and 1,426 forks as of 2026-11-27, 230
 </picture>
 
 Two release lines run under one version number: the GitHub release list stops at v0.5.5 (2026-10-01), while the changelog carries 0.6.0 as unreleased with "the engine of 0.5.10" inside it, and from 0.6.0 releases ship as source code only (releases API and CHANGELOG.md, fetched 2026-11-27).
-The footprint reaches outside the repository: a 312-point Hacker News thread of 2026-08-22 that the founder joined as a commenter (126 comments on the page, 131 in the Algolia tree from 89 distinct authors, as of 2026-11-27), a #5 Product of the Day badge, and third-party write-ups on dev.to (2026-09-28) and Rank Agents (2026-11-20), none of them a measured benchmark.
+The footprint reaches outside the repository: a 312-point Hacker News thread of 2026-08-22 that the founder joined as a commenter (145 comments on the page, 131 in the Algolia tree from 89 distinct authors, as of 2026-12-05), a #5 Product of the Day badge, and third-party write-ups on dev.to (2026-09-28) and Rank Agents (2026-11-20), none of them a measured benchmark.
 The Rank Agents review is a document review that states it did not install the app or run a task, and I found no independent hands-on benchmark either.
 
 ## Strengths
@@ -47,18 +47,18 @@ The Rank Agents review is a document review that states it did not install the a
 
 ## Cautions
 
-- Two products under one name: the MIT repository is Munder Difflin Classic, released as source you build yourself, while the vendor's installers carry a Pro workspace the README says is not open source (README, fetched 2026-11-27).
-- The installed app's data terms differ from the repository's telemetry document: from 0.5.2 the app needs an account, from 0.5.8 usage events and a monthly token count are required with no setting to turn them off and DO_NOT_TRACK ignored, and PostHog stores each event's IP address, while TELEMETRY.md in the repository still lists a settings switch and DO_NOT_TRACK as opt-outs (privacy policy effective 2026-11-11; TELEMETRY.md fetched 2026-11-27).
+- Two products under one name: the MIT repository is Munder Difflin Classic, released as source you build yourself, while the vendor's installers carry a Pro workspace the README says is not open source (README, fetched 2026-12-05).
+- The installed app's data terms differ from the repository's telemetry document: from 0.5.2 the app needs an account, from 0.5.8 usage events and a monthly token count are required with no setting to turn them off and DO_NOT_TRACK ignored, and PostHog stores each event's IP address, while TELEMETRY.md in the repository still lists a settings switch and DO_NOT_TRACK as opt-outs (privacy policy effective 2026-12-01; TELEMETRY.md fetched 2026-12-05).
 - On the free plan agents run only while the app can count their tokens, and the Rank Agents review reports a free-plan user whose Devin CLI engine could not start because its tokens could not be counted (privacy policy; Rank Agents, 2026-11-20).
 - The same review relays a read-only source review (issue 873) that found the app writing Claude Code bypass-warning settings into the user's global settings file without asking, with Auto mode on by default; I did not trace that code path myself (Rank Agents, 2026-11-20).
 - The launch thread's top comments split between delight and dismissal, and its one hands-on account lists settings that do not persist, broken macOS notifications, and work that bounces between agents instead of running a pipeline (Hacker News, 2026-08-22).
-- The vendor's blog publishes daily (392 posts, many on unrelated topics given an agent-team angle), so its comparisons are marketing rather than coverage (munderdiffl.in/blog, as of 2026-11-27).
-- The bundled pixel-art tileset is under LimeZu's license, which requires credit and sits outside the MIT grant (LICENSE-ASSETS, fetched 2026-11-27).
+- The vendor's blog publishes daily (458 post links on its index, many on unrelated topics given an agent-team angle), so its comparisons are marketing rather than coverage (munderdiffl.in/blog, as of 2026-12-05).
+- The bundled pixel-art tileset is under LimeZu's license, which requires credit and sits outside the MIT grant (LICENSE-ASSETS, fetched 2026-12-05).
 
 ## Pricing
 
 The Classic source is free under MIT, and you build it yourself.
-The installed app's Free plan is $0 with Pro features free up to 200 million tokens a month and a $19 one-time top-up of 2 billion tokens (pricing page, as of 2026-11-27).
+The installed app's Free plan is $0 with Pro features free up to 200 million tokens a month and a $19 one-time top-up of 2 billion tokens (pricing page, as of 2026-12-05).
 Pro is $39 a month or $350 a year at the launch price (list $49 and $490) with no token cap and one machine at a time.
 Max is from $138 a month or $1,150 a year (list $148 and $1,480) for a Cloud Office at 2 vCPU, 4 GB memory, and 100 GB disk, with a bigger machine priced by the part ($2 a month per extra vCPU, $18 per extra GB of memory, $5 per extra 10 GB of disk).
 Teams is $49 a seat a month or $490 a seat a year, with a Cloud Office add-on at $99 a seat a month.
@@ -85,6 +85,7 @@ Not for anyone who needs an installer without an account and required usage even
 ## Changes
 
 - 2026-11-27 - Created in the Orchestration category from a coverage sighting during the OpenComputer admission, recording the Classic-source-versus-installer split, the installed app's required usage events, and the 312-point launch thread.
+- 2026-12-05 - Rotation re-verified: every cited page re-read; the privacy policy was re-dated effective 2026-12-01 with its terms standing (the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing), the site now says there is no phone app yet where it listed iOS and Android, and the Hacker News page reads 145 comments.
 
 ## See also
 
@@ -105,10 +106,10 @@ Not for anyone who needs an installer without an account and required usage even
 - https://raw.githubusercontent.com/HarnessMD/munder-difflin/main/CHANGELOG.md - the unreleased 0.6.0 entry carrying "the engine of 0.5.10", and source-only releases from 0.6.0
 - https://raw.githubusercontent.com/HarnessMD/munder-difflin/main/TELEMETRY.md - the repository's event allowlist, PostHog as the sink, and its three opt-outs
 - https://raw.githubusercontent.com/HarnessMD/munder-difflin/main/LICENSE-ASSETS - the LimeZu tileset carve-out from the MIT grant
-- https://munderdiffl.in - the site: the office, simulations, Sandbox Office, phone send-to-computer link, and the launch badges, as of 2026-11-27
+- https://munderdiffl.in - the site: the office, simulations, Sandbox Office, phone send-to-computer link, and the launch badges, as of 2026-12-05
 - https://munderdiffl.in/pricing.html - the Free, Pro, Max, and Teams tiers, the token top-up, and the Cloud Office parts pricing, as of 2026-11-27
 - https://munderdiffl.in/blog/ - the vendor's blog index: 392 posts with daily entries, as of 2026-11-27
-- https://harnessmd.com/privacy - the privacy policy effective 2026-11-11: the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing
+- https://harnessmd.com/privacy - the privacy policy effective 2026-12-01: the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing
 - https://news.ycombinator.com/item?id=49398152 - the 312-point thread of 2026-08-22 with the founder's answers and the hands-on critique
 - https://hn.algolia.com/api/v1/items/49398152 - the thread tree: 131 comments from 89 distinct authors, as of 2026-11-27
 - https://dev.to/renolu/munder-difflin-runs-an-office-of-agents-on-the-coding-clis-you-already-pay-for-2jnc - the 2026-09-28 third-party walkthrough of the terminal, hive, and orchestrator design

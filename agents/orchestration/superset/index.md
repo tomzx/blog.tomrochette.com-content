@@ -55,8 +55,8 @@ The Launch HN thread drew 108 points and 135 comments, and the founders say they
 ## Pricing
 
 Free ($0) for one user with local workspaces, the desktop app, GitHub integration, and CLI.
-Pro at $20/user/month ($16 per user per month billed yearly, $192 a year) adds unlimited users, remote access, automations, Linear and Slack integrations, and the mobile app, as of 2026-12-01.
-Team at $60/user/month ($54 yearly) adds cloud workspaces with 150 hours per seat each month, and Ultra at $200/user/month (monthly billing only) raises that to 500 hours, both as of 2026-12-01.
+Pro at $20/user/month ($16 per user per month billed yearly, $192 a year) adds unlimited users, remote access, automations, Linear and Slack integrations, and the mobile app, as of 2026-12-05.
+Team at $60/user/month ($54 yearly) adds cloud workspaces with 150 hours per seat each month, and Ultra at $200/user/month (monthly billing only) raises that to 500 hours, both as of 2026-12-05.
 Enterprise adds SAML SSO, SCIM, audit logs, SOC 2 report, and SLAs at custom annual pricing.
 Agents and models always run on your own subscriptions; Superset never charges for tokens.
 
@@ -111,6 +111,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the pricing page's Team ($60, or $54 yearly) and Ultra ($200) tiers and Pro's yearly price at $16 per user/month with a Price history row, and the push to 2026-12-01 with main 9 commits past cli-v2.0.13.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free $0, Pro $20 at $16 per user a month billed yearly, Team $60 at $54 yearly, and Ultra), desktop-v2.0.13 still the latest release, the repository pushed 2026-12-03.
 - 2026-12-05 - Volatile refresh: recorded desktop-v2.0.14 (2026-12-04) as the newest desktop release.
+- 2026-12-05 - Rotation re-verified: every cited page re-read; the pricing page read with a browser repeats Free $0, Pro $20 a user a month ($16 yearly, $192 a year), Team $60 ($54 yearly, $648 a year) with 150 hours a seat, and Ultra $200 with 500 hours, beside a $0.06 per GB-hour rate on the cloud row; the 108-point launch thread still carries the stability complaints and the Conductor-metering note; the team page still names ex-YC founders and 100,000+ developers with no raise amount.
 
 ## See also
 

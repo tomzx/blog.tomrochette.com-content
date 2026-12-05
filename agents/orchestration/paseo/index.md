@@ -114,6 +114,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; the Hub's Free and Pro tiers unchanged, the push date moved to 2026-12-01 with main 79 commits past v0.18.2.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the Hub page's tiers re-read and unchanged (Free $0 with 50 agent runs a month, Pro $15 a seat a month), v0.18.2 still the latest stable with v0.19.0-beta.1 (2026-12-02) a prerelease, the repository pushed 2026-12-03.
 - 2026-12-05 - Volatile refresh: recorded v0.19.0 and v0.19.1 (both 2026-12-03, provider switching mid-chat, then steer-by-default messaging) on the stable line.
+- 2026-12-05 - Rotation re-verified: every cited page re-read; the hosted Hub page read with a browser repeats Free at $0 for one seat and 50 agent runs a month and Pro at $15 per seat a month with unlimited runs and no seat cap; the Hub docs state both plans include managed GitHub, Linear, Slack, Discord, schedules, and inbound webhooks; the supported-providers page lists Antigravity over ACP, Claude Code, Codex, fx, GitHub Copilot, Hoplite, Muse Code, Oh My Pi, OpenCode, and Pi beside custom providers.
 
 ## See also
 
@@ -129,7 +130,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - https://paseo.sh - product claims, platforms, privacy posture
 - https://paseo.sh/docs/supported-providers - the native and ACP-catalog agent list
 - https://paseo.sh/docs/hub/hosted - the commercial layer's status
-- https://paseo.sh/hub - hosted Hub pricing: Free $0 per month for 50 agent runs and one seat, Pro $15 per seat per month for unlimited runs, re-fetched unchanged 2026-11-24
+- https://paseo.sh/hub - hosted Hub pricing: Free $0 per month for 50 agent runs and one seat, Pro $15 per seat per month for unlimited runs and no seat cap, re-fetched unchanged 2026-12-05 with a browser render
 - https://api.github.com/repos/getpaseo/paseo/releases?per_page=6 - the release feed, v0.17.4 (2026-11-23) back to v0.16.2 (2026-11-18), as of 2026-11-24
 - https://news.ycombinator.com/item?id=48377250 - the launch thread with the solo-maintainer statement and the credit-pool admission
 - https://github.com/BloopAI/vibe-kanban - comparison data on the board alternative

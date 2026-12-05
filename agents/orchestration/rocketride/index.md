@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-03
+updated: 2026-12-05
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -24,7 +24,7 @@ Coding agents drive it rather than run under it: the engine serves an MCP endpoi
 
 **Active, nine and a half months old, with a star count near 20k and an independent record close to empty.**
 19,989 stars, 8,661 forks, and 596 open issues as of 2026-11-25 (GitHub API), with the repository created 2026-02-11 and its default branch, develop, pushed 2026-11-24.
-The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), and v3.6.0 (2026-11-04), with a server-v3.6.0-prerelease published 2026-11-24 beside prereleases of the VS Code extension and the Python, TypeScript, and MCP clients.
+The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), and v3.6.0 (2026-11-04), with server-v3.6.0-prerelease, last re-cut 2026-12-04, beside prereleases of the VS Code extension and the Python, TypeScript, and MCP clients.
 GitHub's releases/latest endpoint keys a different package than the server, so the server train is the line this note follows.
 The Python client reached 1.6.0 on PyPI on 2026-11-05.
 
@@ -35,7 +35,7 @@ The Python client reached 1.6.0 on PyPI on 2026-11-05.
 </picture>
 
 The HN footprint is one five-point thread from 2026-03-17, posted by a maker, with two replies, both supportive and one from a commenter who speaks as a builder.
-The only directory sighting I found is an open pull request to andyrewlee's awesome-agent-orchestrators list, opened 2026-11-24 by a contributor who states they work on RocketRide.
+The one directory listing is self-submitted: a pull request to andyrewlee's awesome-agent-orchestrators list, opened 2026-11-24 by a contributor who states they work on RocketRide and merged 2026-11-26.
 I found no critical or skeptical coverage, and that absence is the signal: nothing outside the project tests its throughput and production-readiness claims.
 
 ## Strengths
@@ -50,13 +50,13 @@ I found no critical or skeptical coverage, and that absence is the signal: nothi
 - The evidence is the maker's own: a five-point thread posted by its author, a self-submitted listing, and README claims such as "battle-tested" and "production-ready the moment it runs", none of them independently measured.
 - It does not drive coding agents, it is driven by them, and it has no worktree, review, or supervision surface for parallel coding sessions, so it is not a session orchestrator.
 - GOVERNANCE.md describes maintainers and a project lead, while a March 2026 comment on HN that speaks as a builder promised independent governance by a non-profit foundation in mid-2026; the document I fetched names no foundation in its roles or decision sections.
-- The hosted tier is opaque: RocketRide Cloud is announced as live, but its page and the home page serve script-only shells to a plain fetch, so I could read no price table.
+- The hosted tier is opaque: RocketRide Cloud is announced as live, but its page serves the home page's text with no price or tier, to a plain fetch or a browser render (2026-12-05).
 - 596 open issues, and a prerelease tagged with the same number as the current stable (server-v3.6.0-prerelease after server-v3.6.0), make the release line harder to read than the monthly cadence suggests.
 
 ## Pricing
 
 The engine is MIT licensed and free to self-host on Docker, from a native archive, or through the IDE extension.
-RocketRide Cloud is the vendor-operated engine ("we operate the engine; your .pipe runs unchanged"), and I could read no price or tier for it as of 2026-11-25, so this note states no actual price and keeps no price history.
+RocketRide Cloud is the vendor-operated engine ("we operate the engine; your .pipe runs unchanged"), and I could read no price or tier for it as of 2026-12-05, to a plain fetch or a browser render, so this note states no actual price and keeps no price history.
 
 ## Compared to
 
@@ -73,6 +73,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 
 - 2026-11-25 - Created.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); client-typescript-v1.6.0 still the last stable tag with vscode-v1.6.0-prerelease (2026-12-02) the newest prerelease and the repository pushed 2026-12-03.
+- 2026-12-05 - Rotation re-verified: every cited page re-read; the awesome-agent-orchestrators pull request was merged 2026-11-26 where the note had it open, the MCP page states 33 tools with 32 on an engine not bound to localhost, the 1.6.0 and v3.6.0 prerelease tags were re-cut 2026-12-04, and RocketRide Cloud still shows no price or tier when browser-rendered.
 
 ## See also
 
@@ -89,8 +90,8 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - https://raw.githubusercontent.com/rocketride-org/rocketride-server/develop/GOVERNANCE.md - contributor, reviewer, and maintainer roles and decision rules
 - https://docs.rocketride.ai/llms.txt - documentation overview (engine as nodes for CrewAI, LangChain, LlamaIndex, and Deep Agents agents; four ways to run the engine)
 - https://docs.rocketride.ai/quickstart/coding-agents/ - the coding-agent start page (VS Code extension, native download, Docker, RocketRide Cloud)
-- https://docs.rocketride.ai/connect/mcp/http - the built-in MCP server (33 tools, OAuth or API key)
-- https://github.com/andyrewlee/awesome-agent-orchestrators/pull/412 - the self-submitted listing, open since 2026-11-24
+- https://docs.rocketride.ai/connect/mcp/http - the built-in MCP server (33 tools, 32 on an engine not bound to localhost; OAuth or API key)
+- https://github.com/andyrewlee/awesome-agent-orchestrators/pull/412 - the self-submitted listing, opened 2026-11-24 and merged 2026-11-26
 - https://news.ycombinator.com/item?id=47415771 - the five-point thread of 2026-03-17 and its two replies
 - https://pypi.org/pypi/rocketride/json - Python client 1.6.0 uploaded 2026-11-05, Python 3.10+
-- https://cloud.rocketride.ai/ - the hosted engine page (script-only shell to a plain fetch, 2026-11-25)
+- https://cloud.rocketride.ai/ - the hosted engine page (serves the home page text with no price or tier, plain and browser-rendered, 2026-12-05)

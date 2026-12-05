@@ -55,6 +55,7 @@ Founders Arne and Raban described the business model as a possible bundled agent
 - The name collides with Cloudflare's EmDash CMS (a WordPress successor announced April 2026), which poisons web searches for this tool.
 - Monetization is unproven, and the launch thread's skeptics ("what is future proof about this environment or UI?") have not been answered yet by the market.
 - Electron plus embedded terminals means the app, not your terminal configuration, now owns your agent session rendering.
+- v1.2.14 moved Emdash to Electron 45, which requires macOS 13 or later, so a Mac on an older release cannot run the current line (GitHub releases feed, as of 2026-12-05).
 
 ## Pricing
 
