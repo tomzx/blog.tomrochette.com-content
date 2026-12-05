@@ -14,10 +14,10 @@ SuperPlane is an open-source software factory that turns high-confidence backlog
 
 ## What it is
 
-**A self-hosted factory platform from the Semaphore CI cofounder's team, where a work order moves through automation lines instead of an agent freelancing through a task.**
-SuperPlaneHQ builds it as a Go engine with a React surface: a Factory holds work orders, automation lines, and policies, a work order records one delegated task from intake to outcome, and an automation runs an agent, calls a tool, waits for an event, or requires approval.
-Every step records a durable Run with inputs, outputs, retries, and cost, and the factory continuously evaluates which backlog issues agents can handle with high confidence while ambiguous work stays with the team.
-The core is Apache-2.0 with integrations across source control, CI, cloud, observability, incident, and chat tools; an /ee directory ships under a separate Enterprise Edition license.
+**A self-hosted factory platform from the Semaphore CI cofounder's team, where a task moves through defined stages and automations instead of an agent freelancing through it.**
+SuperPlaneHQ builds it as a Go engine with a React surface (the repository's `go` and `react` topics): a factory holds tasks that move through stages you define, an automation starts agents in a sandbox from a prompt, Bash commands, or both and carries the approval points, and the whole factory is versioned as code in `.superplane/main.yml`, reviewed in a pull request and applied with the CLI, per the docs overview as of 2026-12-05.
+Every automation run, artifact, pull request, and its cost stays on the task, and the factory continuously evaluates which backlog issues agents can handle with high confidence while ambiguous work stays with the team.
+The core is Apache-2.0, the website's logo row names OpenAI, Claude, GitHub, GitLab, AWS, Google Cloud, Azure, Daytona, CircleCI, Harness, Datadog, and Sentry, and the incident and chat tools this note once listed among the integrations are gone from the README and the website; an /ee directory ships under a separate Enterprise Edition license.
 
 ## Status
 
@@ -33,26 +33,26 @@ Active: 7,709 stars as of 2026-10-14, 729 forks and 418 open issues and pull req
 **v1.1.0 (2026-12-02), the second stable platform tag, lands the formerly unreleased batch as shipped features: Factory as Code with workspace stages and automations held as YAML under `.superplane/`, edited on the board or exported, planned, and applied through the CLI and GitHub sync with automation IDs, run history, and schedules kept; custom automations with no organization opt-in that run manually, on a schedule, from webhooks (intake now generally available), or from task, workspace, or mixed triggers; custom board stages with inline rename and auto-advance; multi-repository tasks by default across GitHub and Bitbucket; a personal ChatGPT subscription for Codex runs with quota windows and remaining monthly credits shown in Settings; organization single sign-on through one OpenID Connect connection with SCIM 2.0 provisioning under an SSO license grant; and GitHub Enterprise Cloud on ghe.com with licensed Enterprise features granted per organization.**
 Its notes frame the loop this note reads it under: a task starts in Backlog, Implement runs the agent, Verify addresses pull request comments and status checks and re-runs failed checks with agent feedback, and the task reaches Done when the pull request merges.
 The unreleased batch after v1.1.0 (commits of 2026-12-02 and 2026-12-03, no release past the tag) builds on it: an Update docs stage for Codex moved after Verify, Codex assignment with reusable rotation, automation runs shown inline in the task popup and on factory stages, fleet selection for automations, YAML-managed factory settings read-only with owners and connections kept out of workspace YAML, GPT-6.2 offered for Codex subscriptions, and MCP credentials revoked on a password change, per the commit history.
-The repository now carries the software-factory topic and the website and docs sell one-shot routine engineering, which is the frame this note reads it under.
+The repository carries the software-factory topic, the README opens with "Open source factory for one-shot engineering", and the website and docs now sell "Build your software factory" on an open source automation engine with built-in runners for coding agents, which is the frame this note reads it under (as of 2026-12-05).
 
 ## Strengths
 
-- **The work order is a durable operational record**: event history, execution state, and artifacts survive retries, so a failed run resumes without custom glue or lost context.
+- **The task is a durable operational record**: every automation run, artifact, pull request, and its cost stays on the task, and a failed check goes back to the agent with its output for a fix and another automation run.
 - **Confidence-gated intake**: it evaluates which issues agents can handle and leaves ambiguous work with humans, the boundary most factory pitches skip.
 - **Uniform guardrails**: the same workflow-level rules apply to every run rather than living in per-agent prompts.
-- **It meets the team where work already lives**: source control, CI, observability, incidents, and chat are integrations, not afterthoughts.
+- **It meets the team where work already lives**: source control, CI, cloud, and observability names sit in the website's integration row, and your factory keeps its stages when you switch models, sandboxes, or CI providers.
 
 ## Cautions
 
 - **The stable platform train is two releases old and still runs behind main**: v1.0.0 (2026-10-27) and v1.1.0 (2026-12-02) bracket five weeks of daily main pushes, so tag-tracking self-hosters still take weeks of main in one jump (the 2026-12-02 Codex-owner workspace sync fix is already unreleased past v1.1.0), and the stable train's own track record is two releases; the component train holds at runner v0.2.1 and fleet-manager v0.1.7 beside the new cli/v1.1.0 tag.
 - **Open-core split**: the /ee directory sits under a separate Enterprise Edition license, and GitHub cannot classify the result.
-- **Young platform surface**: 463 open issues and a January control-plane-to-factory pivot mean the docs story is still settling.
-- **It is broader than a factory**: workflow automation across observability and incidents puts it in workflow-platform territory too, which dilutes the factory comparison.
+- **Young platform surface**: a January 2026 launch as a DevOps control plane and a docs overview that now speaks of tasks, stages, and automation runs where the repository once described work orders, automation lines, and Runs mean the vocabulary is still settling.
+- **It is broader than a factory**: the site still calls it an automation engine and pitches security-patch rollouts and preview checks beyond pull requests, which puts it in workflow-platform territory and dilutes the factory comparison.
 
 ## Pricing
 
 The engine is open source and free to self-host with community support.
-The website's plans (repriced between 2026-10-10 and 2026-11-13, as fetched 2026-12-02): Pay-as-you-go at $0 per month plus usage with 10 seats and up to 5 tasks in parallel, Starter at $20 per organization per month plus usage with unlimited parallel tasks, Team at $50 per user per month plus usage with up to 50 seats and bring-your-own API keys, and Enterprise custom with enterprise integrations, access controls, and priority support.
+The website's plans (repriced between 2026-10-10 and 2026-11-13, as fetched 2026-12-05): Pay-as-you-go at $0 per month plus usage with 10 seats and up to 5 tasks in parallel, Starter at $20 per organization per month for up to 10 seats plus usage with unlimited parallel tasks, Team at $50 per user per month plus usage with up to 50 seats and bring-your-own API keys, and Enterprise custom with enterprise integrations, access controls, and priority support.
 The former Business plan at $199 per organization per month with $50 shared monthly usage and the free OSS Projects tier no longer appear on the page.
 Usage bills through prepaid credits: provider rate plus 10 percent on SuperPlane-provided tokens, with no markup when you connect your own subscriptions or API keys.
 
@@ -93,6 +93,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-12-02 - Recorded v1.1.0 (2026-12-02), the second stable platform tag: Factory as Code with workspace stages and automations as YAML under `.superplane/` applied through the CLI or GitHub sync, custom automations and custom board stages, generally available webhook intake, multi-repository tasks by default, personal ChatGPT subscriptions for Codex runs, OIDC plus SCIM single sign-on under an SSO license grant, and GitHub Enterprise Cloud support with per-organization Enterprise licensing; the only-stable-tag caution rewritten around the two-tag train with cli/v1.1.0 the newest component tag; resolved the preflight's unknown-license finding by reading the LICENSE file (Apache-2.0 with the `/ee` directory under the SuperPlane Enterprise Edition License) and marking its Reference line; counts refreshed (726 forks, 411 open issues), pushed date 2026-12-02, and the pricing page re-read unchanged (Pay-as-you-go, Starter $20, Team $50 per user, Enterprise custom).
 - 2026-12-04 - Volatile re-verification: pushed date and counts refreshed (727 forks, 450 open issues), main's newest commit the 2026-12-03 fix hiding pull request feedback from stage active runs (#9797), and the unreleased batch after v1.1.0 recorded (an Update docs stage and reusable-rotation assignment for Codex, automation runs on factory stages and in the task popup, read-only YAML-managed factory settings, fleet selection for automations, GPT-6.2 for Codex subscriptions, MCP credentials revoked on password change); no release past v1.1.0; the pricing page re-fetched unchanged (Starter $20 per organization per month up to 10 seats, Team $50 per user per month, Enterprise custom).
 - 2026-12-05 - Volatile re-verification: pushed date and counts refreshed (729 forks, 418 open issues and pull requests, 256 issues by the search API), main's newest commit the 2026-12-04 Elastic alert payload extraction (#9779) with the 2026-12-05 pushed_at a push landing off main, and the unreleased batch after v1.1.0 extended (a PR-opened workspace trigger, new pull requests imported into Codex, Bitbucket Cloud factory YAML sync, the stage board redesign made standard, finished run summaries revealed once, and the task outcome removed from stage run history); no release past v1.1.0; the pricing page re-fetched unchanged (Pay-as-you-go, Starter $20 per organization per month up to 10 seats, Team $50 per user per month, Enterprise custom).
+- 2026-12-05 - Rotation re-verification: every cited URL re-fetched (the repository, the site, the docs overview, the LICENSE file, the pricing page, the Show HN thread, the founder profile, and the releases API) and the What-it-is, Strengths, Cautions, and Compared-to claims re-read against them; recorded the docs and site moving from work orders, automation lines, and Runs to tasks, stages, and automation runs (one record per task), the site's "Build your software factory" positioning replacing one-shot routine engineering while the README keeps "Open source factory for one-shot engineering", and the integration row without incident or chat tools; Starter's 10-seat cap added to Pricing, prices unchanged.
 
 ## See also
 
@@ -104,10 +105,10 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 
 ## References
 
-- https://github.com/superplanehq/superplane - repository, the Factory/Work order/Line/Automation/Run model, integrations, and topics
-- https://superplane.com - positioning as one-shot routine engineering work
-- https://docs.superplane.com/get-started/overview - the factory docs overview
-- https://github.com/superplanehq/superplane/blob/main/LICENSE - Apache-2.0 core with the /ee Enterprise Edition license, read 2026-12-02 from the file itself (an Apache 2.0 grant headed by the /ee carve-out) <!-- preflight-license: unknown -->
+- https://github.com/superplanehq/superplane - repository: "Open source factory for one-shot engineering", the Apache 2.0 engine line, and the topics; the work-order and automation-line model it once described is gone from the README (as of 2026-12-05)
+- https://superplane.com - the "Build your software factory" positioning: an open source automation engine with built-in runners for coding agents, verification loops, factory as code, and the integration row (as of 2026-12-05)
+- https://docs.superplane.com/get-started/overview - the docs overview as of 2026-12-05: tasks, stages, automations, verification loops, and factory as code in .superplane/main.yml
+- https://github.com/superplanehq/superplane/blob/main/LICENSE - Apache-2.0 core with the /ee Enterprise Edition license, read 2026-12-02 and re-read 2026-12-05 from the file itself (an Apache 2.0 grant headed by the /ee carve-out) <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=46793814 - the January 2026 Show HN as an open source DevOps control plane, 21 points
 - https://api.github.com/repos/superplanehq/superplane/releases - the release train: v1.0.0 (2026-10-27) the first stable platform tag and v1.1.0 (2026-12-02) the second with its Factory as Code, custom automation, multi-repository, Codex subscription, SSO, and GitHub Enterprise Cloud notes, cli/v1.1.0 the newest component tag beside fleet-manager v0.1.7 (2026-10-28) and runner v0.2.1, after the rc1-through-rc9 train and the v0.30.0 July tag (as of 2026-12-02)
 - https://github.com/markoa - Marko Anastasov, SuperPlaneHQ and Semaphore cofounder
