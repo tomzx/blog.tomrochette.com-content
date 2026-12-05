@@ -66,7 +66,7 @@ The README's warning to expect breaking changes before the first stable release,
 ## Pricing
 
 Free, self-hosted, AGPL-3.0 (Community); the @itsaplan/runner package is Apache-2.0.
-Two paid plans since v1.14.0 (2026-12-05), each for one instance (one domain) with unlimited seats and workspaces: Team at $240 a year with Fast Deploy and the imports, the workspace dashboard, agent workflows and Pro tools, agent analytics and budgets, and the request queue, and Pro at $500 a year with everything in Team plus AI budgets per person, SSO, SCIM, and email domains in each workspace, the audit log, request forms, and the client portal (yearly prices as of 2026-12-05); a license bought before the split is a Pro license, and an expired or missing key reverts the instance to Community.
+Two paid plans since v1.14.0 (2026-12-05), each for one instance (one domain) with unlimited seats and workspaces: Team at $24 a month or $240 a year with Fast Deploy and the imports, the workspace dashboard, agent workflows and Pro tools, agent analytics and budgets, and the request queue, and Pro at $50 a month or $500 a year with everything in Team plus AI budgets per person, SSO, SCIM, and email domains in each workspace, the audit log, request forms, and the client portal (prices as of 2026-12-05, the yearly price two months free); a license bought before the split is a Pro license, and an expired or missing key reverts the instance to Community.
 Model costs follow your own API keys.
 
 ## Price history
@@ -76,6 +76,7 @@ Model costs follow your own API keys.
 | 2026-10-07 | Community (self-hosted) | Baseline: free under AGPL-3.0 with no paid tier; a commercial license for companies AGPL does not fit existed with no listed price. | https://itsaplan.dev/pro |
 | 2026-10-23 | Pro edition | Introduced at $24/month or $240/year per instance (one domain, unlimited seats and workspaces); Community stays free under AGPL-3.0. | https://itsaplan.dev/pro |
 | 2026-12-05 | Team and Pro | The Pro edition split in two: Team at $240/year (Fast Deploy and imports, workspace dashboard, agent workflows and Pro tools, agent analytics and budgets, request queue) and Pro at $500/year (Team plus per-person AI budgets, SSO, SCIM, and email domains per workspace, audit log, request forms, client portal); a license bought before the split is a Pro license. | https://itsaplan.dev/pro |
+| 2026-12-05 | Team and Pro | Monthly prices read the same day: Team $24/month and Pro $50/month beside the yearly prices (the yearly price two months free); a subscription bought before December 5 keeps the old Pro price and switches only between yearly and monthly. | https://itsaplan.dev/pro |
 
 ## Compared to
 
@@ -110,6 +111,7 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - 2026-11-29 - Rotation re-verification with every cited URL re-fetched live (product site, repository, API, releases, the Pro page still at $24/month or $240/year, the v1.8.0, v1.6.0, and v1.5.0 notes, the changelog, the 1-point comment-free thread, npm at runner 0.9.0); corrected the README claim (the pre-stable breaking-changes warning is gone from the current README, so Status and Cautions now say so) and refreshed counts (369 forks, 83 open issues and pull requests, 62 contributors, pushed 2026-11-29, 2,356 runner npm downloads over the trailing month to 2026-11-29); v1.13.0 still the newest release.
 - 2026-12-04 - Recorded main's unreleased work since v1.13.0 (a member custom field holding several people, per-word issue search with title hits ranked first, agent runs continuing in one conversation a runner resumes, bulk select and drag in three views, shorter MCP instructions) and refreshed counts (386 forks, 80 open issues and pull requests, 65 contributors, pushed 2026-12-04, 2,341 npm downloads over the trailing month to 2026-12-04); v1.13.0 still the newest of 33 releases.
 - 2026-12-05 - Recorded v1.14.0 (2026-12-05: the Team and Pro plan split, a request queue with API and MCP intake that starts schedules and workflows, workflows run as one conversation, ScrapeCreators tools for agents, repository comments and files in sync, typo-tolerant issue search, one filter menu, bulk actions in three views, checklists before completion, files in comments, and Discord notifications and tools), rewrote Pricing with a Price history row for the split (Team $240 a year, Pro $500 a year), and refreshed counts (390 forks, 76 open issues and pull requests, pushed 2026-12-05).
+- 2026-12-05 - Read the Pro page's monthly prices in the same day's continuation (Team $24 a month, Pro $50 a month, the yearly price two months free) and recorded them in Pricing, a second Price history row, and the reference line.
 
 ## See also
 
@@ -125,7 +127,7 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - https://github.com/croffasia/itsaplan - README: features, stack, license split, deployment options, the breaking-changes warning
 - https://api.github.com/repos/croffasia/itsaplan - stars, forks, contributors, dates, AGPL-3.0 as of 2026-12-04
 - https://api.github.com/repos/croffasia/itsaplan/releases - v1.13.0 (2026-11-24) and the release train, re-fetched 2026-12-04
-- https://itsaplan.dev/pro - the Pro edition: $24/month or $240/year per instance, unlimited seats, the Pro feature list, and the Community-at-$0 comparison (re-fetched 2026-11-29, price unchanged)
+- https://itsaplan.dev/pro - the paid plans: Team $24/month or $240/year and Pro $50/month or $500/year per instance since 2026-12-05 (the Pro edition's $24/month or $240/year from 2026-10-23 until the split), unlimited seats, the plan feature lists, the per-seat comparison, and the Community-at-$0 comparison (re-fetched 2026-12-05)
 - https://api.github.com/repos/croffasia/itsaplan/releases/tags/v1.8.0 - the v1.8.0 notes: the Pro launch, the three high advisories with the two agent-permission holes, and the breaking changes
 - https://itsaplan.dev/changelog - the release train: v1.0.0 2026-09-15 through v1.8.0 2026-10-23, Plane import, Linear import, OIDC and SCIM
 - https://github.com/croffasia/itsaplan/releases/tag/v1.5.0 - the v1.5.0 notes: usage accounting, account deactivation, the subpath deployment mode, the better-auth security fix
