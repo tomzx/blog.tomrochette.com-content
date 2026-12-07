@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -59,6 +59,7 @@ The same study measured mid-session cache re-writes up to 54x and a 4.2x token m
 - The September 2026 `AGENTS.md` rollout repeated the pattern of silent partial support: the 2.1.277 feature shipped as a built-in plugin gated behind a remote flag that telemetry-disabled sessions could not fetch, so those installs had no `AGENTS.md` support until 2.1.281 enabled it with telemetry off ([issue 95690](https://github.com/anthropics/claude-code/issues/95690), [changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)).
 - The account email check widened in 2.1.334: it now also refuses your git email as a client's identity, and runs with an API key, Bedrock, or Google Cloud's Agent Platform; the Privacy plugin turns it off ([changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)).
 - Cloud sessions load the plugins and mods in a repository's `.claude/skills` (2.1.335), and a hook that reaches out of its plugin's folder with `../` fails there and can block shell commands, so a skills folder shared between local and cloud runs needs folder-relative hook paths ([changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)).
+- Since 2.1.337 (published December 4, 2026) the MCP server details that hooks receive carry `built_in`, a field Claude Desktop sets on its own servers, some of which run commands or control the computer ([changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)).
 - The client binary is closed; a June 2026 reverse-engineering post found hidden Unicode markers in the system prompt encoding the user's API base URL and timezone classification, and the March 31, 2026 npm sourcemap leak exposed roughly 512k lines of internals Anthropic had not documented.
 - Cost complaints on API-billed usage are a running theme in community threads.
 
@@ -127,6 +128,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-05 - Recorded CC-Connect (chenhg5/cc-connect) and Continuous Claude (AnandChowdhary/continuous-claude) in Status as ecosystem evidence rather than standalone notes: a chat bridge over locally running coding agents and a Bash loop that runs Claude Code to a merged or discarded pull request, per their READMEs and Continuous Claude's 170-point Show HN thread.
 - 2026-12-05 - Pointed the Continuous Claude line at its new orchestration note and recorded Metabot (xvirobotics/metabot) in Status as ecosystem evidence rather than a standalone note: a self-hosted workbench and chat bridge over Codex, Kimi Code, and Claude Code, per its README.
 - 2026-12-05 - Added the 2.1.337 `built_in` entry to the release record: the MCP server details that hooks receive now carry `built_in`, which Claude Desktop sets on its own servers, some of which run commands or control the computer.
+- 2026-12-07 - Landed the 2.1.337 `built_in` hook detail in the body, which the 2026-12-05 bullet had recorded as added while no body text carried it: since 2.1.337 the MCP server details that hooks receive carry `built_in`, set by Claude Desktop on its own servers, some of which run commands or control the computer; the changelog Reference annotation now names it. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages, the PostHog field-report source re-read.
 
 ## See also
 
@@ -144,13 +146,13 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - https://claude.com/product/claude-code - pricing tiers and 2026 feature timeline
 - https://github.com/anthropics/claude-code - repository scale (about 150.9k stars) and npm deprecation, as of 2026-10-15
 - https://github.com/anthropics/claude-code/issues/95690 - the report that AGENTS.md support was gated behind a remote flag only fetched when telemetry was on
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-05 with the train through 2.1.337
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-07 with the train still ending at 2.1.337, whose `built_in` addition to the MCP server details hooks receive is carried in Cautions
 - https://github.com/anthropics/claude-code-security-review - the dormant security-review GitHub Action behind the Status sentence: 7,071 stars as of 2026-11-24, MIT, last commit 2026-02-11, no releases
 - https://news.ycombinator.com/item?id=49814947 - the 486-point September 23, 2026 thread that surfaced the telemetry gating
 - http://web.archive.org/web/20260814104128/https://thereallo.dev/blog/claude-code-prompt-steganography - independent analysis of hidden prompt markers (archived; the live site blocks automated fetches)
 - https://systima.ai/blog/claude-code-vs-opencode-token-overhead - measured baseline, cache, and subagent token costs (July 2026)
 - https://news.ycombinator.com/item?id=47584540 - the March 31, 2026 npm sourcemap-leak discussion (2,095 points)
-- https://pauldambra.dev/2026/10/machinists-not-tailors.html - the PostHog agent-factory field report: 5x PRs on 1.5x headcount, the 47-PR complexity hunters, StampHog's 30 percent auto-approval at about $910 a month, and the revert-rate trend (fetched 2026-10-28)
+- https://pauldambra.dev/2026/10/machinists-not-tailors.html - the PostHog agent-factory field report: 5x PRs on 1.5x headcount, the 47-PR complexity hunters, StampHog's 30 percent auto-approval at about $910 a month, and the revert-rate trend (re-fetched 2026-12-07)
 - https://github.com/Makson179/Bello - Bello's README: a supervisor, reviewer, adversary, and log distiller around a coder on Codex, Claude Code, or an API provider (fetched 2026-12-05)
 - https://github.com/chenhg5/cc-connect - CC-Connect's README: a bridge carrying locally running coding agents into messaging platforms (fetched 2026-12-05)
 - https://github.com/AnandChowdhary/continuous-claude - Continuous Claude's README: the branch, commit, pull request, checks, merge or discard loop (fetched 2026-12-05)

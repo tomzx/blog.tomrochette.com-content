@@ -1,7 +1,7 @@
 ---
 title: "Kimi Code"
 created: 2026-09-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, cli, coding-agent, moonshot, byok]
 readability: 3
@@ -33,6 +33,9 @@ Since November 19 the repository's releases feed also carries a kimi-code-deskto
 
 **The independent FrontierHarness Eval pegs it mid-pack on quality and cheap on cost: 56.7 percent pass at a $3.65 median cost per task, with an 88 percent cache rate on Kimi K3.**
 The Hacker News footprint is thin (a 5-point 2025-10-31 thread and a 1-point 2026-01-27 one), which I read as distribution through Kimi's own channels rather than developer-mindshare gravity.
+Two third-party clients carry the CLI as an engine, both read 2026-12-07.
+cc-connect's Kimi sponsor section, which thanks Kimi for sponsoring the project, describes bringing Kimi CLI from a local machine into Feishu/Lark, DingTalk, Telegram, Slack, Discord, and WeCom through chat and points readers at a Kimi Code plan, and its support table lists Kimi CLI (Moonshot) as supported ([README](https://github.com/chenhg5/cc-connect)).
+metabot, a self-hosted workbench and chat bridge, makes Kimi Code 0.27+ a first-class optional engine beside Codex through the official local server API behind the Kimi web front end, logged in with `kimi login` ([README](https://github.com/xvirobotics/metabot)).
 
 ## Strengths
 
@@ -165,6 +168,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-04 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.9.0 (published December 3: `/workspace`, OSC 7577 session resume reporting, `/lab` as the primary Lab command with Beta and Experimental tiers, structured `hookSpecificOutput` for external hooks, and a fullscreen terminal UI by default) and the desktop line reaching 1.6.0 (published December 3: skill pills in drafts and workspace switching in the account menu).
 - 2026-12-05 - Recorded the OpenRouter reading: kimi-k3.1-pro's main listing moved back up to $0.2530/$8.80 (cache reads $0.18), the price of Wafer's mxfp4 row, from $0.2403/$8.4023 on November 27, above the Relace fp4 floor at $0.2403/$8.1523 with Doubleword's mxfp4 row the cheapest output at $1.34/$6.70 and the roster at 34 endpoints; kimi-k3's output leg trimmed from $16.00 to $15.90 with the input floor still on Relace's fp4 row and the output floor back on Chutes; kimi-k2.7-code held at $0.63/$3.50; appended the two Price history rows and moved the Pricing sentence to the 2026-12-05 reading. Rotation re-verification: every cited reference re-fetched and holding.
 - 2026-12-05 - Corrected the kimi-cli Reference annotation, which dated the last push to 2026-12-01: the GitHub API reads 2026-09-22, as Status already did, and the archived repository's README names `MoonshotAI/kimi-code` as its successor.
+- 2026-12-07 - Added two third-party clients to Status as ecosystem evidence, each from its README fetched this run: cc-connect's Kimi sponsor section, which brings Kimi CLI into Feishu/Lark, DingTalk, Telegram, Slack, Discord, and WeCom through chat, and metabot's Kimi Code engine, a first-class optional engine beside Codex through the official local server API.
 
 ## See also
 
@@ -186,3 +190,5 @@ Not for teams that need local models, or anyone who needs more than one independ
 - https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints - the K3.1 Pro endpoint board behind the listing's Relace fp4 row and the endpoint counts, as of 2026-12-05
 - https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart - the K3.1 Pro quickstart: the flat 1M-context pricing model and the Highspeed variant; its November 4 weights promise is gone as of 2026-11-04 and its Terminal-Bench cells now carry the vendor-run 65.7 percent score where placeholder brackets used to be (as of 2026-10-25)
 - https://platform.kimi.ai/docs/models - the model list carrying the K2-series retirement notice (new-user cutoff October 31, 2026, retirement by end of December 2026)
+- https://github.com/chenhg5/cc-connect - the README's Kimi sponsor section and support table (Kimi CLI, Moonshot), read 2026-12-07, grounding the cc-connect sentence in Status
+- https://github.com/xvirobotics/metabot - the README's engine table (Kimi Code 0.27+ through the official local server API, `kimi login`), read 2026-12-07, grounding the metabot sentence in Status

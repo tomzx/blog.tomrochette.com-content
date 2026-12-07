@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -23,7 +23,7 @@ Providers are your choice: Anthropic, OpenAI, Google, Grok, DeepSeek, OpenRouter
 
 ## Status
 
-Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks and 6 open issues, pushed 2026-12-04 (GitHub API, as of 2026-12-04), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
+Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks and 6 open issues, pushed 2026-12-07 (GitHub API, as of 2026-12-07), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
 Bootstrap-funded by its author, with a managed cloud (gptme.ai, early access) that bills usage-based credits.
 PyPI downloads run about 22,900 per month as of 2026-12-05 (22,906 in the API's last-month window, up from the 21,498 read on 2026-11-22 and down from the 32,174 read on 2026-10-13), modest next to this category's mass-market members.
 **The governance curiosity is the contributor table: the top contributor is TimeToBuildBob, the project's own autonomous agent, at 2,969 contributions against the author's 1,977 as of 2026-11-22.**
@@ -83,6 +83,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-03 - Recorded v0.39.0 reaching stable (published December 2, its changelog listing 5 features and 75 fixes, among them `--profile agent` exposing `ask_model` and `search_chats` over MCP, gateway mode for realtime voice, `turn.blocked` as a script hook event, and agent-profile tools bounded in time and spend), against the GitHub releases API; refreshed the push date to 2026-12-03.
 - 2026-12-04 - Rotation re-verification, every cited reference live: the push date refreshed to 2026-12-04 (the default branch's HEAD commit), with v0.39.0 still the newest stable and a v0.39.1.dev20261204 pre-release on the feed, against the GitHub API.
 - 2026-12-05 - Completed the per-claim re-read of Cautions and Pricing on pages fetched this run (the Show HN threads at 5, 5, and 1 points, the README's August 2024 Show HN link still answering 404, the cloud docs' early-access credits wording, and v0.33.0's Docker and Wasmtime sandboxes all holding), and refreshed the monthly PyPI figure to 22,906 (from 21,498).
+- 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v0.39.0 still the newest release on the feed.
 
 ## See also
 
