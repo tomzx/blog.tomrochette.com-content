@@ -1,7 +1,7 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is built by the team behind OrcaRouter, a multi-model API gateway, which `orc
 ## Status
 
 **Early by its own label, with a v0 walking skeleton exercised by 1,393 tests, a trace-format conformance check, and a plugin-neutrality check on Node 20 and 22.**
-1,248 stars, 190 forks, and 3 open issues, created 2026-08-29, pushed 2026-10-01 (its default branch's last commit), with no GitHub release and the npm package `orcareplay` at 0.5.0 (first published 2026-09-01, last modified 2026-10-01), as of 2026-11-29.
+1,248 stars, 191 forks, and 3 open issues, created 2026-08-29, pushed 2026-10-01 (its default branch's last commit), with no GitHub release and the npm package `orcareplay` at 0.5.0 (first published 2026-09-01, last modified 2026-10-01), as of 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 
 - 2026-11-29 - Created from the coordinator's handoff, admitted on the traction reopen (340 to 1,248 stars since the 2026-11-24 rejection) and on its below-the-harness capture mechanism, with the two-month dormancy, the vendor gateway default, and the empty independent footprint recorded; twelve fetched sources.
 - 2026-12-01 - Handoff re-verification: the stargazers endpoint still answers 404 so the star wave stays undated, the default branch still sits at 2026-10-01 with only two old pull requests open, and a Cautions bullet records Screenpipe's raw capture on managed desktop installs (app-v2.7.175 and app-v2.7.182) as the screen-level privacy contrast to boundary capture.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API); no GitHub release, no default-branch commit after 2026-10-01, and npm latest 0.5.0 with the next tag at 0.5.1-main.ga9178ca unchanged; forks 190 to 191, open issues unchanged at 3.
 
 ## See also
 

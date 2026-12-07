@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-07
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-05
+    last_checked: 2026-12-07
 # 40 most recent digest lines here (174 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-05 | session-analytics | a release that ships while the refresh runs stales the unreleased list the same day, and a feature reverted before the release is recorded as withdrawn, not shipped | token-monitor v0.106.0 landed at 13:55 UTC after the first wave read 16 unreleased commits; hourly token usage in Trends (#1801) was withdrawn by its revert (#1854) and is absent from the release notes"

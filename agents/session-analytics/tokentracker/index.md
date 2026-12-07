@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -24,10 +24,11 @@ It is built by xiufengsun, who holds 1,420 of the commits against 97 for the nex
 
 ## Status
 
-**Young and shipping at a daily clip: created 2026-04-05, with eleven releases from 2026-11-26 to 2026-12-04, the newest v1.5.42 on 2026-12-04, after an npm package first published 2026-03-20.**
-2,305 stars, 258 forks, and 59 open issues as of 2026-12-05, pushed 2026-12-05.
+**Young and shipping at a daily clip: created 2026-04-05, with twelve releases from 2026-11-26 to 2026-12-07, the newest v1.5.43 on 2026-12-07, after an npm package first published 2026-03-20.**
+2,305 stars, 260 forks, and 55 open issues as of 2026-12-07, pushed 2026-12-07.
 The Antigravity quota line moved inside two days: v1.5.38 (2026-12-02) read Antigravity limits from the official CLI status line and restored Grok sync and Claude SDK accounting, v1.5.40 (2026-12-03) showed the quota automatically through the official CLI with a copyable install command when the CLI is missing, and v1.5.41 (2026-12-03) added pacing for official CLI quota windows, Antigravity 5-hour and 7-day per-family limits in the desktop widget, usage export diagnostics preserved in Cursor automatic sync, and custom credit readings retained during outages.
 v1.5.42 (2026-12-04) recovers recorded Antigravity token usage, read from its commit since the release carries only a changelog link.
+v1.5.43 (2026-12-07) is a three-fix release: the Antigravity menu bar metric labels localized, the macOS desktop widget honoring the Used/Remaining limits display mode, and the Windows `agy.exe` usage help accepted.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xiufengsun/TokenTracker&type=date&theme=dark&legend=top-left" />
@@ -84,6 +85,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-11-29 - Created from the coordinator's admission handoff (the ai-for-developers list sighting), admitted on its 48-tool table, native desktop apps, and 2,305-star adoption, with the default-on telemetry, the paid cloud tier, and the empty independent footprint recorded; thirteen fetched sources.
 - 2026-12-03 - Recorded v1.5.36 to v1.5.41 (2026-12-02 and 12-03: Antigravity limits read from the official CLI status line and shown automatically, per-family limits and pacing in the desktop widget, Grok sync and Claude SDK accounting restored, pi sessions priced by routed backend, and the Cursor, limits, and Qoder fixes); forks 250 to 255, open issues 61 to 58, the pushed date moved to 2026-12-03, and the commit share refreshed (1,418 against 97).
 - 2026-12-05 - Recorded v1.5.42 (2026-12-04: recorded Antigravity token usage recovered); npm downloads refreshed to 19,284 for 2026-11-05 to 2026-12-04 against 18,800 the prior window; forks 255 to 258, open issues 58 to 59, the pushed date moved to 2026-12-05, and the commit share refreshed (1,420 against 97).
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API); recorded v1.5.43 (2026-12-07: the Antigravity menu bar labels localized, the macOS desktop widget honoring the Used/Remaining limits display mode, and the Windows `agy.exe` usage help accepted); forks 258 to 260, open issues 59 to 55, the pushed date moved to 2026-12-07.
 
 ## See also
 

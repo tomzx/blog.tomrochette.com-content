@@ -1,7 +1,7 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
@@ -23,9 +23,10 @@ It ships as a single binary through an install script, a Homebrew tap, or Scoop,
 
 ## Status
 
-**Shipping weekly: created 2025-11-21, at v0.11.0 on 2026-11-05, with main's newest commit on 2026-12-05.**
-1,324 stars, 156 forks, and 34 open issues, with 9 contributors, as of 2026-12-05.
+**Shipping again after a month: created 2025-11-21, at v0.12.0 on 2026-12-07, with main's newest commit on 2026-12-07.**
+1,324 stars, 157 forks, and 30 open issues, with 9 contributors, as of 2026-12-07.
 v0.11.0 keeps search answering while a lexical rebuild runs, stops `cass timeline` running out of memory, redacts credentials in exports by default, and makes `cass index --watch` store and publish new work it used to strand; it also moves the archive schema from v22 to v23 on first open.
+v0.12.0 (2026-12-07) searches Cyrillic, Greek, Arabic, Hebrew, and accented words as whole words, indexes OpenCode 2.4, ZCode, and nested OMP and Pi sub-agent sessions, gathers semantic and hybrid evidence into `cass pack`, and rebuilds API token usage for Amp, Gemini, Qwen, and other agents whose usage is read from assistant turns; it moves the archive schema from v23 to v24 on first open and asks for one `cass index --full`, because the lexical index now keeps Unicode words and the new fingerprint rejects the older ASCII-only postings, and the release notes state that the strict whole-file UBS scan is still red and that no full index of an actual archive was run on Windows, as of 2026-12-07.
 The crates.io crate under the name `coding-agent-search` stopped at 0.7.0 on 2026-08-25, so the script and the tap are the current install paths.
 
 <picture>
@@ -72,6 +73,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 ## Changes
 
 - 2026-12-05 - Created from the surfaces pass and the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 1,324 stars above the zero-coverage band on a 3-point self-submitted Show HN; the OpenAI/Anthropic license rider, the stale crates.io crate, the external-embedding opt-in, and the v0.11.0 schema move recorded; eleven fetched sources.
+- 2026-12-07 - Recorded v0.12.0 (2026-12-07: Unicode whole-word search, OpenCode 2.4, ZCode, and nested OMP and Pi sub-agent sessions indexed, `cass pack` gathering semantic and hybrid evidence, API token usage rebuilt for agents read from assistant turns, the archive schema v23 to v24 with a mandatory `cass index --full`, and the release's own open items, the red UBS scan and the untested full Windows index); forks 156 to 157, open issues 34 to 30, the pushed date moved to 2026-12-07.
 
 ## See also
 
