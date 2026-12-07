@@ -1,7 +1,7 @@
 ---
 title: Instructor
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, structured-outputs, pydantic, validation]
 readability: 3
@@ -33,7 +33,7 @@ The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and P
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=567-labs/instructor&type=date&legend=top-left" />
 </picture>
 
-The README claims 3M+ monthly downloads and use inside OpenAI, Google, Microsoft, and AWS teams; PyPI counters with roughly 10.4M downloads over the last month as of 2026-12-05 (10,446,910, the rolling window easing from the 10,525,607 of 2026-12-04 with no release in between, no trend read; the 2026-12-04 figure had risen from the 10,415,422 of 2026-11-29 with no release in between either; the 2026-11-29 figure had risen from the 10,353,022 of 2026-11-20 with the 1.18.0 release in between; the window had risen from the 9,726,757 of 2026-11-15 after easing from the 9,829,816 of 2026-11-14 following the flat 8,516,567 stretch that followed the steep September slide from roughly 22M), so the README claim remains conservative.
+The README claims 3M+ monthly downloads and use inside OpenAI, Google, Microsoft, and AWS teams; PyPI counters with roughly 10.1M downloads over the last month as of 2026-12-07 (10,065,926, the rolling window easing from the 10,446,910 of 2026-12-05 and the 10,525,607 of 2026-12-04 with no release in between, no trend read; the 2026-12-04 figure had risen from the 10,415,422 of 2026-11-29 with no release in between either; the 2026-11-29 figure had risen from the 10,353,022 of 2026-11-20 with the 1.18.0 release in between; the window had risen from the 9,726,757 of 2026-11-15 after easing from the 9,829,816 of 2026-11-14 following the flat 8,516,567 stretch that followed the steep September slide from roughly 22M), so the README claim remains conservative.
 OpenAI publicly credited Instructor as inspiration for its native SDK structured-output helpers at the August 2024 Structured Outputs launch, and the project's own README now steers agent use cases to PydanticAI, the Pydantic team's agent runtime.
 The 1.18 line, consolidated on the main branch since 2026-10-10 and released as 1.18.0 on 2026-11-26, adds OpenAI Decisions support under shared provider contracts, extending the validate-and-retry layer to the vendor's bounded-decision endpoint alongside the structured-output surfaces; the release also lists a cache mapping-key collision fix, token-budget policy separated from retry execution, provider modules owning their SDK construction and request configuration, a fix to custom-policy retry terminal hooks with HTTP attempts counted, Responses wire contracts and a reproducible offline performance baseline in the tests, and the 1.17.1 streaming and GenAI documentation consolidation.
 
@@ -93,6 +93,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 - 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 still the latest release with the default branch head still the 2026-11-26 documentation pass (#3130); pushed date moved to 2026-11-30 on branch activity.
 - 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 still the latest release with the default branch head still the 2026-11-26 documentation pass (#3130), the README's PydanticAI steering and the docs' from_provider interface unchanged, and monthly downloads re-read at 10,525,607 (from 10,415,422 on 2026-11-29, no release in between, no trend read); pushed date moved to 2026-12-03 on branch activity.
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 (published 2026-11-26) still the latest release and PyPI version, the repository pushed 2026-12-03 on branch activity with no new default-branch commit past the 2026-11-26 documentation pass, the docs, the Willison record, and the OpenAI guide holding, the README still steering agent use cases to PydanticAI and claiming 3M+ monthly downloads, and the monthly download figure re-read at 10,446,910 (easing from 10,525,607 on 2026-12-04 with no release in between).
+- 2026-12-07 - Rotation re-verification, every cited URL re-fetched and live: 1.18.0 (published 2026-11-26) still the latest release and PyPI version, the default branch head still the 2026-11-26 documentation pass (pushed 2026-12-03 on branch activity), the README still claiming 3M+ monthly downloads and steering agent use cases to PydanticAI, and the monthly download figure re-read at 10,065,926 (easing from 10,446,910 on 2026-12-05 with no release in between).
 
 ## See also
 

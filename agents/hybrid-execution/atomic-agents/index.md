@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -86,6 +86,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-11-24 - Volatile re-verification after the 2026-11-22 push (no release past v2.16.2): recorded the unreleased default-branch batch that landed after the v2.16.2 publish on 2026-11-17 (an MCP fix preserving recursive schemas and explicit object data (#389), schema resolution through generic component subclasses (#348), dropping the user turn when an agent run fails (#481), and sub-day datetime shifts (#353)) and the 2026-11-22 publication-process change keeping version bumps local behind a reviewed publication plan (#500); pushed date moved to 2026-11-22.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and live, the repository still pushed 2026-11-22 with no new commit or release, v2.16.2 (2026-11-17) still the latest release, PyPI and the documentation site both still at 2.16.2; nothing material moved.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live, the repository still pushed 2026-11-22 with no new commit or release (the default branch head still the #500 publication-plan commit of 2026-11-22), v2.16.2 (2026-11-17) still the latest release, PyPI still at 2.16.2, and the documentation site serving the Atomic Assembler and Instructor-plus-Pydantic pages; nothing material moved.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com reference lines answered 403 to the unauthenticated batch and read through the authenticated API), the repository still pushed 2026-11-22 with the default branch head still the #500 publication-plan commit, v2.16.2 (2026-11-17) still the latest release and the PyPI version, MIT asserted.
 
 ## See also
 

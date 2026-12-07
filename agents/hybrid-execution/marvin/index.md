@@ -1,7 +1,7 @@
 ---
 title: Marvin
 created: 2026-10-15
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, pydantic, validation, agents]
 readability: 3
@@ -23,7 +23,7 @@ Under the model layer it is Pydantic AI all the way: the README states Marvin na
 
 ## Status
 
-Active on a resumed train: 6,204 stars as of 2026-10-15, 430 forks and 168 open issues on the repository endpoint, which counts pull requests too (76 issues by the search API), as of 2026-12-05, created 2023-03-10, pushed 2026-12-01 with the default branch head the v3.3.2 release day's #1464 commit and v3.3.2 the latest release (GitHub API, as of 2026-12-05).
+Active on a resumed train: 6,204 stars as of 2026-10-15, 430 forks and 168 open issues on the repository endpoint, which counts pull requests too (77 issues by the search API), as of 2026-12-07, created 2023-03-10, pushed 2026-12-01 with the default branch head the v3.3.2 release day's #1464 commit and v3.3.2 the latest release (GitHub API, as of 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 - 2026-12-02 - Rotation re-verification at the v3.3.2 release, every cited URL re-fetched and live (README, PyPI, the releases feed, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): v3.3.1 (2026-11-29) applies `MARVIN_AGENT_RETRIES` to the validation of typed agent results (#1459) and v3.3.2 (2026-12-01) sends `Thread.add_system_message()` messages to the model (#1464), the first two releases past the Pydantic AI 2 move and both agentic-layer fixes; forks re-read at 424 and open issues at 157, and the pushed date moved to 2026-12-01.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and holding (repository still pushed 2026-12-01, v3.3.2 still the latest release, PyPI at 3.3.2, README, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points); forks refreshed to 427 and open issues to 166 on the repository endpoint (76 issues by the search API); nothing else changed.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and holding (repository still pushed 2026-12-01, v3.3.2 still the latest release, PyPI at 3.3.2, the project site serving, ControlFlow still archived since its 2025-08-22 push, both launch threads at 127 and 20 points through the Firebase API); forks refreshed to 430 and open issues to 168 on the repository endpoint (76 issues by the search API); the README reference corrected to drop the ControlFlow lineage the README no longer carries.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and holding (the api.github.com releases line answered 403 to the unauthenticated batch and read through the authenticated API), the repository still pushed 2026-12-01 with the default branch head still the #1464 system-messages commit, v3.3.2 still the latest release, PyPI at 3.3.2, 430 forks and 169 open issues on the repository endpoint re-read, and issues-only up from 76 to 77.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Nimble
 created: 2026-09-21
-updated: 2026-12-04
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, data-curation, model-evaluation]
 readability: 3
@@ -24,7 +24,7 @@ The authors are Bespoke Labs with Maheswaran Sathiamoorthy, whose earlier Bespok
 ## Status
 
 **Active and sixty-seven days old as of 2026-11-24, with a near-zero HN footprint and the strongest verification artifacts of any project in the wave.**
-The repository was created 2026-09-18 and shows about 2,200 stars as of 2026-10-15 and 175 forks as of 2026-11-24 (pushed 2026-11-14, branch activity, with the default branch's newest commits still the 2026-11-09 additions putting Nimble-v4.1 on the README timeline and the agent skill); the original weights were created 2026-09-18 and show 761 downloads as of 2026-11-24 and 242 likes as of 2026-10-20, with the v3 checkpoint at 292 downloads as of 2026-11-24 and 14 likes as of 2026-10-20.
+The repository was created 2026-09-18 and shows about 2,200 stars as of 2026-10-15 and 175 forks as of 2026-11-24 (pushed 2026-12-07, with the default branch's newest commit a 2026-12-07 README spelling fix of Greg Durrett's name past the 2026-11-09 additions putting Nimble-v4.1 on the README timeline and the agent skill); the original weights were created 2026-09-18 and show 761 downloads as of 2026-11-24 and 242 likes as of 2026-10-20, with the v3 checkpoint at 292 downloads as of 2026-11-24 and 14 likes as of 2026-10-20.
 
 The project has shipped a second generation: Bespoke-Nimble-9B-v2 (created 2026-09-23) carries the fitted-temperature checkpoint this note records below, and Bespoke-Nimble-9B-v3 (created 2026-09-30) is a retrained LoRA on the same Qwen3.5-9B base released under CC BY-NC 4.0, non-commercial, unlike the Apache-2.0 v1 weights; the README's timeline also credits v2's move into Ollama (2026-09-29, `ollama pull nimble`) and v3's 2026-10-06 turn as the top open model under 25B on the Decision Index.
 A third generation runs on Bespoke's hosted API since 2026-10-13: Nimble-v4 (9B) and Nimble-v4-max (27B) at console.bespokelabs.ai, self-measured in the company's own 2026-10-12 run at 68.46 and 63.70 on the DI public suite, v4-max first overall and v4 first of the under-25B models, against Jev 1.13's 57.96 on the same suite; on 2026-11-05 the line shipped Nimble-v4.1 (27B), which the README's timeline reports tied for second on the Decision Index at release (70.0 overall and 72.74 on the public suite in the company's own run, up from v4-max's 68.46), served as `nimble-v4.1-max` with zero data retention and `nimble-latest` re-pointed to it, its weights published as the `v4.1` git tag of the Nimble-v4-max Hugging Face repository under the same CC BY-NC 4.0 license as v3; the board's edition-0.4 rebuild (2026-10-22, the Full score now entirely private) then carried a Bespoke Nimble v4 Max row (66.56, twenty-fifth of 248 after the 2026-10-29 regeneration), with Nimble 9B v3 at ninety-first (51.06, down from 56.88 on the 0.2.1 board) and v2 at 127th (42.06); the 2026-11-21 regeneration (346 configurations) carries the v4.1 Max row at its unchanged 70.03, eighteenth of 346, beside v3 (145th) and v2 (195th) at their unchanged scores.
@@ -93,6 +93,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 - 2026-11-22 - Out-of-rotation board re-fetch at the drift signal: the Decision Index's 2026-11-21 regeneration (346 configurations) crowd-shifted the family's unchanged scores again (v4.1 Max fifteenth to eighteenth, v3 132nd to 145th, v2 178th to 195th); fetched and re-cited.
 - 2026-12-02 - Licence re-check at the preflight finding: GitHub still asserts no licence and no LICENSE or COPYING file sits at the repository root, so the code and curated data stay all rights reserved, and the Reference line now carries the unknown-licence marker.
 - 2026-12-04 - Out-of-rotation board re-fetch at the coordinator handoff, both boards: the Decision Index's 2026-12-04 regeneration (364 configurations) crowd-shifted the family's unchanged scores (v4.1 Max eighteenth to twenty-third, v3 145th to 159th, v2 195th to 212th), and JevBench's v1.8.24 artifact (371 roster rows, 324 ranked) re-reads every Bespoke row unchanged (v4-max #38 and v3 #83 on the open-weights composite, v4-max #12 and v4 #35 on the API board); fetched and re-cited.
+- 2026-12-07 - Volatile re-verification after the pushed_at move to 2026-12-07: one default-branch commit since the 2026-11-09 additions, a README spelling fix of Greg Durrett's name, with no release, weight, or pricing change.
 
 ## See also
 
