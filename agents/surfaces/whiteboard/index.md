@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 created: 2026-10-04
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surface, review, open-source]
 readability: 3
@@ -25,7 +25,7 @@ v0.5.1 (November 1) turns the canvas outward again: a share link now opens a boa
 
 ## Status
 
-New with traction: the Show HN launch on 2026-09-24 drew 424 points, and the repository, created 2026-08-18, was pushed 2026-11-22, with v0.5.2 (November 9, experimental animation tours where frames carrying code expand into a walkthrough with the panel and frames moving together, animations painting in as they stream, a new clip block holding one continuous timeline with markers, and scene cards taking forms, outlines, and colors so a database reads differently from a service, plus the stuck-toast and update-badge fix) the latest desktop-app release above v0.5.1 (November 1, browser share links and experimental agent-drawn animations), above the monorepo's release train under the diffr tag family (diffr/0.1.22, October 26, diffr deferring slow plugins and an open Diff updating in place when its comparison changes; diffr/0.1.23, October 30, picking the model and effort a new whiteboard is drawn with and giving pinned checkouts time on large repositories; diffr/0.1.24, November 22, read-only hosts adding selection actions, marks, and margin notes to the document).
+New with traction: the Show HN launch on 2026-09-24 drew 424 points, and the repository, created 2026-08-18, was pushed 2026-12-07, with v0.5.2 (November 9, experimental animation tours where frames carrying code expand into a walkthrough with the panel and frames moving together, animations painting in as they stream, a new clip block holding one continuous timeline with markers, and scene cards taking forms, outlines, and colors so a database reads differently from a service, plus the stuck-toast and update-badge fix) the latest desktop-app release above v0.5.1 (November 1, browser share links and experimental agent-drawn animations), above the monorepo's release train under the diffr tag family (diffr/0.1.22, October 26, diffr deferring slow plugins and an open Diff updating in place when its comparison changes; diffr/0.1.23, October 30, picking the model and effort a new whiteboard is drawn with and giving pinned checkouts time on large repositories; diffr/0.1.24, November 22, read-only hosts adding selection actions, marks, and margin notes to the document; diffr/0.1.25, December 5, highlighted spans in the diffr protocol, WIT, and context plugin, a verbatim diffr-web port onto the native plugin-sdk with wasm32 shims, and diffr-core decoupled from tree-sitter behind a ParseProvider trait; diffr/0.1.26, December 5, a bugfix converting web-tree-sitter's UTF-16 positions to UTF-8 bytes as diffr-web reads them).
 The team is four (Sid, Alex, Ketan, and Milan), YC W26-backed, and built the app for themselves first.
 Distribution is free and open source in beta, local-first with the v0.3.0 SSH remote hosts extending review to your own machines; the product site now advertises a hosted Whiteboard as coming soon, though no plans or prices exist yet, so there is no revenue model today.
 The category question is unresolved even in its own launch thread, where commenters reached for orchestrator, control plane, and agent multiplexer before the authors placed it as deliberately not opinionated about where your agent runs.
@@ -93,6 +93,7 @@ Not for teams that need a supported, priced, categorized tool, and not for anyon
 - 2026-12-01 - Volatile re-verification on the pushed signal: the repository pushed November 30, 2026 (MIT, not archived), the release train unchanged with v0.5.2 (November 9) the newest desktop release and diffr/0.1.24 (November 22) the newest diffr tag.
 - 2026-12-04 - Volatile re-verification on the pushed signal: the repository pushed December 3, 2026 (MIT, not archived), the release train unchanged with v0.5.2 (November 9) the newest desktop release and diffr/0.1.24 (November 22) the newest diffr tag.
 - 2026-12-05 - Volatile re-verification on the pushed and released signals: the repository pushed December 5, 2026 (MIT, not archived), the desktop train unchanged at v0.5.2 (November 9) with diffr/0.1.25 (December 5, highlighted spans in the diffr protocol, WIT, and context plugin, a verbatim diffr-web port onto the native plugin-sdk with wasm32 shims, diffr-core decoupled from tree-sitter behind a ParseProvider trait with native grammars gated, and bundled grammars dropped from diffr-web for a 64-grammar WASM build) the newest diffr tag above diffr/0.1.24 (November 22).
+- 2026-12-07 - Volatile re-verification on the released signal, recorded diffr/0.1.26 (December 5, a bugfix converting web-tree-sitter's UTF-16 positions to UTF-8 bytes as diffr-web reads them) as the newest diffr tag and added it to the Status chain with diffr/0.1.25, which the December 5 pass logged in Changes without adding to the chain; the desktop train unchanged at v0.5.2 and the repository pushed December 7.
 
 ## See also
 

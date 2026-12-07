@@ -1,9 +1,9 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers running Claude Code, Codex CLI, or Gemini CLI who want one desktop to run, watch, and pay for the sessions,
@@ -81,6 +81,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-11-22 - Volatile re-verification on the released signal, recorded v0.3.11 (November 21, current-project scope in global session search, the missing-/usr/bin/python3 hooks and status-line fixes, and improved Claude Code hook session state with plan usage limits) as the new latest release, the train's first written feature notes since the ten-week pause; the coming-soon providers remain unshipped.
 - 2026-11-29 - Volatile re-verification on the pushed signal, release train unchanged at v0.3.11 with feature work landing November 26 on the default branch (replacing a profile's statusLine now asks first, with the consent stored per config directory) and Windows test fixes; the repository stands pushed 2026-11-26 and not archived.
 - 2026-12-05 - Added Mysti to See also, the VS Code extension member running 16 provider adapters behind its own coordinator.
+- 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the README, the repository and releases endpoints, and the Show HN thread (2 points, zero comments, still the only project thread) stand, the release train unchanged at v0.3.11 (November 21) and the repository pushed 2026-11-26.
 
 ## See also
 

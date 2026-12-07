@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -29,8 +29,8 @@ Under the hood each agent has its own adaptor: the Claude Agent SDK for Claude C
 ## Status
 
 **Claudian is the most downloaded multi-agent host this category has recorded, 2.9M downloads on the Obsidian directory as of 2026-12-05, and nothing independent has reviewed it.**
-Active: 16,181 stars and 1,122 forks as of 2026-12-05, 1,752 commits, created 2025-12-05, with pushes on December 5 and the latest release 2.3.51 on December 3, five commits behind main.
-Releases land on consecutive days, 2.3.50 on December 2 and 2.3.51 on December 3, each with written notes.
+Active: 16,181 stars and 1,122 forks as of 2026-12-05, 1,752 commits, created 2025-12-05, with pushes on December 7 and the latest release 2.3.53 on December 6, six commits behind main.
+Releases land on consecutive days, 2.3.50 on December 2, 2.3.51 on December 3, 2.3.52 on December 5 (a startup and chat performance pass: WSL no longer blocking load, transcripts read from the end, Markdown streamed by block), and 2.3.53 on December 6 (Grok Build unified 2.x support and background agents settled when an interrupt or process end kills them), each with written notes.
 The repository counted 27 open issues and 16 open pull requests as of 2026-12-05.
 Zero project Hacker News stories as of 2026-12-05: a search for the plugin name on Hacker News returns only the Claudian letters and unrelated posts, and the Obsidian-qualified search returns nothing, so the footprint is the directory counter and the repository alone.
 
@@ -76,6 +76,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-07 - Volatile re-verification on the released signal, recorded 2.3.52 (December 5, startup and chat performance work) and 2.3.53 (December 6, Grok Build unified 2.x support and a background-agent fix) as the new latest releases, the repository pushed December 7.
 
 ## See also
 

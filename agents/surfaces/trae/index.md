@@ -1,9 +1,9 @@
 ---
 title: Trae
 created: 2026-08-24
-updated: 2026-11-21
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers weighing a cheap, capable AI IDE against the data-flow questions of a ByteDance product.
@@ -49,7 +49,7 @@ The July 2025 telemetry analysis thread kept it in the discussion, not always fa
 
 ## Pricing
 
-Free: 5,000 autocompletions a month, limited usage, 2 concurrent cloud tasks.
+Free: limited usage with limited autocomplete, Auto mode only; the 5,000-autocompletions-a-month and 2-concurrent-cloud-tasks figures, verified through 2026-11-21, did not surface in the 2026-12-07 fetch of the page.
 Pro $20/month ($20 usage, unlimited autocomplete, 10 tasks), Pro+ $60/month ($60 usage, 15 tasks), Ultra $200/month ($200 usage, 20 tasks, model early access), as of 2026-10-11 (re-verified, unchanged).
 A September 2026 repricing roughly doubled every paid tier and dropped the $3 Lite tier; as of 2026-09-16 the ladder was Lite $3 ($5 usage), Pro $10 ($20 usage, 10 tasks), Pro+ $30, Ultra $100.
 
@@ -84,6 +84,7 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-11-07 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder, the 5,000 free completions, the 2 free cloud tasks, and the BytePlus enterprise path all standing unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release (12.2k stars displayed, the note's baseline untouched), and both HN threads live (954 points and 85 points).
 - 2026-11-15 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder, the 5,000 free completions, the 2 free cloud tasks, and the BytePlus enterprise path all standing unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release, and both HN threads live (954 points and 85 points).
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder, the 5,000 free completions, the 2 free cloud tasks, and the BytePlus enterprise path all standing unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
+- 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier reads Auto mode only, limited usage, and limited autocomplete with its 5,000-completion and 2-cloud-task figures absent from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points); the Pricing line carries the figures with their last verified date.
 
 ## See also
 
