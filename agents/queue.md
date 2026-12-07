@@ -211,3 +211,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: should moving a coding agent to another subscription account when one runs low (Loopyard's pattern) be a named caution for harness and surface candidates, given the account terms of the subscription providers?
 ? for tom: Reason Network gates membership behind a vendor sign-in and routes its default relay and address lookup through the vendor and n0; should the matrix carry an "account required" marker in its Price model row for members like it?
 ? for tom: the-ai-republic/pi-dash is orchestration kind by its README but below the band; when it crosses 751 stars or gains independent coverage, should its note land in orchestration and task-management drop the hold?
+? for tom: q26 evidence as of 2026-12-07: AI4Scientist/awesome-autoresearch reads 195 stars; the list stays unwired

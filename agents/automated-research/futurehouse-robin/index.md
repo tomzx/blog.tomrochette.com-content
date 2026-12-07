@@ -1,9 +1,9 @@
 ---
 title: FutureHouse Robin
 created: 2026-10-06
-updated: 2026-11-22
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, futurehouse, biology, drug-discovery, multi-agent]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, futurehouse, biology, drug-discovery, multi-agent]
 readability: 3
 audience_notes: >
   Engineers tracking how far autonomous research loops reach outside mathematics and code, into wet-lab biology.
@@ -77,6 +77,7 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-10-26 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, and the 151-point preprint and 18-point writeup threads still the announcement footprint); every cited URL re-fetched, all live.
 - 2026-11-11 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected) and every cited URL re-fetched, all live, with the HN reference re-grounded after its loose query stopped matching: the query=Robin multi-agent URL returns both cited threads (the 151-point preprint and the 18-point writeup, both May 20, 2025).
 - 2026-11-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live (the Nature article through its redirect).
+- 2026-12-07 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live, with the Nature article still reading volume 655, pages 497 to 505.
 
 ## See also
 

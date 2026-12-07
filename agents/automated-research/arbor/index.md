@@ -1,9 +1,9 @@
 ---
 title: Arbor
 created: 2026-10-12
-updated: 2026-11-21
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, hypothesis-tree, held-out-validation, multi-agent, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, hypothesis-tree, held-out-validation, multi-agent, open-source]
 readability: 3
 audience_notes: >
   Engineers running coding agents against optimization targets and researchers comparing merge gates and search trees.
@@ -70,6 +70,7 @@ Not for anyone needing a maintained release train or independent benchmark evide
 - 2026-10-29 - Rotation re-verification: all six references re-fetched; the repository stands paused at v0.1.4 (last push September 8, PyPI still 0.1.4), and the VentureBeat coverage remains unfetchable to bots.
 - 2026-11-08 - Corrected the momentum cautions, which still recorded the September 8 push after the Status had moved to the November 3 batch; today's default-branch check confirms the November 3 tip as current.
 - 2026-11-21 - Rotation re-verification: five of six references re-fetched and live, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still unfetchable to automated clients (429 on the article and the domain root, plain and browser UA).
+- 2026-12-07 - Rotation re-verification: five of six references re-fetched and live, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429) to both the fetch helper and a browser-user-agent curl.
 
 ## See also
 

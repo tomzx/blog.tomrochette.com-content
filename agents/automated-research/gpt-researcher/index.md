@@ -1,7 +1,7 @@
 ---
 title: GPT Researcher
 created: 2026-10-07
-updated: 2026-11-29
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deep-research, open-source]
 readability: 3
@@ -77,6 +77,7 @@ Not for machine-verified conclusions, and not for anyone who needs a vendor SLA 
 - 2026-11-22 - Rotation re-verification: status unchanged (v3.8.0 still the latest release, PyPI still at 0.17.0, the docs' 150-paper claim and the four-point Show HN thread unchanged); every cited URL re-fetched, all live, with the repository's November 12 pushed_at movement traced to a non-default-branch push (the default branch's latest commit is the November 9 CI workflow cleanup that shipped with v3.8.0).
 - 2026-11-24 - Volatile re-verification: recorded the default branch's November 22-23 post-release wave, unreleased with v3.8.0 and PyPI 0.17.0 unchanged: the triage pull request integrating 51 reviewed community pull requests with the redirect-bypass SSRF fix, the 100.64.0.0/10 URL-guard block, the missing-subtopics and retriever fixes, and the cost fixes, the PyMuPDF-to-pypdfium2 dependency swap that removes the package's AGPL dependency, and the Costs page, and added the caution that the published package still requires PyMuPDF.
 - 2026-11-29 - Volatile re-verification: recorded the November 27-28 post-release batch (WebSocket Origin validation and the optional MCP stdio restriction, the URL-authority backslash parsing fix, the EMBEDDING_TIMEOUT bound on embedding compression, the streaming size cap, and vectorstore planning without the web), the push date moved to November 28, v3.8.0 and PyPI 0.17.0 unchanged.
+- 2026-12-07 - Rotation re-verification: status unchanged (v3.8.0 still the latest release, PyPI still at 0.17.0 with pymupdf still required, the default branch still ending at the November 28 merges of pull requests #2373, #2376, and #2383, the 150-plus-paper docs claim, and the four-point Show HN thread); every cited URL re-fetched, all live.
 
 ## See also
 

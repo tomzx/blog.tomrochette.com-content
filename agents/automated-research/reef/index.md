@@ -1,7 +1,7 @@
 ---
 title: Reef
 created: 2026-11-25
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, continual-learning, self-improvement, harness-evolution, open-source]
 readability: 3
@@ -26,7 +26,8 @@ The same organization builds [CORAL](../coral/index.md), and the site records Co
 ## Status
 
 Active and fast-moving: 7,627 stars, 734 forks, created 2026-08-31, as of 2026-11-25, with 255 open issues as of 2026-12-05 and 48 contributors as of 2026-11-29.
-The release train runs v0.0.2 (September 2), v0.1.0 (September 23), v0.1.1 (September 25), v0.1.2 (October 2), and v0.1.3 (October 14, 2026), the latest, and main's newest commit dates to December 5, 2026 (08:53 UTC).
+The release train runs v0.0.2 (September 2), v0.1.0 (September 23), v0.1.1 (September 25), v0.1.2 (October 2), and v0.1.3 (October 14, 2026), the latest, and main's newest commit dates to December 7, 2026 (09:12 UTC).
+The December 5-7 batch continues the refactor: an evaluation's sandbox provider is named sandbox rather than environment (#1978, with a client's old evaluation key environment read as a sandbox, #1980), where tasks and agents run is chosen in one sandbox section (#1976), Slime training hyperparameters are job parameters rather than deployment options (#1979), an inference component runs several engine groups on their own GPUs (#1982), openclawrl runs on TrajectorySamples with a judge step (#1967), a model call names the call it follows (RFC #1964, #1965), manual mode has no automatic job (#1971), and the docs state that an agent is a harness and a model (#1970), none of it released.
 The site reports 400 commits and 434 merged pull requests in the 31 days to December 3, 2026 (400 commits and 415 merged pull requests on November 25, 2026).
 The README's November 2026 news says the project is being refactored to a control plane plus workers architecture and that some recipes and examples can fail on `main` until the refactor is complete.
 The November 26-29 default-branch batch keeps the refactor moving and widens recipes: objectives, model routes, and the word "service" landed under one owner with sandbox providers taken by reference, relative Slime paths resolve once in the HTTP service, continual environments collect tasks as they pass across rounds, a recipe is written by its three parts with a GPU-free test path and a report schema served to clients, every recipe README moved to one form with the docs site showing it as the recipe's page, and evaluation and storage work keeps calls without per-call scenario locks and ends a rollout before the store keeps its calls.
@@ -78,6 +79,7 @@ Not for anyone who needs a stable interface this quarter, and not for a project 
 - 2026-12-01 - Volatile re-verification: recorded the unreleased November 30 to December 1 commits on main (the one-form recipe with five classes and their base classes, six core guides, the agent time-limit multiplier, and the control, training, and storage fixes); no new release.
 - 2026-12-03 - Rotation re-verification (the note's first full pass): all fourteen references re-fetched and live; recorded the December 1-3 recipe-class refactor (a recipe at four classes with base classes named for its attributes, the `WeightAlgorithm` and `HarnessAlgorithm` bases replacing the Objective classes, and the loop's four steps named inference, sample, train, and evaluate), corrected the December 1 five-class reading, moved the newest-commit date to December 3, and read the site's 31-day counter at 434 merged pull requests; the refactor warning, the roadmap's three focus areas with the CORAL item open, v0.1.3 as the latest release, the yanked 0.2.0, and both third-party write-ups stand.
 - 2026-12-05 - Volatile re-verification: recorded the 107 unreleased commits from the late morning of December 3 to December 5 (the decision interface between control and a recipe, the trainer and samples work moved into control, the jobs stage in `reef/train/jobs`, the older class names and the `--component` flag removed, a breaking three-rollouts-per-group requirement, matched-pair score comparisons, and a weight recipe mounted on a scenario); newest commit December 5, v0.1.3 still the latest release, open issues 255 as of December 5.
+- 2026-12-07 - Volatile re-verification: recorded the 48 commits from 09:49 UTC December 5 to 09:12 UTC December 7 (sandbox naming across evaluation keys, one sandbox section for where tasks and agents run, Slime training hyperparameters as job parameters, an inference component running several engine groups on their own GPUs, the x-reef-parent call-linking RFC #1964, manual mode without an automatic job, and the docs line that an agent is a harness and a model), with v0.1.3 still the latest release.
 
 ## See also
 

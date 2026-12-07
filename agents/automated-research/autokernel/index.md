@@ -1,9 +1,9 @@
 ---
 title: AutoKernel
 created: 2026-10-23
-updated: 2026-11-18
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, gpu, kernel-optimization, autoresearch]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, gpu, kernel-optimization, autoresearch]
 readability: 3
 audience_notes: >
   ML systems engineers who want faster GPU kernels and want to see what an unattended
@@ -24,7 +24,8 @@ Nine kernel types ship as starters (matmul, softmax, layernorm, rmsnorm, flash a
 
 ## Status
 
-Active: 1,603 stars, 163 forks, 16 open issues as of 2026-10-23, created 2026-03-11; the default branch sat quiet from March 19 until November 8, when the autokernel/blackwell side branch (the October work whose November 5 tip hardened decode_step against truncated streams) merged into main, and a November 9 landing added long-context prefill (paged KV cache, calibrated attention percent-of-peak, cold versus warm TTFT), so the loop's development now sits on main, and a November 18 docs commit dropped the retired Forge enterprise link from the README, as of 2026-11-18.
+Archived on 2026-12-07: GitHub's archived flag reads true and the repository's updated_at stamp is 06:28 UTC, four minutes after its two open development branches (autokernel/prefill-1m-2026-11-08 and autokernel/blackwell-2026-10-22) were deleted at 06:24 UTC, the activity behind the work list's pushed signal, and the README carries no archive notice, with the November 18 docs change still the default branch's last commit.
+Before the archive: 1,603 stars, 163 forks, 16 open issues as of 2026-10-23, created 2026-03-11; the default branch sat quiet from March 19 until November 8, when the autokernel/blackwell side branch (the October work whose November 5 tip hardened decode_step against truncated streams) merged into main, and a November 9 landing added long-context prefill (paged KV cache, calibrated attention percent-of-peak, cold versus warm TTFT), so the loop's development now sits on main, and a November 18 docs commit dropped the retired Forge enterprise link from the README, as of 2026-11-18.
 There are no git tags or GitHub releases; the README's own changelog runs v1.0.0 through v1.3.0 (the latest adding AMD ROCm support for MI300X-class GPUs and a batch of correctness fixes).
 The launch thread reached 47 points and 10 comments on Hacker News on 2026-03-11, and the authors' paper (arXiv 2603.21331, March 2026) reports H100 results of 5.29x over PyTorch eager on RMSNorm and 2.82x on softmax, ahead of `torch.compile` max-autotune on most tested configurations, as of 2026-10-23.
 
@@ -76,6 +77,7 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-11-08 - Rotation re-verification: all seven references re-fetched and live (one API retry passed a rate limit), and the liveness signal corrected per the default-branch rule: the October 23 and November 5 pushes were side-branch commits on autokernel/blackwell (tip November 5, decode_step stream handling), while the default branch has been quiet since 2026-03-19.
 - 2026-11-11 - Volatile re-verification inverted that reading: the blackwell branch merged into main on November 8 and a November 9 landing added long-context prefill (paged KV, calibrated attention percent-of-peak, cold versus warm TTFT), so main is active again; the README changelog still tops at v1.3.0 with no tags or releases.
 - 2026-11-18 - Volatile re-verification: recorded the November 18 docs commit dropping the retired Forge enterprise link from the README, its URL now serving a generic contact page and the company site fronting a pay-as-you-go model API, with the pricing and vendor-caution lines moved and no tags or releases still true.
+- 2026-12-07 - Volatile re-verification: recorded the repository's archive (GitHub's archived flag true, updated_at 06:28 UTC) minutes after its two open development branches were deleted at 06:24 UTC, the activity behind the pushed signal, with no archive notice in the README and the November 18 docs change still the last commit on main; the Status lead moved from Active to Archived.
 
 ## See also
 

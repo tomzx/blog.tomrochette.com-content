@@ -1,9 +1,9 @@
 ---
 title: AIDE ML
 created: 2026-10-11
-updated: 2026-11-22
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, machine-learning-engineering, tree-search, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, machine-learning-engineering, tree-search, open-source]
 readability: 3
 audience_notes: >
   Engineers comparing metric-judged ML engineering agents and tracing the tree-search mechanism's published origin.
@@ -71,6 +71,7 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-11-08 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, and the repository quiet since the October 16 dependency upgrade.
 - 2026-11-21 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, and the repository still quiet since the October 16 dependency upgrade.
 - 2026-11-22 - Out-of-rotation re-verification caught the November 21 21:59 UTC README cleanup (commit #102, landing hours after that day's rotation fetch): the layer table now lists the algorithm and this repository only, the "outdated Weco product pointer" row is gone, and the two claims that read production routing out of the README (the caution and the bottom line) were rewritten; the commercial Weco product itself is unchanged.
+- 2026-12-07 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, the November 21 README cleanup (commit #102, 21:59 UTC) still the default-branch tip with no commit since, and the Hacker News launch thread still at one point and zero comments.
 
 ## See also
 

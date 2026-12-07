@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-12-03
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -52,7 +52,7 @@ The folder README says an internal Claude research model discovered the result a
 Community footprint is strong, with the zeta result drawing a 282-point Hacker News discussion, and the vp-vnp folder drawing a Hacker News thread opened 26 minutes after its merge (184 points and 140 comments as of 2026-11-24), whose critical comments call it proof by slop and note that no human mathematician is credited.
 A three-person experiment formalized Vinogradov's three primes theorem in three days on consumer Claude Max plans, and the October 1 Claude-shaped science post documents the loop's most copyable instance yet: 36 manuscripts in 18 fields in three months, driven through Claude Code sessions on cloud VMs and an open-source harness (BootLoops), with human collaborators supplying taste and expert review.
 The widening continued on October 8 with the first complete UV map of the sky, built by Johns Hopkins astrophysicist and Anthropic researcher Brice Ménard with Claude Science: merged GALEX-era datasets, cross-wavelength inpainting for the never-observed third of the sky, and over 100 million Gaia-inferred stars.
-The loop has also escaped the vendor: Nobel laureate Giorgio Parisi and Francesco Zamponi proved the decade-old jamming identity a + b = 1 with Claude and published the full transcript alongside their paper (October 10), and Tom Verhoeff's proof of Lehmer's permutation conjecture (arXiv 2610.01240, submitted October 1) reports Claude Opus 5.5 autonomously finding two core concepts that cut a 150-page human-AI proof under 30 pages.
+The loop has also escaped the vendor: Nobel laureate Giorgio Parisi and Francesco Zamponi proved the decade-old jamming identity a + b = 1 through interaction with Claude (Sonnet 4.6 and Opus 4.7, per the abstract) and verified the proof themselves (arXiv 2606.03300, submitted June 2, 2026), and Tom Verhoeff's proof of Lehmer's permutation conjecture (arXiv 2610.01240, submitted October 1) reports Claude Opus 5.5 autonomously finding two core concepts that cut a 150-page human-AI proof under 30 pages.
 Independent human follow-up has started too: Youness Lamzouri re-derived the 67.2 percent zeta bound with a simpler argument drawn from the same prior work, added a corollary (at most 11 percent of zeros neither simple nor on the line), and James Maynard held up the episode as the positive path for AI-assisted mathematics.
 
 ## Strengths
@@ -72,7 +72,7 @@ Independent human follow-up has started too: Youness Lamzouri re-derived the 67.
 - The Riemann proof's open question is comprehension, not the correctness of the formal statement: the only write-up is four pages that Granville calls garbled, Nature's sources expect the argument to take a long time to digest, Alpöge says he has not yet mastered the mathematics around it, and the vendor stayed silent.
 - vp-vnp carries the program's thinnest validation: its paper and README say the proofs were found and written by AI, that no human mathematician has checked them, that whether the statements say what is meant was judged only by AI readers, and that the contracting case, and with it every main result, rests on Lean at four machine-verified steps.
 - The invariant subspace counterexample narrows that gap but keeps one: its README says Lean checks the proofs while no machine checks that the statement says what the paper says, leaving a human read of the short `Statement.lean` as the gate, and the only reviewers it names are Anthropic's own researchers.
-- The program's own results still come from the vendor's write-ups, though independent follow-up has begun: Lamzouri re-derived and simplified the zeta bound, Parisi and Zamponi published their full transcript, and the Lean FRO and Mathlib Initiative certified the Riemann proof.
+- The program's own results still come from the vendor's write-ups, though independent follow-up has begun: Lamzouri re-derived and simplified the zeta bound, Parisi and Zamponi state that they verified their Claude-assisted jamming proof themselves, and the Lean FRO and Mathlib Initiative certified the Riemann proof.
 - The independent reads cut against the breakthrough framing: von Hippel's own takeaway is that Claude solved his challenge with known methods on more compute, and Song He's group matched most of the nine-loop result days later with GPT-6 assistance, so the low-hanging-fruit reading beats the new-capability reading.
 - The Claude-shaped science post is also a failure-mode catalog: the author documents Claude declaring victory with an unproven lemma, having no sense of time, and needing every result looked at by a human.
 
@@ -107,6 +107,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-01 - Volatile re-verification: recorded the November 30 merge of pull request #66, which adds a lattices area with four papers with their Lean formalization; no release, the repository carries no release train.
 - 2026-12-03 - Volatile re-verification: recorded the December 2 merge of pull request #72, which adds `isp-hilbert-spaces`, Claude's counterexample to the invariant subspace problem on l^2 with its Lean 4 formalization, and its README's statement-fidelity disclosure as a caution; the hypothesiswire reference re-fetched live after the preflight's dead reading.
 - 2026-12-03 - Read the vp-vnp release against OpenAI's: recorded the concurrent *VP and VNP are different* manuscript (merged 01:30 UTC on November 24, three hours and 47 minutes after the vp-vnp merge, obtained November 6 by its history), the two papers of a November 24 family of seven that subsume it and share the Hamiltonian cycle and permanent witnesses, and OpenAI's deferral of credit and precedence to the math community; added the openai/math history as a reference.
+- 2026-12-07 - Re-cited the Parisi-Zamponi jamming proof on its arXiv paper (2606.03300, submitted June 2, 2026, the abstract naming Claude Sonnet 4.6 and Opus 4.7 and the authors' own verification), replacing the hypothesiswire transcript article after the preflight reported it dead on 2026-12-03 and 2026-12-07, and dropped the transcript and October 10 statements that only that article grounded.
 
 ## See also
 
@@ -130,7 +131,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - https://www.anthropic.com/news/claude-discovers-novel-enzyme-system - the life-sciences lab and the ART discovery, about 950 agents over 21 hours (fetched 200, 2026-10-05)
 - https://www.anthropic.com/research/the-missing-map-of-the-sky - the October 8 UV map: GALEX-era merge, cross-wavelength inpainting, and the Gaia star layer (fetched 200, 2026-10-12)
 - https://www.livescience.com/technology/artificial-intelligence/this-is-what-happened-with-claude-and-me-ais-failed-attempt-to-crack-the-riemann-hypothesis-led-mathematician-to-a-breakthrough - Lamzouri's re-derivation of the zeta bound and Maynard's assessment (fetched 200, 2026-10-12)
-- https://hypothesiswire.com/articles/nobel-laureate-and-colleague-crack-10-year-jamming-proof-with-claude-9074d2a3 - the Parisi-Zamponi jamming identity proof and the published transcript (fetched 200, 2026-10-12 and 2026-12-03)
+- https://arxiv.org/abs/2606.03300 - the Parisi-Zamponi paper "A proof of an identity for the critical exponents of jamming": the a + b = 1 statement, the abstract's account of a proof obtained through interaction with Claude (Sonnet 4.6 and Opus 4.7) and verified by the authors, and the June 2 2026 submission as its only version (fetched 200, 2026-12-07); it replaces a hypothesiswire article on the pair's transcript, reported dead by the preflight on 2026-12-03 and 2026-12-07 while scripted re-fetches answered 200
 - https://arxiv.org/abs/2610.01240 - Verhoeff's proof of Lehmer's permutation conjecture (fetched 200, 2026-10-12)
 - https://alpo.ge/remark.pdf - Alpöge's November 20, 2026 note: the claim, the Generalized Riemann Hypothesis extension, the October 6 to November 16 timeline, the decision to present only Lean, and the timing footnote (fetched 200, 2026-11-24)
 - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ - the Lean FRO and Mathlib Initiative joint statement of November 21, 2026: 17 million lines, the four satisfied criteria, and the independent checkers (fetched 200, 2026-11-24)
