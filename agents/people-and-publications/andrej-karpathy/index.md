@@ -1,9 +1,9 @@
 ---
 title: Andrej Karpathy
 created: 2026-08-29
-updated: 2026-11-18
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, developer, model-researcher]
+tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, people, publications, developer, model-researcher]
 readability: 3
 audience_notes: >
   Engineers who want the conceptual vocabulary for how AI changes software, from the person who named Software 3.0, vibe coding, and the agentic-engineering line.
@@ -27,7 +27,7 @@ As of 2026-10-04 he is at Anthropic's pre-training team, refreshing his thesis i
 His Verifiability essay (2025-11-17) lays out verifiability as the automation boundary, and his AutoResearch project demonstrates agents running research loops overnight, so his writing and his builds move together.
 His Bear blog is flapping: on 2026-10-03 every karpathy.bearblog.dev URL returned 404 while karpathy.ai still called it his current blog, it served again with all posts intact on 2026-10-04, went dark again on 2026-10-05, and serves again as of 2026-10-06, so this note links the live URLs and keeps the Internet Archive snapshots in References as the durable fallback.
 As of 2026-10-24 both essays and the blog index serve, and the same fetch found the 404s are client-dependent (a plain scripted client gets them, a browser user-agent does not), so the flapping reads as intermittent bot-blocking rather than the blog going away; the archive snapshots stay in References anyway.
-The post list no longer ends at the Sequoia Ascent essay (2026-04-30): on 2026-10-31 he published "HackerTube", a weekend build writeup of hackertube.org, a YouTube clone serving the videos Hacker News commenters recommend, built with Opus 5.5 in about two hours, and it now leads the blog, followed by the Sequoia Ascent essay, and his GitHub activity shows nothing new from him since early September (his latest push remains nanochat on 2026-09-07).
+The post list no longer ends at the Sequoia Ascent essay (2026-04-30): on 2026-10-31 he published "HackerTube", a weekend build writeup of hackertube.org, a YouTube clone serving the videos Hacker News commenters recommend, built with Opus 5.5 in about two hours, and it now leads the blog, followed by the Sequoia Ascent essay, and his GitHub activity shows nothing new from him since early September (his latest push remains nanochat on 2026-09-07, confirmed 2026-12-07).
 
 ## Strengths
 
@@ -78,6 +78,7 @@ Not for people who need a current-events feed or want vendor-neutral, non-fronti
 - 2026-10-24 - The Bear blog's intermittent 404s identified as client-dependent serving (browser user-agents fetch every page, plain scripted clients get 404s), the post list still ends at the Sequoia Ascent essay (2026-04-30), and his latest GitHub push remains nanochat (2026-09-07).
 - 2026-11-01 - Rotation re-verification, every cited URL re-fetched: the live Medium Software 2.0 page began returning 403 to automated fetches, so its reference now points at the 2026-10-06 Internet Archive snapshot; the blog's post list moved with his new "HackerTube" essay (2026-10-31) and GitHub still ends at nanochat (2026-09-07).
 - 2026-11-18 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served under a browser user-agent, its 404s still client-dependent): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
+- 2026-12-07 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and the blog-index reference line corrected to name HackerTube as the newest entry, having still read the Sequoia Ascent essay.
 
 ## See also
 
@@ -89,7 +90,7 @@ Not for people who need a current-events feed or want vendor-neutral, non-fronti
 ## References
 
 - https://karpathy.ai/ - his main site and the canonical reading list
-- https://karpathy.bearblog.dev/blog/ - the Bear blog index, grounding the post list and its newest entry (the Sequoia Ascent essay, 2026-04-30); it flaps (404 on 2026-10-03 and 2026-10-05, serving again as of 2026-10-06)
+- https://karpathy.bearblog.dev/blog/ - the Bear blog index, grounding the post list and its newest entry (HackerTube, 2026-10-31, after the Sequoia Ascent essay of 2026-04-30); it flaps (404 on 2026-10-03 and 2026-10-05, serving again as of 2026-10-06, and to a scripted fetch on 2026-12-07)
 - https://karpathy.bearblog.dev/sequoia-ascent-2026/ - the Sequoia Ascent 2026 essay defining Software 3.0, fetched live this run
 - https://web.archive.org/web/20260925165449/https://karpathy.bearblog.dev/sequoia-ascent-2026/ - the durable Internet Archive snapshot of the Sequoia Ascent essay, the fallback for when the live blog is dark
 - https://karpathy.bearblog.dev/verifiability/ - the Verifiability essay (2025-11-17), the automation-boundary argument, fetched live this run
