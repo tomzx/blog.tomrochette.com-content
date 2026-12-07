@@ -53,9 +53,9 @@ On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple n
 ## Pricing
 
 The open-source framework is free (Apache-2.0 core, commercial-license `ee/` portions).
-Below the tiers a Project Sizes table prices each project's hosting as of 2026-12-03: Small at $25/month (2 GB memory, 1 vCPU, 25 GB egress), Medium at $100/month (8 GB memory, 4 vCPU, 100 GB egress), and Large at $200/month (16 GB memory, 8 vCPU, 500 GB egress), always on, beside a Serverless size at free plus usage.
+Below the tiers a Project Sizes table prices each project's hosting as of 2026-12-07 (re-read with a renderer): Small at $25/month (2 GB memory, 1 vCPU, 25 GB egress), Medium at $100/month (8 GB memory, 4 vCPU, 100 GB egress), and Large at $200/month (16 GB memory, 8 vCPU, 500 GB egress), always on, beside a Serverless size at free plus usage.
 The plans' shared compute is metered per month with overages at $0.25 per GB-hour and per vCPU-hour, $0.50 per connection, $0.10 per GB of egress, and $10 per 100K observability events beyond the included amounts (360 GB-hours, 40 vCPU-hours, 5 connections, 10 GB, and 100K events on Free).
-The Mastra Cloud page names four tiers as of 2026-12-03 (read with a renderer after the scripted pass returned navigation only): Free at $0, Starter at $25/month, Team at $250/month, and Enterprise at custom pricing, unchanged since the 2026-11-29 reading; the $0 Starter tier the earlier ladder recorded is gone, its successor $25 Starter carrying the dedicated-project allowance, with metered overages on the page's usage table (for example $10 per additional 100K observability events and $0.25 per GB-hour of serverless egress).
+The Mastra Cloud page names four tiers as of 2026-12-07 (read with a renderer; the scripted pass returns navigation only): Free at $0, Starter at $25/month, Team at $250/month, and Enterprise at custom pricing, unchanged since the 2026-11-29 reading; the $0 Starter tier the earlier ladder recorded is gone, its successor $25 Starter carrying the dedicated-project allowance, with metered overages on the page's usage table (for example $10 per additional 100K observability events and $0.25 per GB-hour of serverless egress).
 
 ## Price history
 

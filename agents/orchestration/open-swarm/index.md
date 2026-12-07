@@ -88,6 +88,7 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.8.1 (2026-11-24) still the latest release and the repository last pushed 2026-11-24.
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand; the author's Show HN text still carries the cost and approval rationale, the curated directory's entry still describes a Mac desktop on a waitlist, and the privacy policy still reads effective 2026-10-03 with waitlist emails, session recordings, and advertising pixels.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v1.8.1 (2026-11-24) with no push since, and the privacy policy still effective October 3, 2026.
+- 2026-12-07 - Rotation depth re-read: the author's Show HN post (item 47593100) now reads [deleted] on Hacker News and the Algolia API no longer returns it, so the cost and approval rationale it grounded now rests on the Wayback Machine snapshot of 2026-04-01 (2 points) and the 2026-12-05 read; the curated directory entry and the privacy policy (effective 2026-10-03) stand.
 
 ## See also
 
@@ -105,6 +106,6 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 - https://api.github.com/repos/openswarm-ai/openswarm/readme - the pivot README: "moved in a new direction", signed builds only, proprietary declaration (fetched 2026-10-12)
 - https://api.github.com/repos/openswarm-ai/openswarm/commits - the single-commit history dated 2026-10-03, the replaced git history (fetched 2026-10-12)
 - https://api.github.com/repos/openswarm-ai/openswarm/releases - the release list ending at v1.8.0 (2026-10-11) after the exp.2-exp.6 line (fetched 2026-10-12); re-fetched 2026-11-24 with the v1.8.1 exp.4 through exp.6 prereleases and the v1.8.1 stable build of 2026-11-24
-- https://news.ycombinator.com/item?id=47593100 - the author's Show HN post and the cost and approval rationale
+- https://news.ycombinator.com/item?id=47593100 - the author's Show HN post and the cost and approval rationale (the item reads [deleted] on Hacker News as of 2026-12-07 and the Algolia API no longer returns it; the Wayback Machine snapshot of 2026-04-01 at http://web.archive.org/web/20260401204223/https://news.ycombinator.com/item?id=47593100 still carries the post, 2 points)
 - https://openorchestrators.org/ - the curated directory's Open Swarm entry
 - https://openswarm.com/privacy - now the Open Swarm Inc. consumer-assistant privacy policy effective 2026-10-03 (waitlist, ad pixels, session recordings), re-fetched 2026-10-12; the same URL grounded the old no-telemetry positioning when this note was created

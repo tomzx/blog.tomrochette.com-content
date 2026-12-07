@@ -21,7 +21,7 @@ It sits in this category's low-code family beside Dify and Sim, closer to the co
 
 ## Status
 
-Active and heavily maintained: 9,238 stars as of 2026-10-15, a push on 2026-11-30, release v4.8.1 on 2026-11-24 (no release notes) after v4.8.0 on 2026-11-19 (a security-hardening release: servers stay on your own machine unless given a token, file, URL, and code tools run inside clear limits, and a cloned project can no longer change your machine) after v4.7.26 (2026-11-18), v4.7.25 (2026-11-14), v4.7.24 (2026-11-05), v4.7.23 (2026-11-03), v4.7.21 (2026-10-27), v4.7.20, v4.7.19 (2026-10-26), and v4.7.17 (2026-10-23) (GitHub API, as of 2026-12-01), with `praisonaiagents` 1.8.8 on PyPI (PyPI, as of 2026-12-03, up from 1.8.5 on 2026-12-01 and 1.8.1 on 2026-11-21), on a repository created 2024-03-19.
+Active and heavily maintained: 9,238 stars as of 2026-10-15, a push on 2026-11-30, release v4.8.1 on 2026-11-24 (no release notes) after v4.8.0 on 2026-11-19 (a security-hardening release: servers stay on your own machine unless given a token, file, URL, and code tools run inside clear limits, and a cloned project can no longer change your machine) after v4.7.26 (2026-11-18), v4.7.25 (2026-11-14), v4.7.24 (2026-11-05), v4.7.23 (2026-11-03), v4.7.21 (2026-10-27), v4.7.20, v4.7.19 (2026-10-26), and v4.7.17 (2026-10-23) (GitHub API, as of 2026-12-01), with `praisonaiagents` 1.8.9 on PyPI (PyPI, as of 2026-12-07, up from 1.8.8 on 2026-12-03, 1.8.5 on 2026-12-01 and 1.8.1 on 2026-11-21), on a repository created 2024-03-19.
 As of 2026-12-03 the latest release is v4.8.7 (2026-12-02, another bodyless release-note title) after v4.8.6 and v4.8.5 (both 2026-12-01) and v4.8.4 (2026-11-30, a release note reading only "Release v4.8.4") after v4.8.3 (2026-11-28, another bodyless release-note title) and v4.8.2 (2026-11-25), per the GitHub releases feed.
 
 <picture>
@@ -30,7 +30,7 @@ As of 2026-12-03 the latest release is v4.8.7 (2026-12-02, another bodyless rele
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&legend=top-left" />
 </picture>
 
-**The critical record matters more than the star count here: a 2026-08-03 GitHub advisory (GHSA-5r6c-gj4g-r697) reported that SecurityPolicy command, path, and import restrictions were completely unenforced by the default SubprocessSandbox backend, so the sandbox story deserves direct verification before you lean on it.**
+**The critical record matters more than the star count here: a GitHub advisory published 2026-06-25 (GHSA-5r6c-gj4g-r697, CVE-2026-60085, rated critical on its page, affecting praisonai 4.6.77 and earlier and patched in 4.6.78) reported that SecurityPolicy command, path, and import restrictions were completely unenforced by the default SubprocessSandbox backend, so the sandbox story deserves direct verification before you lean on it.**
 Press traction is thin, two 2-point Hacker News threads in July 2024, while the README carries a "Highlighted by Elon Musk" badge linking an X post I could not fetch (X serves no machine-readable pages), so I record the badge as a claim and the HN record as the measurable footprint.
 
 ## Strengths
@@ -83,6 +83,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v4.8.7 still the latest release and the repository pushed 2026-12-02 with no new tag.
 - 2026-12-03 - Status line and matrix cell caught up to v4.8.7 (2026-12-02) after v4.8.6 and v4.8.5 (both 2026-12-01), three bodyless-note releases the 2026-12-01 volatile refresh preceded and the pushed-only signal carried; `praisonaiagents` 1.8.8 on PyPI.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v4.8.7 (2026-12-02) with main pushed 2026-12-07 and no new tag.
+- 2026-12-07 - Rotation depth re-read: the advisory page reads published 2026-06-25, critical, praisonai 4.6.77 and earlier affected and 4.6.78 patched (CVE-2026-60085), so the 2026-08-03 date the Status carried is corrected; the 2-point July 2024 threads, the harness framing (`run_on="docker"`, `approval=True`), the Elon Musk badge, and the Enterprise Agents pitch with no price stand; `praisonaiagents` 1.8.9 on PyPI.
 
 ## See also
 
@@ -95,7 +96,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 
 - https://github.com/MervinPraison/PraisonAI - the repository, README harness framing, stars, and license.
 - https://docs.praison.ai/ - the documentation site.
-- https://pypi.org/project/praisonaiagents/ - the Python package and its current 1.7.10 version.
-- https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-5r6c-gj4g-r697 - the 2026-08-03 advisory on unenforced SecurityPolicy restrictions in the default SubprocessSandbox backend.
+- https://pypi.org/project/praisonaiagents/ - the Python package, 1.8.9 as of 2026-12-07 (PyPI JSON API).
+- https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-5r6c-gj4g-r697 - the advisory on unenforced SecurityPolicy restrictions in the default SubprocessSandbox backend, published 2026-06-25 with critical severity, praisonai 4.6.77 and earlier affected and 4.6.78 patched (CVE-2026-60085; re-read 2026-12-07, when the earlier 2026-08-03 date did not match the page).
 - https://praison.ai - the install entry point the README's curl line uses.
 - https://news.ycombinator.com/item?id=40885570 - the 2-point July 2024 launch thread, the measurable press footprint.

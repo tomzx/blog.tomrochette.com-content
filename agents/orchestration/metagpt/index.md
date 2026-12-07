@@ -32,7 +32,7 @@ Dormant in everything but stars: the repo shows 70,796 stars, about 9k forks, an
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=FoundationAgents/MetaGPT&type=date&legend=top-left" />
 </picture>
 
-The latest release is v0.8.2, published 2025-03-09, eighteen months old at writing.
+The latest release is v0.8.2, published 2025-03-09, eighteen months old at writing, and it is still the newest entry of the releases list and the tag list (GitHub API, as of 2026-12-07), while the releases/latest endpoint answers v0.8.1 (2024-04-22), the reading behind this note's earlier "latest" bullets and the work list's release signal.
 The README news section stops at March 2025, when MGX topped Product Hunt, and nothing newer was added since.
 The FoundationAgents org is not dead: OpenManus, its open reproduction of Manus, holds 58,465 stars with a push on 2026-11-02, and smaller research repos (AOrchestra, ReCode, AutoEnv) keep landing.
 I read that pattern as the team building a next generation while leaving the framework that made them famous in maintenance.
@@ -80,6 +80,7 @@ My disagreeable claim: OpenManus, not MetaGPT, is the real continuation of this 
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository still quiet since its 2026-01-21 push with v0.8.1 (2024-04-22) still the latest release, no factual drift.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched (mgx.dev now a 301 to atoms.dev); recorded that the MGX domain redirects to Atoms with no MGX mention in the fetched text, the repository quiet since 2026-01-21 under MIT.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository still dormant (last push 2026-01-21) with v0.8.1 the last release, and mgx.dev still redirecting to atoms.dev.
+- 2026-12-07 - Rotation depth re-read: settled the release line, where v0.8.2 (published 2025-03-09, "fix bugs and some merged PRs") is the newest release in the list and the newest tag while GitHub's releases/latest endpoint answers v0.8.1 (2024-04-22), the reading behind the earlier "latest" bullets; the 152-point launch thread with 82 comments, the zero-answer Ask HN thread, the ICLR 2024 oral record, the fifteen-author paper page, and the docs paths (main 200, v2 500) stand.
 
 ## See also
 

@@ -37,7 +37,7 @@ The independent footprint is the founder's own HN threads, a four-point Show HN 
 **Three months, 135 releases, and no outside voice yet: the velocity is documented, the corroboration is not.**
 
 As of 2026-12-03 v0.2.99 (2026-12-02, the release that ships the three-commit batch, a verify smoke-test skill for code agents and a self-hosted dots.ocr provider for the Read document node, plus a formatting instruction keeping visible text in the user's language on Gemini 3.x Flash-Lite and `gemini-3.6-flash` replacing the retired `gemini-2.0-flash` for transcription) is the latest tag, with PyPI at 0.2.99 (uploaded 2026-12-02, 142 releases) and the repository pushed 2026-12-02, per the GitHub API and the PyPI JSON API.
-As of 2026-12-07 the latest release is v0.2.100 (2026-12-03), one tag past v0.2.99 (2026-12-02), with main last pushed the same day (GitHub releases feed).
+As of 2026-12-07 the latest release is v0.2.100 (2026-12-03), one tag past v0.2.99 (2026-12-02), with main last pushed the same day (GitHub releases feed) and PyPI at 0.2.100 over 143 releases (PyPI JSON API, as of 2026-12-07).
 ## Strengths
 
 - The business-systems toolset is the deepest in its cohort: two office suites, two CRMs, an ERP, and four database families as built-in modules rather than a plugin hunt.

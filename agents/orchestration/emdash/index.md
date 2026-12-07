@@ -60,7 +60,7 @@ Founders Arne and Raban described the business model as a possible bundled agent
 ## Pricing
 
 The core app is free and open source (Apache-2.0).
-Cloud workspaces and enterprise are quoted by contact; no published per-seat pricing as of 2026-09-22.
+Cloud workspaces and enterprise are quoted by contact; no published per-seat pricing as of 2026-09-22, and the home page and the /cloud path (which lands on the home page's early-access section) still carry no price when rendered in a browser as of 2026-12-07, with Emdash 2.0 in early access behind a work-email sign-up.
 
 ## Compared to
 
@@ -110,7 +110,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 
 - https://emdash.com/ - features, 25+ agent support, downloads claim, YC W26
 - https://github.com/generalaction/emdash - README, Apache-2.0 license, installers, privacy model
-- https://emdash.com/cloud - cloud workspaces positioning
+- https://emdash.com/cloud - cloud workspaces positioning (the path lands on the home page's early-access section as of 2026-12-07)
 - https://news.ycombinator.com/item?id=47140322 - founders' launch thread: design, business model, skepticism
 - https://blog.cloudflare.com/emdash-wordpress/ - the unrelated Cloudflare EmDash name collision
 - https://emdash.com/classic - the Emdash Classic page: fixes continue, new development moved to Emdash 2.0 in early access, fetched 2026-11-27

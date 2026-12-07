@@ -1,7 +1,7 @@
 ---
 title: Crystal
 created: 2026-08-24
-updated: 2026-11-22
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, desktop-app]
 readability: 3
@@ -26,6 +26,7 @@ Nimbalyst's desktop and iOS apps are MIT-licensed and free for individuals.
 
 Dead, superseded by design.
 The repository README says "Deprecated: February 2026", and the last push landed 2026-02-26, which matches.
+The last release is v0.3.5 (2026-02-26), whose notes recommend migrating to Nimbalyst, the successor product, and say Crystal "will not be updated in the future" (GitHub release, as of 2026-12-07).
 As of 2026-10-02 the repo showed 3,123 stars, 196 forks, and 672 commits, with 68 open issues that will not be worked on; 3,130 stars as of 2026-10-15.
 
 <picture>
@@ -75,6 +76,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 - 2026-11-06 - Re-verified in rotation: all cited sources re-fetched and live, no drift in the death record itself; the Conductor references updated now that Conductor announced it is joining Meta with a wind-down on 2026-11-04, which the Cautions read as support for the pivot thesis.
 - 2026-11-14 - Re-verified in rotation: all cited sources re-fetched and live (deprecation notice, repository, Nimbalyst site, both HN threads); no drift in the death record.
 - 2026-11-22 - Re-verified in rotation: all cited sources re-fetched and live (repository API, repository, Nimbalyst site, both HN threads); no drift in the death record.
+- 2026-12-07 - Recorded the last release, v0.3.5 (2026-02-26), whose notes point to Nimbalyst as the successor and say Crystal will not be updated.
 
 ## See also
 
@@ -87,6 +89,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 
 - https://github.com/stravu/crystal - deprecation notice, migration links, feature history
 - https://api.github.com/repos/stravu/crystal - last push 2026-02-26, stars, MIT license
+- https://api.github.com/repos/stravu/crystal/releases/tags/v0.3.5 - the v0.3.5 release of 2026-02-26, the last one, whose notes name Nimbalyst the successor (as of 2026-12-07)
 - https://nimbalyst.com/ - successor product, licensing, feature set
 - https://news.ycombinator.com/item?id=44259353 - author's June 2025 launch thread
 - https://news.ycombinator.com/item?id=44594584 - Conductor thread where users recommended Crystal

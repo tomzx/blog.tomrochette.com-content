@@ -114,6 +114,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-05 - Volatile refresh: recorded desktop-v2.0.14 (2026-12-04) as the newest desktop release.
 - 2026-12-05 - Rotation re-verified: every cited page re-read; the pricing page read with a browser repeats Free $0, Pro $20 a user a month ($16 yearly, $192 a year), Team $60 ($54 yearly, $648 a year) with 150 hours a seat, and Ultra $200 with 500 hours, beside a $0.06 per GB-hour rate on the cloud row; the 108-point launch thread still carries the stability complaints and the Conductor-metering note; the team page still names ex-YC founders and 100,000+ developers with no raise amount.
 - 2026-12-07 - Volatile refresh: recorded Superset advancing to desktop-v2.0.15 (2026-12-06, usage account cards fix, drive-layout sandbox workspace lifecycle).
+- 2026-12-07 - Repricing re-read: superset.sh/pricing now redirects to paradev.com/pricing, where the tiers read unchanged (Free $0, Pro $20 or $16 yearly a user a month, Team $60 or $54 yearly with 150 hours a seat, Ultra $200 with 500 hours billed monthly, Enterprise custom annual).
 
 ## See also
 
@@ -127,7 +128,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 
 - https://github.com/ParadevAI/Paradev - repository, feature set, license, adoption numbers (the canonical path after the rename)
 - https://raw.githubusercontent.com/ParadevAI/Paradev/HEAD/README.md - supported agents, platforms, licensing statement, and the formerly-Superset naming
-- https://superset.sh/pricing - tiers and the free-forever local core
+- https://superset.sh/pricing - tiers and the free-forever local core (the URL redirects to paradev.com/pricing as of 2026-12-07, the tiers unchanged on that day's re-read)
 - https://superset.sh/team - founders, batch, and the self-reported raise and adoption
 - https://docs.superset.sh - workspaces, CLI, SDK, MCP server, automations
 - https://news.ycombinator.com/item?id=48236770 - the launch thread with stability complaints and the Conductor-metering note

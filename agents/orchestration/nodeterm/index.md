@@ -25,7 +25,7 @@ By Enes Kirca as an indie project, repository created 2026-06-15, BUSL-1.1 licen
 ## Status
 
 Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-30 with no commit past v0.5.3 on main, releases through v0.5.3 (2026-11-23, a stable release that quotes selected text from an agent's conversation or terminal into its message box as a Markdown quote, opens a Claude subagent's transcript as a conversation that stays open while it works, and lists subagents under their session in the sidebar) after the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation) and v0.5.1 (2026-11-06), and a Trendshift listing on the README.
-The installer download badge reads 21.1k across all releases as of 2026-12-01, up from 20.1k on 2026-11-24 and 18.8k on 2026-11-15.
+The installer download badge reads 21.8k across all releases as of 2026-12-07, up from 21.1k on 2026-12-01, 20.1k on 2026-11-24, and 18.8k on 2026-11-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />
@@ -44,7 +44,7 @@ Zero Hacker News stories found as of 2026-11-01; the footprint is the repository
 ## Cautions
 
 - BUSL-1.1 is source-available, not open source: a competing-product restriction applies until each release ages into MIT.
-- The README admits the project costs about $2,000 a month to run and leans on a ten-spot sponsor tier, a funding-risk signal for an indie single-maintainer app.
+- The README funds the project through ten Founding Sponsor spots at $200 a month (about $2,000 a month if all sell, one taken as of 2026-12-07) and states no other running cost, a funding-risk signal for an indie single-maintainer app.
 - Claude Code is the first-class board citizen; other CLIs are agent nodes without the board-and-comments integration.
 
 ## Pricing
@@ -81,6 +81,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.5.3 (2026-11-23) still the latest release, the repository pushed 2026-12-03, and the README's Sponsor section still listing ten Founding Sponsor spots at $200 a month.
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand; the README still funds the project through ten Founding Sponsor spots at $200 a month (the $2,000 a month this note records), Server Edition is still marked beta, the site still offers macOS and Linux at v0.5.3, and the Hacker News search still returns zero stories.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still headed by v0.5.3 (2026-11-23) over 74 releases, and the sponsor page still lists founding sponsor spots at $200 a month.
+- 2026-12-07 - Rotation depth re-read: the README carries no $2,000 a month cost statement, only the ten $200 Founding Sponsor spots (one taken), so the caution now cites that sponsor math; the zero-story Hacker News search, the site's macOS and Linux builds at v0.5.3, and the Server Edition and iOS companion docs stand; the installer badge reads 21.8k.
 
 ## See also
 
@@ -96,7 +97,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/LICENSE - the BUSL-1.1 terms and the four-year MIT conversion <!-- preflight-license: unknown -->
 - https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=100 - the 70-release train through v0.4.5 (2026-10-24)
 - https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=6 - the train through v0.5.3 (2026-11-23), the v0.5.2 prerelease empty-bodied on this fetch (as of 2026-11-24)
-- https://raw.githubusercontent.com/eneskirca/nodeterm/badges/downloads.json - the installer-download badge, 18.8k as of 2026-11-15 and 20.1k as of 2026-11-24
+- https://raw.githubusercontent.com/eneskirca/nodeterm/badges/downloads.json - the installer-download badge, 18.8k as of 2026-11-15, 20.1k as of 2026-11-24, 21.1k as of 2026-12-01, and 21.8k as of 2026-12-07
 - https://nodeterm.dev/ - the product site
 - https://nodeterm.dev/docs - the documentation home
 - https://hn.algolia.com/api/v1/search?query=%22nodeterm%22&tags=(story,show_hn)&hitsPerPage=5 - the zero-story Hacker News footprint as of 2026-11-01
