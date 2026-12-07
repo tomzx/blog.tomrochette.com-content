@@ -1,7 +1,7 @@
 ---
 title: Verbatim Citation Gate
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, citations, hallucination, guardrails, rag]
 readability: 3
@@ -24,7 +24,7 @@ The docs page describes the maintainer as the Palo Alto AI Research Lab, a self-
 
 ## Status
 
-Active but barely adopted: 4 stars, 3 forks, and 5 open issues as of 2026-10-13, created 2026-07-24, pushed 2026-12-05 (the 12-02 and 12-03 commits making the judge fail closed on non-string output, low confidence, and conflicting verdicts, PRs 19 and 20, and preserving quantitative notation in citation matches, PR 18, then the 12-05 revision-verdict fail-closed fix, PR 22, released the same day), with seven releases (v0.3.4 on 2026-12-05, v0.3.3 on 2026-11-21, v0.3.2 on 2026-11-14, v0.3.1 on 2026-10-24, v0.3.0 on 2026-10-16, v0.2.0 on 2026-08-25, v0.1.0 on 2026-08-04) and CI running a tests workflow.
+Active but barely adopted: 4 stars, 3 forks, and 5 open issues as of 2026-10-13, created 2026-07-24, pushed 2026-12-07 (the 12-07 commits adding a runnable LangChain example for audit_citation, PR 23, an outside contribution closing issue 11 and unreleased, after the 12-02 and 12-03 commits making the judge fail closed on non-string output, low confidence, and conflicting verdicts, PRs 19 and 20, and preserving quantitative notation in citation matches, PR 18, then the 12-05 revision-verdict fail-closed fix, PR 22, released the same day), with seven releases (v0.3.4 on 2026-12-05, v0.3.3 on 2026-11-21, v0.3.2 on 2026-11-14, v0.3.1 on 2026-10-24, v0.3.0 on 2026-10-16, v0.2.0 on 2026-08-25, v0.1.0 on 2026-08-04) and CI running a tests workflow.
 v0.3.1 (2026-10-24) released the three gate fixes that had sat on main since 2026-10-19 (whole-word quote matching, a balanced-JSON verdict parser, and a pytest source-path fix), and the package reached PyPI by 2026-11-21 with 0.3.2 and 0.3.3 published there (0.3.3 uploaded 2026-11-21) and 0.3.4 uploaded 2026-12-05, ending the git-URL-only distribution that had held since creation.
 v0.3.2 (2026-11-14) released the gate fixes that had sat unreleased on main: two committed 2026-11-06 (the normalization now handles signs, comparisons, thousands commas, and leading-dot decimals in numbers, and partial numbers, punctuation-only quotes, and glued ranges no longer count as found) and the 2026-11-13 set out of a third breaker panel on OpenRouter (five of six models answered, each claim reproduced first: a real quote with an unhashable id now returns misattributed instead of not_found, Unicode line breaks rejoin, and str subclasses stop raising in the verdict cache), with the CI image pin (ubuntu-24.04) that keeps the declared Python 3.9 floor under test shipping in the same release, one docs commit (a README agent-setup protocol fix) landing after it, and the 2026-11-16 operator-signs gate fix (a quote's operator signs now count) shipping in v0.3.3, which names it: `!=` normalizes to `≠`, so "x = 5" is not a quote of "x != 5" (found by the project's breaker panel, one new test, 46 passing).
 v0.3.4 (2026-12-05) released the fail-closed judge fixes and the quantity-preserving citation match: a judge reply revised to a verdict outside the vocabulary (PR 22), a non-string `llm_call` result or a NaN, infinite, boolean, or out-of-range confidence (PR 19), and conflicting JSON verdicts (PR 20) all fail closed to `unrelated` at confidence 0.0, and quotes keep quantities such as `10⁶` and `5½` (PR 18); PRs 19, 20, and 22 each came from an outside contributor.
@@ -82,6 +82,7 @@ Not for paraphrase-tolerant citation systems, and not as a battle-tested depende
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record still at 0.3.3 with 0.3.2 beside it, and the zero-thread HN search), nothing moved since the 2026-11-21 verification (v0.3.3 still the newest release, the default branch's last commit the release commit), and the opening install line corrected to the PyPI distribution the Status has carried since 2026-11-21.
 - 2026-12-03 - Recorded the 2026-12-02 and 12-03 judge fail-closed fixes (PRs 19 and 20) and the quantitative-notation match fix (PR 18), and refreshed the activity line: pushed moved to 2026-12-03; v0.3.3 still the newest release.
 - 2026-12-05 - Recorded the v0.3.4 release (2026-12-05: the fail-closed judge fixes of PRs 19 and 20, the quantity-preserving citation match of PR 18, and the revision-verdict fail-closed fix of PR 22) with 0.3.4 on PyPI the same day, and refreshed the activity line: pushed moved to 2026-12-05.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record at 0.3.4, and the zero-thread HN search), recorded the unreleased 2026-12-07 runnable LangChain example for audit_citation (PR 23, an outside contribution closing issue 11, with its README and docs lines and a test), and refreshed the activity line: pushed moved to 2026-12-07; v0.3.4 still the newest release.
 
 ## See also
 
@@ -97,5 +98,5 @@ Not for paraphrase-tolerant citation systems, and not as a battle-tested depende
 - https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases - v0.2.0 (2026-08-25) and v0.1.0 (2026-08-04)
 - https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases/tags/v0.3.0 - v0.3.0 (2026-10-16): the span_gate release notes and the first outside contribution (PR 12)
 - https://tonydzi.github.io/verbatim-citation-gate/ - the docs page: two-stage diagram, known limits, and the self-styled lab attribution
-- https://pypi.org/pypi/verbatim-citation-gate/json - the PyPI registry record: 0.3.2 and 0.3.3 published with the project's own repository and docs URLs (fetched 2026-11-21, re-fetched 2026-11-24)
+- https://pypi.org/pypi/verbatim-citation-gate/json - the PyPI registry record: 0.3.2 through 0.3.4 published with the project's own repository and docs URLs (fetched 2026-11-21, re-fetched 2026-11-24 and 2026-12-07)
 - https://hn.algolia.com/api/v1/search?query=verbatim-citation-gate&hitsPerPage=3 - the zero-thread community-footprint check as of 2026-10-11

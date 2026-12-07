@@ -1,7 +1,7 @@
 ---
 title: HarnessTax
 created: 2026-09-18
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, coding-agents]
 readability: 3
@@ -24,7 +24,7 @@ The traces the authors promised are published now, as a trace viewer, a download
 ## Status
 
 New and already the most-discussed artifact in this category's week: the study surfaced on Hacker News on 2026-09-16 and drew 233 points and 99 comments as of 2026-12-05.
-The repository was created 2026-09-14 and pushed 2026-12-05 (a trace viewer mounted at /traces and two dashboard-build republications on 2026-12-04 from AgentBRANE cb8067f31 and 3e448d27f, with trace-viewer and home-page commits through 2026-12-05, after the 2026-11-19 republication that followed the four-republication burst of 2026-11-18 evening, continuing the 2026-11-13 pair, the 2026-11-12 pair, the 2026-11-09 to 11-10 trio, and the 2026-11-08 pair), with 1 star, because the study page is the artifact and the code is just its vehicle, and its GitHub description now brands it AgentBRANE, a benchmark dashboard for harness-and-model pairs.
+The repository was created 2026-09-14 and pushed 2026-12-06 (a calmer home leaderboard with phone fixes and hashed asset names, a leaderboard that moves continuously, and a trace viewer opening a task on its board of runs on 2026-12-06, after a trace viewer mounted at /traces and two dashboard-build republications on 2026-12-04 from AgentBRANE cb8067f31 and 3e448d27f, with trace-viewer and home-page commits through 2026-12-05, after the 2026-11-19 republication that followed the four-republication burst of 2026-11-18 evening, continuing the 2026-11-13 pair, the 2026-11-12 pair, the 2026-11-09 to 11-10 trio, and the 2026-11-08 pair), with 1 star, because the study page is the artifact and the code is just its vehicle, and its GitHub description now brands it AgentBRANE, a benchmark dashboard for harness-and-model pairs.
 The traces are published now: the trace viewer at harnesstax.github.io/traces (live as of 2026-12-05) describes a dataset of 11,887 coding-agent runs in Claude Code, Codex, Pi, and Cursor CLI on SWE-bench and Terminal-Bench, with traces and costs, and the page holds 8,167 runs on 193 tasks, all the runs of the paper's end-to-end study and its Cursor CLI study.
 The home page rebuilt around that figure now leads with Token Accountant, a local tool that reads the session logs Claude Code, Codex, and Pi already keep and prints where a session's tokens and dollars went, with no network calls.
 Its install lines name a PyPI package and a GitHub repository (HarnessTax/harnesstax) that both answered not found on 2026-12-05, so I read it as announced rather than installable.
@@ -89,6 +89,7 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-12-01 - License provenance: the repository's tree re-checked (no license file), resolving the pre-flight's unknown-license finding.
 - 2026-12-05 - Corrected the traces claim: the site now publishes a trace viewer at /traces (a dataset of 11,887 coding-agent runs with traces and costs, 8,167 runs on 193 tasks on the page, as of 2026-12-05) after two 2026-12-04 dashboard republications and a home-page rebuild around the blog's Pareto figure, and refreshed the activity line: pushed moved to 2026-12-05.
 - 2026-12-05 - Out-of-rotation re-verification after the site rebuild: retired the promised-not-published caution in What it is and Cautions (the traces now ship as a viewer, a download, and a CC BY 4.0 dataset under split terms), recorded the study's own arXiv paper of 2026-12-03 (eight models, four benchmarks) and the Token Accountant page (its PyPI package and GitHub repository not public on 2026-12-05), and moved the Hacker News count to 99 comments.
+- 2026-12-07 - Refreshed the activity line: pushed moved to 2026-12-06 with home-leaderboard animation, phone-fix, hashed-asset-name, and trace-viewer task-board commits; the results data (four benchmarks, eight models), the Token Accountant install line, and the PyPI and GitHub not-found readings unchanged.
 
 ## See also
 

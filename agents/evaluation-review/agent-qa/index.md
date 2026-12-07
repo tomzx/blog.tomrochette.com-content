@@ -1,7 +1,7 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-12-03
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
@@ -24,7 +24,7 @@ Made by vostride, the project of founder Pranshu Chittora, licensed FSL-1.1-ALv2
 
 ## Status
 
-Young and moving fast: 896 stars, 23 forks, and 6 open issues and PRs as of 2026-10-27, repository created 2026-05-07, with v0.3.13 (2026-12-02, a new ctrl layer on a base core, Windows shell lines leaving the command token unquoted, and minimatch and ws lifted past their high advisories) after v0.3.12 (2026-11-24, new init improvements, next-steps commands, and CI fixes) after v0.3.11 (2026-11-23, improved logging for insight and debugging) after v0.3.10 (2026-11-19, UI translation support and an improved init experience) after v0.3.9 (2026-11-14, a live auth mounting fix and test runner experience improvements) after v0.3.8 (2026-11-14, an Appium v4 beta 7 startup fix) after v0.3.7 (2026-11-14, npm skipped a 0.3.6 publish) after v0.3.5 (2026-11-11, Sentry error reporting integrated) after v0.3.4 (2026-11-10, a new init experience plus a new MCP and skills structure) after v0.3.3 (2026-11-07, clean refusals and exit codes) after v0.3.2 released 2026-11-07, v0.3.1 and v0.3.0 (both 2026-11-06, the 0.3.0 line introducing a remote runner and first-party plugin support), after v0.2.6 (2026-11-03), v0.2.5 (2026-11-01), v0.2.4 (2026-10-31), and v0.2.3 (2026-10-24, three releases that day, the first after the npm train had sat on 0.1.21 since June), and the npm package publishing through GitHub Actions OIDC under SLSA provenance, 3,616 downloads over 2026-09-27 to 2026-10-27.
+Young and moving fast: 896 stars, 23 forks, and 6 open issues and PRs as of 2026-10-27, repository created 2026-05-07, with v0.3.14 (2026-12-05, the recording config rewritten: the dashboard's recording section replaced by a Video setting of always, on-failure, or never, set per test and per suite through `use.video` beside `use.retries`, a test file's removed `meta` block refused with the line to write, and the v3 control core retrying a suite as a whole on its own count) after v0.3.13 (2026-12-02, a new ctrl layer on a base core, Windows shell lines leaving the command token unquoted, and minimatch and ws lifted past their high advisories) after v0.3.12 (2026-11-24, new init improvements, next-steps commands, and CI fixes) after v0.3.11 (2026-11-23, improved logging for insight and debugging) after v0.3.10 (2026-11-19, UI translation support and an improved init experience) after v0.3.9 (2026-11-14, a live auth mounting fix and test runner experience improvements) after v0.3.8 (2026-11-14, an Appium v4 beta 7 startup fix) after v0.3.7 (2026-11-14, npm skipped a 0.3.6 publish) after v0.3.5 (2026-11-11, Sentry error reporting integrated) after v0.3.4 (2026-11-10, a new init experience plus a new MCP and skills structure) after v0.3.3 (2026-11-07, clean refusals and exit codes) after v0.3.2 released 2026-11-07, v0.3.1 and v0.3.0 (both 2026-11-06, the 0.3.0 line introducing a remote runner and first-party plugin support), after v0.2.6 (2026-11-03), v0.2.5 (2026-11-01), v0.2.4 (2026-10-31), and v0.2.3 (2026-10-24, three releases that day, the first after the npm train had sat on 0.1.21 since June), and the npm package publishing through GitHub Actions OIDC under SLSA provenance, 3,616 downloads over 2026-09-27 to 2026-10-27.
 The 50-point launch thread (2026-05-19) is the main independent discussion, and the README sets its own bar: "Early stage. Expect bugs."
 The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99.6% completion on AppControlBench, run on gpt-6-sol with memory and self-improvement off, every task's run published with steps, screenshots, and video, and the site discloses that agent-qa is not an entry on the official AppControlBench leaderboard and that models, judges, and OS versions differ between compared columns.
 
@@ -47,6 +47,7 @@ The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99
 - FSL-1.1-ALv2 is fair-source, not open source: you cannot offer the product as a service until each version converts to Apache-2.0 two years after release.
 - Memory and self-improvement add a second moving part to trust: a lesson validated by runs can still encode a wrong verdict until your feedback catches it.
 - One maintainer, an early-stage README, and a 3,616-download month are thin adoption signals for the claims being made.
+- v0.3.14 moved the recording and retry settings: the dashboard's recording section became a Video setting on each test and suite (`use.video`, always, on-failure, or never, beside `use.retries`), and a test file's `meta` block is refused at parse with the line to write, so a suite carrying `meta.retries` or `meta.timeout` stops there until those lines move to `use.retries` and `use.timeout.test`.
 
 ## Pricing
 
@@ -78,6 +79,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - 2026-11-25 - Recorded the v0.3.12 release (2026-11-24, new init improvements, next-steps commands, and CI fixes; the release commit is the default branch's latest and npm tracks 0.3.12); rotation re-verification: every cited URL re-fetched and live, with vostride.com/agent-qa now redirecting to the site root, whose product page carries the free-access and benchmark statements.
 - 2026-12-01 - License provenance: the repository's LICENSE.md re-read (FSL-1.1-ALv2, Copyright 2026 Pranshu Chittora), resolving the pre-flight's unknown-license finding.
 - 2026-12-03 - Recorded the v0.3.13 release (2026-12-02: a new ctrl layer on a base core, the Windows shell-line token fix, and the minimatch and ws dependency lifts past their high advisories); the release commit is the default branch's latest; npm tracks 0.3.13.
+- 2026-12-07 - Recorded the v0.3.14 release (2026-12-05: the recording config rewritten, the dashboard's recording section replaced by a Video setting set through `use.video` and `use.retries` and a test file's `meta` block refused at parse, plus the v3 control core retrying a suite as a whole), added the migration caution, and refreshed the activity line; npm tracks 0.3.14.
 
 ## See also
 
@@ -89,6 +91,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 ## References
 
 - https://github.com/vostride/agent-qa - repository, README claims, install, license badge, counts as of 2026-10-27
+- https://github.com/vostride/agent-qa/releases/tag/v0.3.14 - v0.3.14 (2026-12-05): the recording config change (PR 46), the control core (PR 45), and suite retry (PR 47); the `meta` block refusal is commit 5ca88d5
 - https://vostride.com/agent-qa - the no-paid-tier statement, benchmark summaries, and the non-leaderboard disclosure
 - https://vostride.com/docs/agent-qa - the docs hub: plain-English tests, memidex, self-improvement, MCP server, skills
 - https://vostride.com/docs/agent-qa/guides/ci - CI exit codes, JUnit output, artifact and learning rules

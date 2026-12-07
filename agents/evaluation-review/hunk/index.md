@@ -1,7 +1,7 @@
 ---
 title: Hunk
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, code-review, terminal, diff, human-in-the-loop]
 readability: 3
@@ -24,7 +24,7 @@ The maker is Modem (modem.dev), the company credited in hunk.dev's footer.
 
 ## Status
 
-Fast-growing and young: 9,598 stars and 315 forks as of 2026-10-13, created 2026-03-17, pushed 2026-11-30 (repository-level, a side-branch push; the default branch last moved 11-24 and 11-25 with GitHub reviews served in the browser through `--web`, a fix showing bidi and invisible characters instead of letting them spoof the page, a filter-matches-nothing message in place of an empty review, and header-like hunk lines kept in plain unified file chunks, after moving 11-16 and 11-17 through an unreleased web review-UI feature stream: a review bar with progress and key hints, a changeset summary above the stream, review state in the files sidebar, file headers with state chips, note threads drawn as one card each, a quieter minimap, and a one-row toolbar, then 11-21 adding a copy-selected-hunk command, unchanged-lines row rendering, a pager fix for short plain text, and four extension-directory listings, before 11-22 landed the web review UI's navigation-key, first-note, sidebar-and-theme mirroring, load-order, and oversized-review fixes, plus headless reviews matching the terminal's shutdown signals and working-tree symlinks read as link text), with v0.25.0 released 2026-11-11 ending the 0.24 line (741 merged pull requests by the v0.23.0 it succeeds, 2026-09-30), its headliners the removal of the deprecated `--fast` flag and the publication of the generated 0.25 release pages alongside the 0.24.1 changelog and a hunk-workspace extension-directory listing.
+Fast-growing and young: 9,598 stars and 315 forks as of 2026-10-13, created 2026-03-17, pushed 2026-12-06 (the default branch moving 12-05 and 12-06 with a HUNK_RUNTIME_DIR environment override, PR 1192, pager OSC 1717 diff line metadata for LazyGit staging, PR 1341, and CI runner-mirror and dependency fixes, after 11-24 and 11-25 with GitHub reviews served in the browser through `--web`, a fix showing bidi and invisible characters instead of letting them spoof the page, a filter-matches-nothing message in place of an empty review, and header-like hunk lines kept in plain unified file chunks, after moving 11-16 and 11-17 through an unreleased web review-UI feature stream: a review bar with progress and key hints, a changeset summary above the stream, review state in the files sidebar, file headers with state chips, note threads drawn as one card each, a quieter minimap, and a one-row toolbar, then 11-21 adding a copy-selected-hunk command, unchanged-lines row rendering, a pager fix for short plain text, and four extension-directory listings, before 11-22 landed the web review UI's navigation-key, first-note, sidebar-and-theme mirroring, load-order, and oversized-review fixes, plus headless reviews matching the terminal's shutdown signals and working-tree symlinks read as link text), with v0.25.0 released 2026-11-11 ending the 0.24 line (741 merged pull requests by the v0.23.0 it succeeds, 2026-09-30), its headliners the removal of the deprecated `--fast` flag and the publication of the generated 0.25 release pages alongside the 0.24.1 changelog and a hunk-workspace extension-directory listing.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=modem-dev/hunk&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Fast-growing and young: 9,598 stars and 315 forks as of 2026-10-13, created 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=modem-dev/hunk&type=date&legend=top-left" />
 </picture>
 
-hunkdiff npm installs ran about 5.4k in the week of 2026-10-06 to 2026-10-12 and 8,157 in the week of 2026-10-23 to 2026-10-29, against 4,367 in the week of 2026-11-16 to 2026-11-22.
+hunkdiff npm installs ran about 5.4k in the week of 2026-10-06 to 2026-10-12 and 8,157 in the week of 2026-10-23 to 2026-10-29, against 4,367 in the week of 2026-11-16 to 2026-11-22 and 8,756 in the week of 2026-11-30 to 2026-12-06.
 Endorsements from Mitchell Hashimoto and DHH are quoted on the site (the X posts themselves did not fetch this run), while the HN footprint is three stories totaling 7 points with almost no comments, the same social-channel growth pattern Plannotator recorded.
 
 ## Strengths
@@ -81,6 +81,7 @@ Not for CI gating and not for anyone expecting a machine verdict; Hunk deliberat
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched and live, the activity line refreshed to the 2026-11-22 push (the web review UI's navigation-key, first-note, mirroring, load-order, and oversized-review fixes, headless-review shutdown signals, and symlink reading), v0.25.0 still the newest release, the npm week added (4,367 installs, 2026-11-16 to 2026-11-22), and the skill sentence sharpened to the pointer-skill mechanism (`hunk skill show`, with `hunk skill path` as the fallback); the Plannotator comparison's harness count corrected to ten.
 - 2026-11-27 - Refreshed the activity line: the default branch moved 2026-11-24 and 11-25 (GitHub reviews served in the browser through `--web`, a bidi and invisible character spoofing fix, a filter-matches-nothing message, and a unified-diff chunk fix); v0.25.0 still the newest release.
 - 2026-12-01 - Refreshed the activity line: pushed moved to 2026-11-30 on a side-branch push with the default branch unchanged since 2026-11-25; v0.25.0 still the newest release.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the activity line refreshed to the 2026-12-06 push (the HUNK_RUNTIME_DIR override, PR 1192, pager OSC 1717 diff line metadata for LazyGit staging, PR 1341, and CI runner-mirror fixes), v0.25.0 still the newest release, and the npm week added (8,756 installs, 2026-11-30 to 2026-12-06).
 
 ## See also
 
