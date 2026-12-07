@@ -70,10 +70,23 @@ Latest release v0.5.8 (December 7, PyPI in sync at 0.5.8 as of 2026-12-07, with 
 - It is three products in one store (resources, memories, skills), so its memory behavior is one subtree of a larger system, and the product documentation describes no automated contradiction or decay pass for memory content.
 - The headline retrieval gains (up to 30 percent over baselines) come from the vendor-aligned papers, and I found no independent benchmark of the product.
 - Deployment outside the managed paths (self-host, Railway, enterprise contact) is on you, and the web marketing site failed to render for me this run, so the hosted story is docs-only as of 2026-10-07.
+- The Managed SaaS bills by the hour as soon as a Personal database passes 50 files or an Enterprise database is created, and switching off the AgentPlan deduction from the AgentPlan entry shuts the bound OpenViking database down at once, with its resources cleaned up at no stated date, as of 2026-12-07.
 
 ## Pricing
 
-Pricing does not apply to the free open-source server (AGPL-3.0, self-hosted or via the Railway template) and its client packages (Apache-2.0 since 2026-12-02), and the enterprise private-deployment engagement has no published price, as of 2026-10-07; the README's commercial-editions section, present as of 2026-12-07, names Personal and Enterprise plans for Volcano Engine's Managed SaaS and points to the service documentation for plans and limits, whose prices I did not read this run.
+Pricing does not apply to the free open-source server (AGPL-3.0, self-hosted or via the Railway template) and its client packages (Apache-2.0 since 2026-12-02), and the enterprise private-deployment engagement has no published price, as of 2026-10-07; the README's commercial-editions section, present as of 2026-12-07, names Personal and Enterprise plans for Volcano Engine's Managed SaaS and points to the service documentation for plans and limits, whose billing page I read this run.
+**Volcano Engine's Managed SaaS sells Personal and Enterprise editions at published hourly post-paid prices, as of 2026-12-07.**
+The Personal edition, a shared instance for single-authentication use, costs 0.01 RMB an hour below 40,000 files and 0.003 RMB an hour per 10,000 files beyond that, with the first 50 files of each Personal database free and hourly billing starting automatically past them.
+The Enterprise edition, a dedicated instance that scales automatically in 100,000-file units, costs 0.05 RMB an hour below 200,000 files and 0.03 RMB an hour per 100,000 files beyond that, gets no free allowance, and bills from the moment the database is created.
+Either edition settles against the Volcano Engine account balance in RMB or, under an AgentPlan subscription, against that plan's AFP quota at 5 then 1.5 AFP an hour for Personal and 25 then 15 AFP an hour for Enterprise on the same file thresholds.
+A file is a memory or knowledge file after OpenViking's processing, not an uploaded document, and the documentation puts 10,000 files at the memory from 20,000 to 30,000 conversation turns or the knowledge from 3,000 to 5,000 uploaded documents.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-07 | Managed SaaS, Personal (Volcano Engine) | First published reading: 0.01 RMB an hour below 40,000 files, 0.003 RMB an hour per 10,000 files beyond, first 50 files of each database free (5 then 1.5 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/84313/2485124 |
+| 2026-12-07 | Managed SaaS, Enterprise (Volcano Engine) | First published reading: 0.05 RMB an hour below 200,000 files, 0.03 RMB an hour per 100,000 files beyond, no free allowance, billed from database creation (25 then 15 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/84313/2485124 |
 
 ## Compared to
 
@@ -119,6 +132,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-05 - Rotation claim-level re-read: the documentation figure re-read with its method (the sitemap lists 323 locations as of 2026-12-05, 161 English pages each mirrored in Chinese, where the 2026-10-07 creation read counted 108) and the integration index re-read, widening the documented set to TRAE, Qoder CLI, GitHub Copilot, ZCode, Kimi Code, OpenClaw, pi, and the LangChain and LangGraph adapters.
 - 2026-12-07 - Recorded v0.5.8 (December 7, PyPI in sync at 0.5.8, with cli 0.5.5 and python-sdk 0.1.23 as same-day release objects without notes, openviking-sdk on PyPI in sync at 0.1.23): gateway upstream order, failover, and per-model cost estimates, streaming OVPack export and import with v3 multi-part bundles (CLI peak memory about 31 MB instead of 703 MB on a 300 × 1MB backup), and every agent plugin on one shared flow with GitHub Copilot CLI added through `--harness copilot`; recorded the pending December 7 batch (11 commits: pgvector lock and write-capacity fixes, scheduled-task ownership in compile, whitespace URIs unified to underscores, a BrowseComp-Plus RAG evaluation adapter); the push date refreshed to 2026-12-07.
 - 2026-12-07 - Rotation claim-level re-read: the README's viking:// model, context layers, and deployment paths, the documentation index's host list, the 323-location sitemap, LICENSING.md, the single Hacker News thread, and both PyPI records re-read unchanged (openviking 0.5.8 and openviking-sdk 0.1.23, Apache-2.0); recorded the README's commercial-editions section (Volcano Engine's Managed SaaS with Personal and Enterprise plans, BytePlus hosting in Asia Pacific), unrecorded until now, in What it is, Pricing, and the matrix pricing cell, with the plan prices left unread this run.
+- 2026-12-07 - Read the service documentation's billing page: Volcano Engine's Managed SaaS prices Personal at 0.01 RMB an hour below 40,000 files with the first 50 files of each database free and Enterprise at 0.05 RMB an hour below 200,000 files with no free allowance, billed hourly post-paid in RMB or against an AgentPlan subscription's AFP quota (5 and 25 AFP an hour as the starting rates); the Pricing section states them, the Price history table is seeded with this first reading, the matrix pricing cell follows, a Cautions bullet records the automatic hourly billing and the AgentPlan shutoff, and both documentation pages are cited.
 
 ## See also
 
@@ -133,6 +147,8 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.0 - the v0.5.0 release notes: the OpenViking Gateway beta, its three supported protocols, prompt-cache-preserving replay, and python-sdk 0.1.14
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.2 - the v0.5.2 release notes: working memory defaulting off, the LangChain package split, privacy-tree MCP tools, and the Pi tool renames
 - https://raw.githubusercontent.com/volcengine/OpenViking/main/README.md - the viking:// filesystem model, context types, Studio, and deployment paths
+- https://docs.volcengine.com/docs/84313/2374478 - the service documentation's product introduction the README links: the shared-kernel statement and the open-source versus OpenViking Context comparison table (read 2026-12-07)
+- https://docs.volcengine.com/docs/84313/2485124 - OpenViking Context billing: the Personal and Enterprise hourly prices, the 50-file Personal allowance, the AgentPlan AFP rates, and the file-count definition (read 2026-12-07)
 - https://docs.openviking.ai/ - the L0/L1/L2 context layers, agent integrations, CLI, and the documentation map (108 pages at the 2026-10-07 read; 323 sitemap locations as of 2026-12-05)
 - https://docs.openviking.ai/en/agent-integrations/01-overview - the agent-integration index: shared-flow hosts, framework plugins, and gateway-only clients, as of 2026-12-05
 - https://blog.openviking.ai/ - the active project blog, latest post 2026-12-02
