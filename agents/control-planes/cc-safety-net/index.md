@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 7 open issues and pull requests as of 2026-12-05, created 2025-12-25, pushed 2026-12-03 with the default branch's newest commit the v2.9.1 release commit of 2026-12-03 (a patch removing two false denials), after a README sponsors line and the v2.9.0 release commit of 2026-11-28, npm in step at 2.9.1).
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 12 open issues and pull requests (9 issues by the search API) as of 2026-12-07, created 2025-12-25, pushed 2026-12-07 off the default branch, whose newest commit stays the v2.9.1 release commit of 2026-12-03 (a patch removing two false denials), after a README sponsors line and the v2.9.0 release commit of 2026-11-28, npm in step at 2.9.1).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for org-scale governance, audited enforcement, or anything where a silently 
 - 2026-11-22 - Counters refreshed (5 open issues and pull requests); no npm release past 2.8.1 with the default branch on 2026-11-20 and the 2026-11-22 repository push a side branch.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the README, the repo and releases APIs, the docs site, the npm registry, and the zero-thread HN check); the npm train moved to 2.8.2 (2026-11-22, source installs no longer abort without lefthook or outside a Git work tree) and 2.8.3 (2026-11-23, Linux path resolution stops at the kernel's 40-symlink limit so a self-referential symlink no longer hangs the guard); the counters refreshed (3 open issues and pull requests, default branch 2026-11-23).
 - 2026-12-03 - No release past v2.9.0 with npm in step at 2.9.0 (published 2026-11-28); the default branch's newest commits (2026-11-29 to 2026-12-01) are README changes leading the Quick start with the agent install prompt and adding sponsor lines, with the 2026-12-03 repository push landing off main; the stale npm figure in What it is moved from 2.8.3 to 2.9.0, and the counters refreshed (5 open issues and pull requests as of 2026-12-03).
+- 2026-12-07 - No release past v2.9.1 and the default branch unchanged since the 2026-12-03 release commit; the repository pushed 2026-12-07 off it, and the open counters moved to 12 issues and pull requests, 9 of them issues.
 
 ## See also
 

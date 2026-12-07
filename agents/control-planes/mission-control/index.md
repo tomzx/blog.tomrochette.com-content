@@ -1,7 +1,7 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 23 open issues as of 2026-12-05, down from 51 on 2026-12-03 after 24 pull requests and 5 issues closed since, created 2026-02-13, with the default branch's latest commit on 2026-12-05 (the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, after the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.3.0 (2026-07-25) the latest tagged release while main sits ahead of it.
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 24 open issues and pull requests (10 issues by the search API) as of 2026-12-07, created 2026-02-13, with the default branch's latest commit on 2026-12-07 (a js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.4.0 (2026-12-05) the latest tagged release, a security and maintenance release fixing seven advisories reported through private vulnerability reporting (path confinement, agent-key self-access, strict-workspace isolation, docs path handling, MCP path encoding, and webhook destination checks) that names every version up to and including 2.3.0 as affected, with docker-compose binding to 127.0.0.1 by default.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />
@@ -50,7 +50,7 @@ The maintainer is nyk (Builderz Labs), and the changelog shows a sustained secur
 - The changelog states plainly that no approval policy engine is included, so governance is task-level review plus RBAC, not tool-call policy; this plane does not gate what an agent does inside a task the way the enforcement gates in this category do.
 - Aegis is an LLM reviewer agent, so gate quality tracks model quality, and the review prompt, verdict parsing, and retry limits are the vendor's own design with no independent measurement.
 - The sandbox flags are opt-in and absent config leaves dispatch unchanged, so the safe path for host CLI execution is deliberate setup, not a default.
-- The tagged release train went quiet after v2.3.0 (2026-07-25) while main sat ahead of it (last default-branch commit 2026-10-28), so release notes lag the code you clone.
+- The tagged release train sat quiet between v2.3.0 (2026-07-25) and v2.4.0 (2026-12-05) while main ran ahead of it, so release notes lag the code you clone, and v2.4.0 is the proof: seven advisories fixed in one release, every version up to and including 2.3.0 named as affected.
 
 ## Pricing
 
@@ -81,6 +81,7 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - 2026-11-18 - Full rotation re-verification with a push-fact correction: every cited URL re-fetched and live (the README with the alpha warning and governance row unchanged, the orchestration guide unchanged, the changelog still holding v2.3.0 as the latest tagged release with the no-approval-policy-engine statement intact, the homepage with the Agent OS Setup package unchanged, and the HN search still returning only same-name lookalikes), the default branch's latest commit corrected to 2026-10-28 with the 2026-11-09 and 2026-11-17 repo-level pushes side branches under the standing ruling, and the counters refreshed (62 open issues, pushed 2026-11-17).
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and live (the README unchanged, the orchestration guide's Aegis flow unchanged, the changelog still holding v2.3.0 as the latest tagged release with the no-approval-policy-engine statement intact, the homepage serving, and the HN search still returning only same-name lookalikes), and the counters unchanged (62 open issues, pushed 2026-11-17); no drift.
 - 2026-12-03 - No release past v2.3.0; the default branch's newest commits (2026-12-01 and 2026-12-02) force pure-JavaScript WebSocket fallbacks in Docker, advertise the shared 3..4 protocol range in the dispatch handshake, override undici, js-yaml, and brace-expansion, and add a Built by Builderz README section; the counters refreshed (51 open issues as of 2026-12-03).
+- 2026-12-07 - Release line moved to v2.4.0 (2026-12-05), a security and maintenance release fixing seven private-reporting advisories (Hermes profile path traversal, non-admin workspace override to host paths, agent API keys reaching other agents' files, strict-workspace users invoking host-level operations, a docs path prefix bypass, and two webhook guard bypasses), every version up to and including 2.3.0 affected and docker-compose now binding to 127.0.0.1 by default; the Status counters refreshed to 24 open issues and pull requests, 10 of them issues.
 
 ## See also
 

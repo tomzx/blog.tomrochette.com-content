@@ -1,7 +1,7 @@
 ---
 title: arifOS
 created: 2026-10-16
-updated: 2026-12-03
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The maintainer positions it as the layer between "agent wants to act" and "actio
 
 ## Status
 
-Active and early: 54 stars and 9 forks as of 2026-10-18, with 11 open issues and the latest push on 2026-11-30 as of 2026-12-03, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
+Active and early: 54 stars and 9 forks as of 2026-10-18, with 14 open issues and pull requests (6 issues by the search API) and the latest push on 2026-12-07 as of 2026-12-07, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-11-25 - The README's generated current-state block was regenerated on 2026-11-22 at 23:43Z, after the 11-of-13 reading recorded above, and reads 12 of 13 floors measured pass with no floor named failing, the kernel still degraded, vault999 stale, and drift aligned with no deploy-pending line, against the unchanged 2026-10-11 independent audit; PyPI holding at 1!2026.11.18; the counters refreshed (10 open issues, pushed 2026-11-24 on a README badge swap).
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and live, the generated self-measurement block unchanged (stamped 2026-11-22T23:43Z, 12 of 13 floors measured pass, none failing, kernel degraded, vault999 stale, drift aligned) with the source-of-truth lines still reading repo_live_divergence and deploy pending, PyPI holding at 1!2026.11.18, the health endpoint answering ok, and the HN search still returning no arifOS thread among 18 loose hits; the README gained an inheritance-layer section (measured 2026-11-28) reporting that recorded consequences almost never change a later decision (20 of 6,735 governed events carry a measurement, zero governance events), recorded in Status; the counters refreshed (12 open issues, default-branch push 2026-11-29).
 - 2026-12-03 - No release past v2026.10.17; the default branch pushed 2026-11-29 and 2026-11-30 with security redactions of third-party identifiers and private detail from the public memory and identity files, then dependency bumps; the counters refreshed (11 open issues as of 2026-12-03).
+- 2026-12-07 - No release past v2026.10.17; the default branch pushed 2026-12-07, its newest commit a babel dependency bump (#1052), and the open counters read 14 issues and pull requests, 6 of them issues.
 
 ## See also
 

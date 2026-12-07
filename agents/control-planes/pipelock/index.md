@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -12,7 +12,7 @@ audience_notes: >
 
 Pipelock (pipelab-org/pipelock) is an Apache-2.0 open-source agent egress firewall from Joshua Waldrep's PipeLab project, a single Go binary that sits inline between agents and the network, scanning mediated HTTP, WebSocket, MCP, and A2A traffic for secret exfiltration, prompt injection, SSRF, tool poisoning, and risky tool-call chains, and blocking, flagging, redirecting, or redacting each crossing under a mediator-signed action receipt.
 
-**Its design point is verifiable egress control: the agent keeps its credentials and has no direct network route, the proxy holds the network and no secrets, and every decision leaves an Ed25519-signed receipt that a reviewer can verify offline with verifiers published in four languages, while a public attack corpus scores the detections.**
+**Its design point is verifiable egress control: the agent keeps its credentials and has no direct network route, the proxy holds the network and no secrets, and every decision leaves an Ed25519-signed receipt that a reviewer can verify offline with verifiers published in Go, TypeScript, Rust, and Python, while a public attack corpus scores the detections.**
 
 ## What it is
 
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 10 open issues and pull requests as of 2026-12-05, 12 contributors, created 2026-02-08, pushed 2026-12-05 (a fix describing the v3 exit codes in the verify-receipt help, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 6 open issues and pull requests (3 issues by the search API) as of 2026-12-07, 12 contributors, created 2026-02-08, pushed 2026-12-07 (a CI change parallelizing the isolated receipt-load test runs, #2390, after the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />
@@ -40,7 +40,7 @@ Its own benchmark page reads 268 test cases across 18 attack categories in the p
 
 ## Strengths
 
-- Evidence a reviewer can check without the vendor: signed receipts, four cross-language verifiers over one shared conformance corpus (including malformed and forgeable inputs), a free evidence viewer, and a standalone verifier, all in the free tier.
+- Evidence a reviewer can check without the vendor: signed receipts, cross-language verifiers (Go, TypeScript, Rust, Python) over one shared conformance corpus (including malformed and forgeable inputs), a free evidence viewer, and a standalone verifier, all in the free tier.
 - A public, reproducible attack corpus scores the detections instead of a vendor claim, and the README's mode table states plainly what each preset lets through.
 - The free tier is the whole security engine (detection, enforcement, containment, the seven-source kill switch, receipts, and verifiers); the paid tiers add named-agent operations and fleet governance.
 - MCP control is deeper than a gateway's: tool policy before execution, session binding, binary integrity manifests, per-agent MCP budgets (total calls, retries, loop detection, wall-clock duration), and A2A card-poisoning detection.
@@ -49,18 +49,19 @@ Its own benchmark page reads 268 test cases across 18 attack categories in the p
 ## Cautions
 
 - It only sees traffic that crosses it: a tool that ignores proxy settings bypasses it unless sandbox, host containment, or network policy closes the direct route, and the README says so.
-- The operator holds the signing key, so a keyholder can fabricate a clean chain; operator-independent evidence needs Rekor anchoring with pinned log keys, and the receipt specification calls that end-to-end path still being proven.
+- The operator holds the signing key, so a keyholder can fabricate a clean chain; operator-independent evidence needs Rekor anchoring with pinned log keys, and the receipt specification states that the local anchor backend is not operator-independent, so evidence outside the operator's own log rests on the Rekor path.
 - HTTPS inside CONNECT tunnels is scanned only under TLS interception with a trusted local CA; passthrough tunnels are checked at hostname level only, and the balanced preset lets formatless, encoded, or split data pass.
 - The governance plane (Conductor: signed policy distribution, enrollment, remote kill, rollback, decision replay) is Enterprise under ELv2, and the operator dashboard's agent views are Pro, so fleet governance is a purchase.
 - Workload-identity appraisal (AARP/SVID) is verifier-side only today, with no live allow or deny decision bound to it.
 - A nine-month-old project with 39 stable releases, six advisories, a fresh owning organization, and one dominant author means pinning versions and reading advisories is part of running it.
-- No adversarial third-party review exists; the independent write-ups are descriptive, and the one caution-rated evaluation read this run was read through a search extract behind a site wall.
+- No adversarial third-party review exists; the independent write-ups are descriptive, and the one caution-rated evaluation was read through a search extract at creation, its site answering 403 again on 2026-12-07.
 
 ## Pricing
 
 Community is free under Apache-2.0: the full security engine with one default security profile, no account, no telemetry.
 Pro is a founding offer at $49 per month (list $99 per month or $490 per year), grandfathered for life for the first 50 customers, adding named security profiles with separate policies, budgets, and audit trails, the operator dashboard, per-agent baselines, and per-agent sandbox overrides, with a 30-day free trial.
 Enterprise is priced by on-ramp as of 2026-11-29: a $5,000 sixty-day evaluation credited toward year one if signed within 30 days, or a $15,000 year-one design-partner tier, adding the Conductor fleet control plane, the signed evidence sink, and mTLS follower enrollment under ELv2.
+Assess is a separate annual license at $999 per year as of 2026-12-07 that works with any tier: `pipelock assess` runs against the deployment and returns a full security assessment with server-specific findings, remediation guidance, and an offline-verifiable attestation and badge that the free verifier re-checks.
 
 ## Price history
 
@@ -69,6 +70,7 @@ Enterprise is priced by on-ramp as of 2026-11-29: a $5,000 sixty-day evaluation 
 | 2026-11-29 | Community | Introduced at $0, Apache-2.0 core | https://pipelab.org/pricing/ |
 | 2026-11-29 | Pro | Recorded at $49/month founding offer ($99/month list, $490/year) | https://pipelab.org/pricing/ |
 | 2026-11-29 | Enterprise | Recorded at $5,000 for a 60-day evaluation and $15,000 year one | https://pipelab.org/pricing/ |
+| 2026-12-07 | Assess | Recorded at $999/year as a separate license working with any tier (first read on the pricing page, now titled Free, Pro, and Assess plans) | https://pipelab.org/pricing/ |
 
 ## Compared to
 
@@ -85,6 +87,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 
 - 2026-11-29 - Created from the coordinator handoff (the revived ai-for-developers list routed it here), profiling the Apache-2.0 agent egress firewall with its signed action receipts and the public agent-egress-bench corpus, with the receipt specification's keyholder limit and the fresh-organization and advisory record as the critical angles.
 - 2026-12-03 - No release past v3.8.0; the default branch pushed 2026-12-03 with an opt-in sending of derived context categories to checkers, checker outcomes printed to stderr in sandbox and MCP scan, and test stabilization; the counters refreshed (9 open issues and pull requests as of 2026-12-03).
+- 2026-12-07 - First full rotation re-verification: every cited URL re-fetched (the debono.co.jp evaluation 403 again, the pricing page, benchmark page, receipt specification, README, comparison document, Help Net Security article, and the zero-relevant-story Hacker News search all live and re-grounded), the six advisories (one high, three medium, two low) and the 39 stable releases among the 40 most recent unchanged; the pricing page now titled Free, Pro, and Assess plans and carrying a separate Assess license at $999 per year, recorded in Pricing and the price history; the verifier languages named (Go, TypeScript, Rust, Python) and the receipt-specification caution re-grounded on its line that the local anchor backend is not operator-independent, the still-being-proven wording no longer on the page; the Status counters refreshed to 6 open issues and pull requests with the default branch pushed 2026-12-07 (#2390).
 
 ## See also
 
@@ -98,7 +101,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 
 - https://github.com/pipelab-org/pipelock - README: modes, scanner pipeline, MCP wrapping, containment, receipts, Conductor, license split
 - https://pipelab.org/pipelock/ - the product overview: the privileged and untrusted zones, MCP controls, enforcement framing
-- https://pipelab.org/pricing/ - the Community, Pro, and Enterprise tiers with their prices as of 2026-11-29
+- https://pipelab.org/pricing/ - the Community, Pro, Enterprise, and Assess tiers with their prices as of 2026-11-29 (Assess read 2026-12-07)
 - https://pipelab.org/learn/action-receipt-spec/ - the receipt specification and its trust limits (a keyholder can fabricate a clean chain)
 - https://pipelab.org/gauntlet/results/ - the agent-egress-bench public results (268 cases, 18 categories, snapshot 2026-10-02)
 - https://github.com/pipelab-org/pipelock/blob/main/docs/bypass-resistance.md - the evasion classes handled and not handled
@@ -107,5 +110,5 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 - https://github.com/pipelab-org/pipelock/releases - v3.8.0 (2026-11-10) and the stable release record
 - https://github.com/pipelab-org/pipelock/security/advisories - the six published advisories as of 2026-11-29
 - https://www.helpnetsecurity.com/2026/05/04/pipelock-open-source-ai-agent-firewall - independent coverage of the capability-separation design
-- https://debono.co.jp/media/pipelock-agent-egress-kensa - the caution-rated third-party evaluation (403 to every fetch this run, read through a search extract)
+- https://debono.co.jp/media/pipelock-agent-egress-kensa - the caution-rated third-party evaluation (403 to every fetch at creation and again on 2026-12-07, read through a search extract)
 - https://hn.algolia.com/api/v1/search?query=pipelock&tags=story - the zero-story community-footprint check as of 2026-11-29

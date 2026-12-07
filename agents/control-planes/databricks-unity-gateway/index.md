@@ -1,9 +1,9 @@
 ---
 title: Databricks Unity Gateway
 created: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-plane, governance, mcp, enterprise]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-plane, governance, mcp, enterprise]
 readability: 3
 audience_notes: >
   Platform engineers who already run Databricks and need one governed door for every model call and MCP tool call their agents make.
@@ -25,10 +25,10 @@ Guardrails cover PII detection and redaction, content safety, prompt-injection d
 
 Active and strategic: this is a core Databricks product line, documented across all three clouds, with the April 2026 announcement naming coding agents (Cursor, Codex, Claude Code) as governed callers and general availability following on August 4, 2026, with Databricks reporting thousands of customers including Rivian, Asana, and Edmunds.
 **The gap to know is that coverage is uneven at the edges: rate limits do not apply to `ai_query` batch inference workloads (usage tracking only), guardrails evaluate only the input of embedding requests and do not apply to Agent Services, and the platform is unavailable on AWS GovCloud and Azure Government.**
-Output guardrails now cover streaming, in Beta (service-policies reference, read 2026-12-05).
+Output guardrails now cover streaming, in Beta (service-policies reference, read 2026-12-07).
 Streaming evaluation is the default output check on chat-style streaming requests and runs in overlapping windows with a bounded lookback, so text already released cannot be recalled after a denial or an evaluation error.
-The gateway itself is generally available, and service policies were still in Beta on the docs, agent services still in Beta on their registration page (registration and permissions only, since a registered agent service cannot be called during the beta), and Smart Routing still in Beta on the GA post as of 2026-12-05; the LLM-judge guardrails and the OpenAI-compatible unified API were beta at the April announcement.
-The ai_query rate-limit gap rests on a Databricks employee's accepted forum answer of 2025-10-09, still live on 2026-12-05, since the rate-limits docs page, reworked 2026-12-03, no longer carries the batch-inference limitation sentence in the text a scripted fetch returns.
+The gateway itself is generally available, and service policies were still in Beta on the docs, agent services still in Beta on their registration page (registration and permissions only, since a registered agent service cannot be called during the beta), and Smart Routing still in Beta on the GA post as of 2026-12-07; the LLM-judge guardrails and the OpenAI-compatible unified API were beta at the April announcement.
+The ai_query rate-limit gap rests on a Databricks employee's accepted forum answer of 2025-10-09, still live on 2026-12-07, since the rate-limits docs page, reworked 2026-12-03, no longer carries the batch-inference limitation sentence in the text a scripted fetch returns.
 
 ## Strengths
 
@@ -72,6 +72,7 @@ Not for multi-cloud agent fleets, for batch-inference-heavy workloads that need 
 - 2026-11-21 - Rotation re-verification: all eight references re-fetched live, the GA date (2026-08-04) and the service-policies Beta status re-confirmed on the GA post and the setup guide, the ai_query rate-limit gap re-confirmed on the solved vendor-forum thread (browser user agent again), and the announcement, docs hub, rate-limit guide, Azure mirror, and third-party guide unchanged; no drift.
 - 2026-12-05 - Full rotation re-verification: all eight references re-fetched live, the GA date and the service-policies Beta status re-confirmed on the docs, Smart Routing re-confirmed in Beta on the GA post, the ai_query rate-limit gap re-grounded on the vendor-forum thread (read through a second fetcher), and the rate-limits docs page, reworked 2026-12-03, no longer carrying the batch-inference limitation sentence in the text a scripted fetch returns; the agent services beta state, the streaming and embeddings guardrail limits, and the GovCloud absence were not re-read and rest on their 2026-10-31 and earlier reads.
 - 2026-12-05 - Rotation residual closed: the GovCloud absence re-confirmed on the third-party guide fetched in full, the streaming and embeddings guardrail limits re-grounded on the service-policies reference (streaming evaluation is in Beta and covers chat-style streaming requests, embeddings get input checks only, and policies do not apply to Agent Services, which replaces the earlier reading that output guardrails skipped streaming), and the agent services Beta state re-grounded on their registration page; Status and Cautions reworded and two references added.
+- 2026-12-07 - Full rotation re-verification: all ten references re-fetched live (the vendor forum serving a browser user agent again) and their claims re-grounded: the April 15, 2026 announcement with on-behalf-of execution, the August 4, 2026 general availability with Smart Routing in Beta, the service-policies page (updated 2026-12-02) with streaming evaluation in Beta, embedding input checks only, and no policies on Agent Services, the agent services Beta with no runtime invocation, the rate-limits page still without the batch-inference sentence, the ai_query gap on the accepted Databricks employee answer of 2025-10-09, and the GovCloud absence on the third-party guide; no drift.
 
 ## See also
 
@@ -91,5 +92,5 @@ Not for multi-cloud agent fleets, for batch-inference-heavy workloads that need 
 - https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/ - the Azure Databricks mirror confirming cross-cloud documentation
 - https://community.databricks.com/t5/generative-ai/ai-query-not-affected-by-ai-gateway-s-rate-limits/td-p/134257 - the vendor-forum confirmation that ai_query batch inference gets usage tracking only, fetched 2026-10-16 with a Databricks employee's answer on record (the page 403s to plain curl but serves a full browser user agent)
 - https://datapao.com/blog/databricks-unity-ai-gateway - the third-party 2026 guide grounding the regional limits, the GovCloud absence, and the contextual service policies (moved from datapao.com/databricks-unity-ai-gateway/, which now redirects here; re-fetched 2026-11-08)
-- https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies - the service-policies reference (updated 2026-12-02, read 2026-12-05): streaming evaluation in Beta, embedding input checks only, and the services policies skip, Agent Services among them
-- https://docs.databricks.com/aws/en/ai-gateway/agent-services - the agent services registration page (updated 2026-09-11, read 2026-12-05): Agent services in Beta, with registration and permissions only and no runtime invocation
+- https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies - the service-policies reference (updated 2026-12-02, read 2026-12-07): streaming evaluation in Beta, embedding input checks only, and the services policies skip, Agent Services among them
+- https://docs.databricks.com/aws/en/ai-gateway/agent-services - the agent services registration page (updated 2026-09-11, read 2026-12-07): Agent services in Beta, with registration and permissions only and no runtime invocation

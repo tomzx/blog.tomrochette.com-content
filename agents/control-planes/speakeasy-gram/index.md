@@ -1,7 +1,7 @@
 ---
 title: Speakeasy Gram
 created: 2026-11-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, policy-enforcement, audit, enterprise, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The vendor holds SOC 2 Type II and ISO 27001 certifications and publishes GDPR, 
 
 ## Status
 
-Active and vendor-backed: 277 stars and 36 forks as of 2026-11-05 with 241 open issues as of 2026-12-05, created 2025-08-06, pushed 2026-12-04 off the default branch, whose newest commit stays 2026-11-29, with the release train moving through server@2.45.0 (2026-11-27) to server@2.47.0 with dashboard@0.159.0 and admin@0.15.0 (2026-11-29).
+Active and vendor-backed: 277 stars and 36 forks as of 2026-11-05 with 241 open pull requests and no open issues by the search API as of 2026-12-07, created 2025-08-06, pushed 2026-12-07 off the default branch, whose newest commit stays 2026-11-29, with the release train moving through server@2.45.0 (2026-11-27) to server@2.47.0 with dashboard@0.159.0 and admin@0.15.0 (2026-11-29) and hooks@0.3.59 (2026-12-06).
 Three governance-material changes landed in the 2.35 to 2.36 train and the 2.39 one: hosted MCP servers are now reached only through their endpoints, with legacy toolset-alias addresses turned off and access tokens scoped to the server they were issued for (server@2.35.0); the processes that handle OAuth credentials refuse to start without organization encryption enabled outside local and test environments (server@2.35.0); and access requests are now stored and decided, so a requester's pending request lands as a record an organization administrator approves as a temporary grant or denies, with the outcome delivered through Slack DM cards and the requester notified by DM (server@2.39.0, beside paginated and searchable `keys.list`).
 **The gateway shipped as a pivot: Hacker News saw Gram launch on 2025-09-09 as an open-source platform to create, curate, and host MCP servers (20 points, 2 comments), and a third-party governance wiki places the gateway's general availability in March 2026 with the control-plane framing, after Speakeasy concluded building servers was not the hardest problem.**
 MoonPay is the named production customer, with the vendor claiming 60,000 agent sessions governed per week, though the same third-party profile cautions that homepage logos may date from the SDK-generation business rather than the control plane.
@@ -87,6 +87,7 @@ Not for teams that need an OSI-approved license, a lightweight local gate on one
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the README, the repo and releases APIs, the pricing page with its rates unchanged, the llms-full product pages, the HN launch thread, and the skeptical governance wiki entry); the release train moved through server@2.41.0 (2026-11-23: refusals under upstream auth enforcement are listed on the agent's or person's Permissions tab and readable through the Platform MCP list_agent_authorization_checks tool, and a personal connection its owner attached to an agent serves that agent whoever issued its API key while all three live policies must still allow it) to server@2.42.0 (2026-11-24: the mcpConnectionHealth API behind a flag, with connection logs, sign-in and renewal summaries, and refused-at-sign-in apps); the counters refreshed (272 open issues, pushed 2026-11-25).
 - 2026-11-27 - The release train moved through server@2.43.0 (2026-11-25) and server@2.44.0 (2026-11-26) to server@2.45.0 with dashboard@0.157.1 and admin@0.14.3 (2026-11-27): each intent-policy analysis is now recorded, publishing every judged tool call as a gram.intentpolicy.v1.Assessment event that `gram streams` writes to the lake as daily-partitioned Parquet without tool arguments, and a risk policy evaluate grant naming a server is refused on save because a policy's audience is the same on every server; the counters refreshed (269 open issues, pushed 2026-11-27).
 - 2026-12-03 - No release past server@2.47.0, dashboard@0.159.0, and admin@0.15.0 (2026-11-29); the default branch's newest commits (2026-11-29) add the Claude confidential client to the CIMD known clients, plugin repository bindings, and an issuer redirect host allowlist, with the 2026-12-03 repository push landing off main; the counters refreshed (258 open issues as of 2026-12-03).
+- 2026-12-07 - Release train moved to hooks@0.3.59 (2026-12-06, a PKCE sign-in build per its one-line notes) with server@2.47.0, dashboard@0.159.0, and admin@0.15.0 holding (2026-11-29); the repository pushed 2026-12-07 off the default branch, whose newest commit stays 2026-11-29, and the open counter corrected to 241 pull requests and no open issues by the search API.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Autoloop
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, scheduling, approvals, event-sourcing, cli-agents, open-source]
 readability: 3
@@ -24,8 +24,8 @@ It is made by KKKKhazix (the copyright line reads 数字生命卡兹克), docume
 
 ## Status
 
-Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-05, and v1.11.5 (2026-12-05) the latest of 42 releases since v1.0.0 (2026-11-03), with v1.11.0 through v1.11.5 shipped between 2026-11-30 and 2026-12-05.
-Issues read 1 open and 94 closed as of 2026-12-05 by the search API, with 1 open pull request beside them.
+Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-07 (the review.command risk-level deprecation, #483), and v1.12.0 (2026-12-07) the latest of 44 releases since v1.0.0 (2026-11-03), with v1.11.0 through v1.12.0 shipped between 2026-11-30 and 2026-12-07.
+Issues read 0 open and 95 closed as of 2026-12-07 by the search API, with 5 open pull requests beside them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KKKKhazix/agent-autoloop&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for teams that need roles and isolation, anyone who needs tool-call-level en
 ## Changes
 
 - 2026-12-05 - Created from the coordinator handoff (the agent-clients walk routed it here as the alternative to a harnesses seat), profiling the MIT kernel with its dispatch boundary, zero-cost suspension, and hop circuit breaker, with the cooperative approval gate, the missing isolation, and the maker-audience footprint as the critical angles.
+- 2026-12-07 - Release train moved through v1.11.6 (2026-12-06: conditional GitHub polling in the delivery plugin, draft pull requests marked ready before review by default, an optional low_risk review policy) to v1.12.0 (2026-12-07: delivery review produces a high, medium, low risk list and no longer approves or rejects, the lead developer answering every high and medium finding with a handling line, ordinary changes settling in one round with no third round); the Status counters refreshed to 44 releases and 0 open issues with 5 open pull requests.
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for teams that need roles and isolation, anyone who needs tool-call-level en
 - https://github.com/KKKKhazix/agent-autoloop/blob/main/LICENSE - the MIT terms and the copyright line
 - https://api.github.com/repos/KKKKhazix/agent-autoloop - stars, forks, license, creation and push dates as of 2026-12-05
 - https://api.github.com/search/issues?q=repo%3AKKKKhazix%2Fagent-autoloop%20type%3Aissue%20state%3Aopen - the 1 open issue of 2026-12-05, read through the issues-only search
-- https://github.com/KKKKhazix/agent-autoloop/releases - v1.0.0 (2026-11-03) through v1.11.5 (2026-12-05), with the v1.11.0 delivery-review change
+- https://github.com/KKKKhazix/agent-autoloop/releases - v1.0.0 (2026-11-03) through v1.12.0 (2026-12-07), with the v1.11.0 and v1.12.0 delivery-review changes
 - https://api.github.com/repos/KKKKhazix/agent-autoloop/contributors - 48 contributors and the maker's 179 of 320 commits as of 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=agent-autoloop&tags=story - the zero-story community-footprint check as of 2026-12-05
 - https://x.com/Khazix0918/status/2117776745688646139 - the maker's launch post on X

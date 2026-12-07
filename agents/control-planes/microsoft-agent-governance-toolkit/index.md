@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It is published under the Microsoft organization, but the team states an intent 
 
 ## Status
 
-Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 194 open issues as of 2026-12-05 and the default branch's latest commit still on 2026-12-03, the 2026-12-04 repository push landing off main (an agent-os fix passing OpenAI Agents tool arguments to policy, after dependency bumps), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
+Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 196 open issues and pull requests (66 issues by the search API) as of 2026-12-07 and the default branch's latest commit still on 2026-12-03, the 2026-12-04 and 2026-12-07 repository pushes landing off main (an agent-os fix passing OpenAI Agents tool arguments to policy, after dependency bumps), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 - 2026-11-25 - No release past v4.1.0; the default branch pushed 2026-11-24 on dependency bumps; the counters refreshed (187 open issues).
 - 2026-11-29 - Full rotation re-verification: every cited URL re-fetched and live (the README, the launch post, and the April 2026 critique unchanged), no release since v4.1.0 with PyPI at 4.1.0, the default branch's latest commit still 2026-11-24 on dependency bumps, and the counters refreshed (194 open issues).
 - 2026-12-03 - No release past v4.1.0; the default branch pushed 2026-12-01 and 2026-12-03 with dependency bumps and an agent-os fix passing OpenAI Agents tool arguments to policy; the counters refreshed (192 open issues as of 2026-12-03).
+- 2026-12-07 - No release past v4.1.0 and the default branch unchanged since the 2026-12-03 agent-os fix (#4685); the repository pushed 2026-12-07 off main again, and the open counters read 196 issues and pull requests, 66 of them issues.
 
 ## See also
 
