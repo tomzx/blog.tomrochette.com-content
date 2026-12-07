@@ -35,7 +35,7 @@ The default branch moved on (November 27 to 29, unreleased, server-v0.0.9 the la
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=supermemoryai/supermemory&type=date&legend=top-left" />
 </picture>
 
-The npm SDK pulled 590,683 downloads in the trailing month (2026-10-09 to 2026-11-08) and the SDK lines moved to a 5.x major in one day: npm at 5.0.2 and PyPI at 5.0.0 (uploaded 2026-10-06, after three release candidates), up from 3.62.0, and the self-host server line published server-v0.0.9 on 2026-10-12.
+The npm SDK pulled 970,825 downloads in the trailing month (2026-11-07 to 2026-12-07, as of 2026-12-07, up from 590,683 for 2026-10-09 to 2026-11-08) and the SDK lines moved to a 5.x major in one day: npm at 5.0.2 and PyPI at 5.0.0 (uploaded 2026-10-06, after three release candidates), up from 3.62.0, and the self-host server line published server-v0.0.9 on 2026-10-12.
 Main-branch fixes since (2026-10-28 to 11-02, pending release) enforce agent and task read permissions in memory-core, expose the dreaming status over MCP, require finite transport timeouts in the Python SDK, patch the Next.js RCE and MCP SDK advisories, unblock production deploys, and point the hosted MCP at the v5 namespace graph feed for memory-graph reads.
 The hosted platform claims 1T+ tokens processed per month and tens of millions of end users (vendor figures).
 The community record is thin for the star count: its largest Hacker News story threads sit at 5 points or fewer, and the README's three first-place benchmark claims have not been independently replicated in any source I could verify, though a competing project's preliminary run (below) tested it and published a worse-than-claimed number.
@@ -108,6 +108,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-03 - Volatile re-verification: no release after server-v0.0.9; the December 1-to-2 default-branch movement is docs redirects for 404ing URLs, the PostHog MCP and Node SDK upgrades, and `add_memory` marked as a non-destructive save in the MCP server (#1949); the hosted plans re-read unchanged (Free $0 with $5 of usage, Pro $19, Max $100, Scale $399 per month); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Volatile re-verification: no release after server-v0.0.9; recorded the pending December 4-to-5 default-branch batch (the v5 API docs, llms.txt, skill, and the Cartesia, LiveKit, and OpenAI Python packages on v5, the namespace accepted in the Agent Framework and Pipecat integrations, and the MCP revocation and document-passage fixes); the push date refreshed to 2026-12-05.
 - 2026-12-07 - Volatile re-verification: no release after server-v0.0.9; recorded the pending December 5-to-6 batch (namespace accepted in Agent Framework and Pipecat with namespace docs for Eve and Hermes, OAuth tokens refused once their grant is revoked, tool-call analytics limited to tool calls with the failure reason recorded); the push date refreshed to 2026-12-06.
+- 2026-12-07 - Rotation claim-level re-read: the README's three benchmark claims, the plugin list (Claude Code, Muse Code, Cursor, Codex, OpenCode, OpenClaw, Hermes), the SMFS token figures, and the Hacker News footprint (top tool-related threads at 5 points or fewer) re-read unchanged; trailing-month npm downloads refreshed to 970,825 (2026-11-07 to 2026-12-07).
 
 ## See also
 
@@ -123,7 +124,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - https://raw.githubusercontent.com/supermemoryai/supermemory/main/README.md - engine architecture, local mode, benchmark claims, MemoryBench, plugin and MCP surfaces
 - https://supermemory.ai/pricing - the four hosted plans, the Enterprise custom tier, the startup program, and SM-token metering rates, re-verified unchanged 2026-10-18
 - https://supermemory.ai - platform claims (1T+ tokens per month, 187ms median recall) and the benchmark figure positioning
-- https://api.npmjs.org/downloads/point/last-month/supermemory - 510,440 trailing-month SDK downloads (2026-09-10 to 2026-10-09), fetched 2026-10-11
+- https://api.npmjs.org/downloads/point/2026-11-07:2026-12-07/supermemory - 970,825 trailing-month SDK downloads (2026-11-07 to 2026-12-07), fetched 2026-12-07; 510,440 for 2026-09-10 to 2026-10-09 at the creation read
 - https://pypi.org/pypi/supermemory/json - Python SDK 5.0.0 (2026-10-06), the record of the 3.62-to-5.0 jump
 - https://news.ycombinator.com/item?id=48995181 - the CodeAlmanac thread carrying the one independent LoCoMo datapoint (Supermemory 47.6 percent at a 2k budget)
 - https://arxiv.org/abs/2602.08316 - SWE-ContextBench: the independent four-framework comparison where Supermemory performs best overall (55.95 fail-to-pass, 30.30 resolution)

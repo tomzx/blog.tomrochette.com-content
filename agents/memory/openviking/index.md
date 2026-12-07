@@ -17,7 +17,7 @@ OpenViking is Volcengine (ByteDance)'s context database for AI agents, AGPL-3.0 
 
 ## What it is
 
-An open-source server under the volcengine GitHub organization, deployable self-hosted (Docker, a one-click Railway template) or as a documented enterprise private deployment, with an npm CLI (@openviking/cli), Python and Go SDKs, an MCP server for cross-session read and write, and a browser Studio demo.
+An open-source server under the volcengine GitHub organization, deployable self-hosted (Docker, a one-click Railway template), as a documented enterprise private deployment, or as the Managed SaaS the README's commercial-editions section describes (Volcano Engine hosts and operates it with Personal and Enterprise plans, and BytePlus hosts it in Asia Pacific from Johor, as of 2026-12-07), with an npm CLI (@openviking/cli), Python and Go SDKs, an MCP server for cross-session read and write, and a browser Studio demo.
 Context is organized in three layers per directory: an L0 abstract, an L1 overview, and the L2 source, so agents scan cheap summaries before loading full content.
 The three context types are resources (documents and code), memories (user preferences and experience), and agent skills, each addressable by `viking://` URI.
 Documented agent integrations, as the documentation index read on 2026-12-05, cover the shared-flow coding hosts Claude Code, Codex (also the TraeCode CLI), Cursor, TRAE, the CodeBuddy Code CLI (v0.5.3), Qoder CLI, GitHub Copilot, ZCode, Kimi Code, Antigravity (app and agy CLI, added 2026-11-16, shipped in v0.5.6), OpenCode, and DeepSeek Harness (Desktop support landed 2026-10-27), plus a second group of OpenClaw, Hermes, pi, LangChain and LangGraph, and community plugins; the GitHub Copilot host was added to the shared agent-hook flow on 2026-12-03 and is documented ahead of an engine release after v0.5.7.
@@ -73,7 +73,7 @@ Latest release v0.5.8 (December 7, PyPI in sync at 0.5.8 as of 2026-12-07, with 
 
 ## Pricing
 
-Pricing does not apply beyond the free open-source server (AGPL-3.0, self-hosted or via the Railway template) and its client packages (Apache-2.0 since 2026-12-02) and an enterprise private-deployment engagement with no published price, as of 2026-10-07.
+Pricing does not apply to the free open-source server (AGPL-3.0, self-hosted or via the Railway template) and its client packages (Apache-2.0 since 2026-12-02), and the enterprise private-deployment engagement has no published price, as of 2026-10-07; the README's commercial-editions section, present as of 2026-12-07, names Personal and Enterprise plans for Volcano Engine's Managed SaaS and points to the service documentation for plans and limits, whose prices I did not read this run.
 
 ## Compared to
 
@@ -118,6 +118,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-05 - Recorded react@0.4.0 (December 4, the React UI package on Arco Design with its own i18next instance, a host migration for React UI users) and the pending December 4-to-5 default-branch batch (gateway compaction, model-list, token-counting, and Codex exec fixes, live-context read and write separation, serialized directory index commits); rotation liveness pass over every cited URL; the push date refreshed to 2026-12-05.
 - 2026-12-05 - Rotation claim-level re-read: the documentation figure re-read with its method (the sitemap lists 323 locations as of 2026-12-05, 161 English pages each mirrored in Chinese, where the 2026-10-07 creation read counted 108) and the integration index re-read, widening the documented set to TRAE, Qoder CLI, GitHub Copilot, ZCode, Kimi Code, OpenClaw, pi, and the LangChain and LangGraph adapters.
 - 2026-12-07 - Recorded v0.5.8 (December 7, PyPI in sync at 0.5.8, with cli 0.5.5 and python-sdk 0.1.23 as same-day release objects without notes, openviking-sdk on PyPI in sync at 0.1.23): gateway upstream order, failover, and per-model cost estimates, streaming OVPack export and import with v3 multi-part bundles (CLI peak memory about 31 MB instead of 703 MB on a 300 × 1MB backup), and every agent plugin on one shared flow with GitHub Copilot CLI added through `--harness copilot`; recorded the pending December 7 batch (11 commits: pgvector lock and write-capacity fixes, scheduled-task ownership in compile, whitespace URIs unified to underscores, a BrowseComp-Plus RAG evaluation adapter); the push date refreshed to 2026-12-07.
+- 2026-12-07 - Rotation claim-level re-read: the README's viking:// model, context layers, and deployment paths, the documentation index's host list, the 323-location sitemap, LICENSING.md, the single Hacker News thread, and both PyPI records re-read unchanged (openviking 0.5.8 and openviking-sdk 0.1.23, Apache-2.0); recorded the README's commercial-editions section (Volcano Engine's Managed SaaS with Personal and Enterprise plans, BytePlus hosting in Asia Pacific), unrecorded until now, in What it is, Pricing, and the matrix pricing cell, with the plan prices left unread this run.
 
 ## See also
 
@@ -140,7 +141,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.6 - the v0.5.6 release notes (2026-11-24)
 - https://hn.algolia.com/api/v1/items/47365646 - the single HN thread (2 points, 2026-03-13), the thin-discussion record
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.7 - the v0.5.7 release notes (2026-12-01)
-- https://pypi.org/pypi/openviking/json - the PyPI record, 0.5.7 as of 2026-12-03
+- https://pypi.org/pypi/openviking/json - the PyPI record, 0.5.8 as of 2026-12-07 (0.5.7 at the 2026-12-03 read)
 - https://pypi.org/pypi/openviking-sdk/json - the SDK's PyPI record, 0.1.22 uploaded 2026-12-02 with the license Apache-2.0
 - https://github.com/volcengine/OpenViking/blob/main/LICENSING.md - the directory-level license map written by #8783: AGPL-3.0 by default, Apache-2.0 for `sdk/`, `agent-plugins/`, `examples/`, the LangChain adapter, and the Rust and npm CLIs, read 2026-12-03
 - https://github.com/volcengine/OpenViking/releases/tag/python-sdk@0.1.22 - the python-sdk 0.1.22 release (published 2026-12-02, no notes)
