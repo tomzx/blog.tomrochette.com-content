@@ -1,7 +1,7 @@
 ---
 title: AntOmniEvo
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
 readability: 3
@@ -24,7 +24,7 @@ Per-scenario Agent Skills drive the experiment setup through your coding agent, 
 
 ## Status
 
-Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 74 commits on the default branch from September 15 to November 17 (the newest a proposer fix recording empty artifact additions and deletions, merged November 17), last pushed 2026-11-17, 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
+Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 74 commits on the default branch from September 15 to November 17 (the newest a proposer fix recording empty artifact additions and deletions, merged November 17), last pushed 2026-12-06, when the lead author pushed a commit touching the RAG-pipeline example and the proposer configuration to main (dfb42d9) and restored the November 17 head about a minute later, leaving those 74 commits unchanged (events API, read 2026-12-07), 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
 Six contributors appear in the list, jacklv111 holding 59 of the commits.
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
 The companion repository for the paper's experiment scripts, before-and-after artifacts, and datasets (ant-research/AntOmniEvoDatasetsAndScripts) carried 0 stars, no license, and no description at this reading, pushed 2026-11-05.
@@ -70,6 +70,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository's 2026-12-06 pushed_at traced through the events API to a commit pushed to main and restored to the November 17 head about a minute later, so the default branch's 74 commits are unchanged, and the open count re-read at one issue.
 
 ## See also
 
@@ -81,12 +82,13 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 
 ## References
 
-- https://api.github.com/repos/ant-research/AntOmniEvo - repository: 1,242 stars, 129 forks, 1 open issue, created 2026-09-15, pushed 2026-11-17, Apache-2.0, Python, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvo - repository: 1,242 stars, 129 forks, 1 open issue, created 2026-09-15, pushed 2026-12-06 (a main push restored to the 2026-11-17 head the same minute, see the events line), Apache-2.0, Python, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/ant-research/AntOmniEvo/readme - the README: the division of labor, the tunable artifact forms, the skills and docs tables, the paper link, and the license (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/ant-research/AntOmniEvo/commits?per_page=100 - the 74 default-branch commits from 2026-09-15 to 2026-11-17, the newest the proposer empty-artifact fix merged November 17 (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/ant-research/AntOmniEvo/contents/LICENSE - the Apache License 2.0 text (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/ant-research/AntOmniEvo/contributors?per_page=100 - six contributors: jacklv111 at 59 commits, WaveLi123 at 5 (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/ant-research/AntOmniEvoDatasetsAndScripts - the companion repository for the paper's scripts, artifacts, and datasets: 0 stars, no license, pushed 2026-11-05 (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/ant-research/AntOmniEvoDatasetsAndScripts - the companion repository for the paper's scripts, artifacts, and datasets: 0 stars, no license, pushed 2026-11-05 (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
+- https://api.github.com/repos/ant-research/AntOmniEvo/events?per_page=100 - the 2026-12-06 push pair on main: a new head pushed at 00:08:56 UTC and restored to the November 17 merge commit at 00:10:06 UTC (fetched 200 through the authenticated API, 2026-12-07)
 - https://raw.githubusercontent.com/ant-research/AntOmniEvo/main/docs/when-to-use.md - the fit conditions and the three tunable-artifact forms (fetched 200, 2026-12-05)
 - https://arxiv.org/abs/2609.35855 - the Mara Chain paper's abstract page: submitted 2026-09-25, six authors, the stepping-stone refinement of rejected candidates, and the three benchmarks (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=AntOmniEvo&tags=story&hitsPerPage=6 - the zero-story footprint (fetched 200, 2026-12-05)

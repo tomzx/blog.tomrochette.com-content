@@ -25,7 +25,7 @@ It served as the official agent for the 2026 China Collegiate Computer Design Co
 
 ## Status
 
-Active: 4,714 stars as of 2026-10-15, 746 forks, created 2025-10-11, last push 2026-11-02 (a merged README overhaul: the project promotes DeepAnalyze.net and its sponsors, restores the 1080p 60fps promotional video, and swaps an unavailable CLI video for usage examples), as of 2026-11-11.
+Active: 4,714 stars as of 2026-10-15, 746 forks, created 2025-10-11, last push 2026-11-02 (a merged README overhaul, PR #131: the project promotes DeepAnalyze.net and its sponsors, restores the original promotional video, 1080p at 60 fps in the commit's title, and swaps an unavailable CLI video for usage examples), as of 2026-11-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ruc-datalab/DeepAnalyze&type=date&theme=dark&legend=top-left" />
@@ -73,6 +73,7 @@ Not for audit-sensitive analysis: the loop's only judge is the model that wrote 
 - 2026-11-11 - Rotation re-verification: refreshed the Hugging Face usage footprint (239 trailing-month downloads with the window rolled, likes steady at 93), re-fetched every cited URL with all live, and re-confirmed the repository quiet since the November 2 README overhaul.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched with all live, the repository still quiet since the November 2 README overhaul, and the Hugging Face usage footprint re-read flat (239 trailing-month downloads, 93 likes), recorded at its fresh fetch date per the flat-reading rule.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul, the Hugging Face usage footprint re-read at 179 trailing-month downloads and 90 likes (from 239 and 93), and the homepage caution corrected, since the page now carries its title, authors, and links filled in.
+- 2026-12-07 - Flag settled: the Status line's video wording now names the November 2 commit title it paraphrases (PR #131's one-line README diff swaps the hosted video asset link), and that commit joined the References.
 
 ## See also
 
@@ -85,6 +86,7 @@ Not for audit-sensitive analysis: the loop's only judge is the model that wrote 
 
 - https://github.com/ruc-datalab/DeepAnalyze - repository, README, task surface, deployment paths, and the ecosystem news timeline (fetched 200, 2026-10-25)
 - https://api.github.com/repos/ruc-datalab/DeepAnalyze - stars, forks, created and pushed dates, and the MIT license for the as-of status (fetched 200, 2026-10-25)
+- https://api.github.com/repos/ruc-datalab/DeepAnalyze/commits/1768ba9bd633338b5ff4966a47580ca566c81a3a - the November 2 commit titled "docs: restore original 1080p 60fps promotional video", inside PR #131, whose one-line README diff swaps the hosted video asset link (fetched 200 through the authenticated API, 2026-12-07)
 - https://arxiv.org/abs/2510.16872 - the paper: title, authors, October 19 2025 online date, curriculum-based agentic training, and the frontier-workflow-agents comparison claim (fetched 200, 2026-10-25)
 - https://huggingface.co/RUC-DataLab/DeepAnalyze-8B - the open weights page, 144 downloads last month (fetched 200, 2026-10-25)
 - https://huggingface.co/api/models/RUC-DataLab/DeepAnalyze-8B - the trailing-month downloads and likes usage footprint (179 downloads, 90 likes at the 2026-12-07 refresh, down from 239 and 93 on 2026-11-21) (fetched 200, 2026-10-25, 2026-11-11, 2026-11-21 and 2026-12-07)

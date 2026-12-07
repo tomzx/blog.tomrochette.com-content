@@ -50,7 +50,7 @@ A paper-configured workflow run costs about US$11 of API calls (45 Crow and 30 F
 - The result is cell-culture validation, with in vivo work explicitly still required; no therapy exists, and generality beyond one disease is asserted, not shown.
 - Finch scored 22.8 percent on an expert panel of 170 BixBench questions (47.9 percent on statistics, 15.3 percent on multi-step bioinformatics), so the analysis agent needs tight task framing.
 - The claims come from the nonprofit's own peer-reviewed paper, and Edison's Kosmos, the commercialized sibling, self-estimates 80 percent of its findings as accurate, a number nobody has checked from outside.
-- Peer review covers the paper, not the pace narrative; the Asimov Press profile records the founders themselves saying it is too early to know how good these systems are.
+- Peer review covers the paper, not the pace narrative; the Asimov Press profile records the founders themselves saying they will not know how good these models are until they are put in the lab and see what they come up with.
 
 ## Pricing
 
@@ -78,6 +78,7 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-11-11 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected) and every cited URL re-fetched, all live, with the HN reference re-grounded after its loose query stopped matching: the query=Robin multi-agent URL returns both cited threads (the 151-point preprint and the 18-point writeup, both May 20, 2025).
 - 2026-11-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live (the Nature article through its redirect).
 - 2026-12-07 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live, with the Nature article still reading volume 655, pages 497 to 505.
+- 2026-12-07 - Flag settled: the Asimov Press caution now carries the profile's own sentence (the founders will not know how good these models are until they are put in the lab and see what they come up with), which an earlier paraphrase rendered as "too early to know", and the reference line records the post date and the 2026-12-07 re-read.
 
 ## See also
 
@@ -92,5 +93,5 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - https://www.futurehouse.org/research/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system - the announcement: agent roster, the 2.5-month build, and the humans-execute-the-experiments disclosure (fetched 200, 2026-10-06)
 - https://github.com/Future-House/robin - repository license, stars, forks, and last push date for the status line (fetched via GitHub API, 2026-10-06)
 - https://www.futurehouse.org/about - org structure: nonprofit, philanthropic funding, the Edison Scientific spinout, and the Kosmos 80-percent self-estimate (fetched 200, 2026-10-06)
-- https://www.asimov.press/p/futurehouse - the independent profile: founders on evaluation limits and on engineering, not AI, being the hard part (fetched 200, 2026-10-06)
+- https://www.asimov.press/p/futurehouse - the independent profile (posted 2025-03-19): the founders on evaluation limits, in the sentence about not knowing how good the models are until they are in the lab, and on engineering, not AI, being the hard part (fetched 200, 2026-10-06 and 2026-12-07, the body read through the site's post API on the second date)
 - https://hn.algolia.com/api/v1/search?query=Robin%20multi-agent&tags=story&hitsPerPage=10 - the announcement footprint: the 151-point, 20-comment preprint thread and the 18-point, 4-comment writeup thread, both May 20, 2025 (fetched 200, 2026-11-11; re-grounded after the earlier query=FutureHouse URL stopped matching)

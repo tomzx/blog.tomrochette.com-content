@@ -1,7 +1,7 @@
 ---
 title: Hyperresearch
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, citation-verification]
 readability: 3
@@ -25,7 +25,7 @@ The repository is jordan-gibbs/hyperresearch, created 2026-04-09, MIT, and the s
 
 ## Status
 
-Active: 5,246 stars and 532 forks as of 2026-12-05, created 2026-04-09, last pushed 2026-12-03, 17 open issues, and a GitHub release train at v0.13.3 (November 16, 2026) four days after v0.13.2, the latest notes fixing `run verify` measuring mixed Chinese and English reports at about a third of their length (#71).
+Active: 5,246 stars and 532 forks as of 2026-12-05, created 2026-04-09, last pushed 2026-12-03, 21 open issues and pull requests by the repository API as of 2026-12-07 (nine issues and twelve pull requests by the search API, against 17 on 2026-12-05), and a GitHub release train at v0.13.3 (November 16, 2026) four days after v0.13.2, the latest notes fixing `run verify` measuring mixed Chinese and English reports at about a third of their length (#71).
 The community is one lead author with helpers: jordan-gibbs holds 75 of the commits, the next two contributors hold 22 and 18, and 28 people appear in the contributor list.
 The footprint is thin for the star count: one Hacker News story, a self-submission of 2026-04-29 at 2 points whose single comment is the author's own, claiming a DeepResearch Bench lead, and web results beyond GitHub that are skill and plugin directories (SkillsLLM, mcpchannel.ai, ClaudePluginHub, proskills.md) plus one third-party Facebook post.
 One directory page mirrors an earlier README that claimed the lead on the DeepResearch-Bench RACE leaderboard "benchmarked internally", which is the history behind today's DRACO claim.
@@ -57,7 +57,7 @@ The README carries its own criticism: the sample reports are hosted Deep runs ra
 ## Pricing
 
 The skill is free and MIT, and a local run costs your own model usage.
-The hosted workspace at hyperresearch.ai charges per report and by plan (as of 2026-12-05): a free trial of one Light report plus agent usage, Light reports at $9 (about 20 to 50 sources, 2,500 to 4,000 words, 30 to 40 minutes), Deep reports at $49 (about 200 to 300 sources, 3 to 5 hours), Pro at $20 a month (one Light report a month plus a usage allowance), and Max at $200 a month (10 Light and 3 Deep reports a month plus a larger allowance).
+The hosted workspace at hyperresearch.ai charges per report and by plan (as of 2026-12-07, unchanged from 2026-12-05): a free trial of one Light report plus agent usage, Light reports at $9 (about 20 to 50 sources, 2,500 to 4,000 words, 30 to 40 minutes), Deep reports at $49 (about 200 to 300 sources, 3 to 5 hours), Pro at $20 a month (one Light report a month plus a usage allowance), and Max at $200 a month (10 Light and 3 Deep reports a month plus a larger allowance).
 Every account starts with $5 of credit with no card, and a top-up is at least $10.
 
 ## Price history
@@ -83,6 +83,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the open count restated as 21 issues and pull requests by the repository API (nine issues and twelve pull requests, against 17 on December 5), and the hosted prices re-read unchanged.
 
 ## See also
 
@@ -94,7 +95,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 
 ## References
 
-- https://api.github.com/repos/jordan-gibbs/hyperresearch - repository: 5,246 stars, 532 forks, 17 open issues, created 2026-04-09, pushed 2026-12-03, MIT, default branch main (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/jordan-gibbs/hyperresearch - repository: 5,246 stars, 532 forks, 21 open issues and pull requests on 2026-12-07 (17 on 2026-12-05), created 2026-04-09, pushed 2026-12-03, MIT, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/jordan-gibbs/hyperresearch/readme - the README: the pipeline's audits, install routes, the vault, sample reports, the DRACO claim, the hosted tier, and the Codex announcement (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/jordan-gibbs/hyperresearch/releases?per_page=2 - the v0.13.3 (2026-11-16) and v0.13.2 (2026-11-12) notes; v0.13.3 fixes `run verify` measuring mixed Chinese and English reports short (#71) (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/jordan-gibbs/hyperresearch/contributors?per_page=100 - 28 contributors: jordan-gibbs at 75 commits, polonuim210 at 22, fduple at 18 (fetched 200 through the authenticated API, 2026-12-05)
