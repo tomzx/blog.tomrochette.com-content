@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-04
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-02, stars as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-06, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&theme=dark&legend=top-left" />
@@ -48,6 +48,8 @@ The default branch moved on (November 27, unreleased, v1.3.0 the latest release 
 The default branch moved on November 26 (unreleased on the main line): the Hermes plugin's v2.0.0 with Hermes system evals that run an unmodified Hermes Agent with the plugin installed from this checkout, a forked Claude Code session no longer re-saving its parent's history, the Bun-hosted plugin fixes (write-back after compaction among them), injected text following the config instead of repeating itself, Antigravity recall injected as a system message, Prime Agent 0.10+ support with 0.9 dropped, Codex reader memory with a Kimi session index and DSH v4 import, audio and video ingest on PyAV 19, and the docs site deploying from Vercel.
 The paper (arXiv 2512.12818, December 2025, with Virginia Tech's Naren Ramakrishnan among the authors) reports 91.4 percent on LongMemEval and 89.61 on LoCoMo; the live benchmark site claims 94.6 on LongMemEval-S, 92.0 on LoCoMo, and 64.1 on BEAM-10M as of 2026-10-07, and the README says Virginia Tech's Sanghani Center and The Washington Post independently reproduced the Hindsight numbers.
 The discussion footprint is thin for the size: a 4-point Show HN (December 2025), a self-posted 3-point star-milestone thread (April 2026), and a 2-point story (October 2026), so the 46k stars came through benchmark attention and ecosystem listings rather than public debate.
+
+The pending December 2-to-4 batch (unreleased as of 2026-12-07, no release after v1.3.1 with PyPI in sync at 1.3.1): the HindsightMemory capability for pydantic-ai with Pydantic AI 2.x support (#7202) and the pydantic-ai companion v0.5.0, keyset pagination for the memory scan and cursor walks for banks, observations, and the document list, a retain append keeping the stored chunks and re-cutting only the last one, and reflect leaving recall out of the prompt when the call does not offer it.
 
 ## Strengths
 
@@ -113,6 +115,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-12-01 - Volatile re-verification: no hindsight-api release after v1.3.0; recorded coding-agents v0.9.1 (December 1) fixing the v0.9.0 regressions (page scope ping-pong outside git, dsh tools outside opt-in), the reflect fix reading a Claude call sent as a JSON string, and the Coding Agents 0.9.0 blog post; the push date refreshed to 2026-12-01.
 - 2026-12-03 - Recorded v1.3.1 (December 2) and the org move: the repository now lives at hindsightai/hindsight (the vectorize-io address redirects) and the web addresses cut over to hindsight.ai on December 1, so the chart, the pricing links, and the References follow the new names; the release's knowledge-bank rerank option, the Hermes page tools, per-chat settings, and pre-compress checkpoint, retain's decision-versus-preference split, and `proof_count` recorded; the pricing page read at its new address states $5 of free credit for new accounts again (new Price history row); repaired the Status lead, which still named v1.3.0 as the latest release; the push date refreshed to 2026-12-02.
 - 2026-12-04 - Reference repointed to the npm client's current name: @vectorize-io/hindsight-client, the name the README's install line carries, at 1.3.1 (published 2026-12-02) with 297,829 trailing-month downloads (2026-11-03 to 2026-12-02); the @hindsightai/hindsight-client name the line cited answers package not found as of 2026-12-04.
+- 2026-12-07 - Volatile re-verification: no release after v1.3.1 (PyPI in sync at 1.3.1); recorded the pending December 2-to-4 batch (the HindsightMemory capability for pydantic-ai with Pydantic AI 2.x support and the pydantic-ai companion v0.5.0, keyset pagination for the memory scan and cursor walks for banks, observations, and documents, retain appends re-cutting only the last chunk, reflect leaving recall out when the call does not offer it); the push date refreshed to 2026-12-06.
 
 ## See also
 

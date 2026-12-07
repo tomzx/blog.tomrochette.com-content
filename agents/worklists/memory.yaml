@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-07
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-05
+    last_checked: 2026-12-07
 # 40 most recent digest lines here (208 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-05 | cross-category | a pricing toggle can leave the monthly price out of a page's condensed text, so the raw HTML is grepped for the per-month figure before a price is recorded as yearly-only | itsaplan.dev/pro rendered Team $240 a year and Pro $500 a year to the text fetcher while its plan cards and FAQ also carry $24 and $50 a month, read on 2026-12-05"

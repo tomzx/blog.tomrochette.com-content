@@ -1,7 +1,7 @@
 ---
 title: claude-mem
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, compression, open-source]
 readability: 3
@@ -32,7 +32,7 @@ Very large and fast: about 101.1k stars as of 2026-10-16, with 63,865 npm downlo
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=thedotmack/claude-mem&type=date&legend=top-left" />
 </picture>
 
-Created 2025-08-31, pushed 2026-12-05, latest tagged release v17.2.4 on 2026-12-04 with npm in sync at 17.2.4 as of 2026-12-05, and 508,737 npm downloads in the trailing month (2026-11-01 to 2026-11-30).
+Created 2025-08-31, pushed 2026-12-06, latest tagged release v17.2.4 on 2026-12-04 with npm in sync at 17.2.4 as of 2026-12-05, and 508,737 npm downloads in the trailing month (2026-11-01 to 2026-11-30).
 
 v17.2.1 (December 3) carries two critical fixes: observers are no longer revoked by a Claude login close to expiry (an observer had received the stored login as an environment token it could not refresh), and on Linux closing one session no longer kills the shared worker when Claude Code runs in a transient systemd user scope; it adds an off-by-default cap on injected observations per session (`CLAUDE_MEM_SEMANTIC_INJECT_MAX_PER_SESSION`), a backup restore that recovers observations the device synced after the snapshot, and per-session OpenAI-compatible endpoints.
 v17.2.2 (December 4) pauses every pending observation-media upload when the server refuses an account (HTTP 402, 403, or 409) instead of retrying each screenshot with its full body about once an hour, and its uninstall keeps a pre-set `CLAUDE_CODE_DISABLE_AUTO_MEMORY`.
@@ -170,6 +170,7 @@ Not for privacy-strict environments, anyone unwilling to run a local worker serv
 - 2026-12-01 - Recorded v17.1.0 and v17.1.1 (November 29) and v17.1.2 (November 30): My Work redesigned with one top bar and per-page addresses, Pro, trial, and TeamBrain seat accounts able to finish setup on a Cloud Sync pairing, and the macOS observer reading both keychain credential items so capture no longer stops as Not logged in; the pending November 30 default-branch batch (Messages list and telemetry, the CAPTURE_BROKEN and update-supervisor fixes) noted; npm downloads 508,737 (2026-11-01 to 2026-11-30); the push date refreshed to 2026-11-30.
 - 2026-12-03 - Recorded v17.1.3 (December 1, the image-capture fix after install and repair with sharp's platform packages kept, and the off-by-default semantic distance cutoff) and v17.2.0 (December 2, the automatic Review Stack in My Work with file, deliverable, and decision cards, Codex-confirmed files, and cross-device review through Work View sharing); pricing re-read unchanged (Cloud Sync $12/mo or $99/yr, Pro $30/mo, Heavy $70/mo, CMEM Max $100/mo, as of 2026-12-03); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Recorded v17.2.1 (December 3, the observer-revocation and Linux shared-worker critical fixes, an off-by-default cap on injected observations per session, and backup restore recovering post-snapshot observations), v17.2.2 and v17.2.3 (December 4, refused cloud uploads paused instead of retried hourly, the 512-record My Work fix, and unknown flags refused by `project merge`, `cleanup`, and `adopt`), and v17.2.4 (December 4, the pre-November 29 onboarding and Cloud Sync checkout restored with the card-free trial terms kept); the AtomCode integration, UI palettes, and SHA-256 verified runtime downloads recorded inside those cuts, with nothing pending after v17.2.4; the Status lead moved from v17.2.0 and the push date refreshed to 2026-12-05.
+- 2026-12-07 - Volatile re-verification: no release after v17.2.4 and one default-branch commit after it (the 17.2.4 auto-update promotion); the push date refreshed to 2026-12-06.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-02, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-07, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,8 @@ v3.17.0 (November 25) added four audit ops for SCIM group writes, v3.17.1 (Novem
 The project's own eval, with the plan registered before the run, reports repeated mistakes per 100 chances across 29 repositories falling from 84 with no memory and 26 with Claude Code's built-in memory to 12 with built-in plus Hippo, at 1.006 times the cost.
 In the benchmark table its README assembles, Hippo's column leads on a few official setups (HaluMem at 70.23 medium and 65.99 long, PersonaMem v1 at 61.97, EverMemBench at 44.20) and trails named members on most OmniMemEval shared setups (LoCoMo 74.72 against MemOS 88.83, Cognee 83.48, and Hindsight 81.99; LongMemEval-S 83.84 against MemOS 89.20), and it scores 10 of 100 on MemFail's coexisting-facts test against Mem0's 35 of 100.
 The discussion footprint is one thread, the author's own 128-point Show HN (April 2026, 29 comments), where commenters question whether exponential decay catches a sharp migration and note the README never mentions the similarly named HippoRAG.
+
+The pending November 30-to-December 6 batch (unreleased as of 2026-12-07, no release after v3.22.0, 45 commits past the tag): schema v66 session links, goal order, and drill pages with v67 keeping every superseded_by link inside one tenant, a session's delivery evidence read and outcomes attributed with links and confirmations booked at session end, a lessons view in the dashboard, clearer MCP tool and parameter descriptions, FTS ranking performance (top rows read first, per-phrase bm25 rows), and the Claude prompt hook answered from the running server.
 
 ## Strengths
 
@@ -94,6 +96,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2026-12-03 - Rotation re-verification with every cited URL re-fetched live (the api.github.com citations through authenticated gh api): the commercial edition priced, Team at £15 a developer a month billed yearly (10 developers minimum), Enterprise from £30 a developer a month (£12,000 a year minimum), and a £2,500 90-day pilot for up to 50 developers (new Price history row, Pricing rewritten from the plans page); no release after v3.22.0 (npm in sync at 3.22.0, 13,111 downloads from 2026-11-03 to 2026-12-02); the pending December 1-to-2 default-branch batch extended with the lessons view, the Claude prompt hook answered from the running server, and LoCoMo-Plus rows; the push date refreshed to 2026-12-02.
 - 2026-12-05 - Rotation re-verification with every cited URL re-fetched live (the GitHub citations through authenticated gh api), the plans page re-read unchanged (Free £0, Team £15 a developer a month billed yearly, Enterprise from £30, the £2,500 90-day pilot) and npm in sync at 3.22.0; no default-branch commit since 2026-12-03 and no release after v3.22.0, no facts changed; the benchmarks and eval pages checked at liveness only.
 - 2026-12-05 - Rotation claim-level re-read: the quoted benchmark figures re-read unchanged on the README table the note cites (the published benchmarks page carries the same setups), and the registered repeat-mistake result re-read on its dated document (14.9 points fewer repeat mistakes at a 1.006 cost ratio over 29 wave 1 runs); the benchmarks page now also publishes LoCoMo-Plus rows in the project's own setup.
+- 2026-12-07 - Volatile re-verification: no release after v3.22.0; recorded the pending November 30-to-December 6 batch (schema v66 session links, goal order, and drill pages with v67 keeping every superseded_by link inside one tenant, delivery evidence and outcome attribution booked at session end, a lessons view in the dashboard, clearer MCP tool descriptions, FTS ranking performance, the Claude prompt hook answered from the running server); the push date refreshed to 2026-12-07.
 
 ## See also
 

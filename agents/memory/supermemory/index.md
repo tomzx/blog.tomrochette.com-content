@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The company describes itself as a research lab; the repository began under found
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-05, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
+About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-06, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
 
 The default branch moved on (November 27 to 29, unreleased, server-v0.0.9 the latest release): a docs sync covering the November 25 and 26 changes, final URLs for the v5 banner and the changelog link with a permanent `/connectors` redirect, longer meta descriptions on 31 docs pages, and the orphaned Nova packages and unused root dependencies removed.
 
@@ -46,6 +46,8 @@ The default branch moved again (November 20 to 24, no release after server-v0.0.
 The default branch moved again (December 4 to 5, no release after server-v0.0.9): a v5 API line takes the docs and SDKs (v5 README examples, a hand-written v5 llms.txt flagging the integrations still on v3 or v4, the bundled skill moved to v5 with warnings on legacy API pages, and the Cartesia, LiveKit, and OpenAI Python packages moved to the v5 API), the Agent Framework and Pipecat integrations accept a namespace, and the MCP server refuses OAuth tokens whose grant was revoked and finds document passages alongside memories.
 The default branch moved again (December 1 to 2, no release after server-v0.0.9): 404ing docs URLs redirected (#1945), the PostHog MCP and Node SDK upgraded in the MCP server (#1942), and `add_memory` marked as a non-destructive save in the MCP server (#1949).
 
+The pending December 5-to-6 batch (unreleased as of 2026-12-07, no release after server-v0.0.9): namespace accepted in Agent Framework and Pipecat with namespace docs for Eve and Hermes, the MCP server refusing OAuth tokens whose grant was revoked (#1955), and tool-call analytics limited to tool calls with the failure reason recorded (#1917).
+
 ## Strengths
 
 - **The local mode is unusually complete for a hosted-first memory vendor**: one binary, local embeddings by default, offline-capable against Ollama, and the same API surface as the cloud, which makes the lock-in conversation different from Mem0's.
@@ -62,7 +64,7 @@ The default branch moved again (December 1 to 2, no release after server-v0.0.9)
 
 ## Pricing
 
-Hosted plans as of 2026-10-18: Free $0 per month with $5 of credits renewed monthly; Pro $19 per month with $20 of credits; Max $100 per month with $130 of credits; Scale $399 per month with $600 of credits, unlimited team seats, SOC 2 and HIPAA BAA, and a self-hosted option; and an Enterprise custom tier above Scale with custom metering and billing, SSO, and a forward-deployed engineer.
+Hosted plans as of 2026-12-07: Free $0 per month with $5 of credits renewed monthly; Pro $19 per month with $20 of credits; Max $100 per month with $130 of credits; Scale $399 per month with $600 of credits, unlimited team seats, SOC 2 and HIPAA BAA, and a self-hosted option; and an Enterprise custom tier above Scale with custom metering and billing, SSO, and a forward-deployed engineer.
 A startup and research program grants qualifying teams the Scale plan free for three months.
 Metering is in "SM tokens": plain text $5 per 1M, rich content $10 per 1M, SuperRAG retrieval $1 per 1M text tokens, queries $5 per 1M, and operations $100 per 1M.
 Supermemory local is free (MIT).
@@ -105,6 +107,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-01 - Volatile re-verification: no release after server-v0.0.9; the November 30-to-December 1 default-branch movement is MCP maintenance (a unique display title on every tool, the PostHog MCP and SDK upgrades); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Volatile re-verification: no release after server-v0.0.9; the December 1-to-2 default-branch movement is docs redirects for 404ing URLs, the PostHog MCP and Node SDK upgrades, and `add_memory` marked as a non-destructive save in the MCP server (#1949); the hosted plans re-read unchanged (Free $0 with $5 of usage, Pro $19, Max $100, Scale $399 per month); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Volatile re-verification: no release after server-v0.0.9; recorded the pending December 4-to-5 default-branch batch (the v5 API docs, llms.txt, skill, and the Cartesia, LiveKit, and OpenAI Python packages on v5, the namespace accepted in the Agent Framework and Pipecat integrations, and the MCP revocation and document-passage fixes); the push date refreshed to 2026-12-05.
+- 2026-12-07 - Volatile re-verification: no release after server-v0.0.9; recorded the pending December 5-to-6 batch (namespace accepted in Agent Framework and Pipecat with namespace docs for Eve and Hermes, OAuth tokens refused once their grant is revoked, tool-call analytics limited to tool calls with the failure reason recorded); the push date refreshed to 2026-12-06.
 
 ## See also
 

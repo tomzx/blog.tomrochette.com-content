@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 ## Status
 
 **Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-03, MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-05).
+15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-06, MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-07).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (all seven reachable, no dead sources), no facts changed: v3.0.1 remains the latest release, the repository quiet since its 2026-10-25 push, and the footprint scan unchanged.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repository API, README, CHANGELOG, install guide, releases API, the Karpathy gist, and the HN Algolia footprint scan), no facts changed: v3.0.1 remains the latest release, the repository quiet since its 2026-10-25 push.
 - 2026-12-05 - Recorded v3.1.0 (December 3): crash-safe saves over synced folders, note text kept out of model instructions with shell commands blocked in the ingest and lint workers, Google Antigravity and ZCode in the setup script, Arabic BM25 with a one-time index rebuild, and the Python 3.9 import fix, folding in the fixes prepared for 3.0.2; the Status lead moved from v3.0.1 and the push date refreshed to 2026-12-03.
+- 2026-12-07 - Volatile re-verification: no release after v3.1.0; the six default-branch commits after the tag are the contributor-credit merge (#222) of changes the release already included; the push date refreshed to 2026-12-06.
 
 ## See also
 

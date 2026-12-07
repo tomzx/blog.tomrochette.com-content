@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Published by Tencent (the repository moved from the Tencent org to TencentCloud)
 ## Status
 
 **Large and fast-rising, with a license detector footnote.**
-29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-02 (side branches), with the `feat/server_team` default branch's movement since the 2026-10-31 verification a README pair, a panel fix stopping polling of failed CodeGraphs on 2026-11-09 and 10, and two scheduled `stats.json` refreshes of the community counts on 2026-12-02, as of 2026-12-05 (GitHub API; pushed_at reads 2026-12-05 from side branches); the branch still mirrors main's release history with nothing shipped from it, a signal pointing at an in-development team-server line (or a branch-management slip).
+29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-07 (side branches), with the `feat/server_team` default branch's movement since the 2026-10-31 verification a README pair, a panel fix stopping polling of failed CodeGraphs on 2026-11-09 and 10, and two scheduled `stats.json` refreshes of the community counts on 2026-12-02, as of 2026-12-05 (GitHub API; pushed_at reads 2026-12-05 from side branches); the branch still mirrors main's release history with nothing shipped from it, a signal pointing at an in-development team-server line (or a branch-management slip).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-01 - Volatile re-verification: no release after v2.0.4 and no `feat/server_team` commit since the recorded README_CN update (the pushed_at movement to 2026-12-01 is side branches); the push date refreshed.
 - 2026-12-03 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch took two scheduled `stats.json` refreshes of the community counts on 2026-12-02 (the pushed_at movement to 2026-12-03 is side branches); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Volatile re-verification: no release after v2.0.4 and no `feat/server_team` commit since the recorded 2026-12-02 `stats.json` refreshes (the pushed_at movement to 2026-12-05 is side branches); the push date refreshed.
+- 2026-12-07 - Volatile re-verification: no release after v2.0.4 and no `feat/server_team` commit since the recorded 2026-12-02 `stats.json` refreshes (the pushed_at movement to 2026-12-07 is side branches); the push date refreshed.
 
 ## See also
 

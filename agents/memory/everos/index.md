@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-04 (the default branch moved November 30 to December 4 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-05).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-07 (the default branch moved November 30 to December 7 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-05).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -48,6 +48,8 @@ The pending line grew again (December 3 to 4, no release after v1.8.0): embeddin
 The pending line grew after v1.8.0 (November 30 to December 3, no release): private-address URI fetches blocked and knowledge ids scoped, the input log kept private to its owner with retention applied to idle scopes at startup and session input cleared before memory deletion, deleted owners redacted from the input log and device-add requests audited in it, a portable memory export, verify, and import in the CLI (#655), erased traces and deferred export in memtrace, site-local `fec0::/10` addresses refused in URI fetches, named providers shared across chat tasks, the whole purge attempt counted toward the run budget, and configured credentials kept out of output (#677, the default branch's HEAD commit of 2026-12-03).
 
 I found no Hacker News thread through 2026-10-09 searches, so the 13k stars rest on the vendor's channels and plugin ecosystems, the same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and memU.
+
+The pending December 7 batch (unreleased as of 2026-12-07, no release after v1.8.0): unfinished memcell extraction resumed (#668), the system database private on POSIX (#670), and Hangul tokens kept with character bigrams (#657).
 
 ## Strengths
 
@@ -102,6 +104,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-01 - Volatile re-verification: no release after v1.8.0; recorded the pending November 30-to-December 1 default-branch batch (private-address URI fetches blocked and knowledge ids scoped, the input log kept private to its owner with retention applied to idle scopes at startup, session input cleared before memory deletion); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Volatile re-verification: no release after v1.8.0; recorded the pending December 2-to-3 default-branch batch (deleted owners redacted and device-add requests audited in the input log, portable memory export, verify, and import in the CLI, erased traces and deferred export in memtrace, site-local addresses refused in URI fetches, named providers shared across chat tasks, the purge budget, and configured credentials kept out of output) and gave the November 30-to-December 1 batch its Status paragraph; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Volatile re-verification: no release after v1.8.0; recorded the pending December 3-to-4 default-branch batch (named embedding providers, the memory root private to its owner, skill filter and case-lineage fixes, upstream error classification, the credential redaction fix, and the lifecycle invariants document); the push date refreshed to 2026-12-04.
+- 2026-12-07 - Volatile re-verification: no release after v1.8.0; recorded the pending December 7 batch (unfinished memcell extraction resumed, the system database private on POSIX, Hangul tokens kept with character bigrams); the push date refreshed to 2026-12-07.
 
 ## See also
 

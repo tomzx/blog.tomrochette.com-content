@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-05, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-07, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -57,6 +57,8 @@ v0.22.2 decrypts, authenticates, and indexes Windsurf and Devin Desktop's encryp
 The post-v0.23.1 train (about fifteen commits on 2026-10-27 and 28, previously tracked unreleased) shipped as v0.23.2: recall injection gated to prompts that name something the history holds, answers served from the previous index during rebuilds, a late MCP recall answer handed on with the next tool call, three regressions against 0.23.1 caught by replaying a real store, default source locations for copilot-chat, roo, kilocode, and cherrystudio, and the configurable MCP deadline.
 On top of those, v0.23.2 doubles recall speed and shrinks the index a third with unchanged answers (on a 19,000-session store, MCP recall p50 drops from 170 to 85 ms and the index from 277 to 185 MB via 256-byte compressed records, while LongMemEval-S hit@1 ticks from 88.1 to 88.9), adds receipts provenance labeling (each recalled line is labeled by who wrote it, a model conclusion shows the command or edit behind it, and instructions no person in the project typed are cut to a placeholder), demotes recalled rules to untrusted reference data the agent asks before acting on, stops injecting recall blocks into spawned subagents (1,339 Claude Code subagents were handed a block over 60 days and none used it, and those blocks were 55 percent of all per-prompt recall), serves Qwen Code's External Context MCP profile through `deja mcp --context-search`, adds a Cursor marketplace plugin, and gains `DEJA_RECALL_GLOBAL` for ranking every project equally on request; unrelated per-prompt blocks fall from 171 to 51 across 240 replayed prompts.
 I found no Hacker News thread for the tool through 2026-10-10 searches (the name collides with two decades of unrelated deja vu stories), so the 1.2k stars in three months rest on package managers, MCP registries, and its Awesome-Agent-Memory placement, the stars-ahead-of-discussion pattern this section has flagged across the category.
+
+No tagged release after v0.25.4 as of 2026-12-07; a `nightly` release object of December 6 built from df0915f3 advertises unreleased code. The pending December 6 batch (unreleased): settled experience delivered across edit, search, and compaction, experience mining, compaction carry, and warmup locks tightened, Alt+key chords ignored in the palette and modals, `--html=<path>` and `--card=<path>` accepted with blank output paths refused, and Ctrl+U and Ctrl+W handled in the Continue modal filter.
 
 ## Strengths
 
@@ -117,6 +119,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-01 - Volatile re-verification: no release after v0.25.2; recorded the pending November 30-to-December 1 default-branch batch (the OpenCode reader parsing assistant parts from the session_part table in v2.4+ stores, compact always-on tier-1 guidance with the mcode skill fix, unified MCP doctor specs, shared CLI seams and hermetic test guards); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Recorded v0.25.3 (December 2): pre-execution plan checks against recorded project decisions and rejected or superseded sessions (`deja check` and the plan, tool, and Antigravity hooks), query-subject scoping on session reuse boosts, tier-1 rule files compacted under 1,200 bytes, index v114, opt-in live rules, and the Kimi Desktop 1.6+, `claude-mem` 17.x, and OpenCode `session_part` readers; repaired the Status lead, which still named v0.25.1 as the latest release after the v0.25.2 record; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Recorded v0.25.4 (December 5): batch session removal in `deja forget` and `deja delete` with deferred rebuilds and JSON status, multilingual session experience memory across English, Russian, and CJK transcripts, request-scoped repository tree caching for faster hooks, declarative `HarnessSpec` registration, a Russian documentation hub, and reader fixes for Cursor, Antigravity, Kimi, and SQLite; the nightly prerelease channel noted (latest 2026-12-04); the Status lead moved from v0.25.3 and the push date refreshed to 2026-12-05.
+- 2026-12-07 - Volatile re-verification: no tagged release after v0.25.4 (a `nightly` release object of December 6 built from df0915f3 advertises unreleased code); recorded the pending December 6 batch (settled experience delivered across edit, search, and compaction, experience mining, compaction carry, and warmup locks tightened, Alt+key chords ignored in the palette and modals, `--html=<path>` and `--card=<path>` accepted with blank output paths refused); the push date refreshed to 2026-12-07.
 
 ## See also
 

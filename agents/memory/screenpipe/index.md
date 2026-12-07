@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -26,7 +26,7 @@ Pipes are scheduled AI agents defined as markdown files, with YAML frontmatter p
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-05 (app-v2.7.207 released 2026-12-05), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-06 (app-v2.7.207 released 2026-12-05), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -57,6 +57,8 @@ app-v2.7.190 (December 2) pauses Basic recording at the work domain limit: the s
 app-v2.7.192 and app-v2.7.193 (December 2) and app-v2.7.194 (December 3) followed: the V5 vision PII champion rfdetr_v112c promoted, the expired Black Friday banner removed, Enterprise upload requests failing over on transport errors, broken managed Pi installs repaired while Screenpipe runs, the last meeting join capture mode remembered, the Enterprise sync transport reused for native policy refresh, idle desktop support-log polling reduced, and Enterprise Tinfoil text redaction reliability measured, with the docs site's native PostHog analytics turned off; the default branch bumped the app to 2.7.195 on December 3, unreleased.
 app-v2.7.196 (December 3), app-v2.7.200 and app-v2.7.201 (December 3), app-v2.7.202, app-v2.7.203, and app-v2.7.204 (December 4), and app-v2.7.207 (December 5) followed: the redaction models promoted again (rfdetr_v114b for vision and v53_multilingual_sensitive_int8 for text, #8114), personal cloud sync running on the unified Enterprise uploader (#8051), Enterprise log and diagnostic loops backing off exponentially on auth rejection (#8145), the AI gateway falling back to Cloudflare native on upstream 5xx and policy errors (#8143), desktop PostHog dropping DOM autocapture and session recording (#8129), `api_key` deep links restricted to auth routes with account switches confirmed (#8131), and the MCP server quoting the pipe schedule, validating tool path ids, and restricting CORS (#8128); app-v2.7.207 also carries Enterprise support logs streamed over OTLP (#8155), throttled background polling and routine health reporting (#8151), and the Windows Ollama origins build fix (#8156), the unreleased 2.7.195 bump never published, and nothing is pending on the default branch after it.
 
+The pending December 5-to-6 batch (unreleased as of 2026-12-07, no release after app-v2.7.207): the built-in Screenpipe browser removed (#8159), Claude and Codex chat imports retired (#8167), desktop Chat routed to Business workspace recordings (#8168), the rfdetr_v130a vision PII redaction champion promoted (#8162), Enterprise UI mode respected in background calendar refreshes, Windows capture sessions kept alive after a busy GPU readback (#8166), and the app bumped to 2.7.208 on the default branch.
+
 ## Strengths
 
 - The timeline answers the questions session logs cannot: what did I see, say, and do outside the terminal.
@@ -74,7 +76,7 @@ app-v2.7.196 (December 3), app-v2.7.200 and app-v2.7.201 (December 3), app-v2.7.
 ## Pricing
 
 Free: $0, one device, capture, search, and sharing context with AI tools.
-Basic: $21/month ($250/year billed annually), full searchable history and unlimited scheduled workflows.
+Basic (the pricing page labels the plan Personal as of 2026-12-07): $21/month ($250/year billed annually), full searchable history and unlimited scheduled workflows.
 From app-v2.7.190 (2026-12-02) Basic desktop recording pauses for the sixth and later eligible Basic accounts on one work email domain until they move to Business; existing recordings stay.
 Business: $42/seat/month ($500/seat/year), personal device sync and managed seats, shared context across teammates not included.
 Enterprise: custom, scoped per deployment.
@@ -126,6 +128,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-03 - Recorded app-v2.7.190 (December 2): Basic recording pauses at the work domain limit (the sixth and later eligible Basic accounts on one work email domain, Business billing offered, existing recordings kept), recorded in Pricing and the Price history, plus the managed support-log, Windows network-drive, redaction, Mastra, and OCR-fallback changes, and app-v2.7.192 through app-v2.7.194 (December 2 to 3: the rfdetr_v112c vision PII champion, Enterprise failovers, managed Pi repair, meeting join capture mode, Tinfoil redaction measurement); rotation re-verification with every cited URL re-fetched live and the pricing page unchanged (Free $0, Basic $21/mo, Business $42/seat/mo, as of 2026-12-03); app 2.7.195 bumped on the default branch, unreleased; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Recorded app-v2.7.196, app-v2.7.200, and app-v2.7.201 (December 3), app-v2.7.202, app-v2.7.203, and app-v2.7.204 (December 4), and app-v2.7.207 (December 5): the rfdetr_v114b and multilingual text redaction models promoted, personal cloud sync on the unified Enterprise uploader, Enterprise auth-rejection backoff, the AI gateway's Cloudflare native fallback, PostHog DOM autocapture and session recording off, restricted `api_key` deep links, the MCP CORS and tool path validation, Enterprise support logs over OTLP, and throttled background polling, with nothing pending after app-v2.7.207; rotation liveness pass over every cited URL; the push date refreshed to 2026-12-05.
 - 2026-12-05 - Rotation claim-level re-read: the README positioning sentence, comparison table, and telemetry FAQ re-read unchanged, and the pricing page's first-month discount re-read under its own wording, an academic discount of 50 percent off the first month.
+- 2026-12-07 - Volatile re-verification: no release after app-v2.7.207; recorded the pending December 5-to-6 batch (the built-in Screenpipe browser removed, Claude and Codex chat imports retired, desktop Chat routed to Business workspace recordings, the rfdetr_v130a vision PII redaction champion promoted, Windows capture sessions kept alive after a busy GPU readback, the app bumped to 2.7.208 unreleased); the pricing page re-read at unchanged prices with the $21 plan now labeled Personal (Free $0, $21 a month or $250 a year, Business $42 a seat a month or $500 a seat a year, the 50 percent academic first-month discount); the push date refreshed to 2026-12-06.
 
 ## See also
 

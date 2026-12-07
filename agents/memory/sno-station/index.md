@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Three data modes surround that core: Local First uploads no memory text, Agent N
 ## Status
 
 **Young, fast-rising, and entirely self-evidenced.**
-929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-04, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
+929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-06, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sno-ai/sno-station&type=date&theme=dark&legend=top-left" />
@@ -115,6 +115,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-01 - Recorded v2.3.7 (November 30) and v2.3.8 (December 1): a correction told once in any project reaching every agent in the other projects at once, and the busy-Codex next-task pickup at turn end; the pending turn-end pickup fix noted; repaired the Status lead, which still named v2.0.2 as the newest release; the push date refreshed to 2026-12-01.
 - 2026-12-03 - Recorded v2.4.0 (December 2): Gemini joins the squad through the Antigravity CLI or the Gemini CLI, sharing the memory, Reach, reviews, quota handoff, and timed check-ins, with `sno setup --harness gemini`; the definition, Status, Compared to, Cautions, Bottom line, the matrix cell, and the index line move from five harnesses to six; rotation re-verification with every cited URL re-fetched live (the v1.7.1 tag 404 kept on purpose, the pricing page unchanged: Free $0, Plus $19, Max $199, as of 2026-12-03); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Recorded v2.4.1 (December 4): the status line counts only the agents still waiting today, finished background runs and closed agents leave it, the line quotes the agent's own question, Grok sessions are named Grok, and Reach replies pick up only their own work's messages; rotation liveness pass over every cited URL (the v1.7.1 release URL still 404ing on purpose as the deletion evidence) with the README's status-line Not yet line re-read; the Status lead moved from v2.4.0 and the push date refreshed to 2026-12-04.
+- 2026-12-07 - Volatile re-verification: no release after v2.4.1 and no default-branch commit after its tag (the pushed_at movement to 2026-12-06 is side branches); the push date refreshed to 2026-12-06.
 
 ## See also
 

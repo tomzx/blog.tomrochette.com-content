@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-04 (the default branch's newest commit is the December 3 v0.24.1 release), Apache-2.0, as of 2026-12-05 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-07 (the default branch's newest commit is the December 3 v0.24.1 release), Apache-2.0, as of 2026-12-07 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-01 - Recorded v0.24.0 (November 30, npm in sync at 0.24.0): agents get the memories recall finds, with injection following recall's ranking, feedback reordering recall, pins from other projects and spaces kept out, and `plur pin` managing pins; the pending November 30 default-branch batch (legacy scope entries after sign-in, re-anchored evals, adapter parity) noted; repaired the Status lead, which still read 0.23.0 as current; the push date refreshed to 2026-11-30.
 - 2026-12-03 - Volatile re-verification: no release after v0.24.0 (a 0.24.1 changelog is drafted on the default branch); recorded the pending December 2-to-3 default-branch batch (the reranker micro-batching under a 1024-token cap, shared scope names for write scopes, headless memory through a workspace `.plur.yaml` or folder map with undecided folders off, owner-only path-store registration, and the pin-marker lock wait always ending); the pricing page at plur.ai still answers 404; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Recorded v0.24.1 (December 3): PLUR as a Claude Desktop extension, one `injection_budget` default of 4,000 tokens (was 2,000) shared by every harness, DeepSeek Harness 0.2, and a new Hermes release, with the December 2-to-3 default-branch batch shipping as the release; the push date refreshed to 2026-12-04.
+- 2026-12-07 - Volatile re-verification: the releases endpoint still reads v0.24.1 (December 3) as the latest release and the compare API shows no commit after its tag, so the pushed_at movement to 2026-12-07 is side branches; the push date refreshed.
 
 ## See also
 
