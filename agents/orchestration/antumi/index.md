@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -28,6 +28,7 @@ The release list counts 94 releases since the repository was created on 2025-09-
 The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings on desktop and Android, a Gemini API endpoint option, and GitLab merge requests.
 Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
 
+As of 2026-12-07 the latest release is v0.23.0 (2026-12-06, a breaking-change minor: scheduled tasks, routines, and automation-created tasks all run unattended after upgrade, the scheduled-run permission loses its safe option, and agents gain persistent sessions with a fixed project; release notes in Chinese).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />
@@ -68,6 +69,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-07 - Volatile refresh: recorded Antumi advancing to v0.23.0 (2026-12-06, a breaking-change minor: unattended scheduled runs, the scheduled-run permission losing its safe option, persistent agent sessions).
 
 ## See also
 

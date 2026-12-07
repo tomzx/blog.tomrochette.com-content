@@ -1,7 +1,7 @@
 ---
 title: Ivy Tendril
 created: 2026-10-24
-updated: 2026-12-01
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, worktrees, source-available]
 readability: 3
@@ -89,6 +89,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (both repositories and READMEs, licenses, the v1.2.4 release line, ivy.app, pricing, llms.txt, the HN search); no factual drift, the C# line still stopped at 2026-09-15 and the V2 monorepo at 2026-09-23.
 - 2026-11-25 - Corrected the Status push fact: the C# repository's default branch took one Dependabot configuration commit on 2026-11-23, its first push since 2026-09-15, with no code change and the release line still stopped at v1.2.4.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the $59 Pro tier gone from the pricing page (Free relabeled Open Source $0 forever with the full platform, Enterprise custom with onboarding and a dedicated engineering manager) with Price history rows, and the repository's push date at 2026-11-30 with development still at the 2026-11-23 Dependabot commit and V2 quiet since 2026-09-23.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v1.2.4 (2026-09-14) with the development branch pushed 2026-11-30, and the pricing page still carries no $59 Pro tier, listing Free Open Source at $0 and an Enterprise plan with dedicated onboarding and support at no shown price.
 
 ## See also
 

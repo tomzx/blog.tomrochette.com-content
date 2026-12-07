@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -28,6 +28,7 @@ Actively shipped and very popular: about 33,526 stars and 2,541 forks as of 2026
 As of 2026-12-01 the train stands at v0.22.34 (2026-12-01, supervision privacy refinements and Team demo error handling) after v0.22.30 through v0.22.33 (all 2026-11-30: OMX state isolation per worktree and Beads command stabilization, the native runtime fallback for omx update --dev, a simplified batch code-review skill workflow, and project-memory directive management) and v0.22.29 (2026-11-26, Beads command support extended to every workflow phase) after v0.22.28 (2026-11-26, the per-second authority churn in attached HUDs stopped), v0.22.27 (2026-11-25, tmux HUDs kept independent and stacked), and v0.22.26 (2026-11-25, model fields refreshed for pristine agent TOMLs), per the GitHub releases feed.
 As of 2026-12-03 the train stands at v0.22.35 (2026-12-01, supervision privacy refinements redacting sensitive credentials in public issue drafts) after v0.22.34, per the GitHub releases feed.
 As of 2026-12-05 the train stands at v0.22.36 (2026-12-05, OMX Doctor warning when OMX-managed hooks are registered in more than one place, and HUD authority-state improvements), per the GitHub releases feed.
+As of 2026-12-07 the latest release is v0.22.42 (2026-12-07, a patch preserving the npm prefix in install transactions, with documentation updates for bulk GitHub lookups).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&theme=dark&legend=top-left" />
@@ -92,6 +93,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-01 - Volatile refresh: recorded v0.22.30 through v0.22.33 (all 2026-11-30) and v0.22.34 (2026-12-01) on the release train.
 - 2026-12-03 - Volatile refresh: recorded v0.22.35 (2026-12-01, credential redaction in public issue drafts) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded v0.22.36 (2026-12-05, the OMX Doctor hook-conflict warning) as the latest release.
+- 2026-12-07 - Volatile refresh: recorded oh-my-codex advancing to v0.22.42 (2026-12-07, npm prefix preserved in install transactions).
 
 ## See also
 

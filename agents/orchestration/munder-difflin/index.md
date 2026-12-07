@@ -1,7 +1,7 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
@@ -86,6 +86,7 @@ Not for anyone who needs an installer without an account and required usage even
 
 - 2026-11-27 - Created in the Orchestration category from a coverage sighting during the OpenComputer admission, recording the Classic-source-versus-installer split, the installed app's required usage events, and the 312-point launch thread.
 - 2026-12-05 - Rotation re-verified: every cited page re-read; the privacy policy was re-dated effective 2026-12-01 with its terms standing (the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing), the site now says there is no phone app yet where it listed iOS and Android, and the Hacker News page reads 145 comments.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the privacy policy still effective 1 December 2026, the release list still at v0.5.5 (2026-10-01) with 0.6.0 unreleased and releases source-only from it, and the Free, Pro, and Max tiers unchanged on the pricing page.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -37,6 +37,7 @@ The independent footprint is the founder's own HN threads, a four-point Show HN 
 **Three months, 135 releases, and no outside voice yet: the velocity is documented, the corroboration is not.**
 
 As of 2026-12-03 v0.2.99 (2026-12-02, the release that ships the three-commit batch, a verify smoke-test skill for code agents and a self-hosted dots.ocr provider for the Read document node, plus a formatting instruction keeping visible text in the user's language on Gemini 3.x Flash-Lite and `gemini-3.6-flash` replacing the retired `gemini-2.0-flash` for transcription) is the latest tag, with PyPI at 0.2.99 (uploaded 2026-12-02, 142 releases) and the repository pushed 2026-12-02, per the GitHub API and the PyPI JSON API.
+As of 2026-12-07 the latest release is v0.2.100 (2026-12-03), one tag past v0.2.99 (2026-12-02), with main last pushed the same day (GitHub releases feed).
 ## Strengths
 
 - The business-systems toolset is the deepest in its cohort: two office suites, two CRMs, an ERP, and four database families as built-in modules rather than a plugin hunt.
@@ -84,6 +85,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-03 - Volatile refresh: recorded v0.2.99 (2026-12-02, the three-commit batch shipped, a verify smoke-test skill and a self-hosted dots.ocr provider, with Gemini 3.x Flash-Lite language and transcription model changes) as the latest tag and PyPI release.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); PyPI read at 0.2.99 with 142 releases and the repository pushed 2026-12-02.
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand; the founder's Hacker News thread still reads 4 points with his own comment and one reply, and the editions page still draws the open-core boundary with the commercial bricks absent, not disabled.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded the release list at v0.2.100 (2026-12-03), one tag past the v0.2.99 the note carried.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -32,6 +32,7 @@ Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-1
 As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
 As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
 As of 2026-12-05 the train has left 0.16.x, with v0.16.12 (2026-12-03) landing after v0.16.10 and then v0.17.0 (2026-12-04, Kortix Bot teammates with one shared chat per bot in early access, every trigger recast as an event with its own Events page, and one library for apps and artifacts) and v0.17.1 (2026-12-05, a managed workspace repository movable to your own GitHub, GitLab, or Bitbucket account with its history, reverting a merged change request, and spend shown per member and model), per the GitHub releases feed.
+As of 2026-12-07 the latest release is v0.18.1 (2026-12-06, a security fix letting the master key rotate without losing stored credentials, tokens, session secret handles, or running Apps).
 The repository was created 2024-10-05 and stands at 20,789 stars with 3,477 forks and 80 open issues as of 2026-11-24.
 Its top contributor is the founder's account at 8,756 commits, beside an `agent-kortix` account at 2,403 and one other person above 3,000 (GitHub API, as of 2026-12-05).
 **The identity is two pivots old in eighteen months: it launched in April 2025 as Suna, a generalist open-source agent, and became Kortix CompanyOS through pull request #11093, merged 2026-10-29.**
@@ -104,6 +105,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-05 - Rotation re-verified: every cited URL live (the api.github.com citations through `gh api`); the pricing page re-read and unchanged since 2026-12-03 apart from the FAQ's bonus schedule now recorded in full (5 percent from $100 a month rising to 30 percent from $7,500); the Hacker News query re-read at six stories naming Suna or Kortix once a company post and a job ad are counted, none above 4 points; the Yahoo Finance release and the directory listing standing.
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: the changelog pages shifted as the release history grew, so the v0.14.0 notes (2026-10-16: one credits plan, Enterprise as a feature layer, trials gone) now sit on page 5 above the v0.13.51 notes and page 4 holds v0.14.4 to v0.14.14; the Outcomes guide now states goals are experimental and off by default under a Workspace feature flag; the security page states SOC 2 Type I with no other certification and carries a banner for Loopmaxxing, a vendor software factory; the contributor counts moved to 8,756 and 2,403; PR 11093 stands merged 2026-10-29.
 - 2026-12-05 - Recorded the vendor's Loopmaxxing banner on kortix.com and its reference-loop template (kortix-ai/software-factory, 2 stars, no license file) as a Cautions line.
+- 2026-12-07 - Volatile refresh: recorded Kortix advancing to v0.18.1 (2026-12-06, master key rotation without losing stored credentials, tokens, session secret handles, or running Apps).
 
 ## See also
 

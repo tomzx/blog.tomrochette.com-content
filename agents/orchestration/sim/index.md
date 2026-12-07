@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -40,6 +40,7 @@ Pre-1.0 (v0.9.x) despite the scale, so the API surface is still moving.
 
 As of 2026-12-03 the train stands at v0.9.72 (2026-12-03, integration tool calls recorded through the v2 API and Sim MCP, quoting and replying to parts of a chat message, a Splunk HTTP Event Collector destination, first-class MiniMax and Qwen providers, and Sim and the mothership running in AWS GovCloud), per the GitHub releases feed.
 As of 2026-12-05 the train stands at v0.9.74 (2026-12-05, credential groups with workflow connect links and connection requests, emails when two-factor settings change, and the model pages moved into the docs) after v0.9.73 (2026-12-03, read-only integration tool calls recorded in the audit log and a self-hosted Kubernetes sandbox provider), per the GitHub releases feed.
+As of 2026-12-07 the latest release is v0.9.75 (2026-12-05, an authenticated self-check and a Helm test proving a self-hosted install works, with sim-setup update adopting a manually installed compose file).
 ## Strengths
 
 - **The license is genuinely clean**: Apache-2.0 with no SaaS-restriction fine print, which in this genre is now a differentiator after Flowise's restricted license and Dify's conditions.
@@ -106,6 +107,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-01 - Volatile refresh: recorded v0.9.67 (2026-11-27) through v0.9.71 (2026-11-30) on the train and the push date to 2026-12-01.
 - 2026-12-03 - Volatile refresh: recorded v0.9.72 (2026-12-03, audit recording for integration tool calls and the open-model providers) on the train.
 - 2026-12-05 - Volatile refresh: recorded v0.9.73 (2026-12-03) and v0.9.74 (2026-12-05) on the train.
+- 2026-12-07 - Volatile refresh: recorded Sim advancing to v0.9.75 (2026-12-05, authenticated self-check, Helm install test, sim-setup adopting a manual compose file).
 
 ## See also
 

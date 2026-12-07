@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -27,6 +27,7 @@ Active and shipping almost daily: four releases landed on 2026-10-11 alone (v3.5
 As of 2026-12-01 the train stands at v3.81.0 (2026-11-30, ruflo phone pairing the RuFlo or Orca phone app with this computer, end-to-end encrypted over Wi-Fi or Tailscale, with no relay or account) after v3.80.12 (2026-11-28) after v3.80.11 and v3.80.10 (both 2026-11-27) and v3.80.9 (2026-11-26, `ruflo start` reading `mcp.port` from `.claude-flow/config.yaml` when `--port` is omitted and reading a CRLF config like LF) after v3.80.8 (2026-11-25, a channel-guard ReDoS security fix in the role-shift scan), per the GitHub releases feed.
 As of 2026-12-03 the train stands at v3.82.0 (2026-12-01, a path check fix, two skills corrected that told agents to run commands that don't exist, and a critical dependency advisory) after v3.81.0, per the GitHub releases feed.
 As of 2026-12-05 the train stands at v3.82.1 (2026-12-04, task routing giving the same answer in every process because later processes no longer re-add the built-in patterns to the vector store, the `browser_*` MCP tools brought under the shell policy, and two commands no longer reporting success they did not have) after v3.82.0, per the GitHub releases feed.
+As of 2026-12-07 the latest release is v3.84.1 (2026-12-07, the MCP tool policy now covering HTTP and WebSocket clients and not only stdio, plus fixed GitHub Actions examples in two skills).
 74,717 stars as of 2026-10-15, with the GitHub repository now canonical at ruvnet/ruflo (the old ruvnet/claude-flow path redirects, GitHub API).
 
 <picture>
@@ -95,6 +96,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-01 - Volatile refresh: recorded v3.81.0 (2026-11-30, ruflo phone pairing) as the latest release.
 - 2026-12-03 - Volatile refresh: recorded v3.82.0 (2026-12-01, the path check, skills, and dependency advisory fixes) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded v3.82.1 (2026-12-04, the cross-process routing fix and the browser tools under the shell policy) as the latest release.
+- 2026-12-07 - Volatile refresh: recorded Ruflo advancing to v3.84.1 (2026-12-07, the MCP tool policy extended to HTTP and WebSocket clients).
 
 ## See also
 

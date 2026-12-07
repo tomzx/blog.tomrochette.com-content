@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -29,6 +29,7 @@ Active and early: about 7.5k stars (7,480) as of 2026-10-15, up from about 7.0k 
 As of 2026-11-29 the latest releases are v0.7.26 (2026-11-29, a first-team patch: a person's first OpenRig team reaches its first useful result in their own Claude Code or Codex conversation, the openrig plugin carrying team questions and results into that conversation, and a busy daemon kept answering) and v0.7.25 (2026-11-28, a team's questions reaching the non-seat conversation more reliably), after v0.7.24 (2026-11-27), per the GitHub releases feed.
 As of 2026-12-03 v0.7.27 (2026-12-02, a patch aimed at a first team reaching a useful result in the person's own Claude Code or Codex conversation, a busy daemon that keeps answering, and stalled work reaching an owner who can act, with seat pools now running and a before-you-upgrade step) is the latest release, per the GitHub releases feed.
 As of 2026-12-05 v0.7.29 (2026-12-05, a patch finishing what 0.7.28 left open, a first useful result in the conversation you are working in, a daemon that answers while a team works, and stalled work reaching an owner) after v0.7.28 (2026-12-04, telling you when work handed to a team from your conversation has no way back to you, and the CLI sending a request again) is the latest release, per the GitHub releases feed.
+As of 2026-12-07 the latest release is v0.7.30 (2026-12-06, a patch where a one-seat launch follows the conversation the seat is already in).
 v0.6.12 and v0.6.13 are community recovery-and-everyday-operation fix releases (121 of 0.6.12's 206 changes from 23 outside contributors, 15 of 0.6.13's 46 from 10), with restore bringing back what you left running. v0.6.10 is a community fix release: 38 of its 56 changes came from ten outside contributors, setup can now be told which agent harnesses you use, a resumed Claude seat whose session ID changed proves and restores, and upgrading requires a daemon restart that runs two no-op-data database migrations (release notes).
 
 <picture>
@@ -98,6 +99,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-11-29 - Recorded v0.7.25 (2026-11-28) and v0.7.26 (2026-11-29, the first-team patch) as the latest releases.
 - 2026-12-03 - Volatile refresh: recorded v0.7.27 (2026-12-02, the first-team, daemon, and stall-routing patch with seat pools running) as the latest release; the matrix status cell caught up from v0.7.24.
 - 2026-12-05 - Volatile refresh: recorded v0.7.28 (2026-12-04) and v0.7.29 (2026-12-05) as the latest release.
+- 2026-12-07 - Volatile refresh: recorded OpenRig advancing to v0.7.30 (2026-12-06, a one-seat launch following the seat's current conversation).
 
 ## See also
 

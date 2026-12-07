@@ -1,7 +1,7 @@
 ---
 title: Conductor
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, orchestration, git-worktrees, macos]
 readability: 3
@@ -97,6 +97,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched (the /pricing path now serves the homepage); recorded 0.101.0 (2026-11-25, experimental multi-repo workspaces) past 0.98.0 on the changelog, the announcement text unchanged.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live; /pricing/ still redirects to the homepage (https://www.conductor.build/, a Download button and no plan table), unchanged since 2026-12-01.
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand (the 228-point launch thread, the 8-point sandbox-escape report, the announcement's "Plans have changed" line, the Series A post); the changelog moved past the recorded 0.101.0 to 0.104.0 (2026-12-04, free Muse Ember through Conductor), with 0.102.0 (Muse Code) and 0.103.0 (Antigravity) between, and the pricing page still lists no tier when browser-rendered.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the Series A post still reads $22m from Spark and Matrix (March 30, 2026); the pricing page answers as a script-rendered shell, so its tiers were not re-read.
 
 ## See also
 

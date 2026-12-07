@@ -1,7 +1,7 @@
 ---
 title: Optio
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
 readability: 3
@@ -28,6 +28,7 @@ The release line counts 55 releases to v0.26.10 (2026-12-03) since the repositor
 The launch record is one self-submitted Show HN of 2026-03-25 at 88 points and 60 comments, and a second self-submitted Show HN of 2026-10-25 at 1 point.
 I found no third-party test or write-up in this pass.
 
+As of 2026-12-07 the latest release is v0.26.12 (2026-12-06, post-quantum TLS for the bundled stores, five security fixes from a full security review, verified image downloads, and an iOS two-pane workspace, with no migrations).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&legend=top-left" />
@@ -69,6 +70,7 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-07 - Volatile refresh: recorded Optio advancing to v0.26.12 (2026-12-06, post-quantum TLS for the bundled stores, five security fixes from a full security review, verified image downloads, no migrations).
 
 ## See also
 

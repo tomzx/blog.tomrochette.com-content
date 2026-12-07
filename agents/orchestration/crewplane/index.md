@@ -1,7 +1,7 @@
 ---
 title: Crewplane
 created: 2026-09-27
-updated: 2026-11-22
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, workflows, cli, markdown]
 readability: 3
@@ -26,6 +26,7 @@ Optional features include a tmux dashboard, Git-backed workspace isolation, revi
 
 Very early but shipping: about 43 stars and 6 forks as of 2026-10-15, created 2026-06-24, and active development through v0.4.3 on 2026-11-16 (saved-run inspection commands for the CLI, after v0.4.2 on 2026-11-12, after v0.4.1 on 2026-10-30, a workflow-execution safety fix, after v0.4.0 on 2026-10-29, after v0.3.9 on 2026-10-27, an experimental Dots host plugin with protocol tests and a shared-runtime-helpers refactor) with default-branch commits through November 16 (GitHub API, as of 2026-11-16).
 
+As of 2026-12-07 the latest release is v0.4.4 (2026-12-07, the CLI discovering projects from descendant directories plus a python-dependencies bump).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&legend=top-left" />
@@ -79,6 +80,7 @@ Not for anyone who wants a visual board, and not for shops that need a mature, m
 - 2026-11-15 - Re-verified in rotation: every cited URL re-fetched live (repository, the lab repository, docs index, openorchestrators.org, PyPI, chart); refreshed the default-branch commit line to 2026-11-15, v0.4.2 still the latest release.
 - 2026-11-16 - Recorded v0.4.3 (2026-11-16, saved-run inspection commands for the CLI).
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched live (repository, lab repository, PyPI, the docs, openorchestrators.org; one star-history chart fetch 403'd once and served on retry, a transient rate limit); claims hold, v0.4.3 (2026-11-16) still the latest release.
+- 2026-12-07 - Volatile refresh: recorded Crewplane advancing to v0.4.4 (2026-12-07, project discovery from descendant directories).
 
 ## See also
 

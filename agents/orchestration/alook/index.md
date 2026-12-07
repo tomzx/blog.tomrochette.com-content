@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -33,6 +33,7 @@ No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the i
 
 As of 2026-12-03 the daily train has run on to v0.1.81 (2026-12-02, bug fixes for iOS Safari's safe-shell chrome color and the seq parameter's parsing) after v0.1.79 and v0.1.80 (both 2026-12-01, iOS associated domains preserved and approval profiles added to the message resource graph), per the GitHub API.
 As of 2026-12-05 the daily train has run on to v0.1.82 and v0.1.83 (both 2026-12-04, web fixes for selection quotes, markdown blockquotes, and the mobile safe shell, with v0.1.83 adding a unified floating status card for following bots), per the GitHub API.
+As of 2026-12-07 the latest release is v0.1.84 (2026-12-06, bug fixes: the daemon discovers the headless browser DevTools port from DevToolsActivePort and keeps a followed channel's typing active while a bot runs).
 ## Strengths
 
 - The agent never leaves its owner's machine, so subscriptions, file access, and credentials stay where they already work.
@@ -77,6 +78,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-03 - Volatile refresh: recorded v0.1.79 and v0.1.80 (both 2026-12-01) and v0.1.81 (2026-12-02), all bug-fix releases, on the daily train.
 - 2026-12-03 - Studio and House prices read with a renderer-capable fetch at $20 and $40 a month with their bot and machine allowances; Price history row.
 - 2026-12-05 - Volatile refresh: recorded v0.1.82 and v0.1.83 (both 2026-12-04) on the daily train.
+- 2026-12-07 - Volatile refresh: recorded Alook advancing to v0.1.84 (2026-12-06, headless browser DevTools port discovery and a followed channel's typing staying active while a bot runs).
 
 ## See also
 

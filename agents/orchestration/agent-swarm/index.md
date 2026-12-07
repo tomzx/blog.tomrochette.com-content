@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -27,6 +27,7 @@ Active and shipping fast: 885 stars as of 2026-10-15, created 2025-12-19, daily 
 As of 2026-12-01 the train has moved six more times, to v2.15.1 (2026-11-26), v2.16.0 (2026-11-27), v2.16.1 (2026-11-28), v2.16.2 (2026-11-29), v2.16.3 (2026-11-30), and v2.16.4 (2026-12-01), all carrying install-only release notes (GitHub releases feed).
 As of 2026-12-03 the train has moved twice more, to v2.16.5 (2026-12-02) and v2.16.6 (2026-12-03), both carrying install-only release notes (GitHub releases feed).
 As of 2026-12-05 the train has moved three more times, to v2.16.7 and v2.17.0 (both 2026-12-04) and v2.17.1 (2026-12-05), all carrying install-style release notes (GitHub releases feed).
+As of 2026-12-07 the latest release is v2.17.3 (2026-12-07, install-only release notes, GitHub releases feed), two tags past v2.17.1.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&theme=dark&legend=top-left" />
@@ -100,6 +101,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-01 - Volatile refresh: recorded v2.16.3 (2026-11-30) and v2.16.4 (2026-12-01) on the install train.
 - 2026-12-03 - Volatile refresh: recorded v2.16.5 (2026-12-02) and v2.16.6 (2026-12-03) on the install train.
 - 2026-12-05 - Volatile refresh: recorded v2.16.7 and v2.17.0 (2026-12-04) and v2.17.1 (2026-12-05) on the install train.
+- 2026-12-07 - Volatile refresh: recorded the train advancing to v2.17.3 (2026-12-07, install-only release notes).
 
 ## See also
 

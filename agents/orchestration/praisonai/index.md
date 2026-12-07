@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-03
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -82,6 +82,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded praison.ai's enterprise pitch (contact sales, no published price) beside the MIT framework, and the push to 2026-11-30 with main 8 commits past v4.8.4 (a thin `praisonai ui code` launcher and reused Responses conversation state).
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v4.8.7 still the latest release and the repository pushed 2026-12-02 with no new tag.
 - 2026-12-03 - Status line and matrix cell caught up to v4.8.7 (2026-12-02) after v4.8.6 and v4.8.5 (both 2026-12-01), three bodyless-note releases the 2026-12-01 volatile refresh preceded and the pushed-only signal carried; `praisonaiagents` 1.8.8 on PyPI.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v4.8.7 (2026-12-02) with main pushed 2026-12-07 and no new tag.
 
 ## See also
 

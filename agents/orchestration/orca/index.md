@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -28,6 +28,7 @@ Fast and well-funded: about 92.8k stars (92,765) as of 2026-10-15, up from 85.2k
 As of 2026-12-01 the train stands at v1.4.284 (2026-11-30, mobile project setup and a unified status-bar pill) after v1.4.283 (2026-11-30, lower desktop memory and background work, a clearer pull request view, and Antigravity usage checking removed on the Antigravity team's guidance) and v1.4.282 (2026-11-29, native Windows on Arm and a new Activity inbox putting agent and bot updates in one place) after v1.4.281 (2026-11-28, better agy support with the picked agy account kept across restores, app rail polish, and phone improvements) and v1.4.280 (2026-11-27, renamed bot threads, answers in chat, and grabbable browser annotations, with Antigravity driven only through the agy CLI or Orca chat) after v1.4.279 (2026-11-27, a cleaner Git diff review side panel, Graph in Changes, a movable browser annotation palette), per the GitHub releases feed, with android-v0.0.72 following on the new-package mobile track on 2026-11-29.
 As of 2026-12-03 the train stands at v1.4.287 (2026-12-02, the opt-in Antigravity usage meter restored, faster startup, and mobile polish) after v1.4.285 and v1.4.286 (both 2026-12-01, a native file watcher with MCP support, then a workspace sidebar hover fix and smarter bots), per the GitHub releases feed.
 As of 2026-12-05 the train stands at v1.4.291 (2026-12-05, replies to one chat message, larger chat text, redesigned agent pickers, and bots that reassign items and stay quiet in Home chats) after v1.4.288 and v1.4.290 (both 2026-12-04, GitHub Copilot in native chat with Build and Plan modes, Send-all for queued messages, and DeepSeek balance tracking in the later one), per the GitHub releases feed.
+As of 2026-12-07 the latest release is v1.4.294 (2026-12-07, fixes and polish, the third release of the day after v1.4.292 and v1.4.293).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&theme=dark&legend=top-left" />
@@ -106,6 +107,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-01 - Volatile refresh: recorded v1.4.283 and v1.4.284 (both 2026-11-30) on the desktop train.
 - 2026-12-03 - Volatile refresh: recorded v1.4.285 and v1.4.286 (both 2026-12-01) and v1.4.287 (2026-12-02, the Antigravity usage meter restored) on the desktop train.
 - 2026-12-05 - Volatile refresh: recorded v1.4.288 and v1.4.290 (both 2026-12-04, Copilot in native chat in v1.4.290) and v1.4.291 (2026-12-05) on the desktop train.
+- 2026-12-07 - Volatile refresh: recorded Orca advancing to v1.4.294 (2026-12-07, fixes and polish after v1.4.292 and v1.4.293 the same day).
 
 ## See also
 

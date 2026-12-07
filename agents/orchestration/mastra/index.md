@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -96,6 +96,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page again unreadable to the scripted pass (navigation only, also with a browser user agent), so the four tiers recorded 2026-12-01 stand unverified this run.
 - 2026-12-03 - Pricing re-read with a renderer: the four cloud tiers stand (Free $0, Starter $25, Team $250, Enterprise custom) and the Project Sizes table (Small $25, Medium $100, Large $200 a month per always-on project, Serverless free plus usage) is recorded with a Price history row.
 - 2026-12-05 - Rotation depth re-read: the funding posts and Hacker News threads stand (the $13M seed from YC, pg, Gradient, and 120+ others, the $22M Spark-led Series A of 2026-04-09, the 442-point launch thread, the 213-point 1.0 thread, the 4-point supply-chain thread); the pricing page read with a browser again shows Free $0, Starter $25, and Team $250.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page still reads Free $0, Starter $25, and Team $250 a month, the seed and Series A posts still read $13m and $22M, and the trailing-month npm window (2026-11-07 to 2026-12-06) answered 14,948,837 downloads.
 
 ## See also
 

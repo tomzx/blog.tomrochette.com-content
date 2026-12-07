@@ -1,7 +1,7 @@
 ---
 title: Bernstein
 created: 2026-10-06
-updated: 2026-12-03
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, deterministic-scheduling, policy-as-code, worktrees, audit]
 readability: 3
@@ -38,6 +38,7 @@ The README calls the project beta and solo-maintained, and warns that minor vers
 The governance framing puts it next to control-plane products, but its unit of work is the parallel coding-agent session in a worktree, which is this category's daily work.
 
 As of 2026-12-03 v4.0.3 (2026-12-02, a patch on v4.0.2 covering multi-tenant route and stream scope isolation, MCP URL path containment, and authenticated task actor binding) is the latest release, per the GitHub releases feed.
+As of 2026-12-07 the latest release is v4.0.4 (2026-12-05, a dependency patch keeping FastAPI installs inside the supported OpenTelemetry API range).
 ## Strengths
 
 - The no-LLM coordination loop makes runs reproducible: replay yesterday's plan and get the same task graph, with non-determinism surfacing as a hash mismatch at the exact step.
@@ -79,6 +80,7 @@ Not for teams that want LLM-driven planning, a GUI-first experience, or a projec
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v4.0.0 still the latest release, main's newest commits fixes only.
 - 2026-11-27 - Volatile refresh: recorded v4.0.1 (2026-11-25) and v4.0.2 (2026-11-26, server access gates and default loopback `Host` header checks) as patches on v4.0.0.
 - 2026-12-03 - Volatile refresh: recorded v4.0.3 (2026-12-02, multi-tenant scope isolation and MCP URL containment patches) as the latest release.
+- 2026-12-07 - Volatile refresh: recorded Bernstein advancing to v4.0.4 (2026-12-05, a dependency patch keeping FastAPI installs inside the supported OpenTelemetry API range).
 
 ## See also
 

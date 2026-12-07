@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -96,6 +96,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live (emdash.com/cloud, the Emdash 2.0 early-access page, read in full through a second client); recorded main 464 commits past v1.2.13 through 2026-12-01 with the release line unchanged.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.13 still the latest release and the repository pushed 2026-12-03 with no new tag.
 - 2026-12-05 - Volatile refresh: recorded v1.2.14 (2026-12-03, subagents as their own chats, the IBM Bob agent, Electron 45 requiring macOS 13 or later, and the SSH workspace-server update) as the latest release, with two canary prereleases above it; the matrix status cell caught up from v1.2.13.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the classic page still claims over 1M downloads; the home and cloud pages answer as script-rendered shells, so their tiers were not re-read.
 
 ## See also
 

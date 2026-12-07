@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -30,6 +30,7 @@ The release train runs daily: eleven releases between v0.3.91 (2026-11-02) and v
 As of 2026-12-01 the train has run on to v0.3.167 (2026-12-01, nine new Panda Router model cards and verified Devin model aliases) past v0.3.165 (2026-11-30, desktop notifications, Solid surfaces, Council on the phone, and safer SQLite recovery) and v0.3.164 (2026-11-28) past v0.3.161 (2026-11-27, project removal from the switcher, Codex pool failover, Web and Tailscale settings, draft attachments, debug bundles) past v0.3.151 (2026-11-26, host-owned queue holds), v0.3.157 (2026-11-27, OpenCode v2.4+ model and effort discovery restored), and v0.3.158 (2026-11-27, Colab HTTPS recovery), per the GitHub releases feed.
 As of 2026-12-03 the train has run on to v0.3.171 (2026-12-02, five new harnesses over ACP starting with Goose and Qwen Code, retries for failed turns, and AI commit messages) after v0.3.168 (2026-12-01, more reliable Google Colab connections) and v0.3.170 (2026-12-02, recovery from a lost Claude Code session), per the GitHub releases feed.
 As of 2026-12-05 the train has run on to v0.3.172 (2026-12-04, more reliable database upgrades and saved task reads, with the release noting it is not faster than v0.3.171 and listing the slower cases), per the GitHub releases feed.
+As of 2026-12-07 the latest release is v0.3.173 (2026-12-06, a persistent switch hiding unused harnesses and plans from the model picker, a context counter, display names, and reliability fixes).
 The owner accounts for 768 of the top ten contributors' commits against 52 for the next contributor (GitHub API, as of 2026-11-24), and Hacker News carries no story on the project at all.
 The coverage footprint is two third-party writeups plus directory listings: MindStudio's editorial review of 2026-10-21 and wflynn's technical cnblogs walkthrough of 2026-10-22, an EveryDev.ai tools listing, and the creator's own launch video, with Chinese GitHub-trending coverage in the cnblogs piece's own series.
 
@@ -91,6 +92,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-01 - Volatile refresh: recorded v0.3.165 (2026-11-30) and v0.3.167 (2026-12-01) on the daily train.
 - 2026-12-03 - Volatile refresh: recorded v0.3.168 (2026-12-01), v0.3.170, and v0.3.171 (both 2026-12-02, five ACP harnesses) on the daily train.
 - 2026-12-05 - Volatile refresh: recorded v0.3.172 (2026-12-04) on the daily train.
+- 2026-12-07 - Volatile refresh: recorded PandaCode advancing to v0.3.173 (2026-12-06, model picker hiding switch, context counter, display names).
 
 ## See also
 

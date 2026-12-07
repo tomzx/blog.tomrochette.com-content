@@ -1,7 +1,7 @@
 ---
 title: LoopTroop
 created: 2026-09-27
-updated: 2026-12-01
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, planning, worktrees, opencode]
 readability: 3
@@ -77,6 +77,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - 2026-11-16 - Re-verified in rotation: all cited sources re-fetched and live (repo API, site, docs, openorchestrators.org, the Show HN thread at 2 points); claims hold, v0.6.4 (2026-11-06) still the latest release with the week's pushes deps-only.
 - 2026-11-25 - Recorded v0.6.5 (published 2026-11-24): AI tasks recover unfinished background commands and pending permissions after crashes, restarts, or lost OpenCode connections, and background commands from previous AI tasks are stopped before new work begins; refreshed the push date to 2026-11-24.
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; commits through 2026-11-30 with v0.6.5 still the latest release, MIT and free unchanged.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with main pushed 2026-12-07.
 
 ## See also
 

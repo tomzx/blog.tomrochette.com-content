@@ -1,7 +1,7 @@
 ---
 title: Open Swarm
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mission-control, human-in-the-loop, worktrees]
 readability: 3
@@ -87,6 +87,7 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; README (development moved, proprietary), the privacy policy (effective 2026-10-03), and the waitlist-only successor site unchanged, v1.8.1 (2026-11-24) still the latest build.
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.8.1 (2026-11-24) still the latest release and the repository last pushed 2026-11-24.
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand; the author's Show HN text still carries the cost and approval rationale, the curated directory's entry still describes a Mac desktop on a waitlist, and the privacy policy still reads effective 2026-10-03 with waitlist emails, session recordings, and advertising pixels.
+- 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v1.8.1 (2026-11-24) with no push since, and the privacy policy still effective October 3, 2026.
 
 ## See also
 
