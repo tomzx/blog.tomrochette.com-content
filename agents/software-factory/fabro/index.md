@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-04
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -21,7 +21,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-11-23 (main's newest commit dated 2026-11-20, the push a side branch), per the GitHub API as of 2026-12-04.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-05 (main's newest commit the 2026-12-04 merge of PR #1137, the lithos-ui web UI package), per the GitHub API as of 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -76,6 +76,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-11-29 - Volatile re-verification: pushed date refreshed to 2026-11-23 (a side-branch push, main quiet since 2026-11-21) and the nightly train still at v0.423.0-nightly.0 (2026-11-20); no material change.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) and all claims confirmed, including the nightly-only train (v0.423.0-nightly.0 still the newest tag, main unchanged), the pushed date (2026-11-23, a side-branch push), and the two self-submitted 7 and 6 point threads; no material change.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source; corrected the nightly-only claim (the releases API marks 11 releases from v0.5.0 through v0.254.0 of 2026-06-04 as full releases, with every release since a nightly prerelease, v0.423.0-nightly.0 of 2026-11-20 still the newest tag and main unchanged), with main's quiet date read as its HEAD commit's 2026-11-20 (the earlier line said 2026-11-21), the pushed date (2026-11-23, a side-branch push), and the two self-submitted 7 and 6 point threads confirmed.
+- 2026-12-07 - Volatile re-verification: pushed date refreshed to 2026-12-05 with main's newest commit the 2026-12-04 merge of PR #1137 (lithos-ui, a component and token package for Fabro's web UI, with run-graph layout fixes), the first merge to main since 2026-11-20; v0.423.0-nightly.0 (2026-11-20) still the newest nightly and no release past v0.254.0.
 
 ## See also
 

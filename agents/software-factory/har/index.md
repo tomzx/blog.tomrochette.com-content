@@ -1,7 +1,7 @@
 ---
 title: "HAR"
 created: 2026-08-29
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, software-factory, harness, multi-agent, worktrees]
 readability: 3
@@ -21,7 +21,7 @@ It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-cap
 
 ## Status
 
-Active and shipping: 122 stars and 14 forks since creation on 2026-06-28, the train at v2.1.0 (2026-12-04) after v2.0.0 and v2.0.1 the same day and the last 1.x release v1.43.0 (2026-12-03) after v1.42.0 (2026-11-30, the fifth release that day), v1.37.0 (2026-11-26), v1.32.1 (2026-11-25), v1.30.0 (2026-11-20), v1.25.1 (2026-11-13), and v1.0.0 (2026-08-28, ten releases in the first week of September alone), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-04 v2.1.0 release commit, per the GitHub API as of 2026-12-05.
+Active and shipping: 122 stars and 17 forks since creation on 2026-06-28, the train at v2.2.0 (2026-12-06) after v2.1.0 (2026-12-04) and v2.0.0 and v2.0.1 the same day and the last 1.x release v1.43.0 (2026-12-03) after v1.42.0 (2026-11-30, the fifth release that day), v1.37.0 (2026-11-26), v1.32.1 (2026-11-25), v1.30.0 (2026-11-20), v1.25.1 (2026-11-13), and v1.0.0 (2026-08-28, ten releases in the first week of September alone), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-06 v2.2.0 release commit, per the GitHub API as of 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=os-factory/har&type=date&theme=dark&legend=top-left" />
@@ -106,6 +106,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the releases API, npm dist-tags, harhq.com, the docs site, the sponsor, and the demo) with no dead source; recorded the v1.38.0-through-v1.42.0 run (five releases on 2026-11-30: a gitignored stage overlay for personal lines, personal lines resolved from the main checkout inside worktree slots, `har line promote` to team scope, line scope shown and filterable, `har line require`) and the v2.0.0-next.8-through-next.11 ingest hardening (consent-bound hosted receiver data, telemetry stopped on an HQ disconnect, the 1.x cloud upload dropped, otel-hook 0.14.1, acceptance-run fixes) with npm `latest` still at 1.31.0 and `next` at 2.0.0-next.11; Kerno Run's credit pricing re-read on harhq.com unchanged; pushed date refreshed to 2026-12-02.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, the releases API, npm dist-tags, harhq.com, the docs site, the sponsor, and the demo) with no dead source; recorded v1.43.0 (2026-12-03, CLI and MCP errors reported to Sentry) and the v2.0.0-next.12-through-next.22 run (2026-12-02 to 2026-12-04: proofs across patch-identical rebases, the git factory under ~/.har, factory lines and failed runs' evidence sent to HAR HQ, Factory Commits proofs strictly opt-in, and onboarding asking before the commit gate, proofs, and telemetry turn on) with npm `latest` still at 1.31.0 and `next` at 2.0.0-next.22; Kerno Run's credit pricing re-read on harhq.com unchanged; pushed date refreshed to 2026-12-04, a push landing off main (main's newest commit the 2026-12-03 release commit).
 - 2026-12-05 - Recorded v2.0.0, v2.0.1, and v2.1.0 landing as full releases on 2026-12-04, ending the prerelease-only reading of the v2 track: the 2.0.0 breaking change to standard OpenTelemetry and Factory Commits proofs (otel-hook as the only Claude Code source, the CLI on ingest v2 only, one destination list, the trace id derived from the factory run, proofs across patch-identical rebases), proofs kept strictly opt-in with onboarding and a first run asking before the commit gate, telemetry, or agent settings change, stages timing out and failing on a signal, the skill-install prompt dropped in v2.0.1, and verification plugins detected at onboarding in v2.1.0; npm `latest` read 1.31.0 the day before and 2.1.0 now, with next.23 on `next`; the Status train line and the young-project caution moved to v2.1.0, the matrix Acceptance cell gained the opt-in proofs, an npm registry Reference added, and main's newest commit is now the 2026-12-04 v2.1.0 release commit.
+- 2026-12-07 - Recorded v2.2.0 (2026-12-06), which draws har onboard as a git graph with telemetry and proof previews (#664); forks refreshed to 17, pushed 2026-12-06 with main's newest commit the v2.2.0 release commit, and next.23 (2026-12-04) still the newest prerelease; no change to the cautions.
 
 ## See also
 

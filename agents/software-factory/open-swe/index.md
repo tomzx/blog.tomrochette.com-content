@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -17,12 +17,12 @@ Open SWE is LangChain's MIT-licensed asynchronous coding agent, rebranded Robin,
 **A platform factory built on Deep Agents and LangGraph: the graph owns the thread loop, and a middleware backstop makes the PR step deterministic.**
 A deployment is one origin: a LangGraph server running the declared graphs, a FastAPI app owning webhooks and the dashboard API, and the web dashboard, joined by Robin Desktop (macOS release downloads and a Homebrew cask) and the bundled `robin` CLI (`oswe` kept as a compatibility alias).
 Each conversation thread gets a persistent Linux sandbox (LangSmith is the default sandbox and tracing provider, with Modal, Daytona, and Runloop configurable per the launch post), and follow-ups reuse the thread's context and sandbox.
-Around the loop it adds on-demand or opt-in automatic PR review that learns repository-specific review preferences, `/baby-sit` monitoring that diagnoses CI failures and reruns only evidence-backed flaky jobs, and read-only PR chat for investigation.
+Around the loop it adds on-demand or opt-in automatic PR review that learns repository-specific review preferences, `/baby-sit` monitoring that diagnoses CI failures and reruns only evidence-backed flaky jobs, and read-only PR chat for investigation, with MCP tools drawn from LangSmith Managed Tools kits (the owner's personal kit in private threads, Robin's bot kit otherwise), per the README as of 2026-12-07.
 It is built by LangChain, and the README states plainly that it is under active development, not accepting issues or external contributions, and that correctness, stability, and compatibility are not guaranteed.
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-05, MIT, per the GitHub API as of 2026-12-05.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-07, MIT, per the GitHub API as of 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-02 - Volatile re-verification: Robin Desktop moved twice past the v0.3.20 reading, to v0.3.21 (2026-11-30) and v0.3.22 (2026-12-01), both grounded through the by-tag endpoint (230 commits between v0.3.20 and v0.3.22, ending in the version bump, a signed run auth token compared on owner ids, and the approval panel above the tab page) while the releases list stays a nightly wall past desktop-v0.3.22-nightly; main's 2026-11-29 to 2026-12-02 commits are Robin Slack-thread and proactive check-in work, Grok 4.7 via LLM Gateway, the renamed robin Homebrew cask, and MDA native steering with no loop change; pushed date refreshed to 2026-12-02.
 - 2026-12-04 - Volatile re-verification: Robin Desktop moved to v0.3.23 (2026-12-03), grounded through the by-tag endpoint (106 commits since v0.3.22: a one-approval migration from Claude Code and Codex, a run's estimated cost shown while it runs, human review required for agent prompt changes, Corridor retired, and merge-queue fixes) while the releases list stays a nightly wall; pushed date 2026-12-04; no loop change.
 - 2026-12-05 - Volatile re-verification: pushed date refreshed to 2026-12-05 with the 2026-12-04 and 2026-12-05 main commits recorded (Robin review chat, ask-about-lines, and walkthrough views tracked, reviewer auto-assignment outcomes measured, a Slack thread left untouched when Slack refuses a request, squash proofs warmed before the merge queue is claimed, merge queue status in PR hover cards, a failed suite rerun after a compatible main advance, superseded validations cancelled, stacked squashes and queue prefixes validated, and the desktop version bumped to 0.3.24 on main, not yet tagged); Robin Desktop stays at v0.3.23 and the releases list a nightly wall; no loop change.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched (the Robin README and the installation guide on raw content, the launch post, the releases API and the by-tag endpoint, the HN thread, and the Managed Deep Agents overview) and the What-it-is, Status, Cautions, and Pricing claims re-read against them, all confirmed (the under-active-development and no-external-contributions lines, Managed Deep Agents as the deployment requirement and still in beta, the one-origin architecture and installation-wide credential trust model, the 111-point launch thread, and desktop-v0.3.23 still the newest stable tag with no v0.3.24); added the README's LangSmith Managed Tools kits as the source of run MCP tools; the 2026-12-07 main commits are Robin budget notices, pull requests attributed to their originating automation, a fallback-model indicator, and merge-queue squash-proof metering; pushed date refreshed to 2026-12-07; no loop change.
 
 ## See also
 

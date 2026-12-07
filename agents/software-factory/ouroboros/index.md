@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-02
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what a spec, an acceptance gate, and an MCP server are.
 ---
 
-Ouroboros is an MIT-licensed Python "Agent OS" that turns a vague brief into verified code by running a Socratic interview, freezing an immutable spec, executing through one of 14 coding-agent runtimes, and verifying the result with a three-stage gate whose grading commands and expected outputs are withheld from the worker agent.
+Ouroboros is an MIT-licensed Python "Agent OS" that turns a vague brief into verified code by running a Socratic interview, freezing an immutable spec, executing through one of 15 coding-agent runtimes, and verifying the result with a three-stage gate whose grading commands and expected outputs are withheld from the worker agent.
 
 **Ouroboros earns its anti-cheating tagline architecturally, not rhetorically: the worker's success contract omits the grading command and expected result, and the first verification stage is LLM-free, which is a cleaner separation than most self-improving agent systems attempt.**
 
@@ -20,11 +20,11 @@ A local-first workflow layer around existing coding agents: Interview produces a
 The verification gate runs outside the worker: mechanical checks first (lint, build, tests, coverage at a 70 percent default, no LLM), then a semantic LLM judge against acceptance criteria at a 0.8 threshold, then multi-model consensus voting triggered only by six conditions such as seed modification or drift above 0.3.
 It drives 15 runtimes including Claude Code, Codex CLI, Copilot CLI, OpenCode, Gemini, Goose, Kiro, Pi, OMP, and Antigravity, installs as `ouroboros-ai` on PyPI or a Claude Code plugin, and ships an MCP server.
 The README now frames a three-repo Agent OS stack around this core: Ouro-labs/ourocode (a terminal shell, 22 stars) and Ouro-labs/ouroboros-plugins (a plugin contract, MIT, 16 stars), per the PyPI page and the GitHub API as of 2026-10-11.
-MIT, by Ouro Labs (Q00), solo-maintained with around 80 contributors.
+MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributors API as of 2026-12-07.
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 632 forks and 123 open issues as of 2026-12-02, created 2026-01-14, pushed 2026-12-01 (main active through 2026-11-30).
+Very young, very active: 6,214 stars as of 2026-10-13, 629 forks and 123 open issues as of 2026-12-07, created 2026-01-14, pushed 2026-12-06 (main active through 2026-11-30, the push landing off main).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-11-22 - Volatile re-verification: recorded the v0.65.0 through v0.65.2 run (2026-11-21 to 2026-11-22, GitHub and PyPI): the run feature that plays the built app in a browser and fixes what the screen shows, the Enter-submit play fix, and the completion pass whose play sees what a first-time user sees; pushed date and counts refreshed (636 forks, 109 open issues); no other material change.
 - 2026-11-29 - Volatile re-verification: recorded the train to v0.65.7 (2026-11-23, GitHub and PyPI), the v0.65.3 through v0.65.7 patches continuing the completion-pass work (the pass kept from leaving an app that looks unfinished or worse, the best played version kept, a played app's own slow drawing reported, Auto's research aimed at the product the request describes, and the completion pass shown on an Auto run's card); pushed date refreshed to 2026-11-26 with main's newest commit 2026-11-23.
 - 2026-12-02 - Volatile re-verification: pushed date refreshed to 2026-12-01 (main active through 2026-11-30), counts refreshed (632 forks, 123 open issues), the train still at v0.65.7 (2026-11-23), and main's 2026-11-30 commits are in-place Ralph handoff and interview-start error fixes with no loop change.
+- 2026-12-07 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the evaluate and roadmap docs, the docs home, the PyPI project page, the same-named arXiv paper, the v0.60.0 release tag, and the HN search) and the What-it-is, Status, Cautions, and Pricing claims re-read against them, all confirmed (the three-stage gate's 70 percent coverage default, 0.8 semantic score, six consensus conditions, and 0.3 drift line; the conditional enterprise and marketplace horizons; the naming-note disclaimers; v0.65.7 still the newest release on GitHub and PyPI; and four single-digit self-submitted threads); corrected the definition sentence's 14-runtime count to the 15 the body has carried since 2026-11-13, and the releases Reference line's stale v0.65.2 newest-as-of annotation; pushed date refreshed to 2026-12-06 (main active through 2026-11-30) and counts refreshed (629 forks, 123 open issues, 97 contributors); no material change.
 
 ## See also
 
@@ -102,7 +103,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 ## References
 
 - https://github.com/Q00/ouroboros - repository, pitch, runtimes, install, license
-- https://github.com/Q00/ouroboros/releases - the release train, v0.65.2 (2026-11-22) newest as of 2026-11-22
+- https://github.com/Q00/ouroboros/releases - the release train, v0.65.7 (2026-11-23) newest as of 2026-12-07
 - https://ouroboros.page/learn/en/evaluate/ - the three-stage gate and the grading-outside-the-worker design
 - https://pypi.org/project/ouroboros-ai/ - release cadence and beta status
 - https://ouroboros.page/roadmap/ - claim-status policy and the conditional enterprise plans

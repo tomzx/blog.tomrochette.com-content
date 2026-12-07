@@ -1,7 +1,7 @@
 ---
 title: Loki Mode
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-07
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, autonomous-agents, verification]
 readability: 3
@@ -60,7 +60,7 @@ v11.3.1 shipped the 11.3 program's ten v1 features (cost preview, mutation proof
 ## Pricing
 
 Free as a source-available CLI: the BUSL-1.1 Additional Use Grant covers individual, non-commercial, internal-business (as a tool, not a product offered to third parties), academic, and evaluation use, subject to its compete definition and the IP and contribution terms in COMMERCIAL-TERMS.md, converts the code to Apache-2.0 on 2030-03-19, and names founder@autonomi.dev for other arrangements.
-You bring your own model keys, and Autonomi's site describes a live control plane without published prices as of 2026-10-09; on 2026-12-05 the page answered again but only as a script-rendered shell whose metadata repeats the live Control Plane and evidence-receipt lines and shows no prices.
+You bring your own model keys, and Autonomi's site describes a live control plane without published prices as of 2026-10-09; on 2026-12-05 the page answered again but only as a script-rendered shell whose metadata repeats the live Control Plane and evidence-receipt lines and shows no prices; on 2026-12-07 it rendered in headless Chromium to about 4,600 characters of text and still carries no prices, saying only that it is free, on your machine, on your own keys.
 There is no public tier to track yet.
 
 ## Compared to
@@ -99,6 +99,7 @@ Not for teams that require OSI licensing, and not for anyone who needs independe
 - 2026-12-02 - Recorded v11.197.1 through v11.199.0 (all 2026-11-29, npm `latest` and `next` in sync at 11.199.0): the spend-cap help correction, hidden start failures disclosed in the own proof, plain-word questions with answer buttons, and the v11.199.0 note that it shipped without the usual test runs; resolved the preflight's unknown-license finding by reading the LICENSE file and stating the BUSL-1.1 Additional Use Grant from its text (individual, non-commercial, internal-business as a tool, academic, and evaluation use, COMMERCIAL-TERMS.md incorporated, Apache-2.0 on 2030-03-19) with its Reference line marked; pushed date refreshed to 2026-11-30.
 - 2026-12-05 - Recorded v11.200.0 (2026-12-04, npm `latest` and `next` in sync): a sign-in expiry warning before a run starts, a status line naming the waited-on command, base-branch REVIEW.md rules for reviewers off by default, usage-limit and overload waits inside the session on Claude Code 2.1.336 or newer, fresh target-branch tips and a run lock that stops a second start before any spend, the Agent SDK at 0.3.336 with the full 1M window kept on Sonnet, Opus, and Fable, repository Claude Code settings no longer loaded by most helper commands, and a same-pipeline median for the start estimate; the package Reference moved from npmjs.com's package page (403 to scripted fetches, the documented bot wall) to the registry URL; pushed date refreshed to 2026-12-04.
 - 2026-12-05 - Rotation follow-up: Docker pulls refreshed to 355,143 (2026-12-05) and autonomi.dev re-fetched, answering as a script-rendered shell whose metadata repeats the live Control Plane positioning and shows no prices.
+- 2026-12-07 - Rendered autonomi.dev in headless Chromium (about 4,600 characters of text) for the carried gap entry: the page still shows no prices, only free, on-your-machine, and your-own-keys lines, so the price claim keeps its 2026-10-09 full-reading date.
 
 ## See also
 
@@ -110,7 +111,7 @@ Not for teams that require OSI licensing, and not for anyone who needs independe
 ## References
 
 - https://github.com/asklokesh/loki-mode - repository, delivery contract, review council, MCP server, and install methods
-- https://www.autonomi.dev - Autonomi's site and the issue-to-PR-with-signed-receipt positioning (answered 2026-12-05 as a script-rendered shell; its metadata repeats the live Control Plane line and shows no prices)
+- https://www.autonomi.dev - Autonomi's site and the issue-to-PR-with-signed-receipt positioning (answered 2026-12-05 as a script-rendered shell; rendered in headless Chromium on 2026-12-07 to about 4,600 characters of free, on-your-machine, and your-own-keys lines with no prices)
 - https://registry.npmjs.org/loki-mode - the npm package and dist-tags, 11.200.0 `latest` and `next` as of 2026-12-05 (replacing the npmjs.com package page, which answers 403 to scripted fetches)
 - https://github.com/asklokesh/loki-mode/releases - the release train, v11.200.0 newest as of 2026-12-05 with the sign-in warning, REVIEW.md rules, retry watchdog, and fresh-base start in its notes, the switch-off-until-reviewed label rules and the SYSEDIT preservation in the v11.175.0 notes and the already-done veto in the v11.176.0 notes beside the whole-issue default road, parallel issue runs, per-role model picks, the ALREADY_SATISFIED seal, and the label-calibration replay suite in the v11.142.0 through v11.174.0 notes beside the false-VERIFIED upgrade advisory in the v11.154.0 notes, the unfamiliar-repo verify extensions in the v11.141.0 notes, the early candidate diff and proof card in the v11.141.2 notes, and the sixteen defaults-on improvements in the v11.141.3 notes beside the base-red excuse and per-package runners in the v11.140.0 notes, the consult-off reversal and its false-VERIFIED bench numbers in the v11.138.1 notes, the lean-default cost cuts in the v11.139.0 notes, the never-stop Opus consult in the v11.138.0 notes, the Wall default flip, the manifest-read Project Model, and the removed commands in the v11.130.0 notes, the PR-title change in the v11.125.0 notes, the .NET acceptance path in the v11.103.0 notes, the package slim and Docker quality gates in the v11.102.0 notes, the run-branch cleanup and secret-read denies in the v11.101.0 notes, the whole-issue and split-run entries in the v11.99.0 and v11.100.0 notes, the draft-PR, arbitration, and in-place-answer entries in the v11.95.0 through v11.98.0 notes, the Seal accuracy receipt line in the v11.90.0 notes, the seal VERIFIED exogenous-proof default in the v11.17.33 notes, and the v11.17.99 CI reduction
 - https://github.com/asklokesh/loki-mode/releases/tag/v11.3.1 - the v11.3.1 release notes, the 11.3 program's ten v1 features including scored attempts and memory with proof
