@@ -214,3 +214,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: q26 evidence as of 2026-12-07: AI4Scientist/awesome-autoresearch reads 195 stars; the list stays unwired
 ? for tom: q#14 reads closable on the seventeenth re-read; OpenBitFun 2.0 entered public beta by 2026-12-07 as the same general-purpose workspace, so confirm the Cowork-style rejection as standing or name the shelf.
 ? for tom: people-and-publications has no dedicated entrant source; should the refresh look for a credible awesome list of AI engineering voices and newsletters, or do candidates keep arriving only through the cross-category scanner and your stars?
+? for tom: should a candidate-train movement with no stable release (rtk's dev-1.4.0-rc.718) be a Changes bullet or a routine volatile refresh? Recorded today as a bullet; say which and the digest gains the ruling.
