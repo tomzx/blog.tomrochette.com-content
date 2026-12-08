@@ -1,7 +1,7 @@
 ---
 title: AgentRQ
 created: 2026-10-13
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, mcp, human-in-the-loop, self-hosted]
 readability: 3
@@ -22,7 +22,7 @@ A companion Chrome extension carries the board into the browser; the README carr
 
 ## Status
 
-Active and modest: 1,152 stars as of 2026-10-14, 86 forks, and 4 open issues and pull requests as of 2026-12-05, created 2026-03-24, pushed 2026-12-05, with a dual licence since v0.13.0: the repository stays AGPL-3.0-only with a binary-only commercial licence from Contextual, Inc., while the agentrqd server daemon, its installers, and the agentrq-ws CLI are published under Apache-2.0.
+Active and modest: 1,152 stars as of 2026-10-14, 87 forks, and 3 open issues and pull requests as of 2026-12-08 (0 issues by the search API), created 2026-03-24, pushed 2026-12-08, with a dual licence since v0.13.0: the repository stays AGPL-3.0-only with a commercial licence from Contextual, Inc. (binary-only until v0.22.7 on 2026-12-07 let a licensee modify the source during the term), while the agentrqd server daemon, its installers, and the agentrq-ws CLI are published under Apache-2.0.
 The v0.11.1 to v0.11.3 train (2026-10-15 and 2026-10-16) added a native-ACP reasoning-level picker and refactored the ACP link layer into a protocol-neutral agentlink package, v0.12.0 (2026-10-17) fixed SQL-injection and tool-spoofing holes in the ACP tool-call path, made the acp-gateway speak only native ACP v1, and added health and readiness probes with S3-shared TLS certificates, v0.12.1 (2026-10-18) landed the per-task plan rows pinned above the chat plus native-ACP notices, resource-link file handoffs, and Claude plugin manifest fixes, and v0.13.0 (2026-10-18) shipped the server as one binary with the web app built in and made the supervisor workspace clear context by default.
 v0.13.1 (2026-10-21) shipped the MCP text attachments and pointed the task tool at the agentrq-ws CLI for them alongside dependency security patches, and v0.13.2 (2026-10-23) added a per-user MCP connections and machines-online view for the operator and quieted native and web-push notifications for agent thoughts, plans, and usage.
 v0.13.3 and v0.13.4 (both 2026-10-24) rebuilt the README around animated scenes in place of screenshots, added a Task Timeline feature row and Machine Info tiles with a CPU meter, made enrollment start serving so setup drops the serve step, fixed one-line task titles and the phone title model, and patched dependency advisories in dompurify, vitest, and electron.
@@ -48,9 +48,13 @@ v0.22.0 and v0.22.1 (both 2026-12-05) moved the backend onto controllers that ha
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=agentrq/agentrq&type=date&legend=top-left" />
 </picture>
 
+v0.22.2 through v0.22.4 (published 2026-12-05 to 2026-12-06) made push follow the workspace's event triggers, showed the open workspace and its forks as tabs in the macOS title bar, and put one row of actions on a phone's task form.
+v0.22.5 and v0.22.6 (both 2026-12-06) zoomed into a Mermaid diagram inside its box, drew math and Mermaid blocks in the desktop app on macOS and Linux, let a plugin manifest exclude files from an imported skill, showed an import's stored-file count as it goes, and offered the current workspace's parent and forks first in Move Task with the next numbered fork name suggested in the Fork dialog.
+v0.22.7 (2026-12-07) let a commercial licensee modify the source during the term, listed the AgentRQ MCP server in mesher's connector catalog, added a report-an-issue entry in the sidebar, and said when an attachment download is done, and v0.22.8 (2026-12-07) fixed the live-event forwarder subscribing before the app starts, a merged fork's task opening in the parent, and tool-call names cut to fit their column.
+Main carries four commits since v0.22.8 as of 2026-12-08: Mermaid and math blocks drawn in Pano docs with their code a click away, team workspace pages under their own title-bar tabs, an agent started from a phone's task list, and Machines opened on arrival with no machine.
 **The independent record exists but is small: a 6-point Show HN from April 2026, a 2-point follow-up discussion, and little third-party coverage since, so the realtime claim rests on the README's own captures rather than field reports.**
 Nine open issues and pull requests against an active branch suggests either a quiet user base or fast triage; the README does not say which.
-The count stood at two as of 2026-11-01, three as of 2026-11-12, four as of 2026-11-13, three as of 2026-11-14, three as of 2026-11-21, two as of 2026-11-22, four as of 2026-11-25, two as of 2026-11-29, five as of 2026-12-02, four as of 2026-12-04, and four as of 2026-12-05.
+The count stood at two as of 2026-11-01, three as of 2026-11-12, four as of 2026-11-13, three as of 2026-11-14, three as of 2026-11-21, two as of 2026-11-22, four as of 2026-11-25, two as of 2026-11-29, five as of 2026-12-02, four as of 2026-12-04, four as of 2026-12-05, and three as of 2026-12-08.
 
 ## Strengths
 
@@ -70,7 +74,7 @@ The count stood at two as of 2026-11-01, three as of 2026-11-12, four as of 2026
 
 ## Pricing
 
-Self-hosted and free under AGPL-3.0-only, dual-licensed since v0.13.0 with a binary-only commercial licence from Contextual, Inc. for proprietary use without the AGPL's obligations.
+Self-hosted and free under AGPL-3.0-only, dual-licensed since v0.13.0 with a commercial licence from Contextual, Inc. for proprietary use without the AGPL's obligations, binary-only until v0.22.7 (2026-12-07) let a licensee modify the source during the term.
 The agentrqd daemon, its installers, and the agentrq-ws CLI keep their own Apache-2.0; agents run on your existing subscriptions.
 
 ## Compared to
@@ -111,6 +115,7 @@ Not for AGPL-constrained teams, or anyone needing repository-native task storage
 - 2026-12-02 - Recorded the v0.19.18 through v0.19.25 train (2026-11-29 to 2026-12-02: the built-in Sentry and repository-filtered pr.labeled GitHub hooks, agentrqd through an HTTP CONNECT proxy, math drawn with no extension, /name loading skill:// directly, a workspace's skills and memory pushed to a git branch, and a settings page per team workspace) and refreshed counts (86 forks, 5 open issues and pull requests, pushed 2026-12-02); v0.19.25 now the newest release.
 - 2026-12-04 - Recorded v0.20.0 through v0.21.1 (2026-12-02 to 2026-12-04: the Electron app removed and the Tauri app installed as AgentRQ, workspaces sharing a git-sync branch, one lane per agent with replies naming their agent, model, and level, a task handed to another agent from its reply box, a running task's model and effort switched, ACP sessions kept across reconnects and restarts, and up to 256 tools on a shared WebMCP site) and refreshed counts (86 forks, 4 open issues and pull requests, pushed 2026-12-04); v0.21.1 now the newest release.
 - 2026-12-05 - Recorded v0.21.2 and the v0.22.0 and v0.22.1 pair (2026-12-04 to 2026-12-05: live tool output and diff in the trajectory, private npm and PyPI registries for agent installs, a backend moved onto controllers and entities with a contract test against openapi.yaml, other allowed hosts for the web app, a Jira site input for hooks, a notification when the agent needs you, the dependabot.alert GitHub hook, and the DOMPurify, glob, and x/net patches) and refreshed counts (86 forks, 4 open issues and pull requests, pushed 2026-12-05).
+- 2026-12-08 - Recorded v0.22.2 through v0.22.8 (2026-12-05 to 2026-12-07: event-triggered push, workspace forks as title-bar tabs, Mermaid and math rendering in the desktop app, numbered fork names in the Fork dialog, source modification for commercial licensees, the MCP server in mesher's connector catalog, a report-an-issue entry) and main's four commits since; refreshed counts (87 forks, 3 open issues and pull requests, pushed 2026-12-08).
 
 ## See also
 

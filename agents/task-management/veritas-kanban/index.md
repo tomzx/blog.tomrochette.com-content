@@ -1,7 +1,7 @@
 ---
 title: Veritas Kanban
 created: 2026-10-11
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, governance, local-first, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Around the board: subtasks, bidirectional depends_on and blocks dependencies wit
 ## Status
 
 **Active, six versions deep in one year, single-maintainer.**
-840 stars as of 2026-10-14 (GitHub API), 98 forks, and 36 open issues and pull requests with main quiet since the v6.3.0 release day while the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, and 2026-11-30 pushes landed off main, as of 2026-12-05, created 2026-01-26.
+840 stars as of 2026-10-14 (GitHub API), 98 forks, and 38 open issues and pull requests (28 issues by the search API) with main quiet since the v6.3.0 release day while the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, and 2026-12-07 pushes landed off main, as of 2026-12-08, created 2026-01-26.
 The main branch went quiet after the v6.2.1 release commit while side branches carried the work (2026-10-21), then resumed landing on 2026-10-23 with fixes for MCP tools using non-canonical task priorities, unparseable GitHub config JSON output, unbounded API body consumption, and desktop shutdown escalation.
 The newest tagged release is v6.3.0 (2026-10-25), which added optional ChatGPT identity sign-in (a verified OpenAI identity linked to an existing user over a PKCE flow) and an opt-in OrcaRouter profile for Codex CLI, and completed the repository audit backlog; the dependency model landed in v3.3.0, team rosters in v5.2, and the run-scoped tool control plane in v6, all inside the project's first year.
 A Hacker News search returns no story about it (re-checked 2026-12-05), so adoption evidence is the repository curve plus the docs' own governance records.
@@ -81,6 +81,7 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - 2026-11-25 - Refreshed counts (99 forks) with the default branch checked directly: main's latest commit is still the v6.3.0 merge of 2026-10-25, so the 2026-11-23 push landed off main; v6.3.0 still the newest release.
 - 2026-12-02 - Refreshed counts (36 open issues and pull requests, 31 of them opened since 2026-11-25 and 27 of the 28 issues by the maintainer himself, a filed work backlog of test-stabilization, UI, and migration items rather than user reports) with the default branch checked directly: main's latest commit is still the v6.3.0 merge of 2026-10-25, so the 2026-11-30 push landed off main; v6.3.0 still the newest release.
 - 2026-12-05 - Rotation re-verification with every cited URL re-fetched live (repository page, README, FEATURES.md, SETUP-PATHS.md, releases, the HN search); refreshed counts (98 forks, 36 open issues and pull requests, pushed 2026-11-30 off main with main's newest commit still the v6.3.0 day of 2026-10-25) and the HN re-check date; v6.3.0 still the newest tagged release.
+- 2026-12-08 - Refreshed counts (98 forks, 38 open issues and pull requests, pushed 2026-12-07 off main with main's newest commit still the v6.3.0 day of 2026-10-25); v6.3.0 still the newest tagged release.
 
 ## See also
 

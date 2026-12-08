@@ -217,3 +217,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: should a candidate-train movement with no stable release (rtk's dev-1.4.0-rc.718) be a Changes bullet or a routine volatile refresh? Recorded today as a bullet; say which and the digest gains the ruling.
 ? for tom: (2026-12-08) update to the rotation-marker question above (the clean rotation passes that append no bullet): the 2026-12-08 protocols rotation re-verified a2a and agents-md with nothing to change, so both keep their 2026-11-21 dates and will head the slice again.
 ? for tom: should the model selection guide point readers at OpenRouter endpoint rows rather than listing rows for per-token prices, given gpt-5.6-sol's listing sits 10% above its own standard endpoints?
+? for tom: agent-kanban ships tagged builds with no release notes (v1.14.0 to v1.15.1); should notes describe such tags as releases, or does only a GitHub Release count?
