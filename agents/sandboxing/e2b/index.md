@@ -39,8 +39,8 @@ The post-2.64.0 train moved again: 2.65.0 and 2.66.0 both shipped on 2026-11-26,
 </picture>
 
 The train moved once more on 2026-11-30: 2.67.0 added the `exposeLocalhostPorts` network option (set to false it keeps loopback-only services unreachable through sandbox URLs, and needs a template built with envd 0.12.0 or newer) and paused sandbox retention (`lifecycle.pausedRetentionMs`, changeable or removable later with `setPausedRetention()`), and 2.67.1 upgraded pyqwest to 0.15 so `files.read` in text and bytes format downloads over HTTP/2 again while httpx timeouts are no longer doubled, with PyPI at 2.67.1 as of 2026-12-02, the CLI at 2.26.1, and the code-interpreter package at 2.11.14.
-The train has not moved since through 2026-12-04: main carries only bot and version commits after the 2026-11-30 cuts (its newest commit on 2026-12-02), PyPI holds at 2.67.1 and the CLI at 2.26.1 as of 2026-12-04, the 2.11.14 figure is the Python code-interpreter package (the JavaScript package sits at 2.9.1), and the pricing page re-read on 2026-12-04 holds every recorded figure except the Enterprise floor, which dropped from a $3,000 to a $2,000 monthly commit with 500 concurrent sandboxes included (see Price history).
-Main moved on 2026-12-04 and 2026-12-07 with six commits: the SDK lifecycle onTimeout made optional and defaulting to kill, GitHub MCP camelCase keys in the Python SDK, built-in replacements for compare-versions in the JavaScript SDK and for statuses and async-listen in the CLI, and scheduled dependency updates.
+The train has not moved since through 2026-12-08: no release after the 2026-11-30 cuts, PyPI holding at 2.67.1 and the CLI at 2.26.1 as of 2026-12-08, the 2.11.14 figure the Python code-interpreter package (the JavaScript package sits at 2.9.1), and the pricing page re-read on 2026-12-08 holding every recorded figure, the published usage rates included, after the Enterprise floor dropped from a $3,000 to a $2,000 monthly commit with 500 concurrent sandboxes included at the 2026-12-04 reading (see Price history).
+Main moved after the cuts with fifteen commits through 2026-12-07, all authored under the devin-ai-integration bot account and none released: nine on 2026-12-02, where the JavaScript SDK dropped openapi-fetch for a minimal internal HTTP client, the CLI began treating error responses with empty bodies as failures, and two CVEs the fix commits rate high were bumped out of the JavaScript SDK's dependencies (CVE-2026-140240 with sixteen other tar CVEs, and CVE-2026-140008 behind the minimatch override), then six on 2026-12-04 and 2026-12-07: the SDK lifecycle onTimeout made optional and defaulting to kill, GitHub MCP camelCase keys in the Python SDK, built-in replacements for compare-versions in the JavaScript SDK and for statuses and async-listen in the CLI, an unreachable HEAD check dropped from the JavaScript SDK's HTTP client, and scheduled dependency updates.
 A $21M Series A led by Insight Partners was announced 2025-07-28, $32M total, with company claims of 88 percent of the Fortune 100 signed up, hundreds of millions of sandbox sessions since October 2024, and named users including Hugging Face, LMArena, Perplexity, Groq, and Manus.
 **Hacker News never embraced it: the 2024 launch thread drew 2 points, the category's HN energy went to self-hosted challengers such as CubeSandbox's 7-point launch pitching itself as the open-source E2B, and every traction number above is the company's own.**
 
@@ -55,15 +55,15 @@ A $21M Series A led by Insight Partners was announced 2025-07-28, $32M total, wi
 
 - Per-second usage billing scales with agent appetite, the default sandbox is 2 vCPU and 4 GiB, and concurrency caps arrive fast: Hobby 10, Pro 100 before the $500 and $1,000 add-on tiers (as of 2026-11-25).
 - CPU-only, no GPU sandboxes, so RL and eval workloads needing GPUs go elsewhere.
-- The hosted tier is a dependency on one vendor's uptime and regions, and Enterprise starts at a $3,000 monthly minimum.
+- The hosted tier is a dependency on one vendor's uptime and regions, and Enterprise starts at a $2,000 monthly commit as of 2026-12-08.
 - No independent audit of the boundary itself exists; SOC 2 covers process, and the runtime's operational record outside E2B's own fleet is short.
 
 ## Pricing
 
 Hobby: free, one-time $100 usage credits, 10 concurrent sandboxes (as of 2026-11-25), 1-hour sessions, 10 GiB storage included.
 Pro: $150 per month plus usage, 100 concurrent, 24-hour sessions, 20 GiB storage; Pro+ and Pro++ add-ons at $500 and $1,000 per month (as of 2026-11-25) raise concurrency to 600 and 1,100.
-Enterprise: custom, starting at a $2,000 monthly commit with 500 concurrent sandboxes included and 1,000 concurrent at a $3,000 commit (as of 2026-12-04; the minimum was $3,000 as of 2026-11-25), plus BYOC.
-Published usage rates as of 2026-11-25, unchanged since the 2026-10-11 reading: $0.000014 per vCPU-second and $0.0000045 per GiB-second, storage included free; sandboxes configure 1 to 8 vCPU and 1 to 8 GiB, CPU-only.
+Enterprise: custom, starting at a $2,000 monthly commit with 500 concurrent sandboxes included and 1,000 concurrent at a $3,000 commit (as of 2026-12-08; the minimum was $3,000 as of 2026-11-25), plus BYOC.
+Published usage rates as of 2026-12-08, unchanged since the 2026-10-11 reading: $0.000014 per vCPU-second and $0.0000045 per GiB-second, storage included free; sandboxes configure 1 to 8 vCPU and 1 to 8 GiB, CPU-only.
 
 ## Price history
 
@@ -101,6 +101,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-12-02 - Volatile refresh for the SDK train moving: 2.67.0 and 2.67.1 on 2026-11-30 (PyPI at 2.67.1 as of 2026-12-02) with the exposeLocalhostPorts network option and paused sandbox retention, then the pyqwest 0.15 upgrade restoring HTTP/2 file reads, the CLI at 2.26.1 and the code-interpreter package at 2.11.14, and the pricing page re-read unchanged from the 2026-11-25 repricing (Hobby free at 10 concurrent sandboxes, Pro $150 a month), with the repository pushed 2026-12-02.
 - 2026-12-04 - Recorded the Enterprise floor moving from a $3,000 to a $2,000 monthly commit (500 concurrent included, 1,000 concurrent at a $3,000 commit) with a Price history row, and volatile refresh: no release since the 2026-11-30 cuts through 2026-12-04, main carrying only bot and version commits through 2026-12-02 with the repository pushed 2026-12-03 and the runtime repository 2026-12-04, PyPI at 2.67.1 and the CLI at 2.26.1, the 2.11.14 figure clarified as the Python code-interpreter package against the JavaScript package's 2.9.1, and the pricing page re-read with the Enterprise floor moved from a $3,000 to a $2,000 monthly commit (500 concurrent included, 1,000 concurrent at a $3,000 commit) while Hobby, Pro, both concurrency add-ons, and the usage rates held, seeding a Price history row; the stale PyPI reference description brought from 2.66.0 to 2.67.1.
 - 2026-12-08 - Volatile refresh: main moved with six commits on 2026-12-04 and 2026-12-07 (the SDK lifecycle onTimeout optional and defaulting to kill, built-in replacements for compare-versions in the JavaScript SDK and for statuses and async-listen in the CLI, and scheduled dependency updates) with the repository pushed 2026-12-07, and the pricing page's embedded plan data re-read with Hobby 10, Pro 100, Pro+ 600, and Pro++ 1,100 concurrent at $150, $500, and $1,000 per month and the Enterprise minimum at $2,000 with 500 concurrent included, all unchanged, so no price history row.
+- 2026-12-08 - Volatile refresh, continuation: PyPI at 2.67.1, the CLI at 2.26.1, the Python code-interpreter package at 2.11.14, and the JavaScript package at 2.9.1 re-read as of 2026-12-08 with no release since the 2026-11-30 cuts, the pricing page re-read with every plan figure, concurrency tier, Enterprise commit step, and published usage rate unchanged so no Price history row; corrected the Cautions line still naming a $3,000 Enterprise minimum after the 2026-12-04 move to $2,000, and corrected the post-cut main reading, the 2026-12-02 batch being dependency CVE fixes, the openapi-fetch replacement, and an empty-body error fix rather than bot and version commits alone, with the unreachable HEAD check drop of 2026-12-07 added.
 
 ## See also
 
@@ -113,13 +114,13 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 
 - https://e2b.dev - product model, deployment options, SOC 2, regions, Embed
 - https://docs.e2b.dev/ - SDK surface, sandbox lifecycle, persistence semantics
-- https://e2b.dev/pricing - plans, concurrency tiers, published usage rates as of 2026-12-04 (the Enterprise floor at a $2,000 monthly commit since the 2026-12-04 reading, after the 2026-11-25 repricing held on 2026-11-29)
+- https://e2b.dev/pricing - plans, concurrency tiers, published usage rates as of 2026-12-08 (the Enterprise floor at a $2,000 monthly commit since the 2026-12-04 reading, after the 2026-11-25 repricing held on 2026-11-29)
 - https://github.com/e2b-dev/E2B - SDK repository, growth, license
 - https://github.com/e2b-dev/runtime - the open-source runtime and the Embed single-node package
-- https://pypi.org/pypi/e2b/json - the e2b package's current version, 2.67.1 as of 2026-12-04
-- https://pypi.org/pypi/e2b-code-interpreter/json - the Python code-interpreter package's version, 2.11.14 as of 2026-12-04
-- https://registry.npmjs.org/@e2b/code-interpreter - the JavaScript code-interpreter package's dist-tags, latest at 2.9.1 as of 2026-12-04
-- https://registry.npmjs.org/-/v1/search?text=%40e2b%20cli&size=3 - the npm registry search showing @e2b/cli at 2.26.1 as of 2026-12-04
+- https://pypi.org/pypi/e2b/json - the e2b package's current version, 2.67.1 as of 2026-12-08
+- https://pypi.org/pypi/e2b-code-interpreter/json - the Python code-interpreter package's version, 2.11.14 as of 2026-12-08
+- https://registry.npmjs.org/@e2b/code-interpreter - the JavaScript code-interpreter package's dist-tags, latest at 2.9.1 as of 2026-12-08
+- https://registry.npmjs.org/-/v1/search?text=%40e2b%20cli&size=3 - the npm registry search showing @e2b/cli at 2.26.1 as of 2026-12-08
 - https://e2b.dev/blog/series-a - the $21M Series A and the enterprise traction claims
 - https://hn.algolia.com/api/v1/items/41860413 - the 2-point 2024 launch thread
 - https://hn.algolia.com/api/v1/items/47863430 - CubeSandbox's open-source-alternative launch, the competitive counterpoint
