@@ -1,7 +1,7 @@
 ---
 title: multi
 created: 2026-10-16
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, multi-model, open-source, developer-tools]
 readability: 3
@@ -25,7 +25,7 @@ It is Shell and Python from szarkans, first published July 5, 2026, with 35 tagg
 
 ## Status
 
-**Active, small, and solo: 23 stars and 2 forks as of 2026-10-16, pushed December 3, 2026.**
+**Active, small, and solo: 23 stars and 2 forks as of 2026-10-16, pushed December 7, 2026.**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=szarkans/multi&type=date&theme=dark&legend=top-left" />
@@ -41,6 +41,7 @@ The October 22 v1.20.x pair widened the review and closed a leak: v1.20.0 puts t
 The November 2 v1.21.x train made the plugin installable beyond Claude Code and Codex (v1.21.0: omp and OpenCode install multi as a native plugin, one skills list driving all four harnesses), fixed harness detection when one CLI starts inside another (v1.21.1), and fixed the agy backend on version-manager installs (v1.21.2), that last one found by a live three-model review of the two prior releases, the tool reviewing its own output.
 The November 17 to 18 v1.22.0 to v1.25.0 train added the Devin CLI as a reviewer backend (v1.22.0: SWE-2 model ids, at most one per backend, the reviewed repo's own `.devin/` config unable to reopen the plugin's forced read-only config), closed a family of agy read-only-gate bypasses that reached `.env` files through shell globs, brace alternation, recursive-grep long-option prefixes, and git blob arguments while making backend failure markers state plainly what killed them (v1.23.0), started a run journal under `$MULTI_HOME/journal` that survives the seven-day `/tmp` cleanup, with one index row per run recording the exact prompt and each backend's model, status, token usage, and training verdict (v1.24.0), and tagged a `claude` backend riding the user's own subscription (v1.25.0, tagged November 18 with its release page not yet published).
 The December 3 commit on main (315efeb, titled 1.26.0) is the next release waiting for its tag: per its own message it adds agy and Devin host detection, `opencode plugin add`, and one-line installs for every harness, then folds fixes from an audit of eleven days of run journal (268 runs, re-checked by a separate model), among them a journal regex that had cut paths to one letter in 110 of 1,012 findings, an API Error in the first bytes of a backend's output now counted as the backend dying rather than answering (121 archived ok runs were error pages), Devin retries on rate limits and empty responses, OpenCode isolation that now holds (an empty config directory and a disabled Claude Code import, after the audit measured user plugins, skills, and instructions loading into reviewers), and a per-model timeout documented across fallback chains; the commit is Devin-generated and closes with a four-model self-review that found eight bugs in its own fixes.
+Main has moved past it since: December 7 brought the #60 merge (3be2400), which binds review journal entries to exact diffs and model families, so 315efeb is no longer main's newest commit and 1.26.0 is still waiting for its tag, with v1.25.0 the newest of 35 tags and still without a release page and v1.24.0 the newest published release (fetched 2026-12-08).
 
 ## Strengths
 
@@ -85,6 +86,7 @@ My disagreeable claim: the corroborated-versus-disagreed split is the correct in
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched (the registry's review post now answering 503), the release state unchanged (35 tags, v1.25.0 the newest tag with v1.24.0 the newest published release, pushed November 18), the README, eval page, example config, and install guide unchanged in substance, the zero-HN footprint standing, and the old multi-code-review URL still redirecting; recorded that OpenAgentSkill paused its services (catalog recorded 2026-11-21, automatic updates and account services paused), with the August 28 review post unavailable and its audit page no longer carrying the auto-install block wording, in Status and Cautions.
 - 2026-12-04 - Volatile re-verification: recorded the untagged 1.26.0 commit on main (December 3: agy and Devin host detection, `opencode plugin add`, one-line installs for every harness, and the journal-audit fixes, among them OpenCode isolation that now holds and an API Error in a backend's first output bytes counted as a death), the README's install list widened to seven harnesses, with 35 tags, v1.25.0 still without a release page, and v1.24.0 still the newest published release; the push moved to December 3 on main; the registry's review post still answers 503.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched live, the release state unchanged (35 tags, v1.25.0 still without a release page and v1.24.0 still the newest published release, the untagged 1.26.0 commit of December 3 still main's newest, pushed December 3), the README, eval page, example config, and install guide unchanged since their last commits, the zero-HN footprint standing, and the registry still paused with its review post answering 503 and its audit page carrying only the source record; added OpenSwarm to See also.
+- 2026-12-08 - Volatile re-verification: pushed_at moved to December 7 with main's newest commit the #60 merge (3be2400, review journal entries bound to exact diffs and model families), the 1.26.0 commit of December 3 still untagged, 35 tags, v1.25.0 still without a release page, and v1.24.0 still the newest published release.
 
 ## See also
 

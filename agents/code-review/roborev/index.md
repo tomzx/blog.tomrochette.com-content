@@ -1,7 +1,7 @@
 ---
 title: roborev
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -45,6 +45,8 @@ Its upgrade notes are the caution: five SQLite migrations (schema versions 15 th
 v0.77.0 (GitHub release published December 1, 2026) ships the entry that sat Unreleased on 2026-11-29: synthesized pull request comments fold findings marked nit or unlikely behind expandable folds while High, Critical, and security findings stay inline, `job show` and the TUI fold them into a hidden count (`--all` in the CLI, `e` in the TUI), the TUI shows when a review was queued, when it finished, and how long it took, custom review types run on Gemini through `agy` with schema output (`agy` 1.1.8 or later), the export format pins with the optional `schema_version` parameter (default 2), and retained Codex runs record the project label assigned when they started, and prebuilt wheels for macOS, Linux, and Windows now publish on PyPI (`uv tool install roborev` or `pip install roborev`; version 0.77.0, uploaded December 1, 2026).
 An Unreleased entry is back at the head of the changelog, carrying so far only an upgrade note: under `--server`, `repo show` needs a daemon from this release or later, and `repo list` needs one when repositories are present.
 Main has merged past it since December 2 without listing the work yet, among the fixes timed-out reviews moving to the backup agent (#1915), review waits kept alive through daemon outages (#1916), one stalled git fetch no longer halting CI polling (#1888), and stale export cursors exiting 3 so collectors can recover (#1914), plus repository management in the Settings page (#1903) and benchmarks and production-scale fixtures flagged in review prompts (#1926); main's latest commit lands December 5 (#1921, a sync fix saying when sync now leaves work behind, after December 4's #1924 matching teammates' reviews to SSH and HTTPS checkouts).
+The Unreleased entry has since grown beyond that upgrade note, as read on 2026-12-08: review with omp (oh-my-pi, a fork of Pi) through `--agent omp`, limited to omp's read, grep, and glob tools, needing omp 19.2.0 or later, unable to review untrusted checkouts, and resuming sessions for branch session reuse, `roborev fix`, and rebuttals; an optional Kata swarm (`/roborev-kata-swarm`) that confirms or refutes review findings with independent evidence; a systemd user service that stops a manually started daemon sharing its data directory once the running reviews finish; and Agent Hook reminders that share one triage diagram across Stop, commit, failed-review, and injected reminders.
+Main's latest commit is now December 8 (#1957, a kenn-io dependency update), after December 6 to 7 merged an omp review agent (#1863), a `--synthesis-model` flag on `ci review` (#1919), panel member stats and measured insights (#1948), a resizable split-screen queue pane in the TUI (#1912), a setup walk-through on an empty Reviews page (#1942), and more Kata work (explicit API connection settings #1422, existing workflows connected through Kata's API #1423, rubric archiving #1783 and #1784); v0.77.0 is still the latest published release (126 releases by the API's second page) and PyPI's newest upload.
 
 ## Strengths
 
@@ -104,6 +106,7 @@ My disagreeable take: the PR is a legacy interface for agent-written code, and c
 - 2026-12-04 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page), now with prebuilt wheels on PyPI; an Unreleased changelog entry is back with only a `--server` daemon upgrade note while main has merged unlisted work since December 2 (timed-out reviews moved to the backup agent, review waits kept alive through daemon outages, repository management in the Settings page, benchmark flagging in review prompts); the push and main's latest commit both moved to December 4 (#1924).
 - 2026-12-05 - Volatile re-verification: v0.77.0 still the latest published release (126 releases by the API's last page); main's latest commit December 5 (the #1921 sync fix).
 - 2026-12-05 - Added OpenSwarm to See also, the pull request gate whose verdict is an exit code against roborev's per-commit background daemon; every cited URL answered 200 on the re-fetch, v0.77.0 still the latest release and main's newest commit still #1921.
+- 2026-12-08 - Rotation re-verification plus volatile re-check: v0.77.0 still the latest published release (126 releases) and PyPI's newest upload; the Unreleased changelog entry now lists the omp review agent, the Kata swarm, the systemd daemon takeover, and the shared Agent Hook triage diagram, recorded in Status with the December 6 to 8 merges (#1863, #1919, #1948, #1912, #1942, and the Kata work) and main's latest commit #1957; every cited URL answered 200.
 
 ## See also
 

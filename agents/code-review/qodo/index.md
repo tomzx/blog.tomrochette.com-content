@@ -1,7 +1,7 @@
 ---
 title: Qodo
 created: 2026-08-30
-updated: 2026-12-02
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -125,6 +125,7 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-11-24 - Volatile re-verification: recorded the November 18 launch of Auto Approval Workflows (beta, approvals as qodo-bot behind criteria and guards) and Agent Session Review (research preview) in What it is; the pricing page prices the credit packs again ($30, $60, and $240 per month for 2,000, 4,000, and 16,000 credits at the unchanged $0.015 per credit, with a Price history row) and describes overage at the same rate under a monthly spending cap, while the homepage FAQ still carries $0.012; the Enterprise 30-plus-user boundary no longer appears on the page; the push and main's latest commit both moved to November 23 (an unreleased two-day fix batch) with v0.50.0 still the latest release.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live; two dead sources repaired (docs.pr-agent.ai/tools/ answers 404 since the docs moved its command reference under /commands/, which still carries the full command surface and the /help_docs disabling, and the $11M seed post and the Codium-or-Codeium post now redirect to the About page with no funding or branding text, so both cite their Wayback copies of 2026-10-30 and 2025-10-06); the vendor's review estimate per credit pack moved to about 19, 38, and 152 PR reviews per month (from about 14, 29, and 114) and the homepage FAQ now matches the pricing page ($0.015 per credit, $30, $60, and $240 packs) where it had carried $0.012 through 2026-11-24; the homepage HTML no longer carries the install badges; the push and main's latest commit both moved to November 28 (#5177, a dangling-tilde YAML fence fix) with v0.50.0 still the latest release.
 - 2026-12-02 - Volatile re-verification: recorded v0.51.0 (November 30), a breaking release where /improve now runs /review and the suggestions check run is gone, /answer and /auto_review are removed, tool becomes command throughout the configuration, the CLI exits 1 on a failed command, max_model_tokens defaults to 256,000, /review posts inline findings up to 6 with a since-the-last-review summary, and enable_auto_approval works; the push and main's latest commit both moved to November 30 (#5217, a coverage-warnings fix).
+- 2026-12-08 - Volatile re-verification: v0.51.0 (November 30) still the latest release; pushed_at moved to December 7 on side branches with main's latest commit December 5 (#5224, a pyyaml bump); prices re-fetched unchanged ($0.015 per credit, packs at $30, $60, and $240 for 2,000, 4,000, and 16,000 credits).
 
 ## See also
 
