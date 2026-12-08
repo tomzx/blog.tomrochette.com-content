@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -104,6 +104,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-04 - Recorded the installer train continuing through 4291.1 (published December 3), again without release notes attached, with 4288.1 through 4290.1 published the same day.
 - 2026-12-05 - Recorded the installer train continuing through 4296.1 (published December 4), again without release notes attached, against the GitHub releases feed.
 - 2026-12-07 - Recorded the installer train continuing through 4301.1 (published December 6, after 4297.1 on December 5 and 4298.1 through 4300.1 on December 6), again without release notes attached, against the GitHub releases feed.
+- 2026-12-08 - Recorded the installer train continuing through 4308.1 (published December 7, after 4302.1 through 4307.1 the same day), again without release notes attached, against the GitHub releases feed.
 
 ## See also
 

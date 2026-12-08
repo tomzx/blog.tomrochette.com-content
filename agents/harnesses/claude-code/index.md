@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -129,6 +129,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-05 - Pointed the Continuous Claude line at its new orchestration note and recorded Metabot (xvirobotics/metabot) in Status as ecosystem evidence rather than a standalone note: a self-hosted workbench and chat bridge over Codex, Kimi Code, and Claude Code, per its README.
 - 2026-12-05 - Added the 2.1.337 `built_in` entry to the release record: the MCP server details that hooks receive now carry `built_in`, which Claude Desktop sets on its own servers, some of which run commands or control the computer.
 - 2026-12-07 - Landed the 2.1.337 `built_in` hook detail in the body, which the 2026-12-05 bullet had recorded as added while no body text carried it: since 2.1.337 the MCP server details that hooks receive carry `built_in`, set by Claude Desktop on its own servers, some of which run commands or control the computer; the changelog Reference annotation now names it. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages, the PostHog field-report source re-read.
+- 2026-12-08 - Recorded the train reaching v2.1.339 (published December 7; npm next, with the latest dist-tag still 2.1.337 and stable 2.1.332): Haiku 5.5 in `/model` on Bedrock, Vertex and Foundry, a prompt before a conversation continues under a different account or organization, with `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off, Remote Control, `/background` and `/fork` in Code Mode, warnings that auto mode's built-in safety check is ending for sessions connecting directly or through a gateway, messages, tools and a `from` option in `$.model.complete` and `$.model.stream`, and fixes for worktrees removed with saved work in them, Edit rewriting every line ending in mixed CRLF and LF files, and a first message after a pause sent twice, against the GitHub releases API and npm's dist-tags endpoint.
 
 ## See also
 
