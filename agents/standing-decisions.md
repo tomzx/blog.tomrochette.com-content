@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-08 | cross-category | the andyrewlee 2026-12-08 additions resolve on standing families | five thin-record tails held (stampede, Atlas ADE, PtahCode, CallMeMCP, Seira), Bello and Pots on their 2026-12-04 and 2026-12-03 holds, MercuryCLI and Aixle Flow re-held under 100 stars
 - 2026-12-07 | session-analytics | an open-issue count that jumps with no default-branch commit is recorded as moved, with the push named as outside the default branch | ax read 68 open issues against 43 on 2026-11-18, its default branch's last commit still 2026-10-07 and pushed_at at 2026-11-28
 - 2026-12-07 | session-analytics | an npm figure is read from the package name the repository's package.json and the note's Reference line carry, never from the unscoped project name, which can be an unrelated package | `agent-standup` on npm is an unrelated package last modified 2026-09-20 at 0.33.0, while the project publishes as `@double_geste/agent-standup`, at 1.54.1 on 2026-12-06
 - 2026-12-07 | session-analytics | a rotation batch's api.github.com 403s are the unauthenticated core quota, so each is retried through the authenticated API in the same run and the note's bullet names the retry | thirteen API lines across orcareplay, agent-causality, ctx, and tokentracker read 403 in check_urls.py and answered through gh api on 2026-12-07 (extends the 2026-12-05 transient-403 line)
