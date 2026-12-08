@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,354 open issues and pull requests with the last push on 2026-12-05 as of 2026-12-05, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,384 open issues and pull requests (775 of them issues) with the last push on 2026-12-08 as of 2026-12-08, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-03 - Recorded v4.30.0 stable (published 2026-12-01: a storage migration across conversations, agents, sessions, tools and skills, and button callbacks with a backup advised before upgrading, Python 3.12 or newer required, MCP tool names unified as `mcp__<server>__<tool>`, sub-agents rebuilt as background tasks with their own context, event-sourced session storage, and a Windows AppContainer sandbox) and v4.30.2 (published 2026-12-02: plugin, messaging-platform, session, and dashboard fixes, the v4.30.1 tag skipped), with refreshed issue counts.
 - 2026-12-04 - Recorded v4.30.3 (published 2026-12-03: model parameters regrouped under advanced settings with thinking effort on the main configuration area, the Gemini thinking level moved per model, `max_output_tokens` for OpenAI Responses models, a simplified model configuration panel, and upgrade guides for CLI-started instances), with refreshed issue counts.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search), v4.30.3 confirmed the latest release, and the openclaw-alternative repo description, the 14-official-platform table with WhatsApp still marked coming soon, the Agent Sandbox, the referral-link provider table (CompShare, 302.AI, PPIO), the marketplace badge (its data source serving 1,329 plugins), and the zero-English-footprint record (217 Algolia story matches, all astroturfing typo-matches) all intact.
+- 2026-12-08 - Refreshed the open issue count and the last push date (v4.30.3 still the latest release).
 
 ## See also
 

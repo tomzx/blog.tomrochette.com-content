@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 859 open issues with the last push on 2026-12-05 as of 2026-12-05.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 864 open issues and pull requests (246 of them issues) with the last push on 2026-12-08 as of 2026-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -31,8 +31,8 @@ One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&legend=top-left" />
 </picture>
 
-Nineteen PyPI releases since February 2026, with v0.3.0 on 2026-07-25 followed by a seven-week quiet stretch that v0.3.5 ended on 2026-09-15, and v0.4.0 shipping 2026-10-28 on GitHub and PyPI the same day (durable SQLite conversation history and browser transcripts with imports of existing conversations, one opt-in Preview update flow with explicit confirmation before install and restart, workbench upgrades from prompt-history navigation to remote instances, and Mermaid diagram viewing in the terminal), and v0.4.1 following on 2026-11-06 on GitHub and PyPI the same day (TLS certificate verification, sandboxed shell execution, and workspace-permission fixes for queued inputs, idle maintenance no longer blocking active work or update checks, retry and recovery improvements with native provider state preserved through compaction, and a file-context graph with file previews and local Markdown links), and v0.4.2 following on 2026-11-21 on GitHub and PyPI the same day (a unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory able to organize detailed knowledge in a Markdown wiki with a short summary kept in context, SSH connection to gateways that advertise a public WebSocket URL, and collapsed turns showing the latest activity), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, and the launch HN thread drew 257 points.
-**PyPI still classifies it Alpha through v0.4.2, and the seven weeks without a release while the repo pushed daily is the fact I would weight against the star count.**
+Twenty PyPI releases since February 2026, with v0.3.0 on 2026-07-25 followed by a seven-week quiet stretch that v0.3.5 ended on 2026-09-15, and v0.4.0 shipping 2026-10-28 on GitHub and PyPI the same day (durable SQLite conversation history and browser transcripts with imports of existing conversations, one opt-in Preview update flow with explicit confirmation before install and restart, workbench upgrades from prompt-history navigation to remote instances, and Mermaid diagram viewing in the terminal), and v0.4.1 following on 2026-11-06 on GitHub and PyPI the same day (TLS certificate verification, sandboxed shell execution, and workspace-permission fixes for queued inputs, idle maintenance no longer blocking active work or update checks, retry and recovery improvements with native provider state preserved through compaction, and a file-context graph with file previews and local Markdown links), and v0.4.2 following on 2026-11-21 on GitHub and PyPI the same day (a unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory able to organize detailed knowledge in a Markdown wiki with a short summary kept in context, SSH connection to gateways that advertise a public WebSocket URL, and collapsed turns showing the latest activity), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, and v0.5.0 following on 2026-12-07 on GitHub and PyPI the same day (a Chats list that shows whether a reply is in progress or waiting to be read and keeps saved chats in step across devices on one gateway, edit-and-resend of an earlier message that rewrites history from that message onward without undoing file changes, new setups starting on restricted workspace access instead of Full Access, on-demand discovery of MCP server tools and of skills under `.agents/skills/`, and a chat-list request the release notes measure at 3,123 ms falling to 42 ms cold across 1,063 stored conversations), with tool integrations that call `edit_file` told to switch to `apply_patch`, and the launch HN thread drew 257 points.
+**PyPI still classifies it Alpha through v0.5.0, and the seven weeks without a release while the repo pushed daily is the fact I would weight against the star count.**
 The README's maintainers table now lists a second name, Yongru Cheng beside Xubin Ren, which helps the bus factor on paper more than in the release record.
 
 ## Strengths
@@ -79,6 +79,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (repo and README, the PyPI registry, the HN thread via Algolia, both comparison-baseline repos), v0.4.1 (2026-11-06) confirmed still the latest release with the Alpha classification current and eighteen releases listed, the two-name maintainers table and the README's OpenClaw-positioning removal intact, and the README's channel claim recorded as grown to 15-plus chat apps, with refreshed adoption numbers.
 - 2026-11-22 - Recorded v0.4.2 (2026-11-21 on GitHub and PyPI the same day: the unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory gaining a Markdown wiki, and SSH connection to gateways with a public WebSocket URL), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, with the Alpha classification confirmed current on PyPI at nineteen releases and refreshed adoption numbers.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, PyPI via the registry API, the launch thread via Algolia, both comparison repos), v0.4.2 (2026-11-21) confirmed still the newest release at nineteen PyPI releases with the Alpha classification current, the OpenClaw positioning still absent from the README, and the WebUI, terminal, and 15-plus chat-app surfaces intact, with refreshed issue counts.
+- 2026-12-08 - Recorded v0.5.0 (2026-12-07 on GitHub and PyPI the same day: a Chats list tracking replies in progress and saved chats in step across devices on one gateway, edit-and-resend that rewrites history from that message onward without undoing file changes, restricted workspace access as the new-setup default, on-demand MCP tool and `.agents/skills/` discovery, and a chat-list request measured at 3,123 ms falling to 42 ms cold across 1,063 stored conversations), with `edit_file` callers directed to `apply_patch`, the Alpha classification confirmed current on PyPI at twenty releases, and the open issue count and last push date refreshed.
 
 ## See also
 
@@ -91,7 +92,8 @@ Not for production assistants unattended on the open internet, or anyone who nee
 
 - https://github.com/HKUDS/nanobot - repository, features, license, adoption numbers
 - https://raw.githubusercontent.com/HKUDS/nanobot/HEAD/README.md - surfaces, install paths, and the maintainers table (the OpenClaw positioning left the README)
-- https://pypi.org/project/nanobot-ai/ - the Alpha classification, release cadence, and maintainer record (re-checked 2026-12-01 via the registry API, v0.4.2 the newest upload, nineteen releases listed)
+- https://pypi.org/project/nanobot-ai/ - the Alpha classification, release cadence, and maintainer record (re-checked 2026-12-08 via the registry API, v0.5.0 the newest upload, twenty releases listed)
+- https://api.github.com/repos/HKUDS/nanobot/releases/tags/v0.5.0 - the v0.5.0 release notes (2026-12-07: the Chats list, edit-and-resend, restricted access as the setup default, MCP and skill discovery, the chat-list benchmark, and the `apply_patch` upgrade note)
 - https://news.ycombinator.com/item?id=46897737 - the 257-point launch thread whose title carried the OpenClaw positioning, including the security critique
 - https://github.com/openclaw/openclaw - the comparison baseline
 - https://github.com/zeroclaw-labs/zeroclaw - the comparison data

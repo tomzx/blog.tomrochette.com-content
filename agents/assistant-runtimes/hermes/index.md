@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-12-05 pushed that day with 54,365 open issues, a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT, and as of 2026-12-08 pushed that day with 54,554 open issues and pull requests (20,246 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -106,6 +106,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the v0.21.6 tag, the official site, both Hacker News threads via Algolia, the edited plagiarism-claims issue, the gadget SDK), v0.23.5 (2026-11-28) confirmed still the latest stable with daily canary prereleases built on it through 2026-12-01, the channel list (Telegram, Discord, Slack, WhatsApp, Signal, Email) and the learning-loop framing intact, with refreshed issue counts.
 - 2026-12-03 - Recorded v0.23.6 (release date 2026-12-01, published 2026-12-02: a patch release rolling up about 586 pull requests since v0.23.5, Feishu, QQ Bot, DingTalk, and Weixin moved from core into plugins, the ByteRover and RetainDB memory providers removed, curated notes deferred to v0.24.0), with refreshed issue counts.
 - 2026-12-04 - Folded oh-my-hermes (rlaope/oh-my-hermes, an unaffiliated MIT operating layer on Hermes with parallel per-lane coworkers, its own TUI, and a desktop app) into Compared to under the derivatives-and-clients ruling, with zero Hacker News stories as of 2026-12-04.
+- 2026-12-08 - Refreshed the open issue count and the last push date (v0.23.6 still the latest release).
 
 ## See also
 

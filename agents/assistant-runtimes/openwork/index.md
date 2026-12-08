@@ -1,7 +1,7 @@
 ---
 title: OpenWork
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, desktop, open-source]
 readability: 3
@@ -23,7 +23,7 @@ By different-ai (Benjamin Shafii), YC-backed.
 
 ## Status
 
-Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 390 open issues and PRs with main last committed on 2026-12-04 and a later push landing off it on 2026-12-05, as of 2026-12-05.
+Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 416 open issues and PRs (88 of them issues) with `dev` the default branch and `main` answering 404, last committed on 2026-12-08, as of 2026-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=different-ai/openwork&type=date&theme=dark&legend=top-left" />
@@ -152,6 +152,7 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-04 - Recorded v0.18.76 (2026-12-04, the build-split conventions carried: public, Cloud, and enterprise artifacts on separate updater manifests), with refreshed issue counts.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched live (the repo, README, and both license files, the releases API and the v0.18.42 tag page, the product site, the pricing page, the launch thread, and Anthropic's help center article), v0.18.76 (2026-12-04) confirmed still the latest release, pricing unchanged from the twenty-fourth churn (Team $10 per user per month, the annual Enterprise tier with its 60-day opt-out, and both add-ons on the page), with the open issue count and the last commit date refreshed; re-attributed the "Claude Cowork is now just Claude" wording to Anthropic's Cowork product page, the help center article now describing the new Claude experience combining chat and Cowork.
 - 2026-12-05 - Corrected the Status commit-concentration claim: the contributors API read on 2026-12-05 attributes 884 of 7,588 commits across 86 contributors to the founder's account (benjaminshafii), with the most prolific account at 1,363, against the earlier reading of 2,911 of roughly 4,000.
+- 2026-12-08 - Corrected the Status branch clause: `dev` is the repository's default branch and `main` answered 404 on 2026-12-08, where the note last read `main` committed on 2026-12-04 (v0.18.76 still the latest release); refreshed the open issue count and the last push date.
 
 ## See also
 

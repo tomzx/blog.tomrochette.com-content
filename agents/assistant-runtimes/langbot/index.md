@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Created 2022-12-07, one day before AstrBot, and now maintained under the langbot
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 65 open issues and pull requests (47 of them issues) with the last push on 2026-12-04 as of 2026-12-04, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 72 open issues and pull requests (55 of them issues) with the last push on 2026-12-08 as of 2026-12-08, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -54,7 +54,7 @@ The v4.11 line is current: v4.11.0 shipped 2026-10-14 after two release candidat
 
 The self-hosted platform is free and open source under Apache-2.0.
 Your costs are model keys and the machine or VPS you run it on.
-LangBot Cloud, the managed hosting path, sells a Dedicated environment (its own database, storage, and public HTTPS URL, processing messages around the clock) in two plans whose prices the console's structured data publishes as of 2026-11-29: Basic at $16 a month (89 CNY, 2,600 JPY) and Pro at $35 a month (235 CNY, 6,000 JPY).
+LangBot Cloud, the managed hosting path, sells a Dedicated environment (its own database, storage, and public HTTPS URL, processing messages around the clock) in two plans whose prices the console's structured data publishes as of 2026-12-08: Basic at $19 a month (109 CNY, 3,120 JPY) and Pro at $40 a month (280 CNY, 7,200 JPY), up from the $16 and $35 read on 2026-11-29.
 The console carried no prices in its markup on 2026-10-30, so read these as the first published prices, not a long-standing list.
 
 ## Price history
@@ -63,6 +63,8 @@ The console carried no prices in its markup on 2026-10-30, so read these as the 
 | ---- | ---- | ------ | ------ |
 | 2026-11-29 | Cloud Dedicated Basic | first public price seen at $16 a month (89 CNY, 2,600 JPY); no price in the console markup on 2026-10-30 | https://space.langbot.app/cloud |
 | 2026-11-29 | Cloud Dedicated Pro | first public price seen at $35 a month (235 CNY, 6,000 JPY); no price in the console markup on 2026-10-30 | https://space.langbot.app/cloud |
+| 2026-12-08 | Cloud Dedicated Basic | $16 -> $19 a month (89 -> 109 CNY, 2,600 -> 3,120 JPY) | https://space.langbot.app/cloud |
+| 2026-12-08 | Cloud Dedicated Pro | $35 -> $40 a month (235 -> 280 CNY, 6,000 -> 7,200 JPY) | https://space.langbot.app/cloud |
 
 ## Compared to
 
@@ -85,6 +87,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-11-20 - Recorded v4.11.9 (2026-11-18, GitHub and PyPI the same day: the Box sandbox on Windows hosts, agents reading uploaded files on demand and publishing produced files, and new installs storing Skills and uploads in the database, over migrations 0049 through 0053), with refreshed adoption numbers.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.11.9 (2026-11-18) confirmed still the latest release with the Production/Stable classification current; recorded the LangBot Cloud Dedicated plans publishing prices in the console's structured data (Basic $16 a month, Pro $35 a month, each also priced in CNY and JPY, none public on 2026-10-30), which moves the Pricing section to actual prices with a Price history table; corrected the self-host path to the README's one-line install (lbctl, the `uvx langbot` launch is gone from the README); widened the HN footprint record to the LingBot robotics namesakes with still no LangBot coverage, with refreshed issue counts.
 - 2026-12-05 - Recorded v4.12.0 (2026-12-04: workflows and scheduled tasks, both in beta, per-bot message policy and command settings, and a Workspace assistant that builds and runs workflows and bots, over database migrations 0054 through 0066 with the same backup-first upgrade note), with v4.12.0 confirmed the latest release.
+- 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after an anonymous 403, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.12.0 (2026-12-04) confirmed still the latest release with the Production/Stable classification current; recorded the LangBot Cloud Dedicated plans repriced in the console's structured data (Basic $16 to $19 a month, Pro $35 to $40, the CNY and JPY prices raised to match), appending both to the Price history, and refreshed the open issue count and the last push date.
 
 ## See also
 
@@ -101,5 +104,5 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - https://api.github.com/repos/langbot-app/LangBot/releases?per_page=4 - the v4.11 line from v4.11.0 (2026-10-14) through v4.11.4 (2026-10-29) and v4.11.5 (2026-11-10) to the withdrawn v4.11.6, its replacement v4.11.7 (both 2026-11-11), v4.11.8 (2026-11-15), and v4.11.9 (2026-11-18, GitHub and PyPI the same day) the newest
 - https://pypi.org/pypi/langbot/json - the Production/Stable classification, the Python floor, and the PyPI release dates
 - https://langbot.app/docs/en/insight/features - the feature documentation entry
-- https://space.langbot.app/cloud - the LangBot Cloud console: the Dedicated product's Basic and Pro monthly prices in USD, CNY, and JPY, read from its structured data on 2026-11-29 (no prices in the markup on 2026-10-30)
+- https://space.langbot.app/cloud - the LangBot Cloud console: the Dedicated product's Basic and Pro monthly prices in USD, CNY, and JPY, read from its structured data on 2026-11-29 and again on 2026-12-08 (no prices in the markup on 2026-10-30)
 - https://hn.algolia.com/api/v1/search?query=LangBot&tags=story&hitsPerPage=6 - the HN footprint search returning only unrelated namesakes (a 2024 translation demo and the LingBot robotics project), the zero-scrutiny evidence

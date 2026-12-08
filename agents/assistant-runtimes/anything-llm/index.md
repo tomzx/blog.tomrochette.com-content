@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-04
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 380 open issues with the last push on 2026-11-24 as of 2026-12-03.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 332 open issues and pull requests (320 of them issues) with the last push on 2026-12-08 as of 2026-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the docs site and Pro overview, the pricing page, the Show HN thread via the Algolia items API), v1.20.0 (2026-11-17) confirmed still the latest release, the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged, and the launch thread (368 points), the Magic free-tier commitment, the citation and sandbox critiques, and the docs changelog cadence back through v1.6.0 all intact, with refreshed adoption numbers.
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs site, the Pro overview, the pricing page, the Show HN thread via the Algolia items API), v1.20.0 (2026-11-17) confirmed still the latest release, the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged, the launch thread (368 points) and the docs changelog cadence back through v1.6.0 intact, and the Pro overview's fetched text carrying no Magic free-tier sentence this run (that commitment not re-read), with the issue figure refreshed.
 - 2026-12-04 - Browser read of the Pro overview: the Magic free-tier commitment intact (the Pro features are opt-in, always carry a free-usage tier, need no payment or signup, and whatever is free today stays free).
+- 2026-12-08 - Refreshed the open issue count and the last push date (v1.20.0 still the latest release).
 
 ## See also
 
