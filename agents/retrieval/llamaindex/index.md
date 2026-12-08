@@ -1,7 +1,7 @@
 ---
 title: LlamaIndex
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, retrieval, frameworks, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ In February 2026 the same team also open-sourced [LiteParse](https://github.com/
 ## Status
 
 Active and heavily used.
-The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-04 at the repository level with 1,691 open issues counting pull requests (GitHub API, as of 2026-12-05; the default branch's latest commit is still a dev-lock dependency drop dated 2026-12-02, #24678, so the push landed off main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September.
+The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-08 at the repository level with 1,750 open issues counting pull requests (GitHub API, as of 2026-12-08; the default branch's latest commit is still a dev-lock dependency drop dated 2026-12-02, #24678, so the push landed off main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=run-llama/llama_index&type=date&theme=dark&legend=top-left" />
@@ -107,6 +107,7 @@ That claim is arguable, which is the point.
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 at the repository level with the default branch's latest commit a dev-lock dependency drop, #24678, 1,667 open issues); the latest tagged release is still v0.14.26.
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-04 at the repository level, a push off main, with the default branch's latest commit still the dev-lock dependency drop of 2026-12-02, #24678, and 1,691 open issues counting pull requests); the latest tagged release is still v0.14.26, and LlamaParse's pay-as-you-go and Pro tiers re-verified unchanged, with the page's regional and per-page credit tables left for the next full read.
 - 2026-12-05 - Recorded the per-page credit table the pricing page states beside its tiers: Fast 1, Cost-effective 3, Agentic 10, and Agentic Plus 25 credits a page, which is $1.50 to $37.50 per 1,000 pages on pay-as-you-go and $1.25 to $31.25 on Pro, with the Europe region page carrying the same dollar figures and no tier price moved.
+- 2026-12-08 - Refreshed the repository activity (pushed 2026-12-08 at the repository level, a push off main, with the default branch's latest commit still the dev-lock dependency drop of 2026-12-02, #24678, and 1,750 open issues counting pull requests); the latest tagged release is still v0.14.26.
 
 ## See also
 
@@ -117,7 +118,7 @@ That claim is arguable, which is the point.
 
 ## References
 
-- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-11-19), pushed 2026-12-04 at the repository level with the default branch's latest commit still a dev-lock dependency drop dated 2026-12-02 (#24678, a push off main), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-05)
+- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-11-19), pushed 2026-12-08 at the repository level with the default branch's latest commit still a dev-lock dependency drop dated 2026-12-02 (#24678, a push off main), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-05)
 - https://github.com/run-llama/liteparse - the open-source Rust parser sibling, 12,824 stars (as of 2026-10-11), Apache-2.0, pushed 2026-12-04 (GitHub API, as of 2026-12-05)
 - https://docs.llamaindex.ai/en/stable/ - framework documentation structure: RAG pipeline, agents, workflows, LlamaParse (re-verified live 2026-11-19; the docs root still carries the LlamaCloud-is-now-LlamaParse rename banner)
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter (tree-sitter) and Chunker (Chonkie) node parsers (re-verified unchanged 2026-11-19)

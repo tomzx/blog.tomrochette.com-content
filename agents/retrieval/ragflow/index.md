@@ -1,7 +1,7 @@
 ---
 title: RAGFlow
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, agents, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in 
 
 ## Status
 
-Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-05 with the default branch's latest commit more syncer commands for the CLI (#23194) and 1,322 open issues (GitHub API, as of 2026-12-05), with 4.1M Docker pulls (ragflow-stats badge, re-verified 2026-11-29).
+Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-08 with the default branch's latest commit a fix letting the sensitive-word filtering operator connect to other operators (#23343) and 1,346 open issues (GitHub API, as of 2026-12-08), with 4.2M Docker pulls (ragflow-stats badge, re-verified 2026-12-08, up from the 4.1M of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&theme=dark&legend=top-left" />
@@ -31,7 +31,7 @@ Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, push
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&legend=top-left" />
 </picture>
 
-The latest release is v1.0.0 (2026-11-06), the general-availability cut of the comprehensive Go rewrite per its own release notes, following v1.0.0-rc3 (2026-10-30), the third and final release candidate, which introduced a decision model for evidence-sufficiency judgment inside the agentic tool loop plus a Categorize agent component and kept the rc2 schema compatible for direct upgrades; the one-way migration warning still applies to upgrades from the pre-1.0 v0.27.2 line, and the repository description now reads "an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure" (re-verified word-for-word 2026-11-13; GitHub API).
+The latest release is v1.1.0 (2026-12-07), whose notes list a redesigned interface, MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8 model support, 12 more model providers and 3 more web search providers, a standalone single-process deployment mode, and 716 pull requests, following v1.0.0 (2026-11-06), the general-availability cut of the comprehensive Go rewrite per its own release notes, following v1.0.0-rc3 (2026-10-30), the third and final release candidate, which introduced a decision model for evidence-sufficiency judgment inside the agentic tool loop plus a Categorize agent component and kept the rc2 schema compatible for direct upgrades; the one-way migration warning still applies to upgrades from the pre-1.0 v0.27.2 line, and the repository description now reads "an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure" (re-verified word-for-word 2026-11-13; GitHub API).
 The discussion footprint is front-loaded: a 230-point launch thread in April 2024 with 53 comments, 294 comment mentions on Hacker News since the start of 2025 (as of 2026-10-06), and only 2 of those in 2026 itself, a quieting worth weighing against the star count.
 
 ## Strengths
@@ -52,7 +52,7 @@ The discussion footprint is front-loaded: a 230-point launch thread in April 202
 ## Pricing
 
 Self-hosted is free under Apache-2.0.
-Cloud, as of 2026-10-16 (re-verified unchanged 2026-12-05): Free at $0 a month (5 apps, 1 member, 0.1 GB storage, 500 credits/month, no API key), Starter at $29 a month (shown struck through from $59; 50 apps, 5 members, 5 GB, 5,000 credits, API key), Pro at $129 a month (struck through from $259; unlimited apps, 20 members, 50 GB, 20,000 credits), Enterprise custom with BYOC, on-premises, and custom SLA.
+Cloud, as of 2026-10-16 (re-verified unchanged 2026-12-08): Free at $0 a month (5 apps, 1 member, 0.1 GB storage, 500 credits/month, no API key), Starter at $29 a month (shown struck through from $59; 50 apps, 5 members, 5 GB, 5,000 credits, API key), Pro at $129 a month (struck through from $259; unlimited apps, 20 members, 50 GB, 20,000 credits), Enterprise custom with BYOC, on-premises, and custom SLA.
 
 ## Price history
 
@@ -98,6 +98,8 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - 2026-12-01 - Refreshed the repository activity (pushed 2026-12-01 with the default branch's latest commit a dataset-parser options cleanup, #23025, 1,364 open issues); the latest release is still v1.0.0.
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 with the default branch's latest commit an ingestor server refactor, #23121, 1,358 open issues); the latest release is still v1.0.0.
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit more syncer commands for the CLI, #23194, 1,322 open issues); the latest release is still v1.0.0.
+- 2026-12-08 - Recorded the v1.1.0 release (2026-12-07: a redesigned interface, MiniMax M3.1-Flash and M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8 model support, 12 more model providers and 3 more web search providers, a standalone single-process deployment mode, and 716 pull requests listed) and refreshed the repository activity (pushed 2026-12-08 with the default branch's latest commit the sensitive-word filtering operator connection fix, #23343, 1,346 open issues).
+- 2026-12-08 - Rotation re-verification re-fetched every cited URL live, with the Docker pulls badge up to 4.2M from the 4.1M of 2026-11-29 and the cloud tiers, the eight repository advisories, and the absent global advisory unchanged, the anonymous 403s on the API URLs read through the authenticated API.
 
 ## See also
 
@@ -108,17 +110,17 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 
 ## References
 
-- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-05, 1,322 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-05)
-- https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (re-verified unchanged 2026-11-17)
-- https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues (re-verified unchanged 2026-11-17)
-- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, and 2026-11-29; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
-- https://ragflow.io/ - the pricing section: Free $0, Starter $29 (from $59), Pro $129 (from $259), Enterprise custom (re-verified unchanged 2026-12-05; the tiers read from the page's pricing section, the $59 and $259 originals marked line-through)
-- https://ragflow.io/docs/ - official docs root, HTTP 200 on 2026-10-16 (server-rendered; the /docs/dev/ path meta-refreshes here)
+- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-08, 1,346 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-08)
+- https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (keyword claims re-verified present 2026-12-08)
+- https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues, with a v1.1.0 section added (re-verified 2026-12-08)
+- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, read 2026-12-08 in the batched repository state pass with its notes fetched through the GitHub API (a redesigned interface, four more models, 15 more providers, a single-process mode, 716 pull requests listed); before it v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, and 2026-11-29; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
+- https://ragflow.io/ - the pricing section: Free $0, Starter $29 (from $59), Pro $129 (from $259), Enterprise custom with BYOC and on-premises deployment (re-verified unchanged 2026-12-08; the tiers read from the page's pricing section, the $59 and $259 originals marked line-through)
+- https://ragflow.io/docs/ - official docs root, HTTP 200 on 2026-10-16 and 2026-12-08 (server-rendered; the /docs/dev/ path meta-refreshes here)
 - https://zeropath.com/blog/ragflow-rce-unpatched-vulnerability - the April 2026 post-auth RCE disclosure (GHSA-vw46-rrp3-c99v, Shodan-exposed instances), the critical source (re-verified live and unchanged 2026-10-16)
-- https://api.github.com/advisories/GHSA-vw46-rrp3-c99v - 404 on 2026-10-06, 2026-10-16, 2026-10-22, and again 2026-11-17: the advisory was never published to GitHub's global database
-- https://api.github.com/repos/infiniflow/ragflow/security-advisories - the repository's published advisory list: eight advisories as of 2026-11-01, including CVE-2026-28797 (SSTI RCE, v0.24.0, 2026-04-01), CVE-2026-24770 (Zip Slip RCE, 0.23.1, 2026-01-27), and CVE-2026-45312 (prompt-generator SSTI, critical, 2026-05-09) with no patched version listed, plus the GHSA-c6q8-23rp-32cv private-agent access bypass (high, 2026-10-05) (fetched 2026-10-22, 2026-10-24, 2026-10-26, 2026-10-31, 2026-11-01, and 2026-11-03, re-verified unchanged 2026-11-13, 2026-11-17, and 2026-11-29)
+- https://api.github.com/advisories/GHSA-vw46-rrp3-c99v - 404 on 2026-10-06, 2026-10-16, 2026-10-22, 2026-11-17, and 2026-12-08 (the last through the authenticated API, the anonymous call answering the morning's quota 403): the advisory was never published to GitHub's global database <!-- preflight-allow: https://api.github.com/advisories/GHSA-vw46-rrp3-c99v -->
+- https://api.github.com/repos/infiniflow/ragflow/security-advisories - the repository's published advisory list: eight advisories as of 2026-11-01, re-counted unchanged 2026-12-08 through the authenticated API, including CVE-2026-28797 (SSTI RCE, v0.24.0, 2026-04-01), CVE-2026-24770 (Zip Slip RCE, 0.23.1, 2026-01-27), and CVE-2026-45312 (prompt-generator SSTI, critical, 2026-05-09) with no patched version listed, plus the GHSA-c6q8-23rp-32cv private-agent access bypass (high, 2026-10-05) (fetched 2026-10-22, 2026-10-24, 2026-10-26, 2026-10-31, 2026-11-01, and 2026-11-03, re-verified unchanged 2026-11-13, 2026-11-17, and 2026-11-29)
 - https://hn.algolia.com/api/v1/items/39896923 - the 230-point launch thread, 2024-04-01
 - https://hn.algolia.com/api/v1/search?query=ragflow&tags=story - the story-footprint scan behind the launch-thread claims
 - https://hn.algolia.com/api/v1/search?query=ragflow&tags=comment - the comment-footprint scans behind the 294-since-2025 and 2-in-2026 claims
-- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - 4.1M Docker pulls (re-verified unchanged 2026-11-29, up from the 3.9M recorded 2026-10-16)
-- https://cloud.ragflow.io/ - the cloud app, HTTP 200 on 2026-10-16 (a client-rendered JS shell; tiers read from the marketing page instead)
+- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - 4.2M Docker pulls (re-verified 2026-12-08, up from the 4.1M of 2026-11-29 and the 3.9M recorded 2026-10-16)
+- https://cloud.ragflow.io/ - the cloud app, HTTP 200 on 2026-10-16 and 2026-12-08 (a client-rendered JS shell; tiers read from the marketing page instead)

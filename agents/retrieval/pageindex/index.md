@@ -1,7 +1,7 @@
 ---
 title: PageIndex
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, llm=glm-5.4]
 readability: 3
@@ -26,8 +26,8 @@ The maker pitches it at financial reports, legal documents, filings, and technic
 ## Status
 
 **Actively developed and heavily starred for a two-year-old research bet.**
-39,111 stars and 3,408 forks as of 2026-10-13, pushed 2026-12-04 with the default branch's latest commit a README merge for the vectorless, OCR-free RAG cookbook (#740, dated 2026-12-03), 194 open issues (GitHub API, as of 2026-12-05).
-PyPI shows the `pageindex` SDK at 0.8.4 released 2026-12-03 across 69 releases, following 0.8.3 of 2026-11-30, 0.8.2 of 2026-11-29 and 0.8.1 and 0.8.0 of 2026-11-28 and 0.7.5 (2026-11-24), which followed 0.7.4, 0.7.3, and 0.7.2 (all 2026-11-19), 0.7.1 (2026-11-17), and 0.7.0 (2026-11-15), so the SDK train tracks the repository closely.
+39,111 stars and 3,408 forks as of 2026-10-13, pushed 2026-12-08 with the default branch's latest commit the 0.8.6 version build (#747, dated 2026-12-07), 192 open issues (GitHub API, as of 2026-12-08).
+PyPI shows the `pageindex` SDK at 0.8.6 released 2026-12-07 across 71 releases, following 0.8.5 of 2026-12-06, 0.8.4 of 2026-12-03, 0.8.3 of 2026-11-30, 0.8.2 of 2026-11-29 and 0.8.1 and 0.8.0 of 2026-11-28 and 0.7.5 (2026-11-24), which followed 0.7.4, 0.7.3, and 0.7.2 (all 2026-11-19), 0.7.1 (2026-11-17), and 0.7.0 (2026-11-15), so the SDK train tracks the repository closely.
 The 0.8.4 release notes, carrying the same title, give the Page clients one name for a document, a collection, and a folder (`doc_id`, `collection_id`, and `folder_id`, the earlier names still working with a DeprecationWarning), add folders to the Page clients, and raise errors at once, a 409 on deleting while a document is still processing instead of a retry; the 0.8.3 release notes, carrying the same title, add a PageSplitClient that splits a bundled PDF into its documents at $5 per 1,000 pages charged on a completed job; the 0.8.1 release notes, carrying the same Lower Cost, Higher Accuracy than Vector RAG title as 0.7.5, add hierarchical cloud outlines (`outline_structure="hierarchical"`), a `build_outline()` call replacing `build_outline_index()`, and a PageClassify client, with Pillow now a required dependency, while the 0.8.0 notes ship that client and make pyproject carry the released version.
 The 0.7.5 release notes, titled Lower Cost, Higher Accuracy than Vector RAG, make the Flash engine with on-by-default tree optimization the local default, fold agent integration in-process (`client.agent_tools()` plus OpenAI, Anthropic, and Claude MCP bundles), and state a Python 3.10 floor.
 
@@ -58,6 +58,7 @@ The vendor's headline benchmark claims 98.7 percent on FinanceBench against roug
 Local mode is free and MIT-licensed, running on your own LLM keys; the maker estimates about $0.001 per page to build a tree index locally.
 PageIndex Cloud requires an API key from a login-walled developer portal, and no tier prices are published there (re-verified 2026-11-25); VPC and on-premises deployments are quoted by contact.
 The 0.8.1 release notes state three cloud unit prices (fetched 2026-11-29, restated unchanged in the 0.8.2 and 0.8.3 notes fetched 2026-12-01 and in the 0.8.4 notes fetched 2026-12-05), and the 0.8.3 notes add a fourth for Page Split at $5 per 1,000 pages: a Page Extract job is charged its extraction alone once it completes, at least the file's upload price of $0.10 per 1,000 pages (a job that fails or is cancelled costs nothing, since 0.7.3), a flat outline index at $1 per 1,000 pages, and a hierarchical outline at $2 per 1,000 pages.
+The 0.8.5 release notes, fetched 2026-12-08 with the 0.8.6 notes, split Page Outline into three tiers: Lite at $0.50 per 1,000 pages (flat outlines only), Standard at $1 flat and $2 hierarchical (the earlier prices), and Pro at $3 and $5, and the 0.8.6 notes add that the same PDF sent again within 48 hours with the same `outline_structure` and `tier` returns its outline at no charge, the job, outline, and PDF deleted 48 hours after it ends.
 
 ## Price history
 
@@ -66,6 +67,7 @@ The 0.8.1 release notes state three cloud unit prices (fetched 2026-11-29, resta
 | 2026-11-25 | Cloud Page Extract | Baseline: Page Extract upload priced at $0.10 per 1,000 pages (stated in the 0.7.2 release notes of 2026-11-19; since 0.7.3 a failed or cancelled job costs nothing); cloud tiers carry no public prices (as of 2026-11-25). | [releases/latest](https://api.github.com/repos/VectifyAI/PageIndex/releases/latest) |
 | 2026-11-29 | Cloud outline index and Page Extract | Outline unit prices first recorded: flat $1 per 1,000 pages, hierarchical (new in 0.8.1) $2 per 1,000 pages; Page Extract now charges the completed job only, floored at the $0.10-per-1,000-pages upload price; cloud tiers still carry no public prices (as of 2026-11-29). | [v0.8.1 release notes](https://api.github.com/repos/VectifyAI/PageIndex/releases/tags/v0.8.1) |
 | 2026-12-01 | Cloud Page Split | Page Split first priced: $5 per 1,000 pages, charged only when the job completes (the new `PageSplitClient` in the 0.8.3 release notes of 2026-11-30); the outline and Page Extract unit prices restated unchanged in 0.8.2 and 0.8.3. | [v0.8.3 release notes](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3) |
+| 2026-12-06 | Cloud Page Outline | Outline tiers introduced in the 0.8.5 release notes: Lite $0.50 per 1,000 pages (flat only), Standard $1 flat and $2 hierarchical (the earlier prices carried over), Pro $3 and $5; since 0.8.6 a repeat of the same PDF within 48 hours is free. | [v0.8.5 release notes](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.5) |
 
 ## Compared to
 
@@ -104,6 +106,7 @@ My disagreeable claim: PageIndex is less a retrieval system than a claim that re
 - 2026-11-29 - Recorded the SDK train moving to 0.8.1 (2026-11-28, 66 releases, via 0.8.0 of the same day; hierarchical cloud outlines, `build_outline()` replacing `build_outline_index()`, a PageClassify client, and Pillow as a required dependency) and three published cloud unit prices (a flat outline at $1 and a hierarchical outline at $2 per 1,000 pages, and Page Extract charged the completed job floored at the $0.10 upload price), which adds a Price history row; refreshed the repository activity (pushed 2026-11-28, 190 open issues).
 - 2026-12-01 - Recorded the SDK train moving to 0.8.3 (2026-11-30, 68 releases, via 0.8.2 of 2026-11-29; the new PageSplitClient and Page Split at $5 per 1,000 pages charged on a completed job, seeding its Price history row, with the outline and Page Extract unit prices restated unchanged) and refreshed the repository activity (pushed 2026-12-01, 194 open issues).
 - 2026-12-05 - Recorded the SDK train moving to 0.8.4 (2026-12-03, 69 releases; one naming scheme for a document, a collection, and a folder across the Page clients with the earlier argument names deprecated, folders on the Page clients, and errors raised at once instead of retried, with the cloud unit prices restated unchanged, so no Price history row) and refreshed the repository activity (pushed 2026-12-04, head #740, 194 open issues).
+- 2026-12-08 - Recorded the SDK train moving to 0.8.5 and 0.8.6 (2026-12-06 and 2026-12-07, 71 releases; Page Outline split into Lite, Standard, and Pro tiers at $0.50, $1 to $2, and $3 to $5 per 1,000 pages, seeding a Price history row, outlines returned as text by default from `PageOutlineClient`, a repeat outline within 48 hours free, and waits that return what they waited for) and refreshed the repository activity (pushed 2026-12-08, head #747, 192 open issues).
 
 ## See also
 
@@ -114,11 +117,13 @@ My disagreeable claim: PageIndex is less a retrieval system than a claim that re
 
 ## References
 
-- https://api.github.com/repos/VectifyAI/PageIndex - 39,111 stars (as of 2026-10-13), 3,408 forks, MIT, created 2025-04-01, pushed 2026-12-04, 194 open issues (GitHub API, as of 2026-12-05)
-- https://pypi.org/pypi/pageindex/json - the SDK at version 0.8.4 (2026-12-03), 69 releases, following 0.8.3 of 2026-11-30, 0.8.2 of 2026-11-29, 0.8.1 and 0.8.0 of 2026-11-28 and 0.7.5 (2026-11-24), which followed 0.7.4, 0.7.3, and 0.7.2 (all 2026-11-19), 0.7.1 (2026-11-17), and 0.7.0 (2026-11-15) (fetched 2026-11-29, refreshed 2026-12-05)
+- https://api.github.com/repos/VectifyAI/PageIndex - 39,111 stars (as of 2026-10-13), 3,408 forks, MIT, created 2025-04-01, pushed 2026-12-08, 192 open issues (GitHub API, as of 2026-12-08)
+- https://pypi.org/pypi/pageindex/json - the SDK at version 0.8.6 (2026-12-07), 71 releases, following 0.8.5 of 2026-12-06, 0.8.4 of 2026-12-03, 0.8.3 of 2026-11-30, 0.8.2 of 2026-11-29, 0.8.1 and 0.8.0 of 2026-11-28 and 0.7.5 (2026-11-24), which followed 0.7.4, 0.7.3, and 0.7.2 (all 2026-11-19), 0.7.1 (2026-11-17), and 0.7.0 (2026-11-15) (fetched 2026-11-29, refreshed 2026-12-08)
 - https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3 - the 0.8.3 release notes: the PageSplitClient and Page Split at $5 per 1,000 pages charged only when the job completes, with the outline and Page Extract prices restated unchanged (fetched 2026-12-01)
 - https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.4 - the 0.8.4 release notes: one naming scheme for documents, collections, and folders across the Page clients, folders on the Page clients, and errors raised at once, with the cloud unit prices restated unchanged (fetched 2026-12-05)
-- https://api.github.com/repos/VectifyAI/PageIndex/releases/latest - v0.8.4 published 2026-12-03, read 2026-12-05 in the batched repository state pass (GitHub API); previously v0.8.1 published 2026-11-28 with the v0.8.0 notes behind it, fetched 2026-11-29, and v0.7.5 of 2026-11-24 before that
+- https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.5 - the 0.8.5 release notes: Page Outline split into Lite, Standard, and Pro tiers, and pages saying `page` and `text` (fetched 2026-12-08 through the GitHub API)
+- https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.6 - the 0.8.6 release notes: outlines as text by default from `PageOutlineClient`, waits that return what they waited for, a repeat outline within 48 hours free, and the Flash engine as the local default (fetched 2026-12-08 through the GitHub API)
+- https://api.github.com/repos/VectifyAI/PageIndex/releases/latest - v0.8.6 published 2026-12-07, read 2026-12-08 in the batched repository state pass (GitHub API), after v0.8.5 of 2026-12-06 and v0.8.4 of 2026-12-03 read 2026-12-05; previously v0.8.1 published 2026-11-28 with the v0.8.0 notes behind it, fetched 2026-11-29, and v0.7.5 of 2026-11-24 before that
 - https://raw.githubusercontent.com/VectifyAI/PageIndex/main/README.md - the tree-index method, local and cloud modes, the self-contained local usage guide added in November, the PageIndex Agent and Page Extract launches, benchmark tables and cost curves (re-fetched 2026-11-25; the about $0.001 per page, 98.7 percent FinanceBench, and 2.1x and 16.6x native-input claims hold)
 - https://docs.pageindex.ai/ - developer docs: a document-harness introduction, the Python or JavaScript SDK and the PageIndex MCP server, the file system with folders, and migration from the old SDKs (re-fetched 2026-11-25)
 - https://vectify.ai/blog/Mafin2.5 - the vendor's FinanceBench claim (98.7 percent, February 2025 blog; re-fetched 2026-11-25)

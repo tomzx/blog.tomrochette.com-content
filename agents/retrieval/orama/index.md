@@ -1,7 +1,7 @@
 ---
 title: Orama
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, search-engine, rag, typescript]
 readability: 3
@@ -23,7 +23,7 @@ It is made by OramaSearch Inc., written in TypeScript, and runs in Node, browser
 ## Status
 
 **Actively installed, slowly maintained: the npm firehose keeps flowing while the repository has gone quiet.**
-10,574 stars and 407 forks as of 2026-10-13; the latest release is still v3.1.18, published 2025-12-19, the most recent main-branch commit is still the 2026-07-03 community CJK plugin fix (re-verified 2026-11-08), and the repository shows push activity on 2026-10-18 without a main-branch commit since July.
+10,574 stars and 407 forks as of 2026-10-13; the latest release is still v3.1.18, published 2025-12-19, the most recent main-branch commit is still the 2026-07-03 community CJK plugin fix (re-verified 2026-12-08), and the repository shows push activity on 2026-10-18 without a main-branch commit since July.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=oramasearch/orama&type=date&theme=dark&legend=top-left" />
@@ -31,7 +31,7 @@ It is made by OramaSearch Inc., written in TypeScript, and runs in Node, browser
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=oramasearch/orama&type=date&legend=top-left" />
 </picture>
 
-npm reports 8,507,702 downloads in the trailing month for `@orama/orama` (range sum 2026-10-22 to 2026-11-21, two zero days inside the window), the window the section's npm-gaps ruling prefers for adoption claims, against prior readings of 7,382,300 (to 2026-11-13), 6,854,940 (to 2026-11-08), 6,008,962 (to 2026-11-04), 6,041,061 (to 2026-10-29), and 5,194,510 the month before, all while the release train sits still.
+npm reports 8,327,445 downloads in the trailing month for `@orama/orama` (range sum 2026-11-08 to 2026-12-07, 1 zero day inside it), the window the section's npm-gaps ruling prefers for adoption claims, against prior readings of 8,507,702 (to 2026-11-21, two zero days inside it), 7,382,300 (to 2026-11-13), 6,854,940 (to 2026-11-08), 6,008,962 (to 2026-11-04), 6,041,061 (to 2026-10-29), and 5,194,510 the month before, all while the release train sits still.
 The discussion footprint is nearly empty for that scale: the only HN story dedicated to Orama is a 1-point 2023 post, demos and integration posts sit at 2 to 12 points (the largest a 12-point Show HN for a writing app that uses Orama as its local vector store), and the biggest mention overall is the 381-point OpenKnowledge Show HN of 2026-06-25, which lists Orama among its OSS stack dependencies.
 
 ## Strengths
@@ -44,7 +44,7 @@ The discussion footprint is nearly empty for that scale: the only HN story dedic
 
 - **The release train has stalled**: nothing since v3.1.18 in December 2025, and 2026 main-branch commits are sparse, so budget for owning its maintenance.
 - GitHub detects the license as NOASSERTION even though LICENSE.md is the standard Apache-2.0 text, a detection quirk that will mislead any tool keying off the license field.
-- Searching npm for "orama" surfaces an unrelated 2018 "Plug and play React charts" package (latest 2.0.6, 500 downloads/week in the week to 2026-11-19) that traps searches for the name.
+- Searching npm for "orama" surfaces an unrelated 2018 "Plug and play React charts" package (latest 2.0.6, 362 downloads/week in the week to 2026-12-06, after 500 in the week to 2026-11-19) that traps searches for the name.
 - Nothing code-specific: no AST-aware chunking or repo structure awareness, it indexes whatever text you hand it.
 
 ## Pricing
@@ -74,6 +74,7 @@ Not for code-aware retrieval (grep-first loops or a code index serve better) or 
 - 2026-11-14 - Rotation re-verification re-fetched every cited URL live: the release stall (v3.1.18), the quiet main branch (2026-07-03), the push on 2026-10-18, the license detection, the README, and the near-empty dedicated-story HN footprint (the 381-point OpenKnowledge mention still the largest) all unchanged; the trailing-month range sum to 2026-11-13 reads 7,382,300 (five zero days), a fresh high in this note's tracking, with the docs root still serving 200 (redirecting to /docs/orama-js) and the name-squat package's weekly figure refreshed to 246 (window 2026-11-06 to 2026-11-12).
 - 2026-11-21 - Rotation re-verification re-fetched every cited URL live: the release stall (v3.1.18), the quiet main branch (2026-07-03), the push on 2026-10-18, the license file, the README, the docs root (still 308 to /docs/orama-js/), and the near-empty dedicated-story HN footprint (the 381-point OpenKnowledge mention still the largest) all unchanged; the trailing-month range sum to 2026-11-21 reads 8,507,702 (two zero days), a fresh high in this note's tracking, and the name-squat package's weekly figure refreshed to 500 (window 2026-11-13 to 2026-11-19).
 - 2026-12-01 - Pre-flight follow-up re-read the LICENSE file (still the Apache-2.0 text under GitHub's NOASSERTION detection) and marked the license as a detection quirk for the pre-flight; the repository API shows main quiet since 2026-07-03 with the last repository-level push on 2026-10-18.
+- 2026-12-08 - Rotation re-verification re-fetched every cited URL live (the npm trailing-month range at 8,327,445 to 2026-12-07 against 8,507,702 to 2026-11-21, the stale `orama` package at 362 downloads a week against 500, the docs root still serving 308 to /docs/orama-js/, the README with its ten data types, the Apache-2.0 license text, and the API URLs read through the authenticated API after anonymous 403s), with the release, the main-branch head, and the push date unchanged.
 
 ## See also
 
@@ -84,13 +85,14 @@ Not for code-aware retrieval (grep-first loops or a code index serve better) or 
 
 ## References
 
-- https://api.github.com/repos/oramasearch/orama - repository facts (10,574 stars and 407 forks as of 2026-10-13, TypeScript, ~2kb core description, pushed 2026-10-18) (GitHub API, as of 2026-11-21)
-- https://raw.githubusercontent.com/oramasearch/orama/main/README.md - features, ten data types, plugin list, Answer Engine, install targets (re-verified unchanged 2026-11-21)
-- https://raw.githubusercontent.com/oramasearch/orama/main/LICENSE.md - the standard Apache-2.0 text, Copyright 2023 OramaSearch Inc. (re-verified 2026-12-01) <!-- preflight-license: unknown -->
+- https://api.github.com/repos/oramasearch/orama - repository facts (10,574 stars and 407 forks as of 2026-10-13, TypeScript, ~2kb core description, pushed 2026-10-18) (GitHub API, as of 2026-12-08, 40 open issues)
+- https://raw.githubusercontent.com/oramasearch/orama/main/README.md - features, ten data types, plugin list, Answer Engine, install targets, including the ten supported data types (re-verified unchanged 2026-12-08)
+- https://raw.githubusercontent.com/oramasearch/orama/main/LICENSE.md - the standard Apache-2.0 text, Copyright 2023 OramaSearch Inc. (re-verified 2026-12-08) <!-- preflight-license: unknown -->
 - https://api.npmjs.org/downloads/range/2026-10-22:2026-11-21/@orama/orama - 8,507,702 downloads across the trailing-month window, two zero days inside it (fetched 2026-11-21; summed per the npm-gaps ruling because npm's point endpoints can serve stale windows)
-- https://api.github.com/repos/oramasearch/orama/releases/latest - v3.1.18 published 2025-12-19 (re-verified still latest 2026-11-21)
-- https://api.github.com/repos/oramasearch/orama/commits?per_page=1 - latest main-branch commit 2026-07-03 (CJK plugin fix by a community contributor, re-verified 2026-11-21)
+- https://api.npmjs.org/downloads/range/2026-11-08:2026-12-07/@orama/orama - 8,327,445 downloads across the trailing-month window, 1 zero day inside it (fetched 2026-12-08; summed per the npm-gaps ruling)
+- https://api.github.com/repos/oramasearch/orama/releases/latest - v3.1.18 published 2025-12-19 (re-verified still latest 2026-12-08)
+- https://api.github.com/repos/oramasearch/orama/commits?per_page=1 - latest main-branch commit 2026-07-03 (CJK plugin fix by a community contributor, re-verified 2026-12-08)
 - https://hn.algolia.com/api/v1/search?query=orama - the near-empty dedicated HN footprint (1-point 2023 story; demos and integration mentions at 2 to 12 points; the 381-point OpenKnowledge Show HN of 2026-06-25 lists Orama in its OSS stack, re-verified 2026-11-21)
-- https://registry.npmjs.org/orama - the unrelated stale "Plug and play React charts" package (latest 2.0.6 across 52 versions, re-verified 2026-11-21)
-- https://api.npmjs.org/downloads/point/last-week/orama - 500 downloads/week for the stale package, window 2026-11-13 to 2026-11-19 (fetched 2026-11-21)
-- https://docs.orama.com/open-source - official docs root, including the Chinese and Japanese guides (fetched 2026-10-17, re-verified live 2026-11-21, serving 308 to /docs/orama-js/)
+- https://registry.npmjs.org/orama - the unrelated stale "Plug and play React charts" package (latest 2.0.6 across 52 versions, re-verified 2026-12-08)
+- https://api.npmjs.org/downloads/point/last-week/orama - 362 downloads/week for the stale package, window 2026-11-30 to 2026-12-06 (fetched 2026-12-08; 500 for 2026-11-13 to 2026-11-19 fetched 2026-11-21)
+- https://docs.orama.com/open-source - official docs root, including the Chinese and Japanese guides (fetched 2026-10-17, re-verified live 2026-12-08, serving 308 to /docs/orama-js/)
