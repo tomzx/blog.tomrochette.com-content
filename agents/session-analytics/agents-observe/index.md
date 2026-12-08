@@ -1,7 +1,7 @@
 ---
 title: agents-observe
 created: 2026-09-16
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code]
 readability: 3
@@ -75,6 +75,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-11-08 - Rotation re-verification: every cited URL re-fetched and live; repository state (pushed 2026-09-04, 11 open issues), release line (v0.9.12), README, and the launch thread (77 points) all unchanged.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live; repository state (pushed 2026-09-04, 11 open issues), release line (v0.9.12), README (its substance unchanged: plugin install, port 4981, the v0.9.7 token and cost breakdowns), and the launch thread (77 points, the hook-latency and bot-comment exchanges) all unchanged; forks refreshed 75 to 87.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.12 and no push after 2026-09-04; forks 87 to 88, open issues unchanged at 11.
+- 2026-12-08 - Rotation depth: the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, and Docker, Node.js, and bash prerequisites, and the launch thread's 77 points with the 50-60 ms to 3-5 ms hook latency exchange and the bot-comment exchange re-read as stated.
 
 ## See also
 

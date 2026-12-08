@@ -1,7 +1,7 @@
 ---
 title: git-ai
 created: 2026-10-11
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, provenance, git, open-source]
 readability: 3
@@ -26,7 +26,7 @@ A vendor product, the Git AI Platform from Next Element, Inc., adds team rollout
 ## Status
 
 Acquired and active: the founders announced Git AI joining OpenAI's Codex team on 2026-09-11, with continued investment in the open-source CLI and the standard.
-2,829 stars, 344 forks, 212 open issues, created 2025-07-02, pushed 2026-12-05 on the default branch (a version bump to 1.7.8 on 2026-11-30, a JetBrains ZIP entry fix on 2026-11-26, Dependabot configuration and Windows CI reliability work through 2026-12-03, and an idle rewrite-lookup skip when no ref changed, merged 2026-12-05, none of it released), newest tag and GitHub release v1.7.7 (published 2026-11-30, a latest-channel build carrying beta Windows MSI and macOS PKG installers whose changelog the release note says is still being generated, after v1.7.6 on 2026-11-05, a v1.7.6-next prerelease on 2026-11-04, and v1.7.5 on 2026-09-09), with the curl install script still the README's distribution path, as of 2026-12-07.
+2,829 stars, 344 forks, 212 open issues, created 2025-07-02, pushed 2026-12-07 on the default branch (a version bump to 1.7.8 on 2026-11-30, a JetBrains ZIP entry fix on 2026-11-26, Dependabot configuration and Windows CI reliability work through 2026-12-03, and an idle rewrite-lookup skip when no ref changed, merged 2026-12-05, and local notes preserved when Git AI fetches from a remote that mirrors notes, merged 2026-12-07, none of it released), newest tag and GitHub release v1.7.7 (published 2026-11-30, a latest-channel build carrying beta Windows MSI and macOS PKG installers whose changelog the release note says is still being generated, after v1.7.6 on 2026-11-05, a v1.7.6-next prerelease on 2026-11-04, and v1.7.5 on 2026-09-09), with the curl install script still the README's distribution path, as of 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=git-ai-project/git-ai&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 - 2026-11-18 - Volatile re-verification: no release after v1.7.6 and no default-branch commit since 2026-11-05, the repository-level 2026-11-17 push landing on side branches; forks refreshed 330 to 334 and open issues 265 to 267.
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched and live; recorded v1.7.7 (2026-11-30, a latest-channel build with the beta MSI and PKG installers, its changelog still being generated at the release note) and the default branch's return to activity (a version bump to 1.7.8 on 2026-11-30, a JetBrains ZIP entry fix, Dependabot configuration changes, and Windows CI reliability tests through 2026-12-03, none of it released); forks 334 to 342, open issues 267 to 213, and the pushed date moved to 2026-12-03.
 - 2026-12-07 - Volatile re-verification: no release after v1.7.7, with the idle rewrite-lookup skip merged to the default branch on 2026-12-05, still unreleased; forks 342 to 344, open issues 213 to 212, the pushed date moved to 2026-12-05.
+- 2026-12-08 - Volatile re-verification: no release after v1.7.7, with local notes preserved on a fetch from a remote that mirrors notes merged to the default branch on 2026-12-07, still unreleased; the pushed date moved to 2026-12-07.
 
 ## See also
 

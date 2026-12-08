@@ -1,7 +1,7 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
@@ -78,6 +78,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - 2026-11-29 - Created from the coordinator's handoff, admitted on the traction reopen (340 to 1,248 stars since the 2026-11-24 rejection) and on its below-the-harness capture mechanism, with the two-month dormancy, the vendor gateway default, and the empty independent footprint recorded; twelve fetched sources.
 - 2026-12-01 - Handoff re-verification: the stargazers endpoint still answers 404 so the star wave stays undated, the default branch still sits at 2026-10-01 with only two old pull requests open, and a Cautions bullet records Screenpipe's raw capture on managed desktop installs (app-v2.7.175 and app-v2.7.182) as the screen-level privacy contrast to boundary capture.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API); no GitHub release, no default-branch commit after 2026-10-01, and npm latest 0.5.0 with the next tag at 0.5.1-main.ga9178ca unchanged; forks 190 to 191, open issues unchanged at 3.
+- 2026-12-08 - Rotation depth: the README's 1,393-test line, its status table (the quickstart recording, six MCP tools, typed-in replay approximate), the best-effort redaction and heap-dump wording, the OrcaRouter.ai export signature, the spec's Draft status at schema 0.1.0 under CC BY 4.0, the gateway site's 200-plus models, the awesome-claude-code entry, and the zero-story Hacker News search re-read as stated.
 
 ## See also
 
