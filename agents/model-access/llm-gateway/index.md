@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -38,6 +38,7 @@ On 2026-10-04 the DevPass page announced its first devaluation: from October 15,
 The cut landed on schedule: at the 2026-10-12 and 2026-10-14 re-checks every plan card still read 3x usage, and on 2026-10-16 every card reads 2x, with the page's Plan-changes section stating the new daily caps, tighter premium weekly caps, and updated Reset Pass benefits apply from October 15 even inside existing billing cycles.
 The 12-03 and 12-04 default-branch pushes booked every refund on a charge, added a credit note for enterprise refunds, lifted the enterprise free plan to 3 seats, and added step-5 on Together AI and ergo-1.0 on Inference.net, with v1.28.0 still the latest release and the repo pushed 2026-12-04 (as of 2026-12-04).
 The 2026-12-05 default-branch pushes then added master-key expiry and a roll endpoint, an org-wide maximum API key lifetime, member and team budgets in the master API, Hetzner and AtlasCloud (Grok 4.5) providers, qwen4-35b-a3b on Alibaba, an admin block on blocked members' solo orgs, and a legal chore naming Polar Lights LLC as licensor, with v1.28.0 still the latest release and the repo pushed 2026-12-05 (as of 2026-12-05).
+v1.29.0 then released 2026-12-07, its notes listing devpass fixes (ended setup sessions rejected and India cards charged on-session), optimistic notification toggles, and an admin growth dashboard and outreach, and the 12-07 and 12-08 default-branch pushes then added octet-stream image URLs in the gateway, fewer log rescans in hourly rollups, inline-only image listings on Airside, the retirement of DeepInfra's Ling 3.0 Flash and Flash VL, and a React best-practices audit, with the repo pushed 2026-12-08 (as of 2026-12-08).
 
 ## Strengths
 
@@ -104,6 +105,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-12-02 - Release train refresh: v1.28.0 landed 2026-11-30 (CI dropping the autofix and PR-title workflows, an admin fix allowing a base URL on any provider key), the 12-02 default-branch pushes counted Gemini thoughts once with tool-use tokens in the total, let free models pass usage limits, logged capped Airside probe output, added a daily catalogue verification toggle, and added glm-5.4 on z.ai, with the DevPass prices, the 2x usage value, the pacing and fair-use shares, the 5% fee, and the 1 rate-limited free model unchanged, so no price history row; the repo pushed 2026-12-02; stars stand at their 2026-10-16 verification.
 - 2026-12-04 - Push refresh: refunds booked on every charge, credit notes for enterprise refunds, the enterprise free plan lifted to 3 seats, and step-5 on Together AI and ergo-1.0 on Inference.net added on the default branch, with v1.28.0 still the latest release; the repo pushed 2026-12-04; stars stand at their 2026-10-16 verification.
 - 2026-12-05 - Push refresh: master-key key expiry and a roll endpoint, an org-wide maximum API key lifetime, member and team budgets in the master API, Hetzner and AtlasCloud (Grok 4.5) providers, qwen4-35b-a3b on Alibaba, an admin block on blocked members' solo orgs, and a legal chore naming Polar Lights LLC as licensor on the default branch, with v1.28.0 still the latest release; the repo pushed 2026-12-05.
+- 2026-12-08 - Release refresh: v1.29.0 released 2026-12-07 (devpass fixes for ended setup sessions and India cards charged on-session, optimistic notification toggles, and an admin growth dashboard and outreach), and the 12-07 and 12-08 default-branch pushes added octet-stream image URLs in the gateway, fewer log rescans in hourly rollups, inline-only image listings on Airside, the retirement of DeepInfra's Ling 3.0 Flash and Flash VL, and a React best-practices audit; the repo pushed 2026-12-08.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -37,6 +37,7 @@ The Launch HN post on 2026-09-30 drew 194 points and 99 comments.
 The product pivoted: the same domain hosted "Magnitude: A coding agent that runs on open models" in June 2026 before the team turned the engine underneath it into the product.
 The founders told the launch thread that a hybrid inference cloud with per-token billing is planned, with the free engine underneath.
 CLI 0.3.17 then published 2026-12-04, a patch attributing host-memory allocation and admission refusals on discrete GPUs to host staging instead of device memory and routing synchronous reclaim to the refusing store, so 0.3.17 is the latest stable release, with the repo pushed 2026-12-05 (as of 2026-12-05).
+The CLI train then ran 0.3.18 (2026-12-05, an executor yield-state guard and a paused decode pipeline while an open group class closes), 0.3.19 (2026-12-06, fused projection weights deduplicated and materialized at bind time over a shared native execution arena with reusable decode buffers), and 0.3.20 (2026-12-08, a magnitude-family-ergo crate and registry wiring for Ergo's 64-layer hybrid attention plus cross-backend gated post-norm residual, routed expert norm, and streamed plain-expansion routing kernels), so 0.3.20 is the latest stable release, with the repo pushed 2026-12-08 (as of 2026-12-08).
 The vendor's model catalog, unreadable to fetch helpers since 2026-11-27, rendered on 2026-12-05 as fifteen recommended rows each scored as a percentage of frontier, DeepSeek V4.1 Flash first at 67% and Nemotron 3.5 Bolt E4B last at 16%.
 
 ## Strengths
@@ -92,6 +93,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 - 2026-12-04 - Release train refresh: CLI 0.3.15 (2026-12-03, a Windows WDDM CUDA hang fix and fallback throughput on streamed MoE models) and 0.3.16 (2026-12-04, full Qwen4 support, qwen4-35b-a3b in the release model catalog with calibrated NVFP4 weights, DFlash2 speculative decoding, and Unsloth GGUF quants), so 0.3.16 is the latest stable release; the vendor pages not re-read; the repo pushed 2026-12-04; stars stand at their 2026-10-24 verification.
 - 2026-12-05 - Release refresh: CLI 0.3.17 (2026-12-04, host-memory allocation and admission refusals on discrete GPUs attributed to host staging instead of device memory, with synchronous reclaim routed to the refusing store), so 0.3.17 is the latest stable release; the vendor pages not re-read; the repo pushed 2026-12-05.
 - 2026-12-05 - Vendor pages rendered in a headless browser: the home page still carries none of the 92% and 19% benchmark figures or the 27% memory claim (a decode-speed chart caption and a benchmarks link in their place), and the model catalog reads as fifteen recommended rows scored as a percentage of frontier (DeepSeek V4.1 Flash 67% first, Nemotron 3.5 Bolt E4B 16% last), seven rows beyond the eight the 2026-11-27 fetch named; recorded in Status and on the two Reference lines.
+- 2026-12-08 - Release train refresh: CLI 0.3.18 (2026-12-05, an executor yield-state guard and a paused decode pipeline while an open group class closes), 0.3.19 (2026-12-06, fused projection weights deduplicated and materialized at bind time over a shared native execution arena with reusable decode buffers), and 0.3.20 (2026-12-08, a magnitude-family-ergo crate and registry wiring for Ergo's 64-layer hybrid attention plus cross-backend gated post-norm residual, routed expert norm, and streamed plain-expansion routing kernels), the latest release past 0.3.17; the repo pushed 2026-12-08.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -40,6 +40,7 @@ By 2026-10-24 the repository and org were live again on both the API and the web
 Since then the gateway line ran v0.7.265 (2026-11-28, user-only conversation context for moderation with consent-gated continuation of denied Responses turns on native 0.3.209, exp-mitmproxy 12.2.3.post5 updating Tornado, and two Transformers advisory exceptions in the optional SFT dependency accepted through 2026-12-05), PyPI advanced to 0.7.266 (2026-11-29, 275 releases, native 0.3.210), the exp-code line shipped 0.1.9 through 0.1.13 across 2026-11-27 and 11-28 (autocomplete and /export, medium thinking by default, compaction that never loses the conversation, the gateway's own context windows, one process per session, and gateway keys never reaching the commands the agent runs), the default branch added a Chat-spelled reasoning_effort served on Responses as reasoning.effort and an explicit reasoning effort overriding a contradicting thinking switch (2026-11-29), and the pricing page re-read with the plan prices and rate rows unchanged and the one-key model count at 971 (from 956 at the 2026-11-12 read), with the repo pushed 2026-11-29 (as of 2026-11-29).
 Since then v0.7.269 (2026-11-30, consented guardrail-blocked requests retaining input-only capture evidence while withheld provider responses, reasoning, tool calls, logprobs, and relay output stay sealed after a refusal commits) landed, PyPI advanced to 0.7.271 (2026-12-01, 280 releases, native 0.3.214, committed as the gateway closing strict schemas in the OpenAI Responses payload and an unknown-argument 400 on a path the gateway never sent failing over) with no GitHub release past v0.7.269, exp-code shipped 0.1.14 (2026-12-02, its own harness User-Agent, :free models marked free in /model, and a free value in the footer), and the pricing page re-read 2026-12-02 with the plan prices and rate rows unchanged, the one-key model count at 980 at the continuation's read (972 at the day's first read, from 971), and the Max and Ultra cards naming Claude Haiku 5.5 and Qwen3.8 27B (plus Kimi K3 discounts on Ultra) without DeepSeek V4 Flash while the discount table still carries its row (both unchanged on the 2026-12-04 render), with the repo pushed 2026-12-03 and PyPI at 0.7.273 (2026-12-03, 282 releases, native 0.3.215) (as of 2026-12-04).
 exp-code-v0.1.15 then released 2026-12-04, its notes describing the open-source coding and cowork agent (agent/) with the sandbox runner attached as one self-contained file carrying its sha256, with the repo pushed 2026-12-05 (as of 2026-12-05).
+An EXP Code desktop line then opened with 0.1.0, 0.1.1, and 0.1.2 released 2026-12-07, each an installer set for an app bundling the EXP Code agent and its runtime, with the repo pushed 2026-12-08 (as of 2026-12-08).
 
 ## Strengths
 
@@ -125,6 +126,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-04 - Release train refresh: no GitHub release past exp-code-v0.1.14 (2026-12-02), PyPI 0.7.273 (2026-12-03, 282 releases, native 0.3.215, the release commit beside gateway work handing capture destinations content-free record facts beside the bytes and hosting provider labels on x-gateway-provider), and the pricing page rendered with the plan prices and rate rows unchanged, the one-key model count at 980, and the Max and Ultra cards and the HTML discount table reading as on 2026-12-02 (DeepSeek V4 Flash off both cards, its table row kept), so no price history row; the repo pushed 2026-12-03; stars stand at their 2026-10-07 verification.
 - 2026-12-05 - Release refresh: exp-code-v0.1.15 released 2026-12-04 (the open-source coding and cowork agent under agent/, the sandbox runner attached as one self-contained file with its sha256), the first release past exp-code-v0.1.14; the pricing page not re-read; the repo pushed 2026-12-05.
 - 2026-12-05 - Pricing page re-rendered: every plan price, both cards' discount lines, the Free core limits, and the bill example unchanged, the one-key model count at 984 (from 980), and the by-plan discount table collapsed in the render but carried in the page's HTML with its tracked rows unchanged.
+- 2026-12-08 - Release refresh: EXP Code desktop 0.1.0, 0.1.1, and 0.1.2 released 2026-12-07 as a new installer line for an app bundling the EXP Code agent and its runtime; the repo pushed 2026-12-08.
 
 ## See also
 

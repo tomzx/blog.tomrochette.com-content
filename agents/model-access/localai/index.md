@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -41,6 +41,7 @@ The site reports 274 code contributors, a 3,187-member Discord, and eight transl
 Hacker News knows local AI the concept far more than LocalAI the product: title and URL searches surface concept essays in the thousands of points while the project's own thread there is its July 2026 engine-writing post at 134 points.
 The 12-04 default-branch pushes added calendar and tasks tools to the Gmail integration, let an in-process caller turn off server tools and dropped the tool metadata of a call with no server tools on the OpenAI-compatible API, and ran only the tools of the chat or agent in a turn in Studio, with v5.1.1 still the latest release and the repo pushed 2026-12-04 (as of 2026-12-04).
 v5.2.0 then released 2026-12-05, its notes headlining faster llama.cpp inference (drafting adjusted as requests pile up and experts streamed when GPU memory is tight) and multi-step agent automations started from events, webhooks, schedules, or incoming files, beside per-model speed controls, instance linking through a free relay or a self-hosted one, per-user add-on access, and tray readiness checks in the desktop launcher, with the repo pushed 2026-12-05 (as of 2026-12-05).
+The 2026-12-08 default-branch pushes then bump llama.cpp to aa16847d7c with the patches re-adapted, split chat prompts on the session media marker, accept a self-scanning tool grammar in the realtime chat check, and let the sandbox allow listed hosts without a card (IPs and ranges accepted), with v5.2.0 still the latest release and the repo pushed 2026-12-08 (as of 2026-12-08).
 
 ## Strengths
 
@@ -88,6 +89,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-02 - Release train refresh: v5.1.1 (2026-11-30, llama.cpp and audio.cpp engine bumps, backend builds separated by full ref in CI, and a ROCm 10.1 build of the fine-tuning backend), with the 12-02 default-branch pushes sampling in llama.cpp without the full candidate array, fixing the Workers roster layout, opening the model libraries from the library menu, listing the chat output delivery specs in the add-on suite inventory, and rewording the link-verified-email help; the repo pushed 2026-12-02; stars stand at their 2026-10-10 verification.
 - 2026-12-04 - Push refresh: Gmail calendar and tasks tools, server-tools switches on the OpenAI-compatible API (an in-process caller turning them off, tool metadata dropped for a call with no server tools), and a Studio fix running only the tools of the chat or agent in a turn, with v5.1.1 still the latest release; the repo pushed 2026-12-04; stars stand at their 2026-10-10 verification.
 - 2026-12-05 - Release refresh: v5.2.0 released 2026-12-05 (faster llama.cpp inference with drafting adjusted under load and experts streamed when GPU memory is tight, multi-step agent automations started from events, webhooks, schedules, or incoming files, per-model speed controls, instance linking through a free or self-hosted relay, per-user add-on access, and tray readiness checks in the desktop launcher), the latest release past v5.1.1; the repo pushed 2026-12-05.
+- 2026-12-08 - Push refresh: the 2026-12-08 default-branch pushes bump llama.cpp to aa16847d7c with the patches re-adapted, split chat prompts on the session media marker, accept a self-scanning tool grammar in the realtime chat check, and let the sandbox allow listed hosts without a card (IPs and ranges accepted), with v5.2.0 still the latest release; the repo pushed 2026-12-08.
 
 ## See also
 
