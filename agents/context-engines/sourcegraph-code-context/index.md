@@ -1,9 +1,9 @@
 ---
 title: Sourcegraph code context platform
 created: 2026-08-24
-updated: 2026-11-21
+updated: 2026-12-08
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-search, code-retrieval, enterprise-tools, mcp, llm=glm-5.3-flash]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-search, code-retrieval, enterprise-tools, mcp, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers deciding how agents should retrieve context across large or multi-repo codebases.
@@ -30,7 +30,7 @@ Deployment is single-tenant cloud or self-hosted, SOC 2 Type II and ISO 27001, s
 Sourcegraph and Amp split into two companies on December 2, 2025, with founders Quinn Slack and Beyang Liu leaving for Amp Inc. (both stay on Sourcegraph's board) and investors Sequoia, a16z, Redpoint, Craft, and Goldcrest on both cap tables.
 Version 7.0 (February 25, 2026) declared the "intelligence layer for AI coding agents" positioning and removed Cody Web and Search Notebooks, and the November 9, 2026 sunset announcement puts the remaining Cody product on end-of-life for January 31, 2027, closing the Cody chapter.
 SCIP moved to a community-driven open source project in March 2026, and Cloud ships weekly.
-The September 2026 blog run added the Agentic Batch Changes GA and its outcome-based pricing (September 14 and 16, 2026) and a "autonomous codebase" essay (September 21, 2026), and the blog's newest posts as of 2026-11-21 are the vulnerability-scan use-case pair (a java4shell piece on finding vulnerable JDKs, November 18, and a ruby2shell piece on finding vulnerable Ruby, November 20), sitting above the November 19 credit-rate cut (the same credits now cover 40 percent more Deep Searches and over 3.5 times as many Code Finder calls, and service accounts began billing like human users), a November 17 monorepo code-search piece, the November 16 Big Code report, the Cody sunset announcement (November 9, 2026: Cody reaches end of life on January 31, 2027, closing the assistant chapter the 7.0 release had already wound down) and a PR-approval-bot use-case piece (November 10, 2026).
+The September 2026 blog run added the Agentic Batch Changes GA and its outcome-based pricing (September 14 and 16, 2026) and a "autonomous codebase" essay (September 21, 2026), and the blog's newest posts as of 2026-12-08 are an MCP-server user-experience piece (December 3, 2026, on what questions, unfinished work, and stopping an agent taught about building MCP tools people can delegate to) and an RSA migration guide (November 30, 2026, updated December 1), sitting above the vulnerability-scan use-case pair (a java4shell piece on finding vulnerable JDKs, November 18, and a ruby2shell piece on finding vulnerable Ruby, November 20), which sit above the November 19 credit-rate cut (the same credits now cover 40 percent more Deep Searches and over 3.5 times as many Code Finder calls, and service accounts began billing like human users), a November 17 monorepo code-search piece, the November 16 Big Code report, the Cody sunset announcement (November 9, 2026: Cody reaches end of life on January 31, 2027, closing the assistant chapter the 7.0 release had already wound down) and a PR-approval-bot use-case piece (November 10, 2026).
 I found little independent 2026 community discussion of the post-split platform; the HN thread on the split (90 points) is mostly about Amp, so the audience for its claims is buyers, not discourse.
 
 ## Strengths
@@ -84,6 +84,7 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - 2026-11-11 - Full rotation re-verification: every cited URL re-fetched and intact (the pricing page with the $16K Enterprise floor, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, and the split's HN thread); recorded the blog's newest posts as of this run, the Cody sunset announcement (2026-11-09, end of life January 31, 2027, the platform news closing the assistant chapter) and a PR-approval-bot use-case piece (2026-11-10), with the sunset post added to the references.
 - 2026-11-16 - Full rotation re-verification: every cited URL re-fetched and intact (the platform site, the pricing page with the $16K Enterprise floor and the pooled-credits model unchanged, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the blog index still ending at the November 10 PR-approval piece above the November 9 Cody sunset, and the split's HN thread at 90 points); no claim changed.
 - 2026-11-21 - Full rotation re-verification: every cited URL re-fetched and intact (the platform site, the pricing page with the $16K Enterprise floor and the pooled-credits model unchanged, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the blog index, the Cody sunset post, the PR-approval piece, and the split's HN thread); recorded the five blog posts newer than the PR-approval piece (the Big Code report 2026 on November 16, a monorepo code-search piece on November 17, the java4shell and ruby2shell vulnerability-scan pieces on November 18 and 20, and the November 19 credit-rate cut) and appended the credit-rate cut (Deep Search 70 to 50 credits per search, Code Finder via MCP 11 to 3, Smart Hovers free, service accounts billing like human users) to the price history; no other claim changed.
+- 2026-12-08 - Full rotation re-verification: every cited URL re-fetched and intact (the platform site with its SOC 2 Type II and ISO 27001 compliance line, the pricing page with the $16K Enterprise floor, the single-tenant cloud and self-hosted deployment options, and the pooled-credits model unchanged, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the blog index, the credit-rate cut, the Cody sunset post, the PR-approval piece, and the split's HN thread at 90 points); recorded the two blog posts newer than the ruby2shell piece (an RSA migration guide on November 30, updated December 1, and an MCP-server user-experience piece on December 3) and added the security page to the references; no other claim changed.
 
 ## See also
 
@@ -94,7 +95,7 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 
 ## References
 
-- https://sourcegraph.com/ - platform surfaces (Code Search, Deep Search, MCP, Agentic Batch Changes) and enterprise claims
+- https://sourcegraph.com/ - platform surfaces (Code Search, Deep Search, MCP, Agentic Batch Changes) and enterprise claims, including the page's SOC 2 Type II plus ISO 27001 compliance line (re-fetched 2026-12-08)
 - https://sourcegraph.com/pricing - Enterprise entry at $16K, credits model, support tiers
 - https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies - the December 2, 2025 split, new CEO, and the agent-search-volume claim
 - https://sourcegraph.com/blog/a-new-era-for-sourcegraph-the-intelligence-layer-for-ai-coding-agents-and-developers - 7.0 positioning and the Cody Web / Search Notebooks removals
@@ -102,9 +103,12 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - https://sourcegraph.com/changelog/code-finder-ga - Code Finder generally available (August 20, 2026), billable with credits through Enterprise Portal
 - https://sourcegraph.com/blog/why-coding-agents-fail-large-codebases - the five agent failure modes, the 400K LOC threshold, and cost/speed deltas
 - https://sourcegraph.com/blog/agentic-batch-changes-pricing - the GA announcement and outcome-based pricing (merged changesets only, Canva's 50-plus merged PRs)
-- https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents - customer's own account of agents using Sourcegraph MCP for retrieval (re-verified live 2026-11-01)
-- https://sourcegraph.com/blog - the blog index, grounds the newest-post claim (re-fetched 2026-11-21)
-- https://sourcegraph.com/blog/credit-pricing-update - the November 19, 2026 credit-rate cut and the service-account billing change (fetched 2026-11-21)
-- https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence - the Cody sunset announcement: end of life January 31, 2027, fetched 2026-11-11
-- https://sourcegraph.com/blog/what-we-learned-building-a-pr-approval-bot - the newest use-case piece, November 10, 2026, fetched 2026-11-11
-- https://news.ycombinator.com/item?id=46124649 - community discussion of the Sourcegraph/Amp split (re-verified live 2026-11-11)
+- https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents - customer's own account of agents using Sourcegraph MCP for retrieval (re-verified live 2026-12-08)
+- https://sourcegraph.com/blog - the blog index, grounds the newest-post claim (re-fetched 2026-12-08)
+- https://sourcegraph.com/blog/credit-pricing-update - the November 19, 2026 credit-rate cut and the service-account billing change (re-fetched 2026-12-08)
+- https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence - the Cody sunset announcement: end of life January 31, 2027 (re-fetched 2026-12-08)
+- https://sourcegraph.com/blog/what-we-learned-building-a-pr-approval-bot - the PR-approval-bot use-case piece, November 10, 2026 (re-fetched 2026-12-08)
+- https://sourcegraph.com/blog/find-and-migrate-rsa-across-your-codebase - the RSA migration guide, November 30, 2026, updated December 1 (fetched 2026-12-08)
+- https://sourcegraph.com/blog/your-mcp-server-has-a-user-experience - the MCP-server user-experience piece, December 3, 2026 (fetched 2026-12-08)
+- https://sourcegraph.com/security - the security page's SOC 2 report line and the self-hosted deployment option (fetched 2026-12-08)
+- https://news.ycombinator.com/item?id=46124649 - community discussion of the Sourcegraph/Amp split (re-verified live via Algolia at 90 points, 2026-12-08)

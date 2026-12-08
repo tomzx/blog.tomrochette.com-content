@@ -1,9 +1,9 @@
 ---
 title: Semble
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers deciding whether agents should retrieve code by search instead of grep-and-read,
@@ -11,7 +11,7 @@ audience_notes: >
   embeddings, and MCP.
 ---
 
-Semble is a MIT-licensed local code search tool built for coding agents: it chunks a repository along syntax boundaries, indexes it with static Model2Vec embeddings plus BM25, and answers natural-language queries with only the relevant snippets.
+Semble is a MIT-licensed local code search tool built for coding agents: it chunks a repository along syntax boundaries, indexes it with static Model2Vec embeddings plus the learned sparse Shimmer model (BM25 until v0.9.0), and answers natural-language queries with only the relevant snippets.
 
 **Semble's bet is that a code-specialized index small enough to run in under a second on any CPU can replace the most expensive thing an agent does, which is grep-failing its way through full-file reads.**
 
@@ -19,14 +19,14 @@ Semble is a MIT-licensed local code search tool built for coding agents: it chun
 
 **One Python tool, four delivery surfaces, zero setup.**
 `semble install` detects installed agents (Claude Code, Codex, OpenCode, Pi, and others) and wires any combination of an MCP server, CLI usage instructions in AGENTS.md or CLAUDE.md, a dedicated `semble-search` sub-agent, or (since 2026-10-24) a `semble` skill with a one-line pointer replacing the full instructions; `semble uninstall` reverses it.
-The engine splits files into tree-sitter chunks, scores queries with static blink-code-16m embeddings and BM25 in parallel (the embedding model switched from potion-code-16M-v2 in v0.7.4, 2026-11-25), fuses the rankings with reciprocal rank fusion, then reranks with code-aware signals; everything runs on CPU with no API keys or external services.
+The engine splits files into tree-sitter chunks, scores queries with static blink-code-16M-int8 embeddings and the learned sparse Shimmer model (which replaced BM25 in v0.9.0, 2026-12-05; the embedding model itself switched from potion-code-16M-v2 in v0.7.4, 2026-11-25), fuses the rankings with reciprocal rank fusion, then reranks with code-aware signals retuned for Shimmer; everything runs on CPU with no API keys or external services.
 It ships as a CLI (`semble search`, `find-related`, a docs/config/all content switch), a two-tool MCP server (`search`, `find_related`; stdio, with an opt-in HTTP transport since v0.7.1), and a Python library, with gitignore-aware filtering, local path or git-URL inputs, and cached indexes invalidated on file change.
 It is built by MinishLab, the two-person team (Stephan and Thomas, per the launch post) behind the Model2Vec static-embedding project.
 
 ## Status
 
 **Young, active, and unusually well received for a search tool.**
-6,212 stars as of 2026-10-17 and 296 forks as of 2026-12-05 since the repo appeared on 2026-04-06, pushed 2026-12-04 (an unreleased change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), with v0.8.0, released 2026-11-28 (the search root now honoring `.git/info/exclude`), still the latest release, following v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-05).
+6,212 stars as of 2026-10-17 and 298 forks as of 2026-12-08 since the repo appeared on 2026-04-06, pushed 2026-12-05, with v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), now the latest release with main even with the tag, following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&theme=dark&legend=top-left" />
@@ -34,14 +34,14 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
 </picture>
 
-123,084 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-05; the prior readings were 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
-The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up threads in April; a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
+125,101 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-08; the prior readings were 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
+The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up Show HN threads on April 26 and May 3 (7 and 8 points, no comments); a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
 
 ## Strengths
 
 - **The speed numbers, if they replicate, change the deployment model**: about 500 ms to index an average repo and about 1 ms per query on CPU means per-session on-demand indexing, with no standing service and no stale-index failure mode.
-- The retrieval stack is a real hybrid design, static embeddings for meaning plus BM25 for identifiers, not one trick, and the pipeline and ablations are published.
-- Token-efficiency framing is measurable at the margins that matter: the benchmark reports 97 percent recall at 2k retrieved tokens where grep-plus-read needs a 100k window for 85 percent.
+- The retrieval stack is a real hybrid design, static embeddings for meaning plus a learned sparse model for identifiers (Shimmer since v0.9.0, BM25 before it), not one trick, and the pipeline and benchmark tables are published.
+- Token-efficiency framing is measurable at the margins that matter: the benchmark reports 96.3 percent recall at 2k retrieved tokens (98.5 percent at 4k) where ripgrep-plus-read reaches 58.3 percent only at 32k, with 382 expected tokens per query against 46,578 across 1,251 queries (as of 2026-12-08).
 - Grounded, self-measured savings: `semble savings` records actual calls and estimated avoided tokens per machine, so a team can audit the claim on its own traffic instead of trusting the vendor.
 
 ## Cautions
@@ -49,18 +49,18 @@ The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of tw
 - **Every published number is self-run, and the founders say so**: in the launch thread they state they do not claim end-to-end agent improvements because they have not measured them, so the 99-percent token reduction is a retrieval-layer figure, not a work-quality one.
 - The benchmark bar is modest: parity is claimed against CodeRankEmbed, a 137M-parameter model, and the static-embedding design caps how much semantic depth is available at any price.
 - The "fewer tokens than grep" baseline has been challenged on its own terms: grep spends zero tokens, the cost is the agent's read strategy afterward, and commenters asked whether the comparison is 100k-to-2k or 1k-to-20, a question the benchmark answers only in aggregate.
-- Two maintainers, an eight-month-old project, and a pre-1.0 (0.8.x) API are the usual early-adoption risks.
+- Two maintainers, an eight-month-old project, and a pre-1.0 (0.9.x) API are the usual early-adoption risks.
 
 ## Pricing
 
 **Free and MIT-licensed; there is nothing to buy.**
-No cloud tier or paid plan exists as of 2026-09-20, so the cost model is entirely the compute you already have and the model tokens the snippets displace.
+No cloud tier or paid plan exists as of 2026-12-08, so the cost model is entirely the compute you already have and the model tokens the snippets displace.
 
 ## Compared to
 
 - [Repomix](../repomix/index.md): the inclusion-first alternative, one deterministic file for the whole repo; Repomix wins for small repos and one-shot questions, Semble wins once the pack would eat the window.
 - [Graphify](../graphify/index.md): the structure-first alternative, a deterministic AST knowledge graph with citations; choose Graphify for how-the-codebase-connects questions, Semble for where-is-the-code-that-does-X.
-- [qmd](../qmd/index.md): the same hybrid static-embedding plus BM25 plus rerank architecture, aimed at personal notes and docs rather than codebases; the two are complements, one per corpus.
+- [qmd](../qmd/index.md): the same hybrid dense-plus-sparse-plus-rerank architecture (BM25 there, Shimmer here since v0.9.0), aimed at personal notes and docs rather than codebases; the two are complements, one per corpus.
 
 ## Bottom line
 
@@ -86,6 +86,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-11-21 - Full rotation re-verification: every cited URL re-fetched and intact (the repository and README, the v0.7.1 through v0.7.3 release tags, the 445-point launch thread, the PyPI package page, PyPIstats, the Hugging Face model page, and the benchmarks README with its NDCG@10 methodology); no release since v0.7.3 and no push since 2026-11-08; refreshed the trailing-month PyPI figure (113,859) and the fork count (295); the no-paid-plan claim is unchanged.
 - 2026-11-29 - Recorded release v0.7.4 (2026-11-25: the embedding model switched to blink-code-16m with int8 quantization) and release v0.8.0 (2026-11-28: the search root now honors `.git/info/exclude`), updating the What it is section's embedding-model name to match; refreshed the trailing-month PyPI figure (124,907) and the fork count (296, pushed 2026-11-28); the no-paid-plan claim is unchanged.
 - 2026-12-05 - Recorded main's unreleased 2026-12-04 change emitting literal Unicode in the CLI and MCP JSON output (#340), which the pull request says can save context tokens for agents that consume raw snippets directly, with v0.8.0 still the latest release; the trailing-month PyPI figure refreshed (123,084).
+- 2026-12-08 - Full rotation re-verification: recorded release v0.9.0 (2026-12-05: BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, and the literal-Unicode output change, #340, shipped the same day the previous bullet logged it as unreleased; main even with the tag), updating the definition, the What it is engine line, the Strengths retrieval claim, and the qmd comparison from BM25 to Shimmer; refreshed the benchmark figures to the rewritten benchmarks README (96.3 percent recall at 2k tokens and 382 expected tokens per query against 46,578 for ripgrep-plus-read, across 1,251 queries) from the earlier 97-at-2k and 85-at-100k reading; corrected the warm-up threads to April 26 and May 3, since one sat in May; refreshed the trailing-month PyPI figure (125,101), the fork count (298), and the pre-1.0 version label (0.9.x); the no-paid-plan claim is unchanged.
 
 ## See also
 
@@ -96,15 +97,19 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 
 ## References
 
-- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), stars and activity as of 2026-12-05
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.8.0 - the v0.8.0 release notes: the search root honoring `.git/info/exclude` (fetched 2026-11-29)
-- https://api.github.com/repos/MinishLab/semble/pulls/340 - the unreleased change emitting literal Unicode in the CLI and MCP JSON output, merged to main 2026-12-04 (fetched 2026-12-05)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (fetched 2026-11-29)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.3 - the v0.7.3 release notes: the in-process chunking fallback when the worker pool fails (fetched 2026-11-11)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.2 - the v0.7.2 release notes: the generated skill description made valid YAML (fetched 2026-11-05)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.1 - the v0.7.1 release notes: the skill option, the opt-in MCP HTTP transport, and the Hub-download error fix (fetched 2026-10-30)
-- https://news.ycombinator.com/item?id=48169874 - the 445-point launch thread, including the founders' no-agent-level-claim statement and the baseline criticisms (verified via the Algolia items API)
-- https://pypi.org/project/semble/ - the package surface, version 0.6.2 (fetched 2026-10-06)
-- https://pypistats.org/api/packages/semble/recent - 123,084 downloads in the trailing month as of 2026-12-05 (124,907 on 2026-11-29, 113,859 on 2026-11-21, 105,728 on 2026-11-16, 97,003 held from 2026-11-05 through 2026-11-11 before that)
-- https://huggingface.co/minishlab/blink-code-16m - the embedding model the index runs on since v0.7.4, replacing potion-code-16M-v2 (fetched 200, 2026-11-29)
-- https://github.com/MinishLab/semble/blob/main/benchmarks/README.md - benchmark methodology, NDCG@10, and the token-efficiency setup
+- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), forks and activity as of 2026-12-08, stars kept at the 2026-10-17 baseline
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.8.0 - the v0.8.0 release notes: the search root honoring `.git/info/exclude` (re-fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.0 - the v0.9.0 release notes: the literal-Unicode output change (#340) and BM25 replaced by Shimmer (#341), published 2026-12-05 (fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/pulls/341 - the pull request replacing BM25 with Shimmer and retuning the reranker, with its benchmark table (NDCG@10 0.850 to 0.856, index 155 to 121 ms), merged 2026-12-05 (fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/pulls/340 - the change emitting literal Unicode in the CLI and MCP JSON output, merged to main 2026-12-04 and shipped in v0.9.0 (re-fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (re-fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.3 - the v0.7.3 release notes: the in-process chunking fallback when the worker pool fails (re-fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.2 - the v0.7.2 release notes: the generated skill description made valid YAML (re-fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.1 - the v0.7.1 release notes: the skill option, the opt-in MCP HTTP transport, and the Hub-download error fix (re-fetched 2026-12-08)
+- https://news.ycombinator.com/item?id=48169874 - the 445-point launch thread, including the founders' no-agent-level-claim statement and the baseline criticisms (re-verified via the Algolia search API 2026-12-08)
+- https://hn.algolia.com/api/v1/search?query=semble&tags=story&hitsPerPage=10 - the launch thread's 445 points and 151 comments beside the two warm-up Show HN threads (April 26 and May 3, 2026, 7 and 8 points) and the August 2026 VS Code extension post (fetched 2026-12-08)
+- https://pypi.org/project/semble/ - the package page at version 0.9.0 (re-fetched 2026-12-08)
+- https://pypistats.org/api/packages/semble/recent - 125,101 downloads in the trailing month as of 2026-12-08 (123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21, 105,728 on 2026-11-16, 97,003 held from 2026-11-05 through 2026-11-11 before that)
+- https://huggingface.co/minishlab/blink-code-16m - the embedding model the index runs on since v0.7.4, replacing potion-code-16M-v2 (re-fetched 200, 2026-12-08; the README now names its int8 quantization, https://huggingface.co/minishlab/blink-code-16M-int8, fetched 200 the same day)
+- https://huggingface.co/minishlab/shimmer - the learned sparse model Shimmer that replaced BM25 in v0.9.0 (fetched 200, 2026-12-08)
+- https://github.com/MinishLab/semble/blob/main/benchmarks/README.md - benchmark methodology and tables (re-fetched 2026-12-08): 0.856 NDCG@10 against CodeRankEmbed's 0.839, the 1,251-query recall-at-token-budget table, and 382 expected tokens per query against 46,578 for ripgrep-plus-read

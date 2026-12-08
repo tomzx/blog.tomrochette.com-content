@@ -24,7 +24,7 @@ The tools that decide what enters the context window: semantic engines, code gra
 - [Repomix](repomix/index.md) - the MIT CLI that packs a whole repo into one AI-friendly file, retrieval-free by design.
 - [Repowise](repowise/index.md) - the AGPL-3.0 local index of call graph, git history, tests, and decisions served to agents over ten task-shaped MCP tools, with code-health analytics and self-run context-tool benchmarks on the same index.
 - [rtk](rtk/index.md) - the Rust CLI proxy that filters agent command output before it enters the context window.
-- [Semble](semble/index.md) - the local static-embedding-plus-BM25 code search index that indexes in under a second on any CPU, snippets instead of grep-and-read.
+- [Semble](semble/index.md) - the local static-embedding-plus-sparse code search index (Shimmer since v0.9.0, BM25 before it) that indexes in under a second on any CPU, snippets instead of grep-and-read.
 - [Serena](serena/index.md) - the LSP-backed MCP toolkit giving agents IDE-grade symbol retrieval and editing for free, with a paid JetBrains backend, about 30k stars.
 - [SoL-Pi](sol-pi/index.md) - NV Labs' MIT Pi-harness extension (Action Fusion, paged recall, verified reducer, online compaction) keeping long auto-research loops flat in token cost, about 3.4k stars with a four-post HN footprint.
 - [Sourcegraph code context platform](sourcegraph-code-context/index.md) - code search repositioned as the retrieval layer for agents, with value showing up above roughly 400K lines.
