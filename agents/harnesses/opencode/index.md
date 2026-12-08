@@ -94,6 +94,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-05 - Re-sourced the build and plan agents sentence (switched with the Tab key) to the repository README, added the agents docs page as a Reference, and recorded OpenAgents' `packages/agent` as a coding-agent engine over `@opencode/sdk/effect`, per its README.
 - 2026-12-05 - Removed the `/init` clause from What it is: the TUI docs page fetched 2026-12-05 lists its slash commands without it, and neither the README nor the docs index, rules, agents, and CLI pages render the command.
 - 2026-12-08 - Recorded the v2.4.6 release (published December 8: audio and video reading in the `read` tool on Gemini native APIs with rolling media budgets, and automatic recovery when a provider rejects too many attachments or an oversized request body), and brought the Status release chain level with the train it had lagged since v2.4.1: v2.4.2 (November 26, a system prompt written for GPT-6.2), v2.4.3 (November 29, Automations in Desktop), v2.4.4 (December 3, custom model responses in `session.http.request` HTTP hooks), and v2.4.5 (December 4, MCP servers keeping their tools available across dropped connections), against the GitHub releases feed.
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: the releases reference's annotation now names v2.4.6 as the v2 head, after it still read v2.4.5 from 2026-12-05.
 
 ## See also
 
@@ -109,7 +110,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - https://opencode.ai/docs/ - the V2 (latest) docs: install through opencode.ai/v2/install or the `@opencode/cli` npm package, commands, providers (the V1 docs sit behind the site's V1 switcher, as of 2026-11-24; the install commands re-read 2026-12-05)
 - https://opencode.ai/docs/agents/ - the Built-ins table: Build as the default coding agent, Plan as a primary agent that explores and plans without editing normal project files, the General subagent, the hidden compaction, title, and summary agents, and modes (fetched 2026-12-05; the page names the built-ins without the Tab key)
 - https://opencode.ai/docs/migrate-v1/ - the V1 to V2 migration page: V1 plugins do not run in V2, and the V2 curl installer replaces the V1 binary
-- https://api.github.com/repos/anomalyco/opencode/releases - the v1 and v2 release trains, v2.4.5 newest and v1.19.6 the v1 head (both fetched 2026-12-05)
+- https://api.github.com/repos/anomalyco/opencode/releases - the v1 and v2 release trains, v2.4.6 newest (published December 8) and v1.19.6 the v1 head (fetched 2026-12-08)
 - https://github.com/anomalyco/opencode - repository scale, MIT license, desktop builds, as of 2026-10-12; README: two built-in agents, build and plan, switched with the Tab key, plus the general subagent (fetched 2026-12-05)
 - https://github.com/anomalyco/opencode/pull/18186 - the March 2026 Anthropic legal-request removals
 - https://cy.md/opencode-rce/ - CVE-2026-22812 disclosure with versions and mitigations

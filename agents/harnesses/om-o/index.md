@@ -1,7 +1,7 @@
 ---
 title: OmO
 created: 2026-10-13
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, pi-fork]
 readability: 3
@@ -92,6 +92,7 @@ Not for commercial use without legal review, for teams needing standard licensin
 - 2026-12-03 - Recorded the train reaching v5.1.91 and v5.1.92 (both published December 2): `omo remote sessions` reading a stopped host's leftover socket as no sessions, Sisyphus on Grok 4.7 on the Grok config with high reasoning effort, the Codex model audit's latest-model ID check covering TypeScript sources in Codex plugin components, then `thread_list` no longer listing a thread closed for good as resumable; refreshed the push date to 2026-12-03, against the GitHub releases API.
 - 2026-12-05 - Recorded the train reaching v5.1.96 and v5.1.99 (published December 4 and 5): the ultimate-browsing Tier 1.5 repointed to the upstream Agent-Reach project with its local documentation copy removed, then omo running on senpi 2026.12.5 with installer receipts beside the binary and under `~omo`; refreshed the push date to 2026-12-05, against the GitHub releases API. Rotation re-verification: every cited reference re-fetched, the Author's Note still in the README and the two HN threads still at 4 points each.
 - 2026-12-07 - Recorded the train reaching v5.1.100 and v5.1.101 (published December 6): OpenCode goal continuation no longer firing after an aborted turn, with thread tools bounding remote listing rounds, attached reads, and tool execution to the call budget, then omo running on senpi 2026.12.6 with the claude CLI renewing a linked account's expired owner login and custody-log waiters no longer giving up while the queue keeps moving; refreshed the push date to 2026-12-07, against the GitHub releases API. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages.
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: v5.1.101 still the newest release, the default branch pushed 2026-12-08 (GitHub API), and the two 4-point Hacker News threads (May 4 and September 2, 2026) still the whole independent footprint.
 
 ## See also
 

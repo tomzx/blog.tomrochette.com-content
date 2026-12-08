@@ -85,6 +85,7 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-11-27 - Recorded main's unreleased security fixes after v0.71.1 (as of November 27: MCP OAuth origin consistency, shell wrapper inspection for command substitution, and extension content in install and update consent), per the default branch's merge titles.
 - 2026-12-05 - Recorded v0.72.0 (published December 2) as the latest tagged release over v0.71.1: nested .gitignore negations under `dir/**` patterns handled and Windows home-relative paths expanded with tilde and backslash; added the third-party Antigravity CLI usage sentence to Status with Codeg's v0.50.2 release notes as its source. Rotation re-verification: every cited reference re-fetched and holding.
 - 2026-12-08 - Recorded the v0.72.1 patch release (published December 7, a cherry-pick onto the v0.72.0 release branch whose body carries only the version bump) as the latest tagged release, after v0.72.0 (December 2).
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: the releases reference's annotation now carries v0.72.1 (published December 7), after it still ended at v0.72.0 from 2026-12-05; the enterprise docs still carry the "not optimized for the latest Gemini models" banner.
 
 ## See also
 
@@ -96,7 +97,7 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 ## References
 
 - https://github.com/google-gemini/gemini-cli - repository, README free-tier claims, release channels, as of 2026-10-20
-- https://api.github.com/repos/google-gemini/gemini-cli/releases - the v0.71.0 and v0.71.1 tagged releases (both published November 24, 2026) and v0.72.0 (published December 2, 2026), fetched 2026-12-05
+- https://api.github.com/repos/google-gemini/gemini-cli/releases - the v0.71.0 and v0.71.1 tagged releases (both published November 24, 2026), v0.72.0 (published December 2, 2026), and v0.72.1 (published December 7, 2026), fetched 2026-12-08
 - https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/ - the May 19, 2026 transition and June 18, 2026 consumer cutoff (re-fetched 2026-10-20)
 - https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/ - the June 25, 2025 launch announcement
 - https://developers.google.com/gemini-code-assist/docs/gemini-cli - current enterprise documentation and quota model, carrying the "not optimized for the latest Gemini models" banner (re-fetched 2026-10-20)

@@ -1,7 +1,7 @@
 ---
 title: Octomind
 created: 2026-11-29
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
 readability: 3
@@ -27,7 +27,7 @@ The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-test
 
 ## Status
 
-Active on a daily release train: 0.78.0 on December 6, 2026 (terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps), after 0.77.0 on December 5 (a breaking change scoping tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references), after 0.76.7 on December 1, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 145 GitHub releases (as of 2026-12-07) and 131 crate versions (as of 2026-11-29).
+Active on a daily release train: 0.78.0 on December 6, 2026 (terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps), after 0.77.0 on December 5 (a breaking change scoping tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references), after 0.76.7 on December 1, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 145 GitHub releases (as of 2026-12-08) and 141 crate versions (as of 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&theme=dark&legend=top-left" />
@@ -35,7 +35,7 @@ Active on a daily release train: 0.78.0 on December 6, 2026 (terminal plugins re
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
 </picture>
 
-The footprint is small: 659 stars and 92 forks as of 2026-11-29, 6,954 total crate downloads with 920 in the recent window as of 2026-12-05, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
+The footprint is small: 659 stars and 92 forks as of 2026-11-29, 6,963 total crate downloads with 918 in the recent window as of 2026-12-08, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
 Its one Hacker News thread, self-submitted on November 3, 2026, drew 56 points and 39 comments, and the discussion was mostly skeptical: the README read as generated copy, the benchmark read as outdated, and several commenters asked whether token savings matter next to quality.
 The evidence behind the token thesis is octobench, a benchmark the maker built and ran: 25 fail-to-pass tasks harvested from merged pull requests across five languages, graded by each project's held-out tests plus a judge, with per-case artifacts and a reproduction guide published.
 On the July 30, 2026 run, octomind with glm-5.2 solved 24 of 25 for $63.43 against Claude Code with Opus 5 at 23 of 25 for $81.79, Codex with gpt-5.6-sol at 21 of 25 for $14.86, and OpenCode with the same glm-5.2 at 19 of 25 for $129.54.
@@ -86,6 +86,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - 2026-12-01 - Recorded the daily train through 0.76.7 (December 1, after 0.76.0 through 0.76.6 of November 29 to 30: MCP tool hints preserved in model output, unanswered OAuth sign-ins reported once, and tokens renewed by concurrent refreshes kept), across 143 GitHub releases as of 2026-12-01.
 - 2026-12-05 - Recorded 0.77.0 (December 5): a breaking change that scopes tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references; GitHub releases now 144 as of 2026-12-05.
 - 2026-12-07 - Recorded 0.78.0 (December 6): terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps; GitHub releases now 145 as of 2026-12-07. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages.
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: GitHub releases still 145, crate versions 131 to 141, crate downloads 6,963 with 918 in the recent window, and cloud prices unchanged (Pro $50, Max $200, Team $500, the hub's 3 percent top-up fee).
 
 ## See also
 
@@ -100,7 +101,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - https://github.com/Muvon/octomind - repository, README, Apache-2.0 license, stars, forks, and contributors as of 2026-11-29
 - https://octomind.run/product/octomind - product page: providers, runtime modes, tap registry
 - https://octomind.run/docs/ - documentation index
-- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-12-05
+- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-12-08
 - https://raw.githubusercontent.com/Muvon/octobench/8aa39684ff6103782aacb1bd79ea98e96e50d6cf/BENCHMARK.md - the per-case benchmark table (results updated 2026-07-30)
 - https://octomind.run/blog/coding-agent-benchmark-real-prs - the benchmark methodology post (July 31, 2026, updated October 22, 2026)
 - https://octomind.run/pricing - hub credits and cloud plans as of 2026-11-29

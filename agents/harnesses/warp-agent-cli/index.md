@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-12-04
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -63,7 +63,7 @@ Build starts at $20/month ($18 annual) and now denominates its included usage in
 Max starts at $200/month ($180 annual) with $200 of included agent usage, ten times Build, replacing the 18,000-credit display.
 Business is $45/user/month annual ($50 monthly) with $20 of included usage per seat, SAML SSO, and BYOK.
 Enterprise is custom, adding BYOLLM routing, self-hosted cloud agents, and cross-harness memory (research preview).
-All tiers as of 2026-11-06 (re-verified unchanged against the live pricing page, most recently 2026-11-14); the dollar-denominated display replaced the credit-count display on the live pricing page.
+All tiers as of 2026-11-06 (re-verified unchanged against the live pricing page, most recently 2026-12-08); the dollar-denominated display replaced the credit-count display on the live pricing page.
 
 ## Price history
 
@@ -103,6 +103,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-01 - Recorded where the CLI's release notes live: the terminal changelog at docs.warp.dev, its last CLI-named entry on September 16, 2026 (the inline `/usage` command on August 19, validated custom inference endpoints shared with the terminal on September 2), with the terminal train at v0.2026.11.18.08.17 (November 19) while the GitHub feed stops at its June tags; the docs' last-updated date moved to November 30, and the Factories page no longer carries the 20 percent markup or the $10,000 free-usage figures.
 - 2026-12-03 - Rotation re-verification: the terminal changelog at docs.warp.dev re-read, its newest entry still v0.2026.11.18.08.17 (November 19, 2026) and its last Agent CLI-named entry still September 16, 2026 (the startup stop when team metadata cannot be refreshed), so the release chain is unchanged.
 - 2026-12-04 - Recorded the terminal train reaching v0.2026.12.02.08.21 (December 2, 2026), the changelog's newest section, with its last Agent CLI-named entry still September 16, 2026 (v0.2026.09.16.08.27) and the GitHub feed still stopped at its June tags.
+- 2026-12-08 - Volatile pass: the vendor changelog still ends at v0.2026.12.02.08.21 (December 2) and every price tier re-read unchanged on the live pricing page (Build $20, Max $200, Business $45 a seat annual and $50 monthly).
 
 ## See also
 

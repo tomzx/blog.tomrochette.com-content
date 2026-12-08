@@ -220,3 +220,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: agent-kanban ships tagged builds with no release notes (v1.14.0 to v1.15.1); should notes describe such tags as releases, or does only a GitHub Release count?
 ? for tom: the fourth clock paragraph in the model selection guide now carries more than 2,000 characters of same-day host readings; should the day-by-day detail live only in the Kimi Code note, leaving a two-sentence summary in the guide?
 ? for tom: OpenRouter's :tee variant ids have no reachable documentation page (four docs URLs return 404 as of 2026-12-08), so the guide describes qwen4-35b-a3b:tee by its listing facts without expanding the suffix; is there a canonical page to cite?
+? for tom: omnigent.ai has answered 429 to six automated reads across the 2026-12-07 and 2026-12-08 runs; should the note keep citing the product site, or ground its alpha status on the README badge alone?

@@ -1,7 +1,7 @@
 ---
 title: Omnigent
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, meta-harness, orchestration, policies, sandboxing]
 readability: 3
@@ -34,7 +34,7 @@ Before v0.24.0 was tagged, main's November 27 titles read: a server serving pull
 </picture>
 
 The HN footprint is thin: the top thread (the Databricks announcement, June 2026) reached 15 points with 4 comments, and resubmits stayed at 1 to 6 points.
-The 2,722 open issues and pull requests (GitHub API, as of 2026-12-05) against 10.7k stars (as of 2026-10-12) read as heavy use plus heavy traffic, under an alpha badge the README still wears.
+The 2,768 open issues and pull requests (GitHub API, as of 2026-12-08) against 10.7k stars (as of 2026-10-12) read as heavy use plus heavy traffic, under an alpha badge the README still wears.
 
 ## Strengths
 
@@ -83,6 +83,7 @@ Not for developers happy inside one harness, and not for Windows-first setups th
 - 2026-12-03 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit), with v0.24.0 (published 2026-12-01) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.24.0 release (published December 1), saved workflows running on schedules and shareable with viewers, RRULE schedules down to every 10 minutes, run history summing each run's PRs, and Slack thread replies returning to their session, which the Status chain had skipped since the 2026-12-03 bullet named it only as still newest; moved the PyPI reference to 0.24.0; refreshed the push date to 2026-12-05.
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v0.24.0 still the newest release on the feed; PyPI still at 0.24.0. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages.
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: v0.24.0 still the newest release on the feed and on PyPI, 2,768 open issues and pull requests (GitHub API), the README still wearing its alpha badge, and the top Hacker News thread still at 15 points with 4 comments.
 
 ## See also
 

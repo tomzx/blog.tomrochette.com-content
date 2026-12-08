@@ -1,7 +1,7 @@
 ---
 title: goose
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, linux-foundation]
 readability: 3
@@ -89,6 +89,7 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - 2026-12-03 - Refreshed the push date to 2026-12-02 (the default branch's HEAD commit), with v1.61.1 (published 2026-11-26) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Recorded v1.62.0 (published December 4) with an empty release body, its 45 commits since v1.61.1 read through the compare API: a daily new-model check for goose's supported providers, Z.AI thinking levels sent instead of token budgets, and a cookie update for RUSTSEC-2026-0594; refreshed the push date to 2026-12-04. Rotation re-verification: every cited reference re-fetched and holding.
 - 2026-12-05 - Sourced three feature-matrix cells the note did not carry: `.goosehints` beside `AGENTS.md` as the default context files at every directory level, hooks following the Open Plugins hooks specification (a failed `PreToolUse` hook can deny the tool call), and the VS Code extension documented as experimental, with four docs pages added as References.
+- 2026-12-08 - Rotation re-verification, re-fetching every cited reference: the v1.62.0 compare read through the GitHub API, and the "60% of Block" story read at 3 points with no comments through the Algolia API.
 
 ## See also
 
@@ -104,7 +105,7 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif - the April 7, 2026 migration-completion announcement
 - https://aaif.io/news/linux-foundation-announces-formation-of-aaif - the December 9, 2025 formation announcement listing goose as a founding contribution
 - https://news.ycombinator.com/item?id=42879323 - the January 2025 launch thread (249 points, 68 comments)
-- https://news.ycombinator.com/item?id=48279117 - the "60% of Block" coverage, a weak-sourced claim worth marking
+- https://news.ycombinator.com/item?id=48279117 - the "60% of Block" coverage, a weak-sourced claim worth marking (3 points and no comments, read through the Algolia API 2026-12-08)
 - https://api.github.com/repos/aaif-goose/goose/compare/v1.61.1...v1.62.0 - the 45 commits under v1.62.0's empty release body (fetched 2026-12-05)
 - https://goose-docs.ai/docs/guides/context-engineering/using-goosehints - `.goosehints` beside `AGENTS.md` as the default context files loaded at every directory level (fetched 2026-12-05)
 - https://goose-docs.ai/docs/guides/context-engineering/hooks - hooks following the Open Plugins hooks specification, living in plugin directories, with a failed `PreToolUse` hook able to deny the tool call (fetched 2026-12-05)
