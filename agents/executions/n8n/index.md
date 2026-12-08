@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -23,7 +23,7 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 ## Status
 
 **Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 61,755 forks as of 2026-12-05 on GitHub, with 28,000+ commits.
+About 207.3k stars as of 2026-10-13 and 61,777 forks as of 2026-12-08 on GitHub, with 28,000+ commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
@@ -93,6 +93,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-11-29 - Volatile re-verification after the 2026-11-29 push: the counters refreshed (61,653 to 61,691 forks) and the stable release train recorded at n8n@2.49.8 (2026-11-27, above n8n@2.49.7 of 2026-11-26) with an n8n@2.50.3 prerelease on the train; the new cuts touch no note claim.
 - 2026-12-02 - Settled the preflight license finding against the repository's LICENSE.md: the Sustainable Use License 1.0 for the `master`-branch tree outside `.ee.` source files, the Enterprise License for those files, and no license on other branches, which GitHub reports as NOASSERTION; the Enterprise carve-out added to the license caution.
 - 2026-12-04 - Corrected the pricing sentence after the repricing check: the pricing page's Business card reads self-hosted only, so the hosted Cloud plans are Starter and Pro, with Enterprise hosted or self-hosted by quote; the prices re-verified unchanged (20, 50, and 667 EUR monthly billed annually), so no price-history row; the counters refreshed (61,722 to 61,744 forks, pushed 2026-12-04).
+- 2026-12-08 - Recorded the 3.x release line reaching cuts without the prerelease flag: n8n@3.4.1 (2026-11-26) through n8n@3.4.5 (2026-12-07) publish as regular releases above the prerelease run that began at n8n@3.0.0 (2026-10-27), while the 2.50 line went stable (n8n@2.50.5 of 2026-11-30 through n8n@2.50.8 of 2026-12-07) and n8n@3.5.4 (2026-12-07) rides the train as a prerelease; the counters refreshed (61,755 to 61,777 forks).
 
 ## See also
 
@@ -112,3 +113,4 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-11-25)
 - https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-11-25)
 - https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-11-25)
+- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-08: n8n@3.4.5 (2026-12-07) the newest 3.x cut without the prerelease flag, n8n@3.5.4 (2026-12-07) a prerelease, n8n@2.50.8 (2026-12-07) the newest 2.50 cut, and n8n@1.123.104 (2026-12-07) still on the 1.x line

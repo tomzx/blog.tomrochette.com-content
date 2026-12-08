@@ -1,7 +1,7 @@
 ---
 title: Centaur
 created: 2026-11-06
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, slack, self-hosted, durable-execution]
 readability: 3
@@ -28,7 +28,7 @@ It is built by Paradigm with Tempo, open-sourced on 2026-05-21 after running in 
 ## Status
 
 **Active and institutionally backed, on a fast release line.**
-1,422 stars as of 2026-11-06, 305 forks and 129 open issues and pull requests as of 2026-12-05 (GitHub API), created 2026-05-18 and pushed 2026-12-05.
+1,422 stars as of 2026-11-06, 309 forks and 136 open issues and pull requests as of 2026-12-08 (GitHub API), created 2026-05-18 and pushed 2026-12-08, with the default branch's head a Postgres-trigger refactor (#2473) dated the same day.
 The 2.0 rewrite landed on 2026-08-10: a smaller Rust control plane exposing four operations, permissions derived from the conversation's context (a direct message uses your connected accounts, a shared channel gets the team's grants), MCP support so local agents can call Centaur's tools, and Slack, Granola, Google Drive, Google Calendar, Linear, and Attio as indexed context sources.
 The release train is dense (several cuts per day from November into December) and it now runs on two tag lines: the centaur-0.1.x cuts, at 0.1.240 (2026-12-03) above 0.1.239 and 0.1.238 (both 2026-12-02), 0.1.237, 0.1.236, 0.1.235, and 0.1.234 (all 2026-12-01), and 0.1.231 (2026-11-29), and date-based calendar snapshots that the release notes describe as immutable points to pin and roll back to; the first three (v2026.11.6, v2026.11.13, and v2026.11.20) were each passed by the 0.1.x cuts, and a fourth, v2026.12.4 (2026-12-04), now tops the train, Paradigm is hiring engineers to work on it full time, and both backers run it in production.
 The independent footprint is two self-posted, zero-comment Show HN threads (1 and 2 points) as of 2026-11-07, no launch discussion, no third-party deployment write-ups, and the vendor figures (more than 80% of sessions in shared channels, over 99% of daily sessions completing) are Paradigm's own.
@@ -86,6 +86,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 - 2026-11-29 - Volatile re-verification after the 2026-11-29 push: the release train refreshed to centaur-0.1.231 (2026-11-29) above 0.1.230 (2026-11-25), and the counters refreshed (297 to 299 forks, 128 to 131 open issues and pull requests, the default branch's head a durability test fix dated the same day); the note's other claims hold from the 2026-11-24 full re-verification.
 - 2026-12-02 - Settled the preflight license finding against the repository's LICENSE file: the dual Apache-2.0 or MIT grant the note already states, which GitHub reports as NOASSERTION; the release line recorded at 0.1.237 (2026-12-01) and the counters refreshed (301 forks, 130 open issues and pull requests, pushed 2026-12-02).
 - 2026-12-05 - Fully re-verified in rotation with every cited URL re-fetched: the README harness list (Amp, Claude Code, Codex), the dual license, the security page (default-deny NetworkPolicy, the open default allowlist), both Paradigm posts (the 80% and 99% session figures, the hiring note), the two merged Rails-removal pull requests, and the two zero-comment HN footprint queries all re-confirmed; recorded the fourth calendar cut, v2026.12.4 (2026-12-04), now topping the train above centaur-0.1.240 with notes describing date-based tags as immutable snapshots to pin and roll back to, its required Console public URL, and its opt-in centaur-brain mode running nanocode turns outside the per-session sandboxes (added to Cautions); the counters refreshed (303 to 305 forks, 136 to 129 open issues and pull requests, pushed 2026-12-05).
+- 2026-12-08 - Re-verified in rotation with every cited URL re-fetched: the README harness list (Amp, Claude Code, Codex), the security page's default-deny NetworkPolicy, and both Paradigm posts (the 80% shared-session and 99% completion figures) re-confirmed, both cited pull requests and the release-tag records re-read through the authenticated API, v2026.12.4 still the newest tag above v2026.11.20, and the counters refreshed (305 to 309 forks, 129 to 136 open issues and pull requests, pushed 2026-12-08 with the default branch's head a Postgres-trigger refactor dated the same day).
 - 2026-12-05 - Grounded the harness clause earlier revisions carried without a citation: the docs site has one harness page each for Hermes, Pi, and OMP under its extend section (fetched 2026-12-05, the OMP page still marked under construction in the navigation), now cited in References.
 
 ## See also
@@ -98,7 +99,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 
 ## References
 
-- https://api.github.com/repos/paradigmxyz/centaur - counters (1,422 stars as of 2026-11-06, 305 forks, 129 open issues and pull requests, created 2026-05-18, pushed 2026-12-05), Rust, as of 2026-12-05
+- https://api.github.com/repos/paradigmxyz/centaur - counters (1,422 stars as of 2026-11-06, 309 forks, 136 open issues and pull requests, created 2026-05-18, pushed 2026-12-08), Rust, as of 2026-12-08
 - https://raw.githubusercontent.com/paradigmxyz/centaur/main/README.md - the Slack-to-sandbox model, sandbox stack, harness list, tools and workflows, the optional Teams ingress, and the security summary (fetched 2026-11-06, re-fetched 2026-11-07, 2026-11-24, and 2026-12-05)
 - https://centaur.run/extend/hermes-harness - the Hermes harness page: Hermes Agent (by Nous Research) runs as a session harness beside Codex, Claude Code, and Amp, started with `--hermes`, a full gateway instead of a spawn-per-turn CLI (fetched 2026-12-05)
 - https://centaur.run/extend/pi-harness - the Pi harness page: `--pi` or a Slack channel default, Slack-only for now, one `pi --mode rpc` process per thread (fetched 2026-12-05)

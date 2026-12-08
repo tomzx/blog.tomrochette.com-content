@@ -1,7 +1,7 @@
 ---
 title: GitHub Agentic Workflows
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, workflows]
 readability: 3
@@ -25,7 +25,7 @@ It is built by GitHub Next with Microsoft Research, MIT-licensed, in public prev
 ## Status
 
 **Active preview with real traction.**
-About 5.4k stars as of 2026-10-13, 21,306 commits and 666 forks as of 2026-12-05 in `github/gh-aw`.
+About 5.4k stars as of 2026-10-13, 21,502 commits and 670 forks as of 2026-12-08 in `github/gh-aw`.
 The February 2026 Hacker News launch thread drew 302 points and 141 comments.
 The trust story has kept moving: an August 2026 billing bug forced the retirement of releases 0.68.4 through 0.71.3, a critical security advisory published August 27 forced the pre-emptive retirement of releases 0.83.3 through 0.85.3 (patched in 0.85.4), a notice that still sits in the README while the billing one was cleared, and a high-severity advisory published September 23 added an HTTPS egress allowlist bypass via TLS SNI domain fronting, affecting releases through 0.89.17 and patched in 0.89.17.
 Four more critical advisories landed on 2026-10-14: the worst (CVSS 9.2) lets sandboxed agent code steal the workflow job token through the credential sidecar and exfiltrate it past the egress filter, and three more cover MCP flag injection, an ungated `mcp-inspect` command path, and argv injection into spawned `gh aw` subcommands, all patched in the v0.91.12 to v0.91.13 window with no README notice for this batch as of 2026-10-16.
@@ -124,6 +124,7 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - 2026-12-02 - Volatile refresh after the push signal: the release train moved to the v1.4.5 prerelease (2026-12-01) above v1.4.4 and v1.4.2, the breaking changes of the three cuts recorded (Go 1.27.4, cost-first auto routing by default, native Jira, Linear, and Azure DevOps integrations moved to declarative connectors, checksum pins required for downloads, Cursor and Kiro vendor egress opt-in, uneven schedule intervals rejected), two medium advisories of 2026-12-01 recorded (both patched in 1.4.4), the counters refreshed (21,060 commits, 661 forks), and v1.2.2 still the newest stable.
 - 2026-12-04 - Recorded the v1.4.6 prerelease (2026-12-04), now topping the train with no new breaking change: the Cursor and Kiro vendor network opt-ins guarded, `on.activation-context` added, task-routing opt-ins for Aider, OpenCode, Crush, and DeepSeek Harness on GitHub Copilot, and scheduled per-pool dispatchers with a typed JavaScript queue API for the work queue; the advisories list re-checked with nothing published since the 2026-12-01 pair, and the counters refreshed (21,060 to 21,233 commits, 661 to 664 forks, pushed 2026-12-04).
 - 2026-12-05 - Fully re-verified in rotation with every cited URL re-fetched: the product page (AIC billing at 1 AIC = $0.01), the reference site (the cost caps, self-hosted and ARC runners, the GitHub Next and Microsoft Research credit, the six built-in engines with Agy experimental and Gemini deprecated, and the unsupported custom engine samples), all nine advisory records, the README's notice for the August 27 retirement and its use-at-your-own-risk line, the 302-point launch thread, and the v1.4.0 through v1.4.6 release notes all re-confirmed; recorded the v1.4.8 prerelease (2026-12-05) topping the train with three breaking changes (`goal: cost-speed` fails compilation, conflicting `repos` and `allowed-repos` scopes rejected, project-mode work queues on task Issues instead of the Projects API) and no v1.4.7 published; the counters refreshed (21,233 to 21,306 commits, 664 to 666 forks, pushed 2026-12-05), nothing published to the advisories list since the 2026-12-01 pair, and v1.2.2 still the newest stable.
+- 2026-12-08 - Re-verified in rotation with every cited URL re-fetched: the README's August 27 advisory notice and use-at-your-own-risk line, the product page's 1 AIC = $0.01 and the `max-ai-credits` and `max-daily-ai-credits` caps, the seven cited release-tag records, the three cited advisories, and the two cited pull requests re-read through the authenticated API after the anonymous batch answered 403 (25 published advisories on the list), v1.4.8 (2026-12-05) still the newest release, and the counters refreshed (21,306 to 21,502 commits, 666 to 670 forks, pushed 2026-12-08).
 - 2026-12-05 - Re-read the launch thread's 141 comments behind the dogfooding caution and grounded its example on the two pull requests the thread links: 4469, the Copilot-authored semver bump merged by a human maintainer on 2025-11-21, and 14543, the 2026-02-08 cleanup; the example stands as written.
 
 ## See also
