@@ -1,7 +1,7 @@
 ---
 title: Agent User Interaction Protocol (AG-UI)
 created: 2026-09-16
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, frontend, event-streaming]
 readability: 3
@@ -25,11 +25,12 @@ Scaffolding an app is one command (`npx create-ag-ui-app`), and the project ship
 ## Status
 
 Very active and already the de facto standard at its layer.
-The repository shows about 16,500 stars, a push on 2026-12-04, and dated releases landing near-daily (latest `release/2026-12-03`, published 2026-12-03, as of 2026-12-05).
+The repository shows about 16,500 stars, a push on 2026-12-08, and dated releases landing near-daily (latest `release/2026-12-03`, published 2026-12-03, as of 2026-12-08).
 The 2026-12-01 release published one Python package, ag_ui_adk 0.15.0: OpenBot run guidance v1 for standalone Python ADK agents, on by default in the stock FastAPI chat example and Dojo, with authorized callers receiving the current role and tool guidance on each model request and anonymous callers only their role as user text, and no breaking changes for existing library integrations.
 The same evening, outside any dated GitHub release, six integration packages bumped on the default branch (2026-12-01, fetched 2026-12-03): a new `@ag-ui/a2a-middleware` 0.0.7 package (per-run guidance, streamed assistant metadata preserved across continuations, failed orchestrations cancelled, with breaking changes listed), `@ag-ui/a2a` 0.0.8 (maintenance), ag_ui_strands 1.1.0 (run guidance v1 in Python; breaking: reserved context now replaces the entire guidance snapshot instead of merging), ag-ui-claude-sdk 0.3.0 (trusted run guidance in Python; breaking: the new run guidance behavior may affect consumers relying on prior defaults), ag-ui-crewai 1.1.0 (run guidance applied to stock CrewAI flows), and ag_ui_adk 0.15.1 (Express streaming fixes: templates retained during updates and stale partial surfaces pruned), with the first-party TypeScript packages unchanged at 1.0.5 on npm; the branch then merged optional initial state for Cloudflare Agents (#3487, 2026-12-02) and a Dart fix keeping chat state updates within their run (#3561, 2026-12-03).
 The 2026-12-03 release published one package, `@ag-ui/cloudflare-agents` 0.2.0: value-bearing approvals, where a tool opts in with `approvalValues` and reads the validated value through `run.approvalValue(toolCallId)`, an explicit affirmative decision still required to run the tool, and a breaking `INVALID_RESUME` for an affirmative approval that carries a value the tool has no `approvalValues` schema for (release notes, fetched 2026-12-05).
 The branch then merged five pull requests on 2026-12-04: a LangGraph fix keeping artifact config keys and subagent tool metadata (#3417), a Spring Jackson schema-conformance fix (#3231), a Flutter chat projection (#3536), Dart SSE byte bounds (#3358), and Dart capability models with tool snapshot isolation (#3558).
+Two more merged on 2026-12-07 and 12-08 with no release after `release/2026-12-03`: a zod tree-shaking repair (#3486, for #3473) and a Dart fix preserving the declared minimum SDK support (#3597), while `@ag-ui/core` and `@ag-ui/client` stay at 1.0.5 on npm (published 2026-11-17, fetched 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ag-ui-protocol/ag-ui&type=date&theme=dark&legend=top-left" />
@@ -110,6 +111,7 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 - 2026-12-01 - Re-verification on the release signal: the release train moved to release/2026-12-01 (published 2026-12-01), which published ag_ui_adk 0.15.0 (OpenBot run guidance v1 for standalone Python ADK agents: authorized callers get the current role and tool guidance on each model request including tool hand-backs and native resume, custom wrappers opt in with `enable_run_guidance=True`, run guidance is on by default in the stock FastAPI chat example and Dojo with anonymous callers receiving only their role as user text, `AG_UI_RUN_GUIDANCE=false` turns it off, and no breaking changes for existing library integrations), after the default branch's run-guidance discovery and compatibility fix (#3510)
 - 2026-12-03 - Re-verification on the pushed signal: after the release/2026-12-01 GitHub release, six integration packages bumped on the default branch on 2026-12-01 (@ag-ui/a2a-middleware 0.0.7, a new package with per-run guidance and breaking changes; @ag-ui/a2a 0.0.8 maintenance; ag_ui_strands 1.1.0 with run guidance v1 in Python and a breaking reserved-context change; ag-ui-claude-sdk 0.3.0 with trusted run guidance; ag-ui-crewai 1.1.0; ag_ui_adk 0.15.1 Express streaming fixes), the first-party TypeScript packages unchanged at 1.0.5, then optional initial state for Cloudflare Agents (#3487) and a Dart run-scoped state fix (#3561); downloads refreshed (29,487,516 and 9,969,848 over 2026-11-03 to 2026-12-02)
 - 2026-12-05 - Re-verification on the pushed signal: the release train moved to release/2026-12-03 (published 2026-12-03, one package: @ag-ui/cloudflare-agents 0.2.0 with value-bearing approvals through `approvalValues` and `run.approvalValue(toolCallId)` and a breaking INVALID_RESUME for an affirmative approval carrying a value the tool has no schema for), the branch then merged five pull requests on 2026-12-04 (LangGraph artifact config keys and subagent tool metadata #3417, Spring Jackson schema conformance #3231, a Flutter chat projection #3536, Dart SSE byte bounds #3358, and Dart capability models #3558), and downloads refreshed (31,714,578 and 10,614,349 over 2026-11-04 to 2026-12-03)
+- 2026-12-08 - Re-verification on the pushed signal: the release train stays at release/2026-12-03 and the branch merged two unreleased fixes, a zod tree-shaking repair (#3486, 2026-12-07) and Dart's declared minimum SDK support preserved (#3597, 2026-12-08); @ag-ui/core and @ag-ui/client unchanged at 1.0.5
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Protocol (LangChain)
 created: 2026-10-07
-updated: 2026-11-21
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, protocols, interoperability, agent-serving, rest-apis]
 readability: 3
@@ -26,7 +26,7 @@ MIT licensed, stewarded in the `langchain-ai` GitHub organization (repository cr
 ## Status
 
 **Active and implementation-backed, with a thin independent footprint.**
-The repository shows 687 stars (as of 2026-10-13), 64 forks, and a push on 2026-11-19; the spec stays at OpenAPI 0.1.6 (re-fetched 2026-11-21), all as of 2026-11-21 (GitHub API).
+The repository shows 687 stars (as of 2026-10-13), 65 forks, and a push on 2026-12-07 (a dependabot bump of filelock in the Python client's dev dependencies, #113, the only commit since 2026-11-19); the spec stays at OpenAPI 0.1.6 and PyPI at 0.0.22 (uploaded 2026-11-19), both re-fetched 2026-12-08, all as of 2026-12-08 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/agent-protocol&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ The repository shows 687 stars (as of 2026-10-13), 64 forks, and a push on 2026-
 
 The spec is exercised by shipping software: LangGraph Platform implements a superset of it commercially, and the open-source LangGraph.js API and deepagents example servers implement it directly.
 The second implementation is no longer hypothetical: Aegra (github.com/aegra/aegra, 1,329 stars, Apache-2.0, as of 2026-11-21) is an independent open-source Agent Protocol server, self-hosted on your own Postgres behind the same LangGraph SDK, with four named production users per its site (Mercanis, tmarket, ROQ Markets, Diag n'Grow).
-The community footprint is the weak signal: an Algolia scan found no dedicated Hacker News launch thread for this spec (re-run 2026-11-21), and its 687 stars sit far below every wire protocol in this index.
+The community footprint is the weak signal: an Algolia scan found no dedicated Hacker News launch thread for this spec (re-run 2026-12-08, when 49 stories matched the phrase and the five strongest were other protocols, the 2023 e2b Show HN among them), and its 687 stars sit far below every wire protocol in this index.
 The name is a collision hazard: a different "Agent Protocol" (agentprotocol.ai, from the 2023 e2b and AI Engineer Foundation effort, Show HN July 2023) standardized CLI agent invocation and shows up in the same search results.
 
 ## Strengths
@@ -82,6 +82,7 @@ My disagreeable claim: this lane matters more than the protocol-sprawl critics a
 - 2026-11-13 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the OpenAPI document re-confirmed at 0.1.6 with the repository pushed 2026-11-05 (the streaming bindings' 0.0.21 release day) and forks re-counted at 64, the streaming bindings stay at `langchain-protocol` 0.0.21 (uploaded 2026-11-05), the README framing, resource list, and LangGraph Platform superset claim unchanged, the LangGraph Platform pricing URL still redirects to langchain.com/pricing, and the footprint scans still find no dedicated launch thread for this spec (the name-collision 2023 agentprotocol.ai Show HN unchanged at 6 points).
 - 2026-11-16 - Rotation re-verification: every cited URL re-fetched live with no dead sources, and the What-it-is and Status descriptions corrected to include the Store long-term-memory endpoints and the thread-scoped streaming surface (SSE, WebSocket, and an HTTP command sidecar) that the 0.1.6 document has carried since April 2026 (the streaming endpoints merged 2026-04-28, #72, and the document last changed 2026-04-30); the spec stays at OpenAPI 0.1.6, the repository pushed 2026-11-05 unchanged with forks re-counted at 65, the streaming bindings stay at `langchain-protocol` 0.0.21, the README framing and LangGraph Platform superset claim unchanged, the pricing URL still redirects to langchain.com/pricing (now rendering the LangSmith plans page with Agent Server as the superset's product name), and the footprint scans still find no dedicated launch thread for this spec.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live with no dead sources, and the second-implementation caution corrected: Aegra (github.com/aegra/aegra, 1,329 stars, Apache-2.0, as of 2026-11-21) is an independent open-source Agent Protocol server, self-hosted on your own Postgres behind the same LangGraph SDK with four named production users, surfaced by the footprint scan this run; the streaming protocol gained finish-reason fields on message-finish (#111, merged 2026-11-19) with the Python bindings published the same day as `langchain-protocol` 0.0.22 (uploaded 2026-11-19); the spec stays at OpenAPI 0.1.6 (re-fetched 2026-11-21), the repository pushed 2026-11-19 with forks re-counted at 64, the pricing URL still redirects to langchain.com/pricing, the README framing and superset claim unchanged, and the footprint scans still find no dedicated launch thread for this spec.
+- 2026-12-08 - Rotation re-verification: every cited URL re-fetched live with no dead sources (the two star-history chart URLs answered 403 inside the batch and 200 on a solo retry); the spec stays at OpenAPI 0.1.6 and PyPI at 0.0.22 (uploaded 2026-11-19), the default branch carries one dependabot dev-dependency bump since the last pass (#113, 2026-12-07), the Hacker News search still finds no dedicated launch thread (49 stories for the phrase, the five strongest other protocols); forks 65 as of 2026-12-08
 
 ## See also
 

@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-08
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-05
+    last_checked: 2026-12-08
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-05
+    last_checked: 2026-12-08
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-05
+    last_checked: 2026-12-08
 # 40 most recent digest lines here (182 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-08 | cross-category | the andyrewlee 2026-12-08 additions resolve on standing families | five thin-record tails held (stampede, Atlas ADE, PtahCode, CallMeMCP, Seira), Bello and Pots on their 2026-12-04 and 2026-12-03 holds, MercuryCLI and Aixle Flow re-held under 100 stars"

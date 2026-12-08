@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-12-03
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -95,6 +95,7 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-12-01 - Corrected the license statement on the preflight finding: the repository's LICENSE file declares a transition from MIT to Apache-2.0, with new code and specification contributions under Apache-2.0, documentation outside the specifications under CC-BY-4.0, and contributions from authors who have not consented to relicense still under MIT, replacing the earlier plain MIT statement
 - 2026-12-01 - Recorded xmcp (basementstudio/xmcp, 1,357 stars as of 2026-12-01, MIT) in Status as ecosystem evidence rather than as a separate note: a TypeScript MCP server framework at 1.13.4 on npm (2026-11-26), routed on the 2026-11-19 spec-adjacent tooling and 2026-11-21 independent-implementation rulings, with self-submitted Hacker News stories only and no independent coverage
 - 2026-12-03 - Re-verification on the pushed signal: documentation-only commits on the default branch 2026-12-01 to 12-02 (the client matrix gaining Events support for Postman and webhook Events entries for Eve, Hermes Agent, and OpenClaw, #3612 and #3613; the extension support matrix regrouped by kind of client, #3615 and #3616; former maintainers moved to emeritus, #3611), the specification revision still 2026-07-28 (the schema directory's newest dated folder 2026-07-28, the next revision still in draft), no new release, and the TypeScript SDK packages unchanged on npm (@modelcontextprotocol/client 2.4.0 and the legacy @modelcontextprotocol/sdk 1.32.2, both dated 2026-10-23)
+- 2026-12-08 - Re-verification on the pushed signal: three non-dependency commits since the last pass, agentgateway added to the extension client matrix (#3617, 2026-12-03), an authorization tutorial clarification (#3537, 2026-12-03), and a client-matrix cell marking Tasks support for fast-agent (#3627, 2026-12-06), with no specification text changed and 2026-07-28 still the newest release
 
 ## See also
 

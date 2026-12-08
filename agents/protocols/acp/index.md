@@ -1,7 +1,7 @@
 ---
 title: Agent Client Protocol (ACP)
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, editor-integration]
 readability: 3
@@ -38,7 +38,8 @@ Clients include Zed, JetBrains IDEs (beta in the 25.3 release candidates, Decemb
 In this index, [OpenCode](../../harnesses/opencode/index.md) ships `opencode acp`, and [JetBrains](../../surfaces/jetbrains/index.md), [Zed](../../surfaces/zed/index.md), [Junie](../../harnesses/junie/index.md), and [Windsurf's Devin Desktop](../../surfaces/windsurf/index.md) all host agents through it.
 Remote, cloud-hosted agents are explicitly still work in progress.
 The client docs kept growing (2026-12-01 to 12-03, fetched 2026-12-03): Trek, Cerium, Ladder, and Pontia added as clients (#3011, #3020, #3007, #3004), Dirigo, RIM, a13n Harness UI, Mixdog, Hotline, and Taube and Taube Monitor to the desktop and web clients (#3023 to #3026, #3028, #3029), Crumb and a13n Harness UI to the agents list (#3021, #3010), Knovum to the Notebook and data tools (#3009), and an iOS platform and website link for AgentDeck (#3008), while the agent authentication state query RFD moved to preview (#2938) and the Rust crate read 5.6.1 on crates.io (2026-11-25) with the npm package still at 2.12.0.
-The client docs then added Ordewell to the desktop and web clients (#3034, 2026-12-04) and the client-set session titles RFD moved to preview (#3032), with the npm package at 2.12.1 (published 2026-12-03), the Rust crate unchanged at 5.6.1, and no new tag past schema-v1.35.0 and schema-v2.0.0-beta.4 (fetched 2026-12-05).
+The client docs then added Ordewell to the desktop and web clients (#3034, 2026-12-04) and the client-set session titles RFD moved to preview (#3032), with the npm package at 2.13.0 (published 2026-12-07), the Rust crate at 5.7.0 (2026-12-07), and the newest tags schema-v1.36.1 and schema-v2.0.0-beta.5 beside the v1.23.0 and v1.23.1 crate tags (all 2026-12-07, fetched 2026-12-08).
+The 2026-12-07 release day stabilized authentication status in the schema (#3071), added an unstable `quota/status` method and `quota/status_update` notification (#3069) under a quotas-and-limits RFD (#2316), moved the session-options RFD to preview (#2941), and added loom, Openpals, Features, Cocobox, and CresoEdit to the client lists and Ante to the agents list (#3068, #3054, #3040, #3050, #3036, #3049), with Olivares AI joining Teams and automation the next morning (#3073, 2026-12-08).
 
 ## Strengths
 
@@ -103,6 +104,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 - 2026-11-27 - Re-verification: the default branch stabilized the speed config option category on 2026-11-26 (its RFD moved from Preview to Completed and `speed` entered the default v1 and v2 schemas, the category the Claude and Codex adapters tag fast-mode controls with and Zed and Delta use to find them, #2997) with no new tag past v1.22.0 with schema-v1.35.0 and schema-v2.0.0-beta.4, and the client docs added Gerdr, AppuBot, and WittyCode to the desktop and web clients and WrongStack to the agents and CLI clients (#2992 to #2994, #2999); every cited URL re-fetched live with no dead sources.
 - 2026-12-03 - Re-verification on the pushed signal: the client docs added Trek, Cerium, Ladder, and Pontia as clients, Dirigo, RIM, a13n Harness UI, Mixdog, Hotline, and Taube and Taube Monitor to the desktop and web clients, Crumb and a13n Harness UI to the agents list, Knovum to the Notebook and data tools, and an iOS platform link for AgentDeck (#3004 to #3011, #3023 to #3029), the agent authentication state query RFD moved to preview (#2938), and the crates.io read moved to 5.6.1 (2026-11-25) with the npm package unchanged at 2.12.0 and no new tag past schema-v1.35.0 and schema-v2.0.0-beta.4
 - 2026-12-05 - Re-verification on the pushed signal: the client docs added Ordewell to the desktop and web clients (#3034), the client-set session titles RFD moved to preview (#3032), and the npm package read 2.12.1 (published 2026-12-03) with the crate unchanged at 5.6.1 and no new tag past schema-v1.35.0 and schema-v2.0.0-beta.4
+- 2026-12-08 - Re-verification on the pushed and release signals: the trains moved on 2026-12-07 (npm 2.13.0, the Rust crate 5.7.0 with tags v1.23.0 and v1.23.1, and schema-v1.36.0, schema-v1.36.1, and schema-v2.0.0-beta.5), the release day stabilized authentication status in the schema (#3071) and added an unstable quota/status method and update notification (#3069), the session-options RFD moved to preview (#2941), and the client and agent docs added seven names plus Olivares AI (#3068, #3054, #3040, #3050, #3036, #3049, #3073)
 
 ## See also
 
