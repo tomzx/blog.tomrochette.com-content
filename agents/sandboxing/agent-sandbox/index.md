@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-04
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Apache-2.0, developed under Kubernetes SIG Apps with Google Cloud backing, built
 
 ## Status
 
-Young but institutionally backed: 4,268 stars, 564 forks, 180 open issues and PRs as of 2026-10-16, created 2025-08-12, pushed 2026-12-03.
+Young but institutionally backed: 4,268 stars, 564 forks, 180 open issues and PRs as of 2026-10-16, created 2025-08-12, pushed 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kubernetes-sigs/agent-sandbox&type=date&theme=dark&legend=top-left" />
@@ -42,6 +42,7 @@ Main's post-v1.0.12 work through 2026-12-01 adds PTY allocation and resizing to 
 v1.0.13 followed on 2026-12-03, the release that lands the post-v1.0.12 work above, with two action-required changes: the `Sandbox` `PodScheduled` and `Finished` conditions are now persistent (`PodScheduled` stays present and reports `status: False` with a reason instead of disappearing, `Finished` stays set across suspension so `ttlSecondsAfterFinished` on the `SandboxClaim` keeps running while a finished `Sandbox` is suspended, and a Pod deleted or evicted through the Kubernetes API, `kubectl drain` included, no longer marks the `Sandbox` finished), and the Go `sandbox-router` refuses to start when the legacy Python router's `ROUTER_AUTH_TOKEN` is set under the `allow-all` default or a `tokenreview` mode that does not require tokens.
 The cut also hardens `Sandbox`, `SandboxClaim`, and `SandboxWarmPool` reconciliation against deletion and adoption races, reaps orphan processes as PID 1 and signals `Execute` commands on shutdown in sandboxd, maps `ENOTDIR` in the gRPC handlers, preserves file permissions on REST overwrites, adds `WaitForTermination` on close in the Go SDK, and ships a Harbor evaluation integration with the Claude and OpenAI managed-agents bridge examples.
 Main's post-v1.0.13 work through 2026-12-03 has the TypeScript SDK watch the `Sandbox` in `suspend()` and `resume()` instead of polling, a Go SDK fix that stops reporting claim not found for every `GetSandbox` lookup error, and a warm-pool fix reading expectations before listing sandboxes, unreleased.
+Main ran on past the release through 2026-12-07, unreleased past v1.0.13: a RouterAuthToken for Go SDK sandbox-router authentication, the Ray example migrated to the Go sandbox-router, a Kueue example showing a sandbox waiting in the queue, a review-pr skill and refreshed API conventions copy, and the olm 1.0.13 bump.
 
 ## Strengths
 
@@ -91,6 +92,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-11-25 - Volatile refresh: main's post-v1.0.12 work through 2026-11-24 (PTY allocation and resizing in the Go SDK, an openai-managed-agents bridge example for the OpenAI Agents API, sandboxd reaping its leader after cleanup, and the router-token docs note), unreleased, with v1.0.12 still the newest release and the repository pushed 2026-11-24.
 - 2026-12-02 - Volatile refresh: main's post-v1.0.12 work through 2026-12-01 (sandboxd signaling Execute commands on shutdown, the Python SDK sending type=directory on listing so a file is not downloaded, the SDK fix stopping deleteSandbox with an empty name from deleting every claim, and the v1.0 migration guide covering owner references, GC restart, and server-side apply), v1.0.12 still the newest release, with the repository pushed 2026-12-01.
 - 2026-12-04 - Recorded v1.0.13 (2026-12-03, persistent `PodScheduled` and `Finished` conditions with two action-required changes, one around `ttlSecondsAfterFinished` running during suspension and one around `ROUTER_AUTH_TOKEN` router startup validation, reconciliation hardened against deletion and adoption races, PID 1 orphan reaping and shutdown signaling in sandboxd, the Go SDK `WaitForTermination`, the Harbor evaluation integration, and the Claude and OpenAI managed-agents bridge examples) and post-release main through 2026-12-03 (the TypeScript SDK watching the `Sandbox` in suspend and resume instead of polling, a Go SDK lookup-error fix, and a warm-pool fix), unreleased, with the repository pushed 2026-12-03.
+- 2026-12-08 - Volatile refresh: the post-release train advanced through 2026-12-07 (a RouterAuthToken for Go SDK sandbox-router authentication, the Ray example migrated to the Go sandbox-router, a Kueue example showing a queued sandbox, a review-pr skill and refreshed API conventions copy, and the olm 1.0.13 bump) with v1.0.13 still the newest release and the repository pushed 2026-12-07.
 
 ## See also
 

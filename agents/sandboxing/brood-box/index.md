@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-05
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Built by Stacklok, the supply-chain security company behind ToolHive and Minder;
 
 ## Status
 
-Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-05 (branch activity past the v0.0.26 tag; main's newest commit is the 2026-12-04 ToolHive v0.76.0 bump that the release tags), Apache-2.0.
+Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-06 (branch activity past the v0.0.26 tag; main's newest commit is the 2026-12-04 ToolHive v0.76.0 bump that the release tags), Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-02 - Volatile refresh: the push advanced to 2026-12-01 on branch activity with main's newest commit still the 2026-10-21 dependency bumps, and v0.0.25 remains the latest release.
 - 2026-12-04 - Volatile refresh: main quiet since the 2026-10-21 dependency bumps while the repository-level push moved to 2026-12-04 on branch activity, v0.0.25 still the newest release.
 - 2026-12-05 - Recorded v0.0.26 (2026-12-04, the newest release after 81 days: the day's dependency merge burst, ToolHive to v0.76.0, go-microvm to v0.0.46, go-task to v3.55.0, and the OpenTelemetry Go modules to v1.48.0, plus the October .claude.json persistence change), ending the main-quiet reading. Rotation re-verification: every cited URL re-fetched and alive (repository and README with the workspace modes, egress firewall, and security model, the release records through v0.0.26, the ToolHive repository, the Algolia query still returning zero stories); the README's workspace modes read line by line show the interactive per-file review is opt-in behind `--review` while the default snapshot mode flushes the differ's changes back when the agent exits, so the definition, the thesis sentence, the audience notes, the bottom line, the Strengths bullet, the Microsandbox entries in Compared to and See also, the category index one-liner, and the matrix cells moved from a mandatory review to a mandatory diff engine.
+- 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README with the experimental badge and the opt-in `--review` workspace modes, the release records with v0.0.26 (2026-12-04) still the newest, the ToolHive repository, the Algolia query still returning zero stories); main stays quiet since the 2026-12-04 release commit while the repository-level push moved to 2026-12-06 on feature branches, so the reading is unchanged.
 
 ## See also
 

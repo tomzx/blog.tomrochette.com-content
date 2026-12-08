@@ -1,7 +1,7 @@
 ---
 title: OpenSandbox
 created: 2026-09-16
-updated: 2026-12-05
+updated: 2026-12-08
 readability: 3
 audience_notes: >
   Engineers choosing a self-hosted sandbox platform for AI agent workloads such as code execution, GUI agents, or agent evaluations.
@@ -22,7 +22,7 @@ An ingress gateway with per-sandbox egress controls handles network policy, a Cr
 ## Status
 
 **Very active and exceptionally fast-growing for a nine-month-old repo, with traction that is vendor-driven rather than organic Hacker News adoption.**
-15,883 stars and 1,472 forks as of 2026-10-16, repo created 2025-12-17, pushed 2026-12-05, on a unified umbrella version line that covers the server, component images, charts, CLI, and every SDK from one commit and a signed BOM, with latest stable release 1.3.0 on 2026-11-30, the feature-line umbrella cut publishing server, CLI, and all five SDK packages together after four release candidates, the previous stable 1.2.1 cut of 2026-11-13 shipping the same set after release-1.2.1-rc.1 (2026-11-04) and release-1.2.1-rc.2 (2026-11-11).
+15,883 stars and 1,472 forks as of 2026-10-16, repo created 2025-12-17, pushed 2026-12-08, on a unified umbrella version line that covers the server, component images, charts, CLI, and every SDK from one commit and a signed BOM, with latest stable release 1.3.0 on 2026-11-30, the feature-line umbrella cut publishing server, CLI, and all five SDK packages together after four release candidates, the previous stable 1.2.1 cut of 2026-11-13 shipping the same set after release-1.2.1-rc.1 (2026-11-04) and release-1.2.1-rc.2 (2026-11-11).
 The 1.1.1 cut fixes the broken 1.1.0 opensandbox-server wheel (the committed FastPath gRPC stubs now ship in the package, and PyPI is immutable so the fix lives on this line) and adds identity-bound filesystem operations across all five SDKs, multi-tenant isolation in a shared Kubernetes namespace, a typed upstream-proxy egress configuration, and pause/resume bridged to the kubernetes-sigs/agent-sandbox CRD's operating mode.
 The 1.2.0 line opened with release-1.2.0-rc.1 on 2026-10-15, carrying OSEP-0024 auto-pause and wake-on-access for fast sandboxes end to end (the opt-in lifecycle.idlePolicy field, the server-side idle sweeper, and the SDK wake-retry contract), an opt-in experimental egress-sidecar revision with live credential-bound Vault admission, an SDK fix that stops capping file transfers at the 30-second request timeout, and a first optional web console slice; SDK and CLI packages publish only at the stable bump.
 Release-1.2.0-rc.2 followed on 2026-10-21 with the Credential Vault (OSEP-0022) landed end to end for fast sandboxes: the egress sidecar holds the vault with durable per-subject persistence and sealed snapshot transfer across pause and resume, the server exposes a user-reachable vault API whose reads never return credential values, and a pool-pinned MITM CA terminates the inspected traffic, while the classic profile gains port-scoped NetworkRules that fast sandboxes reject fail-closed until their enforcement path ships.
@@ -100,6 +100,7 @@ Not for anyone who needs hardened isolation by default, an independently audited
 - 2026-12-02 - Recorded the stable release-1.3.0 cut (2026-11-30, after rc.4 on 2026-11-27: server, CLI, and all five SDKs publishing together, with the Kubernetes 1.22 minimum, execd as init, credential-bound Fast Sandbox egress by default, removed DevOps routes, and OTLP metric migrations in Upgrade & Compatibility) and post-release main through 2026-12-02 (W3C trace propagation across server, ingress, FastPath, and egress, the corrupt-policy-file egress fix, the rollout-disruption benchmark suite, conditional sampling of status polling routes), with the repository pushed 2026-12-02.
 - 2026-12-04 - Recorded release-1.3.1-rc.1 (2026-12-04, the first candidate on the 1.3.1 patch line: zero-stall rootfs-only snapshot capture, end-to-end W3C OpenTelemetry tracing with a firecracker-runtime kernel distribution, and egress hardening with fail-closed corrupt policies, scan detection and quarantine, and body-digest signing), images published and packages held for the stable bump, with 1.3.0 still the latest stable release and the repository pushed 2026-12-04.
 - 2026-12-05 - Volatile refresh: main moved past release-1.3.1-rc.1 on 2026-12-04 and 2026-12-05 (execd shared-resource sampling, an x-net update, egress scan server admission, deferred recycle-task cleanup, a fix for issue 3327, and a rootfs-only snapshot guide), with 1.3.0 still the latest stable release, rc.1 the newest candidate, and the repository pushed 2026-12-05.
+- 2026-12-08 - Volatile refresh: the unreleased train advanced through 2026-12-08 with at least one hundred commits (Kubernetes recycle requeue for in-progress sandboxes, execd repairs for buffer exhaustion, bounded memory, and unknown bash sessions, Docker snapshots kept recoverable after image inspect errors, and the MCP install guides pinned to 1.3.0) with release-1.3.0 still the newest release and the repository pushed 2026-12-08.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2026-12-05
+updated: 2026-12-08
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
@@ -25,7 +25,7 @@ Built by Dagger, the containers-as-CI company; its README has carried an Archive
 
 ## Status
 
-Star-heavy and development-light: 4.1k stars and about 36 contributors as of 2026-10-12, created 2025-05-23, pushed 2026-12-03 (the default branch's newest commits are the four documentation changes of 2026-12-03 that add the archive notice; the newest code change stays the August 2026 path-traversal fix), Apache-2.0.
+Star-heavy and development-light: 4.1k stars and about 36 contributors as of 2026-10-12, created 2025-05-23, pushed 2026-12-07 (the default branch's newest commits are the four documentation changes of 2026-12-03 that add the archive notice; the newest code change stays the August 2026 path-traversal fix), Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dagger/container-use&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the release record still ending at v0.4.2 (2025-08-19), the introduction, quickstart, secrets, environment-configuration, and agent-integrations pages with the eighteen documented agent clients unchanged, the 82-point launch thread); the push holds at 2026-11-14 branch activity with main's newest commit staying the August 2026 path-traversal fix, so the stalled-train reading stands, now fifteen months without a release.
 - 2026-12-04 - Recorded the archive: four documentation commits of 2026-12-03 by Dagger's founder added an Archived badge and a no-longer-maintained notice to the README and the website (no bandwidth, forks welcome, the code staying under Apache-2.0), the GitHub archived flag still unset as of 2026-12-04, moving Status, Cautions, and Bottom line off the stalled-project reading; every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 through the GitHub API, the documentation pages, the 82-point launch thread).
 - 2026-12-05 - Recorded the documentation site's end: container-use.com and its five documentation paths answer 301 to https://dagger.io, so the five documentation citations moved to the repository's docs directory (where the README's documentation link now points), and the GitHub archived flag was still unset as of 2026-12-05.
+- 2026-12-08 - Volatile refresh: main quiet since the last verification with the repository-level push moving to 2026-12-07 on branch activity, v0.4.2 still the newest release.
 
 ## See also
 

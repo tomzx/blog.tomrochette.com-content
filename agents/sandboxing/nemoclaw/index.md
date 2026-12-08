@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-08
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, and 328 as of 2026-12-05, created 2026-03-15, pushed 2026-12-05.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, and 328 as of 2026-12-05, created 2026-03-15, pushed 2026-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the docs home and ecosystem pages, the README, the releases record, the 385-point launch thread); the releases record now returns no release, the single ci-native-podman-e2e-2026-10-01 prerelease that stood through 2026-11-25 gone while its tag remains, so the release story is corrected from exactly one prerelease to none published, the tag list read at 170 (138 as of 2026-10-12), the fix and security-CI train recorded through 2026-12-02 (Agent Configs documentation, rejected base-image probes identified, the Debian snapshot for pinned zlib, patched cross-spawn in production runtimes, reviewed lock replacements and tar sync-stream exceptions admitted), open issues and PRs moving from 299 to 290, with the repository pushed 2026-12-02.
 - 2026-12-04 - Rotation re-verification plus a release correction: every cited URL re-fetched and alive (repository data and the release records through the GitHub API, the docs home and ecosystem pages, the README, the 385-point launch thread); v0.1.0 published 2026-12-04 as the first stable release (checksummed per-platform CLI archives, a signed and notarized macOS package, a signed Windows installer, and digest-pinned agent images), so the release story moves from none published to a shipped 0.1 while the README still says alpha, the tag list read at 174 (170 as of 2026-12-02), the fix train recorded through 2026-12-04 (tar-input validation and auditing, OpenClaw backup validation, ws 8.23.0 pinned, Hermes Switchyard onboarding documented), open issues and PRs moving from 290 to 324, with the repository pushed 2026-12-04.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release records through the GitHub API, the docs home and ecosystem pages, the README still reading alpha, the 385-point launch thread); open issues and PRs at 328 as of 2026-12-05, the tag list holding at 174, and the train through 2026-12-05 unreleased past v0.1.0 (managed archive consumers on tar 8.1.0, OpenClaw backups rejecting hardlink path ancestry, a legacy sandbox policy rebuilt on upgrade, bounded Switchyard routing evidence for Hermes, and the Classic bootstrap pointed at the v1 install guide).
+- 2026-12-08 - Volatile refresh: the unreleased train advanced through 2026-12-08 (release machinery tightened with release-evidence.json removed and repeated live E2Es skipped on final tags matching a passing RC, build tests refusing new nemoclaw-sdk dependencies in provider crates, an OpenShell policy-rule fix for IPv6 endpoint hosts, and the Agent Configs and configuration reference docs regrouped) with v0.1.0 still the newest release and the repository pushed 2026-12-08.
 
 ## See also
 

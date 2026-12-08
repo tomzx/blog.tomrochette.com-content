@@ -1,9 +1,9 @@
 ---
 title: aicontainer
 created: 2026-10-12
-updated: 2026-12-02
+updated: 2026-12-08
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, devcontainer, containers, isolation, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, devcontainer, containers, isolation, open-source]
 readability: 3
 audience_notes: >
   Engineers who run Claude Code, Codex, or OpenCode in auto-approve mode across
@@ -24,7 +24,7 @@ Solo author (Stefano Ginella), first published 2026-05-22, positioned by its own
 
 ## Status
 
-The thinnest footprint in the category's admitted set after aigate: 21 stars as of 2026-10-16, solo author, created 2026-05-22, pushed 2026-12-01, MIT.
+The thinnest footprint in the category's admitted set after aigate: 21 stars as of 2026-10-16, solo author, created 2026-05-22, pushed 2026-12-08, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stefanoginella/aicontainer&type=date&theme=dark&legend=top-left" />
@@ -39,7 +39,8 @@ The 0.14 trio followed on 2026-11-15 and 2026-11-16: 0.14.0 moves the devcontain
 0.14.3 ships the agent-setup user guide inside the npm package so any agent on the host can set the project up from the docs of its installed version, and removes the Claude Code plugin in favor of that page.
 The 2026-11-28 wave shipped two npm cuts in one day: 0.15.0 raises the minimum to Docker Engine 26 with API 1.45 and moves the sandbox onto volume subpaths (breaking), and 0.16.1 repairs the release checks while pointing upgraders at the 0.16.0 migration notes; the 0.16.0 release itself stopped before publication, with its OpenCode 2 template migration (per-create tool updates preserved) and its host and provider credential-protection fixes landing on main as marked-breaking commits, and the train now also surfaces as GitHub release objects.
 0.16.2 followed on 2026-12-01, the newest npm release as of 2026-12-02: the bundled delta updated to 0.23.0 and the Dev Container CLI dependency to ^0.91.0, with the npm package carrying 1,301 downloads in the trailing month (2026-11-01 to 2026-11-30, fetched 2026-12-02).
-Development is shipping again: main's newest commits are the 0.16.2 release and its dependency updates, ending the stretch where only renovate dependency branches moved.
+The package carried 1,737 downloads in the trailing month (2026-11-08 to 2026-12-07, fetched 2026-12-08), its first reading above 1,500, with 0.16.2 still the newest npm release as of 2026-12-08.
+Development is shipping again: main's newest commit is the 2026-12-08 CI hardening and community files (#71), after the 0.16.2 release and its dependency updates, ending the stretch where only renovate dependency branches moved.
 The commit messages up to the release document threat-model reasoning (a probe that fails closed against Node-manager shims, an npm 12 packaging fix) in unusual detail.
 **Twenty-one stars is a missing-community-footprint signal by the category's own standard, carried here by boundary documentation that reads like an audit candidate rather than by adoption.**
 
@@ -52,7 +53,7 @@ The commit messages up to the release document threat-model reasoning (a probe t
 
 ## Cautions
 
-- Twenty-one stars and 1,214 npm downloads a month (as of 2026-11-29): no community review has happened, and the solo maintainer is a bus factor of one.
+- Twenty-one stars and 1,737 npm downloads a month (as of 2026-12-08): no community review has happened, and the solo maintainer is a bus factor of one.
 - Outbound network is mostly open by default; the allowlist that restricts it is opt-in, which the README itself flags as the row most worth your attention.
 - The `.env` block is a tool-layer hook, defense-in-depth rather than a filesystem guarantee, and a bypass-mode CLI that ignores hooks defeats it.
 - The container boundary shares the host kernel, with no audit and no independent discussion of the claims.
@@ -87,6 +88,7 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 - 2026-11-21 - Recorded 0.14.3 (2026-11-20, the npm package now shipping the agent-setup user guide so any host agent can follow its installed version's docs, and the Claude Code plugin removed in favor of that page), trailing-month downloads moved from 717 to 713 (2026-10-22 to 2026-11-21 window, dated-range query, fetched 2026-11-21, Cautions corrected to match), with the repository pushed 2026-11-20.
 - 2026-11-29 - Volatile refresh for the 2026-11-28 release wave: npm 0.16.1 (2026-11-28) after 0.15.0 (breaking, Docker Engine 26 with API 1.45 the minimum, the sandbox moved onto volume subpaths) and the 0.16.0 cut that stopped before publication (the OpenCode 2 template migration with per-create tool updates preserved and the host and provider credential-protection fixes, both marked breaking on main), 0.16.1 repairing the release checks with the migration pointer, and the train now also surfacing as GitHub release objects, with trailing-month downloads moved from 713 to 1,214 (2026-10-30 to 2026-11-29 window, dated-range query, fetched 2026-11-29, Cautions corrected to match) and the repository pushed 2026-11-28.
 - 2026-12-02 - Recorded 0.16.2 (2026-12-01, the bundled delta at 0.23.0 and the Dev Container CLI dependency at ^0.91.0, the newest npm release) with trailing-month downloads moved from 1,214 to 1,301 (2026-11-01 to 2026-11-30, fetched 2026-12-02) and the repository pushed 2026-12-01.
+- 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README boundary table, the npm registry and downloads endpoints, containers.dev, the Trail of Bits devcontainer, the HN story search whose eighteen hits are generic AI-container stories with none for the project); npm still at 0.16.2 with main moving past it on 2026-12-08 (CI hardening and community files, #71), trailing-month downloads moved from 1,301 to 1,737 (2026-11-08 to 2026-12-07 window, fetched 2026-12-08, Cautions and the registry and downloads reference lines corrected to the 0.16.2 reading), and the repository pushed 2026-12-08.
 
 ## See also
 
@@ -98,9 +100,9 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 ## References
 
 - https://github.com/stefanoginella/aicontainer - repository, README boundary table, threat model references, Docker-access modes, 20 stars, dates, license, as of 2026-10-12
-- https://registry.npmjs.org/aicontainer - the npm package record, latest 0.16.1 (2026-11-28)
-- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/aicontainer - 1,214 trailing-month downloads (2026-10-30 to 2026-11-29, dated-range query, fetched 2026-11-29)
-- https://api.github.com/repos/stefanoginella/aicontainer/releases - the GitHub release objects now carrying the train (v0.15.0 and v0.16.1 published 2026-11-28, v0.16.0 absent), fetched 2026-11-29
+- https://registry.npmjs.org/aicontainer - the npm package record, latest 0.16.2 (2026-12-01), fetched 2026-12-08
+- https://api.npmjs.org/downloads/point/2026-11-08:2026-12-07/aicontainer - 1,737 trailing-month downloads (2026-11-08 to 2026-12-07, dated-range query, fetched 2026-12-08)
+- https://api.github.com/repos/stefanoginella/aicontainer/releases - the GitHub release objects now carrying the train (v0.15.0 and v0.16.1 published 2026-11-28, v0.16.2 published 2026-12-01, v0.16.0 absent), fetched 2026-12-08
 - https://containers.dev/ - the devcontainer specification the project implements
 - https://github.com/trailofbits/claude-code-devcontainer - the Trail of Bits devcontainer the README names as adjacent work, 951 stars
 - https://hn.algolia.com/api/v1/search?query=aicontainer&tags=story - no dedicated thread (2026-10-12), the footprint record

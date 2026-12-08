@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-08
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -25,7 +25,7 @@ The README carried testimonials from staff and principal security engineers at D
 
 ## Status
 
-Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-05, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, and 326 as of 2026-12-05.
+Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-08, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, and 326 as of 2026-12-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nolabs-ai/nono&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index, the 4-point Show HN); the post-release train advanced through 2026-12-01 (concurrent file-open approvals on Linux, command-backed OAuth token stores, catch-all endpoint rules on ambiguous paths, advisory platform inheritance and local-profile extension, empty bodies preserved in TLS interception, the 32 KiB header line limit, operations docs and Kubernetes manifests, device identity across unenrollment), v0.82.0 still the newest release, the advisory record re-checked at fifteen with nothing new, open issues and PRs moving from 317 to 312, with the repository pushed 2026-12-01, and the releases reference line extended to v0.82.0.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index, the 4-point Show HN); recorded v0.83.0 (published 2026-12-03, the stable cut of the post-v0.82.0 train: Linux mount namespace isolation with host IPC masking, opt-in session authentication on internal sockets, NEP-0011 for a macOS Endpoint Security gate, and the signed-policy, approval, proxy, and platform work recorded in Status), a sixteenth advisory published 2026-12-03 (low severity, unauthenticated named supervisor sockets allowing cross-sandbox use), nothing unreleased past the cut, and open issues and PRs moving from 312 to 317, with the repository pushed 2026-12-03.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index now at seventeen, the 4-point Show HN); recorded the seventeenth advisory (published 2026-12-04, high severity: a seccomp notification race bypassing Linux network and Unix socket policies on nono before 0.83.0, patched in 0.83.0, no CVE assigned as of 2026-12-05), main still ending at the 2026-12-03 release chores with the 2026-12-05 push being branch activity, and open issues and PRs at 326 as of 2026-12-05; the README read line by line keeps the OpenSSF badge and the pre-1.0 API note but no longer carries the Datadog and Okta testimonials or the namespace-migration notice, so the What-it-is sentence, the Hacker News sentence, and the repository reference line were corrected.
+- 2026-12-08 - Volatile refresh: the unreleased train advanced through 2026-12-08 (a CLI fix waiting for platform confirmation before showing the approval view, plus dependency bumps) with v0.83.0 still the newest tag and release, the advisory count holding at seventeen with the newest on 2026-12-04, and the repository pushed 2026-12-08.
 
 ## See also
 

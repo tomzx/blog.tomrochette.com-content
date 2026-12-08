@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-04
+updated: 2026-12-08
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -18,13 +18,14 @@ Fence is an Apache-2.0 CLI from Tusk that wraps any command or coding agent in a
 
 `fence <command>` runs the command with network blocked by default (a plain curl returns 403), allow-list templates for common needs (a `code` template opens npm, PyPI, and similar), command deny rules (rm -rf, and friends), and filesystem write restrictions, with an audit trail of what was blocked.
 One fence.json applies to anything you run through it: npm install, claude, codex, make test, or bash, which is the tool-agnostic property harness built-ins cannot offer.
+Without `--settings`, Fence looks for fence.jsonc or fence.json in the current directory and its parents, then falls back to `~/.config/fence/`, and treats both as JSONC.
 It doubles as a permission manager for coding agents, with documented wiring for Claude Code, Codex, Amp, Gemini CLI, GitHub Copilot, OpenCode, and Factory's Droid CLI, plus agent hooks and an import path from Claude Code's own settings.
 The docs include a security model, Linux security features, and the bubblewrap mount sequence, unusual transparency for a 0.x tool.
-Built by Tusk, the AI testing-agents company; the repository moved from Use-Tusk/fence to fencesandbox/fence, and Homebrew installs from the new location.
+Built by Tusk, the AI testing-agents company, which the README now names only in its move notice; the repository moved from Use-Tusk/fence to fencesandbox/fence, and Homebrew installs from the new location.
 
 ## Status
 
-Quiet on main since September after a long steady run: 41 open issues as of 2026-11-15, main's newest maintainer commit 2026-09-10, with a dependabot go-deps group bump landing on main 2026-12-04 as the first commit there since the 2026-09-10 dependency bump, and the repo-level pushes through 2026-12-04 dependency PRs and branch activity rather than maintainer commits, created 2025-12-18, with v0.1.67 (2026-09-01) still the newest of thirty releases and 992 stars as of 2026-10-16.
+Quiet on main since September after a long steady run: 41 open issues by the repository API (37 issues only by the search API) as of 2026-12-08, main's newest maintainer commit 2026-09-10, with a dependabot go-deps group bump landing on main 2026-12-04 as the first commit there since the 2026-09-10 dependency bump, and the repo-level pushes holding at 2026-12-04 on dependency PRs and branch activity rather than maintainer commits, created 2025-12-18, with v0.1.67 (2026-09-01) still the newest of 68 releases and 992 stars as of 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&theme=dark&legend=top-left" />
@@ -75,6 +76,7 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-11-15 - Rotation re-verification: every cited URL re-fetched and alive (repository through the GitHub API, the docs introduction, the API records, the 78-point Show HN thread with the maintainer's reads-allow-by-default answers); the quiet-on-main watch reading holds with main's newest commit staying 2026-09-10 and v0.1.67 (2026-09-01) still the newest of thirty releases, and open issues moved from 40 to 41 as of 2026-11-15.
 - 2026-11-22 - Volatile refresh: the 2026-11-17 repo-level push checked and still branch activity (main's newest commit stays 2026-09-10), so the quiet-on-main watch reading holds with v0.1.67 (2026-09-01) still the newest release.
 - 2026-12-04 - Volatile refresh: a dependabot go-deps group bump landed on main 2026-12-04, the first commit there since the 2026-09-10 dependency bump and still no maintainer commit, v0.1.67 the newest release, and the repository pushed 2026-12-04, so the quiet-on-main reading holds with its clause narrowed to maintainer commits.
+- 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README with the move notice, the docs introduction carrying sandbox-exec, bubblewrap, Landlock, and seccomp, the API records, the 78-point Show HN thread with the maintainer's reads-allow-by-default answer); main's newest commit stays the 2026-12-04 dependabot bump and v0.1.67 (2026-09-01) the newest release, the release count corrected from thirty (the API's default page size) to 68 on a full read, the README's fence.jsonc-or-fence.json parent-directory lookup added to What it is with its Tusk mention narrowed to the move notice, and open issues read 41 by the repository API and 37 issues only by the search API as of 2026-12-08.
 
 ## See also
 
