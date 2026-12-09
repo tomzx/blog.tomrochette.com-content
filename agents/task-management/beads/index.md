@@ -1,7 +1,7 @@
 ---
 title: beads
 created: 2026-08-27
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, open-source, byok]
 readability: 3
@@ -25,9 +25,9 @@ It lives in the gastownhall organization (renamed from steveyegge, the old name 
 ## Status
 
 Active and moving fast.
-As of 2026-12-08: 27,853 stars (as of 2026-10-14), 1,984 forks, 1,879 open issues and pull requests (1,099 issues by the search API), created 2025-10-12, pushed 2026-12-08 off main (the pushes land on fix branches while main's newest commit stays 2026-12-01), latest stable release v1.3.4 on 2026-11-04 after v1.3.3 (2026-11-03, a security and data-loss fix release whose post-release known issue, `.beads/.env`'s `GT_ROOT` key dropped by a new env allowlist, v1.3.4 restored one day later), a v1.4.0 release-candidate train begun after it (rc.1 2026-11-12 through rc.4 2026-11-20, binary swaps after rc.1 with no new migration), and 55,555 npm downloads over the trailing month to 2026-12-05.
+As of 2026-12-09: 27,853 stars (as of 2026-10-14), 1,984 forks, 1,877 open issues and pull requests (1,100 issues by the search API), created 2025-10-12, pushed 2026-12-09 (main active again with six commits on 2026-12-08 and 2026-12-09 after two quiet days), latest stable release v1.3.4 on 2026-11-04 after v1.3.3 (2026-11-03, a security and data-loss fix release whose post-release known issue, `.beads/.env`'s `GT_ROOT` key dropped by a new env allowlist, v1.3.4 restored one day later), a v1.4.0 release-candidate train begun after it (rc.1 2026-11-12 through rc.4 2026-11-20, binary swaps after rc.1 with no new migration), and 55,555 npm downloads over the trailing month to 2026-12-05.
 The v1.4.0 candidates carry a one-way schema migration (store moved to schema v74; bd 1.3.x and older refuse the database afterwards, so the release notes say to back up first), require Dolt server and CLI 2.6.0 or newer, and rc.2 fixes a 1.4.0 regression where `bd github sync` clobbered local label edits alongside a fix for server-mode pulls writing the remote URL, token included, into merge commits.
-Main carries unreleased work since v1.3.4 as of 2026-12-08 (27 commits from 2026-11-27 to 2026-12-01, nothing on main since): `--dry-run` on a reclaim sweep, a `--ttl` flag on claims and heartbeats, `bd version --json` reporting the binary's newest schema migrations, `bd show --head` for a short view of a long issue, and fixes for GitLab web addresses, a migration step stranded before its commit, and overlapping whole-set label edits.
+Main carries unreleased work since v1.3.4 as of 2026-12-09 (33 commits from 2026-11-27 to 2026-12-09, the first 27 through 2026-12-01 and six more on 2026-12-08 and 2026-12-09): `--dry-run` on a reclaim sweep, a `--ttl` flag on claims and heartbeats, `bd version --json` reporting the binary's newest schema migrations, `bd show --head` for a short view of a long issue, and fixes for GitLab web addresses, a migration step stranded before its commit, and overlapping whole-set label edits, joined by a wisp molecule burned on a remote backend through the deletion role, `closed_by_session` recorded on a served `bd update --status closed`, `bd blocked --flags --raw` served from a policy serve, `bd close --claim-next` carried on the v0 batch close, and molecule rows squashed without a transaction on a remote backend.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gastownhall/beads&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 - 2026-11-25 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, npm, the HN threads, the Rust port); refreshed counts (1,959 forks, 1,827 open issues, pushed 2026-11-24 with main's newest commit 2026-11-20, 49,580 npm downloads over the trailing month to 2026-11-25); v1.3.4 still the newest stable release and rc.4 still the newest candidate.
 - 2026-12-05 - Recorded main's unreleased work since v1.3.4 (2026-11-27 to 2026-12-01: `--dry-run` on reclaim, a `--ttl` flag on claims and heartbeats, `bd version --json` naming the newest schema migrations, `bd show --head`, and fixes for GitLab web addresses, a stranded migration step, and label-edit races); refreshed counts (1,981 forks, 1,863 open issues and pull requests, 55,555 npm downloads over the trailing month to 2026-12-05).
 - 2026-12-08 - Refreshed counts (1,984 forks, 1,879 open issues and pull requests, pushed 2026-12-08 off main on fix branches with main's newest commit still 2026-12-01); v1.3.4 still the newest stable release and rc.4 the newest candidate.
+- 2026-12-09 - Refreshed main's unreleased work since v1.3.4 through the compare API (33 commits from 2026-11-27 to 2026-12-09: six landed on 2026-12-08 and 2026-12-09, the molecule burn through the deletion role, closed_by_session on a served close, bd blocked --flags --raw from a policy serve, bd close --claim-next on the batch close, and the remote-backend squash) and refreshed counts (1,984 forks, 1,877 open issues and pull requests, 1,100 issues by the search API, pushed 2026-12-09 with main active again, 58,230 npm downloads over the trailing month to 2026-12-08); v1.3.4 still the newest stable release and rc.4 the newest candidate.
 
 ## See also
 
@@ -109,8 +110,8 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 ## References
 
 - https://github.com/gastownhall/beads - README: commands, Dolt modes, setup, git-free usage
-- https://api.github.com/repos/gastownhall/beads - stars, forks, push dates, MIT license as of 2026-12-05
+- https://api.github.com/repos/gastownhall/beads - stars, forks, push dates, MIT license as of 2026-12-09
 - https://beads.gascity.com/ - official documentation site
 - https://github.com/Dicklesworthstone/beads_rust - the community Rust port freezing classic beads, and the Gas Town evolution note
 - https://news.ycombinator.com/item?id=46487580 - the 84-point replacement thread, the critical source
-- https://api.npmjs.org/downloads/point/2026-11-05:2026-12-05/@beads/bd - 50,381 downloads over the trailing month to 2026-12-04
+- https://api.npmjs.org/downloads/point/2026-11-08:2026-12-08/@beads/bd - 58,230 downloads over the trailing month to 2026-12-08

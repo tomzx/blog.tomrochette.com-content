@@ -1,7 +1,7 @@
 ---
 title: Backlog.md
 created: 2026-08-27
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, markdown, open-source, byok]
 readability: 3
@@ -24,14 +24,14 @@ It is maintained under the MrLesk identity, with conference talks ([Devoxx Belgi
 ## Status
 
 Active and healthy at mid-scale.
-As of 2026-12-08: 7,024 stars (as of 2026-10-14), 121 open issues and pull requests (96 issues by the search API), pushed 2026-12-06, MIT-licensed, latest release v1.57.4 on 2026-11-22, 164,086 npm downloads over the trailing month to 2026-12-04.
+As of 2026-12-09: 7,024 stars (as of 2026-10-14), 122 open issues and pull requests (97 issues by the search API), pushed 2026-12-09, MIT-licensed, latest release v1.57.4 on 2026-11-22, 178,027 npm downloads over the trailing month to 2026-12-08.
 v1.54.0 is a breaking release: `backlog task complete` and its MCP `task_complete` tool are removed in favor of marking work Done and archiving it, and archive now preserves the task's ID, record, dependencies, and references, with restore and delete alongside; it also changed the default task ordering and made previously accepted malformed edits fail.
 v1.55.0 (2026-10-20) followed as a repair release: versioned JSON output for draft lists, signal forwarding so stopping the npm and Bun launcher stops its native process, unknown YAML frontmatter preserved when unrelated fields are edited, explicit UTC timestamps, and duplicate task IDs repaired through `backlog doctor --fix`.
 v1.55.1 (2026-10-21) and v1.55.2 (2026-10-22) are security hardening releases patching dependencies and native certificate handling; v1.55.2's caveat was that native Git HTTPS proxies were temporarily unsupported while direct HTTPS and HTTP CONNECT proxies kept working.
 v1.55.3 (2026-10-23) closed that caveat by restoring native Git certificate and proxy settings, including private HTTPS proxies, fixed task reads and writes in Nix packages, and rebuilt the native executables and Nix packages with Bun 1.4.4 for the upstream Brotli decoder and certificate trust fixes.
 Four releases then landed in one day, 2026-11-21: v1.56.0 made task filenames follow title edits (a rename keeps the task's ID and links, with branches reconciled by creation time to the second) and made decisions first-class records the CLI writes and reads (--context, --decision, --alternatives, --consequences, supersession links, `backlog decision view`), required YAML-only markdown metadata with second-precision UTC timestamps, and applied a custom workflow's final column consistently across statistics, milestones, and board completion marks; v1.57.0 added a read-only static browser export (`backlog browser export`) publishing the board, task list, documents, decisions, and milestones to any static host with search and links working; v1.57.1 rejected document and decision IDs carrying folder separators before any write, a path-traversal guard, stopped standalone builds auto-loading bunfig.toml and .env, and added a security policy; and v1.57.2 locked document and decision IDs before lookup so an edit racing a rename reports record-busy instead of document-not-found, across edits, archive, restore, delete, and MCP document updates.
 The repo's quiet stretch since 2026-09-28 ended on 2026-10-07 with README commits adding a Backlog.md + Groma.md integration section, Groma.md being the same author's separate MIT architecture-map tool (188 stars as of 2026-10-10).
-Main carries unreleased work since v1.57.4 as of 2026-12-08, 43 commits past the tag and one behind it: a task opens as a page instead of a dialog (BACK-830), nested tasks are shown together on the Tasks page and in the task view (BACK-222), and backlog search is being reworked to read the working copy only (BACK-870, filed 2026-12-01 after BACK-860's workspace search was dropped and the task archived).
+Main carries unreleased work since v1.57.4 as of 2026-12-09, 50 commits past the tag and one behind it: the earlier items (a task opens as a page instead of a dialog (BACK-830), nested tasks shown together on the Tasks page and in the task view (BACK-222), backlog search reworked to read the working copy only (BACK-870, filed 2026-12-01 after BACK-860's workspace search was dropped and the task archived)), joined by a Backlog 2.0 push on 2026-12-08 and 2026-12-09: BACK-884 delivers 2.0 workspaces, records, the Groma architecture, and 2.0 cleanup, BACK-898 rebuilds project and workspace statistics across core, CLI, Web charts, and TUI, BACK-901 scopes statistics to selected day windows, BACK-899 refactors the agent nudge, workflow guides, CLI help, default list paging, and mutation outputs, BACK-903 builds a declarative Core config schema with typed mutation state, search filters, and Web duplicate-ID resolution, and BACK-905 replaces the Web UI Markdown editor with a CodeMirror 6 toolbar, smart paste, and a right-panel record stack.
 The 2026-12-06 push landed the web redesign as BACK-847 through BACK-869: search from a dialog across every workspace project (BACK-868 and BACK-869), a decision edited inside its page like a document and accepted or rejected from its page, task answers promoted to project decisions, numbered questions asked and answered in the task body and shown on task rows and the Overview, workspace records managed in the browser terminal and MCP, the Drafts, Milestones, Statistics, and Settings pages rebuilt on the redesigned page patterns, and Ready reserved for tasks that can be started.
 
 <picture>
@@ -92,6 +92,7 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 - 2026-11-25 - Recorded v1.57.3 and v1.57.4 (both 2026-11-22: the phone-friendlier Backlog browser with swipe navigation across the Kanban board and a navigation drawer for documents and decisions, then the fix for 403 responses when the browser opens on a custom hostname) and main's unreleased work since (the BACK-828 web redesign page shell with shared colors and type, BACK-829's one-page Tasks view with List and Board layouts, BACK-836's restored mouse-wheel scrolling in the terminal board, and BACK-838's live updates surviving a reconnect), and refreshed counts (104 open issues and pull requests, pushed 2026-11-24, 157,147 npm downloads over the trailing month to 2026-11-25); v1.57.4 now the newest release.
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live (repository, API, README, the v1.54.0 through v1.57.4 release tags, groma.md still resolving to its repository, the companion repo, the 254-point launch thread, npm, the talks page) and recorded main's unreleased work since v1.57.4 (BACK-830's task page opening instead of a dialog, BACK-222's nested tasks shown together on the Tasks page, and backlog search reworked to read the working copy only as BACK-870, filed after BACK-860 was dropped and archived), with counts refreshed (157 open issues and pull requests, 164,086 npm downloads over the trailing month to 2026-12-04); v1.57.4 still the newest release.
 - 2026-12-08 - Recorded main's unreleased work since v1.57.4 after the 2026-12-06 push (BACK-847 through BACK-869: the web redesign integrated, search from a dialog across workspace projects, decisions edited and accepted from their page, task questions and answers, workspace records in the browser terminal and MCP, four pages rebuilt) and refreshed counts (121 open issues and pull requests, pushed 2026-12-06); v1.57.4 still the newest release.
+- 2026-12-09 - Refreshed main's unreleased work since v1.57.4 through the compare API (50 commits past the tag: the BACK-884 Backlog 2.0 delivery with 2.0 workspaces, records, and the Groma architecture, project and workspace statistics rebuilt and scoped to day windows, the declarative Core config schema with typed mutation state, and the CodeMirror 6 Web editor replacing the Markdown editor) and refreshed counts (122 open issues and pull requests, 97 issues by the search API, pushed 2026-12-09, 178,027 npm downloads over the trailing month to 2026-12-08); v1.57.4 still the newest release.
 
 ## See also
 
@@ -103,7 +104,7 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 ## References
 
 - https://github.com/MrLesk/Backlog.md - README: checkpoints, commands, agent integrations, dogfooding claim
-- https://api.github.com/repos/MrLesk/Backlog.md - stars, issues, push date, MIT license as of 2026-12-04
+- https://api.github.com/repos/MrLesk/Backlog.md - stars, issues, push date, MIT license as of 2026-12-09
 - https://raw.githubusercontent.com/MrLesk/Backlog.md/main/README.md - the Backlog.md + Groma.md integration section
 - https://github.com/MrLesk/Backlog.md/releases/tag/v1.54.0 - the v1.54.0 notes: archive replaces complete, restore and delete, the breaking ordering and validation changes
 - https://api.github.com/repos/MrLesk/Backlog.md/releases/tags/v1.55.0 - the v1.55.0 notes: JSON draft lists, launcher signal forwarding, frontmatter preservation, doctor repair
@@ -113,5 +114,5 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 - https://groma.md - the companion product the integration names (resolves to its GitHub repository)
 - https://api.github.com/repos/MrLesk/groma.md - the companion repo: 188 stars, MIT, as of 2026-10-10
 - https://news.ycombinator.com/item?id=44483530 - the 254-point launch thread
-- https://api.npmjs.org/downloads/point/2026-11-04:2026-12-04/backlog.md - 164,086 downloads over the trailing month to 2026-12-04
+- https://api.npmjs.org/downloads/point/2026-11-08:2026-12-08/backlog.md - 178,027 downloads over the trailing month to 2026-12-08
 - https://mrlesk.com/talks - conference talks demonstrating the method
