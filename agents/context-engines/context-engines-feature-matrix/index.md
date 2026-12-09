@@ -1,7 +1,7 @@
 ---
 title: "Context Engines Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, context-engines, code-retrieval, developer-tools]
 readability: 3
@@ -59,7 +59,7 @@ Context7 moves freshness off your repo and onto the world's documentation, refre
 Vanna's Tool Memory only grew with each successful interaction, and the repository behind it has been frozen since 2026-03-29.
 
 **Every efficiency number in this matrix is vendor-run, and the pricing floors span free to $150K.**
-Augment's 33% token savings, Sourcegraph's cost deltas, Semble's 99%-fewer-tokens benchmark, Graft's 42% token savings and 54%-to-66% SWE-bench jump, Jevgrep's roughly 29% task-cost cut, and Headroom's 57%-on-a-seeded-incident-dump table all come from the vendors themselves; Augment, Semble, Graft, Jevgrep, and Headroom at least publish methodology alongside the numbers, which is the category's best practice even if no third party has replicated any of it, and Semble's founders explicitly decline to claim end-to-end agent improvements.
+Augment's 33% token savings, Sourcegraph's cost deltas, Semble's 99%-fewer-tokens benchmark, Graft's 42% token savings and 54%-to-66% SWE-bench jump, Jevgrep's 28.63% Sol-only task-cost cut (all-in at rough parity once the Jev bill is counted), and Headroom's 57%-on-a-seeded-incident-dump table all come from the vendors themselves; Augment, Semble, Graft, Jevgrep, and Headroom at least publish methodology alongside the numbers, which is the category's best practice even if no third party has replicated any of it, and Semble's founders explicitly decline to claim end-to-end agent improvements.
 Entroly's table is the newest and smallest entry in that set, 20 to 50 samples per row on gpt-4o-mini, but it is the only one that prints its own regression row in bold (SQuAD 2.0 falling from 80 to 72 percent) and ships offline commands that verify the installed path without an API key.
 code-review-graph's roughly 63x median reduction is vendor-run too, but its methodology section is the row's most self-critical, labelling its own recall metric circular and its whole-corpus baseline one no agent pays, and a third-party write-up still quotes older figures the current README no longer claims.
 LLMLingua's 20x and RAG-gain numbers are the only ones here that went through peer review, and the April 2026 independent re-test still found code and few-shot inputs do not survive its pruning, with LLMLingua-1 missing requested compression rates badly enough to make bills unpredictable; Vanna's 2023 accuracy study was the vendor's own, and nothing independent has tested the frozen code since.
@@ -127,6 +127,7 @@ LLMLingua's 20x and RAG-gain numbers are the only ones here that went through pe
 - 2026-11-21 - Corrected the Headroom delivery cell's wrap count from fifteen to sixteen agents (the deployment cell and the note were already at sixteen per release v0.44.0, 2026-11-11) and the TOON spec reference annotation to v4.4; no membership change.
 - 2026-11-24 - Updated the Graft delivery cell for the eleven agent ids `trail init` knows plus Pi hook events (was nine agents, per the README), moved the Graft deployment, pricing-model, and enterprise-orientation cells from the Trail Brain name to the hosted Trail plans after the site dropped the name, updated the Repowise index-model cell for the 29-language AST count (v0.62.0 adding Perl 5, was 28), moved the rtk pricing-model cell from Pro unpriced to the three published RTK Pro plans (Dev $6/mo, Teams $20/seat/mo, Business $30/seat/mo), updated the Graphify pricing-model cell for the quarterly billing option and the custom Enterprise plan (pricing page updated 2026-11-23), and updated the WrenAI free-tier cell for the cloud trial lengthening from 7 to 14 days; no membership change.
 - 2026-12-05 - Updated the Context7 index-model cell for the 2026-12-02 docs change listing source-code search as turn-on-able again from the dashboard Tools tab (the 2026-11-19 turn-off reversed; the note recorded the reversal 2026-12-03 and the cell had lagged it); no membership change.
+- 2026-12-09 - Updated the Jevgrep efficiency cell for the benchmark correction (28.63 percent Sol-only with the all-in at rough parity per the 0.5.0 combined-cost research, replacing the roughly-29-percent reading the note carried); no membership change.
 
 ## See also
 

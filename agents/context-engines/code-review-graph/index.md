@@ -1,7 +1,7 @@
 ---
 title: code-review-graph
 created: 2026-10-11
-updated: 2026-11-22
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-graph, mcp, static-analysis]
 readability: 3
@@ -23,7 +23,7 @@ A composite GitHub Action posts risk-scored PR comments updated in place, with a
 
 ## Status
 
-Active and unusually fast-growing: 32,179 stars as of 2026-10-18, 2,994 forks and 66 open issues as of 2026-11-22, created 2026-02-26, pushed 2026-11-12, so five figures of stars arrived in under eight months.
+Active and unusually fast-growing: 32,179 stars as of 2026-10-18, 3,012 forks and 87 open issues as of 2026-12-09, created 2026-02-26, pushed 2026-11-12, so five figures of stars arrived in under eight months.
 PyPI carries 2.4.0 across 38 releases on a roughly monthly cadence, and the repo runs a documented staging to testing to main promotion flow, with a person reviewing every promotion since the automatic daily job was removed on 2026-11-06; v2.4.0 shipped the staged train main merged on 2026-11-10 (the release commit landed 2026-11-09: corpus baselines re-recorded for 2.4.0, a fresh-clone setup fix, the determinism check reordering the file list again, the lifecycle suite updated to expect 18 platforms, and maintainer-local agent rules and tracker files kept out of git) with the GitHub release published 2026-11-11 and PyPI uploading 2.4.0 the same day, and main's unreleased 2026-11-12 fixes above it sort ambiguous call targets, teach the upgrade check to skip same-schema releases, and make `eval --report` read only each repo's newest run of each benchmark.
 The community footprint is lopsided: a Hacker News search returns three story hits, the largest a 12-point launch thread with two comments (one an install failure), so the star count arrived without front-page discussion, the Trendshift-badge pattern this section has seen before.
 Every number below is the author's own; no independent benchmark exists.
@@ -43,7 +43,7 @@ Every number below is the author's own; no independent benchmark exists.
 
 ## Cautions
 
-- The headline roughly 63x median reduction is measured against that whole-corpus baseline; the agent-baseline eval that would measure a fairer comparison exists, but no canonical capture of it is published.
+- The headline roughly 63x median reduction is measured against that whole-corpus baseline; the fairer agent-baseline comparison now has a published canonical capture (median 6.65x, mean 14.8x, range 4.2x to 72.6x, captured 2026-09-22 in docs/REPRODUCING.md), about a tenth of the headline, which the README itself flags as pre-dating the search-ranking change, so the capture runs stale until redone.
 - A third-party write-up quotes older claims (6.8x fewer tokens on reviews, up to 49x on daily coding) that it admits it has not verified and that the current README no longer makes, so secondary coverage lags the primary numbers.
 - Solo maintainer, eight months old: bus factor one, and the star velocity is ahead of any independent validation.
 - Impact analysis is deliberately low-precision (flagging an extra file beats missing a dependency), which costs tokens on large dependency graphs, and the README's own limitations put flow-detection recall at 33%.
@@ -74,6 +74,7 @@ Pricing does not apply.
 - 2026-11-13 - Recorded v2.4.0 shipping: the GitHub release published 2026-11-11 and PyPI carrying 2.4.0 across 38 releases, and main's unreleased 2026-11-12 fixes (ambiguous call targets sorted, the upgrade check skipping same-schema releases, `eval --report` reading only each repo's newest benchmark run); forks, open issues, and push date refreshed.
 - 2026-11-17 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and their disclaimers, the FAQ's few-hundred-files threshold and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures the README no longer claims, and the website); the 2026-11-16 pushed signal resolved as non-default-branch activity with staging and main both newest-committed 2026-11-12 and no release since v2.4.0; forks and open issues refreshed (2,985 and 62).
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and disclaimers, the FAQ's size thresholds and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures the README no longer claims, and the website); the 2026-11-16 pushed signal again resolved as non-default-branch activity with main newest-committed 2026-11-12 and no release since v2.4.0; forks and open issues refreshed (2,994 and 66); no claim changed.
+- 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and disclaimers, the FAQ's size thresholds and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest with main newest-committed 2026-11-12, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures, and the website); corrected the agent-baseline caution, the README and docs/REPRODUCING.md now publishing a canonical capture dated 2026-09-22 (median 6.65x, mean 14.8x, range 4.2x to 72.6x against the grep-and-read baseline) that the README itself flags as pre-dating the ranking change; forks and open issues refreshed (3,012 and 87).
 
 ## See also
 
@@ -85,12 +86,13 @@ Pricing does not apply.
 
 ## References
 
-- https://api.github.com/repos/tirth8205/code-review-graph - forks, issues, license, creation and push dates as of 2026-11-22 (stars kept at the 2026-10-18 baseline)
-- https://raw.githubusercontent.com/tirth8205/code-review-graph/main/README.md - mechanism, installer surfaces, benchmark tables, and the limitations list (re-fetched 2026-11-17)
-- https://raw.githubusercontent.com/tirth8205/code-review-graph/main/docs/FAQ.md - the when-not-to-use size thresholds, the no-telemetry statement, and the Serena and Repomix comparison (re-fetched 2026-11-17)
-- https://pypi.org/pypi/code-review-graph/json - version 2.4.0 and the 38-release train (re-fetched 2026-11-17)
-- https://api.github.com/repos/tirth8205/code-review-graph/releases?per_page=5 - release cadence through v2.4.0 (2026-11-11, re-fetched 2026-11-17)
-- https://hn.algolia.com/api/v1/items/47314090 - the 12-point launch thread with the install-failure comment (re-fetched 2026-11-17)
-- https://hn.algolia.com/api/v1/search?query=code-review-graph&tags=story&hitsPerPage=10 - the thin Hacker News footprint check, three story hits with the largest at 12 points (re-fetched 2026-11-17)
-- https://dev.to/stevengonsalvez/code-review-graph-stop-your-agent-reading-the-whole-repo-4272 - the third-party write-up quoting unverified older figures, the record's skeptical source (re-fetched 2026-11-17)
-- https://code-review-graph.com - the website (re-fetched 2026-11-17, client-rendered), cited through the fetched primaries
+- https://api.github.com/repos/tirth8205/code-review-graph - forks, issues, license, creation and push dates as of 2026-12-09 (stars kept at the 2026-10-18 baseline)
+- https://raw.githubusercontent.com/tirth8205/code-review-graph/main/README.md - mechanism, installer surfaces, benchmark tables, and the limitations list (re-fetched 2026-12-09)
+- https://raw.githubusercontent.com/tirth8205/code-review-graph/main/docs/REPRODUCING.md - the Canonical numbers section carrying the agent_baseline capture dated 2026-09-22 (fetched 2026-12-09)
+- https://raw.githubusercontent.com/tirth8205/code-review-graph/main/docs/FAQ.md - the when-not-to-use size thresholds, the no-telemetry statement, and the Serena and Repomix comparison (re-fetched 2026-12-09)
+- https://pypi.org/pypi/code-review-graph/json - version 2.4.0 and the 38-release train (re-fetched 2026-12-09)
+- https://api.github.com/repos/tirth8205/code-review-graph/releases?per_page=5 - release cadence through v2.4.0 (2026-11-11, re-fetched 2026-12-09)
+- https://hn.algolia.com/api/v1/items/47314090 - the 12-point launch thread with the install-failure comment (re-fetched 2026-12-09)
+- https://hn.algolia.com/api/v1/search?query=code-review-graph&tags=story&hitsPerPage=10 - the thin Hacker News footprint check, three story hits with the largest at 12 points (re-fetched 2026-12-09)
+- https://dev.to/stevengonsalvez/code-review-graph-stop-your-agent-reading-the-whole-repo-4272 - the third-party write-up quoting unverified older figures, the record's skeptical source (re-fetched 2026-12-09)
+- https://code-review-graph.com - the website (re-fetched 2026-12-09, client-rendered), cited through the fetched primaries

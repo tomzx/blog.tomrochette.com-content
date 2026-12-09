@@ -1,7 +1,7 @@
 ---
 title: Jevgrep
 created: 2026-10-07
-updated: 2026-11-24
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, cli, open-source]
 readability: 3
@@ -14,7 +14,7 @@ audience_notes: >
 
 Jevgrep is an MIT-licensed CLI (`jg`) that answers a natural-language question about a repository with relevant files, reading leads, and verbatim source excerpts in one stdout response, using Jev to judge relevance across folders, files, and declarations.
 
-**Jevgrep is the no-index counter-bet in this category: instead of building and maintaining an embedding or graph index, every query pays a model to judge relevance on the spot, and the author's own ten-task run prices that trade at roughly 29 percent lower agent cost at equal task success.**
+**Jevgrep is the no-index counter-bet in this category: instead of building and maintaining an embedding or graph index, every query pays a model to judge relevance on the spot, and the author's own ten-task run prices that trade at 28.63 percent lower Sol-only agent cost at matched task success, with the all-in cost reading at rough parity once the Jev bill is counted.**
 
 ## What it is
 
@@ -27,7 +27,7 @@ The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-re
 ## Status
 
 **Two months old at the 2026-11-24 check and the fastest start in this category, with a thin discussion footprint so far.**
-2,726 stars as of 2026-10-18, 250 forks and 9 open issues and pull requests since the repository appeared on 2026-09-26, pushed 2026-11-12, counts as of 2026-11-22 (GitHub API).
+2,726 stars as of 2026-10-18, 255 forks and 10 open issues and pull requests since the repository appeared on 2026-09-26, pushed 2026-11-12, counts as of 2026-12-09 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dzhng/jevgrep&type=date&theme=dark&legend=top-left" />
@@ -35,7 +35,7 @@ The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-re
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dzhng/jevgrep&type=date&legend=top-left" />
 </picture>
 
-The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-11-22) across 20 releases, with 14,409 trailing-month downloads summed for 2026-10-20 to 2026-11-21 (one zero day in the window); the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
+The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-11-22) across 20 releases, with 5,669 trailing-month downloads summed for 2026-11-19 to 2026-12-08 (no zero day in the window), down from 14,409 a month prior as the launch spike decays; the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
 Main's unreleased 2026-11-07 work is repo-side, not CLI-side: a find-state-machines skill installed with refactor-clean pointed at it and every vendored skill linked into `.claude/skills`, followed by the 2026-11-08 to 11-10 skill round (find-overengineering installed and refactor-clean pointed at it, refactor-clean renamed to refactor-change, and a refactor-codebase skill installed that runs the specialist hunts, with launch-video defaulting to 2D), still repo-side; on 2026-11-12 the first unreleased CLI-side work since v0.8.5 merged (file-category filters trimmed to flags and shebang-based TypeScript runtime detection), with npm unchanged at v0.8.5.
 Its Show HN (2026-09-28) drew 5 points and zero comments, so adoption is running on the author's reputation and the skill distribution rather than discussion.
 The earlier run that rejected this repository as a harness candidate recorded it three days into its life; the star count and a proper category fit resolved it as a note this run.
@@ -44,7 +44,7 @@ The earlier run that rejected this repository as a harness candidate recorded it
 
 - **No index to build, update, or trust**: the search runs against the working tree, so there is no stale-index failure mode and nothing to wire into CI.
 - The agent skill is unusually disciplined: it tells the agent to start behavioral discovery with `jg` but to use grep and direct reads for exact symbols, which is the right division of labor and a discipline few skill descriptions attempt.
-- The benchmark reporting is the category's most candid: single-run caveats in its own text, a separate total-cost rerun including the Jev bill (25.8 percent lower), and an explicit statement that the runs establish no statistical equivalence.
+- The benchmark reporting is the category's most candid: single-run caveats in its own text, a separate total-cost rerun including the Jev bill (25.8 percent lower on 0.4.3), the 0.5.0 combined-cost research reporting the all-in Sol-plus-Jev cost 2 to 3 percent higher and labelled not a verified combined-cost improvement, and an explicit statement that the runs establish no statistical equivalence.
 - It composes with anything that reads stdout, so it needs no MCP server, no daemon, and no per-agent integration work beyond the skill.
 
 ## Cautions
@@ -86,6 +86,7 @@ My disagreeable claim: every index in this category is a cache standing in front
 - 2026-11-19 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; trailing-month npm downloads refreshed to 13,434 (2026-10-19 to 2026-11-18, three zero days); forks and open issues refreshed to 248 and 8, counts as of 2026-11-19.
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; trailing-month npm downloads refreshed to 14,409 (2026-10-20 to 2026-11-21, one zero day); forks and open issues refreshed to 250 and 9, counts as of 2026-11-22.
 - 2026-11-24 - Reworded two rotted age phrases, the Status lead's not-yet-three-weeks-old claim (the repository appeared 2026-09-26) and the star-count caution, anchoring them to the 2026-11-24 check and the 2026-10-18 baseline; no other fact changed.
+- 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; corrected the benchmark framing, the Sol-only result reading 28.63 percent in the relevance-threshold capture and the 0.5.0 combined-cost research putting the all-in Sol-plus-Jev cost 2 to 3 percent higher (labelled not a verified combined-cost improvement), replacing the roughly-29-percent headline; trailing-month npm downloads refreshed to 5,669 (2026-11-19 to 2026-12-08, no zero days), down from 14,409 a month prior as the launch spike decays; forks and open issues refreshed to 255 and 10, counts as of 2026-12-09.
 
 ## See also
 
@@ -98,12 +99,14 @@ My disagreeable claim: every index in this category is a cache standing in front
 ## References
 
 - https://api.github.com/repos/dzhng/jevgrep - repository stats: 2,726 stars, 210 forks, created 2026-09-26, pushed 2026-10-18, as of 2026-10-18
-- https://raw.githubusercontent.com/dzhng/jevgrep/main/README.md - architecture, benchmark tables with per-run caveats, privacy and caching notes
-- https://raw.githubusercontent.com/dzhng/jevgrep/main/skills/jevgrep/SKILL.md - the agent skill surface and the grep-for-exact-symbols division of labor
+- https://raw.githubusercontent.com/dzhng/jevgrep/main/README.md - architecture, benchmark tables with per-run caveats, privacy and caching notes (re-fetched 2026-12-09)
+- https://raw.githubusercontent.com/dzhng/jevgrep/main/evals/results/relevance-threshold-2026-09-27.md - the Sol-only result: 8/10 at $5.44 Sol cost against the baseline's $7.62, 28.63 percent lower (fetched 2026-12-09)
+- https://raw.githubusercontent.com/dzhng/jevgrep/main/evals/results/combined-cost-research-2026-09-28.md - the 0.5.0 combined-cost research: all-in Sol-plus-Jev 2 to 3 percent higher, not a verified combined-cost improvement (fetched 2026-12-09)
+- https://raw.githubusercontent.com/dzhng/jevgrep/main/skills/jevgrep/SKILL.md - the agent skill surface and the grep-for-exact-symbols division of labor (fetched 200, 2026-12-09)
 - https://raw.githubusercontent.com/dzhng/jevgrep/main/apps/cli/README.md - auth flow, supported providers, `jg doctor`, cache controls
-- https://registry.npmjs.org/@dzhng%2Fjevgrep - the package, v0.8.5 latest, 20 versions since 2026-09-26 (re-fetched 2026-11-22)
-- https://api.npmjs.org/downloads/range/2026-10-20:2026-11-21/@dzhng/jevgrep - 14,409 downloads summed for 2026-10-20 to 2026-11-21, one zero day in the window (fetched 2026-11-22)
-- https://github.com/dzhng/jevgrep/releases - the release train; the newest GitHub release object is v0.8.0 (2026-10-01) while the npm train runs to v0.8.5 (re-fetched 2026-11-05)
-- https://news.ycombinator.com/item?id=49880146 - the Show HN: 5 points, zero comments, 2026-09-28 (verified via the Algolia items API, re-fetched 2026-10-18)
+- https://registry.npmjs.org/@dzhng%2Fjevgrep - the package, v0.8.5 latest, 20 versions since 2026-09-26 (re-fetched 2026-12-09)
+- https://api.npmjs.org/downloads/range/2026-11-19:2026-12-08/@dzhng/jevgrep - 5,669 downloads summed for 2026-11-19 to 2026-12-08, no zero day in the window (fetched 2026-12-09; 14,409 for 2026-10-20 to 2026-11-21 on 2026-11-22)
+- https://github.com/dzhng/jevgrep/releases - the release train; the newest GitHub release object is v0.8.0 (2026-10-01) while the npm train runs to v0.8.5 (re-fetched 2026-12-09, re-checked through the API)
+- https://news.ycombinator.com/item?id=49880146 - the Show HN: 5 points, zero comments, 2026-09-28 (verified via the Algolia items API, re-fetched 2026-12-09, still 5 points and zero comments)
 - https://api.github.com/repos/dzhng/deep-research - the author's track record: 19,764 stars on deep-research as of 2026-10-07
 - https://api.github.com/users/dzhng - the author's profile: David Zhang

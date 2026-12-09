@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-09
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-08
+    last_checked: 2026-12-09
 # 40 most recent digest lines here (180 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-08 | context-engines | a plan feature the pricing page marks as a paid add-on is written as one, naming the plan that includes it | wrenai's LDAP/AD and OIDC on Enterprise Cloud, included in Enterprise Plus"
