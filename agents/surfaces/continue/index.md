@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -84,6 +84,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-11-29 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-11-28 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-12-04 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-12-03 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-12-05 - Rotation re-verification with every cited URL answering live: the homepage still reads "Continue was acquired by Cursor", the README notice that the repository is no longer actively maintained and is read-only still stands, and the acquisition thread still reads 10 points; the marketplace counter refreshed to 4,661,488 installs on the item page (the gallery API reading 4,660,467 with a 3.14 average over 199 ratings and 2.1.0 of June 19 the last publish); pushed_at reads December 3, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
+- 2026-12-09 - Volatile re-verification on the pushed signal: pushed_at reads December 8, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
 
 ## See also
 

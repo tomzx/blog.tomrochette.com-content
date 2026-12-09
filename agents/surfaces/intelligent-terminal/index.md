@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -24,7 +24,7 @@ It needs Windows 10 2004 (19041) or later and installs from the Microsoft Store,
 ## Status
 
 **Intelligent Terminal is active, Microsoft-backed, and still experimental: 2,313 stars and 189 forks as of 2026-12-05, nine releases in seven months, and a modest 29-point launch thread.**
-Created 2026-05-18, pushed 2026-12-04 with main's newest commit the same day, 154 open issues, and at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2026-05-18, pushed 2026-12-09, 154 open issues, and at least 100 contributors (the API's page cap) as of 2026-12-05.
 Nine releases run from v0.1.0 (May 29, 2026) through v0.2.2572 (September 14) to v0.3.3301 (December 1), a patch that makes agent warnings, errors, and status indicators more reliable and fixes tool calls, copying, and window restoration.
 On Hacker News the launch thread of 2026-06-02 read 29 points and 17 descendants, and submissions of a Phoronix report and a BleepingComputer hands-on read 2 and 1 point, all as of 2026-12-05.
 
@@ -69,6 +69,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 
 - 2026-12-05 - Created.
 - 2026-12-05 - Added Horizon to See also, the Linux and macOS terminal board that spreads shells and agent CLIs across an infinite canvas.
+- 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 
 ## See also
 

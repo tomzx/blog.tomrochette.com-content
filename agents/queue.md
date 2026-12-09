@@ -223,3 +223,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: omnigent.ai has answered 429 to six automated reads across the 2026-12-07 and 2026-12-08 runs; should the note keep citing the product site, or ground its alpha status on the README badge alone?
 ? for tom: should generate_worklists fire the released signal on a release whose published_at shares the note's last-verified date but falls after that day's pass, since semble's v0.9.0 produced no signal and reached the note only through the rotation?
 ? for tom: should generate_worklists.py's last_release count prereleases, since opensandbox's release-1.3.1-rc.2 and rc.3 raised no released flag and the 2026-12-08 first-wave pass recorded release-1.3.0 as the newest release?
+? for tom: q14 (which shelf holds for OpenBitFun) has held the Cowork-style general-workspace rejection through eighteen consecutive re-reads, most recently 2026-12-09; propose closing the standing question.

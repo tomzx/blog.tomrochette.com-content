@@ -1,7 +1,7 @@
 ---
 title: Kiro
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, aws]
 readability: 3
@@ -112,6 +112,7 @@ Not for credit-averse solo engineers or anyone who wants an open client.
 - 2026-11-19 - Rotation re-verification, all cited URLs re-fetched live: recorded the November 17 to 18 changelog wave above the November 10 to 12 entries, CLI 3.5.0 (November 17, organization MCP sign-in and custom login portals) and IDE 1.4.236 (November 18, GitLab installs of powers and skills, scriptable permission-prompt hooks, and organization sign-in for MCP, referencing CLI 3.4.0 and IDE 1.4.215 minimums), with local sandbox controls in Enterprise Management, the Terminal in Kiro Web, and fork conversations, workflow credits, and Frankfurt cloud sessions in the same wave; tier prices and the credit-pooling terms re-verified unchanged; the repository stands pushed November 5 (not archived) and both HN threads live.
 - 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live: recorded the November 25 to 27 changelog wave (the GPT-6.2 Astra Preview and GPT-6 Luna Preview rolling out to Kiro Enterprise at 1M context windows with 7.2x rising to 14.4x and 0.2x rising to 0.4x multipliers respectively, US-geography inference, limited Preview access, and Kiro joining the AWS SOC 2 Type II report scope); tier prices and the credit-pooling terms re-verified unchanged on the pricing page; the repository stands pushed November 5 (default branch, Dependabot merges, not archived) and both HN threads live.
 - 2026-12-01 - Recorded the repository's license state, which the preflight flagged as unknown: kirodotdev/Kiro carries no license file (its root lists README, CONTRIBUTING, CODE_OF_CONDUCT, docs, and scripts only), so nothing in the feedback and docs repository is granted for reuse; the closed client's own terms are unchanged.
+- 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: recorded CLI 3.10.0 (December 8, `!` commands running in live terminal cards in fullscreen with mouse hand-back to the terminal, more shell commands checked against permission rules, and a per-MCP-server sign-in) above the November wave; tier prices and the credit-pooling terms re-verified unchanged on the pricing page (Free $0 with 50 credits, Pro $20, Pro+ $40, Pro Max $100, Power $200, add-on credits $0.04, pooling $20 per seat with 500 credits); the repository stands pushed November 5 on the default branch with pushed_at reading December 8 (a non-default-branch push, not archived).
 
 ## See also
 

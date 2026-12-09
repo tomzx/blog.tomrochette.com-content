@@ -1,7 +1,7 @@
 ---
 title: Athas
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
 readability: 3
@@ -87,6 +87,7 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 ## Changes
 
 - 2026-12-04 - Created from the andyrewlee list candidate routed to this category, admitted at 3,313 stars above the coverage band with the maker-only footprint stated.
+- 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 8, 2026 (AGPL-3.0, not archived), the stable train unchanged at v0.20.0 (December 1).
 
 ## See also
 

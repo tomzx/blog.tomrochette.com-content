@@ -1,7 +1,7 @@
 ---
 title: sidekick.nvim
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, neovim, agent-hosts]
 readability: 3
@@ -24,7 +24,7 @@ A plugin API lets other plugins integrate with it and build custom workflows.
 ## Status
 
 **Its footprint is thin for its size: 2,834 stars as of 2026-12-05 against two Hacker News stories of 9 and 2 points, and no release since March 2026.**
-Maintained but quiet: created 2025-09-26, the latest release v2.3.0 on March 20, 2026 (a `ctrl+x` blur change, a CLI range fix closing two issues, and a docs update), the last push on September 8, 2026, 182 forks, and 61 open issues and pull requests as of 2026-12-05.
+Maintained but intermittent: created 2025-09-26, the latest release v2.3.0 on March 20, 2026 (a `ctrl+x` blur change, a CLI range fix closing two issues, and a docs update), the last push on December 8, 2026 (a Neovim URI API fix) after a three-month quiet stretch, 182 forks, and 61 open issues and pull requests as of 2026-12-05.
 The third-party Hacker News post of October 1, 2025 (item 45442168) drew 9 points and one comment, and the post of September 29, 2025 drew 2 points.
 
 <picture>
@@ -44,7 +44,7 @@ The third-party Hacker News post of October 1, 2025 (item 45442168) drew 9 point
 
 - **The edit suggestions depend on GitHub's Copilot LSP server and a Copilot sign-in, so the inline half of the plugin is tied to one vendor.**
 - The agents run in a built-in terminal with the CLI's own interface; the plugin's part is the prompt context it attaches and the file reloads it performs.
-- The release train is slow: v2.3.0 of March 20, 2026 is the latest release and the last push was September 8, 2026, so fixes can sit for months.
+- The release train is slow: v2.3.0 of March 20, 2026 is the latest release and pushes are sparse (September 8, then December 8, 2026), so fixes can sit for months.
 - Coverage is two small threads (9 and 2 points), with no independent review found this run.
 - Session detection relies on `lsof` and `ps` on Unix-like systems and is marked optional.
 
@@ -67,6 +67,7 @@ Not for anyone who wants structured agent output in the editor or a plugin on a 
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 8, 2026 (a Neovim URI API fix, its first commit since September 8), ending the three-month quiet stretch, with the release train unchanged at v2.3.0 (March 20).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Roo Code
 created: 2026-08-26
-updated: 2026-12-02
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -79,6 +79,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - 2026-11-15 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (pushed May 15, 2026, not unarchived), the final v3.54.0 release, the sunset post, the fork-economics thread (28 points), and roomote.dev stand; the open-work split ticked down to 548 issues and 480 pull requests, roomote.dev's pitch now leads with self-hosted, source-available, and model-agnostic, and the thenewstack.io pivot article serves a 403 bot wall to curl while webfetch reads it in full, so the citation stands with the wall recorded.
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread (28 points), and roomote.dev (its pitch still self-hosted, source-available, single-tenant, and model-agnostic) stand; the marketplace listing still returns 404 and the thenewstack.io article still serves its 403 wall to curl while webfetch reads it in full.
 - 2026-12-02 - Rotation re-verification, all eight cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, read in full through the web fetch path) stand; the marketplace listing is still 404, kept as the evidence of absence.
+- 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence.
 
 ## See also
 

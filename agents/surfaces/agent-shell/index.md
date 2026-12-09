@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -25,7 +25,7 @@ It installs from MELPA with acp.el and shell-maker as dependencies, and the pack
 ## Status
 
 **agent-shell is active and independently covered, but it ships no GitHub releases: 2,133 stars and 275 forks as of 2026-12-05, a 233-point third-party launch thread, and MELPA as the only versioned channel.**
-Created 2025-09-09, pushed 2026-12-05 with main's newest commit the same day, 20 open issues, and at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2025-09-09, pushed 2026-12-09, 20 open issues, and at least 100 contributors (the API's page cap) as of 2026-12-05.
 The repository has no GitHub releases; the version lives in the package header and in the author's dated update posts, the latest being the 0.98 updates of November 20, 2026.
 On Hacker News a third-party thread of 2025-10-12 linking the launch post read 233 points and 46 descendants, a second third-party submission of 2026-01-29 read 37 points and 6 descendants, the author's own update posts read 62, 33, 28, 24, and 6 points, and a 4-point submission of the 0.98 updates came from another account, all as of 2026-12-05.
 
@@ -72,6 +72,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (GPL-3.0, not archived), still no tagged release.
 
 ## See also
 

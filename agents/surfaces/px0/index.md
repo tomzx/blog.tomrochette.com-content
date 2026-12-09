@@ -1,7 +1,7 @@
 ---
 title: px0
 created: 2026-10-11
-updated: 2026-12-02
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, code-review, browser-ide, go, open-source]
 readability: 3
@@ -78,6 +78,7 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 - 2026-11-15 - Rotation re-verification, all five cited URLs re-fetched live: the repository (pushed November 6, not archived), v0.1.21 as latest release, and the 7-point zero-comment Show HN stand; recorded the site-wide repositioning from read-only IDE to review workbench and speed-first IDE, with quick in-place edits (v0.1.17's in-browser editing) now first-class, the review workbench launchpad and unpushed-commit review in the README, and Codeberg listed in the PR usage examples.
 - 2026-11-21 - Rotation re-verification, all five cited URLs re-fetched live: the repository (pushed November 6, not archived), v0.1.21 still the latest release with the train paused seventeen days, the seven-harness dispatch list and the review-workbench launchpad standing in the README, the site still pitching the review workbench and speed-first IDE (its GitHub badge now displaying 1.7k), and the Show HN thread at 7 points and 0 comments.
 - 2026-12-02 - Rotation re-verification, all five cited URLs re-fetched live: the repository pushed December 2, 2026 (MIT, not archived), v0.1.21 (November 6) still the latest release with the train paused twenty-six days.
+- 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the repository unchanged (still pushed December 2, not archived), v0.1.21 still the newest release, and px0.ai still pitching the review workbench and speed-first IDE for AI-generated code at v0.1.21, so the record stands unchanged.
 
 ## See also
 

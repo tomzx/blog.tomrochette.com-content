@@ -1,7 +1,7 @@
 ---
 title: bb
 created: 2026-10-11
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -88,6 +88,7 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-12-04 - Corrected the What it is roster of built-in provider CLIs against the bb-app README's provider table and the 0.51.0 changelog: Cursor dropped (its existing threads show their provider as unavailable), Grok Build, Google Antigravity's `agy` (1.5 or newer), and Vercel Labs' fx added, and the package README added to References; the matrix's Kind and BYOK cells and the category index one-liner name no roster and stand unchanged.
 - 2026-12-05 - Rotation re-verification with every cited URL answering live (the chart's batched 403 cleared to 200 on a solo retry): the changelog still heads at 0.51.0 and the bb-app README's provider table still lists Codex, Claude Code, Pi, OpenCode, Grok Build, Hermes Agent, Antigravity (`agy`, 1.5 or newer), and fx; the Hacker News search still returns only the unrelated Agentastic.dev hit; the stable train unchanged at desktop-v0.51.0 (December 2) with a bb-box-main prerelease published December 5 above it; the repository pushed December 5, 2026 (MIT, not archived).
 - 2026-12-05 - Read the bb-box-main prerelease body: bb box's package as built from main at 942e512, replaced on every change to bb-box/ that passes its checks and marked unstable, a rolling build channel above the stable train rather than a versioned desktop release, recorded in Status with a reference line; recorded in Cautions that getbb.app's Bring your own subscription row still names Cursor, Gemini, and GitHub Copilot while the README's provider table and the 0.51.0 changelog drop Cursor for Grok Build.
+- 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.51.0 (December 2).
 
 ## See also
 

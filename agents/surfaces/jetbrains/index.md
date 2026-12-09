@@ -1,7 +1,7 @@
 ---
 title: JetBrains IDEs
 created: 2026-08-23
-updated: 2026-12-02
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, jetbrains]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who needs an open editor or a large community ecosystem.
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the junie.jetbrains.com page rendered its marketing shell without the plan figures again (the free-to-start pitch now naming Junie CLI and Junie Local), so the $8.33 and $25.00 ladder stands dated 2026-11-08, and the guidelines docs (redated November 19) and the AI Assistant help page restate the AGENTS.md discovery order this note records; the Air announcement, the Air Governance GA post ($20 Business plan unchanged), the Junie launch post, and the three threads (596, 317, and 78 points) stand; helgilibrary.com still serves its site-wide 403 bot wall, the citation standing with the wall recorded.
 - 2026-12-02 - Rotation re-verification, all eleven cited URLs re-fetched live: the 2025-results thread still reads 596 points as of 2026-12-02 (86 top-level comments); no content change.
 - 2026-12-02 - Read the junie.jetbrains.com page and the AI family entry page: a static fetch and an alternate fetcher both rendered junie.jetbrains.com's marketing shell without the plan figures (the shell still stating BYOK at provider rates with zero markup and Junie Lite as the free start), so the $8.33 and $25.00 ladder stands dated 2026-11-08; the entry page presents Air with the IDE, browser, Air Gateway (terminal agents), and mobile surfaces, Air Context, Mellum, the agent registry, and JetBrains AI credits billed at public API rates, recorded in Status with the Air note linked.
+- 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the junie.jetbrains.com page again rendered its marketing shell without the plan figures (now pitching "Spend less on AI coding" and the same model at up to 35% lower cost per task), so the $8.33 and $25.00 ladder stands dated 2026-11-08; the Air announcement, the Air Governance GA post, the Junie launch post, the guidelines docs, the AI Assistant help page, and the three threads stand, and helgilibrary.com still serves its site-wide 403 wall with the citation standing.
 
 ## See also
 
