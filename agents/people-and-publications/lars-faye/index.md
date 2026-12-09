@@ -1,7 +1,7 @@
 ---
 title: Lars Faye
 created: 2026-10-07
-updated: 2026-11-21
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, skill-formation, debugging, skepticism]
 readability: 3
@@ -24,9 +24,9 @@ He argues from cited research rather than his own experiments, leaning on Anthro
 ## Status
 
 Active as an essayist and newly a course seller as of 2026-10-07.
-The RSS feed shows four essays in 2026, one every six to eight weeks, with the newest "AI Coding will Prevent Expertise" on 2026-07-22 and nothing since (feed last built 2026-09-24).
+The RSS feed shows four essays in 2026, one every six to eight weeks, with the newest "AI Coding will Prevent Expertise" on 2026-07-22 and nothing since (feed last built 2026-11-24).
 The flagship essay reached 463 points and 375 comments on Hacker News (2026-05-03, third-party submission), and his post page records podcast coverage by Cal Newport and a read-through by Theo Brown, reach no other new-voice candidate in this run's scan matched.
-He is monetizing the thesis: coaching for agencies and individuals, billed hourly or on retainer, plus the Confident Coding course, a $199 debugging course on a Q4 2026 waitlist with a $100 early-bird price.
+He is monetizing the thesis: coaching for agencies and individuals, billed hourly or on retainer, plus the Confident Coding course, now in pre-enrollment and priced at $199 after early enrollment ends ahead of a Q4 2026 launch (the $100 early-bird figure the page showed through November is no longer displayed).
 One stability note: the site's /articles index returned a 500 error when fetched on 2026-10-07, so the RSS feed is the reliable catalog surface.
 
 ## Strengths
@@ -46,13 +46,14 @@ One stability note: the site's /articles index returned a 500 error when fetched
 ## Pricing
 
 Free to read on the essay site.
-The business layer is paid: coaching billed hourly or on retainer, and the Confident Coding course listed at $199 with a $100 early-bird waitlist price ahead of a Q4 2026 launch.
+The business layer is paid: coaching billed hourly or on retainer, and the Confident Coding course in pre-enrollment, listed at $199 after early enrollment ends ahead of a Q4 2026 launch (the $100 early-bird figure is no longer displayed).
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-07 | Confident Coding course | Baseline: essays and RSS free; course listed at $199 with a $100 early-bird waitlist price before the Q4 2026 launch. | https://confident-coding.com/ |
+| 2026-12-09 | Confident Coding course | Pre-enrollment opened; the page now reads "$199 after early enrollment ends" and no longer displays the $100 early-bird figure. | https://confident-coding.com/ |
 
 ## Compared to
 
@@ -81,6 +82,7 @@ Not for tool selection, release tracking, or anyone looking for the case for age
 - 2026-10-28 - Rotation re-verification: every cited URL re-fetched and live, the RSS feed still shows the same four 2026 essays with nothing after July 22, and the course page still lists $199 with the $100 early-bird before a Q4 2026 enrollment; no claim moved.
 - 2026-11-01 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since, and the course page still lists $199 with the $100 early-bird; no claim moved.
 - 2026-11-21 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since (four 2026 essays), and the course page still lists $199 with the $100 early-bird waitlist; no claim moved.
+- 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since but its last-built stamp moved to 2026-11-24, and the course page opened pre-enrollment, now reading "$199 after early enrollment ends" with the $100 early-bird figure gone, so Pricing, Status, and Price history updated; the coaching page still reads hourly or on retainer.
 
 ## See also
 
@@ -95,7 +97,7 @@ Not for tool selection, release tracking, or anyone looking for the case for age
 - https://larsfaye.com/articles/ai-coding-will-prevent-expertise - the July 2026 follow-up: the expert novice, inverted learning, and the cited studies
 - https://larsfaye.com/articles/everyone-can-delegate-now-to-ai - the January 2026 essay on delegation as a skill with its own failure modes
 - https://larsfaye.com/articles/the-question-is-the-work - the February 2026 essay on the question as the irreplaceable skill
-- https://larsfaye.com/rss.xml - the feed grounding the four-essay 2026 catalog and the quiet stretch since July 22 (last built 2026-09-24)
+- https://larsfaye.com/rss.xml - the feed grounding the four-essay 2026 catalog and the quiet stretch since July 22 (last built 2026-11-24)
 - https://larsfaye.com/about - twenty-plus years in the industry, Chee Studio, Wallabie, and Confident Coding
 - https://larsfaye.com/coaching - the paid coaching offer built around the thesis
 - https://confident-coding.com/ - the $199 debugging course on a Q4 2026 waitlist, grounding the commercial model and its four modules
