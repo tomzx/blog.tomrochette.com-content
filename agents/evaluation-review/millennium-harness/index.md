@@ -1,7 +1,7 @@
 ---
 title: Millennium Harness
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, formal-verification, proof-checking, reward-hacking, evaluation]
 readability: 3
@@ -23,8 +23,8 @@ The same repository carries Millennium RSI, a loop in which an improver model re
 
 ## Status
 
-**Active, single-handed, and quiet for six weeks.**
-The repository counts 2,938 stars and 130 forks as of 2026-12-05, was created 2025-02-22, and last saw a commit on its main branch on 2026-10-22.
+**Active, single-handed, and quiet: one README edit in the seven weeks to 2026-12-09.**
+The repository counts 2,938 stars and 130 forks as of 2026-12-05, was created 2025-02-22, saw a commit on its main branch on 2026-10-22, and then one more on 2026-12-09 (the README now states what Millennium Harness is near the top).
 It has no tag or release, and its citation record dates the software to 2026-10-28.
 Its 149 open issues are not a user signal: none is closed, and of the first hundred the search API returns, 99 are the owner's own task tickets.
 The dozen newest I read are tickets for an unrelated virtual-office project, apart from one drive-by vulnerability report.
@@ -73,6 +73,7 @@ Not for general code review, natural-language outputs, or as evidence that gatin
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-09 - Recorded the first main-branch commit since 2026-10-22 (2026-12-09, a README edit stating what Millennium Harness is near the top); still no tag or release.
 
 ## See also
 
