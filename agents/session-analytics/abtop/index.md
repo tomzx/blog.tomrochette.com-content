@@ -1,7 +1,7 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
@@ -26,8 +26,8 @@ It installs through a release script or `cargo install abtop`, and Tae Hwan Jung
 ## Status
 
 **Quiet since its last release: v0.5.5 landed 2026-09-14 and main's newest commit is the same day.**
-3,902 stars, 350 forks, and 25 open issues, with 30 contributors counting anonymous ones, as of 2026-12-05.
-The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 3,130 crates.io downloads as of 2026-12-05.
+3,902 stars (the dated baseline), 350 forks, 25 open issues, and 30 contributors counting anonymous ones, re-read 2026-12-09.
+The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 3,146 crates.io downloads as of 2026-12-09.
 v0.5.5's release notes are install instructions only (the shell and PowerShell installers and the release binaries), with no changelog in the body.
 
 <picture>
@@ -72,6 +72,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 ## Changes
 
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 3,902 stars above the zero-coverage band with no Hacker News story found; the uneven per-agent feature table, the optional rate-limit hook, and the quiet repository since 2026-09-14 recorded; nine fetched sources.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest of 19 crates, 25 open issues, 30 contributors counting anonymous ones, forks 350), crates.io downloads refreshed 3,130 to 3,146, and the empty Hacker News footprint unchanged.
 
 ## See also
 
@@ -82,12 +83,12 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 
 ## References
 
-- https://api.github.com/repos/graykode/abtop - 3,902 stars, 350 forks, MIT, created 2026-03-29, pushed 2026-09-14, as of 2026-12-05
+- https://api.github.com/repos/graykode/abtop - 3,902 stars, 350 forks, MIT, created 2026-03-29, pushed 2026-09-14 (stars the dated baseline, counts re-read 2026-12-09)
 - https://api.github.com/repos/graykode/abtop/readme - the feature table, the read-only and no-auth claim, the install paths, `--once` and `--json`, the rate-limit hook, the themes, and the terminal jump
 - https://api.github.com/repos/graykode/abtop/license - the MIT text, Copyright (c) 2026 Tae Hwan Jung
 - https://api.github.com/repos/graykode/abtop/releases/latest - v0.5.5, published 2026-09-14
 - https://api.github.com/repos/graykode/abtop/commits - main's newest commit dated 2026-09-14
 - https://api.github.com/search/issues?q=repo:graykode/abtop+type:issue+state:open - 25 open issues
 - https://api.github.com/repos/graykode/abtop/contributors?per_page=100&anon=1 - 30 contributors
-- https://crates.io/api/v1/crates/abtop - 0.5.5 as the newest of 19 versions, created 2026-03-29, 3,130 downloads
+- https://crates.io/api/v1/crates/abtop - 0.5.5 as the newest of 19 versions, created 2026-03-29, 3,146 downloads as of 2026-12-09
 - https://hn.algolia.com/api/v1/search?query=abtop&tags=story&hitsPerPage=4 - no story about the tool among the top hits

@@ -1,7 +1,7 @@
 ---
 title: "ctx"
 created: 2026-09-05
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, cli]
 readability: 3
@@ -30,7 +30,7 @@ Active: created 2026-02-23, about 1.1k stars (1,153) and 84 forks, pushed 2026-1
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ctxrs/ctx&type=date&legend=top-left" />
 </picture>
 
-The docs site at ctx.rs is complete (concepts, about 40 supported agent harnesses including Claude Code, Codex, Cursor, Pi, and OpenCode, storage, comparisons, a changelog), and a `/ctx` skill lets agents call it directly.
+The docs site at ctx.rs is complete (concepts, 41 supported agent harnesses counted row by row on the supported-agents page as of 2026-12-09, including Claude Code, Codex, Cursor, Pi, and OpenCode, storage, comparisons, a changelog), and a `/ctx` skill lets agents call it directly.
 **The community footprint is nearly empty, a 5-point, one-comment Show HN on 2026-09-03 plus a 3-point re-launch on 2026-09-16, which I read as the product being discovered through agents rather than through forums, and as thin independent verification.**
 
 ## Strengths
@@ -96,6 +96,7 @@ Not for anyone needing audited cost reporting (agentsview's job) or provenance g
 - 2026-12-05 - Volatile re-verification: no release after v2.6.0 with unreleased fixes through 2026-12-04 (Claude queue delivery reconciliation, local restore ownership checks, Windows console suppression for background subprocesses); forks 84 to 85 and the pushed date moved to 2026-12-04.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (ctx.rs/pro still redirecting 308 to ctx.rs/blame/, and the api.github.com lines read through the authenticated API after 403s in the batch); no release after v2.6.0 and no push after 2026-12-04; forks 85 to 84.
 - 2026-12-08 - Recorded v2.7.0 (published 2026-12-08, its notes dated 2026-12-07: provider-preserving local archive restores, export previews planned from Tantivy fast fields, Codex rollouts and prompt-history logs unified into one session, and the unreleased fixes of 2026-12-04 shipped); rotation depth: the home page's 50x claim (917 against 45,734 tokens), the comparisons page's framing against saved facts, summaries, vector and graph memory, both Show HN threads (5 points and 1 comment, then 3 points), and the pro redirect to the blame page re-read as stated; the pushed date moved to 2026-12-08.
+- 2026-12-09 - Rotation depth: the about-40 supported-harnesses claim counted row by row on the supported-agents page, 41 named harness rows behind the header as of 2026-12-09 (Codex through MiMo Code, no non-agent rows), moving the docs sentence and the matrix Agents covered cell; no release after v2.7.0 and the pushed date unchanged at 2026-12-08.
 
 ## See also
 
@@ -108,6 +109,7 @@ Not for anyone needing audited cost reporting (agentsview's job) or provenance g
 
 - https://github.com/ctxrs/ctx - repository, license, install, and the no-compaction positioning
 - https://ctx.rs - documentation: concepts, supported agents, storage, comparisons, and the home page carrying the efficiency claim (no pricing listed as of 2026-09-25)
+- https://ctx.rs/concepts/supported-agents/ - the supported-agents table, 41 named harness rows behind the header, counted row by row (fetched 2026-12-09)
 - https://ctx.rs/pro - now the blame documentation page; the former pro-pricing URL redirects into the docs
 - https://hn.algolia.com/api/v1/items/49550141 - the Show HN launch thread, cited as the thin-footprint signal
 - https://ctx.rs/comparisons/agent-memory - the project's own framing against agent memory, from the comparisons section that now splits per topic

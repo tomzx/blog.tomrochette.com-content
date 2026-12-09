@@ -1,7 +1,7 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
@@ -23,8 +23,8 @@ It ships as a single binary through an install script, a Homebrew tap, or Scoop,
 
 ## Status
 
-**Shipping again after a month: created 2025-11-21, at v0.12.0 on 2026-12-07, with main's newest commit on 2026-12-08.**
-1,324 stars, 157 forks, and 30 open issues as of 2026-12-07, with main's fixes after v0.12.0 landing unreleased on 2026-12-08 (semantic vectors reused across a migrated index with bounded checkpoint admission, canonical parent proof reads bounded during semantic backfill, and a truncated Codex layout copy treated as already indexed), and 9 contributors counting anonymous commit authors as of 2026-12-08: the owner's account at 6,913 commits, an author named Cass Agent at 865, six unlinked identities of one other author at 100 together, and the github-actions bot at 23, so two GitHub accounts and seven anonymous entries stand behind the figure.
+**Shipping again after a month: created 2025-11-21, at v0.12.0 on 2026-12-07, with main's newest commit on 2026-12-09.**
+1,324 stars (the dated baseline), 157 forks, and 40 open issues re-read 2026-12-09, with main's fixes after v0.12.0 landing unreleased on 2026-12-08 and 12-09 (semantic vectors reused across a migrated index with bounded checkpoint admission, canonical parent proof reads bounded during semantic backfill, a truncated Codex layout copy treated as already indexed, upgrade sources recovered with transient failure loops bounded, copied-home backfill scans limited to the Pi connector, and Claude isolated in copied-home local sources with backdated Pi sessions rescanned), and 9 contributors counting anonymous commit authors as of 2026-12-08: the owner's account at 6,913 commits, an author named Cass Agent at 865, six unlinked identities of one other author at 100 together, and the github-actions bot at 23, so two GitHub accounts and seven anonymous entries stand behind the figure.
 v0.11.0 keeps search answering while a lexical rebuild runs, stops `cass timeline` running out of memory, redacts credentials in exports by default, and makes `cass index --watch` store and publish new work it used to strand; it also moves the archive schema from v22 to v23 on first open.
 v0.12.0 (2026-12-07) searches Cyrillic, Greek, Arabic, Hebrew, and accented words as whole words, indexes OpenCode 2.4, ZCode, and nested OMP and Pi sub-agent sessions, gathers semantic and hybrid evidence into `cass pack`, and rebuilds API token usage for Amp, Gemini, Qwen, and other agents whose usage is read from assistant turns; it moves the archive schema from v23 to v24 on first open and asks for one `cass index --full`, because the lexical index now keeps Unicode words and the new fingerprint rejects the older ASCII-only postings, and the release notes state that the strict whole-file UBS scan is still red and that no full index of an actual archive was run on Windows, as of 2026-12-07.
 The crates.io crate under the name `coding-agent-search` stopped at 0.7.0 on 2026-08-25, so the script and the tap are the current install paths.
@@ -75,6 +75,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-05 - Created from the surfaces pass and the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 1,324 stars above the zero-coverage band on a 3-point self-submitted Show HN; the OpenAI/Anthropic license rider, the stale crates.io crate, the external-embedding opt-in, and the v0.11.0 schema move recorded; eleven fetched sources.
 - 2026-12-07 - Recorded v0.12.0 (2026-12-07: Unicode whole-word search, OpenCode 2.4, ZCode, and nested OMP and Pi sub-agent sessions indexed, `cass pack` gathering semantic and hybrid evidence, API token usage rebuilt for agents read from assistant turns, the archive schema v23 to v24 with a mandatory `cass index --full`, and the release's own open items, the red UBS scan and the untested full Windows index); forks 156 to 157, open issues 34 to 30, the pushed date moved to 2026-12-07.
 - 2026-12-08 - Settled the contributor count against the contributors API with anonymous authors counted: 9 entries, two of them GitHub accounts (the owner and the actions bot) and seven anonymous (a Cass Agent author at 865 commits and six unlinked identities of one other author at 100), so the figure counts commit-author identities, not people; three fixes landed unreleased on 2026-12-08 after v0.12.0, and the pushed date moved to 2026-12-08.
+- 2026-12-09 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-09 (upgrade sources recovered with transient failure loops bounded, copied-home backfill scans limited to the Pi connector, and Claude isolated in copied-home local sources with backdated Pi sessions rescanned); open issues 30 to 40, the pushed date moved to 2026-12-09.
 
 ## See also
 
@@ -91,7 +92,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/releases/latest - v0.11.0, published 2026-11-05, and its schema and redaction notes
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contents/Cargo.toml - the crate name coding-agent-search at version 0.11.0
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-05
-- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 34 open issues
+- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 40 open issues as of 2026-12-09
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contributors?per_page=100&anon=1 - 9 entries with anonymous authors counted, 2 without them, read 2026-12-08: the owner's 6,913 commits, Cass Agent 865, six unlinked identities at 100 together, and the actions bot at 23
 - https://api.github.com/repos/Dicklesworthstone/homebrew-tap - the Homebrew tap the README's install line uses, pushed 2026-12-05
 - https://crates.io/api/v1/crates/coding-agent-search - 0.7.0 as the newest of 15 versions, last updated 2026-08-25, 589 downloads

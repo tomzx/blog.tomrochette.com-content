@@ -1,7 +1,7 @@
 ---
 title: agentacct
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, token-usage, coding-agents, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It installs with `pipx install agentacct` and `agentacct onboard`, runs as `agen
 ## Status
 
 **Early alpha by its own description: created 2026-07-24, at v0.12.11 on 2026-10-03, with main's newest commit the same day and no push in the nine weeks since.**
-752 stars, 80 forks, and 36 open issues, with 6 contributors, as of 2026-12-05.
+752 stars (the dated baseline), 80 forks, 36 open issues, and 6 contributors, re-read 2026-12-09.
 PyPI lists 44 versions, all between 2026-07-24 and 2026-10-03.
 v0.12.11 fixes two Claude accounts on one machine reading as one client's contradictory meters, by labeling every provider-limit reading with the account and source it belongs to.
 
@@ -72,6 +72,7 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 ## Changes
 
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 752 stars, one over the zero-coverage band, with no Hacker News story; the early-alpha status, the config-writing onboard step, the Reported-versus-Verified split, and the nine-week quiet stretch recorded; eleven fetched sources.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, 36 open issues, 6 contributors, forks 80), and the empty Hacker News footprint unchanged.
 
 ## See also
 
@@ -90,6 +91,6 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 - https://api.github.com/search/issues?q=repo:mikehasa/agentacct+type:issue+state:open - 36 open issues
 - https://api.github.com/repos/mikehasa/agentacct/contributors?per_page=100&anon=1 - 6 contributors
 - https://api.github.com/repos/mikehasa/agentacct/contents/docs/reference.md - the deep reference naming the confidence glossary, the MCP tools, and the local JSON API
-- https://pypi.org/pypi/agentacct/json - 0.12.11 as the newest of 44 versions, first uploaded 2026-07-24, Python 3.11 or later
+- https://pypi.org/pypi/agentacct/json - 0.12.11 as the newest of 44 versions, first uploaded 2026-07-24, Python 3.11 or later (re-fetched 2026-12-09)
 - https://trytofu.ai - the homepage the repository links, the maker's Tofu app-hosting site
 - https://hn.algolia.com/api/v1/search?query=agentacct&tags=story&hitsPerPage=4 - no story about the tool among the top hits

@@ -1,7 +1,7 @@
 ---
 title: Agenttrail
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Kelly Sun publishes it as the `agenttrail` npm package, and the README is its on
 ## Status
 
 **Young and unreleased on GitHub: created 2026-08-21, no GitHub release, npm at 0.4.1 on 2026-11-06, and no commit since that day at this pass.**
-1,096 stars, 83 forks, and 5 open issues, with one contributor, as of 2026-12-05.
+1,096 stars (the dated baseline), 84 forks, 5 open issues, and one contributor, re-read 2026-12-09.
 The npm package counts five versions between 2026-08-24 and 2026-11-06.
 The experimental 3D view, Kitchen, was retired so the project could focus on Map, and its last release stays on npm as `agenttrail-kitchen`.
 
@@ -74,6 +74,7 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 ## Changes
 
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 1,096 stars above the zero-coverage band with no Hacker News story; the two-hour log window, the plan-file dependency, the absent GitHub release, and the README's own unverified list recorded; ten fetched sources.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, 5 open issues, one contributor); forks 83 to 84, and the empty Hacker News footprint unchanged.
 
 ## See also
 
@@ -84,13 +85,13 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 
 ## References
 
-- https://api.github.com/repos/sodiumsun/agenttrail - 1,096 stars, 83 forks, MIT, created 2026-08-21, pushed 2026-11-06, as of 2026-12-05
+- https://api.github.com/repos/sodiumsun/agenttrail - 1,096 stars, 84 forks, MIT, created 2026-08-21, pushed 2026-11-06 (stars the dated baseline, counts re-read 2026-12-09)
 - https://api.github.com/repos/sodiumsun/agenttrail/readme - the map, the PLAN.md format, the per-agent table, the two-hour and 2 MiB limits, the Herdr mod, the local-by-construction claims, and the FAQ
 - https://api.github.com/repos/sodiumsun/agenttrail/license - the MIT text, Copyright (c) 2026 Kelly Sun
 - https://api.github.com/repos/sodiumsun/agenttrail/contents/docs/INGEST.md - the POST /hook ingest endpoint on ports 5330 to 5344 and the pi extension example
 - https://api.github.com/repos/sodiumsun/agenttrail/commits - main's newest commit dated 2026-11-06
 - https://api.github.com/repos/sodiumsun/agenttrail/releases/latest - 404, no GitHub release <!-- preflight-allow: https://api.github.com/repos/sodiumsun/agenttrail/releases/latest -->
 - https://api.github.com/search/issues?q=repo:sodiumsun/agenttrail+type:issue+state:open - 5 open issues
-- https://registry.npmjs.org/agenttrail - 0.4.1 as the latest of 5 versions, first published 2026-08-24, last modified 2026-11-06, MIT
+- https://registry.npmjs.org/agenttrail - 0.4.1 as the latest of 5 versions, first published 2026-08-24, last modified 2026-11-06, MIT (re-fetched 2026-12-09)
 - https://hn.algolia.com/api/v1/search?query=agenttrail&tags=story&hitsPerPage=4 - 15 fuzzy hits, none about the tool
 - https://herdr.dev - the desktop app the Map mod targets, with 576 mods listed

@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by an independent developer, MIT-licensed, with no cloud service in the def
 
 ## Status
 
-Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 44 forks, 4 open issues, pushed 2026-12-03, as of 2026-12-05.
+Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 44 forks, 6 open issues, pushed 2026-12-08 off the default branch (whose newest commit stays the v0.37.0 release day), re-read 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-01 - Handoff re-verification: recorded v0.35.0 (2026-11-29, no notes) and v0.36.0 (2026-11-30: browser-history sync of ChatGPT and Claude.ai conversations from a signed-in Chrome profile on macOS or Linux, `memex why` commit and line-range attribution to the recorded command, session, and prompt, and better lexical ranking), the ctx comparison updated for the blame overlap and the browser-history privacy angle added to Cautions; open issues 4 to 3, every cited URL re-fetched and live.
 - 2026-12-03 - Recorded v0.37.0 (2026-12-03: `memex sql` local queries over the DuckDB index, trigram indexing for substring searches, multi-role search filters, and Claude Code subagent transcripts associated with their session's project); forks and open issues unchanged at 44 and 3, the pushed date moved to 2026-12-03.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live; no release or default-branch commit after v0.37.0 (2026-12-03), the README support table still nineteen engines and its remote-embeddings warning in place; open issues 3 to 4, forks unchanged at 44.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no release or default-branch commit after v0.37.0 (2026-12-03), the 2026-12-08 push landing off the default branch; the README support table still nineteen engines with goose the nineteenth row and its remote-embeddings warning in place; open issues 4 to 6, forks unchanged at 44.
 
 ## See also
 
@@ -100,15 +101,15 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 
 ## References
 
-- https://github.com/nicosuave/memex - repository, description, engine support table, surfaces (re-fetched 2026-12-05)
-- https://api.github.com/repos/nicosuave/memex - 259 stars (the dated baseline), 44 forks, 4 open issues, MIT license, counts as of 2026-12-05
-- https://raw.githubusercontent.com/nicosuave/memex/main/README.md - features, engine matrix, install, MCP server, herdr plugin, and the remote-embeddings warning that transcript text and memory documents are sent to the configured API (re-fetched 2026-12-05)
-- https://github.com/nicosuave/memex/releases - v0.34.1 (2026-11-21, no notes), v0.34.0 (2026-11-10, no notes), v0.33.1 (2026-11-09, no notes), v0.33.0 (2026-11-06, no notes), v0.32.0 (2026-11-02, no notes), v0.31.1 (2026-10-24, no notes), v0.31.0 (2026-10-22, no notes), and the earlier line back to v0.25.0 (re-fetched 2026-11-22)
+- https://github.com/nicosuave/memex - repository, description, engine support table, surfaces (re-fetched 2026-12-09)
+- https://api.github.com/repos/nicosuave/memex - 259 stars (the dated baseline), 44 forks, 6 open issues, MIT license, counts re-read 2026-12-09
+- https://raw.githubusercontent.com/nicosuave/memex/main/README.md - features, engine matrix, install, MCP server, herdr plugin, and the remote-embeddings warning that transcript text and memory documents are sent to the configured API (re-fetched 2026-12-09)
+- https://github.com/nicosuave/memex/releases - v0.34.1 (2026-11-21, no notes), v0.34.0 (2026-11-10, no notes), v0.33.1 (2026-11-09, no notes), v0.33.0 (2026-11-06, no notes), v0.32.0 (2026-11-02, no notes), v0.31.1 (2026-10-24, no notes), v0.31.0 (2026-10-22, no notes), and the earlier line back to v0.25.0 (re-fetched 2026-12-09)
 - https://github.com/nicosuave/memex/commit/fea94b8756b9cd96cd13b26d4f42cf4640c8e736 - the secret-redaction commit behind the v0.32.0 redaction facts (index-time and egress redaction, source transcripts never rewritten) (fetched 2026-11-07)
 - https://raw.githubusercontent.com/nicosuave/memex/main/docs/projects.md - project assignments, tags, and where they apply (fetched 2026-11-07)
 - https://raw.githubusercontent.com/nicosuave/memex/main/docs/rex.md - the Rex module and its install path (fetched 2026-11-07)
-- https://raw.githubusercontent.com/nicosuave/memex/main/docs/installation.md - brew, AUR, Nix, and cargo install paths (re-fetched 2026-12-05)
-- https://hn.algolia.com/api/v1/items/49754771 - the 2-point Show HN of 2026-09-18, cited as the thin-footprint signal (re-fetched 2026-12-05)
+- https://raw.githubusercontent.com/nicosuave/memex/main/docs/installation.md - brew, AUR, Nix, and cargo install paths (re-fetched 2026-12-09)
+- https://hn.algolia.com/api/v1/items/49754771 - the 2-point Show HN of 2026-09-18, cited as the thin-footprint signal (re-fetched 2026-12-09)
 - https://api.github.com/repos/nicosuave/memex/releases/tags/v0.36.0 - the v0.36.0 release notes (browser-history sync, `memex why`, ranking), fetched 2026-12-01
 - https://api.github.com/repos/nicosuave/memex/releases/tags/v0.35.0 - released 2026-11-29 with an empty body
 - https://api.github.com/repos/nicosuave/memex/releases/tags/v0.37.0 - the SQL query, trigram index, multi-role search, and subagent-project notes, fetched 2026-12-03

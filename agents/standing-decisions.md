@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-09 | session-analytics | a README source-table recount names the new row and moves the definition, the What it is line, the matrix cell, and the category index one-liner in the same run | agentsview read 75 Supported Agents rows on 2026-12-09 with Freebuff Desktop the new row against 74 on 2026-12-05
+- 2026-12-09 | session-analytics | a supported-agents page behind an approximate claim is counted row by row with the header row excluded and the figure moved through the docs sentence and the matrix cell | ctx counted 41 named harness rows behind the header on 2026-12-09, retiring the about-40 figure (extends the 2026-12-05 agentsview counted-rows line)
 - 2026-12-09 | orchestration | a stable published between verifications can carry only the pushed signal (agent-orchestrator's v0.15.10 of 2026-12-06, three days after the 2026-12-03 verification), and the work list's last_release value is the presence check that catches it
 - 2026-12-09 | orchestration | atlas's alpha-0.6.0 name was sighted 2026-11-24 while the release list's latest was alpha-0.5.3, and the release object now publishes 2026-12-09 under that name, the agentbox rolling-tag class, so atlas release reads compare publish dates and tag names date nothing
 - 2026-12-09 | sandboxing | a fork note's stalled-parent reference tracks the parent's current train, so a parent release re-reads the fork's Compared-to, Cautions, and Bottom line | greywall's Fence claims still read the parent as quiet when v0.1.68 shipped 2026-12-09, caught in the rotation pass
