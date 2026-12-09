@@ -1,7 +1,7 @@
 ---
 title: Agent Control
 created: 2026-10-05
-updated: 2026-12-03
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, runtime-governance, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The vendor changed hands mid-train: Cisco announced its intent to acquire Galile
 
 ## Status
 
-Active and young: 327 stars, 55 forks, and 20 contributors as of 2026-10-14, with 50 open issues as of 2026-12-03, created 2026-01-30, and a fast release train (v8.12.0 on 2026-10-09, v8.13.0 on 2026-10-13, v8.14.0 on 2026-10-19, v8.15.0 on 2026-10-23, v8.16.0 on 2026-11-20, v8.17.0 on 2026-11-20, mirrored by agent-control-sdk 8.15.0 on PyPI and the npm agent-control package moving to 3.6.0); the default branch's latest push is the 2026-11-20 v8.17.0 release commit, with the 2026-11-05 pre-release fixes behind it and the 2026-11-09, 11-21, and 11-25 repo-level pushes side branches. The ownership moved to Cisco and Splunk after the May 2026 Galileo acquisition, and the launch post's galileo.ai URL now redirects to the Splunk Agent Observability product page (a 403 to a browser user agent this run, 200 to a plain fetch), and the Cisco and Splunk acquisition and product pages answer the same way.
+Active and young: 327 stars, 55 forks, and 20 contributors as of 2026-10-14, with 50 open issues as of 2026-12-03, created 2026-01-30, and a fast release train (v8.12.0 on 2026-10-09, v8.13.0 on 2026-10-13, v8.14.0 on 2026-10-19, v8.15.0 on 2026-10-23, v8.16.0 on 2026-11-20, v8.17.0 on 2026-11-20, mirrored by agent-control-sdk 8.15.0 on PyPI and the npm agent-control package moving to 3.6.0); the default branch's newest commit is on 2026-12-07 (a server fix validating control-binding targets and runtime token exchange locally, SAO-21395), with the 2026-11-20 v8.17.0 release commit and the 2026-11-05 pre-release fixes behind it and the 2026-11-09 through 2026-12-08 repo-level pushes side branches. The ownership moved to Cisco and Splunk after the May 2026 Galileo acquisition, and the launch post's galileo.ai URL now redirects to the Splunk Agent Observability product page (a 403 to a browser user agent this run, 200 to a plain fetch), and the Cisco and Splunk acquisition and product pages answer the same way.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentcontrol/agent-control&type=date&theme=dark&legend=top-left" />

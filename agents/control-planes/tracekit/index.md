@@ -1,7 +1,7 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The project is ten weeks old at this read (repository created 2026-09-26) from C
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 87 open issues and pull requests (70 issues by the search API) and the default branch's newest commit on 2026-12-07 as of 2026-12-07 (a graded proof card for a pull request that the reviewer's CI verifies on its own, #1355, after the 2026-12-04 TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
+Active and very young: 138 stars and 9 forks as of 2026-10-28, with 114 open issues and pull requests (94 issues by the search API) and the default branch's newest commit on 2026-12-09 as of 2026-12-09 (plain words replacing jargon in the run review's cross-check, reasoning, and unchecked-lines views, #1279, after the graded proof card for a pull request that the reviewer's CI verifies on its own, #1355, and the 2026-12-04 TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />

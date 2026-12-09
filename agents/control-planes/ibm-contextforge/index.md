@@ -1,7 +1,7 @@
 ---
 title: IBM ContextForge
 created: 2026-10-11
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025
 
 ## Status
 
-Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,070 open issues and pull requests (779 issues by the search API) as of 2026-12-07 and the default branch's newest commit still on 2026-12-04 (a chore removing the outdated tests and compliance suite, #5935), the 2026-12-06 repository push landing off main, created 2025-05-08, with v1.1.2 published 2026-11-25 on GitHub and PyPI in step, following v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
+Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,070 open issues and pull requests (779 issues by the search API) as of 2026-12-07 and the default branch's newest commit on 2026-12-08 (a fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.2 published 2026-11-25 on GitHub and PyPI in step, following v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
 v1.1.0 moves MCP protocol negotiation to the modern protocol by default, ships a redesigned web UI, federated completions, catalog pagination, and MCP Origin/Host transport security enforcement, consolidating 69 pull requests; v1.1.1 adds token exchange delegation with Admin UI support, CEL tool validation policies, A2A /v1 task and agent card routes, and upstream progress plus security hardening; v1.1.2 covers 78 pull requests: MCP `subscriptions/listen` streams for catalog and resource changes, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing for gateway and REST tool requests, Redis Cluster support, tool response filters moved to CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation.
 
 <picture>

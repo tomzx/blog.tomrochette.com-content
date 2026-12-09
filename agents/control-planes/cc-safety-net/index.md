@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 12 open issues and pull requests (9 issues by the search API) as of 2026-12-07, created 2025-12-25, pushed 2026-12-07 off the default branch, whose newest commit stays the v2.9.1 release commit of 2026-12-03 (a patch removing two false denials), after a README sponsors line and the v2.9.0 release commit of 2026-11-28, npm in step at 2.9.1).
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 10 open issues and pull requests (7 issues by the search API) as of 2026-12-09, created 2025-12-25, pushed 2026-12-09 on the default branch, and v2.9.2 (2026-12-08, two more false positives cleared: inline Node and Python code that merely names a file in backticks no longer blocked by that file's prose, and a large tool input no longer denied as a command-analysis failure) the newest release after the v2.9.1 patch of 2026-12-03, npm in step at 2.9.2).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 12 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&legend=top-left" />
 </picture>
 
-The npm package (`cc-safety-net`) is at 2.9.1 as of 2026-12-05, first published 2026-01-03 and last published 2026-12-03, so the release cadence is measured in days.
+The npm package (`cc-safety-net`) is at 2.9.2 as of 2026-12-09, first published 2026-01-03 and last published 2026-12-08, so the release cadence is measured in days.
 **A Hacker News search returns zero threads as of 2026-10-07, so ten months of growth came through npm and GitHub alone, and the missing community footprint means the security claims have no public adversarial review I could find.**
 
 ## Strengths

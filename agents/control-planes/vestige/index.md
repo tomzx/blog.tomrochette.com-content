@@ -1,7 +1,7 @@
 ---
 title: Vestige
 created: 2026-10-17
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, memory, open-source, llm=glm-5.4]
 readability: 3
@@ -29,7 +29,7 @@ The single-maintainer paid tier, Vestige Operator, is a closed archive sold once
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 3 open issues as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further (235 as of 2026-11-15), created 2026-01-25, with v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades) the latest tagged release after v7.1.0 (2026-11-29, native Rust hooks, Windows named pipes, and eight-platform optional npm packages under what the changelog calls Tier 2 Open-Core), and the default branch's latest commit on 2026-12-04 (a merge wiring the playground links, after the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line).
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 27 open issues as of 2026-12-09 (3 as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further, 235 as of 2026-11-15), created 2026-01-25, with v7.2.0 (2026-12-09: mandatory DecisionWhy rationale with offline counterfactual blocking against previously rejected alternatives, nine external-audit bypasses closed with SubagentStop quarantine wired across the 24 runtime adapters, zero-nudge hard gates, and an optional loopback-only Vestige-SEED v3.0 guard provider, beside the Gendlin Focusing loop and Pantheon chassis naming) the latest tagged release after v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades), and the default branch's latest commit on 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ Not for org-scale governance (that is a control plane, not a workstation gate), 
 - 2026-11-27 - Release train moved to v7.0.0 (2026-11-25), a major: fail-closed mid-session execution leases on the PreToolUse and PostToolBatch hooks, five zero-cloud GitHub PR bots (causal gate, Unicode and secret shield, ablator, bisector, hygiene) with native SARIF 2.1.0 output, the vestige card, shield, and pr-audit commands, the MCP inputSchema compatibility fix that drops root-level oneOf, anyOf, and allOf (the changelog's Unreleased item last run), and recall moved to exact-token BM25 with embeddings gone; the bulk of the release is the zero-vector causal retrieval engine with self-measured benchmark tables, so the category-fit watch stays open as the gate gains surface while the retrieval work grows; the What it is section gains the v7.0.0 enforcement line and the stale releases reference is corrected from v6.0.0; the counters refreshed (0 open issues and pull requests, default branch 2026-11-26).
 - 2026-12-01 - v7.1.0 (2026-11-29) replaced the per-call Python hook subprocesses with the standalone `vestige-hook` native Rust binary across all 24 host hook integrations (hook preflight and `memory_hook` latency cut 3.6 to 19.3 times per the changelog), the README was rewritten as a memory-server page with the firewall framing gone, and the operator-lite README that carried the 42-rule table and the replay command was removed from the default branch, so the gate description now follows docs/REFERENCE.md (Operator Lite 0.3.10 with 30 rules, the 102-rule Operator gate) and the vestige-init README; the dead citation replaced, the releases reference moved to v7.1.0, and the default branch's latest commit now 2026-11-30.
 - 2026-12-03 - No release past v7.1.0; the default branch pushed 2026-12-03 with the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line; the counters refreshed (4 open issues as of 2026-12-03).
+- 2026-12-09 - v7.2.0 (2026-12-09) lands mandatory DecisionWhy with offline counterfactual blocking of previously rejected alternatives, closes nine audit bypasses, wires SubagentStop quarantine across the runtime adapters, and ships zero-nudge hard gates beside an optional SEED guard provider; enforcement surface grows again, the seat stays with the fit watch open, and the counters refreshed (27 open issues, pushed 2026-12-09).
 
 ## See also
 

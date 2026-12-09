@@ -1,7 +1,7 @@
 ---
 title: OpenConnector
 created: 2026-12-01
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agent-governance, auth-gateway, mcp, integration, access-control]
 readability: 3
@@ -22,7 +22,7 @@ The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, 
 
 ## Status
 
-Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 4 open issues and pull requests as of 2026-12-07 (3 issues and 1 pull request by the search API, down from 9 on 2026-12-05), and the default branch's newest commit on 2026-12-07 (an Argo CD log filter fix letting a search pass the response limit, #1038, after the 2026-12-05 star history refresh and the 2026-12-03 provider fix correcting Dropbox uploads and Doubao speech-to-text results), with the release train holding at v1.11.0 (2026-11-27).
+Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 9 open issues and pull requests as of 2026-12-09 (6 issues and 3 pull requests by the search API, after 4 on 2026-12-07 and 9 on 2026-12-05), and the default branch's newest commit on 2026-12-09 (a Figma migration of project actions to v2 folder endpoints, #1060, after the Argo CD log filter fix of 2026-12-07 and the 2026-12-05 star history refresh and the 2026-12-03 provider fix correcting Dropbox uploads and Doubao speech-to-text results), with the release train holding at v1.11.0 (2026-11-27).
 v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
 The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
 

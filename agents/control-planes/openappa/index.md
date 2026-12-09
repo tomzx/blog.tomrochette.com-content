@@ -1,7 +1,7 @@
 ---
 title: OpenAPPA
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label 
 
 ## Status
 
-Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-06 (its newest commit a CI step starting the Issue Triage agent when an issue opens, #1072) and the repository 2026-12-07 off it, with 36 open issues and pull requests (7 issues by the search API) as of 2026-12-07, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
+Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-08 (its newest commit a release-please workflow file bump), with 36 open issues and pull requests (7 issues by the search API) as of 2026-12-07, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&theme=dark&legend=top-left" />

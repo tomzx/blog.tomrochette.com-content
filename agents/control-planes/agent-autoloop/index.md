@@ -1,7 +1,7 @@
 ---
 title: Agent Autoloop
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, scheduling, approvals, event-sourcing, cli-agents, open-source]
 readability: 3
@@ -24,8 +24,8 @@ It is made by KKKKhazix (the copyright line reads 数字生命卡兹克), docume
 
 ## Status
 
-Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-07 (the review.command risk-level deprecation, #483), and v1.12.0 (2026-12-07) the latest of 44 releases since v1.0.0 (2026-11-03), with v1.11.0 through v1.12.0 shipped between 2026-11-30 and 2026-12-07.
-Issues read 0 open and 95 closed as of 2026-12-07 by the search API, with 5 open pull requests beside them.
+Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-09, and v1.12.2 (2026-12-09) the latest of 46 releases since v1.0.0 (2026-11-03), with v1.12.1 (2026-12-08, the kernel reading a Codex usage-limit error's recovery time and holding that agent's dispatch until it passes, one notification card instead of hourly failed rounds) and v1.12.2 (2026-12-09, an agent in rules.json able to name fallback agents that take its work while it is limited, each fallback running with its own permissions, model, and program) shipping limit-aware dispatch after v1.12.0 (2026-12-07).
+Issues read 1 open as of 2026-12-09 by the search API, with 1 open pull request beside them (0 issues and 5 pull requests on 2026-12-07).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KKKKhazix/agent-autoloop&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,7 @@ I read 7,142 stars in four weeks beside zero Hacker News stories as a maker-audi
 
 - The dispatch boundary holds without trusting the agent: only `rules.json` chooses the agent, the directory, the skill, and the access level, event-carried `cwd`, `agent`, and `access` fields are rejected, and text from an issue title or body is filed as material instead of spliced into the prompt.
 - The hop circuit breaker is kernel-enforced: an agent-returned event can dispatch more agents, the hop count keeps growing across human questions and scheduled follow-ups, the agent cannot reset it, and past 8 hops the kernel records the event, stops dispatching, and sends a notice card.
+- Limit-aware dispatch (since v1.12.1): a usage-limited agent's pending work waits out the provider's stated recovery time or routes to a named fallback agent with its own permissions, model, and program (v1.12.2).
 - Waiting on a person costs nothing: the process exits and the agent holds no session open, so a three-day silence runs no agent process and spends no tokens, and the answer resumes the same conversation.
 - The audit trail answers why: `agent-autoloop why <round>` traces any run's events, rule version, and receipt from the log, and the repository ships the checks behind the claim (a 200,000-step simulation seeded from one number and 1,000 SIGKILL runs).
 - Any CLI that takes a prompt and prints a final reply connects in one line, and the built-in plugins already cover Claude Code, Codex, and anything that speaks ACP.
@@ -80,6 +81,7 @@ Not for teams that need roles and isolation, anyone who needs tool-call-level en
 
 - 2026-12-05 - Created from the coordinator handoff (the agent-clients walk routed it here as the alternative to a harnesses seat), profiling the MIT kernel with its dispatch boundary, zero-cost suspension, and hop circuit breaker, with the cooperative approval gate, the missing isolation, and the maker-audience footprint as the critical angles.
 - 2026-12-07 - Release train moved through v1.11.6 (2026-12-06: conditional GitHub polling in the delivery plugin, draft pull requests marked ready before review by default, an optional low_risk review policy) to v1.12.0 (2026-12-07: delivery review produces a high, medium, low risk list and no longer approves or rejects, the lead developer answering every high and medium finding with a handling line, ordinary changes settling in one round with no third round); the Status counters refreshed to 44 releases and 0 open issues with 5 open pull requests.
+- 2026-12-09 - Volatile refresh: v1.12.1 (2026-12-08) teaches the kernel a usage-limited agent's recovery-time wait and v1.12.2 (2026-12-09) adds fallback-agent dispatch on limits, both governance-material dispatch features; the Status counters refreshed (46 releases, 1 open issue with 1 open pull request).
 
 ## See also
 
