@@ -1,7 +1,7 @@
 ---
 title: Funes
 created: 2026-10-16
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, local-first, mcp, hugging-face]
 readability: 3
@@ -25,7 +25,7 @@ Beyond the four maintained integrations the surfaces are a read-only MCP server 
 ## Status
 
 **Active, young, and moving fast, with adoption that is still mostly repository stars.**
-569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-12-04, Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-05); the star figure keeps its dated baseline).
+569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-12-08, Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-09); the star figure keeps its dated baseline).
 The release train runs weekly: v1.7.0 memories compaction (2026-10-07), v1.8.0 multilingual embedder (2026-10-08), v1.9.0 GPU indexing and host binding (2026-10-14), v1.9.1 (2026-10-20) a small maintenance release, v1.10.0 (2026-11-01), v1.11.0 (2026-11-05), v1.12.0 (2026-11-10), v1.13.0 (2026-11-26), and v1.14.0 (2026-12-01), with dacorvo holding 948 of the 1,007 recorded contributions across thirteen contributors.
 v1.10.0 ships the previously pending work and replaces the legacy BGE reranker with GTE modernbert: the reranker now runs whenever the pool is larger than the requested hits, which under the defaults (k 8, candidates 30) means always, and a memory's prompt language is detected at indexing time, stored, and used as a hint for query language on recall, with no reindex needed but a roughly 600 MB reranker download on first recall.
 Post-release fixes (2026-11-01 and 02) align Hub token discovery with hf-hub's rules (including a blank disable value), keep a first push owed when a memory was emptied since, and read remote row counts off the manifest for status.
@@ -99,6 +99,7 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2026-12-01 - Volatile re-verification: no release after v1.13.0; recorded the pending November 30 default-branch batch (MCP models released after 15 idle minutes, the shared model cache moved out of recall, Metal weights kept once in a GPU buffer); the push date refreshed to 2026-11-30.
 - 2026-12-03 - Recorded v1.14.0 (2026-12-01): native Windows 10 and 11 support with the Claude Code, Codex, and pi integrations installing there, `funes mcp` releasing the embedder and reranker after 15 idle minutes, `funes bind` checking a memory before binding, and `funes add` on a bound host refusing any memory but the bound one (no reindex); the November 30 pending batch is marked shipped; recorded the pending December 2 default-branch batch (the operating system in the Hub User-Agent, dropped under `DO_NOT_TRACK`, and the MCP server asking the agent to recall the user's guidelines before a new action); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Volatile re-verification: no release after v1.14.0; recorded the pending December 3-to-4 default-branch batch (recall-eval benchmark refactors, a use case required in pull requests, agy among the maintained agents with a nightly run, and the recall header fix); the push date refreshed to 2026-12-04.
+- 2026-12-09 - Volatile re-verification: no release after v1.14.0; recorded the pending December 7-to-8 default-branch batch (`funes export` reconstructing sessions into ATIF v1.7 trajectories with one agent step per response, `scan_chunks` and `chunk::unrender`, the working directory stored in chunks.lance beside tool_use_id and the model and is_error turn fields, and `--repo` matching a session's every turn); the push date refreshed to 2026-12-08.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-07, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-07).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-09, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -55,6 +55,7 @@ Development and writing are both active: the documentation site and the project 
 The Hacker News record is a single 2-point thread from March 2026, so a 39k-star repository in nine months ran on trend cycles and ByteDance's ecosystem rather than public scrutiny.
 
 Latest release v0.5.8 (December 7, PyPI in sync at 0.5.8 as of 2026-12-07, with cli 0.5.5 and python-sdk 0.1.23 as same-day release objects carrying no notes, openviking-sdk on PyPI in sync at 0.1.23 as of 2026-12-07) is the newest release object after react@0.4.0: Studio lists gateway upstreams in selection order with opt-in `failover` to the next upstream on a connection failure, 402, 429, 5xx, or specified 403 codes before any client response begins (only Messages, Chat Completions, and Responses requests fail over, and timeouts and tool continuations are never retried) and per-model `prices` that turn per-call usage into cost estimates with `request_log_limit` defaulting to 10000; OVPack `export`, `backup`, `import`, and `restore` stream end to end with v3 multi-part bundles (`--max-part-size` writes a `manifest.json` plus `part-0001.ovpack` directory, and the PR's 300 × 1MB backup measured CLI peak memory at about 31 MB instead of about 703 MB); and every agent plugin shares one capture, commit, recall, offline-queue, and session-start flow, with GitHub Copilot CLI added through `--harness copilot`. The default branch moved on after it (December 7, unreleased, 11 commits past the tag): pgvector collection locks avoided during HNSW index checks with write capacity reserved, scheduled tasks owned by compile, memory URIs unified to underscores, a BrowseComp-Plus RAG evaluation adapter, and telemetry operation summaries backfilled.
+OpenViking SuperAgent 0.5.8-final-preview (December 9) followed as the superagent line's release beside v0.5.8, and the default branch moved on again (December 8 to 9, unreleased): sibling memory directories consolidate during session commits, grep gains adapter-based full-text search with a strict mode, binary files are intercepted on the read API and MCP with a download hint, the OpenClaw, Hermes, and Magpie plugins converge on the shared flow, path-lock heartbeats keep running across stalled owners with orphaned local handoffs abandoned, ragfs gains an opt-in stat metadata refresh, the `/api/v1/fs` path and vector-store batch writes get an I/O pass, the README publishes DolphinBench results, and the ov-install setup helper is removed.
 
 ## Strengths
 
@@ -133,6 +134,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-07 - Recorded v0.5.8 (December 7, PyPI in sync at 0.5.8, with cli 0.5.5 and python-sdk 0.1.23 as same-day release objects without notes, openviking-sdk on PyPI in sync at 0.1.23): gateway upstream order, failover, and per-model cost estimates, streaming OVPack export and import with v3 multi-part bundles (CLI peak memory about 31 MB instead of 703 MB on a 300 × 1MB backup), and every agent plugin on one shared flow with GitHub Copilot CLI added through `--harness copilot`; recorded the pending December 7 batch (11 commits: pgvector lock and write-capacity fixes, scheduled-task ownership in compile, whitespace URIs unified to underscores, a BrowseComp-Plus RAG evaluation adapter); the push date refreshed to 2026-12-07.
 - 2026-12-07 - Rotation claim-level re-read: the README's viking:// model, context layers, and deployment paths, the documentation index's host list, the 323-location sitemap, LICENSING.md, the single Hacker News thread, and both PyPI records re-read unchanged (openviking 0.5.8 and openviking-sdk 0.1.23, Apache-2.0); recorded the README's commercial-editions section (Volcano Engine's Managed SaaS with Personal and Enterprise plans, BytePlus hosting in Asia Pacific), unrecorded until now, in What it is, Pricing, and the matrix pricing cell, with the plan prices left unread this run.
 - 2026-12-07 - Read the service documentation's billing page: Volcano Engine's Managed SaaS prices Personal at 0.01 RMB an hour below 40,000 files with the first 50 files of each database free and Enterprise at 0.05 RMB an hour below 200,000 files with no free allowance, billed hourly post-paid in RMB or against an AgentPlan subscription's AFP quota (5 and 25 AFP an hour as the starting rates); the Pricing section states them, the Price history table is seeded with this first reading, the matrix pricing cell follows, a Cautions bullet records the automatic hourly billing and the AgentPlan shutoff, and both documentation pages are cited.
+- 2026-12-09 - Recorded OpenViking SuperAgent 0.5.8-final-preview (December 9) and the pending December 8-to-9 default-branch batch (sibling memory directories consolidated during session commits, adapter-based full-text grep search with strict mode, binary files intercepted on read and MCP with a download hint, the OpenClaw, Hermes, and Magpie plugins converged on the shared flow, path-lock heartbeat and orphaned-handoff fixes, the ragfs opt-in stat metadata refresh, the fs and vector-batch I/O pass, and the README publishing DolphinBench results); the push date refreshed to 2026-12-09.
 
 ## See also
 

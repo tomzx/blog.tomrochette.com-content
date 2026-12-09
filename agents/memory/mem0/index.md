@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -98,6 +98,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable, the HN thread on a second attempt), no facts changed (the pricing FAQ's 50,000-adds/10,000-retrievals BYOK limits and the no-longer-sold Starter and Pro wording unchanged, DolphinBench's harness still dormant); the only default-branch commit since the last verification is the November 18 reasoning-model classification fix treating bare gpt-5-* and gpt-6* ids as reasoning models, with no release after ts-v3.3.1.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); the pricing page served its plans only in the JSON-LD structured data on this fetch (Hobby $0, Starter $19, Pro $249, unchanged) with the visible text not rendering, so the pricing FAQ's BYOK figures stay on their 2026-11-20 reading; recorded the November 23-to-27 default-branch movement as Dependabot security sweeps and a README update with no release after v2.2.1 and ts-v3.3.1.
 - 2026-12-05 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1 and no default-branch commit since 2026-11-27 (the pushed_at movement to 2026-12-04 is side branches); the push date refreshed.
+- 2026-12-09 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1; the default branch's only movement since 2026-11-27 is a platform-docs commit documenting that search hides superseded memories by default (#8215); the push date refreshed.
 
 ## See also
 

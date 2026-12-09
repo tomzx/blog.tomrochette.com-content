@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 ## Status
 
 **Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-05, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
+4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-08, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-11-29 - Recorded the release train resuming: npm moved from 1.3.3 to 2.1.0 on November 26, and the v2.0.1 GitHub release (published November 28) carries the MCP STDIO and PostgreSQL fixes, temporal graph MCP tools, the Supermemory v3 migration, MiniMax, and the Docker and dashboard repairs; the frozen-at-1.3.3 claims in What it is, Status, Cautions, and References corrected; the PyPI `longmemory-sdk` 404 re-confirmed; the push date refreshed to 2026-11-28.
 - 2026-12-01 - Volatile re-verification: no release after v2.0.1; recorded the pending November 30-to-December 1 default-branch batch (project state serialized across writes and reused across control-mode MCP requests, skill and asset writes embedded before their turn, conflicting event reuse rejected with the summary, timeline, and Hopfield behavior aligned, a failed connector sync recorded, the findable-memories fix merged as #224); the push date refreshed to 2026-12-01.
 - 2026-12-05 - Volatile re-verification: no release after v2.0.1; recorded the pending December 1-to-5 default-branch batch (dashboard paging and compact timeline data, and #244, fix(dashboard): fetch filtered timeline pages and summaries); the push date refreshed to 2026-12-05.
+- 2026-12-09 - Volatile re-verification: no release after v2.0.1; recorded the pending December 7-to-8 default-branch batch (project conflicts bounded and managed, fixed context fields held within the token budget (#248), and npm trusted publishing prepared); the push date refreshed to 2026-12-08.
 
 ## See also
 

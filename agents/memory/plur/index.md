@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-07 (the default branch's newest commit is the December 3 v0.24.1 release), Apache-2.0, as of 2026-12-07 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-08 (the default branch's newest commit is the December 8 v0.25.0 release), Apache-2.0, as of 2026-12-09 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ v0.23.1 (November 18 as a tag, published as a GitHub release and on npm on Novem
 v0.24.0 (November 30, with @plur-ai/core in sync at 0.24.0): agents get the memories recall finds, so what an agent is given at the start of a prompt is recall's own ranking (the memory `plur recall` would surface), injection follows that ranking, feedback reorders recall, pins from other projects and spaces stay out, and `plur pin` manages pins, measured on a 14,000-memory test store.
 v0.24.1 (December 3) makes PLUR a Claude Desktop extension with a one-file install, sign-in with the server URL, and the same pins in every harness: the default `injection_budget` is 4,000 tokens (it was 2,000), defined once in core (`DEFAULT_INJECTION_BUDGET`) so every harness injects with the configured budget and the hard-coded 2,000 and 3,000 budgets are gone, and DeepSeek Harness 0.2 and a new Hermes release join the supported hosts.
 The default branch moved on after v0.24.0 (November 30 to December 3) and shipped as v0.24.1 (December 3): a legacy entry that stays never holds the new key after sign-in, the planted evals re-anchored, adapter parity work, the reranker scoring in micro-batches under a 1024-token cap (#2007, the out-of-memory fix), write scopes following core's shared scope-name rule, headless memory turned on by a workspace `.plur.yaml` or a pre-written folder map while undecided folders stay off, path-store registration from an agent reserved for the owner, and the pin-marker lock wait always ending.
+v0.25.0 (December 8, npm in sync at 0.25.0) consolidates the package line into one `@plur-ai/plur` package (the old `@plur-ai/cli` and `@plur-ai/mcp` keep working in this release, and npm lets only one own the `plur` command), ships Extensions for plugging in your own workflows, hooks on every save and search, and a ten-times-smaller install, and makes `plur init` install the embedding library, so an install that skips it searches by keyword only; the release notes also tell shared-repository sync users that earlier versions sent session summaries (take yours out with `plur sync --remove-notes`), make unknown or value-less flags exit 1, and require `plur remote --url` to run in a terminal or carry the folder question's nonce.
 Its headline benchmark claims (full LongMemEval-S recall at 97.6 percent with a reranker, and Haiku with PLUR beating Opus without it at roughly ten times less cost) are self-published, with the harness public at plur-ai/plur-bench, a pinned corpus, and reproduction explicitly invited, but I found no independent reproduction or coverage of the project as of 2026-10-14.
 The README has since broadened in three directions worth knowing before adopting: the benchmark page now reports answer accuracy separately from retrieval (60.5 percent end to end with the reranker stack, 52.0 for dumping full context, 5.5 with no memory, LLM-judged, still self-run), every engram carries an actor stamp in `provenance.origin` so a shared store shows who wrote each record, and indexing tiers by store size (plain YAML under 5,000 engrams, embedded Postgres from 5,000, a Postgres server beyond), with the caveat that the Postgres tier holds no embeddings, so semantic recall there scores in memory.
 The engram specification is at v2.1 (March 2026) and now defines optional temporal validity windows (`valid_from`, `valid_until`) for time-scoped queries and expiration, typed entity references, episodic emotional weight, usage hit/miss tracking, and append-only episode records beside the engrams.
@@ -90,6 +91,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-03 - Volatile re-verification: no release after v0.24.0 (a 0.24.1 changelog is drafted on the default branch); recorded the pending December 2-to-3 default-branch batch (the reranker micro-batching under a 1024-token cap, shared scope names for write scopes, headless memory through a workspace `.plur.yaml` or folder map with undecided folders off, owner-only path-store registration, and the pin-marker lock wait always ending); the pricing page at plur.ai still answers 404; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Recorded v0.24.1 (December 3): PLUR as a Claude Desktop extension, one `injection_budget` default of 4,000 tokens (was 2,000) shared by every harness, DeepSeek Harness 0.2, and a new Hermes release, with the December 2-to-3 default-branch batch shipping as the release; the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: the releases endpoint still reads v0.24.1 (December 3) as the latest release and the compare API shows no commit after its tag, so the pushed_at movement to 2026-12-07 is side branches; the push date refreshed.
+- 2026-12-09 - Recorded v0.25.0 (December 8, npm in sync at 0.25.0): the package line consolidated into one `@plur-ai/plur` package, Extensions for plug-in workflows, hooks on every save and search, a ten-times-smaller install, and `plur init` installing the embedding library (keyword-only search until it runs), with the shared-repository disclosure that earlier versions sent session summaries; the push date refreshed to 2026-12-08.
 
 ## See also
 

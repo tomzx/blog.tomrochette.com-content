@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-06, stars as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-09, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&theme=dark&legend=top-left" />
@@ -116,6 +116,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-12-03 - Recorded v1.3.1 (December 2) and the org move: the repository now lives at hindsightai/hindsight (the vectorize-io address redirects) and the web addresses cut over to hindsight.ai on December 1, so the chart, the pricing links, and the References follow the new names; the release's knowledge-bank rerank option, the Hermes page tools, per-chat settings, and pre-compress checkpoint, retain's decision-versus-preference split, and `proof_count` recorded; the pricing page read at its new address states $5 of free credit for new accounts again (new Price history row); repaired the Status lead, which still named v1.3.0 as the latest release; the push date refreshed to 2026-12-02.
 - 2026-12-04 - Reference repointed to the npm client's current name: @vectorize-io/hindsight-client, the name the README's install line carries, at 1.3.1 (published 2026-12-02) with 297,829 trailing-month downloads (2026-11-03 to 2026-12-02); the @hindsightai/hindsight-client name the line cited answers package not found as of 2026-12-04.
 - 2026-12-07 - Volatile re-verification: no release after v1.3.1 (PyPI in sync at 1.3.1); recorded the pending December 2-to-4 batch (the HindsightMemory capability for pydantic-ai with Pydantic AI 2.x support and the pydantic-ai companion v0.5.0, keyset pagination for the memory scan and cursor walks for banks, observations, and documents, retain appends re-cutting only the last chunk, reflect leaving recall out when the call does not offer it); the push date refreshed to 2026-12-06.
+- 2026-12-09 - Volatile re-verification: no release after v1.3.1 (PyPI in sync at 1.3.1); recorded the pending December 7-to-8 batch (a `search_mental_models` MCP tool, recall contexts sent once per fact instead of on every fact, wordless queries finding nothing instead of failing, the default bank template applied whatever write creates the bank, concurrent retains taking shared rows in id order so they stop deadlocking, Ollama's native image format with its context overflow treated as an overflow, and repair-knowledge-bank moving stored passages onto the configured backends); the push date refreshed to 2026-12-09.
 
 ## See also
 

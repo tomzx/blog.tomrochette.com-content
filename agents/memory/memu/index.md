@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -112,6 +112,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-11-29 - Volatile re-verification: the pushed_at movement to 2026-11-29 resolved to side branches with the default branch unchanged since the recorded November 27 batch; no release after v1.5.1, and the push date refreshed.
 - 2026-12-01 - Volatile re-verification: no release after v1.5.1; recorded the pending November 30-to-December 1 default-branch batch (recall delivered before generation without extra turns on Pi, the Windows bridging wrapper surviving agent stderr, the checks run on the checker runners); the push date refreshed to 2026-12-01.
 - 2026-12-07 - Volatile re-verification: no release after v1.5.1 and no default-branch commit since the recorded December 1 batch (the pushed_at movement to 2026-12-07 is side branches); the push date refreshed.
+- 2026-12-09 - Volatile re-verification: no release after v1.5.1; recorded the pending December 7-to-9 default-branch batch (incomplete JSONL transcript records deferred, non-Markdown files ignored in recall commits, Codex user records with non-string content text kept, and bilingual docs-site retrieval guides); the push date refreshed to 2026-12-09.
 
 ## See also
 

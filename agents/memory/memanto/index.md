@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 ## Status
 
 **Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-04 (the default branch moved December 1 to 3 past the November 26 release, and v0.3.3 followed on December 3), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-05).
+2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-08 (the default branch moved December 7 to 8 past the December 3 release), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
@@ -99,6 +99,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-01 - Volatile re-verification: no release after v0.3.2 and no default-branch commit since the November 26 release (the pushed_at movement to 2026-11-30 is side branches); the push date refreshed.
 - 2026-12-03 - Volatile re-verification: no release after v0.3.2; recorded the pending December 1-to-2 default-branch batch (the Python, TypeScript, and Go SDKs and the MCP server at 0.1.6 moved to hosted Memanto); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Recorded v0.3.3 (December 3): the Python, TypeScript, and Go SDKs on Memanto Cloud with the local fallbacks kept, and `memanto-mcp` 0.1.6 and `claudecode-memanto` 0.1.3 following with the hosted MCP endpoint listed in `server.json`; the definition's named CLI list refreshed to the README's current thirteen connect targets (the count unchanged, Gemini CLI and Roo out, Devin Desktop, Kimi Code, and Pi in); the license re-read as Apache-2.0 after the README and license cleanup (#2166); the push date refreshed to 2026-12-04.
+- 2026-12-09 - Volatile re-verification: no release after v0.3.3; the December 7 default-branch batch is docs-only (a security policy and a DolphinBench note) beside a prior-contributor credit; the push date refreshed to 2026-12-08.
 
 ## See also
 

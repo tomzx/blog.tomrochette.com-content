@@ -1,0 +1,87 @@
+---
+title: MemoSync
+created: 2026-12-09
+updated: 2026-12-09
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
+readability: 3
+audience_notes: >
+  Engineers who run Claude Code, Codex, Pi, or OpenCode and want to see and steer what the
+  agent remembers instead of trusting the store, profiled against the capture plugins and
+  the file conventions.
+  Assumes you know what CLAUDE.md and a coding-agent session are.
+---
+
+MemoSync is SLEEPYBQ's MIT-licensed local desktop workbench that puts a coding agent's memory on screen: every memory change the agent proposes waits for your review before the next turn, you confirm the working set the agent starts with, the agent's replies cite the memories they use, and a separate post-turn audit reports what was followed and what was ignored.
+
+**Its bet is that the missing layer in agent memory is metamemory, the developer's own monitoring and control of what the agent keeps and uses, so a memory write becomes a reviewed decision and every turn ends with a verdict on whether the memory actually shaped the work.**
+
+## What it is
+
+A local desktop app (Bun 1.3.5 or newer) with plugins for Claude Code, Codex, Pi, and OpenCode, from an independent developer, with no hosted tier and no account.
+Memory is a set of short items, each carrying a scope (personal, project, or session), a version, and a history, and the same item shows up at four points in a turn.
+Before a turn, MemoSync shows proposed changes in three groups (new candidates from the last exchange and what the agent actually did, transfers from other projects rewritten in general terms then adapted with all versions shown side by side, and fixes to stale, conflicting, or duplicated items), and nothing reaches the store until you accept, edit, rescope, or dismiss it.
+You then confirm the Working Memory list for the turn (each row says how the agent intends to use it), replies cite the items they apply (`M-07`-style) with a Stop action that resumes the agent from the sentence where you interrupted after saving your correction, and a post-turn audit rates every selected item violated, shaped, not applicable, or no visible effect, naming whether the audit found it or the agent reported it, with an enforce-this-next-run switch for violated items.
+The Memory Board holds the whole library as a graph or a board with per-scope columns, keeps a Markdown copy of memory files for other tools, and imports an existing `CLAUDE.md` as review candidates; an Automatic mode hands memory back to the agent for turns that do not need the supervision.
+Releases ship through a verified in-app updater (checksum-checked, installed only after you confirm, nothing automatic) since v0.47.0.
+
+## Status
+
+**Young, independent, and invisible outside its own listings.**
+450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-11-30, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), and v0.47.0 (November 25).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&legend=top-left" />
+</picture>
+
+An exact-phrase Hacker News search returns no thread as of 2026-12-09, and I found no independent writeup, so the stars in three months rest on curated-list placements (five awesome-list badges on the README, including the Awesome-Agent-Memory list that surfaced this note) and the project's arXiv paper, "MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts" (2611.24165), which formalizes the review-and-audit loop the app implements.
+
+## Strengths
+
+- **The review gate is the actual product**: no memory write lands unreviewed, which is the governed-memory answer to the capture-everything plugins and the first one in this category built as a UI rather than a pipeline.
+- The post-turn audit closes the loop capture plugins leave open: verdicts name where the memory was used, catch violations the agent never cited, and can force a violated item into the next turn's working set.
+- Cross-project transfer is honest about its mechanism: the rule is rewritten in general terms, adapted to the new project, and all three versions are shown side by side before adoption.
+- The supervised loop and the audit are the two halves of one design, with citations explicitly labeled as what the agent says it used rather than proof.
+
+## Cautions
+
+- **The audit is a model judgment and the README says so**: a wrong verdict is still a verdict, and the post-turn pass reads the whole exchange with your model's bill.
+- Four hosts only (Claude Code, Codex, Pi, OpenCode), so the rest of the harness landscape gets nothing, and the verified end-to-end path is the app's own.
+- The supervised loop is a per-turn attention cost, which is why Automatic mode exists; the default experience asks decisions of you that capture plugins never do.
+- Bus factor of one, first release September 2026, 0.x versioning, and no independent coverage or evaluation of any kind as of 2026-12-09.
+
+## Pricing
+
+Pricing does not apply: the workbench is free and MIT, fully local, with no hosted tier or paid plan found on the site as of 2026-12-09.
+
+## Compared to
+
+- [claude-mem](../claude-mem/index.md): the automation-first capture plugin that compresses and reinjects without asking; choose claude-mem when memory should run itself, MemoSync when every write should be a decision you made.
+- [File-based agent memory](../file-based-agent-memory/index.md): the convention MemoSync imports (`CLAUDE.md` becomes review candidates) and mirrors (memory files stay readable by other tools); files remain the zero-tool default MemoSync wraps with a review surface.
+- [Operator Memory](../operator-memory/index.md): the other workbench-style member, but over living documentation instead of memory items; both put the agent's writes in front of a human, MemoSync audits whether they were followed.
+
+## Bottom line
+
+**Recommended for Claude Code, Codex, Pi, or OpenCode users who do not trust agent-managed memory unreviewed and will pay a per-turn attention cost for the audit trail.**
+Not for anyone who wants memory invisible (Automatic mode or the capture plugins serve better), for hosts outside the four, or for teams needing multi-user memory.
+
+## Changes
+
+- 2026-12-09 - Created from the 2026-12-09 Awesome-Agent-Memory entrant scan, with the review-gate-plus-post-turn-audit loop recorded as the differentiator and the missing independent footprint recorded as the critical angle.
+
+## See also
+
+- [claude-mem](../claude-mem/index.md) - the automation-first capture plugin MemoSync's review gate answers
+- [File-based agent memory](../file-based-agent-memory/index.md) - the convention MemoSync imports and mirrors
+- [Operator Memory](../operator-memory/index.md) - the other workbench-style memory member, over documentation instead of memory items
+- [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
+
+## References
+
+- https://github.com/SLEEPYBQ/MemoSync - repository, MIT, 450 stars, created 2026-09-05, pushed 2026-11-30 (GitHub API, as of 2026-12-09), with the README's four-step metamemory loop, scopes, Memory Board, CLAUDE.md import, and Automatic mode
+- https://memosync.cc/ - the product site: positioning and the see-decide-check description (fetched 2026-12-09)
+- https://arxiv.org/abs/2611.24165 - the paper "MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts", the formalization behind the loop
+- https://api.github.com/repos/SLEEPYBQ/MemoSync/releases - the release train v0.45.0 through v0.47.0, v0.47.0 carrying the checksum-verified in-app updater
+- https://hn.algolia.com/api/v1/search?query=%22memosync%22&tags=story - the footprint scan finding no thread (2026-12-09), the missing-coverage record

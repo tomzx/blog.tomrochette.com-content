@@ -1,7 +1,7 @@
 ---
 title: OKF Agent Memory
 created: 2026-10-17
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, okf, git-native, go, mcp]
 readability: 3
@@ -49,7 +49,7 @@ The launch thread's engagement is measurable but shallow per comment (81 points,
 - **Every performance claim is latency-side and self-published**: sub-300-microsecond search says nothing about retrieval quality, and the thread's direct question about recall benchmarks drew no answer, so there is zero evidence the bundle surfaces the right knowledge.
 - The ripgrep-equivalence objection stands unanswered: an agent that reads markdown and greps it, plus an index it maintains, reproduces much of this design with no new tool, so the delta over [File-based agent memory](../file-based-agent-memory/index.md) is the format and the tooling, not the capability.
 - Adherence is the open risk the thread named: a third-party store competes with harness-native memory features (Codex's Astra, Claude Code's auto memory) that the model may prefer, and nothing published measures which one the agent actually uses.
-- Young org (created 2026-09-05) with the OKF ecosystem still nascent: the two sibling implementations (mcp-memory, dormant since 2026-08-30 at 218 stars; Kage, 3-to-4-point threads) show the format has traction and no second healthy implementation, and the first delivery-side adoption is authoring tooling, not memory (scaccogatto/okf-skills, 417 stars as of 2026-10-17, the OKF toolkit that authors, validates, and visualizes bundles as Claude Code skills).
+- Young org (created 2026-09-05) with the OKF ecosystem still nascent: the sibling implementations (mcp-memory, dormant since 2026-08-30 at 218 stars; Kage, 3-to-4-point threads; knaisoma/data-olympus, 31 stars as of 2026-12-09, a governance-grade OKF-compatible knowledge-base format with a single-writer MCP server and CLI in pre-release) show the format has traction and no second healthy implementation, and the first delivery-side adoption is authoring tooling, not memory (scaccogatto/okf-skills, 417 stars as of 2026-10-17, the OKF toolkit that authors, validates, and visualizes bundles as Claude Code skills).
 - The first engine-side adoption landed 2026-11-20 from outside this category: Hindsight's Observation Tree (v1.2.2) exports a bank's observations as an Open Knowledge Format bundle of markdown files, making Vectorize's memory engine an OKF producer rather than a rival store.
 
 ## Pricing
@@ -81,6 +81,7 @@ Not for cross-user or cross-app memory (one repo bundle, no multi-user API), and
 - 2026-11-20 - Added Hindsight's Observation Tree (v1.2.2, 2026-11-19) to the ecosystem caution as the format's first engine-side adoption: Vectorize's Hindsight memory engine now exports a bank's observations as an OKF bundle of markdown files; sighted through the Hindsight volatile pass, sourced from its v1.2.2 release notes.
 - 2026-11-22 - Rotation re-verification with every cited URL re-fetched live (repository API and README, the docs site, the upstream OKF spec, the Agent Action Grammar RFC, the releases endpoint, both HN threads, the second implementation, and the okf-skills toolkit), then recorded v0.9.0 (November 21): full OKF v0.3 conformance with breaking trust-tier semantics (only current verifications qualify for active trust tiers) and file-relative path resolution for v0.3 bundles, programmatic write protection, time-range change queries, the `stale_after` lifecycle gap closed, and optional git-freshness and code-drift signals; the version fact moved through the intro, What-it-is, and Status (the upstream spec and the README badge still read v0.2, the v0.3 conformance running on the project's own suite), and the push date refreshed to 2026-11-21.
 - 2026-11-29 - Recorded v0.9.1 (November 29): the CommonMark angle-bracket link and OKF v0.3 §6 external-path conformance fixes for the two regressions v0.9.0 introduced, with the Go dependency bumps; the push date refreshed to 2026-11-29; the upstream spec re-read at Version 0.2.
+- 2026-12-09 - The OKF-implementation family grew a third member: knaisoma/data-olympus (31 stars as of 2026-12-09, pre-release), a governance-grade OKF-compatible knowledge-base format with a single-writer MCP server and CLI, folded into the ecosystem caution as evidence beside mcp-memory and Kage per the standing fold-in ruling.
 
 ## See also
 
