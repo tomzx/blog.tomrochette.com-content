@@ -1,7 +1,7 @@
 ---
 title: Bullet
 created: 2026-08-30
-updated: 2026-12-03
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, model-routing, benchmarks]
 readability: 3
@@ -81,6 +81,7 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - 2026-11-15 - Rotation re-verification, re-fetching every cited reference (all live, the benchmark page re-read unchanged): v1.4.23 remains the newest build on both channels, the free, no-subscriptions site claim re-confirmed, and the download windows refreshed (monthly 154 to 144, weekly 19 to 28 on shifted windows).
 - 2026-11-21 - Rotation re-verification, re-fetching every cited reference (all live, the benchmark page re-read unchanged at 479/500, 119 s, $0.73): v1.4.23 remains the newest build on both channels, the free, no-subscriptions site claim re-confirmed, and the download windows refreshed (monthly 144 to 142, weekly 28 to 33 on shifted windows).
 - 2026-12-03 - Rotation re-verification, re-fetching every cited reference (all live, the benchmark page re-read unchanged at 479/500, 119 s, $0.73): v1.4.23 remains the newest build on both channels, the free, no-subscriptions site claim re-confirmed, and the download windows refreshed (monthly 142 to 144, weekly 33 to 45 on shifted windows).
+- 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): every Reference annotation's figures and claims re-read unchanged (479/500 with the 119-second mean and $0.73 per instance on the benchmark page, the September 22 Jev announcement, YC S26 on the 121-point Launch HN, v1.4.23 still the newest desktop release per the work list's batched API pass); the two npm range windows re-read 147 and 48 against the dated 144 and 45, the known range-recalc drift on fixed windows.
 
 ## See also
 

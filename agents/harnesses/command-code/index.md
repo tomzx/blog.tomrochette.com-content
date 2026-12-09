@@ -1,7 +1,7 @@
 ---
 title: Command Code
 created: 2026-10-05
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, open-models, personalization, closed-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The company raised a $5 million seed led by Tom Preston-Werner, with Amjad Masad
 ## Status
 
 **Active and fast-growing in distribution, with an evidence base that is mostly the vendor's own.**
-The npm package's latest build is 1.93.5 (published November 27, 2026, after 1.92.0 and 1.93.0 on November 20, 1.93.1 and 1.93.2 on November 22, 1.93.3 on November 24, and 1.93.4 on November 25, taking 1.91.1 from November 18 through seven more builds), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 247,598 downloads in the month of October 24 to November 23 (as of 2026-11-29, read through a dated-range query).
+The npm package's latest build is 1.96.1 (published December 8, 2026, after 1.96.0 on December 7, 1.95.0 on December 4, 1.94.0 on December 2, and 1.93.6 on November 30, taking 1.93.5 from November 27 through five more builds), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 270,602 downloads in the month of November 9 to December 9 (as of 2026-12-09, read through a dated-range query).
 The `CommandCodeAI/command-code` repository has 4,132 stars as of 2026-10-15 (GitHub API) but hosts issues only: no source, no license, the client is closed.
 
 <picture>
@@ -95,6 +95,7 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - 2026-11-14 - Recorded the npm train reaching 1.89.1 (published November 13) after 1.89.0 the same day, and refreshed the monthly download window to 196,115 (October 15 to November 14, range query).
 - 2026-11-19 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.91.1 (published November 18) after 1.89.2, 1.89.3, 1.90.0, 1.90.1, and 1.91.0, and refreshed the monthly download window to 217,553 (October 20 to November 19, range query).
 - 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.93.5 (published November 27) after 1.92.0 and 1.93.0 (November 20), 1.93.1 and 1.93.2 (November 22), 1.93.3 (November 24), and 1.93.4 (November 25), refreshed the monthly download window to 247,598 (October 24 to November 23, range query), and noted the default branch's one commit since the last check (the clacketier mods-registry addition, #1181).
+- 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.96.1 (published December 8) after 1.96.0, 1.95.0, 1.94.0, and 1.93.6, and refreshed the monthly download window to 270,602 (November 9 to December 9, range query); the changelog's release counter and its 1.79.2 entries ride a JS payload the fetch could not re-read this run.
 
 ## See also
 
@@ -108,8 +109,8 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - https://commandcode.ai/ - product surface, taste-1 claims, company positioning, and the $5M seed line (fetched 2026-10-05)
 - https://commandcode.ai/pricing - plan ladder, credits, Provider API plan, and Teams pricing, as of 2026-10-30 (GOAT and Pro credit grants raised)
 - https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model
-- https://registry.npmjs.org/command-code - latest build 1.91.1 published 2026-11-18, package created 2025-08-07 (verified via the registry API, 2026-11-19)
-- https://api.npmjs.org/downloads/point/2026-10-20:2026-11-19/command-code - 217,553 downloads, window October 20 to November 19, as of 2026-11-19 (range query)
+- https://registry.npmjs.org/command-code - latest build 1.96.1 published 2026-12-08, package created 2025-08-07 (verified via the registry API, most recently 2026-12-09)
+- https://api.npmjs.org/downloads/point/2026-11-09:2026-12-09/command-code - 270,602 downloads, window November 9 to December 9, as of 2026-12-09 (range query)
 - https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source and no LICENSE file (re-checked 2026-12-01), as of 2026-10-13 (verified via the GitHub API) <!-- preflight-license: unknown -->
 - https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (fetched 2026-10-05)
 - https://hn.algolia.com/api/v1/items/48031887 - the May 6, 2026 Show HN, 3 points (verified via the Algolia API)

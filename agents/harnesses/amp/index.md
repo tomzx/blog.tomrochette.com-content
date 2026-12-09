@@ -1,7 +1,7 @@
 ---
 title: Amp
 created: 2026-08-22
-updated: 2026-12-03
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, remote-execution, developer-tools]
 readability: 3
@@ -99,6 +99,7 @@ Not for open-source-only teams or anyone metering their own tokens.
 - 2026-11-21 - Rotation re-verification, re-fetching every cited reference (all live): recorded the November 17 Amp for Windows release carrying the desktop app to Windows, and re-verified the tier page unchanged (Hobby free, Individual $20 with 45,000 orb minutes, Teams at no extra charge).
 - 2026-12-01 - The October 10 Use Your Claude Plan announcement page now answers 404, so its reference is dropped and the Claude-plan capability is re-grounded on the pricing page's plan rows ("Use your ChatGPT, Claude & other subs", fetched 2026-12-01).
 - 2026-12-03 - Rotation re-verification, re-fetching every cited reference (all live): recorded the November 21 Puck in the Car release, the December 2 Threads HTTP API (orb threads created, read, and followed up over HTTP), and the December 2 Apple Watch app, and re-verified the tier page unchanged (Hobby free, Individual $20 with 45,000 orb minutes, Teams at no extra charge).
+- 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): every announcement date and rate re-read unchanged (the December 2 Threads API and Apple Watch posts, the November 12 Dial retirement, the b1 and mac rate tables, the December 2, 2025 spinout post), and the manual re-read found the oracle, librarian, and permissions sections gone from the overview page (their subpages 404) while the news page still carries the Librarian and Oracle posts.
 
 ## See also
 
@@ -123,5 +124,5 @@ Not for open-source-only teams or anyone metering their own tokens.
 - https://ampcode.com/news/self-hosted-orbs - the October 22, 2026 announcement opening orb self-hosting
 - https://ampcode.com/news/free-agent - the September 13, 2026 free-with-your-own-compute and expanded-BYOK announcement
 - https://ampcode.com/news/amp-frontier-corporation - the December 2, 2025 spinout announcement
-- https://ampcode.com/manual/ - modes, oracle, librarian, skills, plugins, permissions
+- https://ampcode.com/manual/ - modes and the model selector, subagents, tools, threads, projects, spaces, orbs, boxes, Puck, integrations with plugins and skills, and the CLI reference; the oracle, librarian, and permissions sections the page carried through the 2026-12-03 read are gone from it as of 2026-12-09
 - https://news.ycombinator.com/item?id=46124649 - spinout discussion with praise and cost complaints
