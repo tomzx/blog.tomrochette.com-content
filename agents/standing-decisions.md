@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-09 | orchestration | a stable published between verifications can carry only the pushed signal (agent-orchestrator's v0.15.10 of 2026-12-06, three days after the 2026-12-03 verification), and the work list's last_release value is the presence check that catches it
+- 2026-12-09 | orchestration | atlas's alpha-0.6.0 name was sighted 2026-11-24 while the release list's latest was alpha-0.5.3, and the release object now publishes 2026-12-09 under that name, the agentbox rolling-tag class, so atlas release reads compare publish dates and tag names date nothing
 - 2026-12-09 | sandboxing | a fork note's stalled-parent reference tracks the parent's current train, so a parent release re-reads the fork's Compared-to, Cautions, and Bottom line | greywall's Fence claims still read the parent as quiet when v0.1.68 shipped 2026-12-09, caught in the rotation pass
 - 2026-12-09 | sandboxing | a rc tag and its release object can land the same day, so a no-object claim is written with its reading timestamp and the releases list is re-read before extending it a second day | microsandbox's v0.9.0-rc.2 tag and prerelease object both landed 2026-12-08 (object 16:34 UTC), read this run after the 2026-12-08 pass recorded the tag without an object
 - 2026-12-09 | retrieval | a matrix maintenance cell can lag its own note's volatile update, so the row pass reads each volatile cell against the note's current figure | the RAGFlow Docker pulls cell read 4.1M on 2026-12-09 two days after the note moved to 4.2M

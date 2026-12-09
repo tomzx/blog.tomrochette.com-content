@@ -55,13 +55,14 @@ Zero independent coverage found: a Hacker News story search returns no thread ab
 
 ## Pricing
 
-The self-hosted relay is free under the MIT license, with history, file, and people limits you set yourself, and your agents keep using your own subscriptions (happier.dev plans page, as of 2026-12-05).
+The self-hosted relay is free under the MIT license, with history, file, and people limits you set yourself, and your agents keep using your own subscriptions (happier.dev plans page, as of 2026-12-09).
 A hosted Happier Cloud relay sells plans that buy longer session history.
 Free costs $0 with every feature, sessions kept 60 days after their last activity, up to 50 pins, and subagent transcripts for 7 days.
 Lite costs $2.99 a month for sessions kept 90 days, 100 pins, transcripts for 14 days, and the Supporter Pack.
 Plus costs $6.99 a month for sessions kept a year, 500 pins, transcripts for 30 days, and the Supporter Pack.
 The Supporter Pack costs from $3 monthly or once and adds a supporter number, a pass and badge in the app, and an optional listing on the supporters wall, and Lite on Happier Cloud includes it.
 The page adds that nothing changes until everyone on Happier Cloud has had 30 days' notice in the app.
+The page now also announces Teams, arriving with Happier 0.3: the first three people free, then $10 a person a month, with members of a seat-paying team getting Plus history and every team feature at every size; cloud file storage limits are planned for the same release.
 
 ## Price history
 
@@ -69,7 +70,7 @@ The page adds that nothing changes until everyone on Happier Cloud has had 30 da
 | ---- | ---- | ------ | ------ |
 | 2026-11-01 | self-hosted | no paid tier found at creation; the app free and open source under MIT | https://happier.dev/ |
 | 2026-12-05 | Happier Cloud Free, Lite, Plus | hosted plans listed at Free $0, Lite $2.99 a month, and Plus $6.99 a month, with a Supporter Pack from $3, first seen on the rotation re-fetch | https://happier.dev/plans |
-No paid tier found as of 2026-11-01; you bring your existing agent subscriptions.
+| 2026-12-09 | Teams | announced, not yet live: arriving with Happier 0.3, the first three people free, then $10 a person a month, seats carrying Plus history | https://happier.dev/plans |
 
 ## Compared to
 
@@ -95,6 +96,7 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - 2026-12-03 - Volatile refresh: recorded the v0.2.27 line opening with ui-mobile-v0.2.27 (2026-12-02, the Markdown crash fix folded in) and ui-web-v0.2.27, stack-v0.2.27-preview.1 (2026-12-03) retiring the preview channel, and a v0.2.27 dev nightly, releases the pushed-only signal carried.
 - 2026-12-05 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations through `gh api`); recorded the server-v0.2.28 preview and dev prereleases (2026-12-03) whose notes retire the preview channel (Caution added), npm latest 0.2.26 across 61 versions since 2026-02-13 with October 2026 downloads re-read at 4,234, the README's start-a-session-in-its-own-worktree capability replacing the no-worktree reading, and the Plans page's paid tiers (Happier Cloud Free, Lite $2.99 and Plus $6.99 a month, Supporter Pack from $3) recorded in Pricing, a new Price history table, and the matrix cells.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07).
+- 2026-12-09 - Plans re-read per the coordinator handoff after the v0.2.28 stable move: the Free, Lite, Plus, and Supporter Pack terms stand unchanged since 2026-12-05, and the page now announces Teams (arriving with Happier 0.3, the first three people free, then $10 a person a month, seats carrying Plus history), recorded in Pricing, a Price history row, and the matrix price cell; the stale no-paid-tier line under the table removed.
 
 ## See also
 
@@ -113,4 +115,4 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - https://happier.dev/ - the product site
 - https://docs.happier.dev/releases - the release channels documentation
 - https://hn.algolia.com/api/v1/search?query=happier&tags=story&hitsPerPage=20 - the zero-story Hacker News footprint as of 2026-11-01
-- https://happier.dev/plans - the Happier Cloud Free, Lite, and Plus plans and the Supporter Pack, as of 2026-12-05.
+- https://happier.dev/plans - the Happier Cloud Free, Lite, and Plus plans, the Supporter Pack, and the Teams announcement (arriving with 0.3), as of 2026-12-09.

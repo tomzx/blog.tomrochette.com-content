@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-01
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -32,6 +32,9 @@ Active and growing fast: 9,601 stars in five months (as of 2026-10-15), last pus
 **The pitch widened on 2026-11-20 with the post "Introducing Atlas, the control layer for AI engineering teams": the site now titles Atlas "the AI engineering workspace and control layer for teams", and the post's unit is the team's record (one timeline for Claude Code, Codex, Cursor, and Atlas Agent sessions, shared memory every agent reads before it starts, a knowledge base in progress, merge scans in early access, and AI spend per session, commit, and pull request), a step past the per-agent checkpoint history this note opened on.**
 
 **The identity record moved: the repository transferred from pacifio's personal account into the tryatlas organization between the 2026-11-06 verification and this run, the old path a 301 redirect to tryatlas/atlas.**
+
+As of 2026-12-09 the release line stands at alpha-0.6.0 (2026-12-09, a readable chat permission card and arrow-key message recall, the compare link running from alpha-0.5.3), per the GitHub releases API.
+The section-root pass sighted the alpha-0.6.0 name on 2026-11-24 while the release list's latest was alpha-0.5.3, and the release object now carries a 2026-12-09 created date against a commit cut the same day, the rolling-tag class the AgentBox tray-latest ruling covers: the tag name dates nothing here, and release reads compare publish dates.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tryatlas/atlas&type=date&theme=dark&legend=top-left" />
@@ -104,6 +107,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 - 2026-11-24 - Volatile refresh: Recorded alpha-0.5.3 (2026-11-23, ci:local job placement from a setting, the chat permission card kept small, the Windows MSI signed through SignPath) as the latest release, the push date refreshed to 2026-11-23.
 - 2026-11-24 - Recorded the pricing change: the Pro, Team, and Business workspace tiers (Pro $20, Team $100, Business $200 per month) replaced by Team at $29 per seat per month, a free Community plan for up to three members, and a usage-metered Enterprise, with a Price history row.
 - 2026-11-24 - Recorded the 2026-11-20 repositioning to the control layer for AI engineering teams (one team timeline, shared memory, a knowledge base in progress, merge scans in early access, AI spend per commit) in Status; the definition is kept.
+- 2026-12-09 - Rolling-tag check per the section-root flag: recorded the release line advancing to alpha-0.6.0 (2026-12-09, readable permission card, arrow-key message recall) and the sighting of the same tag name on 2026-11-24 against a release object now created 2026-12-09, the AgentBox rolling-tag class (reads compare publish dates, not tag names); the matrix status cell moved with it.
 
 ## See also
 
@@ -116,6 +120,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 
 - https://api.github.com/repos/tryatlas/atlas - GitHub API (200): 369 forks, Apache-2.0, TypeScript top language, pushed 2026-11-23, created 2026-05-14 (as of 2026-11-24)
 - https://api.github.com/repos/tryatlas/atlas/releases/latest - releases API (200): alpha-0.5.3, published 2026-11-23, with a changelog body (as of 2026-11-24)
+- https://api.github.com/repos/tryatlas/atlas/releases?per_page=8 - the release list, alpha-0.6.0 (published 2026-12-09, non-prerelease) down to alpha-0.3.3, fetched 2026-12-09
 - https://api.github.com/repos/tryatlas/atlas/releases/tags/alpha-0.4.1 - releases API (200): the Linux assets (.deb, .rpm, AppImage, Arch package, tar.gz), published 2026-10-19
 - https://raw.githubusercontent.com/tryatlas/atlas/main/README.md - README (200): checkpoints, side-by-side agents, shared memory, team timeline and remote control, per-platform downloads, Atlas CLI, build requirements
 - https://raw.githubusercontent.com/tryatlas/atlas/main/docs/architecture.md - architecture doc (200): Tauri v2, React 19 TypeScript frontend over a Rust backend, storage layout

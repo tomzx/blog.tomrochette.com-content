@@ -110,6 +110,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-05 - Preflight finding re-checked: the WKND Agency review answered 200 to two direct fetches at midday with the review's title intact, so its reference line reads intermittent rather than dead; the preflight-allow marker stays for the checks the host fails.
 - 2026-12-07 - Volatile refresh: recorded the train advancing to gui-v192 (2026-12-06, the Director's short tour and thread takeover offer) and core-v0.1.149 (2026-12-06).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to gui-v195 and core-v0.1.152 (both 2026-12-08).
+- 2026-12-09 - Pricing re-read per the coordinator handoff: the tiers stand as cut on 2026-12-03 (Free 1,000 credits, Pro 55,000 plus 10 percent, Super 180,000 plus 20 percent, Ultra 650,000 plus 30 percent, Business listed without a price), and the matrix price cell's as-of moved to 2026-12-09.
 
 ## See also
 
@@ -131,7 +132,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - https://api.github.com/repos/davidondrej/cloudroom/contributors?per_page=10 - the solo-author split (davidondrej 210 commits against 3 for the next contributor).
 - https://api.github.com/repos/davidondrej/cloudroom-core - the earlier repository path, which resolves to davidondrej/cloudroom.
 - https://www.cloudroom.dev/ - the home page: the vendor-measured 84 percent contribution claim, the live agent counters, and the comparison table against Conductor, OpenHands, Warp, Codex, and Claude Code dated 2026-10-26.
-- https://www.cloudroom.dev/pricing - the Free, Pro, Super, and Ultra plans with Cloud Credits and the yearly terms, as of 2026-11-24.
+- https://www.cloudroom.dev/pricing - the Free, Pro, Super, and Ultra plans with Cloud Credits and the yearly terms, as of 2026-12-09 (re-read unchanged since 2026-12-03).
 - https://www.cloudroom.dev/security - the limits page: agents without approval prompts, full admin inside the sandbox, Mac access, Command Guard's scope, and the domains the project owns.
 - https://www.cloudroom.dev/docs/teleport - what Teleport moves (five harnesses, parent threads), what stays behind, and the both-sides-changed rule.
 - https://www.cloudroom.dev/docs/harnesses - the twelve cloud-capable harnesses, the local-only Cursor and Grok, and the Teleport subset.

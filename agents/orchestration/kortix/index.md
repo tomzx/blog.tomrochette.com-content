@@ -108,6 +108,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-05 - Recorded the vendor's Loopmaxxing banner on kortix.com and its reference-loop template (kortix-ai/software-factory, 2 stars, no license file) as a Cautions line.
 - 2026-12-07 - Volatile refresh: recorded Kortix advancing to v0.18.1 (2026-12-06, master key rotation without losing stored credentials, tokens, session secret handles, or running Apps).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.18.2 (2026-12-07).
+- 2026-12-09 - Pricing re-read per the coordinator handoff: the plans stand as cut on 2026-12-03 (Free 500 credits, Credits $50 to $10,000 a month with bonus credits on bigger tiers, Enterprise custom), and the matrix price cell's as-of moved to 2026-12-09 from its stale 2026-11-24 date.
 
 ## See also
 
@@ -129,7 +130,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - https://api.github.com/repos/kortix-ai/suna - the old repository path, which resolves to kortix-ai/CompanyOS.
 - https://kortix.com/changelog/releases/page/5 - the release history page now holding the v0.14.0 notes of 2026-10-16 (one credits plan, Enterprise as a feature layer, trials gone) above the v0.13.51 notes of 2026-10-06, which list the 2026-10-04 AI Operating System rename and its same-day revert.
 - https://kortix.com/changelog/releases/page/4 - the release history page now holding v0.14.4 to v0.14.14 (2026-10-30 to 2026-11-01); it carried the v0.14.0 notes when the note was created, and they moved to page 5 as the history grew.
-- https://kortix.com/pricing - the Free, Credits, and Enterprise plans, the credit and compute rates, and the model-billing rules, as of 2026-11-24.
+- https://kortix.com/pricing - the Free, Credits, and Enterprise plans, the credit and compute rates, and the model-billing rules, as of 2026-12-09 (re-read unchanged since 2026-12-03).
 - https://kortix.com/security - the vendor's security page: one isolated machine per session, merge deny-by-default for agents, SAML 2.0 and SCIM, and SOC 2 Type I with no other certification claimed.
 - https://finance.yahoo.com/news/kortix-relaunches-bring-open-source-180000954.html - the 2025-11-18 relaunch press release naming the founders and the April 2025 launch of Suna.
 - https://theindependentai.com/tool/kortix - the third-party directory assessment: Elastic License 2.0 reading, the white-label condition, approval rules off until set, and no hands-on test, checked 2026-11-13.
