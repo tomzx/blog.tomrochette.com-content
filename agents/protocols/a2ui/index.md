@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-08 and its newest default-branch commit on 2026-12-08, roughly eleven and a half months after launch (GitHub API, as of 2026-12-08).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-09 at the repository level and its newest default-branch commit on 2026-12-08, roughly eleven and a half months after launch (GitHub API, as of 2026-12-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />
@@ -45,6 +45,7 @@ The tagged train moved on 2026-12-01 for the first time since the 2026-11-23 wav
 The default branch then removed the legacy Kotlin agent SDK (#4493, 2026-12-02) and added an experimental `a2ui-agent-experimental` package with a decision kernel and five decision tracks (#4473, #4474, and #4496, 2026-12-03), unreleased.
 It then carried an unreleased batch on 2026-12-04 and 12-05: a per-call `validationConfig` and `MessageProcessor.catalogs` in the Python and Swift cores (#4584 and #4585, made core requirements by the blueprints, #4582), one conformance case runner shared across the core, A2A, and ADK harnesses (#4587), and a release-notes Generator/Critic skill with an `api_surface.py` (#4524), with the tagged train unchanged at the 2026-12-01 wave.
 The default branch then moved again on 2026-12-07 and 12-08: a spec commit adding the A2UI MCP extension specification v1.0 (#4574), a breaking web-core fix sizing ChoicePicker to its content in a Row (#4617), the release pipeline cut over to a minimal pr_lint (#4616), a sharp pin for GHSA-rgj7-g3m4-5g8c (#4640), and a release commit for a2ui-core 0.9.0, a2ui-agent-sdk 0.14.0, and a2ui-agent-experimental 0.1.0 (#4661) that no tag, GitHub release, or PyPI upload had followed as of 2026-12-08, PyPI still serving a2ui-core 0.8.0 and a2ui-agent-sdk 0.13.0 (uploaded 2026-12-01).
+The default branch then followed on 2026-12-08 evening with an evaluation wave still unreleased: tiered CI with a judge-calibration CLI and the legacy v1 eval retired (#4648), protocol_v1_0, cuj_v1_0, and mutated-catalog datasets (#4647), expect_no_ui solvers with a locked dev split and trace import (#4646), and three-stage scorers with a failure taxonomy and CI diagnostics (#4645), beside a core change failing checks whose result carries a non-boolean `valid` (#3175 fixed through #4395) and an api_surface CI fix for stacked pull requests and worktrees (#4652); the release commit stayed unpublished through 2026-12-09, PyPI still serving a2ui-core 0.8.0 and a2ui-agent-sdk 0.13.0 (re-checked 2026-12-09).
 
 ## Strengths
 
@@ -103,6 +104,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - 2026-12-03 - Re-verification on the pushed signal: the tagged release train moved on 2026-12-01 for the first time since the 2026-11-23 wave, with Swift 0.13.0 (v0.13.0+swift: nested `@call` objects and template expressions evaluated under the agent's caller boundary and the limit of 5 on nested function calls removed), cli-v0.6.0 (requires Dart a2ui_core ^0.10.0), and a Python wave of a2ui-core 0.8.0, a2ui-agent-sdk 0.13.0, a2ui-adk 0.4.0, and a2ui-a2a 0.5.0; the default branch then removed the legacy Kotlin agent SDK (#4493) and added an experimental a2ui-agent-experimental package (#4473), and the spec hub's version table is left at its 2026-11-27 read
 - 2026-12-05 - Re-verification on the pushed signal: the tagged release train is unchanged at the 2026-12-01 wave (GitHub's latest release still python/a2ui-adk/v0.4.0, published 2026-12-01) and the default branch carried an unreleased batch on 2026-12-04 and 12-05 (a per-call `validationConfig` and `MessageProcessor.catalogs` in the Python and Swift cores, #4584 and #4585, made core requirements by the blueprints #4582; one conformance case runner shared across the core, A2A, and ADK harnesses #4587; and a release-notes Generator/Critic skill with an `api_surface.py` #4524); the spec hub's version table is left at its 2026-11-27 read
 - 2026-12-08 - Re-verification on the pushed signal: the default branch moved on 2026-12-07 and 12-08 with an A2UI MCP extension specification v1.0 (#4574), a breaking web-core ChoicePicker sizing fix (#4617), the release pipeline cut over to a minimal pr_lint (#4616), a sharp pin for GHSA-rgj7-g3m4-5g8c (#4640), and a release commit for a2ui-core 0.9.0, a2ui-agent-sdk 0.14.0, and a2ui-agent-experimental 0.1.0 (#4661) that no tag, GitHub release, or PyPI upload had followed, so the tagged train stays at the 2026-12-01 wave
+- 2026-12-09 - Re-verification on the pushed signal: the default branch followed the release commit with an unreleased evaluation wave (tiered CI with a judge-calibration CLI and the legacy v1 eval retired #4648, protocol_v1_0, cuj_v1_0, and mutated-catalog datasets #4647, expect_no_ui solvers #4646, three-stage scorers with a failure taxonomy #4645) and a core change failing checks with non-boolean `valid` results (#3175 through #4395), while the a2ui-core 0.9.0, a2ui-agent-sdk 0.14.0, and a2ui-agent-experimental 0.1.0 release commit stayed unpublished through 2026-12-09 (no tag, release, or PyPI upload; PyPI still 0.8.0 and 0.13.0)
 
 ## See also
 

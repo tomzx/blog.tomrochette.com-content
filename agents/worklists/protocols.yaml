@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-09
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-08
+    last_checked: 2026-12-09
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-08
+    last_checked: 2026-12-09
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-08
+    last_checked: 2026-12-09
 # 40 most recent digest lines here (186 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-08 | cross-category | a second OpenRouter read on the same day can move endpoint counts and row statuses between two reads, so the Price history row and Pricing sentence carry the later read while the bullet names both | kimi-code's kimi-k3.1-pro board read 34 endpoints with Relace and Doubleword at status -2 and Fireworks' us row at -5 at 08:21 UTC, and 35 with Relace back at status 0 on the worker's read"
