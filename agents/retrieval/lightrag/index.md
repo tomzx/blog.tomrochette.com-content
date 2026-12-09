@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-07 with the default branch's latest commit a fix nesting same-size dotted headings under the heading that numbers them (#4999), with 251 open issues (GitHub API, as of 2026-12-08).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-09 with the default branch's latest commit a legacy-rerank chunk-provenance fix merge (#5068), with 228 open issues (GitHub API, as of 2026-12-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -93,6 +93,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 - 2026-12-03 - Refreshed the repository activity (pushed 2026-12-03 with the default branch's latest commit a Gemini embedding default-dimension mismatch fix merge, #4852, 234 open issues); PyPI still at 1.5.8.
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit a python-minor-patch dependency-group bump merge, #4889, 254 open issues); PyPI still at 1.5.8.
 - 2026-12-08 - Recorded the v1.5.9rc1 release candidate (2026-12-06: a `lightrag` command-line client for a running server also published as `lightrag-cli`, and embedding token limits counted with the embedding model's own tokenizer, with 1.5.8 still the latest stable across 98 PyPI releases) and refreshed the repository activity (pushed 2026-12-07 with the default branch's latest commit a dotted heading nesting fix merge, #4999, 251 open issues).
+- 2026-12-09 - Refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit a legacy-rerank chunk-provenance fix merge, #5068, 228 open issues); v1.5.9rc1 remains the latest tagged release and 1.5.8 the latest stable on PyPI.
 
 ## See also
 
@@ -103,7 +104,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-07 with the default branch's latest commit dated 2026-12-07 (a same-size dotted heading nesting fix merge, #4999), 251 open issues (GitHub API, as of 2026-12-08)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-09 with the default branch's latest commit dated 2026-12-09 (a legacy-rerank chunk-provenance fix merge, #5068), 228 open issues (GitHub API, as of 2026-12-09)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-verified unchanged 2026-11-29, the news timeline still ending at the July 2026 entry)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
