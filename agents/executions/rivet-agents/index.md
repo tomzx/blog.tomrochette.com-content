@@ -1,7 +1,7 @@
 ---
 title: Rivet Agents
 created: 2026-10-13
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, durable-execution, scheduling, actor-model]
 readability: 3
@@ -24,7 +24,7 @@ It is built by Rivet Gaming, Inc. (YC, a16z Speedrun), the company behind the ri
 ## Status
 
 **Active, young, and moving fast.**
-1,604 stars as of 2026-10-13, 147 forks and 101 open issues and pull requests as of 2026-12-08 (GitHub API), created 2026-01-25 and pushed 2026-12-07 UTC (the default branch's head two docs commits dated the same day, above the v0.5.9 release commit of 2026-12-03).
+1,604 stars as of 2026-10-13, 149 forks and 103 open issues and pull requests as of 2026-12-09 (GitHub API), created 2026-01-25 and pushed 2026-12-07 UTC (the default branch's head two docs commits dated the same day, above the v0.5.9 release commit of 2026-12-03).
 The release train reached a stable v0.5.0 only on 2026-10-07 after release candidates that began in March, with v0.5.1 through v0.5.3 following within a week (v0.5.3 on 2026-10-14), v0.5.4 landing 2026-10-27, v0.5.5 landing 2026-11-02, and v0.5.6 landing 2026-11-05 with Pi 1.5 support, stable RivetKit 3, and OpenTelemetry tracing for Pi Durable; v0.5.8 (2026-11-30) landed above v0.5.7 (2026-11-20) and its two release candidates (both 2026-11-16), moving to pnpm 11, supporting Pi 1.6, and arming the recovery wake before an app action runs, and v0.5.9 (2026-12-03) has since landed above it, supporting Pi 1.7, keeping two harnesses from ever running on one actor, passing a transcript window to `conversation.watch`, and documenting the child-conversation subagent pattern; the company surface moved again: the homepage leads with Run and scale agents and carries new vendor figures (4.99 ms cold starts, 72 KB per Actor, 10.4x cheaper storage), the Rivet 3.0 Preview banner is gone (the latest-update banner names OpenOrange), and the docs reorganized so the agents documentation is now the Pi Durable ecosystem page, scheduling moved into a guide, and new coding-agent guides (Claude Code, Codex, OpenCode, Amp) ride the Sandbox Agent HTTP layer (all as of 2026-11-18, the homepage figures and banner re-confirmed 2026-12-04).
 The community footprint sits under the prior names: the Sandbox Agent SDK Show HN drew 41 points in January 2026, the Gigacode OpenCode-UI experiment 27 points in February, and SQLite for Rivet Actors 45 points; a platform-level Launch HN (Scale and Orchestrate Agents on S3) drew 123 points and 60 comments on 2026-11-05, but no dedicated launch thread exists for the Agents product itself (as of 2026-11-22), and a product line that has already carried the Sandbox Agent SDK, agentOS, and Actors names carries identity churn a reader should price in.
 

@@ -1,7 +1,7 @@
 ---
 title: Aeon
 created: 2026-10-08
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, scheduling, autonomous-agents]
 readability: 3
@@ -24,7 +24,7 @@ It is built by Aaron Elijah Mars (Aeon Inc), and deployment is a fork or templat
 ## Status
 
 **Active and single-maintainer.**
-773 stars as of 2026-10-13, 334 forks and 1,619 commits as of 2026-12-08, created 2026-03-04 and pushed 2026-12-07, with the default branch's head a docs-sync commit dated the same day.
+773 stars as of 2026-10-13, 335 forks and 1,621 commits as of 2026-12-09, created 2026-03-04 and pushed 2026-12-08, with the default branch's head a validate-pack advisory check (#1434) dated the same day.
 The maintainer wrote about 83% of tracked contributor commits, and there are two tagged releases, v0.1.0 (2026-07-09) and the v0.1.1 security fix (2026-12-01), so development is otherwise trunk-based on main.
 The v0.1.1 cut closes GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01): a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs.
 Installers now never replace a skill that came from another source, and a skill folder `skills.lock` does not know (for example an old manual install) has to be removed by hand before reinstalling it.
@@ -110,7 +110,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - https://aaronjmars.com - the founder's own description of Aeon, MiroShark, and Hyperstitions (re-fetched 2026-12-04)
 - https://www.aeon.fun/llms.txt - the documentation index for agents: 93 skills run in GitHub Actions with self-healing loops, no hosted runtime, and a not-affiliated disclaimer against the AEON payments network (fetched 2026-12-04)
 - https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search that returned no hits on the project, as of 2026-12-04
-- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 334 forks, 1,619 commits, pushed 2026-12-07; re-verified 2026-12-08) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-08)
+- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 335 forks, 1,621 commits, pushed 2026-12-08; re-verified 2026-12-08 and 2026-12-09) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-08 and 2026-12-09)
 - https://api.github.com/repos/aeonfun/aeon/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (re-fetched via the API 2026-12-04)
 - https://api.github.com/repos/aeonfun/aeon/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (re-fetched via the API 2026-12-04)
 - https://raw.githubusercontent.com/aeonfun/aeon/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (re-fetched 2026-12-04)
