@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-09 | trackers-and-leaderboards | marginlab.ai's tracker pages flip their live window figures between server-rendered and client-rendered reads, so a read that cannot extract the windows records the page stamp and the held state and leaves the figures at their last server-side read | the 2026-12-09 read found the Claude Code and Codex pages stamped December 8 and the Antigravity trial December 7 with every window unreadable (extends the note's 11-21 pattern beside the 2026-12-05 later-read line)
+- 2026-12-09 | trackers-and-leaderboards | the per-refresh dedicated-list check re-ran with no change | SAILResearch/awesome-ai-leaderboard (385 stars, pushed 2026-12-04) still rides as the pending proposal awaiting the owner's wiring call, panilya/awesome-ai-benchmarks (53 stars, pushed 2026-08-28) and awelist/awesome-ai-benchmarks-evaluation (14 stars, pushed 2026-12-07) stay below bar, and a repository-name search for awesome-ai-leaderboard lists surfaced only the same 3-star and 0-star entries
 - 2026-12-08 | session-analytics | a release whose own notes carry an earlier date than GitHub's published_at is dated by the publish time with the notes' date named | ctx v2.7.0 published 2026-12-08T07:45 UTC with its notes dated 2026-12-07
 - 2026-12-08 | session-analytics | a release published after a day's morning pass is recorded the next run from the per_page=100 releases feed, never from the pushed signal alone | claude-code-agent-monitor v2.5.1 published 2026-12-07 at 16:45 UTC was absent from the note on 2026-12-08 while the pushed date already read 2026-12-07
 - 2026-12-08 | session-analytics | a contributors API count is read with anon=true and stated as commit-author identities, naming the GitHub accounts and the anonymous entries | cass read 9 entries on 2026-12-08, two GitHub accounts (the owner at 6,913 commits, the actions bot at 23) and seven anonymous entries (a Cass Agent author at 865 and six unlinked identities of one other author at 100)
