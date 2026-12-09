@@ -1,7 +1,7 @@
 ---
 title: Agent Skills open standard
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, skills, agent-extensions, open-standards, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -75,6 +75,7 @@ My disagreeable claim: SKILL.md is quietly becoming the interface between softwa
 - 2026-11-25 - Recorded the format reaching the review layer: CodeRabbit's changelog entry of 2026-11-19 reads a SKILL.md in an agent's skills folder at the repository root as a code guideline for its reviews, so a skill written for a coding agent also steers a third-party reviewer's comments.
 - 2026-11-27 - Added a package maintainer's field report as ecosystem evidence: Backpack for Laravel's 2026-10-20 post ranks a Laravel Boost plugin (guidelines and per-topic skills injected at install, matched to the installed version) above a docs MCP server and llms.txt, because instructions already in context need no fetch decision.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live and all claims held a seventh time (the spec's six fields with the name rules, the compatibility 500-character limit, and the 500-line recommendation unchanged, the client showcase roster still in the page's HTML, the Codex 2%-of-context cap with the skills.max_context_tokens override documented, Gemini's consent gate and .agents/skills alias with the Antigravity-transition banner still up, OpenCode's v2 catalog surface with `opencode/autoinvoke` and `@skill-id` loads, Mintlify's .well-known convention and install.md deprecation, Cursor's beyond-spec fields and /migrate-to-skills, CodeRabbit's 2026-11-19 review-guidelines entry, and Anthropic's untrusted-skill guidance); three citations now resolve through redirects (the Codex docs to learn.chatgpt.com/docs/build-skills, the Cursor docs to cursor.com/docs/skills, the CodeRabbit changelog to docs.coderabbit.ai/changelog), and the Vercel CLI's agent table re-counted at 71 rows naming the same 79 targets; no claims moved.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched live and all claims held an eighth time (the spec's six fields with the name rule at 1-64 characters, the description max at 1024 characters, the compatibility 500-character limit, and the under-500-lines recommendation unchanged, the client showcase roster still in the page's HTML with Claude Code, Codex, Gemini CLI, Cursor, and OpenCode present, the Codex context-window cap line with the 8,000-character figure and the skills.max_context_tokens override documented, Gemini's consent gate with the Antigravity-transition banner still up, OpenCode's v2 catalog surface with `opencode/autoinvoke`, `disable-model-invocation`, and `@skill-id` loads, Mintlify's .well-known convention and install.md deprecation, Cursor's beyond-spec fields and /migrate-to-skills, CodeRabbit's SKILL.md review-guidelines entry, Backpack for Laravel's Laravel Boost field report, and Anthropic's untrusted-skill guidance); the Vercel CLI's agent table re-counted at 71 data rows naming the same targets with the README headline still at four named agents plus 75 more; no claims moved.
 
 ## See also
 

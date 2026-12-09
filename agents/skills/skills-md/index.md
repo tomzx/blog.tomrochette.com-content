@@ -1,7 +1,7 @@
 ---
 title: skills.md
 created: 2026-10-06
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, registries, marketplaces, hosted-execution]
 readability: 3
@@ -17,7 +17,7 @@ skills.md is Hasna's hosted-execution skills marketplace: an agent finds a skill
 ## What it is
 
 The client is an Apache-2.0 CLI and SDK (`@hasna/skills` on npm, latest 0.10.105 with 222 published versions since 2026-02-14, its source repository answering 404 as of 2026-11-25) that signs in through a browser flow and registers a stdio MCP server with the agent, documented for claude, codex, cursor, opencode, pi, and windsurf, with any MCP host supported by manual registration.
-The catalog is curated rather than crawled: the marketplace page listed 250 entries before it moved behind sign-in (the homepage says 300 plus curated skills), across generation-style tasks like logo design, brand kits, pitch decks, and market research reports, each returning downloadable artifacts.
+The catalog is curated rather than crawled: the marketplace page listed 250 entries before it moved behind sign-in (the homepage's meta description says 290+ curated skills as of 2026-12-09, down from the 300-plus claim recorded through 2026-11-29), across generation-style tasks like logo design, brand kits, pitch decks, and market research reports, each returning downloadable artifacts.
 Authors publish with `skills push`, where every push is a version, and the site documents self-hosting, since the CLI, SDK, MCP server, and service code were public in the hasna/skills repository (made public 2026-09-26, answering 404 as of 2026-11-25).
 
 ## Status
@@ -28,6 +28,7 @@ The npm package has shipped 222 versions in roughly nine months (latest 0.10.105
 The GitHub API, the authenticated GitHub API, and the github.com page all answer 404, while the `hasna` organization endpoint answers with its three other public repositories and sibling API calls answered in the same window, so this reads as a deletion or a visibility change rather than an outage (renames redirect).
 On 2026-11-27 the repository still answered 404 on the authenticated API, while `@hasna/skills` on npm held at 0.10.105 (published 2026-11-23) and the pricing page still read Pro at $12 per month with 1,500 credits, so nothing in the project's own pages has moved.
 On 2026-11-29 the authenticated API answered 404 again, the `hasna` organization endpoint still listed its three other public repositories, the npm package held at 0.10.105 with 222 versions, and the pricing page still read Pro at $12 per month with 1,500 credits.
+On 2026-12-09 the authenticated API answered 404 again with the organization endpoint still listing its three other public repositories, the npm package and pricing held, and the homepage's catalog claim moved from 300 plus to 290+ curated skills.
 The refresh's batched GitHub pass earlier that day had still read a 2026-11-23 push, so the change landed between that pass and my fetch.
 The npm metadata still points at the address (`git+https://github.com/hasna/skills.git`) and the package keeps publishing, the hosted service and its pricing stand, and the site still links self-hosting docs. <!-- preflight-allow: https://github.com/hasna/skills.git -->
 The public marketplace page keeps signing-out visits away from the catalog: on 2026-10-09 it redirected them to the sign-in-gated /dashboard/skills page, on 2026-10-11 it returned an HTTP 200 interstitial ("This page has moved") pointing at the same sign-in-gated dashboard, and on 2026-10-16 the page states outright that the public marketplace has closed, with the catalog reachable only in the dashboard.
@@ -53,7 +54,7 @@ The site is candid in ways that help evaluation: its marketplace labels every ho
 
 - **The community footprint is a warning in both directions: zero GitHub stars on a fifteen-day-old repo and no independent coverage mean nobody has audited the hosted execution path, which is exactly the surface that receives your prompts and briefs.**
 - Skills execute server-side, so everything in a skill's prompt and your brief leaves your environment; that is the product, but it is a nonstarter for private codebases and regulated content.
-- The catalog numbers disagree with each other (300 plus on the homepage, 250 on the marketplace page as of 2026-10-06), small enough to be sync lag, and since 2026-10-09 only the homepage claim is publicly checkable because the marketplace page sits behind sign-in.
+- The catalog numbers disagree with each other (300 plus on the homepage through 2026-11-29, then 290+ on 2026-12-09, against 250 on the marketplace page as of 2026-10-06), small enough to be sync lag, and since 2026-10-09 only the homepage claim is publicly checkable because the marketplace page sits behind sign-in.
 - Credits expire after 365 days and the CLI runs on the vendor's sign-in flow, so workflows accumulate dependency on a hosted account.
 
 ## Pricing
@@ -102,6 +103,7 @@ My disagreeable claim: this is the first skills product that could actually sust
 - 2026-11-19 - Volatile refresh: the npm CLI crossed to 0.10.100 (217 versions) on the 11-18 batch (native drift filed once to its owner with drift reports carrying no due date and keyed one task per cause at 0.10.99, exact Codex 0.170.0 admitted with release linkage naming the requesting session at 0.10.100), with the repo pushed 2026-11-18; pricing re-verified unchanged at the repriced levels (Pro $12 per month with 1,500 bundled credits, Free $0 plus per-run credits), the homepage still claims 300-plus curated skills, and the marketplace page still serves the 200 sign-in redirect notice.
 - 2026-11-25 - The hasna/skills repository answered 404 on the GitHub API, the authenticated API, and the github.com page, while the hasna organization endpoint and sibling API calls answered in the same window (a deletion or a visibility change, since renames redirect), after the refresh's batched GitHub pass that day had still read a 2026-11-23 push; the What it is self-hosting sentence and the matrix's open-source cell now carry it, the earlier zero-star reading kept as the last one; the npm train moved to 0.10.105 (222 versions, published 2026-11-23) and pricing held at the repriced levels.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live and all claims held (the hasna/skills repository 404 again on the authenticated API with the `hasna` organization endpoint answering its three other public repositories, npm still 0.10.105 with 222 versions and its metadata still pointing at the gone repository, pricing unchanged at the repriced levels, the marketplace page still serving the 200 sign-in redirect notice, the HN search re-run with only filename-convention items); no claims moved.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched live and the repository, npm, pricing, and marketplace-gate claims all held (the hasna/skills repository 404 again on the authenticated API with the organization endpoint at its three other public repositories, npm still 0.10.105 with 222 versions, Pro still $12 per month with 1,500 credits, the marketplace page still serving the sign-in redirect notice, the HN search re-run with still no marketplace coverage); the homepage's catalog claim moved from 300 plus to 290+ curated skills (its meta description), the first downward movement recorded.
 
 ## See also
 
@@ -112,8 +114,8 @@ My disagreeable claim: this is the first skills product that could actually sust
 
 ## References
 
-- https://skills.md/ - the product surface: CLI and MCP flows, the plans (Free $0 plus per-run credits, Pro $12 per month with 1,500 bundled credits, credit packs $1-$100), 300-plus curated skills, Apache-2.0, Hasna, Inc. (re-fetched 2026-11-12 and 2026-11-17, pricing unchanged at the repriced levels; re-fetched 2026-11-19, 2026-11-25, and 2026-11-29, unchanged)
-- https://skills.md/marketplace - the catalog page: 250 of 250 entries with every hosting status labeled unverified when fetched 2026-10-06; since 2026-10-09 it keeps signed-out visits away from the catalog (HTTP redirect, then a 200 redirect notice on 2026-10-11, then an explicit closure notice on 2026-10-16; the 200 redirect notice still served 2026-11-17, 2026-11-19, 2026-11-25, and 2026-11-29)
-- https://registry.npmjs.org/@hasna/skills - the CLI package: created 2026-02-14, latest 0.10.105, 222 versions (re-fetched 2026-11-12 and 2026-11-17; re-fetched 2026-11-19, 2026-11-25, and 2026-11-29, when the package metadata still pointed at the 404 repository)
-- https://api.github.com/repos/hasna/skills - the Apache-2.0 CLI, SDK, MCP, and service repo: made public 2026-09-26, pushed 2026-11-18 (GitHub API, as of 2026-11-12; re-fetched 2026-11-17 and 2026-11-19); answered 404 on 2026-11-25, 2026-11-27, and 2026-11-29 (unauthenticated and authenticated), so the 2026-11-18 push and the zero-star reading stay the last ones taken from it <!-- preflight-allow: https://api.github.com/repos/hasna/skills -->
-- https://hn.algolia.com/api/v1/search?query=%22skills.md%22&tags=story - the footprint scan: no marketplace coverage, the nearest hits are items about the filename convention (fetched 2026-10-06, re-run 2026-10-11, 2026-11-17, 2026-11-25, and 2026-11-29 with the same result)
+- https://skills.md/ - the product surface: CLI and MCP flows, the plans (Free $0 plus per-run credits, Pro $12 per month with 1,500 bundled credits, credit packs $1-$100), 300-plus curated skills, Apache-2.0, Hasna, Inc. (re-fetched 2026-11-12 and 2026-11-17, pricing unchanged at the repriced levels; re-fetched 2026-11-19, 2026-11-25, and 2026-11-29, unchanged; re-fetched 2026-12-09, pricing unchanged while the catalog claim moved to 290+ curated skills in the page's meta description)
+- https://skills.md/marketplace - the catalog page: 250 of 250 entries with every hosting status labeled unverified when fetched 2026-10-06; since 2026-10-09 it keeps signed-out visits away from the catalog (HTTP redirect, then a 200 redirect notice on 2026-10-11, then an explicit closure notice on 2026-10-16; the 200 redirect notice still served 2026-11-17, 2026-11-19, 2026-11-25, 2026-11-29, and 2026-12-09)
+- https://registry.npmjs.org/@hasna/skills - the CLI package: created 2026-02-14, latest 0.10.105, 222 versions (re-fetched 2026-11-12 and 2026-11-17; re-fetched 2026-11-19, 2026-11-25, and 2026-11-29, when the package metadata still pointed at the 404 repository; re-fetched 2026-12-09, held)
+- https://api.github.com/repos/hasna/skills - the Apache-2.0 CLI, SDK, MCP, and service repo: made public 2026-09-26, pushed 2026-11-18 (GitHub API, as of 2026-11-12; re-fetched 2026-11-17 and 2026-11-19); answered 404 on 2026-11-25, 2026-11-27, 2026-11-29, and 2026-12-09 (unauthenticated and authenticated), so the 2026-11-18 push and the zero-star reading stay the last ones taken from it <!-- preflight-allow: https://api.github.com/repos/hasna/skills -->
+- https://hn.algolia.com/api/v1/search?query=%22skills.md%22&tags=story - the footprint scan: no marketplace coverage, the nearest hits are items about the filename convention (fetched 2026-10-06, re-run 2026-10-11, 2026-11-17, 2026-11-25, 2026-11-29, and 2026-12-09 with the same result)
