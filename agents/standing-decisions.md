@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-09 | sandboxing | a fork note's stalled-parent reference tracks the parent's current train, so a parent release re-reads the fork's Compared-to, Cautions, and Bottom line | greywall's Fence claims still read the parent as quiet when v0.1.68 shipped 2026-12-09, caught in the rotation pass
+- 2026-12-09 | sandboxing | a rc tag and its release object can land the same day, so a no-object claim is written with its reading timestamp and the releases list is re-read before extending it a second day | microsandbox's v0.9.0-rc.2 tag and prerelease object both landed 2026-12-08 (object 16:34 UTC), read this run after the 2026-12-08 pass recorded the tag without an object
 - 2026-12-09 | retrieval | a matrix maintenance cell can lag its own note's volatile update, so the row pass reads each volatile cell against the note's current figure | the RAGFlow Docker pulls cell read 4.1M on 2026-12-09 two days after the note moved to 4.2M
 - 2026-12-09 | retrieval | a docs page's dated heading can vanish from the page text while every claim it grounds still holds, so the date clause is dropped rather than frozen at its last reading | the VS Code workspace-context page in semantic-code-search on 2026-12-09
 - 2026-12-09 | retrieval | a monorepo's latest-release tag can switch which package it names, so a pushed pass reads each new tag's package instead of assuming the tracked one continues to lead | langchain's newest tag is now langchain==1.5.3 (2026-12-09), not a langchain-core tag

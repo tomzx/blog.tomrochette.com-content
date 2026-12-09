@@ -1,7 +1,7 @@
 ---
 title: Sandstorm
 created: 2026-10-31
-updated: 2026-12-04
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, gvisor, firecracker, sandbox-lifecycle]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, by DeepLethe (whose own site, deeplethe.com, is a Chinese-language c
 
 ## Status
 
-Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18, pushed 2026-12-03, with v0.6.0 (2026-11-01) the newest release after the five-month v0.5.3 stall.
+Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18 and 36 as of 2026-12-09, pushed 2026-12-09 (repo-level, on integration branches, with the dev branch quiet since 2026-12-03), with v0.6.0 (2026-11-01) the newest release after the five-month v0.5.3 stall.
 v0.6.0 shipped hours after the release-preparation pass that fixed the packaging (the release binary had been built against glibc 2.38 and would not start on Ubuntu 22.04 or Debian 12, and the Docker image had quietly stopped building): gVisor becomes the default backend, so a node needs no KVM while Firecracker stays opt-in per node behind `--backend firecracker`, master, node, and web console collapse into the one binary, the control plane runs over mutual TLS in both directions with each sandbox's own token checked at the gateway, host groups add fleet placement, the design is recorded as ADRs, the console was rewritten in TypeScript and React, and the official E2B SDKs work against Sandstorm.
 The README now publishes three rounds of fleet measurements (2026-10-28 through 10-31) with methodology and raw result links, plus a self-run comparison chart against CubeSandbox, microsandbox, Kata, Docker, and bubblewrap.
 The post-v0.6.0 fix train continued through 2026-11-20 (gateway-activity retries after failed node reports, output isolation between concurrent runsc calls, snapshot-tag encoding in the Python SDK, admission enforcement for pinned placement, revoked-node rejection after long-poll wakes, detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state).
@@ -75,6 +75,7 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories); the post-v0.6.0 fix train recorded through 2026-11-18 (gateway-activity retries, runsc output isolation, snapshot-tag encoding, admission enforcement, revoked-node rejection), with open issues and PRs moving from 14 to 11 and the repository pushed 2026-11-18.
 - 2026-11-22 - Volatile refresh: the fix train advanced through 2026-11-20 (detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state), with the repository pushed 2026-11-20.
 - 2026-12-04 - Volatile refresh: the fix train on the dev branch ran on through 2026-12-03 (PTY streams with a controlling terminal, paged and filtered sandbox lists, egress policies and placement exposed in the SDKs, installer token-file and kernel-replacement fixes, and the MCP log polling timeout honored) after a quiet stretch from 2026-11-21 to 2026-12-01, with v0.6.0 still the newest release and the repository pushed 2026-12-03.
+- 2026-12-09 - Volatile refresh: the repo-level push moved to 2026-12-09 on integration branches (feature-integrate-afloat16 and merge branches) while dev stays quiet since the 2026-12-03 PTY train, v0.6.0 remains the newest release, and open issues and PRs moved from 11 to 36 as of 2026-12-09.
 
 ## See also
 
@@ -88,6 +89,6 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - https://github.com/deeplethe/sandstorm - repository, feature set, backends, and lifecycle claims
 - https://raw.githubusercontent.com/deeplethe/sandstorm/HEAD/README.md - tier table, latency chart, key features, and naming
 - https://raw.githubusercontent.com/deeplethe/sandstorm/HEAD/docs/OPTIMIZATIONS.md - the per-backend optimization evidence
-- https://github.com/deeplethe/sandstorm/releases - the stalled release train (v0.5.3, 2026-07-22)
+- https://github.com/deeplethe/sandstorm/releases - the release record, v0.6.0 (2026-11-01) the newest release as of 2026-12-09 after the five-month v0.5.3 stall
 - https://deeplethe.com - the maker and its Chinese-language company presence
 - https://hn.algolia.com/api/v1/search?query=deeplethe%20sandstorm&tags=story - the zero-story Hacker News footprint as of 2026-10-31

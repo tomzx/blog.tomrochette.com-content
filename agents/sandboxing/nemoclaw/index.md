@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-09
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, and 328 as of 2026-12-05, created 2026-03-15, pushed 2026-12-08.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, created 2026-03-15, pushed 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />
@@ -41,6 +41,7 @@ The train continued through 2026-12-02: e2e checks of the OpenShell 0.1.10 upgra
 The train ran on through 2026-12-04: managed tar inputs validated before parsing with tar link target limits tested and trusted auditing prepared for the tar 8 runtime locks, OpenClaw backups validated before restoring files, audit advisories matched to installed versions, ws 8.23.0 pinned across production runtimes, Hermes Switchyard onboarding and recovery documented with reviewed HTTP pins preserved during messaging installs, and the security CI accepting reviewed tar risks through 2026-12-04.
 The train ran on through 2026-12-05, unreleased past v0.1.0: managed archive consumers moved to tar 8.1.0 with the npm archive readers on the Linux CI runners, OpenClaw backups rejecting hardlink path ancestry, an upgrade that rebuilds a conflicting legacy sandbox policy before recreate, bounded Switchyard routing evidence recorded for Hermes, the installer pointing Classic bootstrap users to the v1 install guide, and v0.0.146 documentation prepared with a separate Pi documentation writer for v1.
 Four v0.1.1 release-candidate tags (v0.1.1-rc.1 through rc.4) were cut between 2026-12-07 22:50 UTC and 2026-12-08 08:46 UTC with no published release object as of 2026-12-08, so v0.1.0 stays the newest release.
+The train ran on through 2026-12-09 (security scanning moved to native Grype with the custom SARIF and exception-policy machinery deleted, release CI requiring a docs release-notes entry before a final tag and labeling merged v0 PRs with their v0 release target, pre-v0.1.0 RC compatibility shims removed with candidates staged internally and verified digests promoted, the llama.cpp runtime image at v1.1.1, and temporary Hugging Face metadata failures retried), and the releases list re-read on 2026-12-09 still ends at v0.1.0 with the four rc tags carrying no objects, so v0.1.0 stays the newest release.
 The backlog collapsed in the same week: a bulk closure wave closed 781 issues and PRs between 2026-11-15 and 2026-11-21, most without a completion reason, dropping the open count from 876 to 318 (179 issues and 139 PRs as of 2026-11-21), a triage move rather than a wave of fixes.
 
 ## Strengths
@@ -92,6 +93,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release records through the GitHub API, the docs home and ecosystem pages, the README still reading alpha, the 385-point launch thread); open issues and PRs at 328 as of 2026-12-05, the tag list holding at 174, and the train through 2026-12-05 unreleased past v0.1.0 (managed archive consumers on tar 8.1.0, OpenClaw backups rejecting hardlink path ancestry, a legacy sandbox policy rebuilt on upgrade, bounded Switchyard routing evidence for Hermes, and the Classic bootstrap pointed at the v1 install guide).
 - 2026-12-08 - Volatile refresh: the unreleased train advanced through 2026-12-08 (release machinery tightened with release-evidence.json removed and repeated live E2Es skipped on final tags matching a passing RC, build tests refusing new nemoclaw-sdk dependencies in provider crates, an OpenShell policy-rule fix for IPv6 endpoint hosts, and the Agent Configs and configuration reference docs regrouped) with v0.1.0 still the newest release and the repository pushed 2026-12-08.
 - 2026-12-08 - Recorded four v0.1.1 release-candidate tags (v0.1.1-rc.1 on 2026-12-07, then rc.2, rc.3, and rc.4 on 2026-12-08) with no published release object, so v0.1.0 remains the newest release.
+- 2026-12-09 - Volatile refresh confirming the 2026-12-08 recording: the releases list re-read on 2026-12-09 still ends at v0.1.0 with the four v0.1.1-rc tags carrying no release objects, and the unreleased train advanced through 2026-12-09 (native Grype replacing the custom SARIF and exception-policy machinery, release CI requiring docs release-notes entries before final tags and labeling merged v0 PRs, RC compatibility shims removed, the llama.cpp runtime image at v1.1.1), open issues and PRs moving from 328 to 299, with the repository pushed 2026-12-09.
 
 ## See also
 

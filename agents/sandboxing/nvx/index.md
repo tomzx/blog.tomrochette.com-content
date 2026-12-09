@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-09
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -84,6 +84,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched and alive (repository data, the benchmark methodology, the architecture-guide index, the non-goals list still ruling out firmware boot, non-x86 guests, nested virtualization, CPU and memory hotplug, and live migration, the release train, the 4-point HN thread); the daily prerelease train advanced to 2026-12-04 (the guest kernel upgraded from Linux 6.18.38 to 7.3.7, the OpenVMM pin rebased onto microVM v9.1 with the packed-completion, unicast ARP, and Windows share-entry fixes, and CI changes measuring AMD series, requiring Intel runners, and splitting the Windows CLI tests) and the repository pushed 2026-12-04; the research-preview reading is unchanged.
 - 2026-12-05 - Volatile refresh: the daily prerelease train advanced to 2026-12-05 with three cuts (the guest agent's agent client, a failed exec cancelling the workload it abandons, agent state checked before mapping validation, the OpenVMM pin restoring virtio queue settings, and processor timekeeping test coverage), with the repository pushed 2026-12-05.
 - 2026-12-08 - Volatile refresh: the daily prerelease train advanced to 2026-12-08 (two cuts that day) with no stable release, main's train adding restore-work and discipline-poll test coverage, named bundled-guest contracts and boot tokens, and refreshed performance baselines, and the repository pushed 2026-12-08.
+- 2026-12-09 - Volatile refresh: the agent-workload scenario work merged (an example running a workload in a cold VM with the agent client, the VM lifecycle test driven through the agent client, and the scenario added to CI) with performance baselines refreshed again, no stable release, and the repository pushed 2026-12-09.
 
 ## See also
 

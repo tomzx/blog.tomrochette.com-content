@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Built by Tusk, the AI testing-agents company, which the README now names only in
 
 ## Status
 
-Quiet on main since September after a long steady run: 41 open issues by the repository API (37 issues only by the search API) as of 2026-12-08, main's newest maintainer commit 2026-09-10, with a dependabot go-deps group bump landing on main 2026-12-04 as the first commit there since the 2026-09-10 dependency bump, and the repo-level pushes holding at 2026-12-04 on dependency PRs and branch activity rather than maintainer commits, created 2025-12-18, with v0.1.67 (2026-09-01) still the newest of 68 releases and 992 stars as of 2026-10-16.
+The September-to-December quiet ended on 2026-12-09: a maintainer commit (a shell-AST parse and launcher-unwrap fix in the command policy checks) landed on main and v0.1.68 shipped the same day as the newest of 69 releases, ending a stall in which main went from the 2026-09-10 maintainer commit to the 2026-12-04 dependabot go-deps bump without another one and the release line held at v0.1.67 (2026-09-01) for three months; 40 open issues and PRs by the repository API as of 2026-12-09 (41 by the repository API and 37 issues only by the search API as of 2026-12-08), created 2025-12-18, 992 stars as of 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ Quiet on main since September after a long steady run: 41 open issues by the rep
 </picture>
 
 The 78-point Show HN of 2026-01-20 is the community anchor, with the maintainer answering limit questions in the thread.
-**A steady 0.1.x cadence that ran thirty releases deep has now stalled: no maintainer commit to main since 2026-09-10 (only the 2026-12-04 dependabot bump) and no release since v0.1.67 on 2026-09-01, with the October through December activity limited to dependency PRs and community contributions, and the organization rename remains a second churn event early adopters had to follow.**
+**A steady 0.1.x cadence that ran sixty-nine releases deep stalled for three months (no maintainer commit to main from 2026-09-10 to the 2026-12-04 dependabot bump, no release from v0.1.67 on 2026-09-01 to v0.1.68 on 2026-12-09), so the single-maintainer stall risk is demonstrated rather than hypothetical, and the organization rename remains a second churn event early adopters had to follow.**
 
 ## Strengths
 
@@ -59,7 +59,7 @@ Fence is a standalone project from Tusk; the costs are local only.
 
 - [nono](../nono/index.md): the Sigstore team's broker adds per-tool command sandboxes and per-endpoint credential proxies on the same class of kernel primitives; choose Fence for one simple invocation policy, nono for delegation-level control.
 - [Drop](../drop/index.md): keeps your installed distribution inside a namespace environment with an optional gVisor step-up; Fence stays closer to per-command restriction without environment isolation.
-- [aigate](../aigate/index.md): the dormant fourteen-star prior art in the same slot; Fence is the longer-maintained version of roughly this idea, though its train has quieted since September 2026.
+- [aigate](../aigate/index.md): the dormant fourteen-star prior art in the same slot; Fence is the longer-maintained version of roughly this idea, though its own train paused from September through early December 2026 before resuming.
 
 ## Bottom line
 
@@ -77,6 +77,7 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-11-22 - Volatile refresh: the 2026-11-17 repo-level push checked and still branch activity (main's newest commit stays 2026-09-10), so the quiet-on-main watch reading holds with v0.1.67 (2026-09-01) still the newest release.
 - 2026-12-04 - Volatile refresh: a dependabot go-deps group bump landed on main 2026-12-04, the first commit there since the 2026-09-10 dependency bump and still no maintainer commit, v0.1.67 the newest release, and the repository pushed 2026-12-04, so the quiet-on-main reading holds with its clause narrowed to maintainer commits.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README with the move notice, the docs introduction carrying sandbox-exec, bubblewrap, Landlock, and seccomp, the API records, the 78-point Show HN thread with the maintainer's reads-allow-by-default answer); main's newest commit stays the 2026-12-04 dependabot bump and v0.1.67 (2026-09-01) the newest release, the release count corrected from thirty (the API's default page size) to 68 on a full read, the README's fence.jsonc-or-fence.json parent-directory lookup added to What it is with its Tusk mention narrowed to the move notice, and open issues read 41 by the repository API and 37 issues only by the search API as of 2026-12-08.
+- 2026-12-09 - Volatile refresh moving the Status reading: a maintainer commit (a shell-AST parse and launcher-unwrap fix in the command policy checks) landed on main and v0.1.68 (2026-12-09, that same fix) shipped as the newest of 69 releases, ending the quiet-on-main watch held since 2026-11-07 and the three-month release gap since v0.1.67, with open issues and PRs reading 40 by the repository API as of 2026-12-09.
 
 ## See also
 
@@ -90,5 +91,5 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - https://github.com/fencesandbox/fence - repository, README, organization-move notice, agent support list
 - https://fencesandbox.com/docs - the introduction, mechanism (sandbox-exec, bubblewrap, Landlock, seccomp), and docs structure
 - https://api.github.com/repos/fencesandbox/fence - stars, open issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/fencesandbox/fence/releases - the v0.1.67 release record
+- https://api.github.com/repos/fencesandbox/fence/releases - the release record through v0.1.68 (2026-12-09), the first cut after the three-month stall
 - https://hn.algolia.com/api/v1/items/46695467 - the 78-point Show HN of 2026-01-20, including the maintainer's reads-allow-by-default answers

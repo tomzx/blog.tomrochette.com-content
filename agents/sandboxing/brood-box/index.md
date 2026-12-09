@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -81,6 +81,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-04 - Volatile refresh: main quiet since the 2026-10-21 dependency bumps while the repository-level push moved to 2026-12-04 on branch activity, v0.0.25 still the newest release.
 - 2026-12-05 - Recorded v0.0.26 (2026-12-04, the newest release after 81 days: the day's dependency merge burst, ToolHive to v0.76.0, go-microvm to v0.0.46, go-task to v3.55.0, and the OpenTelemetry Go modules to v1.48.0, plus the October .claude.json persistence change), ending the main-quiet reading. Rotation re-verification: every cited URL re-fetched and alive (repository and README with the workspace modes, egress firewall, and security model, the release records through v0.0.26, the ToolHive repository, the Algolia query still returning zero stories); the README's workspace modes read line by line show the interactive per-file review is opt-in behind `--review` while the default snapshot mode flushes the differ's changes back when the agent exits, so the definition, the thesis sentence, the audience notes, the bottom line, the Strengths bullet, the Microsandbox entries in Compared to and See also, the category index one-liner, and the matrix cells moved from a mandatory review to a mandatory diff engine.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README with the experimental badge and the opt-in `--review` workspace modes, the release records with v0.0.26 (2026-12-04) still the newest, the ToolHive repository, the Algolia query still returning zero stories); main stays quiet since the 2026-12-04 release commit while the repository-level push moved to 2026-12-06 on feature branches, so the reading is unchanged.
+- 2026-12-09 - Volatile refresh: the 2026-12-09 repo-level push checked and still branch activity (a renovate toolhive-0.x bump branch), main stays quiet since the 2026-12-04 release commit, and v0.0.26 remains the newest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-09
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -43,7 +43,7 @@ v0.8.4 followed on 2026-11-30, the newest published release as of 2026-12-02: `-
 The train ran on through 2026-12-04, still unreleased past v0.8.4: Ruby source and platform gems published to RubyGems, teardown races closed in stop and checkpoint cleanup, musl ioctl and control-message types on Linux, the SDK metrics stream ended when the sandbox stops, immediate database transactions scoped to sandbox startup, offline Sandboxfile checks in the CLI, the IPv6 zone kept on host nameserver addresses, a stale or released agentd refused in the filesystem, hidden xattrs read as absent so execve works on mounts, local patch and snapshot support for flat roots, queued ingress discarded during full restore, and a NixOS nix-ld troubleshooting note.
 The train ran on through 2026-12-05 with the version bumped to 0.8.5 on main on 2026-12-04 and no published release as of 2026-12-05: inline ReadFile and WriteFile agent RPCs, snapshot restore setting DNS rebind protection in the SDK, non-root access to guest kvm in agentd, old disk layers deleted after compaction and the old root chain removed after growing a stopped disk, unordered OCI config sets canonicalized in the image cache, ICMP network rules carrying a port filter rejected, ENOENT for unsupported Windows names, and legacy local-archive provenance recovered after the v0.8 upgrade.
 The version on main then moved past the 0.8.5 bump to 0.9.0-rc.1, tagged on 2026-12-04, and that tag carries no published release as of 2026-12-05 either, so v0.8.4 remains the newest release.
-v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08 with no release object as of 2026-12-08, so v0.8.4 (2026-11-30) remains the newest full release.
+v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08, gaining its own prerelease object the same day (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), so v0.8.4 (2026-11-30) remains the newest full release; main's post-rc.2 work (explicit IP literals allowed in plain HTTP secret matching, landing after the cut) stays unreleased, with the repository pushed 2026-12-09.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -107,6 +107,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-04 - Volatile refresh: the unreleased train advanced through 2026-12-04 past v0.8.4 (Ruby gems published to RubyGems, teardown races closed in stop and checkpoint cleanup, musl ioctl and control-message types, the SDK metrics stream ended on sandbox stop, offline Sandboxfile checks, hidden xattrs read as absent, queued ingress discarded during full restore, and a NixOS nix-ld note), with v0.8.4 still the newest release and the repository pushed 2026-12-04.
 - 2026-12-05 - Volatile refresh: the unreleased train advanced through 2026-12-05 past v0.8.4 with the version bumped to 0.8.5 on main on 2026-12-04 and no published release as of 2026-12-05 (inline ReadFile and WriteFile agent RPCs, snapshot restore setting DNS rebind protection, non-root access to guest kvm, old disk layers deleted after compaction, legacy local-archive provenance recovered after the v0.8 upgrade), with v0.8.4 still the newest published release and the repository pushed 2026-12-05; no v0.8.5 was published, and a v0.9.0-rc.1 tag from the 2026-12-04 chore bump on main carries no published release as of 2026-12-05.
 - 2026-12-08 - Recorded the v0.9.0-rc.1 prerelease object published 2026-12-07 and the v0.9.0-rc.2 tag of 2026-12-08, which carries no release object as of 2026-12-08, so v0.8.4 (2026-11-30) remains the newest full release, with the repository pushed 2026-12-08.
+- 2026-12-09 - Volatile refresh: the v0.9.0-rc.2 tag gained its prerelease object on 2026-12-08 (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), v0.8.4 remains the newest full release, and main's post-rc.2 fix allowing explicit IP literals in plain HTTP secret matching stays unreleased, with the repository pushed 2026-12-09.
 
 ## See also
 
@@ -119,7 +120,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 
 - https://github.com/superradcompany/microsandbox - repository, feature list, libkrun acknowledgement, YC badge, organization moves
 - https://api.github.com/repos/superradcompany/microsandbox - stars, open issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/superradcompany/microsandbox/releases - the v0.7.5 through v0.8.4 release record, v0.8.4 still the newest published release as of 2026-12-05 while the v0.9.0-rc.1 tag of 2026-12-04 has no release object
+- https://api.github.com/repos/superradcompany/microsandbox/releases - the v0.7.5 through v0.8.4 release record plus the v0.9.0-rc.1 and rc.2 prerelease objects, v0.8.4 still the newest full release as of 2026-12-09
 - https://docs.microsandbox.dev/ - the documentation site
 - https://docs.microsandbox.dev/cloud/overview - the cloud overview: same SDK and CLI surface, billing in the dashboard, links to the pricing and limitations pages
 - https://docs.microsandbox.dev/cloud/pricing - the cloud plans and resource rates as of 2026-11-25

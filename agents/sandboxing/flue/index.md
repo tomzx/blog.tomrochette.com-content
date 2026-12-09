@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by the Astro Technology Company team under Fred Schott, acquired by Cloudfl
 
 ## Status
 
-Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, created 2026-02-07, 1,137 commits.
+Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, then 4 open issues and PRs by the repository API (1 issue only by the search API) as of 2026-12-09, created 2026-02-07, 1,137 commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=withastro/flue&type=date&theme=dark&legend=top-left" />
@@ -33,6 +33,8 @@ Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and P
 </picture>
 
 Flue 2.0 (2026-07-31) is the first stable release after a ground-up hooks rewrite; the 2.2.0-next prerelease wave graduated to stable, npm `@flue/runtime` moved to 2.3.1 (2026-11-18) with the git tags caught up to v2.3.1, and the GitHub release latest alone still holds at @flue/cli@2.2.2 (2026-09-28), so two of the three release surfaces now agree.
+A 3.0 beta line opened on main: v3.0.0-beta.1 tagged 2026-12-08 and v3.0.0-beta.2 on 2026-12-09, npm's `next` dist-tag carrying 3.0.0-beta.2 while `latest` holds at 2.3.1, and no 3.0.0 release object published as of 2026-12-09, so the GitHub releases latest still holds at @flue/cli@2.2.2.
+The beta train carries a migration note that reply.data values are no longer arrays, runtime fixes for the unknown-provider hint under `flue run`, terminating tools' data parts in reply.data, and Gemini tool-call thought signatures on the Cloudflare binding, and development moved fully into the public repository with releases published from GitHub Actions under npm trusted publishing.
 **The single-author concentration is stark, about 98 percent of commits, and the API was rebuilt within six months of going public.**
 
 ## Strengths
@@ -82,6 +84,7 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the 2.0 rewrite post, the three-tier sandbox docs, the skeptical thread at 104 points, the acquisition release, the dogfooding coverage); the three-surface release reading re-confirmed (npm and tags at 2.3.0, the GitHub releases latest still @flue/cli@2.2.2), the main-branch reading corrected (its newest commit is the v2.3.0 cut of 2026-10-12, not 2026-10-17 as the previous two bullets recorded) with the 2026-11-07 push on branch activity, and the fork and open-issue counts refreshed (528 forks, 72 open issues and PRs, as of 2026-11-14, the star figure untouched per the exemption).
 - 2026-11-18 - Volatile refresh for the release train moving: npm @flue/runtime and the git tags moved to v2.3.1 (2026-11-18) while the GitHub releases latest still holds at @flue/cli@2.2.2 (2026-09-28), and the fork and open-issue counts refreshed (531 forks, 72 open issues and PRs, as of 2026-11-18, the star figure untouched per the exemption).
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched (the repository through the GitHub API, the 2.0 rewrite post, the three-tier sandbox docs, the skeptical thread, the acquisition release, and the dogfooding coverage, which answers 403 to scripted fetches while the article body reads through the text-fetch path), and the three-surface release reading re-confirmed (npm and tags at 2.3.1, the GitHub releases latest still @flue/cli@2.2.2 from 2026-09-28); no commit since 2026-11-18 with the commit count holding at 1,137, and the fork and open-issue counts refreshed (530 forks, 82 open issues and PRs, as of 2026-11-29, the star figure untouched per the exemption).
+- 2026-12-09 - Volatile refresh: the v3.0.0 beta line opened on main (v3.0.0-beta.1 tagged 2026-12-08 and beta.2 on 2026-12-09, npm's next dist-tag at 3.0.0-beta.2 with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2), carrying a reply.data no-longer-arrays migration note and runtime fixes (the unknown-provider hint under flue run, terminating tools' data parts in reply.data, Gemini thought signatures on the Cloudflare binding), development moved fully into the public repository with npm trusted publishing from Actions, and open issues and PRs moved from 82 to 4 by the repository API (1 issue by the search API) as of 2026-12-09, the star figure untouched per the exemption.
 
 ## See also
 
