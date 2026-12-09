@@ -1,7 +1,7 @@
 ---
 title: PrivateGPT
 created: 2026-09-27
-updated: 2026-12-04
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, api-first, rag]
 readability: 3
@@ -25,7 +25,7 @@ Commercially, Zylon builds the enterprise platform on top: an on-premise, air-ga
 
 ## Status
 
-Alive again after a long quiet stretch: 57,577 stars and 7,619 forks as of 2026-10-14, created 2023-05-02, last committed on 2026-12-03 with 38 open issues and pull requests as of 2026-12-04.
+Alive again after a long quiet stretch: 57,577 stars and 7,619 forks as of 2026-10-14, created 2023-05-02, last committed on 2026-12-03 with 41 open issues and pull requests (2 of them issues) as of 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zylon-ai/private-gpt&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ Alive again after a long quiet stretch: 57,577 stars and 7,619 forks as of 2026-
 The project went viral in May 2023 with a 520-point Hacker News thread as the original offline document chat.
 **Then came the fork gap: the v1.0.0 release notes state the release merges two years of work from a private fork, which is a direct admission that the public repo lagged while Zylon built commercially.**
 v1.0.0 shipped 2026-06-03 with a breaking API change, v1.0.1 followed on 2026-06-18, and no release has shipped since, though main is active.
-Thirty-eight open issues and pull requests on a project this size is unusually low, which I read as issue hygiene rather than an absence of bugs.
+Forty-one open issues and pull requests on a project this size is unusually low, which I read as issue hygiene rather than an absence of bugs.
 The same notes say Zylon closed its private fork and now develops against the open repository, which is the commitment to watch.
 
 ## Strengths
@@ -83,6 +83,7 @@ The disagreeable claim I will defend: the star count is a museum of the 2023 dem
 - 2026-11-20 - Re-matched the Status commentary's issues-and-PRs count to the Status line (Eighteen), with refreshed adoption numbers.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs site, zylon.ai, the launch thread via Algolia), v1.0.1 (2026-06-18) confirmed still the latest release, and the API-first positioning (the workbench a demonstrator, the API the product), the Claude-API compatibility table (prompt caching and OAuth missing), the brew-tap and uv-tool install paths, the integration list (Claude Code, Claude Desktop and Cowork, Claude for Microsoft 365, OpenCode, n8n, OpenClaw, Hermes Agent), and the Zylon on-premise framing with its unaudited Google, Meta, and J.P. Morgan claims all unchanged; the Status line moved to pushed 2026-11-26 with 34 open issues and pull requests as of 2026-11-29 and the commentary count re-matched.
 - 2026-12-04 - Corrected the stale thirty-four open issues-and-PRs figure in the Cautions commentary to the current thirty-eight, matching the Status line.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the Fern docs site, which still renders only a script shell to scripted fetchers, zylon.ai still carrying the on-premise regulated-industries positioning, the launch thread via Algolia at 520 points), v1.0.1 (2026-06-18) confirmed still the latest release, and the API-first positioning, the Claude-API compatibility claims, the integration list, and the Zylon framing all unchanged; the Status line moved to 41 open issues and pull requests (2 of them issues) as of 2026-12-09 with the commentary count re-matched.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 864 open issues and pull requests (246 of them issues) with the last push on 2026-12-08 as of 2026-12-08.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 858 open issues and pull requests (248 of them issues) with the last push on 2026-12-09 as of 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-11-22 - Recorded v0.4.2 (2026-11-21 on GitHub and PyPI the same day: the unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory gaining a Markdown wiki, and SSH connection to gateways with a public WebSocket URL), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, with the Alpha classification confirmed current on PyPI at nineteen releases and refreshed adoption numbers.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, PyPI via the registry API, the launch thread via Algolia, both comparison repos), v0.4.2 (2026-11-21) confirmed still the newest release at nineteen PyPI releases with the Alpha classification current, the OpenClaw positioning still absent from the README, and the WebUI, terminal, and 15-plus chat-app surfaces intact, with refreshed issue counts.
 - 2026-12-08 - Recorded v0.5.0 (2026-12-07 on GitHub and PyPI the same day: a Chats list tracking replies in progress and saved chats in step across devices on one gateway, edit-and-resend that rewrites history from that message onward without undoing file changes, restricted workspace access as the new-setup default, on-demand MCP tool and `.agents/skills/` discovery, and a chat-list request measured at 3,123 ms falling to 42 ms cold across 1,063 stored conversations), with `edit_file` callers directed to `apply_patch`, the Alpha classification confirmed current on PyPI at twenty releases, and the open issue count and last push date refreshed.
+- 2026-12-09 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 
 ## See also
 

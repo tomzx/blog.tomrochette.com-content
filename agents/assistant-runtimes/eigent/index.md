@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 262 open issues and pull requests (174 of them issues) with the last push on 2026-12-08 as of 2026-12-08, v1.0.9 (2026-11-30) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 260 open issues and pull requests (174 of them issues) with the last push on 2026-12-09 as of 2026-12-09, v1.0.9 (2026-11-30) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-01 - Recorded v1.0.9 (2026-11-30, a system performance upgrade with no feature notes), with pricing re-checked unchanged (Plus $19.99, Pro $99.99, the 7-day trials), the open issue count and the last push date refreshed.
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread via Algolia, both Claude Cowork pages), v1.0.9 (2026-11-30) confirmed still the latest release, the Free card's 16-supported-models line, the paid tiers (Plus $19.99, Pro $99.99), the 7-day trials, the annual toggle marked 2 months free, and Teams coming soon unchanged, the GAIA-correction thread intact, the "Claude Cowork is now just Claude" wording re-attributed from the help center to the product page (the help center now describes the new Claude experience combining chat and Cowork), and SGLang dropped from the local-model line the README no longer names.
 - 2026-12-08 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
+- 2026-12-09 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
 
 ## See also
 

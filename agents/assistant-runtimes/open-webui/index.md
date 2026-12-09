@@ -1,7 +1,7 @@
 ---
 title: Open WebUI
 created: 2026-09-27
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, rag, licensing]
 readability: 3
@@ -25,7 +25,7 @@ The ecosystem now includes a native desktop app, an Open Terminal sandboxed exec
 
 ## Status
 
-Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 193 open issues and pull requests (187 of them issues) with the default branch last committed on 2026-12-07 as of 2026-12-08 and later pushes landing off it through 2026-12-08.
+Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 207 open issues and pull requests (197 of them issues) with the default branch last committed on 2026-12-07 as of 2026-12-09 and later pushes landing off it through 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-webui/open-webui&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-01 - Resolved the preflight license finding: the repository's LICENSE file read and its terms stated from the text itself, with the Reference line marked resolved; refreshed the open issue count and the last push date (v0.13.5 still the latest release).
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched live (the repo and releases APIs re-read through the authenticated API after an anonymous 403, the LICENSE file, the README, the license FAQ, the license thread, and the HN search), v0.13.5 (2026-11-25) confirmed still the latest release with its folder workspaces, project instructions, long-chat performance, and model-selection router headlines, the branding condition (fifty users in any rolling thirty-day window, written permission, or an enterprise license), the LICENSE_HISTORY pointer, and the Contributor License Agreement term confirmed in the LICENSE text, the "a home for AI" framing confirmed in the README, and the 73-point, 59-comment license thread and the 101-point competitor story confirmed, with the open issue count and the last push date refreshed.
 - 2026-12-08 - Recorded v0.14.0 (2026-12-07, sharing with teams as the headline: project folders, models, and knowledge bases shared with public or invite-only teams once an administrator enables Teams, with programmable automations, personal project memories, programmatic tool calling, a Git panel and an `owui` terminal command for coding agents, two-way CalDAV calendar sync, a 100,000-character default cap on tool results, a database schema migration, and another security-fix set withheld from the changelog), with the open issue count and the last push date refreshed.
+- 2026-12-09 - Refreshed the open issue count and the last push date (v0.14.0 still the latest release).
 
 ## See also
 
