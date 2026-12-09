@@ -1,7 +1,7 @@
 ---
 title: "Fluent"
 created: 2026-08-29
-updated: 2026-12-04
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, software-factory, self-improving, autonomous-agents]
 readability: 3
@@ -20,7 +20,7 @@ Each run of a Work Item is an Attempt that a Writer, parallel Reviewers, a deter
 
 ## Status
 
-Active and shipping: 112 stars and 9 forks since creation on 2026-07-10, v0.8.0 released 2026-11-11 with v0.7.0 (2026-11-01) ten days before it, pushed 2026-12-04 with no release past it, per the GitHub API as of 2026-12-04.
+Active and shipping: 112 stars and 9 forks since creation on 2026-07-10, v0.8.0 released 2026-11-11 with v0.7.0 (2026-11-01) ten days before it, pushed 2026-12-04 with no push or release past it, per the GitHub API as of 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mrinalwadhwa/fluent&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,7 @@ Not for the one-off feature, which a simpler pipeline or a single agent handles 
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the five release-notes documents from v0.2.0 through v0.6.0, fluent.computer, the Discord invite via the invite API, and agentskills.io) and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-11-11, fluent.computer still redirecting to the repository, the live Software Factories Discord (invite valid, guild name confirmed, the invite API again reporting no member count), and agentskills.io now 308-redirecting to its /home page while still serving the skill standard; no material change.
 - 2026-12-02 - Volatile re-verification: pushed date refreshed to 2026-11-29 (75 commits on main since the 2026-11-22 reading, verification-Writer retirement and Learner retry-proof work) with v0.8.0 still the newest release and no loop change.
 - 2026-12-04 - Volatile re-verification: pushed date refreshed to 2026-12-04 (30 commits on main since the 2026-12-02 reading: OpenCode added as a local Writer coder with fresh OpenCode Writer homes and review Attempt caches, Writer release lineage and reservation fixes, and a README simplified on 2026-12-03 to the image, the self-improving description, and the Discord invitation) with v0.8.0 still the newest release and no loop change.
+- 2026-12-09 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the seven release-notes documents from v0.2.0 through v0.8.0, fluent.computer, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, fluent.computer still redirecting to the repository, and the live Software Factories Discord; no material change.
 
 ## See also
 

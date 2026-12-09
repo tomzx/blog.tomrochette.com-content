@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-07 (main's newest commit), MIT, per the GitHub API as of 2026-12-07.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-09 (main's newest commit the 2026-12-08 connected-profile batch; the 2026-12-09 pushed_at a push landing off main), MIT, per the GitHub API as of 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-04 - Volatile re-verification: pushed date refreshed to 2026-12-03, the release list still empty, and the 2026-12-02 and 2026-12-03 additions recorded from the changelog and commit history (OAuth issuer and resource discovery for remote MCP servers, hosted MCP part 4 of 6, cost and reliability analytics in MCP with a Reliability tab and 30-day spend and failure views, Claude subagent tokens in turn usage, agent-browser 0.45.0 in sandboxes); no loop change.
 - 2026-12-05 - Volatile re-verification: pushed date refreshed to 2026-12-04 on main's newest commit (the 2026-12-05 pushed_at a push landing off main), the release list still empty, and the 2026-12-04 additions recorded from the commit history (extra GitHub bot trigger users on top of write access, specific MCP connect errors with OAuth discovery failures logged, model providers connected by API key, a web URL returned from MCP session tools, the list of where a session can start and its models in hosted MCP part 5 of 6, and workflow actions pinned with actions.lock); no loop change.
 - 2026-12-07 - Volatile re-verification: pushed date refreshed to 2026-12-07 on main's newest commit and the 2026-12-05 to 2026-12-07 additions recorded from the commit history (a review started from a review command comment in the GitHub bot, a Google Vertex AI model provider and Slack and Linear classification through model providers in the model-provider series, models filtered by connected provider, Chrome DevTools CLI beside agent-browser in the sandbox images, and two dependency bumps); the release list still empty; no loop change.
+- 2026-12-09 - Volatile re-verification: pushed date refreshed to 2026-12-09 (main's newest commit the 2026-12-08 batch; the 2026-12-09 pushed_at a push landing off main), the release list still empty, and the remaining 2026-12-07 and the 2026-12-08 additions recorded from the commit history (Amazon Bedrock as a model provider in the model-provider series' seventh part, multiple repositories supported for GitHub events, the provider cleanup completed with legacy scoped OAuth removed and lazy provider auth, new OpenCode models added with retired Go models removed, connected profile tags and a member detail view, TLS and access logging required on AWS storage buckets, site-wide security headers in the web app, and Sentry regression automations run for documented issue alerts); no loop change.
 
 ## See also
 

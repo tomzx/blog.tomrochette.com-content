@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-07, MIT, per the GitHub API as of 2026-12-07.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-09, MIT, per the GitHub API as of 2026-12-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -30,7 +30,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&legend=top-left" />
 </picture>
 
-**The arc runs from framework to product: the March 2026 launch post sold Open SWE as an open-source framework capturing the internal-agent patterns of Stripe's Minions, Ramp's Inspect, and Coinbase's Cloudbot, and by November 2026 the README sells Robin, a software factory, with the rebrand carried through desktop releases (Robin Desktop v0.3.23 of 2026-12-03 the newest stable desktop tag after v0.3.22 of 2026-12-01 and v0.3.21 of 2026-11-30, a nightly train above it), docs, and the CLI.**
+**The arc runs from framework to product: the March 2026 launch post sold Open SWE as an open-source framework capturing the internal-agent patterns of Stripe's Minions, Ramp's Inspect, and Coinbase's Cloudbot, and by November 2026 the README sells Robin, a software factory, with the rebrand carried through desktop releases (Robin Desktop v0.3.24 of 2026-12-07 the newest stable desktop tag after v0.3.23 of 2026-12-03 and v0.3.22 of 2026-12-01, a nightly train above it), docs, and the CLI.**
 **Robin Desktop v0.3.23 (2026-12-03, 106 commits past v0.3.22) adds a one-approval migration from Claude Code and Codex with an offer to import a local setup, shows a run's estimated cost while it runs, exchanges an osw_session for LangSmith credentials, requires human review for agent prompt changes, retires Corridor, and fixes stacked-pull-request conflict checks against the stack base and stale merge-queue entries, per the compare endpoint and commit history.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
@@ -79,6 +79,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-04 - Volatile re-verification: Robin Desktop moved to v0.3.23 (2026-12-03), grounded through the by-tag endpoint (106 commits since v0.3.22: a one-approval migration from Claude Code and Codex, a run's estimated cost shown while it runs, human review required for agent prompt changes, Corridor retired, and merge-queue fixes) while the releases list stays a nightly wall; pushed date 2026-12-04; no loop change.
 - 2026-12-05 - Volatile re-verification: pushed date refreshed to 2026-12-05 with the 2026-12-04 and 2026-12-05 main commits recorded (Robin review chat, ask-about-lines, and walkthrough views tracked, reviewer auto-assignment outcomes measured, a Slack thread left untouched when Slack refuses a request, squash proofs warmed before the merge queue is claimed, merge queue status in PR hover cards, a failed suite rerun after a compatible main advance, superseded validations cancelled, stacked squashes and queue prefixes validated, and the desktop version bumped to 0.3.24 on main, not yet tagged); Robin Desktop stays at v0.3.23 and the releases list a nightly wall; no loop change.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched (the Robin README and the installation guide on raw content, the launch post, the releases API and the by-tag endpoint, the HN thread, and the Managed Deep Agents overview) and the What-it-is, Status, Cautions, and Pricing claims re-read against them, all confirmed (the under-active-development and no-external-contributions lines, Managed Deep Agents as the deployment requirement and still in beta, the one-origin architecture and installation-wide credential trust model, the 111-point launch thread, and desktop-v0.3.23 still the newest stable tag with no v0.3.24); added the README's LangSmith Managed Tools kits as the source of run MCP tools; the 2026-12-07 main commits are Robin budget notices, pull requests attributed to their originating automation, a fallback-model indicator, and merge-queue squash-proof metering; pushed date refreshed to 2026-12-07; no loop change.
+- 2026-12-09 - Recorded Robin Desktop v0.3.24 (2026-12-07), the same-day release the 2026-12-07 rotation's "no v0.3.24" reading just missed, grounded through the by-tag compare (102 commits since v0.3.23): the breaking Managed Deep Agents change keeping screenshots and pasted images in the sandbox rather than thread state, the LangSmith credential exchange (an osw_session exchanged for LangSmith auth credentials with IPC-exposed Bearer and backend URL, LANGSMITH_GATEWAY_API_KEY accepted locally, and Managed Tools consent and sign-in from the LangSmith-mounted UI), merge-queue hardening (stale-head entries dequeued with author notices, squash merges accepted, high-confidence flakes quarantined, superseded validations cancelled, failed suites rerun from their setup job, and squash proofs warmed before the queue is claimed), Proactive Robin check-ins weekdays 5am to midnight, the skill instructions cap raised to 100k characters, a run's estimated cost shown while it runs, reviewer auto-assignment outcomes measured, and desktop tabs shipped as a default-off experiment; the 2026-12-09 main batch recorded (a 90-second timeout replacing the five-minute wait on a stuck model call, retryable model errors retried on the same provider, the MDA browser handed back to the agent except on sites Robin reaches through its tools, merge queue rerunning only unproven suites after dequeue, and baby-sit watches kept through the merge queue); pushed date refreshed to 2026-12-09.
 
 ## See also
 
