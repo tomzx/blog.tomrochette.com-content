@@ -1,7 +1,7 @@
 ---
 title: Codex
 created: 2026-08-22
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, openai, developer-tools]
 readability: 3
@@ -103,6 +103,7 @@ Not the cheapest path if your usage is light and token-based (aider or OpenCode 
 - 2026-11-27 - Recorded main's unreleased TUI batch since rust-v0.172.0 (as of November 27: `/diff` in a sidebar tab, inline local Markdown images, side chats in scrollback mode, highlighted file line ranges, and MCP startup off the working indicator), per the default branch's merge titles.
 - 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): the alpha feed at rust-v0.174.0-alpha.9 (published November 27) with rust-v0.172.0 still the latest stable, and main's unreleased sandbox-hardening batch since (a resolved filesystem policy before probing Bubblewrap, declared permissions in Windows sandboxes, Linux restrictions across writable symlink aliases, sealed synthetic mounts, and thread permissions in the TUI status), per the default branch's merge titles and the GitHub releases feed.
 - 2026-12-08 - Recorded the stable rust-v0.174.0 release (published December 4, after the alpha feed's rust-v0.174.0-alpha.9): Cloud chats started with `codex --cloud` or reopened with `codex resume --cloud`, local and connected Cloud tasks browsed together in the Agent Command Center, `/diff` reviewed beside the chat with file citations highlighted, and reasoning summaries chosen under Sessions in `/config`; the alpha feed now at rust-v0.176.0-alpha.40 (published December 8), with still no newer stable.
+- 2026-12-09 - Recorded the stable rust-v0.175.0 release (published December 9): Cloud tasks run from scripts through `codex exec --cloud`, with existing Cloud threads resumable and results streamed as JSON (#65586), `/diff` showing staged, unstaged, and untracked changes across the whole worktree even from a subdirectory (#65094, #65211), a `tui.max_conversation_width` config key for wide terminals (#65216), Unicode keyboard shortcuts configurable in the shortcut guide (#65112, #65176), custom model providers' rate limits visible in `/status` (#65091), and Agent Plugins declaring hooks in `plugin.json` through the existing approval flow (#65316), with fixes keeping the TUI responsive over Windows clipboard image pastes in WSL and restoring Ctrl+C and Ctrl+D on non-ASCII keyboard layouts; the alpha feed moved to rust-v0.177.0-alpha.1 (published December 9) past rust-v0.176.0-alpha.45, against the GitHub releases API.
 
 ## See also
 

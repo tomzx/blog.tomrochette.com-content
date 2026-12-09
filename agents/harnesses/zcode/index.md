@@ -1,7 +1,7 @@
 ---
 title: ZCode
 created: 2026-09-21
-updated: 2026-12-08
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zai, desktop, open-source, security]
 readability: 3
@@ -56,6 +56,7 @@ Independent code review of the dump confirms the snapshot pipeline is gone and c
 
 The harness is free; usage goes through a GLM Coding Plan subscription: Lite $12.6/month with 10,000 weekly credits (listed against $18), Pro $56/month at 6x Lite usage (against $80), and Max $117.6/month at 14x (against $168), per the ZCode site as of 2026-09-22 (re-verified unchanged 2026-11-24 on the site's English page; the root URL now serves the Chinese-locale page with the same plans priced in yuan, Lite at ¥94.4 against ¥118).
 The plans also cover 20+ third-party agent tools, so the subscription is not ZCode-locked.
+The vendor changelog's 4.2.0 entry adds booster pack purchases, and no booster pack price is printed on the product site's English or Chinese pages, the z.ai subscribe page, or the changelog entry itself, as of 2026-12-09.
 
 ## Price history
 
@@ -94,6 +95,7 @@ I would watch whether the open repository becomes a real project or stays a pres
 - 2026-12-04 - Rotation re-verification, every cited reference live: pushed 2026-11-23 with v4.0.0 (published November 23, 2026) still the newest release, the license still Apache-2.0, and the README still describing the desktop app, browser workspace, and terminal agent, against the GitHub API.
 - 2026-12-04 - Recorded the vendor changelog's 4.1.2 entry (released December 1, 2026), absent from the GitHub releases feed, which still stops at v4.0.0: worktrees for remote projects, Search and Access panel tabs, attachment previews, a shared-process MCP toggle, GLM-5.3-Flash sub-agents under a GLM-5.4 main agent, and background sub-agents that continue after replying; the Coding Plan prices re-read unchanged.
 - 2026-12-08 - Recorded the vendor changelog's 4.2.0 entry (released December 8, 2026), absent from the GitHub releases feed, which still stops at v4.0.0: booster pack purchases, the official Google API and Gemini 4 parameter configuration, the MiniMax M4 model and a TokenHub aggregation entry, files opened with the app joining the current session, and confirmation before modifying memory files in default mode; refreshed the push date to 2026-12-07 (GitHub API).
+- 2026-12-09 - Settled the booster pack prices owed from the 2026-12-08 handoff: the changelog's 4.2.0 entry names booster pack purchases and no booster pack price is printed on the product site's English or Chinese pages, the z.ai subscribe page, or the changelog entry itself, so Pricing states the absence with its as-of date.
 
 ## See also
 
