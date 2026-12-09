@@ -25,7 +25,8 @@ The repository is jordan-gibbs/hyperresearch, created 2026-04-09, MIT, and the s
 
 ## Status
 
-Active: 5,246 stars and 532 forks as of 2026-12-05, created 2026-04-09, last pushed 2026-12-03, 21 open issues and pull requests by the repository API as of 2026-12-07 (nine issues and twelve pull requests by the search API, against 17 on 2026-12-05), and a GitHub release train at v0.13.3 (November 16, 2026) four days after v0.13.2, the latest notes fixing `run verify` measuring mixed Chinese and English reports at about a third of their length (#71).
+Active: 5,246 stars and 532 forks as of 2026-12-05, created 2026-04-09, last pushed 2026-12-08, 19 open issues and pull requests by the repository API as of 2026-12-09 (nine issues and ten pull requests by the search API, against 21 on 2026-12-07), and a GitHub release train at v0.13.3 (November 16, 2026) four days after v0.13.2, the latest notes fixing `run verify` measuring mixed Chinese and English reports at about a third of their length (#71).
+The December 8 batch, unreleased past v0.13.3, adds Outcrawl and Sofya as web search providers and drops the Phase 2 lead quota (pull requests #189, #191, and #227).
 The community is one lead author with helpers: jordan-gibbs holds 75 of the commits, the next two contributors hold 22 and 18, and 28 people appear in the contributor list.
 The footprint is thin for the star count: one Hacker News story, a self-submission of 2026-04-29 at 2 points whose single comment is the author's own, claiming a DeepResearch Bench lead, and web results beyond GitHub that are skill and plugin directories (SkillsLLM, mcpchannel.ai, ClaudePluginHub, proskills.md) plus one third-party Facebook post.
 One directory page mirrors an earlier README that claimed the lead on the DeepResearch-Bench RACE leaderboard "benchmarked internally", which is the history behind today's DRACO claim.
@@ -84,6 +85,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the open count restated as 21 issues and pull requests by the repository API (nine issues and twelve pull requests, against 17 on December 5), and the hosted prices re-read unchanged.
+- 2026-12-09 - Volatile re-verification: recorded the December 8 batch (Outcrawl and Sofya web search providers added, the Phase 2 lead quota dropped, pull requests #189, #191, and #227), unreleased past v0.13.3, with the push date moved to December 8 and the open count re-read at 19 by the repository API (nine issues and ten pull requests, against 21 on December 7).
 
 ## See also
 
@@ -105,3 +107,4 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 - https://hn.algolia.com/api/v1/search?query=hyperresearch&tags=story - the one-story footprint: a 2-point self-submission of 2026-04-29 (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/items/47953372 - the story's single comment, the author's own DeepResearch Bench claim (fetched 200, 2026-12-05)
 - https://pypi.org/pypi/hyperresearch/json - version 0.13.3, uploaded 2026-11-16 20:10 UTC, Python 3.11 to 3.14 (fetched 200, 2026-12-05)
+- https://api.github.com/repos/jordan-gibbs/hyperresearch/commits?since=2026-12-07T00:00:00Z&per_page=10 - the three December 8 commits behind the batch reading: the Outcrawl and Sofya provider additions and the Phase 2 lead-quota removal (fetched 200 through the GitHub API, 2026-12-09)

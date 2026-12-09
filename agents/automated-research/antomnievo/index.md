@@ -24,7 +24,9 @@ Per-scenario Agent Skills drive the experiment setup through your coding agent, 
 
 ## Status
 
-Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 74 commits on the default branch from September 15 to November 17 (the newest a proposer fix recording empty artifact additions and deletions, merged November 17), last pushed 2026-12-06, when the lead author pushed a commit touching the RAG-pipeline example and the proposer configuration to main (dfb42d9) and restored the November 17 head about a minute later, leaving those 74 commits unchanged (events API, read 2026-12-07), 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
+Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 85 commits on the default branch from September 15 to December 8, 2026, the newest merges pulling the RAG-pipeline hardening and the context-strategy optimization line into main, last pushed 2026-12-08, 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
+The December 2-8 batch, the first default-branch work since November 17, adds a context-strategy optimization experiment pipeline (ctxopt: a 5-key surface with MAP-Elites direction control, refined to a 3-key search space with cost-base modes, per-candidate synthetic versions, parallel rollouts with capped total concurrency, compaction summaries read from End rows instead of requiring Start pairs, and bin, timeout, and evaluation fixes) and hardens the RAG pipeline example (anti-overfit guards, retrieval-test CLI alignment, and pipeline configuration, pull requests #35 and #36).
+The 2026-12-06 push pair, a commit pushed to main and restored to the November 17 head about a minute later, left no commit behind (events API, read 2026-12-07).
 Six contributors appear in the list, jacklv111 holding 59 of the commits.
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
 The companion repository for the paper's experiment scripts, before-and-after artifacts, and datasets (ant-research/AntOmniEvoDatasetsAndScripts) carried 0 stars, no license, and no description at this reading, pushed 2026-11-05.
@@ -48,7 +50,7 @@ The README carries no results table; the numbers live in the authors' paper.
 
 - The evaluator is the whole judge: one that misses a behavior lets the loop overfit what it scores, and the stated fit condition (a repeatable, reasonably cheap evaluation) excludes most open-ended research tasks.
 - The gains are the authors' own: the Mara Chain paper is the one the README asks to be cited, and it reports its own runs, with no independent replication surfaced in this run's searches.
-- No tag and no release, a default branch quiet since 2026-11-17 at this reading, and one contributor holding most of the commits.
+- No tag and no release, a default branch that stayed quiet from November 17 until the December 2-8 batch, and one contributor holding most of the commits.
 - The companion repository for the paper's scripts and artifacts is unlicensed at 0 stars, so the paper's runs are not packaged for others to repeat yet.
 - The proposer must be a coding agent, so a run's cost is your agent's token spend over a population of candidates.
 
@@ -71,6 +73,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository's 2026-12-06 pushed_at traced through the events API to a commit pushed to main and restored to the November 17 head about a minute later, so the default branch's 74 commits are unchanged, and the open count re-read at one issue.
+- 2026-12-09 - Volatile re-verification: recorded the December 2-8 default-branch batch (the context-strategy optimization experiment pipeline, ctxopt, from its 5-key MAP-Elites surface through the 3-key search space with cost-base modes, per-candidate synthetic versions, parallel rollouts with capped total concurrency, and compaction summaries read from End rows, and the RAG-pipeline hardening with anti-overfit guards, retrieval-test CLI alignment, and pipeline configuration in pull requests #35 and #36), the commit count moved from 74 to 85 with the push date at December 8, and the caution's quiet-since-November-17 line corrected.
 
 ## See also
 
@@ -89,6 +92,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 - https://api.github.com/repos/ant-research/AntOmniEvo/contributors?per_page=100 - six contributors: jacklv111 at 59 commits, WaveLi123 at 5 (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/ant-research/AntOmniEvoDatasetsAndScripts - the companion repository for the paper's scripts, artifacts, and datasets: 0 stars, no license, pushed 2026-11-05 (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/ant-research/AntOmniEvo/events?per_page=100 - the 2026-12-06 push pair on main: a new head pushed at 00:08:56 UTC and restored to the November 17 merge commit at 00:10:06 UTC (fetched 200 through the authenticated API, 2026-12-07)
+- https://api.github.com/repos/ant-research/AntOmniEvo/commits?since=2026-11-18T00:00:00Z&per_page=20 - the ten December 2-8 commits behind the batch reading, the newest the merges of pull requests #35 and #36 (fetched 200 through the GitHub API, 2026-12-09)
 - https://raw.githubusercontent.com/ant-research/AntOmniEvo/main/docs/when-to-use.md - the fit conditions and the three tunable-artifact forms (fetched 200, 2026-12-05)
 - https://arxiv.org/abs/2609.35855 - the Mara Chain paper's abstract page: submitted 2026-09-25, six authors, the stepping-stone refinement of rejected candidates, and the three benchmarks (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=AntOmniEvo&tags=story&hitsPerPage=6 - the zero-story footprint (fetched 200, 2026-12-05)

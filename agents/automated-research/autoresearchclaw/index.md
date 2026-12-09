@@ -1,7 +1,7 @@
 ---
 title: AutoResearchClaw
 created: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, agentic-llm, open-source, paper-generation]
 readability: 3
@@ -71,6 +71,7 @@ Not for anyone who needs an actively maintained tool (eight weeks without a comm
 - 2026-10-26 - Corrected the star-history chart markup (the dark-theme source was missing the theme=dark parameter; it now renders dark for dark readers).
 - 2026-11-14 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed (last push still 2026-08-19, v0.5.0 still the latest release).
 - 2026-11-24 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release).
+- 2026-12-09 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, and the two Hacker News stories still at two and one points with zero comments).
 
 ## See also
 
