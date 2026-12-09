@@ -1,7 +1,7 @@
 ---
 title: Tessl
 created: 2026-08-27
-updated: 2026-12-02
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, platform, venture-backed]
 readability: 3
@@ -83,6 +83,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - 2026-11-14 - Rotation re-verification of every cited source (all alive: the platform and pricing pages still showing Free at $0 with 1,000 credits and Team at $100 per month with the same credit model, the Series A and Skills posts with their claims intact, the Fowler analysis, the Series A thread, and the CLI still quiet with no push since 2026-03-05); no facts changed.
 - 2026-11-29 - Rotation re-verification of every cited source (all alive: tessl.io, the pricing page, the two blog posts, the Böckeler analysis, the repository, and the founding HN thread): the CLI stays dormant at its 2026-03-05 push with no releases, and the note's claims stand as written.
 - 2026-12-02 - Settled the preflight license finding against the repository's LICENSE.md: tessl/cli is proprietary (all rights reserved, under Tessl's Terms of Service), so the CLI is now described as public code rather than an open-source surface and the zero-open-source reading of the footprint is exact.
+- 2026-12-09 - Rotation re-verification of every cited source (all alive: tessl.io, the pricing page read from its raw HTML still showing Free at $0 with 1,000 credits and Team at $100 per month with 5x the credits, the two blog posts, the Fowler analysis, the Series A thread at 24 points, and the CLI still quiet with no push since 2026-03-05); no facts changed.
 
 ## See also
 
@@ -99,5 +100,5 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html - the third-party analysis of Kiro, Spec Kit, and Tessl
 - https://github.com/tesslio/cli - the thin public-code surface (70 stars, quiet since 2026-03-05), proprietary under its LICENSE.md <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/tesslio/cli/main/LICENSE.md - the all-rights-reserved license read 2026-12-02 (Copyright 2025 Tessl, proprietary software under Tessl's Terms of Service)
-- https://tessl.io/pricing - the Free, Team, and Enterprise tiers re-verified on 2026-11-14
+- https://tessl.io/pricing - the Free, Team, and Enterprise tiers re-verified on 2026-12-09
 - https://news.ycombinator.com/item?id=42137464 - the 24-point Series A thread

@@ -1,7 +1,7 @@
 ---
 title: Spec-Driven Develop
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, github-issues, workflow, open-source]
 readability: 3
@@ -72,6 +72,7 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 - 2026-11-01 - Rotation re-verification of every cited source (all alive, the repository still pushed 2026-07-26 with v1.15.0 the newest release, both READMEs intact, the Hysen review reachable, still no Hacker News thread); no facts changed.
 - 2026-11-14 - Rotation re-verification of every cited source (all alive, the repository still pushed 2026-07-26 with v1.15.0 the newest of the five July releases, both READMEs intact with the drift thresholds, S.U.P.E.R table, and LLM-Friendly Summary confirmed in place, the Hysen review live and updated with the same analysis, still no Hacker News thread); no facts changed.
 - 2026-11-29 - Rotation re-verification of every cited source (all alive: the repository, both READMEs, the release atom, the Hysenlabs project page, and the HN search): the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest release, and the note's claims stand as written.
+- 2026-12-09 - Rotation re-verification of every cited source (the repository, both READMEs, the release atom, and the HN search alive, the LLM-Friendly Summary section, drift thresholds, and S.U.P.E.R table confirmed in place; hysenlabs.com answering 522 again with its citation standing at its last full read): the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five releases, and still no Hacker News thread.
 
 ## See also
 
@@ -88,4 +89,4 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 - https://raw.githubusercontent.com/zhu1090093659/spec_driven_develop/main/README.zh-CN.md - the Chinese README grounding the bilingual distribution claim
 - https://github.com/zhu1090093659/spec_driven_develop/releases.atom - the release history: five releases, all July 2026, through v1.15.0 (2026-07-26)
 - https://hysenlabs.com/en/projects/zhu1090093659-spec-driven-develop - the independent directory review (updated 2026-09-10), the critical source
-- https://hn.algolia.com/api/v1/search?query=zhu1090093659&hitsPerPage=5 - the missing Hacker News footprint, re-checked 2026-11-14
+- https://hn.algolia.com/api/v1/search?query=zhu1090093659&hitsPerPage=5 - the missing Hacker News footprint, re-checked 2026-12-09
