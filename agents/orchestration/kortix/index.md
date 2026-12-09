@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -41,6 +41,7 @@ An earlier rebrand to "the open-source AI Operating System" landed on 2026-10-04
 The v0.14.0 release of 2026-10-16 replaced per-seat plans with one credits plan and made Enterprise a feature layer, so the commercial model moved twice in the same month as the name.
 The independent record is thin: Hacker News carries six stories naming it, none above 4 points (Suna's 2025-04-22 submission, a 2025-05-22 Show HN at 1 point, a company post of 2025-05-27 and a job ad of 2025-06-21 at 1 point each, a 2025-06-29 post at 4 points, and a 2-point "Kortix" story on 2026-07-08), the 2025-11-18 relaunch announcement is a company press release carried on Yahoo Finance, and the rest is directory listings.
 
+As of 2026-12-09 Kortix's release line stands at v0.18.2 (2026-12-07), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&legend=top-left" />
@@ -106,6 +107,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: the changelog pages shifted as the release history grew, so the v0.14.0 notes (2026-10-16: one credits plan, Enterprise as a feature layer, trials gone) now sit on page 5 above the v0.13.51 notes and page 4 holds v0.14.4 to v0.14.14; the Outcomes guide now states goals are experimental and off by default under a Workspace feature flag; the security page states SOC 2 Type I with no other certification and carries a banner for Loopmaxxing, a vendor software factory; the contributor counts moved to 8,756 and 2,403; PR 11093 stands merged 2026-10-29.
 - 2026-12-05 - Recorded the vendor's Loopmaxxing banner on kortix.com and its reference-loop template (kortix-ai/software-factory, 2 stars, no license file) as a Cautions line.
 - 2026-12-07 - Volatile refresh: recorded Kortix advancing to v0.18.1 (2026-12-06, master key rotation without losing stored credentials, tokens, session secret handles, or running Apps).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.18.2 (2026-12-07).
 
 ## See also
 

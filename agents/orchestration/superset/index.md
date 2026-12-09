@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-01 the newest desktop release is desktop-v2.0.13 (2026-11-30, the 
 As of 2026-12-05 the newest desktop release is desktop-v2.0.14 (2026-12-04, fixes for the CLI's workspace-create default, the workspace activity card, and retries on cloud workspace access that never succeeded), per the GitHub releases feed.
 As of 2026-12-07 the latest desktop release is desktop-v2.0.15 (2026-12-06, usage account cards filling their grid cell and a sandbox workspace provisioned, woken, and stopped under a drive layout).
 
+As of 2026-12-09 Superset's release line stands at desktop-v2.0.16 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&legend=top-left" />
@@ -115,6 +116,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-05 - Rotation re-verified: every cited page re-read; the pricing page read with a browser repeats Free $0, Pro $20 a user a month ($16 yearly, $192 a year), Team $60 ($54 yearly, $648 a year) with 150 hours a seat, and Ultra $200 with 500 hours, beside a $0.06 per GB-hour rate on the cloud row; the 108-point launch thread still carries the stability complaints and the Conductor-metering note; the team page still names ex-YC founders and 100,000+ developers with no raise amount.
 - 2026-12-07 - Volatile refresh: recorded Superset advancing to desktop-v2.0.15 (2026-12-06, usage account cards fix, drive-layout sandbox workspace lifecycle).
 - 2026-12-07 - Repricing re-read: superset.sh/pricing now redirects to paradev.com/pricing, where the tiers read unchanged (Free $0, Pro $20 or $16 yearly a user a month, Team $60 or $54 yearly with 150 hours a seat, Ultra $200 with 500 hours billed monthly, Enterprise custom annual).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to desktop-v2.0.16 (2026-12-08).
 
 ## See also
 

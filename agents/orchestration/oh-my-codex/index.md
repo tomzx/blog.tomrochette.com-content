@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-03 the train stands at v0.22.35 (2026-12-01, supervision privacy r
 As of 2026-12-05 the train stands at v0.22.36 (2026-12-05, OMX Doctor warning when OMX-managed hooks are registered in more than one place, and HUD authority-state improvements), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.22.42 (2026-12-07, a patch preserving the npm prefix in install transactions, with documentation updates for bulk GitHub lookups).
 
+As of 2026-12-09 oh-my-codex's release line stands at v0.22.55 (2026-12-09), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left" />
@@ -94,6 +95,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-03 - Volatile refresh: recorded v0.22.35 (2026-12-01, credential redaction in public issue drafts) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded v0.22.36 (2026-12-05, the OMX Doctor hook-conflict warning) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded oh-my-codex advancing to v0.22.42 (2026-12-07, npm prefix preserved in install transactions).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.22.55 (2026-12-09).
 
 ## See also
 

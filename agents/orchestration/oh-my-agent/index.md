@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-12-03 the train stands at cli-v25.1.3 (2026-12-02) after cli-v25.1.0 
 As of 2026-12-05 the CLI line has run past cli-v25.1.6 to cli-v25.2.0 (2026-12-04, a copy review the release names unslop), cli-v25.2.1 (2026-12-04, persistent schedules and global link sources preserved), and cli-v25.3.0, cli-v25.4.0, and cli-v25.4.1 (all 2026-12-05, merge-result invariants enforced, a folder-trust check and fix for Qwen, and a gate for those invariants on Windows without a checkout), with web-v16.3.0 and web-v16.3.1 (both 2026-12-04) on the web line, per the GitHub releases feed.
 As of 2026-12-07 the latest CLI release is cli-v25.5.0 (2026-12-07, adding the oma-mode judge gate and a test-smells check to verify).
 The web line stands at web-v16.4.0 (2026-12-07) per the same releases feed, and the npm window 2026-10-30 to 2026-11-29 answered 23,744 downloads on 2026-12-07 against 22,840 on 2026-11-29 (a dated third-party count that keeps moving for a closed window).
+As of 2026-12-09 the train stands at cli-v25.8.0 (2026-12-09, an oma-monid skill wrapping the Monid CLI through bunx) after cli-v25.7.0 (2026-12-09, role install presets), cli-v25.6.1 (2026-12-09, native Windows hook commands for Codex), and cli-v25.6.0 (2026-12-08, Claude feedbackDrafts set off in user settings), with web-v16.6.0 (2026-12-09, the same oma-monid skill) after web-v16.5.0 (2026-12-09, role install presets), per the GitHub releases feed.
 Adoption reaches past GitHub: the npm package shows 22,840 downloads from 2026-10-30 to 2026-11-29 across 597 versions since 2026-03-13, and a homebrew-core formula is bottled at 23.0.1 (npm registry and download API, formulae.brew.sh, as of 2026-11-29).
 Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot commits are the author's, beside 184 from a second contributor, in a repository of 4,566 commits that the release bot fills with 2,165 of its own (GitHub API, as of 2026-11-29).
 Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
@@ -83,6 +84,8 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-05 - Volatile refresh: recorded cli-v25.2.0 through cli-v25.4.1 (2026-12-04 and 2026-12-05) on the CLI line and web-v16.3.0 and web-v16.3.1 (2026-12-04) on the web line.
 - 2026-12-07 - Volatile refresh: recorded oh-my-agent advancing to cli-v25.5.0 (2026-12-07, the oma-mode judge gate and a test-smells check in verify).
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded the web line at web-v16.4.0 (2026-12-07) and the npm window 2026-10-30 to 2026-11-29 answering 23,744 on 2026-12-07 against 22,840 on 2026-11-29.
+- 2026-12-09 - Volatile refresh: recorded the train advancing to cli-v25.8.0 (2026-12-09, the oma-monid skill) through cli-v25.7.0, cli-v25.6.1, and cli-v25.6.0 (2026-12-08), with the web line at web-v16.6.0 (2026-12-09) after web-v16.5.0 and web-v16.5.1.
+- 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the npm window 2026-10-30 to 2026-11-29 still answers 23,744 on 2026-12-09.
 
 ## See also
 

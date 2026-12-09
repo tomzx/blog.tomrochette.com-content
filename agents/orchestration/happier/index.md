@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -31,6 +31,7 @@ As of 2026-12-03 the v0.2.27 line has opened with ui-mobile-v0.2.27 (2026-12-02,
 As of 2026-12-05 the feed's newest entries are server-v0.2.28-preview.1 and server-v0.2.28-dev.1 (both 2026-12-03, prereleases whose notes announce that the preview channel no longer receives updates) above the v0.2.27 line's ui-mobile-v0.2.27 and ui-web-v0.2.27 (both 2026-12-02), with the default branch pushed 2026-12-05 and 345 open issues and pull requests (GitHub API).
 As of 2026-12-05 the `@happier-dev/cli` npm package reads 61 versions since its first (0.1.0-preview.72.1, 2026-02-13), npm latest at 0.2.26 (published 2026-12-02, up from 0.2.21 on 2026-11-19) with the next tag at 0.2.27-preview.1, and October 2026 downloads answering 4,234 on re-read (3,624 on 2026-11-19; npm registry and downloads API).
 
+As of 2026-12-09 Happier's release line stands at ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />
@@ -93,6 +94,7 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - 2026-12-01 - Volatile refresh: recorded the v0.2.25 line (ui-web, ui-mobile, ui-desktop, and server, all 2026-11-30) and the v0.2.26 line (ui-web 2026-11-30, ui-desktop and server 2026-12-01) with cli-v0.2.25 (2026-12-01).
 - 2026-12-03 - Volatile refresh: recorded the v0.2.27 line opening with ui-mobile-v0.2.27 (2026-12-02, the Markdown crash fix folded in) and ui-web-v0.2.27, stack-v0.2.27-preview.1 (2026-12-03) retiring the preview channel, and a v0.2.27 dev nightly, releases the pushed-only signal carried.
 - 2026-12-05 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations through `gh api`); recorded the server-v0.2.28 preview and dev prereleases (2026-12-03) whose notes retire the preview channel (Caution added), npm latest 0.2.26 across 61 versions since 2026-02-13 with October 2026 downloads re-read at 4,234, the README's start-a-session-in-its-own-worktree capability replacing the no-worktree reading, and the Plans page's paid tiers (Happier Cloud Free, Lite $2.99 and Plus $6.99 a month, Supporter Pack from $3) recorded in Pricing, a new Price history table, and the matrix cells.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07).
 
 ## See also
 

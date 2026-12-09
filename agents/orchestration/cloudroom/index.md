@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -37,6 +37,7 @@ The repository was first published as `davidondrej/cloudroom-core`, the path the
 **The independent record is one 2-point Hacker News story with a single comment (the submitter's own launch video link, 2026-10-17) and one third-party review that stress-tests the founder's claims and found no outside test of them.**
 The home page's own headline metric, that the typical user makes 84 percent more GitHub contributions in their four weeks with Cloudroom, is the vendor's measurement.
 
+As of 2026-12-09 Cloudroom's release line stands at gui-v195 and core-v0.1.152 (both 2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
@@ -108,6 +109,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-05 - Preflight finding resolved: the WKND Agency review's URL is dead (not 200, and the Wayback Machine holds no snapshot), so it stays on purpose as the citation of a page read 2026-10-29, marked for the preflight on its Reference and Price history lines.
 - 2026-12-05 - Preflight finding re-checked: the WKND Agency review answered 200 to two direct fetches at midday with the review's title intact, so its reference line reads intermittent rather than dead; the preflight-allow marker stays for the checks the host fails.
 - 2026-12-07 - Volatile refresh: recorded the train advancing to gui-v192 (2026-12-06, the Director's short tour and thread takeover offer) and core-v0.1.149 (2026-12-06).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to gui-v195 and core-v0.1.152 (both 2026-12-08).
 
 ## See also
 

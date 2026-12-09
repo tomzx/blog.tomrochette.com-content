@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -32,6 +32,7 @@ Three HN launches mark the trajectory: 196 points for the first Show HN (2025-04
 v0.9.65 (2026-11-23) added workflows and the workspace as code, replaced the Monaco editor and the diff view with Pierre's editor and diffs, turned MCP code mode on for every caller, widened computer use to calendar events, contacts, and reminders, and made Redis a hard requirement by removing the no-Redis fallbacks; v0.9.66 the same day fixed the PII concurrency settings (GitHub releases).
 Pre-1.0 (v0.9.x) despite the scale, so the API surface is still moving.
 
+As of 2026-12-09 Sim's release line stands at v0.9.76 (2026-12-09), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&legend=top-left" />
@@ -108,6 +109,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-03 - Volatile refresh: recorded v0.9.72 (2026-12-03, audit recording for integration tool calls and the open-model providers) on the train.
 - 2026-12-05 - Volatile refresh: recorded v0.9.73 (2026-12-03) and v0.9.74 (2026-12-05) on the train.
 - 2026-12-07 - Volatile refresh: recorded Sim advancing to v0.9.75 (2026-12-05, authenticated self-check, Helm install test, sim-setup adopting a manual compose file).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.9.76 (2026-12-09).
 
 ## See also
 

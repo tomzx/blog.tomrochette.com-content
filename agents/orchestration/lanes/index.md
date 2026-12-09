@@ -1,7 +1,7 @@
 ---
 title: Lanes
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, worktrees, issue-board]
 readability: 3
@@ -27,6 +27,7 @@ The app runs agents locally, never proxies model calls, and points sessions at w
 Active and iterating: version v0.50.0 shipped 2026-10-31, the first release after the v0.49 line that opened 2026-09-08 and closed with v0.49.6 on 2026-10-06, then v0.50.1 and v0.50.2 landing together on 2026-11-15 (update-failure diagnostics that keep the log that proves a failed update, and a model picker that leads with aliases so it stops going stale), the macOS app is on Homebrew, and the changelog runs through November 2026.
 The public source repository, lanes-sh/app, shows about 273 stars as of 2026-10-07, created 2026-03-22, last pushed 2026-11-15; the product also spans the Apache-2.0 lanes-sh/link endpoint and the hosted Lanes Forms and Compute services.
 
+As of 2026-12-09 Lanes's release line stands at v0.50.3 (2026-12-07), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lanes-sh/app&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lanes-sh/app&type=date&legend=top-left" />
@@ -87,6 +88,7 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - 2026-11-16 - Recorded v0.50.1 and v0.50.2 (both 2026-11-15, update-failure diagnostics and alias-first model picker), the push date refreshed to 2026-11-15.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (lanes.sh site, docs, pricing, llms.txt, repository, the runany.dev walkthrough); no further drift, the pricing tiers still Free $0, Pro $19, Enterprise on request.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the app repository re-confirmed to carry no license file at the common names as of 2026-11-29 (repository root listing), no factual drift since the 2026-11-15 push.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.50.3 (2026-12-07).
 
 ## See also
 

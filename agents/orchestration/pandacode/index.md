@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -34,6 +34,7 @@ As of 2026-12-07 the latest release is v0.3.173 (2026-12-06, a persistent switch
 The owner accounts for 768 of the top ten contributors' commits against 52 for the next contributor (GitHub API, as of 2026-11-24), and Hacker News carries no story on the project at all.
 The coverage footprint is two third-party writeups plus directory listings: MindStudio's editorial review of 2026-10-21 and wflynn's technical cnblogs walkthrough of 2026-10-22, an EveryDev.ai tools listing, and the creator's own launch video, with Chinese GitHub-trending coverage in the cnblogs piece's own series.
 
+As of 2026-12-09 PandaCode's release line stands at v0.3.175 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&legend=top-left" />
@@ -93,6 +94,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-03 - Volatile refresh: recorded v0.3.168 (2026-12-01), v0.3.170, and v0.3.171 (both 2026-12-02, five ACP harnesses) on the daily train.
 - 2026-12-05 - Volatile refresh: recorded v0.3.172 (2026-12-04) on the daily train.
 - 2026-12-07 - Volatile refresh: recorded PandaCode advancing to v0.3.173 (2026-12-06, model picker hiding switch, context counter, display names).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.3.175 (2026-12-08).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agno
 created: 2026-09-29
-updated: 2026-12-03
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -34,6 +34,7 @@ v3.1.0 added role-based access control to AgentOS (a role store, scope policies,
 v3.1.1 followed a day later with live progress and cancellation for knowledge page sync (typed `PageSyncProgress` snapshots and a terminal `SyncReport`).
 The GA announcement claimed 1M+ new agents created weekly and 22k stars at the time (company claim).
 
+As of 2026-12-09 Agno's release line stands at v3.3.2 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agno-agi/agno&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agno-agi/agno&type=date&legend=top-left" />
@@ -101,6 +102,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-11-24 - Re-verified in rotation: every cited URL re-fetched live (repo API, docs, pricing page, PyPI, both release endpoints, the GA post, both HN threads); v3.2.1 still the latest release on GitHub and PyPI, the Free, Pro ($150 a month with the $30, $95, and $300 add-ons), and Enterprise tiers unchanged, the push date refreshed to 2026-11-23 with unreleased fixes on main.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v3.2.1 still the latest release; main's unreleased batch recorded (the Super Agent reading the company's rules before it records or approves work and saying when work a conversation started has ended).
 - 2026-12-03 - Volatile refresh: recorded v3.3.0 (2026-12-02, the Company Product to Goal rename and the token-scopes authorization change as breaking changes) as the latest release.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v3.3.2 (2026-12-08).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -28,6 +28,7 @@ Active and fast-moving.
 As of 2026-10-15 the repo shows about 6.0k stars (5,988) and 631 forks; the site claims over 1M downloads.
 Main has not stopped for Classic: 464 commits past v1.2.13 (2026-11-19) through 2026-12-01, the newest a failed-create recovery with Retry and Dismiss for tasks and a fix for truncated references in the HTML preview (GitHub API, as of 2026-12-01).
 
+As of 2026-12-09 Emdash's release line stands at v1.2.17 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&legend=top-left" />
@@ -97,6 +98,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.13 still the latest release and the repository pushed 2026-12-03 with no new tag.
 - 2026-12-05 - Volatile refresh: recorded v1.2.14 (2026-12-03, subagents as their own chats, the IBM Bob agent, Electron 45 requiring macOS 13 or later, and the SSH workspace-server update) as the latest release, with two canary prereleases above it; the matrix status cell caught up from v1.2.13.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the classic page still claims over 1M downloads; the home and cloud pages answer as script-rendered shells, so their tiers were not re-read.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.2.17 (2026-12-08).
 
 ## See also
 

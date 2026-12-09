@@ -1,7 +1,7 @@
 ---
 title: YYLO
 created: 2026-10-21
-updated: 2026-11-25
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflows, git-worktrees, evidence]
 readability: 3
@@ -28,6 +28,7 @@ Eight independently versioned Skills teach agents the procedures for ledger reco
 
 Alive, tiny, and version-young: 65 stars and 11 forks as of 2026-10-21, repository created 2026-01-06 with default-branch pushes through 2026-11-24; npm serves `@yylo/cli` 0.2.16, and the GitHub releases page, which stopped at 0.2.1-rc.14 from 2026-09-02 through the 2026-11-19 check, now carries v0.2.15 and v0.2.16 (both published 2026-11-24, 0.2.16 routing and auditing its cleanup through the public controller launcher and requiring skills 2.1.2), so GitHub tags publish again beside npm, and the CLI pins the Ledger exactly (0.2.9 requires Ledger 0.4.0) (GitHub API, npm, and the Ledger README, as of 2026-11-25).
 
+As of 2026-12-09 YYLO's release line stands at v0.2.17 (2026-12-09), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yylo-dev/yylo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yylo-dev/yylo&type=date&legend=top-left" />
@@ -80,6 +81,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-11-13 - Rotation re-verification (every cited URL re-fetched live); no factual drift (yylo.dev now canonicalizes to www.yylo.dev), the release train still stopped at 0.2.1-rc.14 (2026-09-02).
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo API, site, docs, changelog, npm latest, releases, the Ledger README); npm moved to 0.2.14 and the default branch to pushes through 2026-11-13, the GitHub releases page still stopping at 0.2.1-rc.14.
 - 2026-11-25 - Volatile refresh: npm moved to 0.2.16 and the GitHub releases page resumed with v0.2.15 and v0.2.16 (both 2026-11-24) after stopping at 0.2.1-rc.14, which corrects the moved-to-npm reading, default-branch pushes through 2026-11-24.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.2.17 (2026-12-09).
 
 ## See also
 

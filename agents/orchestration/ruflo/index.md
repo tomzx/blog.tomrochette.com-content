@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-05 the train stands at v3.82.1 (2026-12-04, task routing giving th
 As of 2026-12-07 the latest release is v3.84.1 (2026-12-07, the MCP tool policy now covering HTTP and WebSocket clients and not only stdio, plus fixed GitHub Actions examples in two skills).
 74,717 stars as of 2026-10-15, with the GitHub repository now canonical at ruvnet/ruflo (the old ruvnet/claude-flow path redirects, GitHub API).
 
+As of 2026-12-09 Ruflo's release line stands at v3.85.1 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ruvnet/ruflo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ruvnet/ruflo&type=date&legend=top-left" />
@@ -97,6 +98,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-03 - Volatile refresh: recorded v3.82.0 (2026-12-01, the path check, skills, and dependency advisory fixes) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded v3.82.1 (2026-12-04, the cross-process routing fix and the browser tools under the shell policy) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Ruflo advancing to v3.84.1 (2026-12-07, the MCP tool policy extended to HTTP and WebSocket clients).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v3.85.1 (2026-12-08).
 
 ## See also
 

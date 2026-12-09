@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -75,6 +75,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - 2026-12-03 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); client-typescript-v1.6.0 still the last stable tag with vscode-v1.6.0-prerelease (2026-12-02) the newest prerelease and the repository pushed 2026-12-03.
 - 2026-12-05 - Rotation re-verified: every cited page re-read; the awesome-agent-orchestrators pull request was merged 2026-11-26 where the note had it open, the MCP page states 33 tools with 32 on an engine not bound to localhost, the 1.6.0 and v3.6.0 prerelease tags were re-cut 2026-12-04, and RocketRide Cloud still shows no price or tier when browser-rendered.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by the five v1.6.0 prerelease tags (2026-12-04, server-v3.6.0-prerelease re-published that day after 2026-11-24) with client-typescript-v1.6.0 the last stable, pull request 412 still merged, and develop pushed 2026-12-07.
+- 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by the 2026-12-04 prerelease tags with client-typescript-v1.6.0 the last stable, develop shows no commit since 2026-12-07 while the repository pushed 2026-12-09, and RocketRide Cloud still shows no price or tier.
 
 ## See also
 

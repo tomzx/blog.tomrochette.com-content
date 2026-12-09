@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-07
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -36,6 +36,7 @@ The npm package (@concord-ai/concord-mcp, 37 published versions, latest 0.24.0) 
 Independent coverage exists: Hlido's public-surface review scored it 70/100 on 2026-09-11 and FollowAgents' source review scored it 67/100 on 2026-10-04.
 The hosted cloud tier Hlido recorded as unshipped in September reached early access by 2026-11-06.
 
+As of 2026-12-09 Concord MCP's release line stands at v0.28.0 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&legend=top-left" />
@@ -92,6 +93,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v0.25.0 (2026-11-25, the load-only-the-invoked-command CLI change) as the latest release.
 - 2026-12-01 - Volatile refresh: recorded v0.26.0 (2026-11-27, published on the rotation-verification day and so carried by the pushed signal only) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Concord MCP advancing to v0.27.0 (2026-12-06, parent agent recorded for spawned agents, a refused relay push kept pending for the sweep).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.28.0 (2026-12-08).
 
 ## See also
 

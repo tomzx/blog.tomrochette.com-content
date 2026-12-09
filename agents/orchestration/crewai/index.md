@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-05 1.15.49 (2026-12-03, state tools offered only when the agent ma
 The company raised $18M across seed and Series A in October 2024, led by Insight Partners and boldstart ventures, with Andrew Ng and HubSpot co-founder Dharmesh Shah as angels (SiliconANGLE).
 Company claims include 65 percent of the Fortune 500 using the platform (the pricing page as of 2026-10-11, up from roughly half at the September baseline) and 10 million+ agents executed monthly; I could not independently verify either number.
 
+As of 2026-12-09 CrewAI's release line stands at 1.15.51 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />
@@ -95,6 +96,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-01 - Volatile refresh: recorded 1.15.46 and 1.15.47 (both 2026-11-30) as the latest releases, the 1.15.45 unreleased batch shipped in them and main standing at the 1.15.47 docs snapshot.
 - 2026-12-03 - Volatile refresh: recorded 1.15.48 (2026-12-02, the tool-call retention and approval-pause features plus the semver security bump) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded 1.15.49 (2026-12-03) and 1.15.50 (2026-12-04, the approval stand-in and the transformers security floor) as the latest releases.
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.15.51 (2026-12-08).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-05
+updated: 2026-12-09
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -27,6 +27,7 @@ Around that loop it piles on review aids: a built-in diff viewer with inline com
 Active and solo-led: 1,060 stars, 144 forks, 23 contributors, and 48 open issues and pull requests on a repository created 2026-02-18, pushed 2026-11-24, with v5.1.0 (2026-10-29) the latest release after v5.0.0 (2026-10-25), the first after the v4 line's v4.0.0 (2026-10-10), v5.0.0 carrying task briefs with confidence ratings replacing Steps, a per-project Markdown Kanban board over live tasks and GitHub issues, background verify with a single readiness line, and Android quick replies back behind a button (GitHub API, releases, as of 2026-11-12). Main, pushed 2026-11-24, carries an unreleased batch: MCP previews of agent-suggested tasks before they start, with a guard on tasks the user is already acting on, document projects shown in a Terminals and docs lane, and a finish path that never merges locally past an open or undetected pull request (GitHub API, as of 2026-11-25).
 As of 2026-12-05 v6.0.0 (2026-12-04, a monthly competitor scorecard in the market docs, task tiles ordered like the sidebar with one-line sidebar rows, Linux icons in standard sizes, and the app's icons migrated to a shared icon module) is the latest release, the first since v5.1.0 (2026-10-29), per the GitHub releases feed.
 
+As of 2026-12-09 Parallel Code's release line stands at v6.0.1 (2026-12-07), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />
@@ -80,6 +81,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-11-21 - Rotation re-verification (every cited URL re-fetched live: repo API, releases, the author's Super Productivity repo, README, the 2-point Show HN thread, and the demo video); claims hold, v5.1.0 still the latest release, the push date refreshed to 2026-11-21.
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-24, v5.1.0 still the latest release; main's unreleased batch recorded (MCP previews of agent-suggested tasks before they start, document projects in a Terminals and docs lane, no local merge past an open or undetected pull request).
 - 2026-12-05 - Volatile refresh: recorded v6.0.0 (2026-12-04) as the latest release after v5.1.0 (2026-10-29).
+- 2026-12-09 - Volatile refresh: recorded the release line advancing to v6.0.1 (2026-12-07).
 
 ## See also
 
