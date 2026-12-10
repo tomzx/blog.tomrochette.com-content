@@ -1,7 +1,7 @@
 ---
 title: HermesGate
 created: 2026-10-16
-updated: 2026-12-01
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, ci, quality-gate, deterministic]
 readability: 3
@@ -77,6 +77,7 @@ Not as a trusted dependency today: with three stars and no independent validatio
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live (the repository, the redirecting org path, the PyPI package still at 0.1.7, the changelog, the self-description, and the vendor catalog, which still omits HermesGate), and the 2026-11-13 push identified as another dependabot bump (PR 61, ruff), the default branch's last non-dependabot commit still 2026-09-29 and v0.1.8 still unreleased.
 - 2026-11-27 - Refreshed the activity line: the repository-level push date moved to 2026-11-26 with the default branch's latest commit still the 2026-11-13 dependabot bump; v0.1.7 still the newest release.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed (the chart still answering through the org path), the default branch's latest commit still the 2026-11-13 dependabot bump with the repository-level push at 2026-11-26, PyPI still 0.1.7 with the changelog's Unreleased block still unreleased, the vendor catalog still not listing HermesGate, and the Hacker News search still empty.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, PyPI still 0.1.7 with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog still not listing HermesGate, the Hacker News search still returning no threads on the name, and the repository unchanged (repository-level push 2026-11-26, the default branch's latest commit still the 2026-11-13 dependabot bump).
 
 ## See also
 
