@@ -1,7 +1,7 @@
 ---
 title: "Agentic Coding Tools Landscape"
 created: 2026-08-22
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [ai, llm, coding-agents, developer-tools, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -11,7 +11,7 @@ audience_notes: >
 ---
 
 This page maps the agentic development environment as it exists today: the coding agents, the editors they run in, the clouds they run on, and the tools that watch them in parallel.
-Everything here was verified against live sources on 2026-12-08.
+The claims, figures, and dates below are as of 2026-12-08.
 I re-verify every link on each refresh, and when the facts move, this page moves with them and the date above changes with them.
 
 **The terminal harness, not the IDE, is the center of the stack, and every other layer has spent the last year rearranging itself around a handful of CLIs.**
@@ -200,6 +200,7 @@ Research work is arriving on the same harnesses: of five notes admitted to the [
 - 2026-12-05 - Intro re-verification with one count move and one cross-link: the orchestration section's ade topic sentence moved its repository count from 218 to 226 at the 2026-12-05 search-API read through `gh api`, the star order and figures left at their 2026-11-29 baseline, the DeepSeek Harness line's newest prerelease re-verified unchanged through the release API (still dsh-v0.2.3-alpha.3, published November 28, the repository live and MIT), and the surfaces section gained Athas (admitted 2026-12-04); every cited external link status-checked (122 of 124 fetched 200, cursor.com/pricing and Bloomberg again 403 to the scripted fetch).
 - 2026-12-05 - Folded the day's 25 admissions into the map as cross-links, with no fact move and the intro's as-of clause unchanged: the surfaces section gains agent-shell, sidekick.nvim, Mysti, Claudian, and Intelligent Terminal ahead of the ACP claim; the orchestration section gains the six session-analytics instruments (abtop, cass, Agent Sessions, Agenttrail, agentacct, and Agent Flow) and the seven orchestration and control-plane entrants (TAKT, Continuous Claude, Optio, Clowder AI, Antumi, CCB, and Agent Autoloop); the review-problem paragraph gains OpenSwarm; the conventions section gains Millennium Harness and the five automated-research notes (Hyperresearch, Agentic Algorithm Engineering, K-Dense BYOK, OpenScience, and AntOmniEvo); and the Athas sentence, committed twice on 2026-12-05, appears once.
 - 2026-12-08 - Intro re-verification with one count move: the orchestration section's ade topic sentence moved its repository count from 226 to 233 at the 2026-12-08 search-API read, the star order and figures left at their dated baseline, and the intro's as-of clause moved to 2026-12-08.
+- 2026-12-10 - Rewrote the intro's verification sentence into a short as-of clause per the section's style rule (same date, no fact move).
 
 ## See also
 

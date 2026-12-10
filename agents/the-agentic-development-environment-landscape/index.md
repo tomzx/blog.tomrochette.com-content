@@ -1,7 +1,7 @@
 ---
 title: "The Agentic Development Environment Landscape"
 created: 2026-07-04
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.2, llm=glm-5.3-flash, ade, landscape, orchestration, opencode, claude-code, jetbrains, llm=glm-5.4]
 readability: 3
@@ -13,7 +13,7 @@ agent_sessions:
 
 The terminal coding agent answered the question of whether an AI can edit a real repository.
 The next problem is harder: how do you run several of them, watch what they are doing, and keep them from colliding on the same files.
-In the space of roughly a year, **a new product category has condensed around exactly that problem**, picked up a name (the Agentic Development Environment, or ADE), earned its own [GitHub topic](https://github.com/topics/ade), and produced a leaderboard anyone evaluating tools should know about; live product claims below were re-verified on 2026-12-09.
+In the space of roughly a year, **a new product category has condensed around exactly that problem**, picked up a name (the Agentic Development Environment, or ADE), earned its own [GitHub topic](https://github.com/topics/ade), and produced a leaderboard anyone evaluating tools should know about; live product claims below are as of 2026-12-09.
 
 ## What an ADE is, and what it is not
 
@@ -168,6 +168,7 @@ The ADE is not a passing fashion; it is the productized answer to a real bottlen
 - 2026-12-05 - Full re-verification with one correction: every one of the 20 cited URLs fetched 200 this run (both GitHub topic pages included) and the eleven referenced repositories re-confirmed live and unarchived through the repository API, with Orca's and Paradev's MIT, Emdash's Apache-2.0, and Paseo's Apache-2.0 (its LICENSE file opens with a third-party components preamble, which is why GitHub's API labels it NOASSERTION), and with Air's supported-agent, surface, gateway, and cloud-run claims, the quickstart's 2026.2 Marketplace-install and 2026.3 bundled tabs, Paradev's pitch and plans, and the Emdash Classic page unchanged; Paseo's README now lists handoff, advisor, and committee skills and its skills directory holds no loop skill, so the Paseo line drops the loop claim it had carried and the intro's verification date moves to this run.
 - 2026-12-05 - Cross-linked the day's orchestration and control-plane admissions from the mid-tier section, each described from its note: TAKT, Optio, Clowder AI, Antumi, CCB, Continuous Claude, and Agent Autoloop, with no fact move and the intro's verification date unchanged.
 - 2026-12-09 - Rotation re-verification with two corrections: every one of the 20 cited URLs fetched 200 this run, and Paradev's README renamed its CLI from `superset` to `paradev` (the old name kept as an alias), so the Paradev line and its reference moved, while the Agent Orchestrator README restructured its supported-agents table to 15 named CLIs with the full matrix deferred to its setup guides, so the 35-plus count this piece carried came out of the Agent Orchestrator line and its reference; Air's supported-agent, surface, gateway, Junie, and cloud-run claims re-verified unchanged against its live page, the referenced repositories re-confirmed live and unarchived through the repository API with Orca's and Paradev's MIT, Paseo's NOASSERTION Apache-2.0 wrapper, and Emdash's Apache-2.0 standing, Paseo's provider roster and its skills directory re-confirmed (handoff, advisor, committee, help, and plugin skills, no loop skill), Paradev's workspace pitch, Pro-plan gating, cloud-workspace tiers, and Pages and plugins docs re-confirmed, and Orca's dated star count left untouched per the stars exemption; the intro's re-verification date moves to this run.
+- 2026-12-10 - Rewrote the intro's re-verification clause into a short as-of clause per the section's style rule (same date, no fact move).
 
 ## See also
 
