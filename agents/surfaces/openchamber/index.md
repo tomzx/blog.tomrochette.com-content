@@ -1,7 +1,7 @@
 ---
 title: OpenChamber
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
 readability: 3
@@ -98,6 +98,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live: the release list unchanged with v2.8.2 (November 30) on top; the repository stands pushed December 4 and not archived, its default branch's latest commit dated December 4; all fifteen cited release tags answer with their stated dates; the August Hacker News thread stands at 190 points and 93 comments; the README's Support badge and the homepage's link to Patreon still carry the donation funding the Pricing section dates to September.
 - 2026-12-05 - Volatile re-verification on the released signal, recorded v2.9.0 (December 5, the server as its own process so agents keep working after you quit, saved workflows that start on schedules, pull request or extension events, and webhooks and stop to ask a question, a Run only if command on scheduled tasks, custom themes shared as `.octheme` files, a bot face per lead, an outbound proxy setting, the session's cost in the header, and Safety net permissions covering every command, file change, web fetch, and MCP call) as the latest release above v2.8.2; the repository pushed December 5, 2026 with the default branch's latest commit dated December 4 (MIT, not archived).
 - 2026-12-09 - Volatile re-verification on the released signal, recorded v2.9.1 (December 9, the bottom-docked panel rail, a local usage history with daily and weekly totals across providers, models, and projects, work-looks-done and waiting-on-you notifications, plans running on several models at once, in-row provider OAuth renewal, and Linear themes) as the latest release above v2.9.0, the repository pushed December 9 (MIT, not archived).
+- 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at v2.9.1 (December 9).
 
 ## See also
 

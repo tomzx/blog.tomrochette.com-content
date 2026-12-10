@@ -1,7 +1,7 @@
 ---
 title: Codeg
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, agentic-development-environments, open-source]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 - 2026-12-05 - Volatile re-verification on the pushed signal: the repository pushed December 5, 2026 (Apache-2.0, not archived), the release train unchanged at v0.51.1 (December 3).
 - 2026-12-07 - Volatile re-verification on the released signal, recorded v0.52.0 (December 6, steering a running board task or handed-out work mid-flight, board tasks going out as an agent-written pull request, redesigned assistant cards, and eight bundled agents updated) as the new latest release above v0.51.1.
 - 2026-12-09 - Volatile re-verification on the released signal, recorded v0.53.0 (December 8, the Subscription limits page with per-agent plan limits and reset times, mid-run steering of handed-out work, live feedback on by default, Antigravity CLI and Devin mid-turn guidance, and eleven bundled agents updated) as the new latest release above v0.52.0, the repository pushed December 9.
+- 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (Apache-2.0, not archived), the release train unchanged at v0.53.0 (December 8).
 
 ## See also
 

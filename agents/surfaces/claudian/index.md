@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -78,6 +78,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-05 - Created.
 - 2026-12-07 - Volatile re-verification on the released signal, recorded 2.3.52 (December 5, startup and chat performance work) and 2.3.53 (December 6, Grok Build unified 2.x support and a background-agent fix) as the new latest releases, the repository pushed December 7.
 - 2026-12-09 - Volatile re-verification on the released signal, recorded 2.3.54 (December 8, dead code and support for data older than three months removed, a stopped prompt withdrawn before anything comes back, native rewind for Codex and OpenCode, and per-project theme colors) as the new latest release above 2.3.53, the repository pushed December 9.
+- 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at 2.3.54 (December 8).
 
 ## See also
 

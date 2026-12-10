@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -89,6 +89,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-04 - Volatile re-verification on the pushed and released signals: the repository pushed December 4, 2026 (not archived), the weekly train shipped stable v1.31.0 (December 2, thread-only choices in the Zed Agent's model, profile, and thinking-effort pickers, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering) with v1.32.0-pre above it.
 - 2026-12-05 - Rotation re-verification with every cited URL answering live: the pricing page still reads Personal $0, Pro $10 a month with $5 of tokens included and usage beyond at API list price plus 10%, and Business $30 a seat a month; the weekly train unchanged at v1.31.0 (December 2) with v1.32.0-pre cut beside it on December 2; the repository pushed December 5, 2026 (not archived).
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (not archived), the stable train unchanged at v1.31.0 (December 2).
+- 2026-12-10 - Volatile re-verification on the pushed and released signals: the repository pushed December 10, 2026 (not archived), the weekly train shipped stable v1.32.0 (December 9, theme-picker comparison of new themes against your current one, a single-file Git diff picker for switching between uncommitted, unstaged, and staged changes, and app-wide performance work from more responsive editing and rendering to lower memory in large projects and remote sessions) with v1.33.0-pre cut above it on December 9.
 
 ## See also
 

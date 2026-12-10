@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -26,7 +26,7 @@ Projects run locally or in your own deployment, and cloud model and OpenDesign C
 
 **Active, seven months old, and already past 110,000 stars, which is the number to argue with.**
 The repository was created 2026-04-28 and shows 110,664 stars, 12,472 forks, and 1,501 open issues as of 2026-12-02, with a push the same day; the organization behind it was created 2026-02-24 and describes itself as "the open-source stack for your design system".
-The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), v0.27.2 (November 19, a reliability patch for quota-reset and failure signals), and v0.27.3 (December 2, all nine Cloud image models in the picker including Seedream 5.5, Seedream 5.0 Flash, and the GPT Image 2.6 Flare and Sunburst pair, a larger Cloud image and video catalog, previews restored in the design library, and desktop sign-in and quitting fixes) as the latest; the `od` CLI on npm is versioned separately (6.0.2).
+The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), v0.27.2 (November 19, a reliability patch for quota-reset and failure signals), and v0.27.3 (December 2, all nine Cloud image models in the picker including Seedream 5.5, Seedream 5.0 Flash, and the GPT Image 2.6 Flare and Sunburst pair, a larger Cloud image and video catalog, previews restored in the design library, and desktop sign-in and quitting fixes), then open-design-v0.27.4 (December 9, a stable-channel build whose release body carries the signed macOS and Windows packaging metadata and an E2E report while pointing at the changelog, whose unreleased section at that tag records the owner-sharing publication polish and the retirement of the official Nix flake and Home Manager/NixOS modules) as the latest; the `od` CLI on npm is versioned separately (6.0.2).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&theme=dark&legend=top-left" />
@@ -82,6 +82,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-04 - Volatile re-verification on the released signal, recorded v0.27.3 (December 2, more Cloud image models in the picker with a larger Cloud image and video catalog, design-library previews restored, and desktop sign-in and quitting fixes) as the latest release above v0.27.2; the repository pushed December 4 (Apache-2.0, not archived).
 - 2026-12-05 - Volatile re-verification on the pushed signal: pushed_at reads December 5, 2026 while the default branch's latest commit is dated December 3 (Apache-2.0, not archived), the release train unchanged at v0.27.3 (December 2).
 - 2026-12-09 - Volatile re-verification on the pushed signal: pushed_at reads December 9, 2026 (Apache-2.0, not archived), the release train unchanged at v0.27.3 (December 2).
+- 2026-12-10 - Volatile re-verification on the pushed and released signals, recorded open-design-v0.27.4 (December 9, a stable-channel build whose body carries the signed packaging metadata and an E2E report while pointing at the changelog, whose unreleased section at that tag records the owner-sharing publication polish and the retired official Nix flake and Home Manager/NixOS modules) as the latest above v0.27.3; the repository pushed December 10 (Apache-2.0, not archived).
 
 ## See also
 
@@ -96,6 +97,8 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - https://raw.githubusercontent.com/nexu-io/open-design/main/README.md - the positioning, platform table, agent compatibility table, `od mcp install`, BYOK proxy presets, security model, lineage, and license note
 - https://raw.githubusercontent.com/nexu-io/open-design/main/LICENSE - the Apache License 2.0 text
 - https://api.github.com/repos/nexu-io/open-design/releases - the v0.25 to v0.27.2 release line with dates
+- https://github.com/nexu-io/open-design/releases/latest - the Open Design 0.27.4 release page (December 9, 2026): a stable-channel build whose body carries the R2 metadata, the E2E report, and the signed macOS arm64/x64 and Windows x64 packaging notes, and points at CHANGELOG.md for the full notes, fetched 2026-12-10
+- https://raw.githubusercontent.com/nexu-io/open-design/open-design-v0.27.4/CHANGELOG.md - the changelog at the v0.27.4 tag: the unreleased section recording the owner-sharing publication polish and the retirement of the official Nix flake and Home Manager/NixOS modules, fetched 2026-12-10
 - https://open-design.ai/pricing - the OpenDesign Go ladder and Free plan terms, fetched 2026-12-02
 - https://open-design.ai/ - the site's positioning and the 100K-stars Go promotion
 - https://registry.npmjs.org/od/latest - the `od` CLI package, version 6.0.2

@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-08-24
-updated: 2026-12-04
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, google]
 readability: 3
@@ -50,7 +50,7 @@ Enterprise access went live through Google Cloud and Gemini Enterprise subscript
 
 Individuals: $0/month with basic weekly rate limits.
 Google AI Pro and AI Ultra raise limits and add a flexible AI credit pool.
-Organizations: Google Cloud terms with consumption-based API pricing via the Gemini Enterprise Agent Platform, included in select Gemini Enterprise subscriptions, Standard and Plus from $30/seat/month or pay-as-you-go with a $0 seat fee, as of 2026-10-16 (re-verified, unchanged).
+Organizations: Google Cloud terms with consumption-based API pricing via the Gemini Enterprise Agent Platform, included in select Gemini Enterprise subscriptions, Standard and Plus from $30/seat/month with optional seat credits at $10/month (Standard) and $15/month (Plus), or pay-as-you-go with a $0 seat fee, as of 2026-10-16, re-read 2026-12-10 with prices unchanged and the seat-credit add-ons itemized.
 
 ## Price history
 
@@ -88,6 +88,7 @@ Not for proprietary-code environments that cannot absorb prompt-injection class 
 - 2026-12-03 - Out-of-rotation correction on the coordinator handoff, the plans docs, models docs, and pricing page re-fetched live: the free and Plus weekly quota lists Gemini 4 Hydrogen only, the plans docs no longer carrying the Gemini 3.8 Flash access they had dated to November 30, 2026, and the models docs dropping the Claude Sonnet 4.6, Opus 4.6 (thinking), and GPT-OSS 120B rows their November 18, 2026 removal footnote had dated, leaving 3.8 Flash Enterprise-only beside 3.1 Pro and the 3.6 to 3.7 Flash pair; the paid-tier placements moved on the same read, Carbon and Orchestrator on paid Pro, Ultra, and Enterprise, Argon Enterprise-only, and Orchestrator pairing a selectable Neon, Carbon, or Claude Opus 5.5 planner with a Hydrogen, Neon, or Claude Sonnet 5.5 executor on Pro and Ultra while Gemini Enterprise pairs Carbon with Hydrogen; prices unchanged.
 - 2026-12-04 - Rotation re-verification out of the assigned slice, on the coordinator's carried handoff, every cited URL re-fetched live: the three posts, all four threads (1088, 768, 771, and 338 points), the SDK local-models page, the Jules turndown notice, the Gemini CLI transition post, and the home, pricing, plans, and models pages stand; corrected the Neon attribution, the 512K context window being stated on the models docs (up to 512K tokens) and not in the November 18 post, whose own claims are the paid Pro and Ultra rollout with enterprise access through Gemini for business and the 32% cost figure; the home page names the desktop app Antigravity App, a command center for multiple local agents, without the 2.0 label; prices unchanged.
 - 2026-12-04 - Added the third-party harness usage to the terms caution in Cautions, each member's own cited source re-read: Codeg's v0.50.2 release notes (the Antigravity CLI installable from agent settings), Nimbalyst's v0.84.6 pre-release notes (Gemini sessions on the Antigravity CLI), Athas's home page (Antigravity among its external agents), and bb's 0.51.0 changelog entry (the `agy` CLI as a built-in agent), with the four sources added to References.
+- 2026-12-10 - Rotation re-verification, every cited URL answering live: the pricing page re-read with the free individual tier at $0/month on Gemini 4 Hydrogen alone, the Neon-and-Orchestrator banner, and the $30/seat Standard line standing, now itemizing optional seat credits at $10/month Standard and $15/month Plus beside the $0-seat-fee pay-as-you-go; the models docs still lead the same Neon and Orchestrator announcement, and prices are unchanged.
 
 ## See also
 

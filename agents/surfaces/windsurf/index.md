@@ -1,7 +1,7 @@
 ---
 title: Windsurf
 created: 2026-08-23
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, cognition, devin, llm=glm-5.4]
 readability: 3
@@ -90,6 +90,7 @@ Not for new adoption: picking a brand mid-retirement means betting on one compan
 - 2026-11-22 - Rotation re-verification, all cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com 308 to devin.ai/desktop, docs.windsurf.com landing on docs.devin.ai/desktop/getting-started at 200), the Devin Desktop docs, both Cognition posts, the funding report, and all three threads (1,055, 672, and 667 points) stand; the devin.ai/pricing route served 200 with the four headline tier prices unchanged (Free $0, Pro $20, Max $200, Team $80, SWE-2 still advertised) but the Teams plan's $40/month per-full-dev-seat add-on no longer stated anywhere on the page, the plan now reading $80/month with up to 100 users and centralized billing, recorded in Pricing and Price history.
 - 2026-12-02 - Re-cited the Bloomberg funding report at its own URL after The Edge Malaysia's syndicated copy went dead (a 307 to its 404 page); the Bloomberg page answers 403 to scripted curl and was read in full through the web fetch path.
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com 308 to devin.ai/desktop, docs.windsurf.com 308 through /windsurf/getting-started), the Devin Desktop docs answering live, both Cognition posts re-read (the July 14, 2025 agreement and the June 2, 2026 announcement), the Devin ladder (Free $0, Pro $20, Max $200, Teams $80 for up to 100 members), and all three threads (1,055, 672, and 667 points) live; the Bloomberg page answers 403 to scripted curl, a browser user agent, and the web fetch path today, its root included, so the funding report stands on its 2026-12-02 full read, with Investing.com's same-day relay found by search as the replacement candidate and not cited (403 to scripted fetches).
+- 2026-12-10 - Rotation re-verification, all cited URLs answering live: the redirect chain re-confirmed by header (windsurf.com 308 to devin.ai/desktop, docs.windsurf.com 308 through /windsurf/getting-started) and the Devin ladder re-read unchanged (Free $0, Pro $20, Max $200, Teams $80 for up to 100 users); the Bloomberg page answers 403 again, standing on its 2026-12-02 full read per the ruling.
 
 ## See also
 

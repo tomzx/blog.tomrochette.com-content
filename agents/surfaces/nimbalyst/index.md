@@ -1,7 +1,7 @@
 ---
 title: Nimbalyst
 created: 2026-10-11
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -85,6 +85,7 @@ Not for terminal-first developers, and not for teams that need an independently 
 - 2026-12-01 - Rotation re-verification with every cited URL re-fetched live (10 answering 200): the release list unchanged with stable v0.84.5 on top and no pre-release above it; the HN footprint re-run at the same eleven threads with no third-party coverage; the repository stands pushed 2026-11-29 and not archived.
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live, and recorded pre-release v0.84.6 (December 4, editable instructions for new Claude Agent and Claude Code CLI sessions, Gemini sessions on Google's Antigravity CLI, a focused-terminal clear on macOS, an optional Cmd+Enter send setting, and Google sign-in for Gemini) building above stable v0.84.5; the repository stands pushed December 4 and not archived; the HN footprint re-run at the same eleven threads with no third-party coverage; the pricing page still reads free for individuals.
 - 2026-12-07 - Volatile re-verification on the released signal, recorded pre-releases v0.84.7, v0.85.0, and v0.85.1 (December 5, a default effort per model on the agent settings pages, ToolSearch for meta-agent sessions, analytics sent exclusively to UserCurrent Production with Android delivery disabled, and Gemini CLI sibling and worker sessions) and v0.85.2 (December 7, less repeated database and disk work at launch) above pre-release v0.84.6; the repository stands pushed December 7 and not archived.
+- 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at v0.85.2 (December 7).
 
 ## See also
 

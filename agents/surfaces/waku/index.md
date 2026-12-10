@@ -1,7 +1,7 @@
 ---
 title: Waku
 created: 2026-10-23
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, desktop, open-source, multi-agent]
 readability: 3
@@ -74,6 +74,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-11-29 - Rotation re-verification, all cited URLs re-fetched live: the repository still dormant since the October 2 push (not archived, v0.1.20 still latest, 155 combined open issues and pull requests on the API count), the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,065 followers, 847 public repositories), and the wakujs/waku name-collision caution standing at 6,496 stars.
 - 2026-12-05 - Volatile re-verification on the pushed signal: pushed_at reads December 4, 2026 while the default branch's latest commit still sits at the October 2 bump commit and the branch heads and tags read all predate it, so the dormant record stands with v0.1.20 (October 2) the latest release (GPL-3.0, not archived).
 - 2026-12-05 - Added agent-shell to See also, the Emacs host of 25 agent CLIs over the Agent Client Protocol.
+- 2026-12-10 - Rotation re-verification, every cited URL re-fetched live: the dormant record stands, v0.1.20 (October 2) still the latest release with pushed_at reading December 4 and the default branch's latest commit still at the October 2 bump (GPL-3.0, not archived), and the Show HN thread and the waku.sh site answering live.
 
 ## See also
 
