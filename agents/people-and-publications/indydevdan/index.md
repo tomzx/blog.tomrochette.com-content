@@ -1,7 +1,7 @@
 ---
 title: IndyDevDan
 created: 2026-09-24
-updated: 2026-11-25
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, youtube, agentic-engineering, claude-code, harness-engineering, llm=glm-5.4]
 readability: 3
@@ -16,16 +16,16 @@ IndyDevDan (Dan, GitHub disler) runs the YouTube channel that named and normaliz
 
 ## What it is
 
-A YouTube channel (155K subscribers and 224 videos as of 2026-11-25, created 2020-12-23) run by Dan, a 15+ year engineer whose GitHub bio reads "Betting the next 10 years of my career on AGENTIC software."
+A YouTube channel (156K subscribers and 226 videos as of 2026-12-10, created 2020-12-23) run by Dan, a 15+ year engineer whose GitHub bio reads "Betting the next 10 years of my career on AGENTIC software."
 Videos fall into three lanes: concept frameworks (the core four of context, model, prompt, and tools, the operating-level model, software factories, agent swarms, model fusion), release-adjacent builds (fixing Opus 5's verbosity with system prompts, benchmark re-rankings), and devlogs that ship a real repo such as a self-compacting Pi agent.
 Every video pairs with open source under github.com/disler, including claude-code-hooks-mastery (3.9K stars), pi-vs-claude-code (1.7K stars), and super-simple-software-factory (887 stars).
 The commercial engine is agenticengineer.com, which sells Principled AI Coding (phase 1) and Tactical Agentic Coding (phase 2), with a phase 3 ("Agentic Engineering", pitched as living software) in early sign-up.
 
 ## Status
 
-Active and metronomic as of 2026-11-25.
-Uploads run weekly, every Monday (13:00 UTC through 2026-11-02, 14:00 UTC from 2026-11-09 after the US clock change), with 24 consecutive Mondays from 2026-06-15 to 2026-11-23 verified via the channel's RSS feed, the latest being "The Meta Software Factory: Advanced Agentic Engineering" (2026-11-23, 20,266 views), after "Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL" (2026-11-16, 41,155 views) and "ZERO to RUNNING Software Factory In 16 Minutes (LIQUID Software)" (2026-11-09, 35,513 views), which follow "Tiny Software Factories: Agentic Engineering DONE WRONG" (2026-11-02, 39,413 views), a contrarian take arguing factory-scale deployments are where agentic engineering goes wrong, after "ELITE Agentic Engineers Are LEAVING THE LOOP... Here's why" (2026-10-26, 72,192 views), the in-near-out-of-the-loop phase-3 argument built on his Pi Durable and Jev devlogs, after "My Jev Pi Durable Agent CURATES News: HYPE, FACT, or SIGNAL" (2026-10-19, a cron-driven news-curation agent on the new Pi Durable harness) and "Pi Durable PROACTIVE Agents" (2026-10-12).
-Recent videos land between about 20,000 and 210,000 views, with "10 Levels of Jev" at 213,837 and the newest video at 20,266 (both as of 2026-11-25, per the RSS feed).
+Active and metronomic as of 2026-12-10.
+Uploads run weekly, every Monday (13:00 UTC through 2026-11-02, 14:00 UTC from 2026-11-09 after the US clock change), with 26 consecutive Mondays from 2026-06-15 to 2026-12-07 verified via the channel's RSS feed, the latest being "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP" (2026-12-07, 90,296 views), after "My 2027 PLAN to Become KING of AGENTIC Engineering" (2026-11-30, 42,742 views) and "The Meta Software Factory: Advanced Agentic Engineering" (2026-11-23, 30,709 views), which follows "Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL" (2026-11-16, 41,155 views) and "ZERO to RUNNING Software Factory In 16 Minutes (LIQUID Software)" (2026-11-09, 35,513 views), which follow "Tiny Software Factories: Agentic Engineering DONE WRONG" (2026-11-02, 39,413 views), a contrarian take arguing factory-scale deployments are where agentic engineering goes wrong, after "ELITE Agentic Engineers Are LEAVING THE LOOP... Here's why" (2026-10-26, 72,192 views), the in-near-out-of-the-loop phase-3 argument built on his Pi Durable and Jev devlogs, after "My Jev Pi Durable Agent CURATES News: HYPE, FACT, or SIGNAL" (2026-10-19, a cron-driven news-curation agent on the new Pi Durable harness) and "Pi Durable PROACTIVE Agents" (2026-10-12).
+Recent videos land between about 16,000 and 210,000 views, with "10 Levels of Jev" at 213,837 and the newest video at 90,296 (as of 2026-12-10, per the RSS feed).
 Hacker News mentions him in seven comment threads between 2025-04 and 2026-10, the newest a 2026-10-02 "Pi 1.0" thread recommending his videos, and he remains the only channel of this batch with third-party discussion at all.
 
 ## Strengths
@@ -83,6 +83,7 @@ Not for someone allergic to hype framing, or who wants vendor-neutral depth with
 - 2026-10-29 - The Monday streak extended to 20 (through the 2026-10-26 upload "ELITE Agentic Engineers Are LEAVING THE LOOP... Here's why"), with "10 Levels of Jev" at 206,273 views; RSS feed fetched this run.
 - 2026-11-07 - The Monday streak extended to 21 (through the 2026-11-02 upload "Tiny Software Factories: Agentic Engineering DONE WRONG"), view counts refreshed; RSS feed fetched this run.
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live: the Monday streak extended to 24 (through the 2026-11-23 upload "The Meta Software Factory: Advanced Agentic Engineering", after the 2026-11-09 and 2026-11-16 uploads), the channel read 155K subscribers and 224 videos, view counts refreshed, the Hacker News record grew to seven threads through 2026-10-02, and course prices are unchanged at $299 and $599.
+- 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: the Monday streak extended to 26 (through the 2026-12-07 upload "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP", after the 2026-11-30 upload "My 2027 PLAN to Become KING of AGENTIC Engineering"), the channel read 156K subscribers and 226 videos, view counts refreshed, and course prices hold at $299 and $599 per the raw page HTML after the condensed-text fetch dropped both figures.
 
 ## See also
 
@@ -94,8 +95,8 @@ Not for someone allergic to hype framing, or who wants vendor-neutral depth with
 
 ## References
 
-- https://www.youtube.com/@indydevdan - the channel: identity, 155K subscribers, and 224 videos as of 2026-11-25
-- https://www.youtube.com/feeds/videos.xml?channel_id=UC_x36zCEGilGpB1m-V4gmjg - the RSS feed that grounds the weekly Monday cadence, titles, dates, and view counts through the 2026-11-23 upload
+- https://www.youtube.com/@indydevdan - the channel: identity, 156K subscribers, and 226 videos as of 2026-12-10
+- https://www.youtube.com/feeds/videos.xml?channel_id=UC_x36zCEGilGpB1m-V4gmjg - the RSS feed that grounds the weekly Monday cadence, titles, dates, and view counts through the 2026-12-07 upload
 - https://agenticengineer.com/ - the course site: both paid phases, phase 3 in early sign-up, the founder letter's rhetoric, and the blog
 - https://agenticengineer.com/principled-ai-coding - the phase 1 course page: $299 individual pricing, lesson structure, and refund policy
 - https://agenticengineer.com/tactical-agentic-coding - the phase 2 course page: $599 individual pricing, Agentic Horizon upgrade, team discounts, and the expected $50 to $500 API spend

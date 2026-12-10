@@ -1,7 +1,7 @@
 ---
 title: Hamel Husain
 created: 2026-08-29
-updated: 2026-11-25
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, evals, applied-ai, llm-practitioner, llm=glm-5.4]
 readability: 3
@@ -10,22 +10,22 @@ audience_notes: >
   Assumes you have built an AI feature or agent and have hit the wall of not knowing whether changes help or hurt.
 ---
 
-Hamel Husain is the independent consultant and writer who turned AI evaluation, "evals", from an afterthought into the disciplined practice teams use to decide whether their agent works.
+Hamel Husain is the evals practitioner and writer, now on Applied Evals at OpenAI, who turned AI evaluation, "evals", from an afterthought into the disciplined practice teams use to decide whether their agent works.
 
 **His core argument is that most AI teams focus on architecture when what decides success is measurement and iteration: the teams that win "obsess over measurement and iteration" rather than the vector database or framework.**
 
 ## What it is
 
-A personal blog plus a substack, a newsletter, and a paid course, written by Hamel Husain, a machine learning engineer who worked at Airbnb and GitHub and does early LLM research used by OpenAI for code understanding.
-He is currently an independent AI consultant through Parlance Labs.
+A personal blog plus a substack, a newsletter, and a paid course, written by Hamel Husain, a machine learning engineer who worked at Airbnb and GitHub, whose early LLM research OpenAI used for code understanding, and who now works on Applied Evals at OpenAI per his site (read 2026-12-10).
+He consulted independently through Parlance Labs before that, the vehicle behind the Maven course he still co-teaches.
 The [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/) post, which distills process from 30+ production implementations, is the canonical entry point.
 
 ## Status
 
-Active and influential as of 2026-11-25, though the blog has run five weeks without a new post.
+Active and influential as of 2026-12-10, though the blog has run seven weeks without a new post.
 The blog posts through late October, most recently "How To Use Decision Models for Evals" (2026-10-20), ahead of "Claude's new auto eval tool" (2026-09-30), his review of Anthropic's first-party eval plugin for Claude Code (the claude-api plugin's build_eval and hill-climb commands), where he names what the tool gets wrong, starting an eval before looking at data and asking you to validate judgments without enough context, and ahead of "AI Evals: Everything You Need to Know" (2026-09-18), "AI Product Engineering Notes" (2026-08-12), and "Do Automated Evals Work?" (2026-07-11).
-He co-teaches the [AI Evals for Engineers and PMs](https://maven.com/parlance-labs/evals) course with Shreya Shankar, reporting over 5,000 engineers and PMs from teams like OpenAI, Google, Meta, Amazon, and Microsoft as of 2026-11-25.
-The course page lists $4,500 (raised from $4,200) with a single open cohort, Cohort 8 from January 30 to March 27, 2027, after the October 10 cohort ended on 2026-11-21, as of 2026-11-25.
+He co-teaches the [AI Evals for Engineers and PMs](https://maven.com/parlance-labs/evals) course with Shreya Shankar, reporting over 5,000 engineers and PMs from teams like OpenAI, Google, Meta, Amazon, and Microsoft as of 2026-12-10.
+The course page lists $4,500 (raised from $4,200) with a single open cohort, Cohort 8 from January 30 to March 27, 2027, after the October 10 cohort ended on 2026-11-21, as of 2026-12-10.
 He is co-author of the forthcoming O'Reilly book [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/).
 
 ## Strengths
@@ -45,7 +45,7 @@ He is co-author of the forthcoming O'Reilly book [Evals for AI Engineers](https:
 ## Pricing
 
 Free to read on the blog and substack.
-The course is paid ($4,500 on Maven as of 2026-11-25, up from $4,200 as of 2026-09-13), and Parlance Labs sells consulting and the O'Reilly book is forthcoming.
+The course is paid ($4,500 on Maven as of 2026-12-10, up from $4,200 as of 2026-09-13), and Parlance Labs sells consulting and the O'Reilly book is forthcoming.
 
 ## Price history
 
@@ -85,6 +85,7 @@ Not for someone looking for survey-level breadth or for a tool recommendation; i
 - 2026-10-29 - Newest post moved to "How To Use Decision Models for Evals" (2026-10-20) and the course banner now advertises the next cohort for January 30 (his site fetched this run); price unchanged at $4,200.
 - 2026-11-07 - Rotation re-verification: the Maven course repriced from $4,200 to $4,500 (page fetched this run), price history row appended; "How To Use Decision Models for Evals" (2026-10-20) remains the newest post per the RSS feed and every other cited URL is live (the O'Reilly page serves a 403 bot wall to non-browser agents).
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): the newest post is still "How To Use Decision Models for Evals" (2026-10-20), the Maven page now lists one open cohort (Cohort 8, January 30 to March 27, 2027) after the October 10 cohort ended 2026-11-21 at an unchanged $4,500, and the Cautions line still carrying the pre-reprice $4,200 is corrected to $4,500.
+- 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): his site now states he works on Applied Evals at OpenAI, ending the independent-consultant framing (opening and What-it-is updated), the newest post is still "How To Use Decision Models for Evals" (2026-10-20), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 
 ## See also
 

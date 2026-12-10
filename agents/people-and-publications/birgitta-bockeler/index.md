@@ -1,7 +1,7 @@
 ---
 title: Birgitta Böckeler
 created: 2026-10-04
-updated: 2026-11-25
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, consulting, agentic-engineering, tdd, harness-engineering, spec-driven-development, llm=glm-5.4]
 readability: 3
@@ -21,13 +21,14 @@ In October 2026 she left Thoughtworks for Unblocked, a startup whose context eng
 The memo series has run on martinfowler.com since the first memo, "The toolchain" (2023-07-26), and holds 33 memos as of 2026-10-22, most authored by her and the rest by Thoughtworks colleagues under the same franchise.
 Her 2026 solo pieces are the substantive layer: "Context Engineering for Coding Agents" (2026-02-05), "Harness engineering for coding agent users" (2026-04-02), "Maintainability sensors for coding agents" (2026-05-27), the local-models pair (2026-07-07 and 2026-07-08), and "TDD inside the agent loop - theater or actual value?" (2026-08-10).
 She iterates a "State of Play: AI Coding" talk at QCon London, AI DevCon London, and other stages, and reached practitioners through a June 2025 guest post on The Pragmatic Engineer and interviews including Software Engineering Radio 730 (July 2026).
+In November 2026 she spoke at AI DevCon New York ("Context != Context") and discussed context on the AI Native Dev podcast ("Ten MCP Servers, Still Too Little Context").
 Her own site, birgitta.info, indexes all of it by topic.
 
 ## Status
 
-Active and current as of 2026-11-25.
-Her newest piece is her own: "Onboarding to Unblocked, with Unblocked" (2026-10-20, on her new employer's blog), the first-person record of her first coding task after joining Unblocked, which she credits with letting her contribute almost autonomously from day one, with stated caveats about noise and misread context.
-On martinfowler.com, her newest solo piece is still the TDD evaluation (2026-08-10), and the series continued with colleagues' memos after it, the latest being "Are Harnesses Worth the Cost?" (Naresh Jain, 2026-10-13), the count holding at 33 memos as of 2026-11-25.
+Active and current as of 2026-12-10.
+Her newest items are the November 2026 entries on her own site: the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" talk at AI DevCon New York, both listed above the Unblocked onboarding post ("Onboarding to Unblocked, with Unblocked", 2026-10-20, on her new employer's blog), the first-person record of her first coding task after joining Unblocked, which she credits with letting her contribute almost autonomously from day one, with stated caveats about noise and misread context.
+On martinfowler.com, her newest solo piece is still the TDD evaluation (2026-08-10), and the series continued with colleagues' memos after it, the latest being "Are Harnesses Worth the Cost?" (Naresh Jain, 2026-10-13), the count holding at 33 memos as of 2026-12-10.
 The TDD evaluation is her most consequential claim: across five batches of paired TDD and non-TDD runs judged blind by Opus 4.8, TDD showed no discernible quality benefit and cost roughly 3 to 8.5 times the tokens, and she states she has stopped telling her coding agents to write tests first.
 Community reception is uneven: her spec-driven-development comparison drew a 128-point Hacker News thread with 32 comments (October 2025), while the TDD evaluation drew a 4-point thread (August 2026), and her conference talks, not her links, carry most of her reach.
 
@@ -76,6 +77,7 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - 2026-10-31 - Rotation re-verification, every cited URL re-fetched and live: the series index still holds 33 memos with "Are Harnesses Worth the Cost?" (2026-10-13) the newest and the TDD evaluation still her newest solo piece; fixed the References line that still carried the sensors article's pre-correction date (2026-05-07 to 2026-05-27).
 - 2026-11-15 - Rotation re-verification, every cited URL re-fetched and live: recorded her October 2026 move from Thoughtworks to the context-engineering startup Unblocked (per her own 2026-10-20 onboarding post on the Unblocked blog, fetched this run), rewrote the opening, thesis, strengths, and cautions to match, and confirmed the series still holds 33 memos with the 2026-10-13 colleague memo newest and the TDD evaluation still her newest solo martinfowler.com piece.
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the series still holds 33 memos with the 2026-10-13 colleague memo newest, the TDD evaluation (2026-08-10) is still her newest solo martinfowler.com piece, and the Unblocked onboarding post is still the newest entry on birgitta.info.
+- 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: the memo series is unchanged (33 memos, the 2026-10-13 colleague memo newest, the TDD evaluation still her newest solo piece), but birgitta.info now lists two November 2026 entries above the Unblocked onboarding post, the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" AI DevCon New York talk, so the newest-piece claim moved and both joined What-it-is (site and series index fetched this run).
 
 ## See also
 
