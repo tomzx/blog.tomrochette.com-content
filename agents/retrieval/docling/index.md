@@ -1,7 +1,7 @@
 ---
 title: Docling
 created: 2026-09-27
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, document-parsing, rag]
 readability: 3
@@ -24,7 +24,7 @@ The repository was created 2024-07-09 as IBM's ds4sd/docling and now lives under
 
 ## Status
 
-Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,252 open issues, and a push on 2026-12-08 at the repository level with the default branch's latest commit the 2.157.0 version bump dated 2026-12-08 (GitHub API, as of 2026-12-08).
+Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,242 open issues, and a push on 2026-12-10 at the repository level with the default branch's latest commit a maintainer-scripts chore for fixing merge conflicts, #5862 (GitHub API, as of 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=docling-project/docling&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 - 2026-12-03 - Recorded PyPI 2.156.0 (2026-12-02, 248 releases total) with its release-note facts (the Granite Docling V2 500M preset as the default VLM preset, MLX decoding of Granite Docling v2 with its MTP heads, MinerU equation-delimiter normalization before export, and backends adapted to docling-core serializer improvements), refreshed the repository activity (pushed 2026-12-03 at the repository level with the default branch's latest commit the 2.156.0 version bump of 2026-12-02, 1,169 open issues), and re-read the trailing-month downloads at 4,511,565 as of 2026-12-03, up about 5 percent against the 2026-11-29 reading.
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-04 at the repository level with the default branch's latest commit a multi-level chart category fix for the Office formats, #5683, dated 2026-12-04, 1,206 open issues) and re-read the trailing-month downloads at 4,542,696 as of 2026-12-05, roughly flat against the 2026-12-03 reading; PyPI still at 2.156.0.
 - 2026-12-08 - Recorded PyPI 2.157.0 (2026-12-08, 249 releases total) with its release-note facts (form fields keyed with a trained classifier, a wikitext XML backend, elapsed-time formats rendered for xlsx, .docm, .dotx, and .dotm loaded instead of failing before extraction, any separator named by a CSV `sep=` hint accepted, and pages in flight bounded in the threaded PDF pipeline), refreshed the repository activity (pushed 2026-12-08 with the default branch's latest commit the 2.157.0 version bump, 1,252 open issues), and re-read the trailing-month downloads at 4,538,696 as of 2026-12-08, roughly flat against the 2026-12-05 reading.
+- 2026-12-10 - Refreshed the repository activity (pushed 2026-12-10 at the repository level with the default branch's latest commit the merge-conflict maintainer-scripts chore, #5862, 1,242 open issues); PyPI still at 2.157.0 across 249 releases.
 
 ## See also
 
@@ -110,7 +111,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 
 ## References
 
-- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-08 at the repository level with the default branch's latest commit the 2.157.0 version bump dated 2026-12-08, 1,252 open issues, as of 2026-12-08
+- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-10 at the repository level with the default branch's latest commit the merge-conflict maintainer-scripts chore, #5862, 1,242 open issues, as of 2026-12-10
 - https://raw.githubusercontent.com/docling-project/docling/main/README.md - format list, DoclingDocument, exports, integrations, MCP server, docling-serve, LF AI & Data badge
 - https://arxiv.org/abs/2408.09869 - the technical report grounding the DocLayNet layout and TableFormer table models and the MIT, commodity-hardware claims
 - https://docling-project.github.io/docling/getting_started/installation/ - the PyTorch dependency and install extras; on 2026-11-24 the page no longer states the Python 3.9 cutoff, which PyPI release metadata grounds instead (2.69.0 requires >=3.9, 2.70.0 requires >=3.10)

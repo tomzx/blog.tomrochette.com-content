@@ -1,7 +1,7 @@
 ---
 title: LangChain
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, agents, frameworks, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The commercial side is LangSmith: tracing, evaluation, deployment, sandboxes, an
 ## Status
 
 Active and dominant by footprint.
-The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,367 commits (as of 2026-12-09) and a repository-level push on 2026-12-09, the default branch's latest commit a docs commit removing the retired Corridor instructions dated 2026-12-09 (#42355), while PyPI now serves the langchain meta-package at 1.5.3 (published 2026-12-09, following the 1.5.3.dev2 and 1.5.3.dev1 prereleases) and langchain-core at 1.9.2 (published 2026-12-07), which ends chat model runs when `ainvoke` is cancelled, after 1.9.1 (2026-12-04) and 1.9.0 (2026-12-03), which gives every message a generated id by default (GitHub and PyPI, as of 2026-12-09).
+The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,374 commits (as of 2026-12-10) and a repository-level push on 2026-12-10, the default branch's latest commit a Fireworks integration requiring a finish signal by default dated 2026-12-09 (#42352), while PyPI now serves the langchain meta-package at 1.5.3 (published 2026-12-09, following the 1.5.3.dev2 and 1.5.3.dev1 prereleases) and langchain-core at 1.9.3 (published 2026-12-09), which raises `IncompleteStreamError` when a stream ends without a finish signal, keeps the cancel message when ending cancelled `agenerate` runs, and accepts a single message as model input, after 1.9.2 (2026-12-07), which ends chat model runs when `ainvoke` is cancelled, 1.9.1 (2026-12-04), and 1.9.0 (2026-12-03), which gives every message a generated id by default (GitHub and PyPI, as of 2026-12-10).
 The next-day recovery supports the reading that the dip was GitHub's periodic removal of bulk-created accounts, not an adoption signal.
 
 <picture>
@@ -106,6 +106,7 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 - 2026-12-05 - Recorded langchain-core 1.9.0 and 1.9.1 on PyPI (2026-12-03 and 2026-12-04; 1.9.0 gives every message a generated id by default so replays keep message ids stable, at the cost of snapshot tests that assert a null id, and 1.9.1 compares the ids `RemoveMessage` targets, sends explicit cancelled and interrupted run statuses from the tracer, and cleans up after the Python 3.10 removal) and refreshed the repository activity (pushed 2026-12-05 at the repository level, the default branch's latest commit #42277 dated 2026-12-04, 17,340 commits); LangSmith pricing re-verified unchanged.
 - 2026-12-08 - Recorded langchain-core 1.9.2 on PyPI (2026-12-07: chat model runs end when `ainvoke` is cancelled) and refreshed the repository activity (pushed 2026-12-08 with the default branch's latest commit a filelock bump in the text-splitters locks, #42327, 17,361 commits).
 - 2026-12-09 - Refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit a docs commit removing the retired Corridor instructions, #42355, 17,367 commits) and recorded the langchain meta-package reaching 1.5.3 on PyPI (published 2026-12-09, after the 1.5.3.dev prereleases), with langchain-core unchanged at 1.9.2.
+- 2026-12-10 - Recorded langchain-core 1.9.3 on PyPI (2026-12-09: `IncompleteStreamError` raised when a stream ends without a finish signal, the cancel message kept when ending cancelled `agenerate` runs, image `detail` forwarded in the OpenAI image-block conversion, and a single message accepted as model input) and refreshed the repository activity (pushed 2026-12-10 at the repository level with the default branch's latest commit the Fireworks finish-signal default, #42352, dated 2026-12-09, 17,374 commits).
 
 ## See also
 
@@ -116,7 +117,8 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 
 ## References
 
-- https://github.com/langchain-ai/langchain - repository scale (147.8k stars as of 2026-10-13), MIT license, platform positioning, pushed 2026-12-09 at the repository level (fetched 2026-12-09; latest PyPI releases langchain==1.5.3, published 2026-12-09, and langchain-core==1.9.2, published 2026-12-07, after 1.9.1 of 2026-12-04 and 1.9.0 of 2026-12-03; commits last counted 17,367 on 2026-12-09)
+- https://github.com/langchain-ai/langchain - repository scale (147.8k stars as of 2026-10-13), MIT license, platform positioning, pushed 2026-12-10 at the repository level (fetched 2026-12-10; latest PyPI releases langchain==1.5.3, published 2026-12-09, and langchain-core==1.9.3, published 2026-12-09, after 1.9.2 of 2026-12-07, 1.9.1 of 2026-12-04, and 1.9.0 of 2026-12-03; commits last counted 17,374 on 2026-12-10)
+- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.3 - the langchain-core 1.9.3 release notes: `IncompleteStreamError` raised when a stream ends without a finish signal, the cancel message kept when ending cancelled `agenerate` runs, image `detail` forwarded in `convert_to_openai_image_block`, and a single message accepted as model input (fetched 2026-12-10 through the GitHub API)
 - https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.0 - the langchain-core 1.9.0 release notes: every message gets a generated id by default, so replays keep message ids stable at the cost of snapshot tests asserting a null id (fetched 2026-12-05)
 - https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.2 - the langchain-core 1.9.2 release notes: chat model runs end when `ainvoke` is cancelled, with the batch cancellation test waiting for every run to end (fetched 2026-12-08 through the GitHub API)
 - https://docs.langchain.com/oss/deepagents/code/overview.md - dcode, the terminal coding agent built on Deep Agents (re-verified unchanged 2026-11-29)

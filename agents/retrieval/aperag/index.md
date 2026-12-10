@@ -1,7 +1,7 @@
 ---
 title: ApeRAG
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, rag, graphrag, knowledge-base, mcp, self-hosted]
 readability: 3
@@ -23,7 +23,7 @@ ApeCloud publishes it under the Apache License 2.0 and lists KubeBlocks beside i
 ## Status
 
 **Active on main, frozen at the alpha line, and pointed at a newer product.**
-The repository shows 1,322 stars, 148 forks, and 35 open issues as of 2026-12-01, created 2023-06-20, with its default branch's latest commit a DuckDuckGo web-search fix (#1975) dated 2026-10-29.
+The repository shows 1,322 stars (as of 2026-12-01), 149 forks, and 35 open issues, with its default branch's latest commit still the DuckDuckGo web-search fix (#1975) dated 2026-10-29 (GitHub API, as of 2026-12-10).
 Every tagged release is an alpha: the newest, v0.7.0-alpha.34, dates from 2026-03-11, while GitHub's latest-release pointer still names v0.5.0-alpha.14 of 2025-03-27 under the earlier DeepRAG name.
 The repository's homepage field points at apemind.ai, an enterprise knowledge-base and Agentic RAG product with a downloadable client and a 90-day co-creation program, and its topics include `apemind`, though the README never names ApeMind.
 
@@ -71,6 +71,7 @@ ApeCloud's product page advertises an enterprise edition trial by contact and pu
 ## Changes
 
 - 2026-12-01 - Created in the daily refresh's retrieval entrant scan, resolving the cross-category routing of apecloud/ApeRAG.
+- 2026-12-10 - Rotation re-verification re-fetched every cited URL live (the repository API with the default branch's head still the 2026-10-29 DuckDuckGo web-search fix, the releases list still topped by v0.7.0-alpha.34 with the latest-release pointer at v0.5.0-alpha.14, the README's LightRAG, MinerU, and MCP claims unchanged, the vendor page, apemind.ai, both HN items, the contributors list still led by earayu at 734 commits, the comparison post, and the license all unchanged) and refreshed the fork count to 149 with 35 open issues unchanged; the hysenlabs review answered 521 on the re-fetch, last read in full 2026-12-01, so its citation stands until the site returns or a durable secondary source replaces it.
 
 ## See also
 
@@ -82,14 +83,14 @@ ApeCloud's product page advertises an enterprise edition trial by contact and pu
 ## References
 
 - https://github.com/apecloud/ApeRAG - the repository (created 2023-06-20, Apache-2.0)
-- https://api.github.com/repos/apecloud/aperag - 1,322 stars, 148 forks, 35 open issues, pushed 2026-10-29, homepage apemind.ai, topics (as of 2026-12-01)
+- https://api.github.com/repos/apecloud/aperag - 1,322 stars (as of 2026-12-01), 149 forks, 35 open issues, pushed 2026-10-29 with the default branch's latest commit still the DuckDuckGo web-search fix (#1975), homepage apemind.ai (GitHub API, as of 2026-12-10)
 - https://api.github.com/repos/apecloud/aperag/contributors - the top-contributor list grounding the self-submitted launch (earayu, 734 commits, as of 2026-12-01)
 - https://github.com/apecloud/ApeRAG/releases - the alpha-only release list (v0.7.0-alpha.34 of 2026-03-11 the newest; the latest-release pointer at v0.5.0-alpha.14 of 2025-03-27)
 - https://raw.githubusercontent.com/apecloud/ApeRAG/main/README.md - features, quick start, MCP configuration, the Kubernetes section and its database list, acknowledgments, license
 - https://raw.githubusercontent.com/apecloud/ApeRAG/main/LICENSE - the Apache License 2.0 text
 - https://hn.algolia.com/api/v1/items/45165751 - the launch thread (32 points, 14 comments, 2025-09-08) and its database-footprint criticism
 - https://hn.algolia.com/api/v1/items/45100322 - the earlier self-submitted story (1 point, 2025-09-02)
-- https://hysenlabs.com/projects/apecloud-aperag - a third-party review (2026-09-10) of the four-service deployment cost and the alpha release line
+- https://hysenlabs.com/projects/apecloud-aperag - a third-party review (2026-09-10) of the four-service deployment cost and the alpha release line (read in full 2026-12-01; the site answered 521 to the 2026-12-10 re-fetch)
 - https://jaesolshin.com/posts/lightrag-variants-comparison/ - the LightRAG-variants comparison (2026-05-21) grounding the tuple extraction, entity merging, PostgreSQL graph storage, and the one-hop traversal limit
 - https://www.apecloud.cn/products/aperag - the vendor product page (enterprise trial by contact, multi-hop reasoning claim)
 - https://apemind.ai - the homepage target, an enterprise knowledge-base and Agentic RAG product

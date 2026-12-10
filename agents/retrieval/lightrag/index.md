@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -18,14 +18,14 @@ LightRAG is the HKU Data Intelligence Lab's MIT-licensed Python framework that e
 ## What it is
 
 A `pip install lightrag-hku` framework: an LLM pass extracts entities and relations into a graph, and queries run at two levels, low-level retrieval over specific entities and high-level retrieval over topics and themes.
-Storage is pluggable across Neo4j, PostgreSQL, MongoDB, and OpenSearch (the unified backend added March 2026), with a WebUI that visualizes the graph, citation support, a default reranker for mixed queries, and four selectable chunking strategies (fixed, recursive, vector, paragraph).
+Storage is pluggable across Neo4j, PostgreSQL, MongoDB, and OpenSearch (the unified backend added March 2026), with a WebUI that visualizes the graph, citation support, a default reranker for mixed queries, four selectable chunking strategies (fixed, recursive, vector, paragraph), and an MCP surface arriving with the 1.5.9 release candidates (`lightrag-mcp`, a local stdio adapter for a running server).
 RAG-Anything merged in May 2026 brought multimodal parsing and extraction through MinerU or Docling services, and role-specific LLM configuration (extraction, query, keywords, vision) landed the same month.
 Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-09 with the default branch's latest commit a legacy-rerank chunk-provenance fix merge (#5068), with 228 open issues (GitHub API, as of 2026-12-09).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-10 with the default branch's latest commit a naive-answer cache cosine-threshold fix merge (#5101), with 237 open issues (GitHub API, as of 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&legend=top-left" />
 </picture>
 
-PyPI shows version 1.5.8 released 2026-11-23 still the latest stable across 98 releases, the first stable cut since 1.5.7 (2026-09-02), following the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, and the repository has tagged v1.5.9rc1 (2026-12-06), a release candidate whose notes ask for a test on a copy of production data: a `lightrag` command-line client for a running server, also published as a `lightrag-cli` package depending only on aiohttp, and embedding token limits counted with the embedding model's own tokenizer instead of one that undercounts by about 1.3 times on Latin text for bge-m3, multilingual-e5, and jina-embeddings-v3.
+PyPI shows version 1.5.8 released 2026-11-23 still the latest stable across 99 releases, the first stable cut since 1.5.7 (2026-09-02), following the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, and the repository has tagged v1.5.9rc2 (2026-12-09) following v1.5.9rc1 (2026-12-06), release candidates whose notes ask for a test on a copy of production data: rc2 adds `lightrag-mcp`, an MCP adapter for a running server (installed as `lightrag-cli[mcp]`, a local stdio MCP server exposing ten read-only tools by default, among them server and pipeline status, query with references, raw retrieval, graph label search and subgraph, and document listing), while rc1 shipped a `lightrag` command-line client for a running server, also published as a `lightrag-cli` package depending only on aiohttp, and embedding token limits counted with the embedding model's own tokenizer instead of one that undercounts by about 1.3 times on Latin text for bge-m3, multilingual-e5, and jina-embeddings-v3.
 The 1.5.8 release notes list a new configuration storage type that records each workspace's embedding baselines and refuses startup when the embedding model changes on an existing workspace, PostgreSQL as the setup wizard's default with the plain-table `PGTableGraphStorage` graph option, the `PGGraphStorage` (Apache AGE) and Redis storages deprecated, graph edits serialized against ingestion with interrupted document deletions visible and retryable, and Python 3.11 or later required.
 Its breaking changes also put the Ollama-compatible routes behind the API key and move the WebUI to account sign-in only, so a server protected by the key alone shows the WebUI a configuration page until accounts are set.
 The paper (arXiv 2410.05779) was published in Findings of EMNLP 2025 (anthology ID 2025.findings-emnlp.569, pages 10762 to 10772), and neither the arXiv page nor the README names the venue.
@@ -94,6 +94,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 - 2026-12-05 - Refreshed the repository activity (pushed 2026-12-05 with the default branch's latest commit a python-minor-patch dependency-group bump merge, #4889, 254 open issues); PyPI still at 1.5.8.
 - 2026-12-08 - Recorded the v1.5.9rc1 release candidate (2026-12-06: a `lightrag` command-line client for a running server also published as `lightrag-cli`, and embedding token limits counted with the embedding model's own tokenizer, with 1.5.8 still the latest stable across 98 PyPI releases) and refreshed the repository activity (pushed 2026-12-07 with the default branch's latest commit a dotted heading nesting fix merge, #4999, 251 open issues).
 - 2026-12-09 - Refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit a legacy-rerank chunk-provenance fix merge, #5068, 228 open issues); v1.5.9rc1 remains the latest tagged release and 1.5.8 the latest stable on PyPI.
+- 2026-12-10 - Recorded the v1.5.9rc2 release candidate (2026-12-09: `lightrag-mcp`, an MCP adapter for a running server installed as `lightrag-cli[mcp]`, a local stdio MCP server exposing ten read-only tools by default, with 1.5.8 still the latest stable across 99 PyPI releases), aligned the What-it-is line with the MCP surface, and refreshed the repository activity (pushed 2026-12-10 with the default branch's latest commit a naive-answer cache cosine-threshold fix merge, #5101, 237 open issues).
 
 ## See also
 
@@ -104,11 +105,12 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-09 with the default branch's latest commit dated 2026-12-09 (a legacy-rerank chunk-provenance fix merge, #5068), 228 open issues (GitHub API, as of 2026-12-09)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-10 with the default branch's latest commit dated 2026-12-10 (a naive-answer cache cosine-threshold fix merge, #5101), 237 open issues (GitHub API, as of 2026-12-10)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-verified unchanged 2026-11-29, the news timeline still ending at the July 2026 entry)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
-- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23), 97 releases, the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT (re-fetched 2026-11-29)
+- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23) still the latest stable across 99 releases (fetched 2026-12-10; 98 at the 2026-12-09 reading and 97 at the 2026-11-29 one, with the v1.5.9rc2 candidate tagged 2026-12-09 behind it), the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT
+- https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc2 - the v1.5.9rc2 release notes: `lightrag-mcp`, the MCP adapter installed as `lightrag-cli[mcp]` that serves ten read-only tools by default to MCP hosts without a shell, with the notes covering the changes since rc1 (fetched 2026-12-10 through the GitHub API)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.8 - the v1.5.8 release notes: configuration storage with embedding baselines, PostgreSQL defaults with the AGE and Redis storages deprecated, safer graph writes and document deletion, and the Python 3.11 requirement (fetched 2026-11-24)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc1 - the v1.5.9rc1 release notes: the `lightrag` CLI client for a running server, the `lightrag-cli` package, and embedding token limits counted with the embedding model's own tokenizer, with the candidate flagged for testing on a copy of production data (fetched 2026-12-08 through the GitHub API)
 - https://learnopencv.com/lightrag/ - the widely-cited third-party guide grounding the tutorial-driven adoption pattern (re-verified live 2026-11-29)

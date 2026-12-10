@@ -1,7 +1,7 @@
 ---
 title: GraphRAG
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, knowledge-graph, microsoft, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Made by Microsoft Research, first released July 2024, optional Azure OpenAI or l
 ## Status
 
 **Active by the commit clock, retired by its own README.**
-36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-12-07 at the repository level, a push off main, with the default branch's latest commit still the 2026-11-30 feature merge adding Copilot chat and LiteLLM embeddings (#2634), after the 2026-11-25 dependency sweep that was the first commit since the 2026-11-02 action pinning, 74 open issues (GitHub API, as of 2026-12-08).
+36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-12-10 with the default branch's latest commit an accessibility fix (#2663), dated 2026-12-10, the first default-branch commit since the 2026-11-30 feature merge adding Copilot chat and LiteLLM embeddings (#2634), with 74 open issues (GitHub API, as of 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/graphrag&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 - 2026-12-03 - Rotation re-verification re-fetched every cited URL live (the repository API, releases/latest still v3.3.0 of 2026-10-08, the README's maintenance-mode, expensive-indexing, and init-between-versions warnings word-for-word, PyPI 3.3.0 across 52 releases, the method paper, the Microsoft Research announcement, the docs root, and the Algolia query still returning the 282-point launch thread); all claims unchanged, with the repository activity refreshed (pushed 2026-12-01 at the repository level, a push off main, with the default branch's latest commit unchanged at the 2026-11-30 feature merge, 70 open issues).
 - 2026-12-05 - Rotation re-verification re-fetched every cited URL live (the repository API with the 2026-12-01 push still off main and 70 open issues, the releases endpoint with v3.3.0 still latest, the README's maintenance-mode, expensive-indexing, and init-between-versions notices unchanged, the arXiv paper page, the Microsoft Research announcement, the docs root, PyPI at 3.3.0 across 52 releases, and the HN scan with the launch thread still the top hit at 282 points and 49 comments); reference lines re-dated, and the docs-root line now describes the navigation the page carries, dropping a quickstart wording the page never showed.
 - 2026-12-08 - Refreshed the repository activity (pushed 2026-12-07 at the repository level, a push off main, with the default branch's latest commit unchanged at the 2026-11-30 feature merge, 74 open issues); the latest release is still v3.3.0.
+- 2026-12-10 - Refreshed the repository activity (pushed 2026-12-10 with the default branch's latest commit an accessibility fix, #2663, the first default-branch commit past the 2026-11-30 feature merge, 74 open issues); the latest release is still v3.3.0 and the maintenance-mode declaration stands.
 
 ## See also
 
@@ -96,7 +97,7 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 
 ## References
 
-- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-12-07 at the repository level (a push off main), the default branch's latest commit dated 2026-11-30 (a feature merge adding Copilot chat and LiteLLM embeddings, #2634, after the 2026-11-25 dependency sweep), 74 open issues (GitHub API, as of 2026-12-08)
+- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-12-10 with the default branch's latest commit dated 2026-12-10 (an accessibility fix, #2663, after the 2026-11-30 feature merge adding Copilot chat and LiteLLM embeddings, #2634), 74 open issues (GitHub API, as of 2026-12-10)
 - https://api.github.com/repos/microsoft/graphrag/releases/latest - v3.3.0 published 2026-10-08, the SQLite performance-fix release (still latest, re-verified 2026-12-08)
 - https://raw.githubusercontent.com/microsoft/graphrag/main/README.md - the maintenance-mode warning, the expensive-indexing warning, the init-between-versions rule (re-verified unchanged 2026-12-05)
 - https://arxiv.org/abs/2404.16130 - the method paper: From Local to Global, graph RAG as query-focused summarization (re-verified live 2026-12-05)
