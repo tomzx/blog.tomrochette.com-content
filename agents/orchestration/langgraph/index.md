@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -25,7 +25,7 @@ LangGraph shows up in eight other section articles (this category's feature matr
 
 Active and enormous: 43,293 stars, 7,364 forks, and 100+ contributors as of 2026-10-15, with the repository created in August 2023.
 
-As of 2026-12-09 LangGraph's release line stands at 1.3.0 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-10 LangGraph's release line stands at 1.3.1 (2026-12-10, performance fixes: already-stamped message writes are no longer copied and a message ID index holds across supersteps), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />
@@ -98,6 +98,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-03 - Volatile refresh: recorded 1.2.25 and cli==0.4.45 (both 2026-12-01) on the core and CLI lines.
 - 2026-12-03 - LangSmith pricing recorded from the script-rendered page (Developer $0 a seat, Plus $39 a seat a month, Enterprise custom; traces past the included 5K and 10K a month pay as you go in LangChain Standard Units at $1.00 a unit); Price history seeded.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.3.0 (2026-12-08).
+- 2026-12-10 - Volatile refresh: recorded the release line advancing to 1.3.1 (2026-12-10, message-write and superstep index performance fixes).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-12-01 the train stands at v3.81.0 (2026-11-30, ruflo phone pairing th
 As of 2026-12-03 the train stands at v3.82.0 (2026-12-01, a path check fix, two skills corrected that told agents to run commands that don't exist, and a critical dependency advisory) after v3.81.0, per the GitHub releases feed.
 As of 2026-12-05 the train stands at v3.82.1 (2026-12-04, task routing giving the same answer in every process because later processes no longer re-add the built-in patterns to the vector store, the `browser_*` MCP tools brought under the shell policy, and two commands no longer reporting success they did not have) after v3.82.0, per the GitHub releases feed.
 As of 2026-12-07 the latest release is v3.84.1 (2026-12-07, the MCP tool policy now covering HTTP and WebSocket clients and not only stdio, plus fixed GitHub Actions examples in two skills).
+As of 2026-12-10 the latest release is v3.85.5 (2026-12-10, the federation handshake negotiating an opt-in quantum-resistant key through a hybrid X25519 + ML-KEM exchange) after v3.85.1 (2026-12-08, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
 74,717 stars as of 2026-10-15, with the GitHub repository now canonical at ruvnet/ruflo (the old ruvnet/claude-flow path redirects, GitHub API).
 
 As of 2026-12-09 Ruflo's release line stands at v3.85.1 (2026-12-08), per the GitHub releases feed.
@@ -99,6 +100,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-05 - Volatile refresh: recorded v3.82.1 (2026-12-04, the cross-process routing fix and the browser tools under the shell policy) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Ruflo advancing to v3.84.1 (2026-12-07, the MCP tool policy extended to HTTP and WebSocket clients).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v3.85.1 (2026-12-08).
+- 2026-12-10 - Volatile refresh: recorded the release line advancing to v3.85.5 (2026-12-10, an opt-in quantum-resistant federation handshake) and repaired the Status prose the 2026-12-09 refresh left at v3.84.1.
 
 ## See also
 

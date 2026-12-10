@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -33,6 +33,7 @@ As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 m
 As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
 As of 2026-12-05 the train has left 0.16.x, with v0.16.12 (2026-12-03) landing after v0.16.10 and then v0.17.0 (2026-12-04, Kortix Bot teammates with one shared chat per bot in early access, every trigger recast as an event with its own Events page, and one library for apps and artifacts) and v0.17.1 (2026-12-05, a managed workspace repository movable to your own GitHub, GitLab, or Bitbucket account with its history, reverting a merged change request, and spend shown per member and model), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.18.1 (2026-12-06, a security fix letting the master key rotate without losing stored credentials, tokens, session secret handles, or running Apps).
+As of 2026-12-10 the train stands at v0.18.3 (2026-12-10, connectors per agent: the Connectors settings list every connector the workspace added, with its accounts, tools, the agents that have access, and status) after v0.18.2 (2026-12-07), per the GitHub releases feed; the matrix cell carried v0.18.2 while this prose still ended at v0.18.1, and this line repairs the lag.
 The repository was created 2024-10-05 and stands at 20,789 stars with 3,477 forks and 80 open issues as of 2026-11-24.
 Its top contributor is the founder's account at 8,756 commits, beside an `agent-kortix` account at 2,403 and one other person above 3,000 (GitHub API, as of 2026-12-05).
 **The identity is two pivots old in eighteen months: it launched in April 2025 as Suna, a generalist open-source agent, and became Kortix CompanyOS through pull request #11093, merged 2026-10-29.**
@@ -109,6 +110,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-07 - Volatile refresh: recorded Kortix advancing to v0.18.1 (2026-12-06, master key rotation without losing stored credentials, tokens, session secret handles, or running Apps).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.18.2 (2026-12-07).
 - 2026-12-09 - Pricing re-read per the coordinator handoff: the plans stand as cut on 2026-12-03 (Free 500 credits, Credits $50 to $10,000 a month with bonus credits on bigger tiers, Enterprise custom), and the matrix price cell's as-of moved to 2026-12-09 from its stale 2026-11-24 date.
+- 2026-12-10 - Volatile refresh: recorded the train advancing to v0.18.3 (2026-12-10, connectors per agent) after v0.18.2 (2026-12-07), and repaired the Status prose the matrix cell had run ahead of.
 
 ## See also
 

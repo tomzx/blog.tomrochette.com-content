@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-12-01 the train has moved six more times, to v2.15.1 (2026-11-26), v2
 As of 2026-12-03 the train has moved twice more, to v2.16.5 (2026-12-02) and v2.16.6 (2026-12-03), both carrying install-only release notes (GitHub releases feed).
 As of 2026-12-05 the train has moved three more times, to v2.16.7 and v2.17.0 (both 2026-12-04) and v2.17.1 (2026-12-05), all carrying install-style release notes (GitHub releases feed).
 As of 2026-12-07 the latest release is v2.17.3 (2026-12-07, install-only release notes, GitHub releases feed), two tags past v2.17.1.
+As of 2026-12-10 the train has moved twice more, to v2.18.0 (2026-12-09) and v2.18.1 (2026-12-10), both carrying install-only release notes (GitHub releases feed); the 2026-12-09 refresh recorded v2.18.0 only in its Changes bullet, and this line repairs the prose lag.
 
 As of 2026-12-09 Agent Swarm's release line stands at v2.18.0 (2026-12-09), per the GitHub releases feed.
 <picture>
@@ -104,6 +105,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-05 - Volatile refresh: recorded v2.16.7 and v2.17.0 (2026-12-04) and v2.17.1 (2026-12-05) on the install train.
 - 2026-12-07 - Volatile refresh: recorded the train advancing to v2.17.3 (2026-12-07, install-only release notes).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v2.18.0 (2026-12-09).
+- 2026-12-10 - Volatile refresh: recorded the release line advancing to v2.18.1 (2026-12-10, install-only notes) after v2.18.0 (2026-12-09), and repaired the Status prose the 2026-12-09 refresh left at v2.17.3.
 
 ## See also
 

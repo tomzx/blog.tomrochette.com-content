@@ -1,7 +1,7 @@
 ---
 title: Flowise
 created: 2026-09-29
-updated: 2026-11-22
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -71,6 +71,7 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, the shutdown discussion, three HN threads, the Workday announcement, npm registry and downloads, license); no factual drift, the archive flag still set and pushes still stopped at 2026-08-13.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, the shutdown discussion, three HN threads, the Workday announcement, npm registry and downloads, license); the archive and the stopped push stand, npm downloads refreshed to 28,216 in the month ending 2026-11-15.
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, the shutdown discussion, three HN threads, the Workday announcement, npm registry and downloads, license); the archive and the stopped push stand, npm downloads refreshed to 28,814 in the month ending 2026-11-21.
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release behind an intermittent bot wall: 200 to the morning preflight, 403 to scripted clients including a browser user agent at midday, citation kept with the state recorded); the dead record stands unchanged.
 
 ## See also
 
@@ -86,7 +87,7 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - https://api.github.com/repos/FlowiseAI/Flowise/discussions/6727 - shutdown discussion via GitHub API (200): stated reason, coding agents versus rigid low-code (critical source)
 - https://hn.algolia.com/api/v1/items/49176920 - "Flowise is shutting down" thread (200): 58 points, 45 comments, 2026-08-05
 - https://hn.algolia.com/api/v1/items/47703569 - exploited max-severity RCE thread (200): 3 points, 2026-04-09 (critical source)
-- https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - Workday acquisition press release (200)
+- https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - Workday acquisition press release (intermittent: 200 to the morning preflight and the 2026-11-22 rotation, 403 to every scripted client including a browser user agent at midday 2026-12-10, citation kept) <!-- preflight-allow: https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform -->
 - https://hn.algolia.com/api/v1/items/44905403 - acquisition thread (200): 10 points, 2025-08-14
 - https://registry.npmjs.org/flowise - npm metadata (200): flowise 3.1.4, license "SEE LICENSE IN LICENSE.md"
 - https://api.npmjs.org/downloads/point/last-month/flowise - npm downloads API (200): 28,814 downloads, month ending 2026-11-21 (re-fetched 2026-11-22)

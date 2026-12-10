@@ -1,7 +1,7 @@
 ---
 title: gwq
 created: 2026-10-21
-updated: 2026-11-22
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, git-worktrees, cli, tmux]
 readability: 3
@@ -77,6 +77,7 @@ Not for anyone expecting review, PR, or session management from the same tool.
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, releases, the v0.1.2 notes, the shunk031.me post, the HN thread); no factual drift, still quiet since the 2026-10-02 push.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, releases, the v0.1.2 notes, the shunk031.me post, the HN thread); no factual drift, v0.1.2 (2026-10-02) still the latest release with the push still stopped at the same date.
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, releases, the v0.1.2 notes, the shunk031.me post, the HN thread); no factual drift, v0.1.2 (2026-10-02) still the latest release.
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-02, not archived); the record stands unchanged, v0.1.2 still the latest release.
 
 ## See also
 

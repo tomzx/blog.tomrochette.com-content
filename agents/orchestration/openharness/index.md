@@ -1,7 +1,7 @@
 ---
 title: OpenHarness
 created: 2026-10-24
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, encryption, hardware]
 readability: 3
@@ -32,6 +32,7 @@ As of 2026-12-01 the CLI line has run from v0.6.93_cli and v0.6.94_cli (2026-11-
 As of 2026-12-03 the CLI line has run from v0.7.8_cli through v0.7.12_cli (2026-12-02) to v0.7.13_cli through v0.7.15_cli (2026-12-03, a CLI update never making a running Codex session's Harness hooks fail among the fixes), the desktop line has moved to v1.4.55_desktop and v1.4.56_desktop (both 2026-12-02, German as a voice language everywhere), and a v1.4.9_web browser build landed 2026-12-03, per the GitHub releases feed.
 As of 2026-12-05 the CLI line has run from v0.7.16_cli (2026-12-03) through v0.7.17_cli to v0.7.21_cli (2026-12-04, the round dial's Needs-you recap, Claude Code's Stop hook giving its second look as added context rather than a block, and a Harness Pro swipe fix among the changes), with the desktop line still at v1.4.56_desktop (2026-12-02) and the v1.4.9_web build (2026-12-03) the newest web build, per the GitHub releases feed.
 As of 2026-12-07 the latest CLI release is v0.7.22_cli (2026-12-07, an open question staying until the daemon closes it, and a round dial's Needs you tap keeping the dial on the card's agent).
+As of 2026-12-10 the CLI line stands at v0.7.32_cli (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet) and the desktop line at v1.4.61_desktop (2026-12-10, a click in a shared terminal taking control, and Windows path settings taking folders on this computer only), per the GitHub releases feed.
 Autonomous launched it publicly in mid-October 2026, and the launch coverage recorded 213 Product Hunt upvotes about seven hours into launch day and about 3,553 commits at 1,266 stars (Reveneau, 2026-10-16).
 
 As of 2026-12-09 OpenHarness's release line stands at v0.7.32_cli (2026-12-09) and desktop v1.4.58_desktop (2026-12-08) on the two-line train, per the GitHub releases feed.
@@ -108,6 +109,7 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-05 - Volatile refresh: recorded v0.7.16_cli (2026-12-03) through v0.7.21_cli (2026-12-04) on the CLI line; the desktop and web lines are unchanged.
 - 2026-12-07 - Volatile refresh: recorded OpenHarness advancing to v0.7.22_cli (2026-12-07, an open question held until the daemon closes it).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.7.32_cli (2026-12-09) and desktop v1.4.58_desktop (2026-12-08) on the two-line train.
+- 2026-12-10 - Volatile refresh: recorded the desktop line advancing to v1.4.61_desktop (2026-12-10, a click in a shared terminal taking control) and repaired the Status prose the 2026-12-09 refresh left at v0.7.22_cli.
 
 ## See also
 

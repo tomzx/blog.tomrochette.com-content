@@ -1,7 +1,7 @@
 ---
 title: Agent Teams
 created: 2026-10-07
-updated: 2026-11-27
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, desktop, kanban, multi-cli, agpl]
 readability: 3
@@ -74,6 +74,7 @@ Not for teams that need vendor accountability or a permissive license.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (site, docs, repository, releases, README); claims hold, v2.18.7 still the latest release, the push date refreshed to 2026-11-20.
 - 2026-11-25 - Volatile refresh: recorded the v2.19.0 tag cut on main on 2026-11-24 (notification channels with safe custom webhooks and Telegram onboarding, an atomic handoff after a clarification answer) with no published release for it, v2.18.7 still the latest release, the push date refreshed to 2026-11-25.
 - 2026-11-27 - Recorded v2.19.0 as a published release (2026-11-25, the notification-channels batch logged on 2026-11-25 as an unreleased tag), making it the latest release ahead of v2.18.7; the matrix status cell moved with it.
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (repo state through gh api: pushed 2026-12-10, not archived); the record stands unchanged, v2.19.0 still the latest release.
 
 ## See also
 

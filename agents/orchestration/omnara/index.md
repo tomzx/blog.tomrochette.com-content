@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -32,6 +32,7 @@ As of 2026-11-27 both lines have tagged twice since: the v0.2.28 pair (2026-11-2
 As of 2026-12-03 both lines have tagged four more times, the v0.2.30 pair (2026-12-01), the v0.2.31 pair (2026-12-02), and the v0.2.32 and v0.2.33 pairs (both 2026-12-03), each an auto-generated canonical binaries and images note with no feature description, per the GitHub releases feed.
 As of 2026-12-05 both lines have tagged once more, the v0.2.34 pair (2026-12-04, OpenRouter costs recovered for cut-off model calls, a web warning that code mode exposes tools to the machine, and macOS 13 or later required by the daemon binaries), per the GitHub releases feed.
 As of 2026-12-07 the latest cluster release is cluster-v0.2.35 (2026-12-05, canonical web and API images with no release notes beyond their digests).
+As of 2026-12-10 both lines have tagged once more, the v0.2.36 pair (2026-12-10: omnarad-v0.2.36 and cluster-v0.2.36, canonical images from one commit), per the GitHub releases feed.
 Neither line has tagged since, while main, pushed 2026-11-25, carries an unreleased batch: organization and project budgets with estimated model costs (#809, 2026-11-24), a GitHub assign-pull-request tool (#864), and a 401 in place of a 503 when an injected machine token is missing (#866) (GitHub API, as of 2026-11-25).
 
 <picture>
@@ -105,6 +106,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-03 - Volatile refresh: recorded the v0.2.30 through v0.2.33 pairs (2026-12-01 to 2026-12-03) on both lines, all auto-generated notes.
 - 2026-12-05 - Volatile refresh: recorded the v0.2.34 pair (2026-12-04) on both lines.
 - 2026-12-07 - Volatile refresh: recorded Omnara advancing to cluster-v0.2.35 (2026-12-05, canonical cluster images).
+- 2026-12-10 - Volatile refresh: recorded the v0.2.36 pair (2026-12-10, canonical omnarad and cluster images) advancing the two-line train.
 
 ## See also
 

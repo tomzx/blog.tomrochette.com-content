@@ -1,7 +1,7 @@
 ---
 title: Squad
 created: 2026-09-29
-updated: 2026-11-25
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, copilot]
 readability: 3
@@ -76,6 +76,7 @@ Not for teams on other agent runtimes, or anyone who needs a stable, community-v
 - 2026-11-07 - Recorded the repository's transfer from bradygaster's account into the github organization (old path a 301), moved the star-history chart and repository references to the canonical github/squad paths, and refreshed the push date to 2026-11-06.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, releases, npm registry and download points, the HN thread); the v2 preview line advanced to v2.0.0-preview.4 (2026-11-09), npm traction refreshed to 11,413 in the month ending 2026-11-15, the push date refreshed to 2026-11-16.
 - 2026-11-21 - Volatile refresh: recorded v2.0.0 going stable (2026-11-19, Fact Checker auto-scaffold, approve-once permission contract for Copilot CLI v1.0.54+).
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-07, repo-level, after the 2026-11-25 verification, not archived); the record stands unchanged, v2.0.0 still the latest release.
 
 ## See also
 

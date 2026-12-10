@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -28,7 +28,7 @@ As of 2026-11-29 the latest release is still v0.13.0 (2026-11-25, a changelog-li
 As of 2026-12-03 v0.14.0 (2026-12-02, a changelog-list release led by sub-issues ordered with stages and blockers documented on their own, plus Telegram rate-limit waits and a community docs update) is the latest release, per the GitHub releases feed.
 As of 2026-12-05 v0.14.1 (2026-12-04, a changelog-list release led by account-deletion billing copy fixes and a PAT lookup failure distinguished from an invalid token) is the latest release, per the GitHub releases feed.
 
-As of 2026-12-09 Multica's release line stands at v0.14.2 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-10 Multica's release line stands at v0.14.3 (2026-12-09, a changelog-list release), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&legend=top-left" />
@@ -93,6 +93,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-03 - Volatile refresh: recorded v0.14.0 (2026-12-02, staged sub-issue ordering and Telegram rate-limit fixes) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded v0.14.1 (2026-12-04) as the latest release.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.14.2 (2026-12-08).
+- 2026-12-10 - Volatile refresh: recorded the release line advancing to v0.14.3 (2026-12-09, a changelog-list release).
 
 ## See also
 

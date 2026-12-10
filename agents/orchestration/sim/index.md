@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -42,6 +42,7 @@ As of 2026-12-09 Sim's release line stands at v0.9.76 (2026-12-09), per the GitH
 As of 2026-12-03 the train stands at v0.9.72 (2026-12-03, integration tool calls recorded through the v2 API and Sim MCP, quoting and replying to parts of a chat message, a Splunk HTTP Event Collector destination, first-class MiniMax and Qwen providers, and Sim and the mothership running in AWS GovCloud), per the GitHub releases feed.
 As of 2026-12-05 the train stands at v0.9.74 (2026-12-05, credential groups with workflow connect links and connection requests, emails when two-factor settings change, and the model pages moved into the docs) after v0.9.73 (2026-12-03, read-only integration tool calls recorded in the audit log and a self-hosted Kubernetes sandbox provider), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.9.75 (2026-12-05, an authenticated self-check and a Helm test proving a self-hosted install works, with sim-setup update adopting a manually installed compose file).
+As of 2026-12-10 the latest release is v0.9.79 (2026-12-10, the desktop app shipping on Windows and initial JS cut by lazy-loading off-first-paint surfaces) after v0.9.76 (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
 ## Strengths
 
 - **The license is genuinely clean**: Apache-2.0 with no SaaS-restriction fine print, which in this genre is now a differentiator after Flowise's restricted license and Dify's conditions.
@@ -110,6 +111,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-05 - Volatile refresh: recorded v0.9.73 (2026-12-03) and v0.9.74 (2026-12-05) on the train.
 - 2026-12-07 - Volatile refresh: recorded Sim advancing to v0.9.75 (2026-12-05, authenticated self-check, Helm install test, sim-setup adopting a manual compose file).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.9.76 (2026-12-09).
+- 2026-12-10 - Volatile refresh: recorded the train advancing to v0.9.79 (2026-12-10, the desktop app shipping on Windows) and repaired the Status prose the 2026-12-09 refresh left at v0.9.75.
 
 ## See also
 

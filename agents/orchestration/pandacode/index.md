@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -31,6 +31,7 @@ As of 2026-12-01 the train has run on to v0.3.167 (2026-12-01, nine new Panda Ro
 As of 2026-12-03 the train has run on to v0.3.171 (2026-12-02, five new harnesses over ACP starting with Goose and Qwen Code, retries for failed turns, and AI commit messages) after v0.3.168 (2026-12-01, more reliable Google Colab connections) and v0.3.170 (2026-12-02, recovery from a lost Claude Code session), per the GitHub releases feed.
 As of 2026-12-05 the train has run on to v0.3.172 (2026-12-04, more reliable database upgrades and saved task reads, with the release noting it is not faster than v0.3.171 and listing the slower cases), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.3.173 (2026-12-06, a persistent switch hiding unused harnesses and plans from the model picker, a context counter, display names, and reliability fixes).
+As of 2026-12-10 the latest release is v0.3.180 (2026-12-09, agents starting again without Bambooed connected: 0.3.179 had failed every agent start with an approval-catalog error unless Bambooed was connected) after v0.3.175 (2026-12-08, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
 The owner accounts for 768 of the top ten contributors' commits against 52 for the next contributor (GitHub API, as of 2026-11-24), and Hacker News carries no story on the project at all.
 The coverage footprint is two third-party writeups plus directory listings: MindStudio's editorial review of 2026-10-21 and wflynn's technical cnblogs walkthrough of 2026-10-22, an EveryDev.ai tools listing, and the creator's own launch video, with Chinese GitHub-trending coverage in the cnblogs piece's own series.
 
@@ -95,6 +96,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-05 - Volatile refresh: recorded v0.3.172 (2026-12-04) on the daily train.
 - 2026-12-07 - Volatile refresh: recorded PandaCode advancing to v0.3.173 (2026-12-06, model picker hiding switch, context counter, display names).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.3.175 (2026-12-08).
+- 2026-12-10 - Volatile refresh: recorded the train advancing to v0.3.180 (2026-12-09, agents starting again without Bambooed connected) and repaired the Status prose the 2026-12-09 refresh left at v0.3.173.
 
 ## See also
 

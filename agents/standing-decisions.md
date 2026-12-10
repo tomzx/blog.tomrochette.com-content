@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-10 | orchestration | a work-list release token whose tag prefix the note's prose spells in its own words ('the platform beta moved to v0.12.3', '`@mastra/core` 1.89.0' without the scope prefix) is recorded, not a gap, and the tag-presence audit reads the version core | autogpt and mastra were flagged by a literal-token check and verified current on 2026-12-10
+- 2026-12-10 | cross-category | design-asset generation for marketing teams (a Slack brief returned as finished brand assets) rejects on the no-agent-story scope line regardless of stars | langchain-ai/design-agent 811 stars (2026-12-10); the OpenDesign surfaces admission stands because the user's coding-agent CLIs are the design engine there, not the output
+- 2026-12-10 | cross-category | the slavakurilyak 2026-12-09 integrated-projects batch and the AMO 2026-12-10 additions resolve on standing families with no admissions | hercules 1,281 and traceroot 1,606 hold above the band on the Traycer maker-only reading, langchain-ai/design-agent 811 rejects on the no-agent-story scope line, 100x-engineer-skill re-held at 5,933 under the 25.4k pack floor, twelve 100-to-751 candidates hold on the kandev coverage hold with kind flags, and the 113-entry tail rejects under 100 stars
 - 2026-12-09 | context-engines | a benchmark headline carrying a rounded vendor graphic is pinned to the cited capture's exact figure, and the vendor's later all-in revision joins the claim in the same run | jevgrep's roughly-29-percent headline re-ground to the relevance-threshold capture's 28.63 percent Sol-only with the 0.5.0 combined-cost research at 2-3 percent higher all-in, the matrix cell moved with it
 - 2026-12-09 | context-engines | a caution stating a comparison is unpublished is re-read from the whole cited page on rotation, not only the tables it anchors, because the README can add the capture between verifications | code-review-graph's agent-baseline caution corrected to the published canonical capture (6.65x median, dated 2026-09-22) that the README itself flags stale, extending the 2026-11-24 graft whole-page ruling to caution sentences
 - 2026-12-09 | context-engines | a same-day release-train catch is recorded naming both the wave and the hours-after-read timing, with each package's release body fetched as its own source | context7's 2026-12-08 wave (4.9.8, ctx7@0.13.2, mcpb-v4.9.8, published 12:44-12:45 UTC) landed after the day's read saw 4.9.5-4.9.7 as newest, extending the 2026-12-08 semble line to npm-wave trains

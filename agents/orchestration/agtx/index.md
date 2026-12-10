@@ -1,7 +1,7 @@
 ---
 title: agtx
 created: 2026-11-01
-updated: 2026-11-27
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal, worktree, blackboard]
 readability: 3
@@ -71,6 +71,7 @@ Not for GUI-first users, and not for remote or VPS workflows, which it does not 
 - 2026-11-16 - Re-verified in rotation: all cited sources re-fetched (repo API, README, releases with v1.0.6 still the newest, the HN search still only fuzzy noise); the Trendshift page serves a 403 bot wall to both fetch clients while its domain root serves 200, the wall recorded on the reference.
 - 2026-11-22 - Re-verified in rotation: all cited sources re-fetched (repo API, README, releases with v1.0.6 still the newest, the HN search); the Trendshift 403 wall stands as recorded, no factual drift, the push still stopped at 2026-11-03.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.6 still the latest release; main's unreleased batch recorded (the active task focused from the project sidebar, OpenCode's Working, Blocked, and Idle states reported through hooks).
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived); the record stands unchanged, v1.0.6 still the latest release.
 
 ## See also
 

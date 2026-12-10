@@ -1,7 +1,7 @@
 ---
 title: EvoAgentX
 created: 2026-10-10
-updated: 2026-11-22
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, self-evolving, workflow-optimization]
 readability: 3
@@ -72,6 +72,7 @@ My disagreeable claim: **the framework family's next differentiator is not anoth
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, license, both arXiv papers, the HN search); no factual drift, the repository still quiet since the 2026-10-31 push.
 - 2026-11-15 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, license, both arXiv papers, the HN search); no factual drift, still no push since 2026-10-31 and v0.1.4 still the last release.
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, license, both arXiv papers, the HN search); no factual drift, still no push since 2026-10-31 and v0.1.4 still the last release, and the front-matter updated date, which had lagged at 2026-11-07 behind this bullet train, corrected.
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
 
 ## See also
 
