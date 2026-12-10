@@ -1,7 +1,7 @@
 ---
 title: Operon
 created: 2026-10-08
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, obsidian, markdown, local-first, gpl, multi-agent]
 readability: 3
@@ -16,7 +16,7 @@ Operon is a GPL-3.0 Obsidian plugin that turns a vault's scattered checkboxes an
 
 ## What it is
 
-An Obsidian plugin (TypeScript, 1,060 commits) with a companion CLI (`@stratejya/operon-cli`, also GPL-3.0) and a 133-guide documentation site at [operon.cc](https://operon.cc).
+An Obsidian plugin (TypeScript, 1,603 commits on main as of 2026-12-10) with a companion CLI (`@stratejya/operon-cli`, also GPL-3.0) and a 133-guide documentation site at [operon.cc](https://operon.cc).
 Tasks remain Markdown in two forms: inline checkbox lines carrying `{{key:: value}}` containers, and file tasks with frontmatter, unified by one index keyed on `operonId` so the same task moves through Table, Calendar, Kanban, filters, recurrence, reminders, and time tracking without duplication.
 Agent access runs through the Agent Runtime: `operon-cli` with typed requests or persistent JSONL sessions for scripts and agents, an in-process Developer API for other Obsidian plugins, and a Property Catalog that exposes the vault's own field names so an agent uses your conventions instead of guessing them.
 Every write goes through the Mutation Gateway's preview-to-apply: the runtime computes what a change would do, seals that plan, applies only that plan, and returns receipts with postflight verification; direct Markdown editing stays supported as the unversioned path.
@@ -25,10 +25,10 @@ The hasanyilmaz identity maintains it in ten interface languages.
 ## Status
 
 Active and shipping steadily.
-As of 2026-12-05: 255 stars (as of 2026-10-14), 32 forks, 20 open issues and pull requests, created 2026-05-19, pushed 2026-12-04, latest release 4.10.0 on 2026-12-04, 1,138 npm downloads over the trailing month to 2026-12-05 for `@stratejya/operon-cli`, GPL-3.0 on both plugin and CLI.
+As of 2026-12-10: 255 stars (as of 2026-10-14), 32 forks, 20 open issues and pull requests, created 2026-05-19, pushed 2026-12-04, latest release 4.10.0 on 2026-12-04, 945 npm downloads over the trailing month to 2026-12-08 for `@stratejya/operon-cli`, GPL-3.0 on both plugin and CLI.
 4.9.0 (2026-11-26) added automation rules built in Settings under Tasks, where a scope and triggers choose the tasks and combined actions set dates, manage reminders, update dependencies, or change recurrence, run on demand or set to auto and active, with previews and a confirmation threshold; saved table, calendar, kanban, and filter presets open from the Command Palette beside running saved rules, a URI Finder copies a vault-specific command link for an external launcher, kanban columns and swimlanes group by all six auto property types, the Task Router files inline tasks under a keyword heading, and filters accept phrases such as next Tuesday.
 4.10.0 (2026-12-04) shipped the work main had carried since 4.9.0: a sidebar Mini Calendar with an Info bar of totals and colored dots for overdue, today's, and future tasks, a Compact mode showing one week and its open tasks, separate daily and weekly click actions, Saturday as a week start, Auto properties edited with matching pickers in the Task and Property Editors, date-time values with a space separator read as Obsidian 1.16 reads them, and the Task Editor freeze with Style Manager fixed.
-Main sits at the release with nothing unreleased as of 2026-12-05.
+Main sits at the release with nothing unreleased as of 2026-12-10.
 4.0.0 "Unity" (2026-10-14) brought Obsidian's six highlight colors into task views and editors, Vault Properties in the desktop Task Editor and tables for both file and inline tasks, and inline-task templates with a default-template setting; 4.0.1 landed the same day with calendar time-rounding and custom-key fixes and the removal of the 100-character filename truncation on inline-to-file conversion, after 3.12.0 on 2026-10-06.
 4.1.0 (2026-10-20) added a shared desktop lightbox for web pages, media, and editable Markdown, Bases, and Operon tables, nested previews that keep the prior views and drafts alive, optional source chips naming the file and inline line behind a task, and vault-local ICS calendars as read-only external sources beside URL subscriptions.
 4.2.0 (2026-10-23) made the Task Editor a shared desktop workspace holding native Markdown and task fields at one working level (nested levels stay visible underneath), with left/right placement settings, separate file and inline source-opening preferences, and per-result open behaviors in Task Finder.
@@ -96,6 +96,7 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 - 2026-11-29 - Recorded 4.9.0 (2026-11-26: automation rules with scope, triggers, combined actions, previews, and a confirmation threshold, saved presets and rules opened from the Command Palette with a vault-specific URI Finder, kanban grouping by all six auto property types, keyword-heading Task Router filing, and phrase date filters) and refreshed counts (31 forks, 14 open issues and pull requests, pushed 2026-11-26, 1,170 npm downloads over the trailing month to 2026-11-29); 4.9.0 now the newest release.
 - 2026-12-04 - Recorded main's unreleased work since 4.9.0 (a sidebar Mini Calendar with its Info bar setting, split day and week click actions, and week-number hover highlight, Obsidian 1.16 date-time values in editors, a Task Editor freeze with Style Manager fixed) and refreshed counts (32 forks, 22 open issues and pull requests, pushed 2026-12-04, 1,115 npm downloads over the trailing month to 2026-12-04); 4.9.0 still the newest release.
 - 2026-12-05 - Recorded 4.10.0 (2026-12-04: the sidebar Mini Calendar with its Info bar and Compact mode, separate daily and weekly click actions, a Saturday week start, Auto property pickers in the Task and Property Editors, Obsidian 1.16 date-time values with a space separator, and the Style Manager freeze fix); refreshed counts (32 forks, 20 open issues and pull requests, pushed 2026-12-04).
+- 2026-12-10 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the 133-guide line intact, the operon.cc runtime overview answering 403 inside the batch and 200 on a solo fetch, the transient-block line, API, releases, the CLI repository, npm): nothing moved (4.10.0 still the newest release, main level with it, pushed still 2026-12-04) and the counts refreshed (945 npm downloads over the trailing month to 2026-12-08, the commit count re-read at 1,603 on main).
 
 ## See also
 
@@ -107,10 +108,10 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 ## References
 
 - https://github.com/hasanyilmaz/operon - repository: README, surfaces, agent runtime introduction, topics (fetched 2026-10-08)
-- https://api.github.com/repos/hasanyilmaz/operon - stars, forks, dates, license as of 2026-12-05
+- https://api.github.com/repos/hasanyilmaz/operon - stars, forks, dates, license as of 2026-12-10
 - https://raw.githubusercontent.com/hasanyilmaz/operon/main/README.md - inline and file tasks, operonId, the CLI and JSONL sessions, the 133 guides
 - https://operon.cc/docs/docs-118-operon-agent-runtime-overview/ - the sealed preview-and-apply mutation gateway, receipts, Property Catalog, platform support
-- https://api.npmjs.org/downloads/point/2026-11-05:2026-12-05/@stratejya/operon-cli - 1,115 downloads over the trailing month to 2026-12-04
+- https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/@stratejya/operon-cli - 945 downloads over the trailing month to 2026-12-08
 - https://api.github.com/repos/hasanyilmaz/operon-cli - the official CLI repository, GPL-3.0
-- https://api.github.com/repos/hasanyilmaz/operon/releases - 4.7.0 (2026-11-12) and the release train, re-fetched 2026-11-13
+- https://api.github.com/repos/hasanyilmaz/operon/releases - 4.10.0 (2026-12-04) and the release train, re-fetched 2026-12-10
 - https://api.github.com/repos/hasanyilmaz/operon/releases/tags/4.4.0 - the 4.4.0 notes: the Status Dock task lists, the occurrence-date filter, the kanban presets, and the rendering and layout changes

@@ -1,7 +1,7 @@
 ---
 title: kanban-md
 created: 2026-10-11
-updated: 2026-12-04
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, markdown, multi-agent, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The antopolskiy identity maintains it under MIT, and two installable skills ship
 ## Status
 
 Active and young.
-As of 2026-12-04: 224 stars (as of 2026-10-11), 34 forks, 10 open issues and pull requests, created 2026-02-07, pushed 2026-12-04, latest release v0.40.0 on 2026-12-04.
+As of 2026-12-10: 224 stars (as of 2026-10-11), 35 forks, 10 open issues and pull requests, created 2026-02-07, pushed 2026-12-04, latest release v0.40.0 on 2026-12-04.
 v0.40.0 (2026-12-04) is the first release since October: image references in tasks, with Ctrl+O importing a PNG, JPEG, or GIF into the board's `attachments/` directory as a relative Markdown link and Ctrl+V or Cmd+V in cmux pasting a clipboard image, RFC 3339 start and completion times on `kanban-md edit --started` and `--completed` that lead and cycle times keep to the minute, and hierarchy labels beside card IDs made opt-in, with existing boards migrating to config version 13.
 
 <picture>
@@ -78,6 +78,7 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 - 2026-11-14 - Rotation re-verification with every cited URL re-fetched live (repository README with the config schema still at version 12, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points): nothing changed, with v0.39.0 still the newest tag and the last push still 2026-10-05.
 - 2026-11-25 - Recorded main's first push since October (2026-11-22: inline image references in the TUI, validated image attachments stored with the board, image links preserved at failure boundaries, and cmux clipboard images imported into the active board, all unreleased) and refreshed counts (35 forks, 10 open issues, pushed 2026-11-22); v0.39.0 still the newest release.
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live (repository README with the config schema now at version 13 and two bundled skills still listed, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments); recorded v0.40.0 (2026-12-04: image references in tasks, RFC 3339 start and completion times, and opt-in hierarchy labels) and refreshed counts (34 forks, 10 open issues and pull requests, pushed 2026-12-04); v0.40.0 now the newest release.
+- 2026-12-10 - Rotation re-verification with every cited URL re-fetched live (repository page, README, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments): nothing changed, with v0.40.0 still the newest tag, the last push still 2026-12-04, and the fork count back at 35.
 
 ## See also
 
@@ -90,6 +91,6 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 
 - https://github.com/antopolskiy/kanban-md - README: storage, claims, classes of service, TUI, skills, design principles (re-fetched 2026-12-04)
 - https://raw.githubusercontent.com/antopolskiy/kanban-md/main/.agents/skills/kanban-based-development/SKILL.md - the bundled development-loop skill: worktrees, board-home discipline, handoffs, defer-to-user rules
-- https://api.github.com/repos/antopolskiy/kanban-md - stars, forks, dates, MIT license as of 2026-12-04
+- https://api.github.com/repos/antopolskiy/kanban-md - stars, forks, dates, MIT license as of 2026-12-10
 - https://api.github.com/repos/antopolskiy/kanban-md/releases - v0.40.0 (2026-12-04) newest after v0.39.0 (2026-10-05), re-fetched 2026-12-04, and the release history
 - https://hn.algolia.com/api/v1/search?query=%22kanban-md%22&tags=story - the 19-point Show HN thread (2026-02-10), the main independent footprint
