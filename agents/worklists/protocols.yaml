@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-10
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-09
+    last_checked: 2026-12-10
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-09
+    last_checked: 2026-12-10
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-09
+    last_checked: 2026-12-10
 # 40 most recent digest lines here (188 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-09 | protocols | the awesome-mcp-servers additions of 2026-12-08 evening and 12-09 resolve with three rejections on the servers-and-utility-layers ruling | armanalabsai/arlcoin.io (2 stars, 2 forks, Apache-2.0, created 2026-10-06, listing PR #22273), cipherandrowhq/vernot-protocol (1 star, 0 forks, Apache-2.0, created 2026-12-08, listing PR #22292), and arvindrk/us-gov-public-data (0 stars, 0 forks, MIT, created 2026-12-04, listing PR #22293); reopen on traction or independent coverage"

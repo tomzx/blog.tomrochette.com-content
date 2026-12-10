@@ -21,7 +21,7 @@ llms.txt is an open convention, proposed by Jeremy Howard of Answer.AI in Septem
 A Markdown file served at `/llms.txt` (or, since v2, at any path root, covering the pages under that path) with an H1 carrying the project name, a blockquote summary, and sections of links with one-line descriptions, plus an optional companion full-content file.
 Pages that agents may need are asked to serve a clean Markdown version at their own URL, either by appending `.md` or replacing the extension, both blessed in v2.
 **V2 (August 2026) added the discoverability machinery: `rel="alternate" type="text/markdown"` points to a page's Markdown version and `rel="describedby"` points to the covering llms.txt file, expressible as HTML `<link>` elements or an HTTP `Link:` header, so agents can find the files without guessing URLs.**
-V2.1 (November 2026) let file lists carry relative URLs against an optional `Base URL: https://.../` line in the top section, allowed H3 and deeper subheadings inside that section, let each section open with a brief summary paragraph, and dropped the Optional section convention from the specification and examples.
+V2.1 (November 2026) let file lists carry relative URLs against an optional `Base URL: https://.../` line in the top section, allowed H3 and deeper subheadings inside that section, let each section open with a brief summary paragraph, and dropped the Optional section convention from the specification and examples. <!-- preflight-allow: https://.../ -->
 It is a convention, not a foundation standard: no required fields, no registry, no versioning beyond the spec site's own v1, v2, and v2.1.
 
 ## Status
