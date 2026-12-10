@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-09
+updated: 2026-12-10
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, pushed 2026-12-08, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, pushed 2026-12-10, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -43,7 +43,7 @@ v0.8.4 followed on 2026-11-30, the newest published release as of 2026-12-02: `-
 The train ran on through 2026-12-04, still unreleased past v0.8.4: Ruby source and platform gems published to RubyGems, teardown races closed in stop and checkpoint cleanup, musl ioctl and control-message types on Linux, the SDK metrics stream ended when the sandbox stops, immediate database transactions scoped to sandbox startup, offline Sandboxfile checks in the CLI, the IPv6 zone kept on host nameserver addresses, a stale or released agentd refused in the filesystem, hidden xattrs read as absent so execve works on mounts, local patch and snapshot support for flat roots, queued ingress discarded during full restore, and a NixOS nix-ld troubleshooting note.
 The train ran on through 2026-12-05 with the version bumped to 0.8.5 on main on 2026-12-04 and no published release as of 2026-12-05: inline ReadFile and WriteFile agent RPCs, snapshot restore setting DNS rebind protection in the SDK, non-root access to guest kvm in agentd, old disk layers deleted after compaction and the old root chain removed after growing a stopped disk, unordered OCI config sets canonicalized in the image cache, ICMP network rules carrying a port filter rejected, ENOENT for unsupported Windows names, and legacy local-archive provenance recovered after the v0.8 upgrade.
 The version on main then moved past the 0.8.5 bump to 0.9.0-rc.1, tagged on 2026-12-04, and that tag carries no published release as of 2026-12-05 either, so v0.8.4 remains the newest release.
-v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08, gaining its own prerelease object the same day (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), so v0.8.4 (2026-11-30) remains the newest full release; main's post-rc.2 work (explicit IP literals allowed in plain HTTP secret matching, landing after the cut) stays unreleased, with the repository pushed 2026-12-09.
+v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08, gaining its own prerelease object the same day (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), so v0.8.4 (2026-11-30) remains the newest full release; main's post-rc.2 work stays unreleased: explicit IP literals allowed in plain HTTP secret matching, local literal secrets auto-stored in the host secret store, exec defaults moved to their own rpc with replace_default_env removed, an exec stall fix during continuous output, Windows redirected stdout honored during exec attach, and live fork-isolation e2e checks, with no v0.9.0-rc.3 tag as of 2026-12-10 and the repository pushed 2026-12-10.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -108,6 +108,8 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-05 - Volatile refresh: the unreleased train advanced through 2026-12-05 past v0.8.4 with the version bumped to 0.8.5 on main on 2026-12-04 and no published release as of 2026-12-05 (inline ReadFile and WriteFile agent RPCs, snapshot restore setting DNS rebind protection, non-root access to guest kvm, old disk layers deleted after compaction, legacy local-archive provenance recovered after the v0.8 upgrade), with v0.8.4 still the newest published release and the repository pushed 2026-12-05; no v0.8.5 was published, and a v0.9.0-rc.1 tag from the 2026-12-04 chore bump on main carries no published release as of 2026-12-05.
 - 2026-12-08 - Recorded the v0.9.0-rc.1 prerelease object published 2026-12-07 and the v0.9.0-rc.2 tag of 2026-12-08, which carries no release object as of 2026-12-08, so v0.8.4 (2026-11-30) remains the newest full release, with the repository pushed 2026-12-08.
 - 2026-12-09 - Volatile refresh: the v0.9.0-rc.2 tag gained its prerelease object on 2026-12-08 (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), v0.8.4 remains the newest full release, and main's post-rc.2 fix allowing explicit IP literals in plain HTTP secret matching stays unreleased, with the repository pushed 2026-12-09.
+
+- 2026-12-10 - Volatile refresh: main's post-rc.2 train recorded through 2026-12-09 (host secret-store auto-storage of local literal secrets, the exec defaults rpc, the continuous-output exec stall fix, and the Windows exec stdout fix), no v0.9.0-rc.3 tag and v0.8.4 still the newest full release, with the repository pushed 2026-12-10.
 
 ## See also
 

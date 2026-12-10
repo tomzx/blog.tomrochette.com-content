@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-10
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -23,7 +23,7 @@ Built by NOFire AI, the team behind urunc, a CNCF Sandbox project; images, boot 
 
 ## Status
 
-Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-08, Apache-2.0 except for the separately licensed `enterprise/` directory that v0.7.0 added.
+Young but professionally built: 231 stars, 21 forks as of 2026-10-16, created 2026-08-12, pushed 2026-12-10, Apache-2.0 except for the separately licensed `enterprise/` directory that v0.7.0 added.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=brig-sh/brig&type=date&theme=dark&legend=top-left" />
@@ -39,6 +39,7 @@ The 0.6.1 prerelease line added three builds between 2026-11-30 and 2026-12-01, 
 The line added three more builds on 2026-12-03, carrying main's work through 2026-12-03: MCP servers declared in a policy (with a `nofire` preset), an MCP proxy that judges, filters, and forwards MCP messages, the broker serving MCP servers and guest services at `brig.internal` with Claude Code attaching a policy's MCP servers, a scoped AWS credential mode fetching through `GetScopedCredentials` with AWS keys imported and vend scoped by a policy file, boot assets taken from brig-sh with the runtime refusing a hull that boots hull-assets, Go 1.26.11, and a wrap fix writing a credential through the open file that was checked, with v0.6.0 still the newest tagged release as of 2026-12-04.
 v0.7.0 became the newest tagged release on 2026-12-04: a breaking cut that removes the flat policy form (a policy file with name, desc, and egress at the top level no longer loads, and a run bound to it is refused, with the rewrite documented in docs/migration.md), and it ships the 0.6.1 prerelease work plus the Brig Enterprise module under its own license, a login token store with `brig login` and `brig logout`, browser and device-code sign-in, host enrollment and leases that bind a run to its host's policy, a terminal relay and session recorder, a Control Room reporter, passthrough routes with `request.body` rules checked on `/v1/messages`, a CiliumNetworkPolicy renderer, RFC 10073 ML-DSA-87 signature verification, and a pi profile; channel-main opened the 0.7.1 line the same day with two builds pinning cosign v2 in the release workflow and the Linux runtime bundle at rc24.
 v0.7.1 followed on 2026-12-06, the newest tagged release as of 2026-12-08, opening with three features: broker revocations that end with the boot they were issued for, wrap telling a build each time a run boots a sandbox, and compsig signing with the composite key.
+v0.7.2 shipped 2026-12-08 (13:44 UTC): the enterprise module gains brig host introspection, with each sandbox reporting its ref and boot record and a public batch signer added to the Control Room, the hostlease keeps its introspect capability, the Linux runtime bundle pins at rc25, and wrap keeps routed secrets on the host under a supplied policy; v0.7.3 followed the same day at 23:03 UTC, fixing the hostlease to tell a contained host apart from a revoked one; and v0.7.4 became the newest tagged release on 2026-12-09 (19:30 UTC): the macOS package installs on Apple Silicon and boots the user's own runs, the guest is verified by its signed record with a complete signed boot record checked on any runtime, the runtime refuses a hull older than brig needs (with doctor checking the rest against it, issue #791), and the CLI shows what brig is doing while a sandbox starts, with the channel-main 0.7.4 prerelease builds cutting around the stable tag the same day.
 Main ran on past v0.7.1 through 2026-12-07: the enterprise module reports each sandbox's ref and boot record and reads a lease policy sent as its spec alone, and the Linux runtime bundle is pinned to rc25.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
@@ -96,6 +97,8 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-05 - Recorded v0.7.0 (2026-12-04, the newest tagged release: the breaking removal of the flat policy form, the Brig Enterprise module under the separate NOFire AI Enterprise License, the login token store with brig login and logout, browser and device-code sign-in, host leases binding a run to its host's policy, the terminal relay and session recorder, the Control Room reporter, passthrough routes with request.body rules, a CiliumNetworkPolicy renderer, and a pi profile), channel-main opening the 0.7.1 line the same day with two builds, and Pricing and Cautions updated for the enterprise license's unpublished terms.
 - 2026-12-08 - Recorded v0.7.1 (2026-12-06, the newest tagged release: broker revocations that end with the boot they were issued for, wrap telling a build each time a run boots a sandbox, and compsig signing with the composite key) with main running on through 2026-12-07 (enterprise ref and boot-record reporting, a lease policy read as its spec alone, the Linux runtime bundle pinned to rc25), the repository pushed 2026-12-08, and the channel-main 0.7.2 snapshots marked not a release.
 
+- 2026-12-10 - Volatile refresh: recorded v0.7.2 (2026-12-08, the enterprise module's brig host introspection with per-sandbox ref and boot-record reporting, the Control Room's public batch signer, the Linux runtime bundle at rc25, and routed secrets kept on the host under a supplied policy), v0.7.3 (2026-12-08, the contained-versus-revoked hostlease fix), and v0.7.4 (2026-12-09, the newest tagged release: the macOS package on Apple Silicon booting the user's own runs, guest verification by signed record on any runtime, and the hull-version refusal), with the repository pushed 2026-12-10.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -106,7 +109,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 ## References
 
 - https://github.com/brig-sh/brig - repository, README, platform table, install, verification defaults
-- https://github.com/brig-sh/brig/releases - the release record through v0.7.1 (2026-12-06), channel-main, and channel-experimental
+- https://github.com/brig-sh/brig/releases - the release record through v0.7.4 (2026-12-09), channel-main, and channel-experimental
 - https://github.com/brig-sh/brig/releases/tag/v0.7.0 - the v0.7.0 release record of 2026-12-04 (the breaking removal of the flat policy form, the feature and fix list)
 - https://raw.githubusercontent.com/brig-sh/brig/main/enterprise/LICENSE - the NOFire AI Enterprise License over enterprise/ as of 2026-12-05
 - https://brig.sh/docs/quickstart/ - the doctor/run/stop workflow, the execution envelope, host support

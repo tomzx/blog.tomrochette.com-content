@@ -1,7 +1,7 @@
 ---
 title: aicontainer
 created: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, devcontainer, containers, isolation, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Solo author (Stefano Ginella), first published 2026-05-22, positioned by its own
 
 ## Status
 
-The thinnest footprint in the category's admitted set after aigate: 21 stars as of 2026-10-16, solo author, created 2026-05-22, pushed 2026-12-08, MIT.
+The thinnest footprint in the category's admitted set after aigate: 21 stars as of 2026-10-16, solo author, created 2026-05-22, pushed 2026-12-09, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stefanoginella/aicontainer&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,7 @@ The 0.14 trio followed on 2026-11-15 and 2026-11-16: 0.14.0 moves the devcontain
 The 2026-11-28 wave shipped two npm cuts in one day: 0.15.0 raises the minimum to Docker Engine 26 with API 1.45 and moves the sandbox onto volume subpaths (breaking), and 0.16.1 repairs the release checks while pointing upgraders at the 0.16.0 migration notes; the 0.16.0 release itself stopped before publication, with its OpenCode 2 template migration (per-create tool updates preserved) and its host and provider credential-protection fixes landing on main as marked-breaking commits, and the train now also surfaces as GitHub release objects.
 0.16.2 followed on 2026-12-01, the newest npm release as of 2026-12-02: the bundled delta updated to 0.23.0 and the Dev Container CLI dependency to ^0.91.0, with the npm package carrying 1,301 downloads in the trailing month (2026-11-01 to 2026-11-30, fetched 2026-12-02).
 The package carried 1,737 downloads in the trailing month (2026-11-08 to 2026-12-07, fetched 2026-12-08), its first reading above 1,500, with 0.16.2 still the newest npm release as of 2026-12-08.
+The repository's only move since is a 2026-12-08 CI-hardening and community-files commit, and 0.16.2 is still the newest npm release as of 2026-12-10.
 Development is shipping again: main's newest commit is the 2026-12-08 CI hardening and community files (#71), after the 0.16.2 release and its dependency updates, ending the stretch where only renovate dependency branches moved.
 The commit messages up to the release document threat-model reasoning (a probe that fails closed against Node-manager shims, an npm 12 packaging fix) in unusual detail.
 **Twenty-one stars is a missing-community-footprint signal by the category's own standard, carried here by boundary documentation that reads like an audit candidate rather than by adoption.**

@@ -1,7 +1,7 @@
 ---
 title: Drop
 created: 2026-09-29
-updated: 2026-12-08
+updated: 2026-12-10
 readability: 3
 audience_notes: >
   Engineers on Linux who want OS-enforced isolation around coding agents and third-party programs without containers or virtual machines.
@@ -25,7 +25,7 @@ Install is a curl of a release binary for amd64 or arm64 plus the passt/pasta pa
 
 ## Status
 
-Young tool, older project, one strong launch: 385 stars as of 2026-10-13, 15 forks, 4 open issues by the repository API (3 issues only by the search API) as of 2026-12-08, created 2025-07-25, pushed 2026-12-07, latest release v0.3.2 on 2026-11-05.
+Young tool, older project, one strong launch: 385 stars as of 2026-10-13, 15 forks, 4 open issues by the repository API (3 issues only by the search API) as of 2026-12-08, created 2025-07-25, pushed 2026-12-09, latest release v0.3.2 on 2026-11-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wrr/drop&type=date&theme=dark&legend=top-left" />
@@ -41,6 +41,7 @@ Commits continued after that release through 2026-11-10: a new firewall TOML con
 The train advanced again through 2026-11-20, still unreleased past v0.3.2: saved always-allow and always-deny firewall rules persisted to a rules file that Drop loads at start (failing to start when the file cannot be created), firewall rules now enforced at connection time with destination parsing of outgoing IPv4 and IPv6 packets, sandbox loopback traffic exempted from the firewall check, port and protocol dropped from domain rules, and the `auto` host-port support removed.
 One further commit landed on 2026-11-23, skipping the lock probe for fresh run directories in orphan cleanup, still unreleased past v0.3.2.
 The train ran on through 2026-12-01, still unreleased past v0.3.2: firewall prompts disabled when stdin is not a terminal and repaired (the selected action highlighted, the cursor placed after the question mark, content scrolled up instead of overwritten, and no choices shown when the input is discarded), the firewall log an on/off TOML setting, IPv6 MLD and neighbor discovery packets accepted, packets rejected with TCP resets or ICMP errors, EDNS0 enabled in the sandbox resolv.conf when the firewall is on, a more informative firewall initialization error, and a `pty.forwarder.cursorRow` method.
+The train ran on through 2026-12-09, still unreleased past v0.3.2: the saved_rules_file setting renamed to saved_rule_file, that setting gaining an `auto` value that loads a bundled preset rule file, and firewall preset rule files added.
 The train turned to the firewall's end-to-end suite on 2026-12-02 and 2026-12-03, still unreleased past v0.3.2: an echo server for networking tests, a common base class for the firewall end-to-end tests, tests for the default-action-allow and deny rules, UDP coverage with an allow-rule test, port filtering, firewall log entries parsed and checked in the tests, and a configurable upstream DNS for the tests.
 The train kept to the firewall's end-to-end suite from 2026-12-04 through 2026-12-07, ten commits still unreleased past v0.3.2: DNS lookup tests, a combined allowed-DNS-resolution and connection test, coverage for the firewall disabled, the log disabled, and an IP range in a rule, interactive-prompt and prompt DNS deny and allow tests, an always-allow and always-deny rule saving test, the firewall enable and log tests moved to firewall/test_core.py, a test that the sandbox cannot flush firewall rules with nft, and one repair holding the prompt fallback until terminal setup finishes.
 **The repository sat for fourteen months before the launch found it its audience, so the traction is one good Hacker News day, not a community, and the maintainer list is one person.**
@@ -92,6 +93,8 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 - 2026-12-02 - Volatile refresh: the unreleased firewall train advanced through 2026-12-01 (prompts disabled when stdin is not a terminal, the firewall log an on/off TOML setting, IPv6 MLD and neighbor discovery accepted, packets rejected with TCP resets or ICMP errors, EDNS0 enabled in the sandbox resolv.conf, and prompt cursor, highlight, and scroll repairs), v0.3.2 still the latest release, with the repository pushed 2026-12-01.
 - 2026-12-04 - Volatile refresh: the unreleased train turned to the firewall's end-to-end test suite on 2026-12-02 and 2026-12-03 (an echo server, a shared base class, default-action, deny-rule, UDP, allow-rule, and port-filtering tests, log-entry checks, and a configurable upstream DNS), still unreleased past v0.3.2, with the repository pushed 2026-12-03.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (project site, sandbox-overview docs, README, both release records read through the authenticated API after the batch read 403, the 193-point launch thread); the unreleased train added ten firewall end-to-end test commits and one prompt fallback repair through 2026-12-07 with v0.3.2 still the newest tag and release, open issues read 4 by the repository API and 3 issues only by the search API as of 2026-12-08 (the earlier figure was the combined count), the Cautions version clause corrected from v0.3.1 to v0.3.2, and the repository pushed 2026-12-07.
+
+- 2026-12-10 - Volatile refresh: the unreleased train advanced through 2026-12-09 (saved_rule_file renamed with an auto preset value and firewall preset rule files added), v0.3.2 still the newest release, with the repository pushed 2026-12-09.
 
 ## See also
 

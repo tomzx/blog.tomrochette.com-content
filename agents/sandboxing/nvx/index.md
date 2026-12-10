@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-09
+updated: 2026-12-10
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -23,7 +23,7 @@ This is a research artifact with a release train of daily `v0.1.0-dev` prereleas
 
 ## Status
 
-Young, institutional, and quiet in public: 400 stars, pushed 2026-12-08, created 2026-08-27.
+Young, institutional, and quiet in public: 400 stars, pushed 2026-12-10, created 2026-08-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&theme=dark&legend=top-left" />
@@ -31,8 +31,8 @@ Young, institutional, and quiet in public: 400 stars, pushed 2026-12-08, created
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&legend=top-left" />
 </picture>
 
-Daily dev prereleases have cut continuously since late September 2026, the newest on 2026-12-08 (the automated cuts carry no notes beyond the commit hash); the 2026-12-03 and 2026-12-04 train upgrades the guest kernel from Linux 6.18.38 to 7.3.7, rebases the OpenVMM pin onto microVM v9.1 over upstream main with the packed-completion-notification, unicast ARP neighbor-probe, and Windows share-entry creator fixes pinned, and has CI measure an AMD performance series per backend, require Intel runners for the platform jobs, and split the Windows CLI tests in two shards; the 2026-11-08 train pinned OpenVMM's wait for a guest TSC offset within its bound (with the clock-design and roadmap documentation following) and measuring the nvx-rs host code the KVM microVM scenarios reach in CI.
-Main's train through 2026-12-08 adds test coverage for restore work and the discipline poll, names the bundled guests' contracts and boot tokens in the host, and refreshes the performance baselines, still with no stable release.
+Daily dev prereleases have cut continuously since late September 2026, the newest on 2026-12-10 (the automated cuts carry no notes beyond the commit hash); the 2026-12-03 and 2026-12-04 train upgrades the guest kernel from Linux 6.18.38 to 7.3.7, rebases the OpenVMM pin onto microVM v9.1 over upstream main with the packed-completion-notification, unicast ARP neighbor-probe, and Windows share-entry creator fixes pinned, and has CI measure an AMD performance series per backend, require Intel runners for the platform jobs, and split the Windows CLI tests in two shards; the 2026-11-08 train pinned OpenVMM's wait for a guest TSC offset within its bound (with the clock-design and roadmap documentation following) and measuring the nvx-rs host code the KVM microVM scenarios reach in CI.
+Main's train through 2026-12-08 adds test coverage for restore work and the discipline poll, names the bundled guests' contracts and boot tokens in the host, and refreshes the performance baselines, still with no stable release; the 2026-12-09 batch pins the OpenVMM base onto the reorganized microVM v10.0 over upstream main, adds namespace isolation to the guest execution launcher, and maps the OpenVMM roadmap onto that reorganization in a new doc.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -85,6 +85,8 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-05 - Volatile refresh: the daily prerelease train advanced to 2026-12-05 with three cuts (the guest agent's agent client, a failed exec cancelling the workload it abandons, agent state checked before mapping validation, the OpenVMM pin restoring virtio queue settings, and processor timekeeping test coverage), with the repository pushed 2026-12-05.
 - 2026-12-08 - Volatile refresh: the daily prerelease train advanced to 2026-12-08 (two cuts that day) with no stable release, main's train adding restore-work and discipline-poll test coverage, named bundled-guest contracts and boot tokens, and refreshed performance baselines, and the repository pushed 2026-12-08.
 - 2026-12-09 - Volatile refresh: the agent-workload scenario work merged (an example running a workload in a cold VM with the agent client, the VM lifecycle test driven through the agent client, and the scenario added to CI) with performance baselines refreshed again, no stable release, and the repository pushed 2026-12-09.
+
+- 2026-12-10 - Volatile refresh: the dev prerelease train read at 2026-12-10 for its newest cut, the 2026-12-09 batch recorded (the OpenVMM pin moved onto the reorganized microVM v10.0, namespace isolation in the guest execution launcher, and the roadmap mapping doc), still with no stable release, and the repository pushed 2026-12-10.
 
 ## See also
 
