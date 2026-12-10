@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 260 open issues and pull requests (174 of them issues) with the last push on 2026-12-09 as of 2026-12-09, v1.0.9 (2026-11-30) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 266 open issues and pull requests (176 of them issues) with the last push on 2026-12-10 as of 2026-12-10, v1.0.10 (2026-12-10) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025
 
 v1.0.8 rebuilt the app's navigation around a slim left rail with Home, pinned Spaces, Settings, and the account, made Home the list of every Space and its Sessions with search across everything, and made the new conversation timeline the default, the agent's work presented as a readable task log, alongside a batch of community-reported bug fixes.
 v1.0.9 followed on 2026-11-30 as a system performance upgrade with no feature notes.
+v1.0.10 followed on 2026-12-10 as a dependability release: the Windows installer dropping from about 1.09 GB to about 500 MB by shipping the bundled Python runtime once instead of twice, first launches of a new version preparing that runtime in the background so the window keeps responding and sign-in works straight away, and update checks running while the app stays open.
 **The smallest community of the Cowork trio, and the launch thread matters: the "ranked top 1 on GAIA benchmark" claim referred to the predecessor project OWL, the founder acknowledged it, and 1-karma accounts posted praise.**
 
 ## Strengths
@@ -99,6 +100,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-04 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread via Algolia, both Claude Cowork pages), v1.0.9 (2026-11-30) confirmed still the latest release, the Free card's 16-supported-models line, the paid tiers (Plus $19.99, Pro $99.99), the 7-day trials, the annual toggle marked 2 months free, and Teams coming soon unchanged, the GAIA-correction thread intact, the "Claude Cowork is now just Claude" wording re-attributed from the help center to the product page (the help center now describes the new Claude experience combining chat and Cowork), and SGLang dropped from the local-model line the README no longer names.
 - 2026-12-08 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
+- 2026-12-10 - Recorded v1.0.10 (2026-12-10: the Windows installer halved by shipping the bundled Python runtime once, background runtime preparation on a new version's first launch, and update checks while the app stays open), and refreshed the open issue count and the last push date.
 
 ## See also
 

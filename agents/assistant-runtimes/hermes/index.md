@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-09 pushed that day with 54,795 open issues and pull requests (20,415 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-10 pushed that day with 55,091 open issues and pull requests (20,584 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -71,6 +71,7 @@ Or bring your own provider keys, with serverless backends billed by the platform
 - [NanoClaw](../nanoclaw/index.md): the auditable minimalists' pick; Hermes is the opposite trade, a lot of machinery you must trust.
 - [Paperclip](../../control-planes/paperclip/index.md): if Hermes is an employee, Paperclip is the company that would manage several of them.
 - [oh-my-hermes](https://github.com/rlaope/oh-my-hermes): an unaffiliated MIT operating layer on Hermes Agent (created 2026-06-03, 6,356 stars and 524 forks as of 2026-12-04, v5.0.3 released 2026-12-04) that runs a coworker with its own skill and model on each lane of a `/dag-ulw` graph run over Hermes' gateway, with its own `omh` TUI and the omher desktop app, and states that it never patches or replaces Hermes; zero Hacker News stories as of 2026-12-04 keeps it a fold here rather than a note, reopening as its own note on independent coverage.
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent): an unaffiliated Rust port of Hermes Agent (created 2026-11-09, 530 stars and 14 forks as of 2026-12-10, v0.22.0 released 2026-11-24) that installs as Rust binaries with no Python or Node.js runtime and states functional parity with Hermes as its goal; its LICENSE is the MIT text with a fork-contributions-only qualifier, which is why GitHub's license API asserts no license; an Algolia story search for the name returns only unrelated threads as of 2026-12-10, so it stays a fold here rather than a note, reopening as its own note on independent coverage.
 
 ## Bottom line
 
@@ -109,6 +110,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-04 - Folded oh-my-hermes (rlaope/oh-my-hermes, an unaffiliated MIT operating layer on Hermes with parallel per-lane coworkers, its own TUI, and a desktop app) into Compared to under the derivatives-and-clients ruling, with zero Hacker News stories as of 2026-12-04.
 - 2026-12-08 - Refreshed the open issue count and the last push date (v0.23.6 still the latest release).
 - 2026-12-09 - Recorded v1.0.0, "The Olympus Release" (2026-12-08: the redesigned Desktop and Webapp, login autostart, crash-resuming subagents, cross-computer group chats, the plugin catalog near-tripled to over 2,900 entries, and the curated notes deferred since v0.23.1 finally delivered), settled the license reading against the repository's LICENSE file (MIT plus the fork notice behind GitHub's no-license assertion), and refreshed the issue counts.
+- 2026-12-10 - Folded Reformed Agent (yungSNAT/reformed-agent, an unaffiliated Rust port of Hermes with no Python or Node.js runtime, MIT with a fork-contributions-only qualifier behind GitHub's no-license assertion) into Compared to under the derivatives-and-clients ruling, with only unrelated Hacker News matches as of 2026-12-10, and refreshed the issue counts.
 
 ## See also
 
@@ -131,3 +133,5 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - https://news.ycombinator.com/item?id=49318128 - the 28-point Grafana observability integration
 - https://github.com/Adolanium/hermes-gadget-sdk - the community ESP32 voice-and-text gadget SDK (302 stars as of 2026-10-07)
 - https://raw.githubusercontent.com/rlaope/oh-my-hermes/HEAD/README.md - the oh-my-hermes README: the operating-layer framing, the per-lane coworkers on `/dag-ulw` graph runs, the `omh` TUI on Hermes' gateway, and the omher desktop app
+- https://raw.githubusercontent.com/yungSNAT/reformed-agent/HEAD/README.md - the Reformed Agent README: the Rust-port framing, the no-Python-or-Node install, and the functional-parity goal
+- https://raw.githubusercontent.com/yungSNAT/reformed-agent/HEAD/LICENSE - the Reformed Agent LICENSE: the MIT text with the fork-contributions-only qualifier behind GitHub's no-license assertion
