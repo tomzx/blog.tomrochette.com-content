@@ -1,7 +1,7 @@
 ---
 title: Avante.nvim
 created: 2026-10-13
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, neovim, editor-agent]
 readability: 3
@@ -81,6 +81,7 @@ Not for team governance needs, scheduled or cloud execution, or anyone unwilling
 - 2026-12-03 - Refreshed the push date to 2026-12-02 (the default branch's HEAD commit), with v0.5.0 (published 2026-10-31) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Refreshed the push date to 2026-12-05 (the default branch's HEAD commit), with v0.5.0 (published October 31) still the newest release on the feed, against the GitHub API.
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v0.5.0 still the newest release on the feed.
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): v0.5.0 remains the newest tag on the feed (v0.4.8 and v0.4.7 behind it, per the GitHub API), the README re-read still carrying the Neovim 0.12+ floor, and the push date unchanged at 2026-12-08.
 
 ## See also
 

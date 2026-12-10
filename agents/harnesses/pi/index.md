@@ -48,7 +48,7 @@ Two pi-based distributions surfaced by the 2026-11-29 scan stay ecosystem eviden
 
 ## Cautions
 
-- No sandbox: the README says it runs with full user permissions, and isolation is your job (containers, micro-VMs), which was the most contested point in its Hacker News thread.
+- No sandbox: the author's write-up says it runs on your filesystem and executes commands without permission checks or safety rails, and isolation is your job (containers, micro-VMs), which was the most contested point in its Hacker News thread.
 - Opinionated omissions remain policy, but the list shrank: v0.99.0 (September 29, 2026) shipped codemode, tool search, and MCP as built-in extensions (stdio and streamable HTTP with OAuth, configured from `mcp.json`, managed with `/mcp`, and disable-able per project), so the no-MCP stance this note recorded for a year no longer holds; subagents, plan mode, and built-in todos are still extension territory.
 - Contribution gatekeeping: new contributors' issues and PRs are auto-closed by default, and the author is explicit about dictatorial scope control.
 - 84 minor versions in a year means real breakage risk, and the name is nearly unsearchable.
@@ -95,8 +95,8 @@ Not for teams wanting turnkey guardrails, MCP-centric stacks, or a stable API su
 - 2026-12-04 - Recorded the v1.8.0 release (published December 3): the stateless MCP 2026-07-28 revision, an mcp.json schema, unloaded llama.cpp models in `/model`, OpenRouter image models in codemode, and `pi.appendUsage()` for extensions.
 - 2026-12-05 - Refreshed the push date to 2026-12-05 (the default branch's HEAD commit), with v1.8.0 (published December 3) still the newest release on the feed, against the GitHub API.
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v1.8.0 still the newest release on the feed.
-
 - 2026-12-10 - Recorded the v1.9.0 release (published December 9): Google AI Ultra plan sign-in through `/login google-ai-ultra` bringing Gemini 4 Hydrogen, Neon, Carbon, and Gemini 3.5 Flash-Lite on the plan's monthly allowance, and a codemode `api()` lookup for namespaces and tools with a shorter description; the default branch pushed 2026-12-10.
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): v1.9.0 confirmed the newest release on the feed, and the slimmed README no longer carries the permissions sentence, so the no-sandbox caution now cites the author's write-up fetched this run; repaired the blank line that had split the Changes list.
 
 ## See also
 
@@ -111,7 +111,7 @@ Not for teams wanting turnkey guardrails, MCP-centric stacks, or a stable API su
 - https://github.com/earendil-works/pi/releases - the release train behind the Status section (verified via the GitHub API)
 - https://raw.githubusercontent.com/earendil-works/pi/HEAD/packages/coding-agent/README.md - install, providers, four modes, philosophy
 - https://pi.dev - positioning, extension model, and the list of features deliberately not built
-- https://mariozechner.at/posts/2025-11-30-pi-coding-agent/ - the author's rationale for the minimal prompt and YOLO default
+- https://mariozechner.at/posts/2025-11-30-pi-coding-agent/ - the author's rationale for the minimal prompt and YOLO default, and the no-sandbox caution's evidence (full filesystem access, commands without permission checks or safety rails, re-read 2026-12-10 after the README dropped its permissions sentence)
 - https://news.ycombinator.com/item?id=46844822 - the 421-point thread with pushback on the security posture
 - https://earendil.com/posts/pi-durable/ - the Pi Durable announcement grounding the durable-framework addition
 - https://github.com/Dicklesworthstone/pi_agent_rust - the Rust port, the largest of the reimplementation wave

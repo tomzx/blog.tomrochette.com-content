@@ -1,7 +1,7 @@
 ---
 title: Kilo Code
 created: 2026-08-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, vscode, byok]
 readability: 3
@@ -57,7 +57,7 @@ Free and open source for individuals; model usage is billed separately via your 
 Teams: $15/user/month adding shared agent modes, analytics, centralized billing, and shared BYOK.
 Enterprise: custom SSO/OIDC/SCIM, audit logs, private gateway, SLAs.
 Costs split three ways (platform plan, AI inference, cloud compute), quoted separately.
-Kilo Pass, an optional monthly credit subscription (Starter $19, Pro $49, Expert $199) with up to 50% bonus credits, now sits alongside pay-as-you-go Kilo Gateway on the pricing page, as of 2026-10-11 (re-verified unchanged).
+Kilo Pass, an optional monthly credit subscription (Starter $19, Pro $49, Expert $199) with up to 50% bonus credits, now sits alongside pay-as-you-go Kilo Gateway on the pricing page, as of 2026-10-11 (re-verified unchanged, most recently 2026-12-10).
 
 ## Price history
 
@@ -109,6 +109,7 @@ Not for teams needing a stable multi-year vendor story right now, because owners
 - 2026-12-03 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit), with v7.8.40 (published 2026-11-27) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Refreshed the push date to 2026-12-05 (the default branch's HEAD commit), with v7.8.40 (published November 27) still the newest stable release on the feed, against the GitHub API.
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v7.8.40 still the newest release on the feed.
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the prerelease train ran to v7.8.44 (December 6) and the JetBrains candidate train to v7.2.1-rc.14 (December 3) behind the unchanged v7.8.40 (November 27) and jetbrains/v7.1.12 (October 22) stables, each tag's prerelease flag checked per the newest-stable rule; the pricing page re-verified unchanged (Teams $15, Kilo Pass Starter $19, Pro $49, Expert $199).
 
 ## See also
 
@@ -120,7 +121,7 @@ Not for teams needing a stable multi-year vendor story right now, because owners
 ## References
 
 - https://github.com/Kilo-Org/kilocode - repository scale, license, description as of 2026-10-17
-- https://kilo.ai/pricing - tiers, Kilo Pass, credit model, and the Anaconda acquisition banner, as of 2026-10-12 (re-verified unchanged)
+- https://kilo.ai/pricing - tiers, Kilo Pass, credit model, and the Anaconda acquisition banner, as of 2026-10-12 (re-verified unchanged, most recently 2026-12-10)
 - https://www.anaconda.com/press/agent-swarms-red-team-agents-ai-dev-factory - the October 6, 2026 AI Dev Factory announcement naming Kilo the primary AI workspace and launching Kilo Desktop
 - https://www.anaconda.com/blog/anaconda-acquires-kilo-code - the acquisition announcement primary source
 - https://news.ycombinator.com/item?id=43483802 - the launch-era community record (98 points)

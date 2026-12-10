@@ -1,7 +1,7 @@
 ---
 title: "Exo"
 created: 2026-09-05
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agent, self-improvement, agent-hosting, rust, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The first-year product, the self-modifying harness with an append-only event log
 
 **Pivoted: the self-modifying harness the note first profiled is archived as "Earlier Exo", and the active project is a harness-agnostic agent hosting runtime.**
 The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, and CLI cancellation preserved across turn setup (GitHub API, as of 2026-12-05, on a repo created 2026-05-20, pushed 2026-12-10 on the default branch (GitHub API, as of 2026-12-10), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
-Still no tagged releases as of 2026-11-20.
+Still no tagged releases as of 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=exoharness/exo&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 - 2026-12-04 - Rotation re-verification, every cited reference live: pushed 2026-11-30 with no releases on the feed and the license still MIT, against the GitHub API.
 - 2026-12-05 - Refreshed the push date to 2026-12-05 (the default branch's HEAD commit), with no releases on the feed, against the GitHub API.
 - 2026-12-07 - Refreshed the push date to 2026-12-06 (GitHub API), with the releases feed still empty.
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed remains empty, the docs' Earlier Exo archive re-confirmed, and the FrontierHarness v1.1 board re-read unchanged (53.3 percent pass, $1.05 effective cost per pass, board generated 2026-08-22); the push date stands at 2026-12-10.
 
 ## See also
 
@@ -96,8 +97,8 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 ## References
 
 - https://github.com/exoharness/exo - repository, license, architecture, and setup requirements
-- https://exoharness.ai/docs - the docs pitching the hosting runtime, the markdown agent model, the Omnigent comparison, and the "Earlier Exo" archive section naming the self-evolution harness a previous iteration (fetched 2026-11-16)
+- https://exoharness.ai/docs - the docs pitching the hosting runtime, the markdown agent model, the Omnigent comparison, and the "Earlier Exo" archive section naming the self-evolution harness a previous iteration (fetched 2026-12-10)
 - https://github.com/exoharness/exo/blob/main/examples/self-improving-agent/docs/RSI.md - the recursive self improvement design document of the archived iteration (moved from docs/ in the repository restructure)
 - https://frontierharness.org - the independent cost and pass-rate measurements
-- https://frontierharness.org/leaderboard/eval-data.json - the v1.1 board data re-read 2026-11-16: exo at 53.3 percent pass and $1.05 effective cost per pass, first of the field, against Claude Code's $18.34 (the 2026-08-22 run, Kimi K3, nine harnesses)
+- https://frontierharness.org/leaderboard/eval-data.json - the v1.1 board data re-read 2026-11-16 and 2026-12-10: exo at 53.3 percent pass and $1.05 effective cost per pass, first of the field, against Claude Code's $18.34 (the 2026-08-22 run, Kimi K3, nine harnesses)
 - https://hn.algolia.com/api/v1/items/49430143 - the larger of the two HN threads, cited as the thin-footprint signal

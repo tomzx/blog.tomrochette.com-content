@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -23,10 +23,10 @@ Providers are your choice: Anthropic, OpenAI, Google, Grok, DeepSeek, OpenRouter
 
 ## Status
 
-Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks and 6 open issues, pushed 2026-12-10 (GitHub API, as of 2026-12-10), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
+Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks, 54 open issues, and a push date of 2026-12-10 (GitHub API, as of 2026-12-10), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
 Bootstrap-funded by its author, with a managed cloud (gptme.ai, early access) that bills usage-based credits.
 PyPI downloads run about 22,900 per month as of 2026-12-05 (22,906 in the API's last-month window, up from the 21,498 read on 2026-11-22 and down from the 32,174 read on 2026-10-13), modest next to this category's mass-market members.
-**The governance curiosity is the contributor table: the top contributor is TimeToBuildBob, the project's own autonomous agent, at 2,969 contributions against the author's 1,977 as of 2026-11-22.**
+**The governance curiosity is the contributor table: the top contributor is TimeToBuildBob, the project's own autonomous agent, at 3,421 contributions against the author's 1,992 as of 2026-12-10.**
 The newest stable is v0.39.0 (published December 2, its changelog listing 5 features and 75 fixes: `--profile agent` exposing `ask_model` and `search_chats` for coding-agent clients over MCP, gateway mode for realtime voice, a warning when an unterminated heredoc drops code blocks, `turn.blocked` as a script hook event beside a `TURN_BLOCKED` observation event for attention notifications, and fixes bounding agent-profile tools in time and spend and closing shell credential-dump and secret-reach bypasses), after v0.38.0 (published November 29, its changelog listing 22 features, from the file-size ratchet enabled for pre-commit out of gptme-contrib (#5364) to the server-managed realtime voice (#5299) and ACP session-cancel (#5176) work recorded on November 29 as unreleased), with the dev pre-release train continuing to v0.38.1.dev20261201 (December 1); before it, the dev pre-release train reached v0.37.1.dev20261126 (published November 26, after dev20261123) behind v0.37.0, and its changelog and the default branch's late-November titles carried server hardening: raw workspace and conversation files served to the browser sandboxed (#5222), untyped and `+xml` preview responses sandboxed (#5134), and `slash export` made terminal-only (#5339).
 
 <picture>
@@ -84,6 +84,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-04 - Rotation re-verification, every cited reference live: the push date refreshed to 2026-12-04 (the default branch's HEAD commit), with v0.39.0 still the newest stable and a v0.39.1.dev20261204 pre-release on the feed, against the GitHub API.
 - 2026-12-05 - Completed the per-claim re-read of Cautions and Pricing on pages fetched this run (the Show HN threads at 5, 5, and 1 points, the README's August 2024 Show HN link still answering 404, the cloud docs' early-access credits wording, and v0.33.0's Docker and Wasmtime sandboxes all holding), and refreshed the monthly PyPI figure to 22,906 (from 21,498).
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v0.39.0 still the newest release on the feed.
+- 2026-12-10 - Rotation re-verification: every cited reference live except the four GitHub API URLs, which answered the unauthenticated rate limit and were re-read through the authenticated API (repo metadata, releases, contributors, README); refreshed the open-issue count to 54 and the contributor counts (TimeToBuildBob 3,421 against the author's 1,992, order unchanged), repointed the Bob track-record claim from the alternatives page to the README that carries it, and stamped the releases annotation at the stable v0.39.0 (December 2).
 
 ## See also
 
@@ -95,12 +96,12 @@ Not for teams needing a large independent community, published hosted pricing, o
 
 ## References
 
-- https://api.github.com/repos/gptme/gptme - repository metadata: MIT license, 4,448 stars, forks, push and creation dates (as of 2026-10-13, re-verified 2026-11-16)
-- https://api.github.com/repos/gptme/gptme/readme - the README: tools table, plugins/skills/lessons/hooks, MCP and ACP, cross-harness memory, provider list, and the news timeline back to the March 2023 first commit
-- https://gptme.org/docs/alternatives.html - the project's own positioning: coding-agent and persistent-agent comparison tables, bootstrap funding, first-commit dates for gptme and aider, and the Bob track-record claim
+- https://api.github.com/repos/gptme/gptme - repository metadata: MIT license, 4,448 stars, forks, push and creation dates (as of 2026-10-13, re-verified 2026-12-10)
+- https://api.github.com/repos/gptme/gptme/readme - the README: tools table, plugins/skills/lessons/hooks, MCP and ACP, cross-harness memory, provider list, the Bob track-record claim (5,000+ merged pull requests), and the news timeline back to the March 2023 first commit (re-read 2026-12-10 through the authenticated API)
+- https://gptme.org/docs/alternatives.html - the project's own positioning: coding-agent and persistent-agent comparison tables, bootstrap funding, and first-commit dates for gptme and aider
 - https://gptme.org/docs/arewetiny.html - the small-by-design policy with startup-time and lines-of-code benchmarks
 - https://gptme.org/docs/cloud.html - the gptme.ai managed service: early access, usage-based credits, GitHub integration
-- https://api.github.com/repos/gptme/gptme/releases?per_page=5 - the weekly dev pre-release train and the stable v0.37.0 stamp (November 15, 2026)
+- https://api.github.com/repos/gptme/gptme/releases?per_page=5 - the weekly dev pre-release train and the stable v0.39.0 stamp (December 2, 2026)
 - https://pypistats.org/api/packages/gptme/recent - the last-month download figure (22,906 as of 2026-12-05, up from the 21,498 read on 2026-11-22 and down from the 32,174 read on 2026-10-13)
-- https://api.github.com/repos/gptme/gptme/contributors?per_page=5 - the contributor table with TimeToBuildBob (the autonomous agent) first at 2,626 (as of 2026-10-25, re-verified 2026-11-22 at 2,969)
+- https://api.github.com/repos/gptme/gptme/contributors?per_page=5 - the contributor table with TimeToBuildBob (the autonomous agent) first at 2,626 (as of 2026-10-25, re-verified 2026-12-10 at 3,421)
 - https://hn.algolia.com/api/v1/search?query=gptme&tags=story - the thin independent-discussion record: Show HN threads at 5 (2023), 5 (2024), and 1 (2025) points
