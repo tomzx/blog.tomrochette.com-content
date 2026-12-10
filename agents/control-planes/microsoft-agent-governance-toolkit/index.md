@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It is published under the Microsoft organization, but the team states an intent 
 
 ## Status
 
-Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 196 open issues and pull requests (66 issues by the search API) as of 2026-12-07 and the default branch's latest commit on 2026-12-08 (a dependency bump), the 2026-12-04 and 12-07 repository pushes having landed off main (an agent-os fix passing OpenAI Agents tool arguments to policy, after dependency bumps), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
+Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 175 open issues and pull requests (63 issues and 112 pull requests by the search API) as of 2026-12-10 and the default branch's latest commit on 2026-12-10 (an agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563, after the 2026-12-08 dependency bump), the 2026-12-04 and 12-07 repository pushes having landed off main (an agent-os fix passing OpenAI Agents tool arguments to policy, after dependency bumps), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&theme=dark&legend=top-left" />

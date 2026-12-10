@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 6 open issues and pull requests (3 issues by the search API) as of 2026-12-07, 12 contributors, created 2026-02-08, pushed 2026-12-09 (its newest default-branch commit dated 2026-12-08, a proxy fix stopping the error log flooding with non-errors, #2395, after the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 8 open issues and pull requests (3 issues and 5 pull requests by the search API) as of 2026-12-10, 12 contributors, created 2026-02-08, pushed 2026-12-10 (its newest default-branch commit dated 2026-12-09, an egress_proxy parent and MCP --child-proxy helper, #2398, after the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, and the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />

@@ -3,7 +3,7 @@ category: control-planes
 generated: 2026-12-10
 mapped_sources:
   - repo: agentrust-io/awesome-ai-governance
-    last_checked: 2026-12-09
+    last_checked: 2026-12-10
 # 40 most recent digest lines here (206 older ones stay in agents/standing-decisions.md; grep it for control-planes or a member slug before deciding)
 digest_lines:
   - "- 2026-12-09 | cross-category | a below-band candidate whose only footprint is maker-led coverage plus one thin third-party piece holds under the 100 to 751 coverage hold until it crosses the band or gains independent coverage | vercel/board 556 stars (2026-12-09) held on the maker's 10-point Show HN of 2026-11-19, Vercel's own 4-point introduction, and one 1-point third-party piece, coordination messaging of orchestration kind"

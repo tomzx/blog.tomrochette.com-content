@@ -1,7 +1,7 @@
 ---
 title: Agent Control
 created: 2026-10-05
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, runtime-governance, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The vendor changed hands mid-train: Cisco announced its intent to acquire Galile
 
 ## Status
 
-Active and young: 327 stars, 55 forks, and 20 contributors as of 2026-10-14, with 50 open issues as of 2026-12-03, created 2026-01-30, and a fast release train (v8.12.0 on 2026-10-09, v8.13.0 on 2026-10-13, v8.14.0 on 2026-10-19, v8.15.0 on 2026-10-23, v8.16.0 on 2026-11-20, v8.17.0 on 2026-11-20, mirrored by agent-control-sdk 8.15.0 on PyPI and the npm agent-control package moving to 3.6.0); the default branch's newest commit is on 2026-12-07 (a server fix validating control-binding targets and runtime token exchange locally, SAO-21395), with the 2026-11-20 v8.17.0 release commit and the 2026-11-05 pre-release fixes behind it and the 2026-11-09 through 2026-12-08 repo-level pushes side branches. The ownership moved to Cisco and Splunk after the May 2026 Galileo acquisition, and the launch post's galileo.ai URL now redirects to the Splunk Agent Observability product page (a 403 to a browser user agent this run, 200 to a plain fetch), and the Cisco and Splunk acquisition and product pages answer the same way.
+Active and young: 327 stars, 55 forks, and 20 contributors as of 2026-10-14, with 51 open issues and pull requests (21 issues and 30 pull requests by the search API) as of 2026-12-10, created 2026-01-30, and a fast release train (v8.12.0 on 2026-10-09, v8.13.0 on 2026-10-13, v8.14.0 on 2026-10-19, v8.15.0 on 2026-10-23, v8.16.0 on 2026-11-20, v8.17.0 on 2026-11-20, mirrored by agent-control-sdk 8.17.0 on PyPI and the npm agent-control package at 3.6.0); the default branch's newest commit is on 2026-12-07 (a server fix validating control-binding targets and runtime token exchange locally, SAO-21395), with the 2026-11-20 v8.17.0 release commit and the 2026-11-05 pre-release fixes behind it and the 2026-11-09 through 2026-12-10 repo-level pushes side branches. The ownership moved to Cisco and Splunk after the May 2026 Galileo acquisition, and the launch post's galileo.ai URL now redirects to the Splunk Agent Observability product page (a 403 to a browser user agent this run, 200 to a plain fetch), and the Cisco and Splunk acquisition and product pages answer the same way.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentcontrol/agent-control&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ Not for local-first or latency-critical enforcement, and not for anyone who need
 - 2026-11-22 - Release train moved to v8.17.0 (published 2026-11-20): an evaluator runtime-URL revert (#306) beside the release chore that moves the npm agent-control package from 3.5.0 to 3.6.0 with the ts-sdk-v3.6.0 tag; the counters holding (50 open issues).
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched, with the launch post, the Cisco acquisition page, and the two Splunk pages answering 403 to a browser user agent and 200 to a plain fetch (the launch post still redirecting to the Splunk Agent Observability page) and The New Stack coverage serving this run after its earlier site-wide wall; the release train holding at v8.17.0 with agent-control-sdk at 8.17.0 on PyPI and npm holding at 3.6.0, the default branch's latest push still 2026-11-20 with the 2026-11-25 repo-level push a side branch, the launch thread still 2 points with zero comments, and the README's insecure-defaults warning unchanged; the counters refreshed (49 open issues).
 - 2026-12-03 - No release past v8.17.0 with the default branch's newest commit still the v8.17.0 release commit of 2026-11-20 (the 2026-12-03 repository push landing off main); the counters refreshed (50 open issues as of 2026-12-03).
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched, all live (the launch post still redirecting to the Splunk Agent Observability page, the Cisco and Splunk acquisition pages 403 to this run's fetcher as documented, and The New Stack coverage 403 again after serving on 2026-11-29, its last full read); the train holding at v8.17.0 with agent-control-sdk verified at 8.17.0 on PyPI and npm at 3.6.0, correcting the Status line that still read 8.15.0; the counters refreshed by type (21 open issues and 30 open pull requests as of 2026-12-10) with the repo-level pushes running through 2026-12-10, all side branches.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Autoloop
 created: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, scheduling, approvals, event-sourcing, cli-agents, open-source]
 readability: 3
@@ -24,8 +24,8 @@ It is made by KKKKhazix (the copyright line reads 数字生命卡兹克), docume
 
 ## Status
 
-Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-09, and v1.12.2 (2026-12-09) the latest of 46 releases since v1.0.0 (2026-11-03), with v1.12.1 (2026-12-08, the kernel reading a Codex usage-limit error's recovery time and holding that agent's dispatch until it passes, one notification card instead of hourly failed rounds) and v1.12.2 (2026-12-09, an agent in rules.json able to name fallback agents that take its work while it is limited, each fallback running with its own permissions, model, and program) shipping limit-aware dispatch after v1.12.0 (2026-12-07).
-Issues read 1 open as of 2026-12-09 by the search API, with 1 open pull request beside them (0 issues and 5 pull requests on 2026-12-07).
+Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-10, and v1.12.3 (2026-12-10, install and update scripts recognizing SSH and no-.git clone URLs as official so release-following keeps working, beside a delivery-plugin fix that stops re-requesting reruns for checks that failed only while waiting) the latest of 47 releases since v1.0.0 (2026-11-03), with v1.12.1 (2026-12-08, the kernel reading a Codex usage-limit error's recovery time and holding that agent's dispatch until it passes, one notification card instead of hourly failed rounds) and v1.12.2 (2026-12-09, an agent in rules.json able to name fallback agents that take its work while it is limited, each fallback running with its own permissions, model, and program) shipping limit-aware dispatch after v1.12.0 (2026-12-07).
+Issues read 1 open as of 2026-12-10 by the search API, with no open pull request beside them (0 issues and 5 pull requests on 2026-12-07).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KKKKhazix/agent-autoloop&type=date&theme=dark&legend=top-left" />

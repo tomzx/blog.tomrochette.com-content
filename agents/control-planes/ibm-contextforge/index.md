@@ -1,7 +1,7 @@
 ---
 title: IBM ContextForge
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025
 
 ## Status
 
-Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,070 open issues and pull requests (779 issues by the search API) as of 2026-12-07 and the default branch's newest commit on 2026-12-08 (a fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.2 published 2026-11-25 on GitHub and PyPI in step, following v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
+Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,114 open issues and pull requests (797 issues and 317 pull requests by the search API) as of 2026-12-10 and the default branch's newest commit on 2026-12-09 (the v1.1.3 release merge, #7883, after the 2026-12-08 fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.3 (2026-12-09: A2A Agent Card refresh gaining pending, apply, and reject steps, role management gated behind an admin.user_management permission, restricted tokens barred from platform administration, tools bound to a gateway now requiring gateway ownership, and API token lifecycle rules hardened) published on GitHub and PyPI in step at 1.1.3, following v1.1.2 (2026-11-25) and v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
 v1.1.0 moves MCP protocol negotiation to the modern protocol by default, ships a redesigned web UI, federated completions, catalog pagination, and MCP Origin/Host transport security enforcement, consolidating 69 pull requests; v1.1.1 adds token exchange delegation with Admin UI support, CEL tool validation policies, A2A /v1 task and agent card routes, and upstream progress plus security hardening; v1.1.2 covers 78 pull requests: MCP `subscriptions/listen` streams for catalog and resource changes, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing for gateway and REST tool requests, Redis Cluster support, tool response filters moved to CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation.
 
 <picture>
@@ -83,6 +83,7 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com URLs read through the authenticated API after the anonymous check hit its hourly quota), v1.1.2 confirmed on the releases page with PyPI in step, the commits since 2026-11-27 adding no release; the counters refreshed (1,042 open issues and pull requests, pushed 2026-12-01).
 - 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and live (the README's 7,000-plus tests and arm64 note, the launch post's Elite Support line, the TrueFoundry comparison, PyPI, and the api.github.com URLs read through the authenticated API), v1.1.2 confirmed as the latest release with PyPI in step at 1.1.2, and the default branch's unreleased work since 2026-11-30 (holding a changed A2A Agent Card as pending until applied, A2A plugin-binding and OIDC discovery fixes, form hardening, and observability tracing fixes, newest main commit 8cd35d5 on 2026-12-02 with the repository-level push of 2026-12-03 landing off main); the counters refreshed (1,038 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - No release past v1.1.2 and the default branch unchanged since the 2026-12-04 chore commit (#5935); the repository pushed 2026-12-06 off it, and the open counters moved to 1,070 issues and pull requests, 779 of them issues.
+- 2026-12-10 - Release train moved to v1.1.3 (2026-12-09) with PyPI in step at 1.1.3: A2A Agent Card refresh with pending, apply, and reject steps, role management gated behind an admin.user_management permission, restricted tokens barred from platform administration, gateway-ownership checks on bound tools, and hardened API token lifecycle rules; the counters refreshed (797 open issues and 317 open pull requests).
 
 ## See also
 

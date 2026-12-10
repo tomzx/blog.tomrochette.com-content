@@ -1,7 +1,7 @@
 ---
 title: Vestige
 created: 2026-10-17
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, memory, open-source, llm=glm-5.4]
 readability: 3
@@ -29,7 +29,7 @@ The single-maintainer paid tier, Vestige Operator, is a closed archive sold once
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 27 open issues as of 2026-12-09 (3 as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further, 235 as of 2026-11-15), created 2026-01-25, with v7.2.0 (2026-12-09: mandatory DecisionWhy rationale with offline counterfactual blocking against previously rejected alternatives, nine external-audit bypasses closed with SubagentStop quarantine wired across the 24 runtime adapters, zero-nudge hard gates, and an optional loopback-only Vestige-SEED v3.0 guard provider, beside the Gendlin Focusing loop and Pantheon chassis naming) the latest tagged release after v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades), and the default branch's latest commit on 2026-12-09.
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 27 open issues and no open pull requests as of 2026-12-10 (3 as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further, 235 as of 2026-11-15), created 2026-01-25, with v7.2.1 (2026-12-10, forensic hardening unifying the four gates across embedded quote and backslash breakouts and invisible-Unicode smuggling, beside Strata checkpoint crash-recovery fixes) the latest tagged release after v7.2.0 (2026-12-09: mandatory DecisionWhy rationale with offline counterfactual blocking against previously rejected alternatives, nine external-audit bypasses closed with SubagentStop quarantine wired across the 24 runtime adapters, zero-nudge hard gates, and an optional loopback-only Vestige-SEED v3.0 guard provider, beside the Gendlin Focusing loop and Pantheon chassis naming), after v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades), and the default branch's latest commit on 2026-12-10 (the v7.2.1 release prep).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,7 @@ Not for org-scale governance (that is a control plane, not a workstation gate), 
 - 2026-12-01 - v7.1.0 (2026-11-29) replaced the per-call Python hook subprocesses with the standalone `vestige-hook` native Rust binary across all 24 host hook integrations (hook preflight and `memory_hook` latency cut 3.6 to 19.3 times per the changelog), the README was rewritten as a memory-server page with the firewall framing gone, and the operator-lite README that carried the 42-rule table and the replay command was removed from the default branch, so the gate description now follows docs/REFERENCE.md (Operator Lite 0.3.10 with 30 rules, the 102-rule Operator gate) and the vestige-init README; the dead citation replaced, the releases reference moved to v7.1.0, and the default branch's latest commit now 2026-11-30.
 - 2026-12-03 - No release past v7.1.0; the default branch pushed 2026-12-03 with the registry manifests, GitHub Marketplace action descriptions, README copy, and llms.txt updated for the v7 line; the counters refreshed (4 open issues as of 2026-12-03).
 - 2026-12-09 - v7.2.0 (2026-12-09) lands mandatory DecisionWhy with offline counterfactual blocking of previously rejected alternatives, closes nine audit bypasses, wires SubagentStop quarantine across the runtime adapters, and ships zero-nudge hard gates beside an optional SEED guard provider; enforcement surface grows again, the seat stays with the fit watch open, and the counters refreshed (27 open issues, pushed 2026-12-09).
+- 2026-12-10 - v7.2.1 (2026-12-10) hardens the four gates against embedded quote and backslash breakouts and invisible-Unicode smuggling and fixes Strata checkpoint crash recovery; the counters refreshed (27 open issues, no open pull requests, pushed 2026-12-10).
 
 ## See also
 

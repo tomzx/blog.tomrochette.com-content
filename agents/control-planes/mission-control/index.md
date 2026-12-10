@@ -1,7 +1,7 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 24 open issues and pull requests (10 issues by the search API) as of 2026-12-07, created 2026-02-13, with the default branch's latest commit on 2026-12-07 (a js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.4.0 (2026-12-05) the latest tagged release, a security and maintenance release fixing seven advisories reported through private vulnerability reporting (path confinement, agent-key self-access, strict-workspace isolation, docs path handling, MCP path encoding, and webhook destination checks) that names every version up to and including 2.3.0 as affected, with docker-compose binding to 127.0.0.1 by default.
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 27 open issues and pull requests (11 issues and 16 pull requests by the search API) as of 2026-12-10, created 2026-02-13, with the default branch's latest commit on 2026-12-07 (a js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.4.0 (2026-12-05) the latest tagged release, a security and maintenance release fixing seven advisories reported through private vulnerability reporting (path confinement, agent-key self-access, strict-workspace isolation, docs path handling, MCP path encoding, and webhook destination checks) that names every version up to and including 2.3.0 as affected, with docker-compose binding to 127.0.0.1 by default.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />

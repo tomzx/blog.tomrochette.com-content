@@ -1,7 +1,7 @@
 ---
 title: Code Atelier Governance SDK
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, audit-trail, postgres, human-in-the-loop]
 readability: 3
@@ -25,7 +25,7 @@ The vendor is Code Atelier, and the source lives at imleopereira/agentic-governa
 ## Status
 
 Dormant since July 2026 and essentially unadopted.
-The SDK is at version 0.7.3 with 11 PyPI releases, and the repository was created 2026-04-09 with its last source push on 2026-07-23, more than four months before this check (as of 2026-12-05).
+The SDK is at version 0.7.3 with 11 PyPI releases, and the repository was created 2026-04-09 with its last source push on 2026-07-23, more than four months before this check (as of 2026-12-10).
 The repository has 0 stars, 0 forks, and no description or topics, which is unusual for a project with a polished documentation site and a hosted platform bridge.
 
 <picture>
@@ -81,6 +81,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-11-15 - Full rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues, v0.7.3 with 11 releases, dormant since 2026-07-23 with the default branch's last commit still 2026-07-23), the changelog still holding the AGT recipe scaffolder notes, and the site's overview and quickstart pages serving with the Article 12 framing intact; no drift.
 - 2026-11-21 - Full rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues, v0.7.3 with 11 releases, dormant since 2026-07-23), the production-branch changelog still holding its unreleased halt-path and chain-verification notes, and the overview page's Article 12 banner still frozen at its June reading (62 days to a bind date now past); no drift.
 - 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and live (the chart URL 200 on a solo retry), the governance and quickstart pages and the repository and PyPI unchanged (v0.7.3 with 11 releases, 0 open issues, dormant since 2026-07-23), the production-branch changelog still holding its unreleased halt-path notes and the four fail-closed default flips of v0.6.2, and one correction: the Strengths claim of a self-approval prevention design was wrong, since the README and the v0.5.0 changelog entry state the SDK does not gate on approver identity, so the claim moved to Cautions as a limit.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23), the overview and quickstart pages still carrying the Article 12 framing; no drift.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 63 open issues as of 2026-12-05 and the last push on 2026-12-07 as of 2026-12-09 (the v0.1.148 candidate line at rc.8 on the default branch; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI in step at 0.1.147), repository created 2025-11-05 (the company organization in March 2025).
+Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 55 open issues and pull requests (38 issues and 17 pull requests by the search API) as of 2026-12-10 and the last push on 2026-12-07 as of 2026-12-10 (the v0.1.148 candidate line holding at rc.8 on the default branch; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI verified in step at 0.1.147 on 2026-12-10), repository created 2025-11-05 (the company organization in March 2025).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-11-22 - The candidate line holding at v0.1.147-rc.1 with PyPI verified in step at 0.1.146; the counters refreshed (39 open issues) with the default branch pushed 2026-11-21 on a docs-only README comparison section.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched, with medium.com serving 403 to a scripted fetch (a bot wall, not a dead page, so the citation stands) and the rest live (the repo, releases, and PyPI APIs, the site, the governance-policy docs, the about page, the pricing.md one-tier statement, and the zero-thread HN check); the candidate line ran from v0.1.147-rc.1 to rc.11 (2026-11-23) with PyPI verified holding at 0.1.146; the counters refreshed (42 open issues, pushed 2026-11-23).
 - 2026-12-03 - No release past v0.1.147; the default branch pushed 2026-12-02 with README changes repositioning the product as digital AI workers a company owns, a simpler architecture image, and a new product film; the counters refreshed (58 open issues as of 2026-12-03).
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live except the Medium writeup's standing 403 wall (citation stands, last read through a search excerpt); the train holding at v0.1.147 stable with the candidate line at rc.8 and PyPI verified in step at 0.1.147; the counters listed by type for the first time (38 open issues and 17 open pull requests as of 2026-12-10, against the 63 combined figure the earlier reads wrote as issues); no drift beyond the counters.
 
 ## See also
 
