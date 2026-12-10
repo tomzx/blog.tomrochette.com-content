@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -39,6 +39,7 @@ The founders told the launch thread that a hybrid inference cloud with per-token
 CLI 0.3.17 then published 2026-12-04, a patch attributing host-memory allocation and admission refusals on discrete GPUs to host staging instead of device memory and routing synchronous reclaim to the refusing store, so 0.3.17 is the latest stable release, with the repo pushed 2026-12-05 (as of 2026-12-05).
 The CLI train then ran 0.3.18 (2026-12-05, an executor yield-state guard and a paused decode pipeline while an open group class closes), 0.3.19 (2026-12-06, fused projection weights deduplicated and materialized at bind time over a shared native execution arena with reusable decode buffers), and 0.3.20 (2026-12-08, a magnitude-family-ergo crate and registry wiring for Ergo's 64-layer hybrid attention plus cross-backend gated post-norm residual, routed expert norm, and streamed plain-expansion routing kernels), so 0.3.20 is the latest stable release, with the repo pushed 2026-12-08 (as of 2026-12-08).
 The train then ran 0.3.21, 0.3.22, and 0.3.23 on 2026-12-09 (0.3.21 and 0.3.22 shipping the overnight Vulkan memory-model, CUDA stream-drain, and diagnostics work that landed on the default branch, 0.3.21 and 0.3.22's in-app update failures carrying troubleshooting docs with a recovery note, and 0.3.23 fixing the desktop updater's manual-redirect downloads in Electron so 302 responses no longer fail), so 0.3.23 is the latest stable release, with the repo pushed 2026-12-09 (as of 2026-12-09).
+The train then ran 0.3.24 (2026-12-09 late, a Linux discrete-CUDA bank_budget fix removing the stale CudaCtxTrack reserve tracker so competing GPU memory stops double-subtracting and dynamic bank growth returns on external frees, and a Desktop Chat cold-start flash and model-selector jitter fix) and 0.3.25 (2026-12-10, a SEARCH_VERSION bump to 48 invalidating the poisoned ReferenceFallback tuning cache records 0.3.20 through 0.3.23 wrote so affected users recover on upgrade without clearing the kernel cache, and a streamed HostTier starvation fix during active requests), so 0.3.25 is the latest stable release, with the repo pushed 2026-12-10 (as of 2026-12-10).
 The vendor's model catalog, unreadable to fetch helpers since 2026-11-27, rendered on 2026-12-05 as fifteen recommended rows each scored as a percentage of frontier, DeepSeek V4.1 Flash first at 67% and Nemotron 3.5 Bolt E4B last at 16%.
 
 ## Strengths
@@ -96,6 +97,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 - 2026-12-05 - Vendor pages rendered in a headless browser: the home page still carries none of the 92% and 19% benchmark figures or the 27% memory claim (a decode-speed chart caption and a benchmarks link in their place), and the model catalog reads as fifteen recommended rows scored as a percentage of frontier (DeepSeek V4.1 Flash 67% first, Nemotron 3.5 Bolt E4B 16% last), seven rows beyond the eight the 2026-11-27 fetch named; recorded in Status and on the two Reference lines.
 - 2026-12-08 - Release train refresh: CLI 0.3.18 (2026-12-05, an executor yield-state guard and a paused decode pipeline while an open group class closes), 0.3.19 (2026-12-06, fused projection weights deduplicated and materialized at bind time over a shared native execution arena with reusable decode buffers), and 0.3.20 (2026-12-08, a magnitude-family-ergo crate and registry wiring for Ergo's 64-layer hybrid attention plus cross-backend gated post-norm residual, routed expert norm, and streamed plain-expansion routing kernels), the latest release past 0.3.17; the repo pushed 2026-12-08.
 - 2026-12-09 - Release train refresh: CLI 0.3.21, 0.3.22, and 0.3.23 published 2026-12-09 (0.3.21 and 0.3.22 carrying the overnight Vulkan memory-model, CUDA stream-drain, and diagnostics work with troubleshooting docs adding an in-app update recovery note, 0.3.23 fixing the desktop updater's manual-redirect downloads in Electron), so 0.3.23 is the latest stable release; the repo pushed 2026-12-09; stars stand at their 2026-10-24 verification.
+- 2026-12-10 - Release train refresh: CLI 0.3.24 (2026-12-09 late, the Linux discrete-CUDA bank_budget fix and a Desktop Chat cold-start flash fix) and 0.3.25 (2026-12-10, the ReferenceFallback cache-invalidation SEARCH_VERSION bump and a streamed HostTier starvation fix), so 0.3.25 is the latest stable release; the repo pushed 2026-12-10; stars stand at their 2026-10-24 verification.
 
 ## See also
 

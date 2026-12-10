@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -42,6 +42,7 @@ Since then v0.7.269 (2026-11-30, consented guardrail-blocked requests retaining 
 exp-code-v0.1.15 then released 2026-12-04, its notes describing the open-source coding and cowork agent (agent/) with the sandbox runner attached as one self-contained file carrying its sha256, with the repo pushed 2026-12-05 (as of 2026-12-05).
 An EXP Code desktop line then opened with 0.1.0, 0.1.1, and 0.1.2 released 2026-12-07, each an installer set for an app bundling the EXP Code agent and its runtime, with the repo pushed 2026-12-08 (as of 2026-12-08).
 The desktop line then shipped 0.1.4, 0.1.5, and 0.1.6 across 2026-12-08 evening (GitHub and Slack connectors and per-chat tool approvals, the desktop app renamed exp-code, a shared Chrome tab group per chat, Experiential platform tools enabled in desktop chat by default, and connected accounts used automatically in new desktop chats), and the repo pushed 2026-12-09 (as of 2026-12-09); the gateway line's v0.7.27x tags still carry no release objects, the newest tag remaining v0.7.276 (2026-12-08).
+The desktop line then shipped 0.1.7 and 0.1.8 on 2026-12-10, both carrying the GitHub and Slack connector setup notes (Connectors in the account menu with new chats and forks using connected accounts automatically, per-chat approval asks on first tool use, workspace Slack client IDs under Advanced, and a Refresh connectors action for existing chats), with the repo pushed 2026-12-10 (as of 2026-12-10).
 
 ## Strengths
 
@@ -129,6 +130,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-05 - Pricing page re-rendered: every plan price, both cards' discount lines, the Free core limits, and the bill example unchanged, the one-key model count at 984 (from 980), and the by-plan discount table collapsed in the render but carried in the page's HTML with its tracked rows unchanged.
 - 2026-12-08 - Release refresh: EXP Code desktop 0.1.0, 0.1.1, and 0.1.2 released 2026-12-07 as a new installer line for an app bundling the EXP Code agent and its runtime; the repo pushed 2026-12-08.
 - 2026-12-09 - Release refresh: the desktop line shipped 0.1.4, 0.1.5, and 0.1.6 across 2026-12-08 evening (GitHub and Slack connectors with per-chat tool approvals, the desktop app renamed exp-code, a shared Chrome tab group per chat, platform tools on by default in desktop chat, and connected accounts used automatically in new desktop chats); the gateway line's v0.7.27x tags confirmed still without release objects through v0.7.276; the repo pushed 2026-12-09; stars stand at their 2026-10-07 verification.
+- 2026-12-10 - Release refresh: the desktop line shipped 0.1.7 and 0.1.8 on 2026-12-10, both carrying the GitHub and Slack connector setup notes; the repo pushed 2026-12-10; stars stand at their 2026-10-07 verification.
 
 ## See also
 

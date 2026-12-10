@@ -1,7 +1,7 @@
 ---
 title: LiteLLM
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -40,6 +40,7 @@ The release notes record supply-chain hardening in response to a later incident:
 v1.112.2 then patched the stable line 2026-12-04 and v1.108.25 patched the LTS line the same day, with v1.113.0-rc.2 (2026-12-05) the newest prerelease beside v1.114.0-dev.1 (2026-12-04), and the repo pushed 2026-12-05 (as of 2026-12-05).
 v1.112.3 then patched the stable line 2026-12-07 and v1.108.27 the LTS line the same day, after v1.108.26 patched the LTS line 2026-12-05, with v1.114.0-dev.2 (2026-12-05) the newest prerelease beside v1.113.0-rc.2 (2026-12-05), and the repo pushed 2026-12-08 (as of 2026-12-08).
 The v1.113 line then went stable with v1.113.0 published 2026-12-08 evening, the newest stable release past v1.112.3, and v1.108.28 patched the LTS line the same day, with the 12-09 default-branch pushes carrying forwarded-caller-token checks against per-server MCP audiences and scopes, the HTTP 503 preserved when an IdP JWKS is unavailable during the forwarded-token check, request transforms refactored into an ordered step list, a Fireworks rerank billing fix for token-priced calls, DB guardrails and policies loading when store_model_in_db is off, and the Rust gateway's Endpoint-to-ConnectOptions rename, and the repo pushed 2026-12-09 (as of 2026-12-09).
+v1.113.1 then patched the stable line late 2026-12-09 and took PyPI latest to 1.113.1 (re-read 2026-12-10), v1.114.0-rc.1 (2026-12-10) took the train head, and v1.112.4 patched the v1.112 line 2026-12-10, with the repo pushed 2026-12-10 (as of 2026-12-10).
 
 ## Strengths
 
@@ -110,6 +111,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 - 2026-12-05 - Release refresh: v1.112.2 (2026-12-04) is the latest stable release, v1.108.25 (2026-12-04) patched the LTS line, and v1.113.0-rc.2 (2026-12-05) is the newest prerelease; the repo pushed 2026-12-05.
 - 2026-12-08 - Release refresh: v1.112.3 (2026-12-07) is the latest stable release, v1.108.26 (2026-12-05) and v1.108.27 (2026-12-07) patched the LTS line, and v1.114.0-dev.2 (2026-12-05) is the newest prerelease; the repo pushed 2026-12-08.
 - 2026-12-09 - Release train refresh: the v1.113 line went stable with v1.113.0 published 2026-12-08 evening, the newest stable release past v1.112.3, and v1.108.28 patched the LTS line the same day; the 12-09 default-branch pushes carry forwarded-caller-token checks against per-server MCP audiences and scopes, the 503 preserved when an IdP JWKS is unavailable during the forwarded-token check, request transforms as an ordered step list, a Fireworks rerank billing fix, DB guardrails and policies loading with store_model_in_db off, and the Endpoint-to-ConnectOptions rename in the Rust gateway's DB resolve; the repo pushed 2026-12-09; stars stand at their 2026-10-16 verification.
+- 2026-12-10 - Release refresh: v1.113.1 (2026-12-09 late) patched the stable line and took PyPI latest to 1.113.1, v1.114.0-rc.1 (2026-12-10) took the train head, and v1.112.4 (2026-12-10) patched the v1.112 line; the repo pushed 2026-12-10; stars stand at their 2026-10-16 verification.
 
 ## See also
 
