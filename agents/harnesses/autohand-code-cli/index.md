@@ -1,7 +1,7 @@
 ---
 title: Autohand Code CLI
 created: 2026-10-27
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, typescript, bun, byok, local-models]
 readability: 3
@@ -93,6 +93,8 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 - 2026-12-03 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit), with v0.9.13 (published 2026-12-02) still the newest release on the feed, against the GitHub API.
 - 2026-12-05 - Recorded v0.9.14 (published December 5): Desktop sign-in honored for hosted chat and a paired phone sent this computer's projects; brought the Status release chain to v0.9.13 stable (published December 2), which the prose still described as prereleases only; refreshed the push date to 2026-12-05; repaired two 2026-11-27 bullets found fused on one line in Changes.
 
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-09, the release head v0.9.14 (published December 5) and npm latest 0.9.14 matching Status, and the three stale Reference annotations (pushed date, release head, npm latest) refreshed.
+
 ## See also
 
 - [Harness Feature Matrix](../harness-feature-matrix/index.md) - the capability column this note adds
@@ -103,9 +105,9 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 ## References
 
 - https://github.com/autohandai/code-cli - repository and README: feature surface, installer behaviors including the PATH `agent` takeover, provider table, skills and tools (fetched 2026-10-27)
-- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, 211 stars, 37 forks, Apache-2.0, pushed 2026-11-30 (GitHub API, as of 2026-12-01)
-- https://api.github.com/repos/autohandai/code-cli/releases?per_page=3 - v0.9.12 published 2026-11-20 after v0.9.11 on 2026-11-12 and the first stable v0.9.9 on 2026-10-27 (GitHub API, as of 2026-11-20)
-- https://registry.npmjs.org/autohand-cli - npm distribution: latest 0.9.12, package created 2025-12-17 (registry API, as of 2026-11-20)
+- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, 211 stars, 37 forks, Apache-2.0, pushed 2026-12-09 (GitHub API, re-checked 2026-12-10)
+- https://api.github.com/repos/autohandai/code-cli/releases?per_page=3 - v0.9.14 published 2026-12-05 after v0.9.13 on 2026-12-02 and the first stable v0.9.9 on 2026-10-27 (GitHub API, re-checked 2026-12-10)
+- https://registry.npmjs.org/autohand-cli - npm distribution: latest 0.9.14, package created 2025-12-17 (registry API, as of 2026-12-10)
 - https://www.autohand.ai/code/ - product surface, hosted model roster, surfaces, testimonials, and the SOC 2 claim (fetched 2026-10-27)
 - https://autohand.ai/code/pricing/ - the plan ladder, credit mechanics, BYOK exemption, and cloud-sandbox tiers, re-verified 2026-11-06
 - https://raw.githubusercontent.com/autohandai/code-cli/main/COMMERCIAL.md - the commercial-license requirement for organizations over $5M ARR

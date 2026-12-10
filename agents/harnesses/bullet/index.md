@@ -1,7 +1,7 @@
 ---
 title: Bullet
 created: 2026-08-30
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, model-routing, benchmarks]
 readability: 3
@@ -18,7 +18,7 @@ Bullet is a closed-source coding agent (desktop app plus npm CLI) from a YC S26 
 
 Built by a YC S26 team (the site says "Backed by Y Combinator") whose founders' note describes the origin as frustration waiting on Claude Code at their previous company.
 The loop has three moves: route straightforward work to fast models and escalate only hard tasks, acquire context through targeted file reads (08% of the repo, by its own example) instead of embedding it, and execute independent tool calls in parallel while intercepting duplicates and stuck loops.
-It runs GPT-5.6 Sol underneath, per its benchmark page, with an optional Jev Mode since September 22, 2026 that hands loop decisions (inspect, edit, test, done) to the Jev decision model.
+It runs GPT-5.6 Sol underneath, per its benchmark write-up, with an optional Jev Mode since September 22, 2026 that hands loop decisions (inspect, edit, test, done) to the Jev decision model.
 Distribution is a desktop app (macOS, Linux, Windows) plus a Node 18+ CLI (`@trybullet/cli`, `npm install -g`, then `bullet`).
 It is closed source: the npm package is marked UNLICENSED, its declared repository URL is dead, and only a releases-only GitHub repository is public.
 
@@ -29,6 +29,7 @@ The CLI shipped on npm on August 7, 2026 and did 144 downloads in the month to D
 Its Launch HN on August 13, 2026 reached 121 points (item 49283063), nine days after a quiet 9-point Show HN.
 Traction is early and drifting: thousands of installs, not millions, with YC backing as the deliberately stated signal behind it.
 Since September 22, 2026 the app also carries a Jev Mode, free: the Jev decision model runs the agent loop (what to inspect, what to edit, what to test, and whether the task is done) so the coding model can focus on writing code.
+Both vendor blog posts carrying the benchmark write-up and the Jev Mode announcement left the live site (each URL answers 404 as of 2026-12-10, and the site's sitemap lists only the home page), so this note reads both from the Internet Archive's copies of September 11 and November 18, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=trybullet/bullet-releases&type=date&theme=dark&legend=top-left" />
@@ -46,6 +47,7 @@ Since September 22, 2026 the app also carries a Jev Mode, free: the Jev decision
 
 - **Closed source with a dead repo link in its npm metadata**, so you cannot audit the loop that reports its own numbers.
 - The benchmark is self-reported; the production-harness-versus-mini-swe-agent comparison against Vals model rows is not independently reproduced.
+- The transparency artifact did not last: the vendor removed both blog posts from its site (404 as of 2026-12-10), and the published patches and logs now live only in the Internet Archive's copies.
 - Monetization is unstated ("Free to use. No subscriptions."), which means the pricing story does not exist yet.
 - Launch-thread top reactions were skepticism that YC funded another agent, plus onboarding bypass tricks users found in the app.
 
@@ -83,6 +85,8 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - 2026-12-03 - Rotation re-verification, re-fetching every cited reference (all live, the benchmark page re-read unchanged at 479/500, 119 s, $0.73): v1.4.23 remains the newest build on both channels, the free, no-subscriptions site claim re-confirmed, and the download windows refreshed (monthly 142 to 144, weekly 33 to 45 on shifted windows).
 - 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): every Reference annotation's figures and claims re-read unchanged (479/500 with the 119-second mean and $0.73 per instance on the benchmark page, the September 22 Jev announcement, YC S26 on the 121-point Launch HN, v1.4.23 still the newest desktop release per the work list's batched API pass); the two npm range windows re-read 147 and 48 against the dated 144 and 45, the known range-recalc drift on fixed windows.
 
+- 2026-12-10 - Preflight repair: the vendor's benchmark write-up and Jev Mode announcement pages now answer 404 (the site's sitemap lists only the home page), so both References repoint to the Internet Archive's copies (September 11 and November 18, 2026 snapshots, with the key figures re-read unchanged from them), the removal recorded in Status with a new Cautions bullet.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where a latency-first entrant sits in the field
@@ -93,8 +97,8 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 ## References
 
 - https://www.codewithbullet.com - product surface, YC badge, CLI install, free access as of 2026-12-03
-- https://www.codewithbullet.com/blog/benchmark-results.html - the SWE-bench Verified run: 479/500, 119 s mean, $0.73 per instance (re-read unchanged 2026-12-03)
-- https://www.codewithbullet.com/blog/jev-in-bullet.html - the September 22, 2026 Jev Mode announcement: the decision model runs the agent loop, free
+- http://web.archive.org/web/20260911091305/https://www.codewithbullet.com/blog/benchmark-results.html - the SWE-bench Verified run: 479/500, 119 s mean, $0.73 per instance (the page left the live site, 404 on 2026-12-10; read from the archived copy, September 11, 2026 snapshot)
+- http://web.archive.org/web/20261118235335/https://www.codewithbullet.com/blog/jev-in-bullet.html - the September 22, 2026 Jev Mode announcement: the decision model runs the agent loop, free (the page left the live site, 404 on 2026-12-10; read from the archived copy, November 18, 2026 snapshot)
 - https://registry.npmjs.org/@trybullet%2Fcli - CLI version, UNLICENSED marker, and dead repository URL (re-verified 2026-12-03)
 - https://api.npmjs.org/downloads/point/2026-11-03:2026-12-02/@trybullet/cli - 144 downloads, window November 3 to December 2, as of 2026-12-03
 - https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@trybullet/cli - 45 downloads in the week from November 26, as of 2026-12-03

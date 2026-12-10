@@ -1,7 +1,7 @@
 ---
 title: Juggler
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, gui, go]
 readability: 3
@@ -95,6 +95,8 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-12-01 - Recorded the v0.8.4 release (published November 30): LAN servers listed and opened from juggler.studio/sessions, a redesigned and dockable Pinboard, notes on picked question-card options, and downloads at less than half their former size; refreshed the push date.
 - 2026-12-05 - Recorded the v0.8.5 release (published December 4): conversations the agent opens inherit the opener's strategy, model, permissions, and loaded skills, group-level defaults and permissions, hooks that hold a finishing agent for one more turn, and OpenRouter conversation cost in the context.
 
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the release head v0.8.5 (published December 4) re-read against its release notes, matching Status, with the releases Reference annotation updated from its stale v0.8.2 stamp, and the default branch pushed 2026-12-10 (GitHub API).
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where a GUI-native harness sits in the surface layer
@@ -108,4 +110,4 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - https://juggler.studio/ - product claims, provider list, session model
 - https://raw.githubusercontent.com/juggler-ai/juggler/main/README.md - architecture, licensing map, build model
 - https://news.ycombinator.com/item?id=48883305 - the July 12, 2026 launch thread, 280 points (verified via Algolia API)
-- https://github.com/juggler-ai/juggler/releases - v0.8.2, published 2026-11-20 (verified via GitHub API, 2026-11-21)
+- https://github.com/juggler-ai/juggler/releases - v0.8.5, published 2026-12-04 (verified via GitHub API, re-checked 2026-12-10)

@@ -1,7 +1,7 @@
 ---
 title: Crush
 created: 2026-08-22
-updated: 2026-12-04
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, terminal, go]
 readability: 3
@@ -89,6 +89,8 @@ Not for license-restricted organizations or communities that relitigate 2025.
 - 2026-11-29 - Recorded the v0.104.0 release (published November 27): the onboarding pass (always shown for new installations, environment keys reused, mouse support on the models dialog), the Fantasy update fixing Gemini vision attachments, and the pinentry scrollback fix; repaired two 2026-11-27 bullets that had been fused on one line, against the GitHub releases API.
 - 2026-12-01 - Settled the preflight license finding against the repository's LICENSE.md: the Functional Source License, Version 1.1, MIT Future License (FSL-1.1-MIT), which GitHub reports as NOASSERTION; v0.104.0 remains the newest release.
 - 2026-12-04 - Recorded the v0.105.0 release (published December 3): plugins, Bash scripts in `~/.config/crush/plugins/` or `.crush/plugins/` that add OAuth providers and custom tools and install from GitHub, with the release's caution that a plugin is ordinary Bash running with your permissions, unsigned and unsandboxed.
+
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): v0.105.0 still the newest release on the feed (published December 3, the plugins release) with the rolling `nightly` tag beside it, the plugins claim re-read against the release notes, and the repository pushed 2026-12-10 (GitHub API).
 
 ## See also
 

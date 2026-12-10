@@ -1,7 +1,7 @@
 ---
 title: Claude Code IDE for Emacs
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harness, emacs, editor-agent, claude-code]
 readability: 3
@@ -55,6 +55,8 @@ Not for anyone who wants a released package, a second provider, or a multi-agent
 ## Changes
 
 - 2026-12-05 - Created.
+
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 
 ## See also
 

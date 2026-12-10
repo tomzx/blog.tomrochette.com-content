@@ -1,7 +1,7 @@
 ---
 title: OneCLI
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, security, sandboxing, teams]
 readability: 3
@@ -103,6 +103,8 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-03 - Recorded v3.0.0 (published December 2): OneCLI 3.0 replaces workspaces and per-agent grants with vaults holding secrets and connected apps that connected agents share under per-item permissions, adds organization-wide rules and a documented `/v2` API, moves every file to Apache-2.0 with no CLA, and breaks old credentials, against the GitHub releases API; refreshed the push date to 2026-12-02.
 - 2026-12-05 - Recorded v3.1.0 (published December 4): vault images, auth.md for agents, and request details in Activity, two days after the 3.0 major, against the GitHub releases API.
 
+- 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the release cadence re-read to v3.1.0 (published December 4), matching Status, with the releases Reference annotation updated from its stale v2.20.0 stamp, and the pricing ladder re-read unchanged on the pricing page (Free $0/5,000, Developer $20/50,000, Pro $90).
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the harness layer this team platform extends
@@ -114,7 +116,7 @@ I think the prompt-based permission systems across every other harness in this s
 ## References
 
 - https://github.com/onecli/onecli - repository state, license, stars, and v2 pivot story as of 2026-10-11
-- https://github.com/onecli/onecli/releases - release cadence through v2.20.0 on November 9, 2026 (verified via the GitHub API, re-checked 2026-11-20)
+- https://github.com/onecli/onecli/releases - release cadence through v3.1.0 on December 4, 2026 (verified via the GitHub API, re-checked 2026-12-10)
 - https://onecli.sh - product positioning, gateway model, and free tier as of 2026-09-22
 - https://onecli.sh/pricing - the request-credit ladder (Free $0/5,000, Developer $20/50,000, Pro $90/500,000, Enterprise custom, seats and blocked requests free) as of 2026-11-20, replacing the seats-and-BYOC ladder recorded through 2026-11-14
 - https://onecli.sh/docs - architecture: sandbox, gateway, policy, self-hosting
