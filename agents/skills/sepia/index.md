@@ -1,7 +1,7 @@
 ---
 title: Sepia
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, writing, humanizer, fiction]
 readability: 3
@@ -26,7 +26,7 @@ Install is `npx skills add Nanako0129/sepia -g` or a native plugin marketplace, 
 
 ## Status
 
-Active and early: 3,155 stars and 198 forks as of 2026-10-13, main two docs merges past the v0.13.0 release (2026-11-03, still the latest tag), the repository's pushed date at 2026-12-04 with PR #312 merged (a reference-text change: the style-pass template rates bound to the models they were measured on, a dated 2026 count added, and the Kimi layer marked as measured on K2.5 and unverified for K3) after PR #311 on 2026-11-29 (one calibration citation in the persona SKILL.md and one research-ledger row), open issues and pull requests totalling seven as of 2026-12-05 (five issues and two pull requests; six as of 2026-11-16), created 2026-08-28.
+Active and early: 3,155 stars and 198 forks as of 2026-10-13, v0.14.0 (published 2026-12-05) now the latest release, main carrying it past the v0.13.0 release (2026-11-03) with a recreate feat, ledger rows, and docs merges, the repository's pushed date at 2026-12-07 on branch activity with main's newest commit the 2026-12-05 release merge (verified through the commits API 2026-12-10), open issues and pull requests totalling six as of 2026-12-10 (seven as of 2026-12-05, five issues and two pull requests; six as of 2026-11-16), created 2026-08-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nanako0129/sepia&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ The growth is fast but young: the entrant data had it near 1,444 stars about fiv
 There is no Hacker News thread under its name (my searches returned only unrelated sepia stories) and no mainstream coverage as of 2026-09-27, so the audience is GitHub plus the third-party registries that mirror and review it.
 The v0.13.0 release (2026-11-03) consolidated rules that contradicted each other into one statement each, read three papers into the rules or the research ledger (including a keep-test for the "not X, but Y" frame and a time-structure finding), taught the persona validator to refuse check 8 as an override token, added `Discourse:` and `Style scan:` report lines, and made venue samples scoped runs.
 A third-party snapshot service recorded 2,860 stars on 2026-09-26, one day before this note's count, so the trajectory held through the week.
+The v0.14.0 release (2026-12-05) is minor: a professional recreate now checks, before it finishes, that each claim kept the commitment the source gave it and restores the source's form where the rewrite changed it (professional-pass check 4 points recreate at the rule), a maintainer-owned Japanese README joined the English and two Chinese ones with every README linking all four, and the ledger work recorded the Zhang benchmark's hazard-positive sampling, the Weinmeister editing rate stated without a human baseline, and the Gemini 4 measurement as consulted with no rule.
 Maintenance is funded by a Patreon link, not a company.
 
 ## Strengths
@@ -87,6 +88,7 @@ My disagreeable claim: most humanizer installs, sepia included, are plausibly wa
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched live and all claims held (the README with the same four operations and native packaging list, the Hysen Labs review live, StoryScope still v6 and SlopShape still v3, the zero-HN search re-run with only unrelated stories, the Reddit thread still 403), and main re-verified unchanged (still holding at v0.13.0 since 2026-11-03); the repository's pushed date moved to 2026-11-25 on pull-request branch activity (PR #311, a docs change, opened that day) and open issues and pull requests total seven.
 - 2026-12-02 - Volatile refresh: PR #311 (a docs change, one calibration citation in the persona SKILL.md and one research-ledger row) merged 2026-11-29, main's first move past the v0.13.0 release (still the latest tag), the pushed date now 2026-11-29 with open issues and pull requests at seven.
 - 2026-12-05 - Volatile refresh on the pushed signal: PR #312 (a reference-text change in the persona skill, binding the style-pass template rates to the GPT-4o, Claude 3.5 Sonnet, and Llama 3 models they were measured on, adding a 2026 count that puts lists of three near three times the human rate and nominalizations near 1.7 times, and marking the Kimi layer as measured on K2.5 and unverified for K3) merged 2026-12-04, main's second move past the v0.13.0 release (still the latest tag), the pushed date now 2026-12-04 with open issues and pull requests still at seven (five issues and two pull requests).
+- 2026-12-10 - Volatile refresh on the released signal: v0.14.0 shipped 2026-12-05 as the newest release, a minor carrying the recreate commitment check (each claim compared with the commitment its source gave it, the source's form restored where the rewrite changed it), a maintainer-owned Japanese README linked from all four, and the Zhang hazard-positive-sampling, Weinmeister editing-rate, and Gemini 4 consulted ledger rows; the pushed date's 12-07 move is branch activity with main's newest commit the 2026-12-05 release merge (verified through the commits API), and open issues and pull requests total six.
 
 ## See also
 
@@ -98,8 +100,8 @@ My disagreeable claim: most humanizer installs, sepia included, are plausibly wa
 
 ## References
 
-- https://api.github.com/repos/Nanako0129/sepia - 3,155 stars and 198 forks as of 2026-10-13, MIT, main two docs merges past the v0.13.0 release with the pushed date at 2026-12-04 (PR #312 merged, after PR #311 on 2026-11-29), open issues and pull requests totalling seven as of 2026-12-05 (200, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, re-fetched 2026-12-02)
-- https://api.github.com/repos/Nanako0129/sepia/releases/latest - v0.13.0 published 2026-11-03, the newest tag: the consolidated rules, the three papers (Peng et al. keep-test, Raiyan et al. time structure, Clark et al. consulted-no-rule), the check 8 validator refusal, the report-line and protected-quotation changes, and the scoped-run behavior (fetched 2026-11-07, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, still v0.13.0)
+- https://api.github.com/repos/Nanako0129/sepia - 3,155 stars and 198 forks as of 2026-10-13, MIT, v0.14.0 (2026-12-05) the newest release with main carrying it, pushed 2026-12-07 on branch activity with main's newest commit the 2026-12-05 release merge, open issues and pull requests totalling six as of 2026-12-10 (newest reading 2026-12-10; re-fetched 2026-11-12, 2026-11-16, 2026-11-27, and 2026-12-02, the 2026-12-05-era reading at seven with main two docs merges past v0.13.0)
+- https://api.github.com/repos/Nanako0129/sepia/releases/latest - v0.14.0 published 2026-12-05, the newest release: the recreate commitment check (professional-pass check 4 pointing recreate at it), a maintainer-owned Japanese README linked from all four, and the Zhang hazard-positive-sampling, Weinmeister editing-rate, and Gemini 4 consulted ledger rows (fetched 2026-12-10), following v0.13.0 published 2026-11-03 (the consolidated rules, the three papers (Peng et al. keep-test, Raiyan et al. time structure, Clark et al. consulted-no-rule), the check 8 validator refusal, the report-line and protected-quotation changes, and the scoped-run behavior; fetched 2026-11-07, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, still v0.13.0)
 - https://raw.githubusercontent.com/Nanako0129/sepia/main/README.md - operations, three-pass protocol, research ledger, per-platform verification limits (200, re-fetched 2026-10-25, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, same four operations and packaging list)
 - https://hysenlabs.com/en/projects/nanako0129-sepia - third-party editorial review (September 10, 2026) with critical sections on calibration and wrong-tool cases (200, re-fetched 2026-10-25, re-fetched 2026-11-12; re-fetched 2026-11-16, now a 301 to hysenlabs.com/projects/nanako0129-sepia, which serves 200; re-fetched 2026-11-27 at the /en/ address, 200)
 - https://arxiv.org/abs/2604.03136 - StoryScope: 61,608 stories, 93.2% macro-F1 from narrative features alone, v6 revised 2026-08-10 (200, re-fetched 2026-10-25, re-fetched 2026-11-12, re-fetched 2026-11-16, re-fetched 2026-11-27, still v6)
