@@ -25,7 +25,7 @@ Where machines judge pull requests: the review bots, the open-source reviewers, 
 - [OpenSwarm](openswarm/index.md) - the solo MIT agentic CI/CD gate that reviews, fixes, and re-reviews a diff behind a three-way exit code, the Linear-backed orchestrator daemon it launched as now optional.
 - [Qodo](qodo/index.md) - the open-core reviewer, MIT PR-Agent you can self-host or paid Qodo Merge, both sides covered by Kudelski's exploit research.
 - [roborev](roborev/index.md) - Wes McKinney's MIT background review daemon that reviews every commit with your own coding agents and holds findings in a ledger until addressed.
-- [Sourcery](sourcery/index.md) - the MIT-lineage static-analysis tool turned proprietary AI reviewer, free for open source and $12 for private repos.
+- [Sourcery](sourcery/index.md) - the MIT-lineage static-analysis tool turned proprietary AI reviewer, free for open source repos and priced from $24 on a reviewed-lines ladder for private ones.
 
 Its members are compared on shared rows in the [Code Review Feature Matrix](code-review-feature-matrix/index.md).
 

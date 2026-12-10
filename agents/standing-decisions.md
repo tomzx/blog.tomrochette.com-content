@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-10 | code-review | the vendor-run kodustech/awesome-ai-code-review list stays unwired and no credible dedicated code-review list has appeared | pushed_at still 2026-06-28 at 54 stars on 2026-12-10, and the GitHub name search's best AI-specific lists sit at 2 stars or fewer; evidence update for open q21
 - 2026-12-10 | skills | a mapped source unchanged since its last check carries its scan and its work-list date, so the run's budget goes to the pushed members and the rotation | VoltAgent/awesome-agent-skills, ComposioHQ/awesome-claude-skills, and VoltAgent/awesome-claude-code-subagents all answered no commits since 2026-12-09, no additions to resolve
 - 2026-12-10 | skills | a governance-seat cell missed by the same-run rule is caught at the next matrix read and fixed in place with a Changes bullet | the Agent Plugins Steward cell still read five vendors on 2026-12-10 after the 2026-12-05 run moved the note, the Bottom line, and the index one-liner to six, extending the 2026-12-05 membership-change line
 - 2026-12-10 | executions | an advisory-record volatile check greps the newest published_at against the note's latest recorded advisory instead of counting the list | github/gh-aw's three 2026-12-07 advisories sat unrecorded through the 2026-12-08 and 12-09 passes, the last of which read the list as a count only

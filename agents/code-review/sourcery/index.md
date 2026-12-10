@@ -1,7 +1,7 @@
 ---
 title: Sourcery
 created: 2026-08-30
-updated: 2026-12-02
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-review, ai-review, developer-tools]
 readability: 3
@@ -16,7 +16,7 @@ Sourcery is a hosted AI code reviewer for GitHub and GitLab (with IDE plugins an
 
 **One brand, two products: the repo you star is the MIT-licensed Python refactoring lineage, the product you install is the proprietary review app.**
 The reviewer summarizes every pull request, adds line-by-line suggestions, auto-approves low-risk PRs, and now runs security scanners with findings triage, repository risk profiles, and an agent-assisted fix path per the docs.
-Reviews run on OpenAI and Anthropic models, and the README commits to code not being stored beyond 30 days and never used for model training; the homepage and pricing FAQ also state SOC 2 Type II compliance as of 2026-10-25.
+Reviews run on OpenAI and Anthropic models, and the README commits to code not being stored beyond 30 days and never used for model training; the homepage states SOC 2 Type II compliance (as of 2026-10-25, re-read standing 2026-12-10).
 IDE surfaces cover PyCharm, VS Code, Sublime, and Vim, a wider editor spread than most reviewers in this category bother with.
 
 ## Status
@@ -38,7 +38,7 @@ The community footprint is modest: a 15-point Show HN for the refactoring era (2
 
 - **Free forever on open source, the lowest-friction on-ramp of any hosted reviewer in this category.**
 - Security scanning folded into the same seat: scanners, findings triage, risk profiles, and agent fixes.
-- The Team tier bundles security scanning with team analytics and higher review limits, and Enterprise keeps BYO LLM keys beside self-hosting.
+- The Scale and Max tiers bundle security scanning above Team's code-review-only seat (nightly scans, a full issues dashboard, and on-demand scans on Scale), and Enterprise keeps BYO LLM keys beside self-hosting.
 - Docs cover GitHub Enterprise Server and self-hosted GitLab, and Enterprise adds a self-hosting option, so it is not SaaS-only for locked-down shops.
 
 ## Cautions
@@ -46,14 +46,15 @@ The community footprint is modest: a 15-point Show HN for the refactoring era (2
 - **The MIT badge on the repo covers the refactoring tool, not the reviewer, so starring the repo says nothing about the product's openness.**
 - The one substantive independent user test I found on HN reports the reviewer confidently wrong and resistant to correction (44224690), which is exactly the failure mode that gets reviewers muted.
 - No verified funding and a modest community footprint make the long-term trajectory hard to read.
-- The paid tiers throttle usage (Team advertises higher review limits, no longer a fixed 3x multiple), so the cheap tiers are cheap partly by being slower; the docs quantify it, usage is metered in diff characters under a per-PR cap and a rolling seven-day budget, and automatic re-reviews are capped at five per pull request.
+- The paid tiers throttle usage by reviewed lines per developer each month (40,000 on Team, 80,000 on Scale, 160,000 on Max), so the cheap tiers are cheap partly by being smaller, and when a team runs out, auto top-up buys more at $20 per 10,000 lines; the docs FAQ no longer carries the diff-character budget and five-re-review caps it stated through October.
 - **The tier contents moved in late September 2026: nightly security scans now cover 50 repos where the earlier page promised scans for 200+ repos, and bring-your-own LLM keys moved from Team up to Enterprise.**
 
 ## Pricing
 
-**Freemium per-seat with open source free, as of 2026-10-11.**
-Pro is $12 per seat per month for private repos ($15 monthly), Team is $24 ($30 monthly) adding codebase security with nightly scans of 50 repos, a full issues dashboard, on-demand scans, team analytics, and higher review limits, and Enterprise adds self-hosting, GitHub Enterprise Server, SSO, bring-your-own LLM keys, a dedicated success manager, and invoice billing at custom pricing.
-Open source repos are fully free.
+**Per-seat tiers metered in reviewed lines per developer, open source free, as of 2026-12-10.**
+Team is $24 per developer per month billed annually ($30 monthly) with code review for private repos at 40,000 reviewed lines per developer, Scale is $48 ($60 monthly) adding codebase security with nightly scans of 25 repos, a full issues dashboard, on-demand scans, and a shared Slack channel at 80,000 lines, and Max is $96 ($120 monthly) at 160,000 lines with nightly scans of 100 repos, while Enterprise is custom with self-hosting, SSO, GitHub Enterprise Server, bring-your-own LLM keys, a dedicated success manager, and invoice billing.
+Open source repos get 10,000 reviewed lines a month free, and when a team runs out auto top-up buys more at $20 per 10,000 lines with a settable spend limit.
+The $12 Pro seat the page showed through the 2026-12-02 fetch is gone, replaced by this ladder.
 
 ## Price history
 
@@ -61,16 +62,17 @@ Open source repos are fully free.
 | ---- | ---- | ------ | ------ |
 | 2026-09-18 | Pro, Team | Baseline: Pro $12/seat/mo for private repos, Team $24/seat/mo with BYO LLM, Enterprise custom; open source repos fully free. Re-verified unchanged 2026-09-21. | [sourcery.ai/pricing](https://sourcery.ai/pricing/) |
 | 2026-09-24 | Team, Enterprise | Tier contents reshuffled at unchanged prices: Team now includes nightly security scans of 50 repos (the earlier page promised scans for 200+ repos) and higher review limits (was 3x rate limits), and BYO LLM keys moved from Team to Enterprise. | [sourcery.ai/pricing](https://sourcery.ai/pricing/) |
+| 2026-12-10 | All paid tiers | Tier restructure: Pro $12 retired; Team now the entry seat at $24 with a 40,000-line per-developer budget, new Scale $48 (80,000 lines, nightly scans of 25 repos) and Max $96 (160,000 lines, 100 repos); auto top-up at $20 per 10,000 lines; open source free at 10,000 lines a month. | [sourcery.ai/pricing](https://sourcery.ai/pricing/) |
 
 ## Compared to
 
-- [CodeRabbit](../coderabbit/index.md): the scale and funding leader; Sourcery competes at half the entry price ($12 vs $24) and with the same free-for-OSS hook rather than with features.
+- [CodeRabbit](../coderabbit/index.md): the scale and funding leader; Sourcery's entry seat now matches CodeRabbit Essentials at $24, so it competes on the free-for-OSS hook and the line-budget metering rather than on price.
 - [Qodo](../qodo/index.md): the open-source PR-Agent half plus a commercial platform; choose Sourcery for the lighter hosted bundle, Qodo for self-hosted PR commands with any model.
 - [Greptile](../greptile/index.md): codebase-graph reviews aimed at large codebases; Sourcery is the simpler, cheaper default for small teams.
 
 ## Bottom line
 
-**Recommended for open-source maintainers and small teams that want a free or $12 reviewer with security scans bolted on.**
+**Recommended for open-source maintainers and small teams that want a free reviewer for public repos or a line-metered paid seat.**
 Not for large monorepo teams that need independent quality evidence or a vendor with verified financials.
 My disagreeable take: free-for-open-source is the most underrated go-to-market weapon in this category, and I would rather a reviewer earn its reputation across a hundred thousand public repos anyone can inspect than across enterprise logos nobody can.
 
@@ -86,6 +88,7 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 - 2026-11-11 - Volatile re-verification: the push moved to November 10, still a side branch with main quiet since September 17 and 1.46.0 still the latest PyPI release; nothing else changed.
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, the Perfectionist positioning, the FAQ's usage caps, the HN items, and the PyPI state all unchanged (1.46.0 still latest, main quiet since September 17, the last push still November 10 on a side branch); the unreleased 1.46.1 beta series has grown from v1.46.1b7 to v1.46.1b54.
 - 2026-12-02 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, the Perfectionist positioning, the SOC 2 Type II statement, the eight-logo customer strip with Red Hat and the Linux Foundation, the FAQ's usage caps (diff characters, five automatic re-reviews per PR), the HN items, and the PyPI state all unchanged (1.46.0 still latest, 23 releases, main quiet since September 17, the last push still November 10 on a side branch, the beta tags still ending at v1.46.1b54); no factual drift.
+- 2026-12-10 - Rotation re-verification plus a repricing: recorded the tier restructure (Pro $12 retired; Team the entry seat at $24 with 40,000 reviewed lines per developer, new Scale $48 with nightly scans of 25 repos and new Max $96 with 100 repos at 80,000 and 160,000 lines, auto top-up at $20 per 10,000 lines, open source free at 10,000 lines a month), the docs FAQ no longer carrying the diff-character budget and five-re-review caps, and every other cited claim standing (Perfectionist positioning, SOC 2 statement, PyPI at 1.46.0, main quiet since September 17, the last push still November 10 on a side branch, the beta tags at v1.46.1b54); every cited URL re-fetched live.
 
 ## See also
 
@@ -97,11 +100,11 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 
 ## References
 
-- https://github.com/sourcery-ai/sourcery - repo, 1,875 stars, MIT, pushed_at November 10, 2026 on side branches, main's latest commit September 17, 2026, the 1.46.1 beta tags now running to v1.46.1b54 (GitHub API, as of 2026-10-11; re-checked 2026-10-20, 2026-10-22, 2026-10-25, 2026-11-05, 2026-11-11, 2026-11-18, and 2026-12-02)
-- https://sourcery.ai/ - product page, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the Perfectionist positioning, auto-approve, and SOC 2 Type II statement stand; the customer strip grew to eight logos with Red Hat and the Linux Foundation on the later fetch, still displayed 2026-11-18)
-- https://sourcery.ai/pricing/ - tiers as of 2026-10-11, re-fetched unchanged 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
-- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, self-hosting (the former Product/Plans page redirects here), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the diff-character budget and the five-re-review cap stand)
-- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 23 releases, still at 1.46.0 (September 17, 2026), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
-- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
-- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
-- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02
+- https://github.com/sourcery-ai/sourcery - repo, 1,875 stars, MIT, pushed_at November 10, 2026 on side branches, main's latest commit September 17, 2026, the 1.46.1 beta tags now running to v1.46.1b54 (GitHub API, as of 2026-10-11; re-checked 2026-10-20, 2026-10-22, 2026-10-25, 2026-11-05, 2026-11-11, 2026-11-18, 2026-12-02, and 2026-12-10)
+- https://sourcery.ai/ - product page, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10 (the Perfectionist positioning and SOC 2 Type II statement stand, still displayed 2026-12-10; the customer strip grew to eight logos with Red Hat and the Linux Foundation on the later fetch, still displayed 2026-11-18; the homepage FAQ prices Team at $24 per seat per month on the 2026-12-10 read)
+- https://sourcery.ai/pricing/ - tiers as of 2026-10-11, re-fetched unchanged 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02; re-fetched 2026-12-10 with the tiers restructured (Pro $12 retired, Team the entry seat at $24, new Scale $48 and Max $96, per-developer line budgets with auto top-up at $20 per 10,000 lines)
+- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, self-hosting (the former Product/Plans page redirects here), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the diff-character budget and the five-re-review cap standing through that read); re-fetched 2026-12-10 with neither cap wording on the page
+- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 23 releases, still at 1.46.0 (September 17, 2026), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10
+- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10
+- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10
+- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10

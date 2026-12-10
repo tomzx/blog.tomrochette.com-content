@@ -1,7 +1,7 @@
 ---
 title: OpenSwarm
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -76,6 +76,7 @@ My disagreeable take: the exit-code discipline (2 means the gate did not run) is
 
 - 2026-12-05 - Created after the 1shiharat/awesome-agent-clients walk of 2026-12-05 routed the repository here at 872 stars, above the 751-star coverage band; twelve sources fetched this run, with the self-submitted Show HN thread read as the community-footprint signal.
 - 2026-12-05 - Corrected the Gito line in Compared to, from "one-file Action reviewer" to "stateless any-provider Action reviewer": the Gito README and setup guide fetched this run describe a stateless CI-workflow reviewer and never call the Action one file.
+- 2026-12-10 - Volatile re-verification: pushed_at moved to December 10 on side branches with main's latest commit still November 21 (the #974 grooming fix); no release after v0.24.4.
 
 ## See also
 
@@ -87,7 +88,7 @@ My disagreeable take: the exit-code discipline (2 means the gate did not run) is
 
 ## References
 
-- https://github.com/Intrect-io/OpenSwarm - the repository: MIT, created 2026-02-23, pushed 2026-11-21, 872 stars and 149 forks, 1,016 commits, 70 releases, 0 open and 17 closed issues, six contributors, fetched 2026-12-05 through the API
+- https://github.com/Intrect-io/OpenSwarm - the repository: MIT, created 2026-02-23, pushed 2026-11-21, 872 stars and 149 forks, 1,016 commits, 70 releases, 0 open and 17 closed issues, six contributors, fetched 2026-12-05 through the API, re-queried 2026-12-10 (pushed_at December 10 on side branches, main's latest commit still November 21, v0.24.4 still the latest of 70 releases)
 - https://github.com/Intrect-io/OpenSwarm/blob/main/README.md - the gate pitch, the `review` exit codes, the per-adapter read-only enforcement, the Linux sandbox table, the telemetry table, and the benchmark headline, fetched 2026-12-05
 - https://github.com/Intrect-io/OpenSwarm/blob/main/CHANGELOG.md - the unreleased breaking changes on main: a mandatory worker sandbox and a daemon that refuses a reviewer on the worker's model family, fetched 2026-12-05
 - https://github.com/Intrect-io/OpenSwarm/blob/main/benchmarks/RUBRIC.md - the L0 to L6 difficulty ladder, the harness-plus-model unit under measurement, and the sponsor-credit pinning, fetched 2026-12-05

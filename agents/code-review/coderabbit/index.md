@@ -1,7 +1,7 @@
 ---
 title: CodeRabbit
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -30,7 +30,7 @@ It is proprietary SaaS from CodeRabbit, Inc., founded by Harjot Gill and Gur Sin
 
 **Very active, well-funded, and mid-pivot from reviewer to platform.**
 Funding: $16M Series A led by CRV (August 13, 2024), then $60M Series B led by Scale Venture Partners with NVIDIA's NVentures (September 16, 2025, $550M valuation, $88M total raised), then $143M Series C at a $1.5B valuation co-led by Atomico and Smash Capital on August 12, 2026, with revenue up more than 5x year over year per that announcement.
-Scale as of 2026-10-11: 17,000+ customers, 6M repositories, and more than 2M reviews per week, versus 2M repos installed and 13M cumulative PR reviews at the Series B a year earlier; the homepage claims moved to 20K customers and 8.5M repositories as of 2026-11-18 (still displayed 2026-11-29).
+Scale as of 2026-10-11: 17,000+ customers, 6M repositories, and more than 2M reviews per week, versus 2M repos installed and 13M cumulative PR reviews at the Series B a year earlier; the homepage claims moved to 20K customers and 8.5M repositories as of 2026-11-18 (still displayed 2026-12-10).
 
 ## Strengths
 
