@@ -1,7 +1,7 @@
 ---
 title: Sakana AI Scientist
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, sakana-ai, paper-generation, open-source]
 readability: 3
@@ -23,10 +23,11 @@ Versions 1 and 2 are open code on your own GPUs and API keys (OpenAI by default,
 
 ## Status
 
-Dormant as repositories, foundational as influence: v2 at 7,294 stars and v1 at 14,692 (both as of 2026-10-11), both last pushed 2025-12-19, re-verified 2026-10-28.
+Dormant no longer, still foundational as influence: v2 at 7,294 stars and v1 at 14,692 (both as of 2026-10-11) each landed their first commits since 2025-12-19 on December 9, 2026, the chktex shell-injection fix merged as v2 pull request #139 and backported to v1 as pull request #258.
 The lineage's write-up crossed the journal tier on March 26, 2026: Nature published the methodology paper covering the v1 vision and the v2 peer-review experiment, by the Sakana AI, UBC, and Oxford team.
-The family continued on October 11, 2026 with AI-Scientist-v3, The Agentic Scientist: Apache-2.0, the family's first standard license, it orchestrates coding agents through Docker-isolated phases from a task.md to a written paper, with 545 stars as of 2026-10-28, created 2026-10-11, last pushed 2026-11-20.
+The family continued on October 11, 2026 with AI-Scientist-v3, The Agentic Scientist: Apache-2.0, the family's first standard license, it orchestrates coding agents through Docker-isolated phases from a task.md to a written paper, with 545 stars as of 2026-10-28, created 2026-10-11, last pushed 2026-12-09.
 v3's November 16-20 wave, 61 commits with no release yet, added two agent skills (`setup-task` scaffolds a task from a problem, benchmark, or repository, and `run-campaign` launches and monitors one, for Claude Code, Codex, and other skill-aware agents), native runs of harness-evaluated GPU tasks for hosts where Docker cannot reach the GPUs or the task needs Triton or torch.compile, a replay check that rejects non-deterministic evaluators before investigation and resumes failed drafts, writing-style rules shared across the paper prompts, and a review-model swap of the retired o4-mini for gpt-5.6-terra, as of 2026-11-24.
+v3's December 9 wave, 26 commits with no release yet, hardened the same loop: host-trusted sandbox deliverables (declarations, promotion through AGENTIC_RESULTS_V1, and contract `evaluators.deliverables` in final-eval validation and manifests), sandbox hardening (cumulative byte budgets, streaming copy, internal path guards, overlap checks, and failure cleanup), secret redaction expanded to HTTP auth headers, cookies, and OAuth tokens with refreshed credentials preserved across stages, external-review workspace-alias fixes, and redacted failure diagnostics, with pull requests #14, #18, #19, #20, and #21 merged, as of 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SakanaAI/AI-Scientist-v3,SakanaAI/AI-Scientist-v2,SakanaAI/AI-Scientist&type=date&theme=dark&legend=top-left" />
@@ -77,6 +78,7 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - 2026-10-28 - Rotation re-verification found the lineage's continuation: recorded the Nature publication of the v1/v2 methodology paper (March 26, 2026) and the October 11, 2026 opening of AI-Scientist-v3 (The Agentic Scientist), the family's first standard-license, coding-agent-orchestrated loop (arXiv 2610.18933), with v3 added to the star history chart.
 - 2026-11-14 - Rotation re-verification: all ten references re-fetched and live (one api.github.com 403 retried through the authenticated API), with v1 and v2 still dormant since 2025-12-19 and v3 quiet since its October 18 push.
 - 2026-11-24 - Rotation re-verification: all ten references re-fetched and live, with v1 and v2 still dormant since 2025-12-19; recorded v3's November 16-20 wave (61 commits, unreleased): the setup-task and run-campaign agent skills, native runs of harness-evaluated GPU tasks, the evaluator replay check and draft resume, shared writing-style rules for the paper prompts, and the review model moving from the retired o4-mini to gpt-5.6-terra.
+- 2026-12-10 - Rotation re-verification: all ten references re-fetched and live; recorded the lineage waking on December 9, 2026: v1 and v2 each landed their first commits since 2025-12-19 (the chktex shell-injection fix, v2 pull request #139 and v1 pull request #258), and v3's December 9 wave added 26 unreleased commits (sandbox deliverable contracts and hardening, expanded secret redaction, external-review alias fixes, and five merged pull requests), with v3's push date moved to December 9.
 
 ## See also
 

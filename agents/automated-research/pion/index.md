@@ -1,7 +1,7 @@
 ---
 title: Pion
 created: 2026-09-16
-updated: 2026-11-29
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autonomous-agents, real-world-eval, proprietary]
 readability: 3
@@ -67,6 +67,7 @@ The disagreeable claim I will defend: whatever you think of the ethics, judging 
 - 2026-11-07 - Full re-verification pass: all six references re-fetched and current; the Vending-Bench 2 leaderboard gained a new leader (Gemini 4 Carbon at $16,484.21) while the cited GPT-6 Astra figure of $15,514.70 stands on the board, and the Market and Café remain unprofitable.
 - 2026-11-18 - Full re-verification pass: all six references re-fetched and current, with the launch thread still at 497 points and the Market and Café still unprofitable per the launch post; the Vending-Bench 2 leaderboard added Gemini 4 Hydrogen, Gemini 4 Argon, and GPT-6.1 Sol since the last pass, with Gemini 4 Carbon still leading, and the Strengths citation's as-of figure moved to the board's head.
 - 2026-11-29 - Rotation re-verification: all six references re-fetched and current, with the launch thread still at 497 points, the launch post and product page unchanged, and both Project Vend papers unchanged; the Vending-Bench 2 leaderboard gained Gemini 4 Neon, which took the lead at $16,843.41 with Gemini 4 Carbon's $16,484.21 second and GPT-6 Astra's $15,514.70 third, and the Strengths citation's as-of figure moved to the board's head.
+- 2026-12-10 - Rotation re-verification: all six references re-fetched and current, with the launch thread still at 497 points, the launch post and product pages unchanged, and the Vending-Bench 2 leaderboard head unchanged (Gemini 4 Neon at $16,843.41, Gemini 4 Carbon's $16,484.21 second, GPT-6 Astra's $15,514.70 third).
 
 ## See also
 
