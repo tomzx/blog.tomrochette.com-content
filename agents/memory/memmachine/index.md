@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The project was incubated inside MemVerge and is now described as community-driv
 ## Status
 
 **Active and mid-scale, with a corporate backer and no benchmark record.**
-3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-09, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-09).
+3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-09, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-01 - Volatile re-verification: no release after v0.4.0; recorded the December 1 default-branch fix keeping a segment deletion and its partition purge from deadlocking on PostgreSQL (#1995); the push date refreshed to 2026-12-01.
 - 2026-12-03 - Volatile re-verification: no release after v0.4.0; recorded the December 3 `list_partitions` commit, the first of a numbered partitions series, and gave the December 1 PostgreSQL deadlock fix its Status paragraph; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Volatile re-verification: no release after v0.4.0; recorded the pending December 3-to-5 default-branch batch (`resolve_uuid` and `unregister_uuid` in the partitions series, MCP HTTP across replicas, and the database and model libraries moved into extras); the push date refreshed to 2026-12-05.
+- 2026-12-10 - Volatile re-verification: no release after v0.4.0; recorded the pending December 5-to-9 batch extension (`/api/v2/ready` reporting store outages and `/api/v2/live` replacing `/api/v2/health` (#2022), each project made a partition of the server's own namespace so a project is never live while its partition is partly created or partly deleted (#2003), and SQLite vector stores batching id lists past SQLite's variable limit (#1955)); the push date re-checked at 2026-12-09.
 
 ## See also
 

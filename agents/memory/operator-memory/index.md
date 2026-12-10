@@ -1,7 +1,7 @@
 ---
 title: Operator Memory
 created: 2026-10-17
-updated: 2026-11-27
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, documentation, markdown, context-engineering]
 readability: 3
@@ -82,6 +82,7 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-11-22 - Recorded the coordinated package batch (November 21): pi@v1.3.0 (Project Init streamlined and the standalone index command retired), opencode-v2@v2.4.0, and helper@v1.13.0, with the npm parenthetical moved to 24 releases through 1.13.0 and the Codex adapter at 0.5.0; the push date refreshed to 2026-11-21.
 - 2026-11-25 - Recorded claude-code@v0.3.1 (November 22, the preamble reused in full-history forks) and the unreleased November 22-to-24 batch (preamble v1.1 retired with v2.0 the only preamble, Copilot guides in the references docs); the status push date refreshed to 2026-11-24.
 - 2026-11-27 - Recorded the batch's release (codex@v0.6.0 and codex@v0.6.1 on November 25, helper@v1.14.1 on November 26): the preamble restored after first-turn Codex edits, the brain docs reorganization, and conflicting Codex marketplace installs recovered; the helper count moved to 26 releases through 1.14.1 and the push date to 2026-11-26.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, architecture and comparison docs, the license, the issue comment, and the npm registry), helper still at 1.14.1 on the registry (modified 2026-11-26) and the repository still quiet since 2026-11-26; no facts changed.
 
 ## See also
 

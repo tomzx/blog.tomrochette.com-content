@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -17,7 +17,7 @@ LongMemory is an Apache-2.0 local-first memory engine: a TypeScript library, CLI
 
 ## What it is
 
-A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distribution is `longmemory` on npm, at 2.1.0 since 2026-11-26).
+A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distribution is `longmemory` on npm, at 2.1.3 as of 2026-12-10, the registry train moved from 2.1.0 to 2.1.2 (December 8) and 2.1.3 (December 10) while the GitHub release train stays at v2.0.1).
 The Hydrograph engine keeps immutable nodes, typed executable edges, worlds, entities, and traces, persisted to SQLite.
 Recall comes in four modes: strict (temporal, contradiction, confidence, and grounding gates), historical (point-in-time queries with a supplied valid time), associative (semantic, lexical, entity, and graph signals), and world-grounded (requires current external evidence).
 Governance is structural: tenant, organization, project, user, team, role, agent, task, and framework scopes, with MCP tool arguments unable to override server-bound identity.
@@ -26,7 +26,7 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 ## Status
 
 **Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-08, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
+4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-10, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-01 - Volatile re-verification: no release after v2.0.1; recorded the pending November 30-to-December 1 default-branch batch (project state serialized across writes and reused across control-mode MCP requests, skill and asset writes embedded before their turn, conflicting event reuse rejected with the summary, timeline, and Hopfield behavior aligned, a failed connector sync recorded, the findable-memories fix merged as #224); the push date refreshed to 2026-12-01.
 - 2026-12-05 - Volatile re-verification: no release after v2.0.1; recorded the pending December 1-to-5 default-branch batch (dashboard paging and compact timeline data, and #244, fix(dashboard): fetch filtered timeline pages and summaries); the push date refreshed to 2026-12-05.
 - 2026-12-09 - Volatile re-verification: no release after v2.0.1; recorded the pending December 7-to-8 default-branch batch (project conflicts bounded and managed, fixed context fields held within the token budget (#248), and npm trusted publishing prepared); the push date refreshed to 2026-12-08.
+- 2026-12-10 - Volatile re-verification: no GitHub release after v2.0.1, and the npm registry train moved past it again (2.1.2 published December 8, 2.1.3 December 10, after 2.1.0 on November 26); recorded the pending December 9-to-10 default-branch batch (incremental import plans, the store closed on SIGTERM and SIGINT, ranking diversification limited to the head of the ranking, `longmemory_recall` returning only the context's memories as ids and scores with the recall-k cap fixed (#247), `LONGMEMORY_PROJECT_ID` honored over HTTP MCP, and `LONGMEMORY_EMBEDDING_FALLBACK` respected); the frozen-at-2.1.0 npm claims in the definition and References corrected; the push date refreshed to 2026-12-10.
 
 ## See also
 
@@ -100,6 +101,6 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - https://github.com/CaviraOSS/LongMemory - repository, 4,527 stars, activity, Apache-2.0, the OpenMemory rename, as of 2026-10-11
 - https://raw.githubusercontent.com/CaviraOSS/LongMemory/main/README.md - the Hydrograph memory model, recall modes, governance scopes, surfaces, and migration paths
 - https://raw.githubusercontent.com/CaviraOSS/LongMemory/main/LICENSE - the Apache-2.0 license text
-- https://registry.npmjs.org/longmemory - the official npm distribution, at 2.1.0 since 2026-11-26
+- https://registry.npmjs.org/longmemory - the official npm distribution, at 2.1.3 as of 2026-12-10 (2.1.2 on 2026-12-08), the registry train ahead of the GitHub release train (v2.0.1)
 - https://pypi.org/simple/longmemory-sdk/ - the PyPI distribution returning 404 at fetch time (2026-10-08 through 2026-10-18, checked across runs), the verification gap <!-- preflight-allow: https://pypi.org/simple/longmemory-sdk/ -->
 - https://news.ycombinator.com/item?id=46262294 - the Show HN thread (48 points, 16 comments, 2025-12-14), the launch record

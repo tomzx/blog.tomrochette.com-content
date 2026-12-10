@@ -1,7 +1,7 @@
 ---
 title: Cabinet
 created: 2026-10-02
-updated: 2026-11-29
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, knowledge-base, file-based, self-hosted]
 readability: 3
@@ -91,6 +91,7 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched live (all five reachable, no dead sources), no facts changed (the repository still quiet since 2026-08-25 with v0.6.0 the last release, the pricing page still showing the $20/$49 waitlist tiers with the $10 Cabinet AI add-on, create-cabinet still 0.5.0 on npm, the founder's Show HN reachable).
 - 2026-11-20 - Rotation re-verification: the repository, site, pricing page, and Show HN re-fetched live with no facts changed (the repository still quiet since 2026-08-25 with v0.6.0 the last release, the pricing page still showing the $20/$49 waitlist tiers with the $10 Cabinet AI add-on); npmjs.com served its bot wall this run, so create-cabinet's still-0.5.0 state grounded through registry.npmjs.org per the standing npm wall ruling.
 - 2026-11-29 - Rotation re-verification with every cited URL re-fetched live (the repository, site, pricing page, and Show HN): repriced, the cloud ladder moved from Cloud Pro $20/mo and Cloud Max $49/mo billed monthly to Pro $39/mo, Max $69/mo, and Ultra $119/mo on the yearly billing (save 20 percent, waitlist kept), with Cabinet AI included at $30 of AI use per month in place of the $10/mo add-on (Pricing, a Price history row, the Bottom line, and the matrix cell); the repository still quiet since 2026-08-25 with v0.6.0 the last release.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (the npm website link still serving its bot wall with the registry API answering for create-cabinet), the pricing page re-read unchanged at the 2026-11-29 ladder (Pro $39, Max $69, Ultra $119 on the yearly billing with Cabinet AI included, Cloud still waitlist), create-cabinet still 0.5.0 on the registry, the repository still quiet since 2026-08-25 with v0.6.0 the last release.
 
 ## See also
 

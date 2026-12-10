@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifec
 ## Status
 
 **Large and active, with adoption that outruns its discussion footprint.**
-29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-07, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-07).
+29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-10, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rohitg00/agentmemory&type=date&theme=dark&legend=top-left" />
@@ -102,6 +102,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-05 - The Agent Memory Leaderboard site answered 522 on the 2026-12-05 check (about 19 seconds on a plain and a browser fetch, after the 2026-12-04 timeouts) and the Wayback availability lookup offered no snapshot; the reference stays on its 2026-11-29 reading, marked for the pre-flight as a citation kept on purpose; no release after v0.9.34 and no default-branch commit since 2026-12-03.
 - 2026-12-07 - Recorded v0.9.35 (December 6, npm in sync at 0.9.35): a populated platform data directory wins over a legacy `./data` store with a warning at each start, `AGENTMEMORY_SECRET` never travels over plain HTTP to a non-loopback host, and graph retrieval indexes upgrade to a compact schema 5 layout at startup; recorded the pending December 6-to-7 eval batch (30 commits: a separate reader endpoint and Claude request settings for QA runs, LongMemEval official history and chain-of-note reader, a keyless ATM-Bench harness); the push date refreshed to 2026-12-07.
 - 2026-12-07 - Rotation claim-level re-read: the Status lead reworded to name v0.9.35 as the newest release (it still opened the chain with the v0.9.33 November 21 sentence); the README's benchmark claim corrected to its current wording (at least one relevant source for 96.2 percent of LongMemEval-S answerable questions and every required source for 84.7, the 95.2 percent R@5 figure gone), the 888k-token compression-spend table recorded as dropped from the README, and the engine pin corrected to iii v0.25.1; open issues and pull requests refreshed to 387 and trailing-month npm downloads to 77,871 (2026-11-07 to 2026-12-07), with the 54 tools, 12 hooks, 17 skills, and plugin lists re-read unchanged.
+- 2026-12-10 - Volatile re-verification: no release after v0.9.35; the pending December 7-to-10 eval and viewer batch extended (69 commits now: the recorded reader-endpoint work grown with the LongMemEval official json history and chain-of-note readers and the `--types` subsets, PersonaMem wired to the reader endpoint, and a viewer unlock state that shows authorization-required instead of unreachable on a 401, with an optional remember-on-this-device for the viewer secret and one unlock path resetting the 401 and running the fallback); the push date refreshed to 2026-12-10.
 
 ## See also
 

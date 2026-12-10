@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -21,7 +21,7 @@ A lightweight system from NevaMind with a core of about 500 lines, installable t
 Each supported host gets an adapter binary that binds two seams: record (a scheduled bridging task slices new session logs into self-contained jobs) and inject (a standing instruction in the host's instruction file tells the agent to retrieve before answering).
 The judgment stays inside the agent: it reads related existing pages, then chooses to do nothing, patch a page, or create one, and the service only stores, embeds, and retrieves the markdown.
 Automatic skill extraction turns useful history into named markdown skills with workflows, branches, and pitfalls, which any connected agent can retrieve later.
-The README's support matrix covers ChatGPT (Work mode), Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, WorkBuddy, and pi across macOS, Windows, and Linux; Codex has its own `memu-codex` adapter (2026-10-27) that mines `~/.codex/sessions/**/*.jsonl` and patches `~/.codex/AGENTS.md`, and the earlier Cola adapter and the generic `memu-agent` JSONL-dialect detector were removed upstream (November 16, with an "Upgrading from Cola or generic" section left in the README).
+The README's support matrix covers ChatGPT (Work mode), Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, WorkBuddy, and pi across macOS, Windows, and Linux; Codex has its own `memu-codex` adapter (2026-10-27) that mines `~/.codex/sessions/**/*.jsonl` and patches `~/.codex/AGENTS.md`, and the earlier Cola adapter and the generic `memu-agent` JSONL-dialect detector were removed upstream (November 16, with an "Upgrading from Cola or generic" section left in the README; the Cola adapter returned in v3.0.0-beta.0, December 9, while the generic detector stays removed).
 Deployment is a free hosted service (API key from memu.so, cross-device) or a self-hosted mode (private, single-device, your own embedding key).
 
 ## Status
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-12-07 (the default branch's newest commit is the recorded December 1 Windows bridging fix; the pushed_at movement is side branches), created 2025-07-29, as of 2026-11-29 (GitHub API).
+14,546 stars with the repository pushed 2026-12-10, created 2025-07-29, as of 2026-11-29 (GitHub API).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -50,6 +50,9 @@ The license file moved from LICENSE to LICENSE.txt, which the GitHub detector st
 The pending work extended (November 20 to 24, unreleased; v1.5.1 from March stays the latest tag): empty memory mirrors removed, legacy Claude macOS schedules inspected and removed, clearing memory now requiring explicit acknowledgement, URL matching sped up for batch resource commits, empty SDK embedding requests skipped, and CI routed to environment runners with merge checks.
 
 The pending work extended (November 26 to 27, v1.5.1 still the latest tag): shared settings migrate to TOML, query extraction becomes opt-in across hosts, unhashable block types are ignored in pi, Cursor, and WorkBuddy, patched certifi, filelock, and virtualenv versions are pinned, and process trees left by query extraction are cleaned up.
+
+The release train moved on December 9: v3.0.0-beta.0 (published 2026-12-09, flagged stable by GitHub, so the releases/latest endpoint now answers it) is the first release object since v1.5.1 (March) and the July v2.0.0-beta.0 prerelease: cloud-backed memory behind the existing CLI, the Cola host adapter back beside the matrix slot the November 16 pending commit removed it from, and the breaking one-event-name-per-action-and-outcome change with inline retrieve delivery (#621).
+The pending work extended past it (December 9 to 10, unreleased): stale resource submissions prevented (#867), the embedding alias included in the default EmbeddingProfilesConfig (#870), a lightweight memory index with structured extraction rules (#862), and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks (#876 to #880).
 
 ## Strengths
 
@@ -113,6 +116,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-01 - Volatile re-verification: no release after v1.5.1; recorded the pending November 30-to-December 1 default-branch batch (recall delivered before generation without extra turns on Pi, the Windows bridging wrapper surviving agent stderr, the checks run on the checker runners); the push date refreshed to 2026-12-01.
 - 2026-12-07 - Volatile re-verification: no release after v1.5.1 and no default-branch commit since the recorded December 1 batch (the pushed_at movement to 2026-12-07 is side branches); the push date refreshed.
 - 2026-12-09 - Volatile re-verification: no release after v1.5.1; recorded the pending December 7-to-9 default-branch batch (incomplete JSONL transcript records deferred, non-Markdown files ignored in recall commits, Codex user records with non-string content text kept, and bilingual docs-site retrieval guides); the push date refreshed to 2026-12-09.
+- 2026-12-10 - Recorded v3.0.0-beta.0 (December 9, the first release object past v1.5.1 and the July v2.0.0-beta.0 prerelease, flagged stable by GitHub: cloud-backed memory behind the existing CLI, the Cola host adapter back, and the breaking one-event-name-per-action-and-outcome change with inline retrieve delivery (#621)), which the 2026-12-09 pass had missed as a same-day release; recorded the pending December 9-to-10 batch (stale resource submissions prevented, the embedding alias in the default EmbeddingProfilesConfig, a lightweight memory index with structured extraction rules, and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks); the release notes added to References; the push date refreshed to 2026-12-10.
 
 ## See also
 
@@ -131,3 +135,4 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - https://pypi.org/pypi/memu-cli/json - memu-cli 0.10.0
 - https://hn.algolia.com/api/v1/items/46511540 - the January 2026 Show HN (11 points, 4 comments), the launch record
 - https://hn.algolia.com/api/v1/items/49070470 - the July 2026 story (4 points, 0 comments), the thin-discussion signal
+- https://github.com/NevaMind-AI/memU/releases/tag/v3.0.0-beta.0 - the v3.0.0-beta.0 release notes (2026-12-09): cloud-backed memory behind the CLI, the Cola host adapter, and the breaking one-event-name change (#621)

@@ -1,7 +1,7 @@
 ---
 title: Letta
 created: 2026-08-24
-updated: 2026-11-29
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, agent-frameworks]
 readability: 3
@@ -32,7 +32,7 @@ The `letta-ai/letta` repository (25.2k stars as of 2026-10-16) is now a landing 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=letta-ai/letta&type=date&legend=top-left" />
 </picture>
 
-Development moved to `letta-ai/letta-code` (3.6k stars as of 2026-10-16, 3,780 commits as of 2026-10-16, latest tagged release v0.34.72 on 2026-11-27).
+Development moved to `letta-ai/letta-code` (3.6k stars as of 2026-10-16, 3,780 commits as of 2026-10-16, latest tagged release v0.34.98 on 2026-12-08, 26 cuts past the v0.34.69-to-v0.34.72 window recorded on 2026-11-29).
 The v0.34.69 to v0.34.72 cuts (November 22 to 27) are fix work: task CRUD tools return full snapshots and subagents are scoped to a task description with forwarded launches run on the receiving computer (v0.34.69, v0.34.70), skills choose image models by task and preserve full edits, cloud options are validated against the resolved computer, telemetry reports launch failure codes and HTTP status, and subagent task descriptions are recorded in traces (v0.34.71), and steering is drained on provider retries (v0.34.72); the v0.34.70 cut also deleted all code comments and the low-value unit tests.
 The company raised a $10M seed led by Felicis at a $70M post-money valuation in September 2024.
 Letta Code launched December 2025 claiming the #1 model-agnostic OSS harness on TerminalBench; its HN thread drew 83 points and 37 comments, respect, not adoption-scale buzz.
@@ -56,6 +56,7 @@ Letta Code launched December 2025 claiming the #1 model-agnostic OSS harness on 
 Free: $0/month, BYOK plus 3 stateful agents, 5 MiB of storage per memory repository.
 Pro $20/month (up to 20 stateful agents, 50 MiB per repository) and now includes $20 of credits each month for any model, with remote sandboxes charged against credits; Teams Pro $20/seat/month adds shared agents and permissions; Enterprise custom and volume-based, as of 2026-11-13.
 Usage shows as dollar amounts and extra credits can be purchased at any time; server-side tools bill CPU time at $0.00015/second, and the former usage-based API plan with its $0.10-per-active-agent monthly metering no longer appears on the pricing page.
+The cloud sandbox runtime those credits pay for bills Regular $0.24, Large $0.47, and Xlarge $0.70 per running hour (1,000 credits = $1), prorated with no free allowance, as of 2026-12-10.
 **The free tier is genuinely usable because the expensive part (models) is yours.**
 
 ## Price history
@@ -91,6 +92,7 @@ Not for teams wanting stable infrastructure: the V1 server burial proves the roa
 - 2026-11-17 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the pricing ladder re-verified unchanged (Free with 3 stateful agents, Pro $20/mo including $20 monthly credits, Teams Pro $20/seat/mo, the $0.00015/sec tool CPU rate, no API-plan metering on the page), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.63 (2026-11-15) with development active through 2026-11-17.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post through its trailing-slash redirect, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the pricing ladder re-verified unchanged (Free with 3 stateful agents, Pro $20/mo including $20 monthly credits, Teams Pro $20/seat/mo, the $0.00015/sec tool CPU rate, no API-plan metering on the page), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.68 (2026-11-21) with development active through 2026-11-21.
 - 2026-11-29 - Rotation re-verified, every cited URL re-fetched and live (letta.com, the launch post, both repositories, the pricing page re-read with no price change, the MemGPT paper, the TechCrunch piece), recorded the v0.34.69 to v0.34.72 cuts (November 22 to 27) in Status: task snapshots and task-scoped subagents, the image-model and computer-default fixes, the telemetry codes, and the steering drain on retries.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched live, the pricing page re-read with no plan change (Free $0, Pro $20 including $20 monthly credits, Teams Pro $20/seat, the $0.00015/sec tool CPU rate) and the cloud sandbox runtime hourlies recorded in Pricing (Regular $0.24, Large $0.47, Xlarge $0.70 per running hour at 1,000 credits = $1, no free allowance); the letta-code train extended through v0.34.98 (2026-12-08), 26 cuts past the recorded v0.34.72.
 
 ## See also
 

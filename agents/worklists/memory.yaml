@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-10
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-09
+    last_checked: 2026-12-10
 # 44 most recent digest lines here (221 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-09 | memory | the TeleAI source's 2026-12-07-to-09 additions resolve with one admission, one fold-in, and the standing floor | MemoSync (SLEEPYBQ/MemoSync, 450 stars as of 2026-12-09, MIT, v0.47.0 on 2026-11-25) clears the bar as the local metamemory workbench (review gate, per-turn working-memory confirmation, reply citations, post-turn audit) with no HN footprint; knaisoma/data-olympus (31 stars, pre-release) folds into the okf-agent-memory ecosystem caution as the third OKF implementation; the rest reject below the 294-star floor on the thin-record tail"

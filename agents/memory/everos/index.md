@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-07 (the default branch moved November 30 to December 7 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-05).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-10 (the default branch moved November 30 to December 10 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -105,6 +105,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-03 - Volatile re-verification: no release after v1.8.0; recorded the pending December 2-to-3 default-branch batch (deleted owners redacted and device-add requests audited in the input log, portable memory export, verify, and import in the CLI, erased traces and deferred export in memtrace, site-local addresses refused in URI fetches, named providers shared across chat tasks, the purge budget, and configured credentials kept out of output) and gave the November 30-to-December 1 batch its Status paragraph; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Volatile re-verification: no release after v1.8.0; recorded the pending December 3-to-4 default-branch batch (named embedding providers, the memory root private to its owner, skill filter and case-lineage fixes, upstream error classification, the credential redaction fix, and the lifecycle invariants document); the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: no release after v1.8.0; recorded the pending December 7 batch (unfinished memcell extraction resumed, the system database private on POSIX, Hangul tokens kept with character bigrams); the push date refreshed to 2026-12-07.
+- 2026-12-10 - Volatile re-verification: no release after v1.8.0; the pending batch extended (December 8-to-10: owner deletion serialized with delivery models added (#702), device-add audit retention and the 429 input-log line pinned by tests); the push date refreshed to 2026-12-10.
 
 ## See also
 
