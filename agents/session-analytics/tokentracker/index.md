@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is built by xiufengsun, who holds 1,420 of the commits against 97 for the nex
 ## Status
 
 **Young and shipping at a daily clip: created 2026-04-05, with thirteen releases from 2026-11-26 to 2026-12-08, the newest v1.5.44 on 2026-12-08, after an npm package first published 2026-03-20.**
-2,305 stars (the dated baseline), 260 forks, and 54 open issues re-read 2026-12-09, pushed 2026-12-09 off the default branch (whose newest commit stays the v1.5.44 day, 2026-12-08).
+2,305 stars (the dated baseline), 261 forks, and 55 open issues re-read 2026-12-10, pushed 2026-12-10, whose newest commit is the v1.5.45 version bump of 2026-12-10, unreleased with no GitHub release published yet, landing beside a kiro-cli PATH fix for GUI-launched macOS apps.
 The Antigravity quota line moved inside two days: v1.5.38 (2026-12-02) read Antigravity limits from the official CLI status line and restored Grok sync and Claude SDK accounting, v1.5.40 (2026-12-03) showed the quota automatically through the official CLI with a copyable install command when the CLI is missing, and v1.5.41 (2026-12-03) added pacing for official CLI quota windows, Antigravity 5-hour and 7-day per-family limits in the desktop widget, usage export diagnostics preserved in Cursor automatic sync, and custom credit readings retained during outages.
 v1.5.42 (2026-12-04) recovers recorded Antigravity token usage, read from its commit since the release carries only a changelog link.
 v1.5.44 (2026-12-08) adds official MiniMax-M4 and MiniMax-M3.1-Flash rates and Antigravity control, tiered, and parity variant pricing, Ollama and MLX-LM token counting under local models, a French locale, live Claude Code activity in the pet, a Linux WebKit renderer kept except on NVIDIA over Wayland, and a pet spritesheet stream fix, with three first-time contributors.
@@ -89,6 +89,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API); recorded v1.5.43 (2026-12-07: the Antigravity menu bar labels localized, the macOS desktop widget honoring the Used/Remaining limits display mode, and the Windows `agy.exe` usage help accepted); forks 258 to 260, open issues 59 to 55, the pushed date moved to 2026-12-07.
 - 2026-12-08 - Recorded v1.5.44 (2026-12-08: MiniMax-M4 and MiniMax-M3.1-Flash rates, Antigravity variant pricing, Ollama and MLX-LM token counting, a French locale, live pet activity, a Linux WebKit renderer fix, and a spritesheet stream fix, with three first-time contributors); the pushed date moved to 2026-12-08.
 - 2026-12-09 - Volatile re-verification: no release after v1.5.44 and no default-branch commit after it, the 2026-12-09 push landing off the default branch; open issues 55 to 54, forks unchanged at 260.
+- 2026-12-10 - Volatile re-verification: no release after v1.5.44 in the releases feed, with a v1.5.45 version bump and a kiro-cli PATH fix for GUI-launched macOS apps landing unreleased on the default branch on 2026-12-10; forks 260 to 261, open issues 54 to 55, the pushed date moved to 2026-12-10.
 
 ## See also
 
