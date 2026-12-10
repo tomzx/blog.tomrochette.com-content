@@ -1,7 +1,7 @@
 ---
 title: Fusion
 created: 2026-10-11
-updated: 2026-12-07
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, kanban, multi-agent, worktrees, open-source]
 readability: 3
@@ -26,9 +26,9 @@ The dashboard is built on dustinbyrne/kb; the docs are in-repo and unusually com
 ## Status
 
 **Active and heavily pushed, but early preview, and the stable npm channel lags the repository.**
-1,270 stars as of 2026-11-15, 185 forks and 109 open issues and pull requests as of 2026-12-07, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit still the 2026-12-04 dependabot bump of actions/setup-java to 6.3.0 (#3738), the first merge since the 2026-10-26 dependabot bump and itself a dependency bump, the other pushes landing on pull-request branches (GitHub API, 2026-12-07).
-The newest GitHub release and npm beta is v0.78.0-beta.9 (2026-10-23, still the only beta since September 25, its notes pinning every Pi runtime package to an exact version after an npm install breakage); npm `latest` is still 0.77.0 (2026-09-02), so the stable channel has run more than thirteen weeks behind a repository whose pull-request queue still moves daily while main has merged only the 2026-12-04 setup-java bump since 2026-10-26 and npm has not published since 2026-10-23 (as of 2026-12-07).
-The package drew 1,412 npm downloads in the trailing month ending 2026-12-02, and a Hacker News search still returns no story about it (2026-12-04).
+1,270 stars as of 2026-11-15, 186 forks and 110 open issues and pull requests as of 2026-12-10, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit still the 2026-12-04 dependabot bump of actions/setup-java to 6.3.0 (#3738), the first merge since the 2026-10-26 dependabot bump and itself a dependency bump, the other pushes landing on pull-request branches (GitHub API, 2026-12-10).
+The newest GitHub release and npm beta is v0.78.0-beta.9 (2026-10-23, still the only beta since September 25, its notes pinning every Pi runtime package to an exact version after an npm install breakage); npm `latest` is still 0.77.0 (2026-09-02), so the stable channel has run more than fourteen weeks behind a repository whose pull-request queue still moves daily while main has merged only the 2026-12-04 setup-java bump since 2026-10-26 and npm has not published since 2026-10-23 (as of 2026-12-10).
+The package drew 1,387 npm downloads in the trailing month ending 2026-12-08, and a Hacker News search still returns no story about it (2026-12-10, the 14 hits naming Riffusion and other unrelated fusions).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Runfusion/Fusion&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ My disagreeable claim: auto-merge on green gates is where this category is going
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched (repository via the API, README and docs map, product site, releases, npm registry and trailing-month downloads, HN search) and all claims confirmed, including the merge stall holding (main newest 2026-10-26, npm `latest` still 0.77.0, beta.9 still the newest release), downloads re-baselined down to 1,865 for the month ending 2026-11-21, and the stable channel's lag moved to more than eleven weeks; the What-it-is line recorded the README's shifts (Kimi K3 and user-defined custom providers joining the provider roster, Hermes, Paperclip, and OpenClaw now marked experimental runtime plugins with Factory AI an optional Droid CLI provider, the shipping-weekly README badge beside the site's shipping-daily badge) and the docs map's Shared Cluster Protocol row now naming shared-PostgreSQL claims and leases with multi-leader mesh replication retired; no other material change.
 - 2026-12-04 - Recorded the merge stall reading one dependabot bump later: main's first merge since the 2026-10-26 bump is the 2026-12-04 bump of actions/setup-java to 6.3.0 (#3738), so main still takes dependency bumps only while npm `latest` stays 0.77.0 (2026-09-02) and v0.78.0-beta.9 (2026-10-23) stays the newest release, now thirteen weeks of stable-channel lag; downloads re-baselined down to 1,412 for the month ending 2026-12-02, forks 183 and open issues 109.
 - 2026-12-07 - Volatile re-verification: pushed_at refreshed to 2026-12-06 with main's newest commit still the 2026-12-04 setup-java bump (the push landing on pull-request branches), forks 185 and open issues 109, and npm re-read unchanged (`latest` 0.77.0 of 2026-09-02, `beta` 0.78.0-beta.9 of 2026-10-23); no material change.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched (repository via the API, README and docs map, product site, releases, npm registry and trailing-month downloads, HN search) and all claims confirmed, including the merge stall holding (main's newest commit still the 2026-12-04 setup-java bump, npm `latest` still 0.77.0, `beta` still 0.78.0-beta.9), forks 186 and open issues 110, downloads re-baselined down to 1,387 for the month ending 2026-12-08, the stable channel's lag moved to more than fourteen weeks, the HN query's 14 hits all naming unrelated fusions (Riffusion among them), and the site badge still shipping daily beside the README's shipping weekly; no material change.
 
 ## See also
 
@@ -90,11 +91,11 @@ My disagreeable claim: auto-merge on green gates is where this category is going
 
 ## References
 
-- https://github.com/Runfusion/Fusion - repository facts: MIT, created 2026-04-13, pushed 2026-12-04 with main's newest commit 2026-12-04, a dependabot bump (GitHub API, as of 2026-12-04)
+- https://github.com/Runfusion/Fusion - repository facts: MIT, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit 2026-12-04, a dependabot bump (GitHub API, as of 2026-12-10)
 - https://raw.githubusercontent.com/Runfusion/Fusion/main/README.md - the loop description, PROMPT.md planning, worktree flow, model-lane table, Kimi K3 and custom-provider roster, the experimental Hermes, Paperclip, and OpenClaw runtime plugins, the shipping-weekly badge, workflow editor, and companies.sh import
 - https://raw.githubusercontent.com/Runfusion/Fusion/main/docs/README.md - the documentation map: oversight levels, workflow steps, missions, storage, ACP runtime contract, the shared-PostgreSQL cluster protocol with multi-leader mesh replication retired, sandbox backends, plugins
 - https://runfusion.ai - the product site: board and Command Center tours, model lanes, mesh nodes, mobile apps, Paperclip compatibility, the shipping-daily badge, and the autonomy claims recorded as cautions
-- https://api.github.com/repos/Runfusion/Fusion/releases - v0.78.0-beta.9 (2026-10-23) newest release, the first beta since v0.78.0-beta.7 (2026-09-25), as of 2026-11-22
+- https://api.github.com/repos/Runfusion/Fusion/releases - v0.78.0-beta.9 (2026-10-23) newest release, the first beta since v0.78.0-beta.7 (2026-09-25), as of 2026-12-10
 - https://registry.npmjs.org/@runfusion/fusion - dist-tags: latest 0.77.0 (2026-09-02), beta 0.78.0-beta.9
-- https://api.npmjs.org/downloads/point/last-month/@runfusion/fusion - 1,865 downloads in the trailing month ending 2026-11-21 (point window, 2026-10-23 through 2026-11-21)
-- https://hn.algolia.com/api/v1/search?query=runfusion&tags=story - the footprint scan finding no story (2026-11-22)
+- https://api.npmjs.org/downloads/point/last-month/@runfusion/fusion - 1,387 downloads in the trailing month ending 2026-12-08 (point window, 2026-11-09 through 2026-12-08)
+- https://hn.algolia.com/api/v1/search?query=runfusion&tags=story - the footprint scan finding no story (2026-12-10, the hits naming Riffusion and other unrelated fusions)
