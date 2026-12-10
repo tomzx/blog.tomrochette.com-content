@@ -1,7 +1,7 @@
 ---
 title: CodeAlive
 created: 2026-10-05
-updated: 2026-11-29
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, code-graphs, mcp, saas]
 readability: 3
@@ -79,6 +79,7 @@ My disagreeable claim: CodeAlive's pricing model, the engine unbundled from the 
 - 2026-11-15 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table and per-action rates unchanged, the self-hosted page still carrying the no-SOC-2 statement by its own text, the pricing URL still redirecting to the homepage, the quickstart, the MCP v3 docs with the eleven tools and the migration guide, the 3.0 announcement, the installer package still at 1.0.8 since February, and the HN search); the zero-HN-story footprint re-confirmed (all top hits unrelated); no claim changed.
 - 2026-11-20 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table and per-action rates unchanged, the self-hosted page, the pricing URL still redirecting to the homepage's pricing section, the quickstart, the MCP v3 docs, the 3.0 announcement, the installer package still at 1.0.8 since February, and the HN search still returning only unrelated stories); no claim changed.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Hobby $15, Pro $50, and Team from $100, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL still redirecting to the homepage, the quickstart, the MCP v3 docs, the 3.0 announcement, the installer package still at 1.0.8 since February, and the HN search still returning only unrelated "keep your code alive" titles); no claim changed.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Hobby $15, Pro $50, and Team from $100 with all four per-action rates confirmed on the page's own markup at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its "No SOC 2 badge yet" statement by its own text, the pricing URL still redirecting to the homepage's pricing section, the quickstart still carrying the installer package, the 3.0 announcement re-read with Tool API v3, the ContextResearchAgent, and RepoContextBench all present, the installer package still at 1.0.8 since 2026-02-16, and the HN footprint re-run as a title-restricted search returning zero stories); the MCP docs re-read through their markdown rendering with all eleven tools present, search through relationship traversal to the stateless `chat` synthesis fallback; no claim changed.
 
 ## See also
 
