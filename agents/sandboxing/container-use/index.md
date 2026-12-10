@@ -1,7 +1,7 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-10
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
@@ -34,10 +34,10 @@ Star-heavy and development-light: 4.1k stars and about 36 contributors as of 202
 </picture>
 
 The Show HN launch on 2025-06-05 drew 82 points, the category's mid-sized launch.
-The release train stopped at v0.4.2 on 2025-08-19, and no release has followed in the fifteen months since.
+The release train stopped at v0.4.2 on 2025-08-19, and no release has followed in the nearly sixteen months since.
 2026 brought three commit days: one in February, one in June, and an August 11-12 burst of seven commits that shipped a path-traversal fix for the environment export path (issue #337); repository pushes since then were branch activity only through 2026-11-14, until 2026-12-03, when four documentation commits by Dagger's founder Solomon Hykes (the `shykes` account) landed on the default branch: an archive notice in the README and on the website, the website link dropped from the README, and an expired Discord invite replaced in the issue template.
-As of 2026-12-05 container-use.com and every documentation path under it answer 301 to https://dagger.io, the README's documentation link points at the repository's `docs/` directory, and the GitHub archived flag is still unset.
-**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-05, and container-use.com now redirects to dagger.io.**
+As of 2026-12-10 container-use.com and every documentation path under it answer 301 to https://dagger.io, the README's documentation link points at the repository's `docs/` directory, and the GitHub archived flag is still unset.
+**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-10, and container-use.com now redirects to dagger.io.**
 
 ## Strengths
 
@@ -48,7 +48,7 @@ As of 2026-12-05 container-use.com and every documentation path under it answer 
 
 ## Cautions
 
-- Archived: the README declares the project unmaintained since 2026-12-03 (the GitHub archived flag not yet set as of 2026-12-04), with no release since 2025-08-19 and no maintainer committing, so plan on a fork or a replacement.
+- Archived: the README declares the project unmaintained since 2026-12-03 (the GitHub archived flag not yet set as of 2026-12-10), with no release since 2025-08-19 and no maintainer committing, so plan on a fork or a replacement.
 - The container boundary shares the host kernel, and no audit or threat model is published; the August 2026 path-traversal patch shows the environment-export surface needed a security fix within living memory.
 - No documented egress policy or network controls: environments get normal container networking, unlike CubeSandbox's per-domain policy or Brood Box's profiles.
 - Requires Docker and Git on the host, with Dagger's engine doing the container work underneath.
@@ -80,6 +80,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-12-04 - Recorded the archive: four documentation commits of 2026-12-03 by Dagger's founder added an Archived badge and a no-longer-maintained notice to the README and the website (no bandwidth, forks welcome, the code staying under Apache-2.0), the GitHub archived flag still unset as of 2026-12-04, moving Status, Cautions, and Bottom line off the stalled-project reading; every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 through the GitHub API, the documentation pages, the 82-point launch thread).
 - 2026-12-05 - Recorded the documentation site's end: container-use.com and its five documentation paths answer 301 to https://dagger.io, so the five documentation citations moved to the repository's docs directory (where the README's documentation link now points), and the GitHub archived flag was still unset as of 2026-12-05.
 - 2026-12-08 - Volatile refresh: main quiet since the last verification with the repository-level push moving to 2026-12-07 on branch activity, v0.4.2 still the newest release.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API and the release record still ending at v0.4.2 (2025-08-19), the README's Archived badge and no-longer-maintained notice, the five documentation pages with the agent-client coverage unchanged, the 82-point launch thread); container-use.com and its documentation paths still answer 301 to https://dagger.io and the GitHub archived flag is still unset as of 2026-12-10, with main quiet since 2026-12-07, so the archived reading stands.
 
 ## See also
 
@@ -93,10 +94,10 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 
 - https://github.com/dagger/container-use - repository, 4.1k stars, contributor count, dates, license, README mechanism, as of 2026-10-12, and the README's Archived badge and archive notice since 2026-12-03
 - https://raw.githubusercontent.com/dagger/container-use/main/README.md - the README text read on 2026-12-04: the Archived badge and the no-longer-maintained notice naming Dagger's bandwidth and welcoming forks
-- https://raw.githubusercontent.com/dagger/container-use/main/docs/introduction.mdx - documentation introduction: MCP server, Dagger containers plus git worktrees, environment model (repository copy; container-use.com redirects to dagger.io as of 2026-12-05)
-- https://raw.githubusercontent.com/dagger/container-use/main/docs/quickstart.mdx - Docker and Git requirements, install paths, the MCP wiring (repository copy; container-use.com redirects to dagger.io as of 2026-12-05)
-- https://raw.githubusercontent.com/dagger/container-use/main/docs/secrets.mdx - the four secret-reference schemas, in-container resolution, log and output stripping (repository copy; container-use.com redirects to dagger.io as of 2026-12-05)
-- https://raw.githubusercontent.com/dagger/container-use/main/docs/environment-configuration.mdx - default environment config, agent adaptations, the import workflow (repository copy; container-use.com redirects to dagger.io as of 2026-12-05)
-- https://raw.githubusercontent.com/dagger/container-use/main/docs/agent-integrations.mdx - the documented agent-client coverage (repository copy; container-use.com redirects to dagger.io as of 2026-12-05)
+- https://raw.githubusercontent.com/dagger/container-use/main/docs/introduction.mdx - documentation introduction: MCP server, Dagger containers plus git worktrees, environment model (repository copy; container-use.com redirects to dagger.io as of 2026-12-10)
+- https://raw.githubusercontent.com/dagger/container-use/main/docs/quickstart.mdx - Docker and Git requirements, install paths, the MCP wiring (repository copy; container-use.com redirects to dagger.io as of 2026-12-10)
+- https://raw.githubusercontent.com/dagger/container-use/main/docs/secrets.mdx - the four secret-reference schemas, in-container resolution, log and output stripping (repository copy; container-use.com redirects to dagger.io as of 2026-12-10)
+- https://raw.githubusercontent.com/dagger/container-use/main/docs/environment-configuration.mdx - default environment config, agent adaptations, the import workflow (repository copy; container-use.com redirects to dagger.io as of 2026-12-10)
+- https://raw.githubusercontent.com/dagger/container-use/main/docs/agent-integrations.mdx - the documented agent-client coverage (repository copy; container-use.com redirects to dagger.io as of 2026-12-10)
 - https://api.github.com/repos/dagger/container-use/releases - the release record ending at v0.4.2 (2025-08-19)
 - https://hn.algolia.com/api/v1/items/44193933 - the 82-point Show HN launch of 2025-06-05

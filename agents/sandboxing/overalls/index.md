@@ -1,7 +1,7 @@
 ---
 title: Overalls
 created: 2026-10-21
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, firecracker, nixos, self-hosted]
 readability: 3
@@ -23,7 +23,7 @@ Made by Geoffrey Huntley (the Ralph loop author) with support from Antithesis, C
 
 ## Status
 
-Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-12-08, twenty-six days after the announced launch date, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,389 commits as of 2026-11-29, up from 2,377 on 2026-11-07, with the launch-prep train continuing across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-12-07.
+Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-12-10, twenty-eight days after the announced launch date, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,390 commits as of 2026-12-10, up from 2,389 on 2026-11-29, the newest commit still the 2026-12-07 Mix security dependency update, with the launch-prep train continuing across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-12-07.
 The repository was created 2025-12-18 as loom, announced 2026-01-17 as The Weaving Loom, "infrastructure for evolutionary software" that he told readers not to use, and renamed to Overalls by mid-October 2026 (the loom URL 301-redirects; the website repository appeared 2026-10-16).
 1,557 stars as of 2026-10-21, MIT.
 
@@ -33,7 +33,7 @@ The repository was created 2025-12-18 as loom, announced 2026-01-17 as The Weavi
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ghuntley/overalls&type=date&legend=top-left" />
 </picture>
 
-The independent footprint is one 2-point Hacker News story from January 2026 whose title turns his own do-not-use caveat into a name warning, and my Algolia checks found no Overalls coverage at all before launch (as of 2026-10-21).
+The independent footprint is one 2-point Hacker News story from January 2026 whose title turns his own do-not-use caveat into a name warning, and my Algolia checks found no Overalls coverage at all before launch and none since (checked 2026-12-10).
 **A pre-launch platform with over 170 written architecture decision records and named corporate supporters, but no release, no audit, and no third-party evaluation yet.**
 
 ## Strengths
@@ -76,6 +76,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and alive (the repository README banner still reading "Overalls launches on 12 November 2026" over the research-preview notice, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread holding at 2 points, the redirecting loom URL, and the website repository); still no release or tag, with the trunk's newest commit the 2026-11-16 devenv dependency update.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository README banner still reading "Overalls launches on 12 November 2026" over the research-preview notice as of 2026-11-29, seventeen days past the announced date, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, and the website repository); still no release or tag, with the trunk count advancing from 2,377 (2026-11-07) to 2,389 (2026-11-29) across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-11-26.
 - 2026-12-08 - Volatile refresh: one commit since the last verification, a Mix security dependency update on 2026-12-07, with the repository pushed 2026-12-07 and no published release; the README banner still reads the launch notice as of 2026-12-08, twenty-six days after the announced launch date.
+- 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread holding at 2 points, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice as of 2026-12-10, twenty-eight days past the announced date, trunk holds 2,390 commits with its newest commit still the 2026-12-07 Mix security dependency update, and still no release or tag, so the passed-launch reading stands.
 
 ## See also
 
@@ -93,6 +94,6 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - https://overalls.dev/security/ - the vulnerability disclosure policy: private advisories, hall of fame, no bounty
 - https://ghuntley.com/loop/ - the 2026-01-17 Weaving Loom announcement: "infrastructure for evolutionary software", the do-not-use caveat, the system-verification Ralph loop
 - https://hn.algolia.com/api/v1/items/46648417 - the loom era's one independent story, a 2-point name warning (2026-01-16)
-- https://hn.algolia.com/api/v1/search?query=ghuntley%20overalls - no independent Overalls coverage before launch (checked 2026-10-21)
-- https://api.github.com/repos/ghuntley/loom - 301-redirects to ghuntley/overalls, the rename record (fetched 2026-10-21)
+- https://hn.algolia.com/api/v1/search?query=ghuntley%20overalls - no independent Overalls coverage before launch, still none (checked 2026-12-10)
+- https://api.github.com/repos/ghuntley/loom - 301-redirects to ghuntley/overalls, the rename record (fetched 2026-12-10)
 - https://github.com/ghuntley/overalls-website - the website repository ("self-hosted Firecracker dev machines"), created 2026-10-16

@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-10 | sandboxing | a trunk commit count taken by grepping the commits API's pages counts every nested sha or node_id field, not commits, so the count comes from the per_page=1 Link header's last page number | overalls' trunk read 2,570 by the sha grep and 2,390 by the Link header on 2026-12-10, the latter matching the recorded 2,389-plus-one series
 - 2026-12-10 | sandboxing | a channel's snapshot train can be followed by its stable cut within the same day, so a channel-snapshot reading does not extend past the day it was taken | brig's channel-main-0.7.4 snapshots of 2026-12-09 (16:28 and 17:20 UTC) were followed by the stable v0.7.4 object at 19:30 UTC the same day
 - 2026-12-10 | model-access | a member's HN footprint read separates stories about the company from stories pointing at the company's own blog posts | requesty's prompt-cache comparison reached 464 points on 2026-12-01 and a token-price piece 2 points on 2026-12-06 while the direct story count stayed at the single 1-pointer
 - 2026-12-10 | model-access | a model joining a plan roster with its own quota carve-out is recorded in the same sentence as the carve-out | minimax-coding-plan's M4 added beside M3.1 Flash with M4, image, and video counting only toward the weekly limit on Go, Explore, and Build, and Scale weekly-only
