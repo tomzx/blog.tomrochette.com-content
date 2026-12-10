@@ -1,7 +1,7 @@
 ---
 title: Claude Code Action
 created: 2026-10-11
-updated: 2026-12-08
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, claude-code, scheduling]
 readability: 3
@@ -19,13 +19,13 @@ Claude Code Action is Anthropic's official GitHub Action that runs Claude Code i
 One action (`anthropics/claude-code-action`) you wire into `.github/workflows`, installed against a GitHub App whose setup is a single `/install-github-app` command from Claude Code.
 Interactive mode fires on the trigger phrase (@claude by default, customizable) in issues, pull requests, and comments, plus optional label and assignment triggers; automation mode takes an explicit `prompt` input and runs on whatever event you attach, including cron schedules.
 It executes entirely on your own Actions runners and authenticates to Claude through an Anthropic API key, a Claude subscription, or one of the cloud providers (Amazon Bedrock, Google Vertex AI, Microsoft Foundry).
-It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x release train (v1.0.295 on 2026-12-04), with a documented migration path from the 2025 beta; the GitHub Latest badge still sits on the v1.0 announcement release of 2025-08-26.
+It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x release train (v1.0.296 on 2026-12-05), with a documented migration path from the 2025 beta; the GitHub Latest badge still sits on the v1.0 announcement release of 2025-08-26.
 
 ## Status
 
 **Active, official, and large.**
-9,497 stars as of 2026-10-13, 2,340 forks and 975 open issues and pull requests as of 2026-12-08 (GitHub API), created 2025-05-19 and pushed 2026-12-07, a push that landed off the default branch, whose head is still the 2026-12-05 commit that keeps Claude's file tools out of Mix's home directory (#2135).
-The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.295 on 2026-12-04), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
+9,497 stars as of 2026-10-13, 2,343 forks and 976 open issues and pull requests as of 2026-12-10 (GitHub API), created 2025-05-19 and pushed 2026-12-10, a push that again landed off the default branch, whose head is still the 2026-12-05 commit that keeps Claude's file tools out of Mix's home directory (#2135).
+The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.296 on 2026-12-05), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
 Hacker News has no dedicated launch thread; the most substantive coverage is a February 2026 security writeup that chained an external prompt injection through a PR-title race condition (TOCTOU) into remote code execution inside the privileged workflow, rated CVSS 7.7 (high) by Anthropic and fixed only in January 2026 after a months-long remediation, and beside it a July 2025 post describing an accidental prompt injection through the action (8 points, zero comments); both are the representative failure modes for every mention-triggered agent.
 
 <picture>
@@ -47,7 +47,7 @@ Hacker News has no dedicated launch thread; the most substantive coverage is a F
 - Prompt injection through untrusted issue and comment content stays the documented residual risk; secret scrubbing and optional bubblewrap PID-namespace isolation "reduces but does not eliminate" it, in the docs' own words, so workflow permissions must be minimized by hand. A February 2026 writeup made the risk concrete: an external attacker raced a legitimate PR title into an injection payload after a maintainer triggered the run, got Claude to overwrite the `bun` executable, and reached RCE inside the workflow (CVSS 7.7, fixed January 2026).
 - **Fork pull requests are skipped by default since v1.0.288 (2026-11-23)**: the action checks nothing out and starts no Claude for a pull request whose branch lives in another repository, including comments on it and `workflow_run` events for its runs, and a skip is green and quiet (a warning in the run, no comment, no Claude outputs), so a required check built on the action alone passes without a review and working a fork's pull request needs an explicit `allow_fork_prs` opt-in.
 - Claude Code only: no engine choice and no safe-outputs compilation, which is the gap GitHub Agentic Workflows sells against.
-- 975 open issues and pull requests (as of 2026-12-08) is a heavy backlog for an official action at this scale.
+- 976 open issues and pull requests (as of 2026-12-10) is a heavy backlog for an official action at this scale.
 
 ## Pricing
 
@@ -86,6 +86,7 @@ My disagreeable claim: the mention workflow is the best default in this category
 - 2026-11-29 - Volatile re-verification: the counters refreshed (2,294 to 2,310 forks, 968 to 970 open issues and pull requests) with the release train re-confirmed unchanged (v1.0.290 of 2026-11-25 still the newest cut, the default branch's head the same day's Claude Code 2.1.332 bump).
 - 2026-12-05 - Fully re-verified in rotation with every cited URL re-fetched: the README (mention, assignment, and automation triggers, provider paths, the `/install-github-app` quickstart, the migration guide, and the solutions catalog), the security docs (the RISKY flags, secret scrubbing, bubblewrap isolation, the bot-allowlist warning, and the fork-skip section), the usage docs, the official GitHub Actions docs, the repo page, the no-dedicated-launch-thread search, the July 2025 injection report (8 points, zero comments), the February 2026 Stawinski writeup (CVSS 7.7), and pull request 2114 all re-confirmed; the release train moved to v1.0.295 (2026-12-04), the Latest badge still sits on the v1.0 announcement release, and the counters refreshed (2,322 to 2,326 forks, 966 to 963 open issues and pull requests, pushed 2026-12-05).
 - 2026-12-08 - Re-verified in rotation with every cited URL re-fetched: the README's migration guide, solutions guide, and automation triggers, the security doc's RISKY flag and `allow_fork_prs` upgrade note (the fork-pull-request skip of #2114, still merged), and the cited HN thread still live (read through Algolia after the item page answered 429); v1 still the only release and the counters refreshed (2,326 to 2,340 forks, 963 to 975 open issues and pull requests, pushed 2026-12-07 with that push landing off the default branch, whose head is the 2026-12-05 #2135 commit).
+- 2026-12-10 - Recorded the v1.0.296 release (2026-12-05), published after the 2026-12-05 train fetch and missed by the 2026-12-08 re-verification, which re-checked only the releases/latest endpoint this repository pins to the 2025 v1 announcement; the counters refreshed (2,340 to 2,343 forks, 975 to 976 open issues and pull requests, pushed 2026-12-10 again off the default branch, whose head stays the 2026-12-05 #2135 commit).
 
 ## See also
 
@@ -97,12 +98,12 @@ My disagreeable claim: the mention workflow is the best default in this category
 ## References
 
 - https://github.com/anthropics/claude-code-action - repository, 9,497 stars, MIT license, as of 2026-10-13
-- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,340 forks, 975 open issues and pull requests, pushed 2026-12-07 with that push landing off the default branch, whose head is dated 2026-12-05, created 2025-05-19; re-verified 2026-12-08)
+- https://api.github.com/repos/anthropics/claude-code-action - exact counters (9,497 stars pinned at their 2026-10-13 fetch, 2,343 forks, 976 open issues and pull requests, pushed 2026-12-10 off the default branch, whose head is dated 2026-12-05, created 2025-05-19; re-verified 2026-12-10)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/README.md - trigger detection, provider paths, v1.0 migration note, solutions catalog (re-fetched 2026-11-24 and 2026-12-05)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/security.md - the RISKY flags, secret scrubbing, bubblewrap PID-namespace isolation, and bot-allowlist warnings (re-fetched 2026-11-24 and 2026-12-05; the new Pull requests from forks section and the `allow_fork_prs` opt-in recorded)
 - https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/usage.md - label and phrase triggers, automation prompts, plugin inputs (re-fetched 2026-11-24 and 2026-12-05, the `allow_fork_prs` input now listed)
 - https://code.claude.com/docs/en/github-actions - official docs: interactive and automation modes, write-access checks, schedule runs, CLAUDE.md standards (re-fetched 2026-11-24 and 2026-12-05)
-- https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=100 - the v1.0.x release train (v1.0.295 on 2026-12-04, re-fetched 2026-12-05) and the v1.0 announcement release still carrying the Latest badge (2025-08-26, re-verified via the releases list and the releases/latest endpoint 2026-11-24)
+- https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=100 - the v1.0.x release train (v1.0.296 on 2026-12-05, re-fetched 2026-12-10) and the v1.0 announcement release still carrying the Latest badge (2025-08-26, re-verified via the releases list and the releases/latest endpoint 2026-11-24)
 - https://hn.algolia.com/api/v1/search?query=claude%20code%20github%20actions&tags=story - the coverage scan finding no dedicated launch thread (2026-10-11, re-checked 2026-11-24 and 2026-12-05)
 - https://news.ycombinator.com/item?id=44527916 - the July 2025 accidental prompt-injection report (8 points, zero comments, re-fetched 2026-11-24 and 2026-12-05)
 - https://johnstawinski.com/2026/02/05/trusting-claude-with-a-knife-unauthorized-prompt-injection-to-rce-in-anthropics-claude-code-action/ - the February 2026 critical writeup: external prompt injection via a PR-title TOCTOU race reaching RCE through the `bun` executable, CVSS 7.7 rated by Anthropic, the August 2025-to-January 2026 remediation timeline (fetched 2026-11-14, re-fetched 2026-11-24 and 2026-12-05)

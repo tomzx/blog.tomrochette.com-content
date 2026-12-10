@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-09
+updated: 2026-12-10
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -25,7 +25,7 @@ It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hoste
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,570 forks as of 2026-12-09, pushed 2026-12-09, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,574 forks as of 2026-12-10, pushed 2026-12-10, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-12-04 - Recorded v4.9.1 (2026-12-02), which adds Secret Proxy support to `trigger env set` (a task sees only a placeholder, swapped into the request headers allowed for that secret), moving the current-version claim from v4.9.0 (December 1); the counters refreshed (1,557 forks, pushed 2026-12-04).
 - 2026-12-05 - Recorded v4.9.2 and v4.9.3 (both 2026-12-04), moving the current-version claim from v4.9.1 (December 2): v4.9.2 lets `dev`, `env`, `runs`, `tasks trigger`, and other CLI commands take an environment API key in `TRIGGER_ACCESS_TOKEN` so they run without a personal login, and v4.9.3 adds `trigger.dev dev list` plus server-side changes (scheduled fires reading a cached environment lookup, and per-member storage paths in development environments); the plan tiers and compute rates re-verified unchanged, so no price-history row; the counters refreshed (1,557 to 1,559 forks, pushed 2026-12-04).
 - 2026-12-09 - Recorded the v4.9.4 (2026-12-08) and v4.9.5 (2026-12-09) releases, moving the current-version claim from v4.9.3 (December 4); the counters refreshed (1,567 to 1,570 forks, pushed 2026-12-09).
+- 2026-12-10 - Refreshed the repository counters after the 2026-12-10 push (1,570 to 1,574 forks); v4.9.5 (2026-12-09) still the newest release.
 
 ## See also
 
@@ -109,7 +110,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 ## References
 
 - https://github.com/triggerdotdev/trigger.dev - repository scale, Apache-2.0 license, deployment model, as of 2026-10-13 (counters verified via the GitHub API the same run)
-- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,567 forks, pushed 2026-12-08, created 2022-11-30; re-verified 2026-12-08) and the Apache-2.0 license
+- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,574 forks, pushed 2026-12-10, created 2022-11-30; re-verified 2026-12-10) and the Apache-2.0 license
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.9.3 and v4.9.2 releases (both 2026-12-04, interleaved with their helm tags, re-fetched 2026-12-05) above the v4.9.1 release (2026-12-02, its notes adding Secret Proxy support to `trigger env set`, where a task sees only a placeholder that is swapped into the request headers allowed for that secret) above the helm-v4.9.1 tag, the v4.9.0 release (2026-12-01, its notes highlighting restricted-by-default outbound network access for sandbox tasks), the helm-v4.9.0 tag, and the v4.8.10 and v4.8.9 releases (both 2026-11-23, the page interleaving the helm tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.2 - the v4.9.2 release notes: `dev`, `dev archive`, `env`, `runs`, `tasks trigger`, `webhooks secret`, and `report` now accept an environment API key in `TRIGGER_ACCESS_TOKEN`, so they run without a personal login (fetched via the API 2026-12-05)
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.3 - the v4.9.3 release notes: `trigger.dev dev list` for active dev branches, and server changes (scheduled fires reading a cached environment lookup, per-member storage paths in development environments) (fetched via the API 2026-12-05)
