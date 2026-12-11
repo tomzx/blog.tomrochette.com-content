@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Three data modes surround that core: Local First uploads no memory text, Agent N
 ## Status
 
 **Young, fast-rising, and entirely self-evidenced.**
-929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-10, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
+929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-11, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sno-ai/sno-station&type=date&theme=dark&legend=top-left" />
@@ -54,7 +54,7 @@ v2.3.7 (November 30) makes a correction told once in any project reach every age
 v2.3.8 (December 1) hands a busy Codex agent its next task the moment its turn ends: on a busy computer Reach took so long to work out which agent it was that Codex cut the check off before it looked for messages, and it now answers in a fraction of the time.
 A fix pending past the release makes turn-end pickup skip cards already trashed or replied to.
 The version line itself is unreliable, and the pattern repeated: the v1.7.1 release this note recorded as newest on 2026-10-29 is now itself gone from tags and releases two days later, and GitHub tags jump from v1.3.5 to v1.7.2, so release history has been deleted or rewritten again; v1.7.2 and v1.7.3 still stand in tags and releases as of 2026-11-07, so the deletion has not recurred a third time.
-The what-runs-today table, six harness columns wide since v2.4.0, marks the shared memory, the mailbox, and Self Learning as released and proven end to end on clean machines.
+The what-runs-today table, six harness columns wide since v2.4.0, marks the shared memory, the mailbox, and Self Learning as released and proven end to end on clean machines (still six columns as of 2026-12-11, while v2.5.0 brought Grok and OpenCode into the squad).
 The reach line widened into peer messaging on the default branch (November 13 to 15, pending release): agents message each other through user workflows (an Instant Messenger and Agent Email, with translated guidance), peer messaging and threaded calls connect over a pinned iroh transport with a Codex wake client, native and portable terminal wake, and Orca composer drafts read when waking an agent, and network peers authenticate with bound message senders; dependency fixes (a standalone sanitizer update and vulnerable runtime versions removed) landed beside it, and the cross-computer messaging half shipped in v2.0.2.
 The published evidence is the project's own: dated screenshots in `docs/evidence` show a quota watch handing a long build to another agent at 2 percent remaining, Self Learning catching a repeated mistake and putting a rule into the live skills by morning, and a next-day check measuring whether its own skill changes helped, with an `evals/` directory (LoCoMo, Memora, r-at-5, and its own bench) behind the memory claims.
 I found no Hacker News thread and no independent writeup through 2026-10-28 searches (the Algolia story search still returned no thread on 2026-12-07), so 929 stars in five weeks rest on trending placements and promotional posts, the category's stars-ahead-of-discussion pattern at its youngest; one outside review exists since 2026-11-18, andrew.ooo's "Sno Station Review: Claude Code and Codex as One Squad", which the README has linked in its outside-review section since 2026-12-02 and whose verdict calls it the most complete attempt so far at the two-vendors-one-team workflow, a single hands-on review that leaves the self-evidenced reading standing.
@@ -72,7 +72,7 @@ I found no Hacker News thread and no independent writeup through 2026-10-28 sear
 - The release history is editable in practice, twice over: the v1.6.0 version this note first cited vanished from tags and releases within a day, and v1.7.1, recorded as the newest release on 2026-10-29, was gone from both two days later, so pin installs to a commit or a downloaded artifact rather than to a version number.
 - The default Agent Native mode uploads the day's sessions to Sno each night for Self Learning, so the "local" workstation has a default outbound path you must turn off in `~/.sno/settings.json`.
 - The free tier is a weekly allowance (memory for about 150 messages, Self Learning from about 20 sessions), and an unlinked computer gets one tenth of it, a funnel toward the sno.ai account.
-- Six-harness adapters on harnesses that move weekly is a maintenance bet, and the vendor's own framing ("not another AI memory tool") means scope may keep pulling toward a full workstation.
+- Eight-harness adapters on harnesses that move weekly is a maintenance bet, and the vendor's own framing ("not another AI memory tool") means scope may keep pulling toward a full workstation.
 
 ## Pricing
 
@@ -90,11 +90,11 @@ The allowance resets weekly; when it runs out a balance keeps Sno going, and wit
 
 - [PLUR](../plur/index.md): the other cross-harness shared store; PLUR is plain-text YAML engrams every harness reads directly, Sno Station is an encrypted store with a mailbox, handoffs, and a consolidation pass attached.
 - [agentmemory](../agentmemory/index.md): the cross-agent observation server; agentmemory captures and compresses what happens going forward, Sno Station shares one store and adds the overnight strengthen-and-retire pass.
-- [claude-mem](../claude-mem/index.md): the capture-and-compress leader bound to per-harness plugins; Sno Station is one store across six harnesses with no compression bill, but no independent record behind it.
+- [claude-mem](../claude-mem/index.md): the capture-and-compress leader bound to per-harness plugins; Sno Station is one store across eight harnesses with no compression bill, but no independent record behind it.
 
 ## Bottom line
 
-**Recommended for engineers running two or more of the six supported harnesses who want one encrypted memory with handoff and review, and who will treat every published number as the vendor's own until independent coverage exists.**
+**Recommended for engineers running two or more of the eight supported harnesses who want one encrypted memory with handoff and review, and who will treat every published number as the vendor's own until independent coverage exists.**
 Not for privacy-strict environments that cannot accept the default nightly session upload, teams needing multi-user memory, or anyone whose harness set falls outside the five adapters.
 
 ## Changes
@@ -119,6 +119,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-07 - Volatile re-verification: no release after v2.4.1 and no default-branch commit after its tag (the pushed_at movement to 2026-12-06 is side branches); the push date refreshed to 2026-12-06.
 - 2026-12-07 - Rotation claim-level re-read: every README, security-doc, site, and evals claim re-read unchanged (the six-harness what-runs-today table, the status-line Not yet line, the REM cadence of at most once a day or about 100 new memories, the three data modes, the SQLCipher v4-compatible store with the 0600 key file, Sno AI Corporation in California, and the Algolia search still finding no thread); recorded the one outside review the README has linked since 2026-12-02 (andrew.ooo, 2026-11-18), which qualifies the no-independent-coverage claim in Status and Cautions.
 - 2026-12-10 - Volatile re-verification: no release after v2.4.1; recorded the pending December 6-to-10 default-branch batch (Grok joins Reach and memory as a first-class agent with its own seats, transcript capture, and pairing, and OpenCode joins as a known agent with a mem-opencode workspace, squad-view session reads, and activity records); the what-runs-today table re-read still carrying the six named harnesses (last updated 2026-11-24), so the harness counts here and in the matrix stand until a release lands; the push date refreshed to 2026-12-10.
+- 2026-12-11 - Recorded v2.5.0 and v2.6.0 (both December 11): v2.5.0 ships the December 6-to-10 pending batch (Grok and OpenCode join the squad, sharing the same memory, answering Reach, getting started, called, and woken by the other agents, reviewing and getting reviewed, and taking tasks under the quota check), and v2.6.0 adds the review-and-pairing policy file (reviews and pairs always cross vendors with a pair refusing same-vendor pairings, pinning, weighting, and fallback order across the six pickable agents: Claude Code, Codex, Antigravity, Grok, Hermes, and OpenCode, and a quota check before every agent gets work); the README's what-runs-today table still carries its 2026-11-24 six-column set, so the harness counts here and in the matrix moved from six to eight on the release notes' evidence; the push date refreshed to 2026-12-11.
 
 ## See also
 

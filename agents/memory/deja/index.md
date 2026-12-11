@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-09, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-11, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -122,6 +122,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-05 - Recorded v0.25.4 (December 5): batch session removal in `deja forget` and `deja delete` with deferred rebuilds and JSON status, multilingual session experience memory across English, Russian, and CJK transcripts, request-scoped repository tree caching for faster hooks, declarative `HarnessSpec` registration, a Russian documentation hub, and reader fixes for Cursor, Antigravity, Kimi, and SQLite; the nightly prerelease channel noted (latest 2026-12-04); the Status lead moved from v0.25.3 and the push date refreshed to 2026-12-05.
 - 2026-12-07 - Volatile re-verification: no tagged release after v0.25.4 (a `nightly` release object of December 6 built from df0915f3 advertises unreleased code); recorded the pending December 6 batch (settled experience delivered across edit, search, and compaction, experience mining, compaction carry, and warmup locks tightened, Alt+key chords ignored in the palette and modals, `--html=<path>` and `--card=<path>` accepted with blank output paths refused); the push date refreshed to 2026-12-07.
 - 2026-12-09 - Recorded v0.25.5 (December 8): the December 6 pending batch shipped with additions (workspace-aware `deja mcp --connect` stdio sharing without loading a second index, ExperienceSettled extraction with bidirectional belief revision and mid-turn whispers, feature-branch handover continuity, in-place `execve` session handoffs, read-only `wip`, `review`, and `origin` MCP modes with policy enforcement, `deja index --allow-partial`, seeded bench blame/how/fix benchmarks, and the Simplified Chinese landing page with four new harness guides), npm re-verified in sync at 0.25.5; the Status lead moved from v0.25.4 and the push date refreshed to 2026-12-09.
+- 2026-12-11 - Volatile re-verification: no tagged release after v0.25.5; recorded the pending December 10-to-11 batch (keyboard navigation, ARIA tabs, and a mobile layout in `deja view`, duplicate harness markers, RespectDocEnd clamping, and empty StripLines fixed, Unix and macOS home slugs masked in redaction with IPv6 zone and loopback handling, DCS, SOS, PM, and APC strings and C1 string bodies stripped, globstar policy rules and Windows drive slugs matched, Kana voiced marks and Hangul Jamo composed with an ASCII fast path, the newest cached binary picked by semver in the Zed integration, Guardian review threads recognized as subagents in Codex, CommonMark fence lengths tracked in the Aider reader, the nvim resume selector and parsing fixed with an async statusline cache and `--` guards, Windows drive paths preserved in selectors, termwidth allocation reductions, and fuzz targets added for QueryParts, MatchesParts, and CJK invariants); the push date refreshed to 2026-12-11.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 ## Status
 
 **Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-08 (the default branch moved December 7 to 8 past the December 3 release), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-09).
+2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-10 (v0.3.4 of December 10 the latest release with PyPI in sync at 0.3.4), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
@@ -42,6 +42,7 @@ v0.3.1 (November 24, PyPI in sync at 0.3.1 as of 2026-11-25) brings Memanto Clou
 v0.3.2 (November 26) moves the LangGraph, Langfuse, and CrewAI integrations onto Memanto Cloud, with the Moorcheh local and on-prem keys kept as a fallback, and relicenses Memanto under Apache License 2.0.
 
 v0.3.3 (December 3) ships that batch as the release: the Python, TypeScript, and Go SDKs talk to Memanto Cloud directly, with no local `uvx memanto serve` process needed (an `mk_` key or `MEMANTO_API_KEY`, the Python client also following an active `memanto login`, and the Moorcheh and on-prem keys kept as local fallbacks; deleting an agent on Cloud requires `deleteMemories: true`), and `memanto-mcp` 0.1.6 and `claudecode-memanto` 0.1.3 follow, the MCP server listing the hosted `https://mcp.memanto.ai/mcp` endpoint in `server.json` with `delete_memories` on its delete-agent admin tool.
+v0.3.4 (December 10, PyPI in sync at 0.3.4) brings the Kimi Code, Hermes Agents, and Pydantic AI integrations onto Memanto Cloud: kimicode-memanto 0.1.1 works out of the box with `memanto login` or `MEMANTO_API_KEY` and ships the downloadable Kimi Code plugin bundle while keeping Moorcheh and on-prem for local setups, hermes-memanto 0.1.2 fixes plugin README packaging on install, and memanto-pydantic-ai v0.1.1 follows, with the three integration packages relicensed under Apache-2.0.
 The same day's commits add the hosted streamable-http remote to the MCP Registry `server.json` and a README and license cleanup (#2166), the license staying Apache-2.0. The README's `memanto connect` row names those thirteen targets as of 2026-12-05 (beside `connect multi`), where the November 18 read had counted fifteen, and its Coding agents row names fifteen, adding VS Code and Grok Build; PyPI reads 0.3.3 and npm 0.3.3 as of 2026-12-05.
 The default branch moved on after it (December 1 and 2, since shipped as v0.3.3): the Python, TypeScript, and Go SDKs (#2162) and the MCP server, bumped to 0.1.6 (#2161), now target hosted Memanto.
 The Claude Code integration followed on 2026-10-27 (claudecode-memanto v0.1.2): it is MCP-first now, bundling memanto-mcp so the install registers the memanto MCP server in `.mcp.json` or `~/.claude.json` with the memory tools pre-approved, matching `memanto connect`'s `--project-dir` and `--agent-id` flags; the same days added an MCP Dockerfile and llms-install.md for registry listings and connect fixes verifying agent instruction and skill paths.
@@ -100,6 +101,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-03 - Volatile re-verification: no release after v0.3.2; recorded the pending December 1-to-2 default-branch batch (the Python, TypeScript, and Go SDKs and the MCP server at 0.1.6 moved to hosted Memanto); the push date refreshed to 2026-12-02.
 - 2026-12-05 - Recorded v0.3.3 (December 3): the Python, TypeScript, and Go SDKs on Memanto Cloud with the local fallbacks kept, and `memanto-mcp` 0.1.6 and `claudecode-memanto` 0.1.3 following with the hosted MCP endpoint listed in `server.json`; the definition's named CLI list refreshed to the README's current thirteen connect targets (the count unchanged, Gemini CLI and Roo out, Devin Desktop, Kimi Code, and Pi in); the license re-read as Apache-2.0 after the README and license cleanup (#2166); the push date refreshed to 2026-12-04.
 - 2026-12-09 - Volatile re-verification: no release after v0.3.3; the December 7 default-branch batch is docs-only (a security policy and a DolphinBench note) beside a prior-contributor credit; the push date refreshed to 2026-12-08.
+- 2026-12-11 - Recorded v0.3.4 (December 10, PyPI in sync at 0.3.4): the Kimi Code, Hermes Agents, and Pydantic AI integrations joined Memanto Cloud (kimicode-memanto 0.1.1 working out of the box with `memanto login` or `MEMANTO_API_KEY` and shipping the downloadable Kimi Code plugin bundle while keeping Moorcheh and on-prem for local setups, hermes-memanto 0.1.2 fixing plugin README packaging on install, and memanto-pydantic-ai v0.1.1), with the three integration packages relicensed under Apache-2.0; the push date refreshed to 2026-12-10.
 
 ## See also
 

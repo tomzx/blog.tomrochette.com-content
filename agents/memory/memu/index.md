@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-12-10, created 2025-07-29, as of 2026-11-29 (GitHub API).
+14,546 stars with the repository pushed 2026-12-11, created 2025-07-29, as of 2026-11-29 (GitHub API).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -117,6 +117,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-07 - Volatile re-verification: no release after v1.5.1 and no default-branch commit since the recorded December 1 batch (the pushed_at movement to 2026-12-07 is side branches); the push date refreshed.
 - 2026-12-09 - Volatile re-verification: no release after v1.5.1; recorded the pending December 7-to-9 default-branch batch (incomplete JSONL transcript records deferred, non-Markdown files ignored in recall commits, Codex user records with non-string content text kept, and bilingual docs-site retrieval guides); the push date refreshed to 2026-12-09.
 - 2026-12-10 - Recorded v3.0.0-beta.0 (December 9, the first release object past v1.5.1 and the July v2.0.0-beta.0 prerelease, flagged stable by GitHub: cloud-backed memory behind the existing CLI, the Cola host adapter back, and the breaking one-event-name-per-action-and-outcome change with inline retrieve delivery (#621)), which the 2026-12-09 pass had missed as a same-day release; recorded the pending December 9-to-10 batch (stale resource submissions prevented, the embedding alias in the default EmbeddingProfilesConfig, a lightweight memory index with structured extraction rules, and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks); the release notes added to References; the push date refreshed to 2026-12-10.
+- 2026-12-11 - Volatile re-verification: no release after v3.0.0-beta.0; recorded the pending December 11 default-branch batch (batched embeddings honoring response indices, Hermes retrieval moved onto the pre_llm_call hook with legacy pi instructions cleaned, and a shared read mirror separated from per-run staging workspaces); the push date refreshed to 2026-12-11.
 
 ## See also
 

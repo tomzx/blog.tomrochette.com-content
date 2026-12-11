@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-07 with the default branch moved December 3 to 4 (push date re-checked 2026-12-07), and v1.6.12 (December 4) the latest stable release with PyPI in sync at 1.6.12 (re-verified 2026-12-05).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-11 with the default branch's movement since the December 4 release docs-only (three README commits on December 10), and v1.6.12 (December 4) the latest stable release with PyPI in sync at 1.6.12 (re-verified 2026-12-05).
 
 v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
 The default branch moved on after the v1.6.11 release (November 27 to 28, before v1.6.12): the Hermes plugin at 1.4.4 with its runtime venv imports isolated from the host, the MCP package bumped to 0.5.10, and the MCP release workflow set to run on dev as well.
@@ -120,6 +120,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-03 - Volatile re-verification: no release after v1.6.11, PyPI still at 1.6.11, and no default-branch commit since the recorded November 27-to-28 batch (the pushed_at movement to 2026-12-03 is side branches); the cloud pricing page re-read unchanged (Standard $0 with 100M tokens included, Premium $99 per month, Enterprise BYOC); the push date refreshed.
 - 2026-12-05 - Recorded v1.6.12 (December 4): first-class Azure Blob Storage, tighter rules on which database types may live on object stores, the default graph conversion skipped when no database exists, safer Postgres graph upgrades, Slack and Asana connector fixes, BEAM and LoCoMo reports under evals/, and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12); the Status lead moved from v1.6.11 and the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: no release after v1.6.12 and two default-branch commits after it (cognee-mcp pinned and locked at 1.6.12); the push date refreshed to 2026-12-07.
+- 2026-12-11 - Volatile re-verification: no release after v1.6.12; recorded the December 10 docs-only default-branch batch (the README leading with the LLM quickstart, one combined demo GIF of a coding session into the ontology editor, and the last README edits carried to main); the push date refreshed to 2026-12-11.
 
 ## See also
 

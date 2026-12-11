@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -28,7 +28,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 **Active and mid-scale, with a thin public-discussion footprint.**
 4,237 stars with the repository pushed 2026-12-09, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
 
-The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.0.0 the latest release with PyPI in sync at 1.0.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
+The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.1.0 since December 6 the latest release with PyPI in sync at 1.1.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=basicmachines-co/basic-memory&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ The default branch moved on after the November 26 addition (November 27 to 29, u
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=basicmachines-co/basic-memory&type=date&legend=top-left" />
 </picture>
 
-The default branch moved on again (December 4, unreleased, PyPI still at 1.0.0): the v1.1.0 changelog entry was added to the docs, the CLI stops installing and upgrading with `--prerelease=allow` and announces minor releases instead of auto-installing them, transient OpenAI embedding failures are classified as retryable 503s with a new `semantic_embedding_timeout` setting, and the embedding 503 hint points at `mode='text'`.
+The default branch moved on again (December 4, since shipped by v1.1.0): the v1.1.0 changelog entry was added to the docs, the CLI stops installing and upgrading with `--prerelease=allow` and announces minor releases instead of auto-installing them, transient OpenAI embedding failures are classified as retryable 503s with a new `semantic_embedding_timeout` setting, and the embedding 503 hint points at `mode='text'`.
 The default branch moved on after v1.0.0 (December 1 to 3, unreleased): the README replaced its ended beta price with the current Cloud plans, the ChatGPT plugin's top-level description was shortened and memory-start left out of its bundle, and the Claude Code plugin's `bm-setup` command was renamed `bm-claude-code-setup`.
 
 The registry-lag record ended: PyPI moved to 0.24.1 on 2026-10-23, in sync with the repository's tagged releases, after two months pinned at 0.23.2.
@@ -53,7 +53,7 @@ The pending train continued (November 19 to 24, still unreleased on PyPI at 1.0.
 
 The train extended on November 26 (still unreleased, PyPI at 1.0.0): trusted notes can be served as MCP skills, and FastMCP moved to 4.2.6.
 
-Latest release v1.1.0 (December 6, PyPI in sync at 1.1.0 as of 2026-12-07) shipped the tracked December 4 batch and added OpenClaw project reuse, `bm_schema` guidance that works without the bm CLI, a missing project refused with a recovery hint, first-note onboarding offered only for empty projects, the Hermes plugin conformed to Hermes v0.22's provider contract, read-cache hits served without raising, narration spans at debug level, n-gram builds without per-character scanning, file-path conflict checks through indexed columns, a note's created_at never recorded after its updated_at, UTF-8 CLI output on Windows, and CI running the full suites on all cores with a coverage floor. The default branch moved on after it (December 6 to 7, unreleased, four commits): every v1.1.0 breaking change listed under Breaking Changes in the docs, and fastmcp 4.2.7 pinned in core and plugins.
+Latest release v1.1.0 (December 6, PyPI in sync at 1.1.0 as of 2026-12-07) shipped the tracked December 4 batch and added OpenClaw project reuse, `bm_schema` guidance that works without the bm CLI, a missing project refused with a recovery hint, first-note onboarding offered only for empty projects, the Hermes plugin conformed to Hermes v0.22's provider contract, read-cache hits served without raising, narration spans at debug level, n-gram builds without per-character scanning, file-path conflict checks through indexed columns, a note's created_at never recorded after its updated_at, UTF-8 CLI output on Windows, and CI running the full suites on all cores with a coverage floor. The default branch moved on after it (December 6 to 11, unreleased): every v1.1.0 breaking change listed under Breaking Changes in the docs, fastmcp 4.2.7 pinned in core and plugins, the December 7-to-8 batch (note.changed MCP events emitted after journal commits and carrying the signed-in person's user id once the read cache retires, Postgres migration indexes built concurrently with search_index and file-path-alias indexes, batch links resolved against one identity snapshot, and a Pi native-MCP setup guide), and the December 11 additions (a Basic Memory capability for Pydantic AI agents, `bm ci` synthesizing on Pydantic AI and collecting runs outside Actions, a note write failing fast when it waits too long on a lock, and memory-lifecycle skill docs using the note type's own status values).
 
 ## Strengths
 
@@ -123,6 +123,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-12-05 - Volatile re-verification: no release after v1.0.0 (PyPI at 1.0.0); recorded the pending December 4 default-branch batch (the v1.1.0 changelog entry, the CLI no longer installing or upgrading with `--prerelease=allow` and announcing minor releases instead of auto-installing them, transient embedding failures classified as retryable 503s with `semantic_embedding_timeout`); the push date refreshed to 2026-12-04.
 - 2026-12-07 - Recorded v1.1.0 (December 6, PyPI in sync at 1.1.0): the tracked December 4 batch shipped with OpenClaw project reuse, `bm_schema` guidance without the bm CLI, the Hermes plugin on Hermes v0.22's provider contract, read-cache and conflict-check performance fixes, UTF-8 CLI output on Windows, and a CI coverage floor; recorded the four post-release commits (every v1.1.0 breaking change listed under Breaking Changes, fastmcp 4.2.7 pins); the push date refreshed to 2026-12-07.
 - 2026-12-09 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 7-to-8 default-branch batch (`bm_write` gaining a `replace_frontmatter` opt-in, `note.changed` MCP events emitted after journal commits and carrying the signed-in person's user id once the read cache retires, Postgres migration indexes built concurrently with search_index and file-path-alias indexes, batch links resolved against one identity snapshot, and a Pi native-MCP setup guide); the push date refreshed to 2026-12-09.
+- 2026-12-11 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the pending December 11 default-branch additions (a Basic Memory capability for Pydantic AI agents, `bm ci` synthesizing on Pydantic AI and collecting runs outside Actions, a note write failing fast when it waits too long on a lock, and memory-lifecycle skill docs using the note type's own status values); the push date refreshed to 2026-12-11.
 
 ## See also
 

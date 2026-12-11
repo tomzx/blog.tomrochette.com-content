@@ -42,7 +42,7 @@ Persistent memory for agents: the file conventions, the portable format, the cap
 - [Operator Memory](operator-memory/index.md) - the BSD-3-Clause harness-agnostic documentation brain: the working agent consults and rewrites markdown specs, decisions, and indexes in three git-tracked partitions as structural phases of every task.
 - [PLUR](plur/index.md) - the Apache-2.0 local-first engine giving every wired harness one shared store of plain-text YAML engrams, with auto-injection adapters for eight coding agents.
 - [Screenpipe](screenpipe/index.md) - Negentropy Labs' source-available capture engine (YC S26): a local screen-and-audio timeline agents query over MCP, with paid commercial licensing.
-- [Sno Station](sno-station/index.md) - the Apache-2.0 cross-harness squad-memory workstation: one encrypted local memory for Codex, Claude Code, Gemini, Hermes, Cursor, and OpenClaw, with quota handoffs, peer review, and a nightly REM pass that strengthens and retires facts.
+- [Sno Station](sno-station/index.md) - the Apache-2.0 cross-harness squad-memory workstation: one encrypted local memory for Codex, Claude Code, Gemini, Hermes, Cursor, OpenClaw, Grok, and OpenCode, with quota handoffs, peer review, and a nightly REM pass that strengthens and retires facts.
 - [Supermemory](supermemory/index.md) - the benchmark-forward memory API (facts, profiles, and RAG in one engine) with an MIT one-binary local mode and a $19-$399/mo hosted ladder.
 - [TencentDB Agent Memory](tencentdb-agent-memory/index.md) - Tencent's MIT plugin giving OpenClaw and Hermes reversible compression into node_id drill-down Mermaid canvases over a local persona pyramid.
 - [Zep](zep/index.md) - temporal knowledge graphs where contradictions invalidate old facts.

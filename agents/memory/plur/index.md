@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-08 (the default branch's newest commit is the December 8 v0.25.0 release), Apache-2.0, as of 2026-12-09 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-11 (release/0.25.1 branches merged to main ahead of a release, no release object after v0.25.0), Apache-2.0, as of 2026-12-11 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-05 - Recorded v0.24.1 (December 3): PLUR as a Claude Desktop extension, one `injection_budget` default of 4,000 tokens (was 2,000) shared by every harness, DeepSeek Harness 0.2, and a new Hermes release, with the December 2-to-3 default-branch batch shipping as the release; the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: the releases endpoint still reads v0.24.1 (December 3) as the latest release and the compare API shows no commit after its tag, so the pushed_at movement to 2026-12-07 is side branches; the push date refreshed.
 - 2026-12-09 - Recorded v0.25.0 (December 8, npm in sync at 0.25.0): the package line consolidated into one `@plur-ai/plur` package, Extensions for plug-in workflows, hooks on every save and search, a ten-times-smaller install, and `plur init` installing the embedding library (keyword-only search until it runs), with the shared-repository disclosure that earlier versions sent session summaries; the push date refreshed to 2026-12-08.
+- 2026-12-11 - Volatile re-verification: no release object after v0.25.0; recorded the pending December 11 release-branch merges (release/0.25.1 with the retired migrate package's manifest and test configs moving with the package and the evals files kept until the change ships, merged through the proofs and evals branches with a backmerge of main after the 0.25.0 release); the push date refreshed to 2026-12-11.
 
 ## See also
 

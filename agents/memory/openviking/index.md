@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-10, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-10).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-11, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -136,6 +136,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-07 - Read the service documentation's billing page: Volcano Engine's Managed SaaS prices Personal at 0.01 RMB an hour below 40,000 files with the first 50 files of each database free and Enterprise at 0.05 RMB an hour below 200,000 files with no free allowance, billed hourly post-paid in RMB or against an AgentPlan subscription's AFP quota (5 and 25 AFP an hour as the starting rates); the Pricing section states them, the Price history table is seeded with this first reading, the matrix pricing cell follows, a Cautions bullet records the automatic hourly billing and the AgentPlan shutoff, and both documentation pages are cited.
 - 2026-12-09 - Recorded OpenViking SuperAgent 0.5.8-final-preview (December 9) and the pending December 8-to-9 default-branch batch (sibling memory directories consolidated during session commits, adapter-based full-text grep search with strict mode, binary files intercepted on read and MCP with a download hint, the OpenClaw, Hermes, and Magpie plugins converged on the shared flow, path-lock heartbeat and orphaned-handoff fixes, the ragfs opt-in stat metadata refresh, the fs and vector-batch I/O pass, and the README publishing DolphinBench results); the push date refreshed to 2026-12-09.
 - 2026-12-10 - Volatile re-verification: no release after v0.5.8; the pending December 9-to-10 default-branch batch extended (a Windows installer bootstrap with its own short install address (#9153), watch directories coordinated without blocking connector runs (#9194), bounded credential-free restore batches (#9165), Studio dev and trusted-auth compatibility (#9197), and background-task timing and error-code metrics (#9198)); the push date refreshed to 2026-12-10.
+- 2026-12-11 - Volatile re-verification: no release after v0.5.8; recorded the pending December 10-to-11 default-branch batch (portable account registry snapshots exported and restored through ovpack with account domains exposed and HTTP restore contracts covered, an offline model queue with AIMD rate-limit recovery, the MCP protocol version upgraded, encrypted grep parallelized across files in ragfs, a file's own index summary readable in content reads, request-scoped application authentication for Feishu, redundant metadata checks dropped from localfs reads, a helm startupProbe for slow container starts, rerank honoring configured timeouts for the cohere and litellm providers, migrated profile events kept free of unrelated chat logs, label and field update paths moved to upserts, and empty-L0 compile tolerance with bounded target-tag retries); the push date refreshed to 2026-12-11.
 
 ## See also
 
