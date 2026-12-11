@@ -1,7 +1,7 @@
 ---
 title: Agent2Agent Protocol (A2A)
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, multi-agent]
 readability: 3
@@ -38,6 +38,7 @@ The repository shows 26,138 stars as of 2026-10-13, and the launch coalition of 
 Support concentrates in enterprise suites (Gemini Enterprise, Agentforce, watsonx Orchestrate, SAP Joule, Azure AI Foundry).
 On 2026-10-01 the project shipped an official A2A CLI (Apache-2.0, 154 stars as of 2026-10-10), a single command surface for discovering, messaging, and streaming from A2A agents, with a companion agent skill that teaches harnesses to drive it.
 On 2026-12-09 the docs added an A2A Extensions List page (#2556), a governed registry of extensions and custom protocol bindings in four categories (Official and Experimental under `a2aproject` governance, Example, and Independent listed for discoverability only), each entry carrying a type (Data-only, Profile, Method, or State Machine), an A2A target (v0.3, v1.0, or v1.1 draft), and an observed-artifacts readiness label.
+The docs then added Locus to the A2A integrations list and fixed moved links (both 2026-12-11, #2583 and #2601), with the spec still at v1.0.1 and no new release tag.
 No coding harness in this index speaks it natively; the closest touchpoint is [Gemini CLI](../../harnesses/gemini-cli/index.md), where community setups attach remote A2A agents, and the CLI-plus-skill pair is now the official bridge for the rest.
 
 ## Strengths
@@ -90,6 +91,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec stays at v1.0.1 (still the newest release tag), the official CLI's release train still ends at v0.5.0 (2026-11-19), the default branch carries five more docs-only commits (2026-11-29 and 11-30: partner and integration listings for Emboss #2343, DSR Corporation #2402, crosswalk #2435, ipvolt #2518, and Heym #2533), and the a2a-sdk trailing-month figure moved to 14,523,367 as of 2026-12-01, the first move off the 11,359,775 reading that held from 2026-10-07 through the 2026-11-12 re-read
 - 2026-12-05 - Re-verification on the pushed signal: the default branch carries one dependency commit since the 2026-12-01 rotation (the click floor raised to 8.5.1, #2550, 2026-12-04), the spec stays at v1.0.1 (still the newest release tag) and the official CLI's release train still ends at v0.5.0 (2026-11-19), and the a2a-sdk trailing-month figure moved to 14,638,754 as of 2026-12-05
 - 2026-12-09 - Re-verification on the pushed signal: the docs added the A2A Extensions List page (#2556, 2026-12-09), the governed registry of extensions and custom protocol bindings across Official, Experimental, Example, and Independent categories with entry types, A2A targets, and readiness labels, recorded in Status and added to References; the spec stays at v1.0.1
+- 2026-12-11 - Re-verification on the pushed signal: the docs added Locus to the A2A integrations list (#2583) and fixed moved links (#2601), both 2026-12-11, with the spec still at v1.0.1 and no new release tag
 
 ## See also
 

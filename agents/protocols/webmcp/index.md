@@ -1,7 +1,7 @@
 ---
 title: WebMCP
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, browser, w3c, agent-tools]
 readability: 3
@@ -26,7 +26,7 @@ The repository's `LICENSE.md` licenses all Reports in it under the W3C Software 
 ## Status
 
 **Active and past the flag stage, with one browser shipping and one agent consuming.**
-The repository shows 4,621 stars (2026-10-13), 154 open issues, and the default branch's newest commit on 2026-12-04, the day the `exposedTo` default landed on the default branch (#404), after a 2026-12-03 editorial-nits pass (#396), the 2026-12-02 generic tool calling explainer (#375), and the 2026-12-01 spec-text commit making each `waitForToolsUntil()` call tracked separately (#400), with a 2026-12-07 push at the repository level that left the default branch unchanged (as of 2026-12-08, GitHub API).
+The repository shows 4,621 stars (2026-10-13), 154 open issues, and the default branch's newest commit on 2026-12-10, the Opera implementation-status addition (#412), after the 2026-12-08 spec-text commit throwing when schemas or object input arguments JSON-serialize to a non-Object string (#410), the 2026-12-04 `exposedTo` default on the default branch (#404), a 2026-12-03 editorial-nits pass (#396), the 2026-12-02 generic tool calling explainer (#375), and the 2026-12-01 spec-text commit making each `waitForToolsUntil()` call tracked separately (#400), with a 2026-12-07 push at the repository level that left the default branch unchanged (as of 2026-12-11, GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&theme=dark&legend=top-left" />
@@ -94,6 +94,7 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the default branch gained two commits since the recorded 2026-11-29 revision, a 2026-12-01 spec-text change to index.bs making each `waitForToolsUntil()` call tracked separately (#400, +19/-12) and a 2026-12-02 generic tool calling explainer (#375, generalized-tool-calling.md, +411), so the report page stamp moved to 2026-12-02 and the newest spec-text revision to 2026-12-01, with the implementation-status page unchanged since its 2026-11-23 polyfill link commit (#387) and both standards-position issues unmoved (Mozilla's open, WebKit's closed as oppose) and open issues 151 as of 2026-12-03
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the default branch gained two commits since the recorded 2026-12-02 revision, a 2026-12-03 editorial-nits pass on index.bs (#396, +78/-73) and a 2026-12-04 spec-text change defaulting `exposedTo` to an empty sequence (#404, +9/-10, so a tool registered without it is exposed to same-origin documents only), so the report page stamp and the newest spec-text revision both moved to 2026-12-04; the What-it-is revision chain and the report Reference line, which had stayed at the 2026-11-29 revision through the last two passes, caught up; the implementation-status page and both standards-position issues are unchanged (Mozilla's open neutral, WebKit's closed oppose) and open issues 152 as of 2026-12-05
 - 2026-12-08 - Re-verification on the pushed signal: the 2026-12-07 repository-level push left the default branch at the 2026-12-04 `exposedTo` commit (#404), so the revision chain is unchanged; open issues 154 as of 2026-12-08
+- 2026-12-11 - Re-verification on the pushed signal: the default branch moved with the 2026-12-08 spec-text commit throwing when schemas or object input arguments JSON-serialize to a non-Object string (#410, so the newest spec-text revision is now 2026-12-08) and a 2026-12-10 commit adding Opera to the implementation-status page (#412); open issues 154 as of 2026-12-11
 
 ## See also
 
