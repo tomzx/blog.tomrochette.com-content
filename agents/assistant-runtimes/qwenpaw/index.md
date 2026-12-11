@@ -1,7 +1,7 @@
 ---
 title: QwenPaw
 created: 2026-08-30
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, by the AgentScope team; Alibaba involvement is visible in the deploy
 
 ## Status
 
-Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,255 open issues and PRs (778 of them issues) with the last push on 2026-12-09 as of 2026-12-09.
+Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,263 open issues and PRs (782 of them issues) with the last push on 2026-12-11 as of 2026-12-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentscope-ai/QwenPaw&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,8 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.0.post1 (2026-11-18) confirmed still the newest stable with 2.3.1b2 (2026-12-02) still the newest upload across 101 releases, and the open issue count and the last push date refreshed.
 - 2026-12-09 - Refreshed the open issue count and the last push date (v2.3.0.post1 still the latest release).
 
+- 2026-12-11 - Refreshed the open issue count and the last push date, with 2.3.1b3 (2026-12-11) replacing 2.3.1b2 as the newest PyPI upload (v2.3.0.post1 still the newest stable).
+
 ## See also
 
 - [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins
@@ -96,7 +98,7 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 
 - https://raw.githubusercontent.com/agentscope-ai/QwenPaw/HEAD/README.md - channels, security layers, install, roadmap
 - https://github.com/agentscope-ai/QwenPaw - stars, forks, dates, language
-- https://pypi.org/project/qwenpaw/ - package versions and cadence (re-checked 2026-12-08 via the registry API, 2.3.0.post1 the newest stable and 2.3.1b2 the newest upload across 101 releases)
+- https://pypi.org/project/qwenpaw/ - package versions and cadence (re-checked 2026-12-11 via the registry API, 2.3.0.post1 the newest stable and 2.3.1b3 the newest upload)
 - https://qwenpaw.agentscope.io/ - the docs site
 - https://github.com/agentscope-ai/agentscope - the parent framework behind the v2.0 rewrite
 - https://platform.agentscope.io/ - the free cloud deployment option

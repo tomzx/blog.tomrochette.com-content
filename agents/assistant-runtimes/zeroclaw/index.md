@@ -1,7 +1,7 @@
 ---
 title: ZeroClaw
 created: 2026-08-27
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, rust, open-source]
 readability: 3
@@ -23,7 +23,7 @@ An Android port ([ZeroClaw-Android](https://github.com/Natfii/ZeroClaw-Android),
 ## Status
 
 Active and large, but quietly so.
-32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-09 with 1,265 open issues (744 of them issues) as of 2026-12-09, Apache-2.0/MIT dual licensed.
+32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-11 with 1,252 open issues (745 of them issues) as of 2026-12-11, Apache-2.0/MIT dual licensed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,8 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs book introduction, the archived Android port, the HN thread via Algolia, the v0.9.0 release notes), v0.9.0 (2026-11-12) confirmed still the latest release, the ownership motto and the provider, channel, and tool counts intact, the four-opinion philosophy still the docs book's framing, the Android port confirmed still archived, the Hacker News thread still at 6 points, the README's config section now labeling its example a V3 config while the v0.9.0 release notes still name schema version 4 (a README wording lag to re-check next rotation), with the push and open-issue figures refreshed.
 - 2026-12-08 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
+
+- 2026-12-11 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 
 ## See also
 

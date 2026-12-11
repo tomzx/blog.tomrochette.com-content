@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Each agent group gets its own container, workspace, memory, and mounts; Slack pr
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-08 with 1,107 open issues and pull requests (340 of them issues) as of 2026-12-09, the last push on 2026-12-09.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-08 with 1,081 open issues and pull requests (341 of them issues) as of 2026-12-11, the last push on 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,8 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, docs.nanoclaw.dev, both HN threads via Algolia, clawsec at 1,138 stars still naming NanoClaw), v2026.11.0 (2026-11-20) confirmed still the latest stable with no December line open; corrected the channel list to the README's nineteen `/add-<channel>` skills (Mattermost, Signal, the WhatsApp Cloud API, Delta Chat, Dial, and Emacs added), retired the `/add-ollama-provider` skill the README no longer names (local servers go through `/add-opencode`), recorded Iron Proxy as the pickable alternative gateway, the v2026.11.0 headline changes (per-agent keys on OneCLI 1.45, agents creating agents from templates, Cursor as a provider), and the new account-and-diagnostics surface (a free optional account with perks, PostHog setup diagnostics with `NANOCLAW_NO_DIAGNOSTICS=1`), with refreshed issue counts.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after an anonymous 403, the README, docs.nanoclaw.dev, both HN threads via Algolia, clawsec), v2026.11.0 (2026-11-20) confirmed still the latest stable with no December line open; recorded the README's trunk statement that chat-app adapters live on a long-lived `channels` branch and alternative providers inside their skill's `payload/` folder, with trunk shipping only the registry, the infrastructure, and a terminal channel, and refreshed the open issue count and the last push date.
 - 2026-12-09 - Refreshed the open issue count and the last push date; the default branch committed again on 2026-12-08 (v2026.11.0 still the latest release).
+
+- 2026-12-11 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-08 (v2026.11.0 still the latest release).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Created 2022-12-07, one day before AstrBot, and now maintained under the langbot
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 74 open issues and pull requests (55 of them issues) with the last push on 2026-12-09 as of 2026-12-09, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 70 open issues and pull requests (50 of them issues) with the last push on 2026-12-11 as of 2026-12-11, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,8 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-05 - Recorded v4.12.0 (2026-12-04: workflows and scheduled tasks, both in beta, per-bot message policy and command settings, and a Workspace assistant that builds and runs workflows and bots, over database migrations 0054 through 0066 with the same backup-first upgrade note), with v4.12.0 confirmed the latest release.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after an anonymous 403, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.12.0 (2026-12-04) confirmed still the latest release with the Production/Stable classification current; recorded the LangBot Cloud Dedicated plans repriced in the console's structured data (Basic $16 to $19 a month, Pro $35 to $40, the CNY and JPY prices raised to match), appending both to the Price history, and refreshed the open issue count and the last push date.
 - 2026-12-09 - Recorded v4.12.1 (2026-12-08, GitHub and PyPI the same day: the Workspace assistant reading attached files and images, sidebar search and a New menu, plugin webhook and command-reply monitoring, and Runner, MCP, and plugin SDK reliability fixes over migration 0067), with refreshed issue counts.
+
+- 2026-12-11 - Refreshed the open issue count and the last push date (v4.12.1 still the latest release).
 
 ## See also
 

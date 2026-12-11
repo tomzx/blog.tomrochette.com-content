@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,377 open issues and pull requests (775 of them issues) with the last push on 2026-12-10 as of 2026-12-10, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,373 open issues and pull requests (772 of them issues) with the last push on 2026-12-11 as of 2026-12-11, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,8 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-08 - Refreshed the open issue count and the last push date (v4.30.3 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v4.30.3 still the latest release).
 - 2026-12-10 - Recorded v4.30.3 (2026-12-03) and v4.30.4 (2026-12-09, inter-plugin service calls with dependency injection and declared plugin dependencies), chain entries the two previous refresh bullets had named but not carried, and refreshed the open issue count and the last push date.
+
+- 2026-12-11 - Refreshed the open issue count and the last push date (v4.30.4 still the latest release).
 
 ## See also
 

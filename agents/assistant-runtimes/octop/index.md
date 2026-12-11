@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 677 open issues and pull requests (335 of them issues) with the default branch last committed on 2026-12-10 as of 2026-12-10, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 690 open issues and pull requests (343 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-11, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ The beta line ended the way it should: v1.0.2, the first stable release on GitHu
 v1.0.3b6 followed on 2026-11-15 and v1.0.3b7 on 2026-11-18, each on GitHub and PyPI the same day (b6: Helm cluster deployment over one shared PostgreSQL across instances, hosted experts that hand conversations to backend agents such as OpenCode, knowledge-base knowledge graphs and reranking, a Magpie local-model provider, and host-directory mounts into Docker experts closed as a security fix; b7: session modes for hosted experts with connectors, knowledge bases, expert callbacks, and enabled plugins, tool-call caps that only block consecutive identical calls, and the host-directory mount that had survived b6's fix in Docker deployments closed).
 v1.0.3b8 followed on 2026-11-27, GitHub and PyPI the same day (Slack and dual-mode WhatsApp channels, the CubeSandbox expert sandbox, WebDAV, Tencent Cloud COS, and S3 remote backup targets, a Qwen Code ACP runner with GitHub and Gitea connectors, and fixes for SQLite corruption recovery and for permission isolation across workspaces, provider keys, settings, and sessions).
 v1.0.3b9 followed on 2026-12-03, GitHub and PyPI the same day (experts calling local-machine APIs on behalf of a confirmed conversation user with writes behind tool approval, per-turn workspace file snapshots with team-write rollback, token-usage views and scripted scheduled tasks, Kingsoft Docs, WPS Knowledge Base, CNB, and Eastmoney Miaoxiang connectors, browser and device-code authorization, the Tencent Cloud TokenHub model catalog, and octop-harness upgraded to 1.0.14), and v1.0.3b11 followed on 2026-12-09, GitHub and PyPI the same day (a memory page unfolding a topic-layered memory tree with knowledge-graph entity filters and build progress, expandable task progress above the chat input, scheduled tasks able to use knowledge bases with per-team task views, Codex ChatGPT-account login with model sync and a built-in Antigravity ACP runner, command-line channel configuration, binding, and diagnostics, Gitea branch, commit, and diff viewing, and CubeSandbox assignments per expert or per user), with the v1.0.3b10 tag recorded on 2026-12-09 never gaining a GitHub release or a PyPI upload.
+v1.0.3b12 followed on 2026-12-11 with a GitHub release and no PyPI upload yet as of the same-day read (pluggable frontend themes installed, switched, and deleted in app settings and shared across web, desktop, and multi-instance deployments, storage backends opening to E2B-SDK-compatible custom remote sandboxes assigned per expert or per user with destroy-after-use or persistent reuse, CLI Tencent Cloud CLS configuration defaulting to a local file for the next start, and a delete guard refusing to remove a model provider still referenced by expert, session, memory, and knowledge-base slots).
 
 **The adoption curve is the fastest first quarter in this category after the 2026 wave, and the scrutiny record is the exact AstrBot profile at a third of the age: one 1-point Hacker News thread, zero English-language technical coverage, so the vetting so far has happened in Chinese-language channels you are probably not reading.**
 
@@ -94,6 +95,8 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-09 - Refreshed the open issue count and the last push date (v1.0.3b9 still the latest release; a v1.0.3b10 tag appeared without a GitHub release or PyPI upload).
 - 2026-12-10 - Recorded v1.0.3b11 (2026-12-09, GitHub and PyPI the same day: the topic-layered memory tree and knowledge-graph filters, task progress above the chat input, Codex ChatGPT-account login with model sync, a built-in Antigravity ACP runner, and CubeSandbox assignments per expert or per user) and moved the v1.0.3b9 entry (recorded 2026-12-04 in Changes only) into the Status chain beside it, with refreshed issue counts and push date.
 
+- 2026-12-11 - Recorded v1.0.3b12 (2026-12-11, a GitHub release with no PyPI upload yet as of the same-day read: pluggable frontend themes shared across web, desktop, and multi-instance deployments, E2B-SDK-compatible custom remote sandboxes, and CLI CLS config defaults), with the open issue count and the last commit date refreshed.
+
 ## See also
 
 - [AstrBot](../astrbot/index.md) - the IM-platform veteran it most overlaps with
@@ -105,8 +108,8 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 
 - https://github.com/TencentCloud/Octop - repository, license, and adoption numbers as of 2026-10-10
 - https://raw.githubusercontent.com/TencentCloud/Octop/main/README.md - architecture, experts, channels, ACP, roadmap, install paths
-- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3b11 (2026-12-09) extending the v1.0.3 beta line after v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
-- https://pypi.org/pypi/octop/json - the PyPI stable channel at 1.0.2 since 2026-10-18, with the v1.0.3 betas uploaded as prereleases on their GitHub release days (b3 2026-11-04, b4 2026-11-06, b5 2026-11-11, b6 2026-11-15, b7 2026-11-18, b8 2026-11-27, b9 2026-12-03)
+- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3b12 (2026-12-11, no PyPI upload yet) atop the v1.0.3 beta line after v1.0.3b11 (2026-12-09) and v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
+- https://pypi.org/pypi/octop/json - the PyPI stable channel at 1.0.2 since 2026-10-18, with the v1.0.3 betas uploaded as prereleases on their GitHub release days (b3 2026-11-04, b4 2026-11-06, b5 2026-11-11, b6 2026-11-15, b7 2026-11-18, b8 2026-11-27, b9 2026-12-03, b11 2026-12-09), v1.0.3b12 not uploaded as of the 2026-12-11 read
 - https://github.com/TencentCloud/octop-harness - the agent-runtime sub-repo and its 39-star footprint
 - https://hn.algolia.com/api/v1/items/49976872 - the single 1-point Hacker News thread (2026-10-06), the zero-scrutiny evidence
 - https://trendshift.io/repositories/95504 - the Trendshift trending badge the README carries
