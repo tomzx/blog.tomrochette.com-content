@@ -1,7 +1,7 @@
 ---
 title: GraphCode
 created: 2026-09-27
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, graph, loops]
 readability: 3
@@ -28,6 +28,7 @@ New and fast-moving: about 139 stars and 19 forks as of 2026-10-11, created 2026
 As of 2026-11-27 the default branch's latest commit is 2026-11-26, v0.1.85 still the latest stable, and main's unreleased batch reads: a 0.1.86-beta1 prerelease cut on main (a direct send typed into any loop whose session is up) (GitHub API).
 A beta prerelease line runs beside the stable tags (`0.1.85-beta1` on 2026-11-18, and the Windows line through `0.1.84-windows.beta32` after `0.1.83-windows.beta30` opened it 2026-10-28, the first signal of a platform beyond the Mac), while the site still advertises macOS 15+ on Apple Silicon only.
 As of 2026-12-03 v0.1.86 (2026-11-28, messages sent to a loop reaching its session whenever it is running, including stopped loops and finished loops on remote hosts) is the latest stable after 0.1.86-beta1 (2026-11-26), with 0.1.87-beta1 (2026-11-30) the newest prerelease, per the GitHub releases feed.
+As of 2026-12-11 the repository was last pushed 2026-12-09 with v0.1.86 still the latest stable (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=scgopi/GraphCode&type=date&theme=dark&legend=top-left" />
@@ -86,6 +87,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - 2026-11-19 - Rotation re-verification (every cited URL re-fetched live: repo, site, README, license, the directory entry) plus the volatile pass: recorded v0.1.85 (2026-11-19, the stderr-handler CPU and log-flood fix) as the latest stable and the `0.1.85-beta1` prerelease (2026-11-18) on the beta line, the push date refreshed to 2026-11-19.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v0.1.85 still the latest stable; main's unreleased batch recorded (a 0.1.86-beta1 prerelease cut on main (a direct send typed into any loop whose session is up)).
 - 2026-12-03 - Volatile refresh: recorded v0.1.86 (2026-11-28, loop messages reaching running sessions) as the latest stable and 0.1.87-beta1 (2026-11-30) as the newest prerelease, a release the pushed-only signal carried.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the push date refreshed to 2026-12-09, v0.1.86 still the latest stable with 0.1.87-beta1 the newest prerelease.
 
 ## See also
 

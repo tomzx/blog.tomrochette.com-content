@@ -1,7 +1,7 @@
 ---
 title: Gas City
 created: 2026-10-12
-updated: 2026-11-27
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, sdk, multi-agent, formulas, worktrees]
 readability: 3
@@ -27,6 +27,7 @@ Yegge's own Gas Town page names Gas City the retired build's successor, which sp
 **Active, and the only living branch of the Gas Town lineage.**
 1,390 stars, 446 forks, 1,538 open issues, created 2026-02-22, pushed 2026-11-27, as of 2026-11-25 (GitHub API).
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, v1.5.1 still the latest release, and main's unreleased batch reads: cooldown event fallback bounded to 30 days, missing base refs rejected before routing, routing targets distinguished from event metadata in the docs (GitHub API).
+As of 2026-12-11 the stable line stands at v1.5.2 (2026-12-10, a bridge release whose one gc binary works with either Beads 1.3.x or 1.4.x, so a city can move to Beads 1.4 when ready), per the GitHub releases feed.
 Yegge announced the direction in the May 2026 "Welcome to Gas City" essay, and the 33-point Hacker News thread on it (2026-05-04) is the project's main independent record.
 Development continued after Gas Town itself was shut down in September 2026, and the migration doc maps every Town role, mechanism, and command onto City primitives.
 The release list corrected this run: stable semver releases do exist, v1.4.2 (2026-09-18), v1.5.0 (2026-10-05), and v1.5.1 (2026-10-24), which its own notes call "the new stable release and supersedes v1.4.2", tagged from `release/v1.5.0`, installable with `brew install gascity`, and requiring Beads (`bd`) v1.3.1, which now owns the Dolt process of every new city; the rolling `edge` and Bazel toolchain tags sit beside that line, so the earlier "no stable-release marker" read was wrong (GitHub releases API, as of 2026-10-25).
@@ -79,6 +80,7 @@ Not for teams that need a release line with months of seasoning, or anyone unwil
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo, releases with v1.5.1 still the newest stable, README, the docs.gascityhall.com redirect to docs.gascity.com, the migration doc, the 33-point HN thread, and its Algolia query); the push date refreshed to 2026-11-17, claims hold.
 - 2026-11-25 - Recorded Steve Yegge's own account of the lineage: his Gas Town page names Gas City the retired build's successor, run by a company he advises, and his homepage pairs Beads with Gas City; the push date refreshed to 2026-11-25.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v1.5.1 still the latest release; main's unreleased batch recorded (cooldown event fallback bounded to 30 days, missing base refs rejected before routing, routing targets distinguished from event metadata in the docs).
+- 2026-12-11 - Volatile refresh: recorded v1.5.2 (2026-12-10, the Beads 1.4 bridge release) as the stable head.
 
 ## See also
 

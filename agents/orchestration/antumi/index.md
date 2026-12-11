@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -29,6 +29,7 @@ The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, l
 Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
 
 As of 2026-12-07 the latest release is v0.23.0 (2026-12-06, a breaking-change minor: scheduled tasks, routines, and automation-created tasks all run unattended after upgrade, the scheduled-run permission loses its safe option, and agents gain persistent sessions with a fixed project; release notes in Chinese).
+As of 2026-12-11 the stable head is v0.23.1 (2026-12-10, CNB repositories creating pull requests from tasks with check, review, and merge state tracked, per-group Antumi tool toggles for what agents may use, and the WorkBuddy balance visible in account settings), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />
@@ -70,6 +71,8 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Volatile refresh: recorded Antumi advancing to v0.23.0 (2026-12-06, a breaking-change minor: unattended scheduled runs, the scheduled-run permission losing its safe option, persistent agent sessions).
+- 2026-12-11 - Volatile refresh: recorded the stable line moving to v0.23.1 (2026-12-10).
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the repository pushed 2026-12-11, the stable line at v0.23.1 as recorded above, the dated beta-head and release-count claims standing.
 
 ## See also
 

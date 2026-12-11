@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-11 | orchestration | a releases/latest endpoint can answer older than the published releases list, so the list stays the release ground and the endpoint answer is recorded as the signal's reading | metagpt's releases/latest answers v0.8.1 (2024-04-22) while v0.8.2 (2025-03-09) stands published; the note and its matrix cell carry v0.8.2
+- 2026-12-11 | orchestration | a quiet member's status cell carrying no version token fails the scripted cell-note diff, so the last-release token lands in the cell even though nothing moved | the claude-squad, cmux, dmux, evoagentx, gastown, and happy-coder cells gained their last-release tokens
+- 2026-12-11 | orchestration | a release-tag presence check run across every member names the volatile gaps in one pass, and a matrix cell that ran ahead of its note prose is repaired in the same edit, both prose and cell moving to the feed head | twenty notes recorded their feed-head releases on 2026-12-11, nine of them with the cell ahead of the prose (agent-swarm, kortix, oh-my-agent, oh-my-codex, openharness, openrig, pandacode, ruflo, termio)
 - 2026-12-10 | surfaces | OpenBitFun's Cowork-style general-workspace rejection holds on the nineteenth q#14 re-read, the question staying closed | the README re-fetched 2026-12-10 still leads with the 2.0 public beta banner and the open-source workspace for agent collaboration pitch (4,799 stars, pushed December 10)
 - 2026-12-10 | section-root | MiniMax M4 admitted to the guide lineup and the provider matrix gained an eighth MiniMax column | first-party pricing row read 2026-12-10 ($0.80/$3.10, cache $0.05, flat 1M), corroborated by OpenRouter and models.dev; weights announced but pending at the 2026-12-10 repository and Hugging Face reads.
 - 2026-12-10 | people-and-publications | a price a page's condensed text carried at the last read can vanish from the same fetch without changing, so a vanished price is settled against the raw HTML before a removal is recorded | indydevdan's two agenticengineer.com course pages dropped $299 and $599 from fetch_url_text.py output on 2026-12-10 while both figures still sat in the raw page HTML (extends the 2026-12-05 itsaplan raw-HTML line)

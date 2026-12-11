@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -26,6 +26,7 @@ It ships as the `oma` CLI on npm and in homebrew-core, is written in TypeScript,
 Active and fast: 1,490 stars and 162 forks as of 2026-11-29, created 2026-01-30, pushed 2026-12-01, with cli-v25.0.8 released 2026-12-01 after cli-v24.0.0 and cli-v25.0.0 on 2026-11-29, cli-v23.0.0 on 2026-11-28, cli-v22.0.0 on 2026-11-26, and cli-v21.0.0 on 2026-11-18, five CLI majors in thirteen days, beside web-v16.0.1 (2026-11-29) after web-v15.0.0 and web-v16.0.0 the same day and web-v14.0.2 (2026-11-28), the 24.0.0 and 25.0.0 majors breaking on YAML-only configuration and OMA-managed Serena integrations requiring Serena v2 (GitHub API, as of 2026-12-01).
 As of 2026-12-03 the train stands at cli-v25.1.3 (2026-12-02) after cli-v25.1.0 (2026-12-01, a design reviewer agent, with web-v16.1.0 the same day) and cli-v25.1.1 and cli-v25.1.2 (both 2026-12-02, bug fixes for Windows path canonicalization and rapid backup preservation), per the GitHub releases feed.
 As of 2026-12-05 the CLI line has run past cli-v25.1.6 to cli-v25.2.0 (2026-12-04, a copy review the release names unslop), cli-v25.2.1 (2026-12-04, persistent schedules and global link sources preserved), and cli-v25.3.0, cli-v25.4.0, and cli-v25.4.1 (all 2026-12-05, merge-result invariants enforced, a folder-trust check and fix for Qwen, and a gate for those invariants on Windows without a checkout), with web-v16.3.0 and web-v16.3.1 (both 2026-12-04) on the web line, per the GitHub releases feed.
+As of 2026-12-11 the CLI line stands at cli-v27.1.6 (2026-12-11, a fix keeping Windows merge invariants inside their budget), the v26 and v27 trains having run past the v25 line last recorded here, per the GitHub releases feed.
 As of 2026-12-07 the latest CLI release is cli-v25.5.0 (2026-12-07, adding the oma-mode judge gate and a test-smells check to verify).
 As of 2026-12-10 the latest CLI release is cli-v27.1.5 (2026-12-10, hook manifests hashed over line-ending-normalized content), the CLI line having run through the v26 and v27 majors since cli-v25.5.0, per the GitHub releases feed.
 The web line stands at web-v16.4.0 (2026-12-07) per the same releases feed, and the npm window 2026-10-30 to 2026-11-29 answered 23,744 downloads on 2026-12-07 against 22,840 on 2026-11-29 (a dated third-party count that keeps moving for a closed window).
@@ -88,6 +89,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-09 - Volatile refresh: recorded the train advancing to cli-v25.8.0 (2026-12-09, the oma-monid skill) through cli-v25.7.0, cli-v25.6.1, and cli-v25.6.0 (2026-12-08), with the web line at web-v16.6.0 (2026-12-09) after web-v16.5.0 and web-v16.5.1.
 - 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the npm window 2026-10-30 to 2026-11-29 still answers 23,744 on 2026-12-09.
 - 2026-12-10 - Volatile refresh: recorded the CLI line advancing to cli-v27.1.5 (2026-12-10, hook manifests hashed over line-ending-normalized content), two majors past the prose the 2026-12-09 rotation left at cli-v25.5.0.
+- 2026-12-11 - Volatile refresh: recorded the CLI line at cli-v27.1.6 (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
 
 ## See also
 

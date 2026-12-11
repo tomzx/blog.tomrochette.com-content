@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -26,6 +26,7 @@ The vendor is LobeHub LLC, which grew the product from the LobeChat project crea
 
 Active and shipping fast: the repo shows 83,237 stars, about 16k forks, and a push on 2026-11-27 (GitHub API, as of 2026-11-25), with v2.3.4 stable shipped 2026-11-18 (the weekly release turning Channels into a place where people and agents work together, 291 commits and 13 contributors since v2.3.3), then v2.3.5 stable shipped 2026-11-22 (a community-release backport: the cyan, green, and red agent cover colors from #23624, because a fresh install of main could resolve `@lobehub/ui` 6.19.0 inside the declared range and the old seven-entry palette failed type-checking there, plus the share upload lock's canary test), then v2.3.6 stable shipped 2026-11-24 (the weekly release making Agents easier to share and to work with in Channels, regrouping Skills, Connectors, and Agents into one Marketplace of 175 official MCP servers, adding on-demand tools that load only when a run activates them, and a Compact interface density, 358 merged pull requests from 12 contributors), and a v2.3.7-canary.1 riding ahead since 2026-11-24 (GitHub releases, as of 2026-11-25).
 As of 2026-12-10 v2.3.7 has shipped stable (2026-12-03) with v2.3.8-canary.2 riding ahead (GitHub releases, as of 2026-12-10).
+As of 2026-12-11 v2.3.9 has shipped stable (2026-12-10, the release body dated December 11 counting 28 merged pull requests since v2.3.8), per the GitHub releases feed.
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new stable release on the train the note follows, and main's unreleased batch reads: a removed former main agent kept out of members, selected OTEL metrics dropped through OTEL_METRICS_DROP, accumulated token totals widened to bigint (GitHub API).
 
 <picture>
@@ -96,6 +97,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new stable release on the train the note follows; main's unreleased batch recorded (a removed former main agent kept out of members, selected OTEL metrics dropped through OTEL_METRICS_DROP, accumulated token totals widened to bigint).
 - 2026-11-29 - Recorded the Black Friday two-for-one yearly promo and the Basic tier's absence from the pricing page (Plus and Pro yearly prices unchanged), with a Price history row.
 - 2026-12-10 - Volatile refresh: recorded v2.3.7 stable (2026-12-03) shipping after the canary line the note followed.
+- 2026-12-11 - Volatile refresh: recorded v2.3.9 stable (2026-12-10) shipping past v2.3.8.
 
 ## See also
 

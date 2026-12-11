@@ -1,7 +1,7 @@
 ---
 title: AgentBox
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, sandboxing, docker, cloud, checkpoints]
 readability: 3
@@ -73,6 +73,7 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo API, README, releases, npm, the HN search with the same-name collisions, the 4-point Show HN thread, and the agent-box.sh docs site); claims hold, tray-latest still 2026-09-21 and npm still 0.33.0, the repository's pushed date reading 2026-11-11 on side branches while the default branch stays at its 2026-09-23 docs commit.
 - 2026-11-22 - Volatile refresh: recorded npm 0.33.1 (2026-11-21, the Docker and remote-Docker fix batch with in-box non-root Docker images, host-loopback model endpoints, worktree-pruning and --init fixes) and tray 0.4.4 (tray-latest re-published 2026-11-21), the nightly merged into the default branch on 2026-11-21 after its five-month quiet stretch.
 - 2026-12-05 - Volatile refresh: the rolling tray-latest tag moved to AgentBox 0.4.6 (published 2026-12-03, after 0.4.5), with a 0.4.7 nightly prerelease cut 2026-12-05; a rolling tag name hides the move from the release signal.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; tray-latest still at AgentBox 0.4.6 (published 2026-12-03, GitHub API), no drift found beyond liveness.
 
 ## See also
 

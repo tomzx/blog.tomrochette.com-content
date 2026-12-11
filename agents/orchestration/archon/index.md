@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -38,6 +38,7 @@ The project restarted on this workflow-engine concept in 2026 after an earlier l
 Trendshift carried its badge during the 2026 surge, and its HN footprint is minimal (a single 1-point submission), so the adoption case is the star curve and the docs, not independent coverage.
 
 As of 2026-12-03 v0.18.0 (2026-12-02) is the latest release: ended runs' files are removed after 14 days by default (`retention.days: false` turns retention off, the release's one breaking change), the home reports what it holds, item merges are recorded however a change was merged, an install can limit who starts work with a label, and the software factory pack 0.18.0 needs this version, per the GitHub releases feed.
+As of 2026-12-11 v0.19.0 (2026-12-10, Pi and ChatGPT subscriptions reaching providers as request data and Claude, Codex, and Pi running on their latest SDKs) is the latest release, per the GitHub releases feed.
 ## Strengths
 
 - The determinism pitch is the category's sharpest: the workflow owns phases, gates, and artifacts, and the model fills in intelligence only inside nodes, so the same input walks the same path.
@@ -82,6 +83,8 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-11-29 - Volatile refresh: recorded the release line running to v0.17.1 (2026-11-28) through v0.15.0, v0.16.0, and v0.16.1.
 - 2026-12-01 - Volatile refresh: recorded v0.17.2 (2026-11-30, a coding agent can set up a release install end to end) and the dev branch push to 2026-12-01; the 2026-11-25 unreleased-batch reading was dropped as predating the v0.15.0 through v0.17.2 releases.
 - 2026-12-03 - Volatile refresh: recorded v0.18.0 (2026-12-02, 14-day run-file retention on by default as the breaking change) as the latest release.
+- 2026-12-11 - Volatile refresh: recorded v0.19.0 (2026-12-10) as the latest release.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.19.0 as recorded above still the release head, the repository pushed 2026-12-11.
 
 ## See also
 

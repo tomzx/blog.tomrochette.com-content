@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -83,6 +83,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-03 - NVD keyword search re-read: twelve CVE records, up from ten on 2026-11-24, the two additions (CVE-2026-138389 and CVE-2026-138390, both against versions up to 2.16) published 2026-11-30; the D grade and the HN record stand.
 - 2026-12-05 - Rotation re-verified: every cited URL live; the NVD keyword search re-read at thirteen CVE records, up from twelve on 2026-12-03, the addition (CVE-2026-143808, against versions up to 2.16) published 2026-12-03, a missing authentication flaw in the API middleware with a public exploit; the D grade (49.7 of 100) stands, the Hacker News search re-read at six stories naming the project and none above 3 points, and v2.16 (2026-11-17) still the latest release with the default branch pushed 2026-12-05.
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: every claim stands (the README's localhost-bound Docker command, MIT statement, and A0 CLI connector; the MIT LICENSE under an Agent Zero, s.r.o. header; the installation guide's reminder never to expose the instance without Web UI authentication; the Linux Foundation profile's no-commercial-plans remark; the 2025-06-27 CSRF write-up; issue 1474 opened 2026-04-08 and closed 2026-07-08); AGENTS.md's stack line now names a Python 3.13 agent execution runtime beside the 3.12+ framework, and the README's install paths lead with A0 Launcher v1.11 and A0 Install.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and v2.16 still the latest release.
 
 ## See also
 

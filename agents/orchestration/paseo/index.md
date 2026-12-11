@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -28,6 +28,7 @@ Apache-2.0 except for third-party components that keep their own licenses (a pre
 Young and fast: about 20.9k stars (20,928) as of 2026-10-15, 2.5k forks, and 1,291 open issues and PRs, created 2025-10-13, with more than 6,100 commits on main (GitHub API, as of 2026-12-01, pushed 2026-12-01).
 
 As of 2026-12-09 Paseo's release line stands at v0.20.3 (2026-12-09), per the GitHub releases feed.
+As of 2026-12-11 the release line stands at v0.21.0 (2026-12-11, a redesigned mobile sidebar scrolling as one list with larger floating capsule controls), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&legend=top-left" />
@@ -121,6 +122,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-05 - Recorded the README's three Paseo skills (handoff, advisor, and committee; the repository carries no loop skill) and made the license line precise: the LICENSE file opens with a third-party components preamble above the Apache-2.0 text, the reason GitHub's API reports NOASSERTION.
 - 2026-12-07 - Volatile refresh: recorded Paseo advancing to v0.19.3 (2026-12-06, fix for agents waking each other with finish notifications).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.20.3 (2026-12-09).
+- 2026-12-11 - Volatile refresh: recorded v0.21.0 (2026-12-11, the redesigned mobile sidebar) as the release head.
 
 ## See also
 

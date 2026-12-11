@@ -1,7 +1,7 @@
 ---
 title: Continuous Claude
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, loop-runner, pull-requests, automation, open-source]
 readability: 3
@@ -70,6 +70,7 @@ Not for a repository whose tests cannot judge the work, or for a loop left runni
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the repository still quiet since 2026-10-29 with v0.24.9 the release head.
 
 ## See also
 

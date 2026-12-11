@@ -1,7 +1,7 @@
 ---
 title: Clowder AI
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source]
 readability: 3
@@ -27,6 +27,7 @@ It ships as Windows and macOS installers or from source (Node.js 20+, pnpm 9+, R
 
 Active on the default branch: pushed 2026-12-05, 405 open issues, 4,154 stars, 957 forks, and 37 watchers as of 2026-12-05 (GitHub API).
 The release line runs v0.9.1 (2026-05-01) to v0.14.1 (2026-10-31) in roughly monthly steps and has not moved since, although the v0.14.1 notes say daily synchronization now lands on the `next` branch and maintainers promote a checked candidate to `main` for release.
+As of 2026-12-11 the repository was last pushed 2026-12-11 and the release line still tops at v0.14.1 (GitHub API).
 The contributor list shows 633 commits from 43 accounts, the top two holding 64 percent (GitHub API, as of 2026-12-05).
 The independent record is thin: Hacker News carries no story naming the repository, its one Clowder story being a 2-point post that links clowder.sh, an unrelated status board for Claude sessions, and the only third-party page I found is a catalog review on Software Mirrors that restates the README with a pros-and-cons list and no test.
 I found no hands-on write-up, no benchmark, and no hosted tier.
@@ -73,6 +74,7 @@ Not for anyone who needs a current release of the daily work, a Linux installer,
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the repository pushed 2026-12-11 with the release line still quiet at v0.14.1 (2026-10-31), daily work continuing off the release train.
 
 ## See also
 

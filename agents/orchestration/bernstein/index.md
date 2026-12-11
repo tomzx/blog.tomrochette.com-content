@@ -1,7 +1,7 @@
 ---
 title: Bernstein
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, deterministic-scheduling, policy-as-code, worktrees, audit]
 readability: 3
@@ -81,6 +81,7 @@ Not for teams that want LLM-driven planning, a GUI-first experience, or a projec
 - 2026-11-27 - Volatile refresh: recorded v4.0.1 (2026-11-25) and v4.0.2 (2026-11-26, server access gates and default loopback `Host` header checks) as patches on v4.0.0.
 - 2026-12-03 - Volatile refresh: recorded v4.0.3 (2026-12-02, multi-tenant scope isolation and MCP URL containment patches) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Bernstein advancing to v4.0.4 (2026-12-05, a dependency patch keeping FastAPI installs inside the supported OpenTelemetry API range).
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); v4.0.4 (2026-12-05) still the latest release.
 
 ## See also
 

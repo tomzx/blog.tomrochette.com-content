@@ -1,7 +1,7 @@
 ---
 title: TAKT
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
 readability: 3
@@ -31,6 +31,7 @@ Active on the default branch: pushed 2026-12-05, 69 open issues, 1,500 stars, 12
 There are no GitHub releases; the line is tags and a changelog of 128 versions from 0.1.1 (2026-01-25) to 0.78.0 (2026-11-30), with v0.77.0 six days earlier and an Unreleased section already on main that moves the Kiro provider to a V3 agent engine.
 The 0.78.0 notes add a resident daemon with workers on other machines and an experimental director, and tasks queue from GitHub and GitLab issues through the `gh` and `glab` CLIs.
 The npm package `takt`, the name the repository's package.json declares, reads 35,298 downloads in the trailing month to 2026-12-04 across 131 published versions.
+As of 2026-12-11 the trailing month reads 38,084 downloads (npm downloads API, month to 2026-12-09).
 The author holds 2,186 of 2,424 commits, about 90 percent (GitHub API, as of 2026-12-05).
 The independent record is one blog post (ZIDOOKA!, 2026-08-22) that walks the workflow model and closes on its maintenance cost; Hacker News carries no story naming the project, its only Takt hit being a 2015 Android library, and I found no benchmark or hands-on test.
 
@@ -75,6 +76,7 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 ## Changes
 
 - 2026-12-05 - Created.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the npm trailing month restated at 38,084 (to 2026-12-09) after 35,298 (to 2026-12-04), the tag line still topping at 0.78.0.
 
 ## See also
 
