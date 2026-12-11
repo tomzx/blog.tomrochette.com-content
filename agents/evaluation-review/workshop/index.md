@@ -1,7 +1,7 @@
 ---
 title: Workshop
 created: 2026-08-30
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source]
 readability: 3
@@ -86,6 +86,8 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (the repository still pushed 2026-11-05 with v0.1.24 the newest release, the raindrop.ai pricing still Hobby free with 1,000 events a month and Pro at $299 plus per-event overage, the launch thread still at 9 points).
 - 2026-12-05 - Re-read Raindrop Cloud's prices from the home page's pricing section and added the overage rates ($0.003 an event up to 1M, then $0.002), with every tier unchanged at Hobby $0 and Pro $299 a month.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (v0.1.24, last push 2026-11-05), no dated volatile figure to refresh.
+
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (v0.1.24 still the newest release, the repository last pushed 2026-11-05, the 2026-12-05 pricing read stands).
 
 ## See also
 

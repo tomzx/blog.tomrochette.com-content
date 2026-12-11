@@ -1,7 +1,7 @@
 ---
 title: PR Lens
 created: 2026-10-10
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, code-review, visualization, pull-requests, llm=glm-5.4]
 readability: 3
@@ -78,6 +78,8 @@ Not for defect detection from the open-source core (it renders, not judges), and
 - 2026-11-18 - Recorded the npm CLI at 0.15.2 (2026-11-16, shipping renderer 0.6.3 with the looping walkthrough embed that holds its last step between runs), the merged Unicode-filename fix (2026-11-17), and the refreshed activity line.
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live; recorded the npm CLI at 0.15.3 (2026-11-24, the release commit naming the SSH remote port and Unicode filename fixes) and refreshed the activity line (the default branch's latest commit 2026-11-24, v0.15.0 still the newest GitHub release).
 - 2026-12-05 - Refreshed the activity line: pushed moved to 2026-12-03 with the default branch's PR 124, an outside contributor's CLI fixture file-URL fix; v0.15.0 and npm 0.15.3 unchanged.
+
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24).
 
 ## See also
 

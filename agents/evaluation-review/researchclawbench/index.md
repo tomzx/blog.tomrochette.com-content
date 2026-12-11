@@ -1,7 +1,7 @@
 ---
 title: ResearchClawBench
 created: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4]
 readability: 3
@@ -69,6 +69,8 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv paper still at v5, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the zero-hit HN search), the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv abstract page, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the HN search), and the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
 - 2026-12-03 - Recorded the 2026-12-01 push: the README title and an announcement commit state the paper is accepted to AAAI 2027; refreshed the activity line and the pace caution.
+
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (last push 2026-12-01), the paper re-confirmed at v5, and the HN search re-confirmed at zero hits.
 
 ## See also
 

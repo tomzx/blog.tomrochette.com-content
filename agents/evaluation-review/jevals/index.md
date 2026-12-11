@@ -1,7 +1,7 @@
 ---
 title: Jevals
 created: 2026-10-06
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, guardrails, jev, decision-models, python, llm=glm-5.4]
 readability: 3
@@ -86,6 +86,8 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the Red Hat article answers 403 to one client and serves in full to another), the default branch re-confirmed unchanged (latest commit 2026-11-07, the repository-level 2026-11-23 push leaving it there), PyPI re-confirmed at 0.1.4, and the JevBench board refreshed from 261 to 269 ranked open-weights systems (board v1.8.20, updated 2026-11-22) with both Jev rows still unranked references (capability 77.1 for Jev 1.13.0 and 75.0 for Jev 1.14.0).
 - 2026-12-05 - Board-drift pass: the JevBench board re-read at v1.8.25 (release log: v1.8.23 on 2026-11-27, v1.8.24 on 2026-11-28, v1.8.25 on 2026-12-04), its header still counting 269 ranked open-weights systems while its FAQ states 251, both counts recorded with the capability figures left at their 2026-11-25 read; both Jev rows still unranked references.
 - 2026-12-05 - Settled the JevBench roster count against the v1.8.25 artifact: 376 roster rows, 324 ranked (269 open weights and 55 API), so the header's 269 is the open-weights board and the FAQ's 251 is the outlier.
+
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live except the Red Hat article, which answered 403 to the batch fetcher and served its full text through the web fetcher (conclusion unchanged: decision models do not reliably outperform an LLM judge, pre-trained predictive models, or open source decision models), PyPI re-confirmed at 0.1.4, and the JevBench board re-read at v1.8.25 with the header still counting 269 ranked open-weights systems.
 
 ## See also
 
