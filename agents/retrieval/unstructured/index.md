@@ -1,7 +1,7 @@
 ---
 title: Unstructured
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, document-parsing, rag, mcp, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The open-source docs are one of three product tabs on the documentation site, be
 
 ## Status
 
-Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-12-09 with the default branch's latest commit a CI change publishing Docker images only from main through a protected environment (#4917, dated 2026-12-09) after the 0.27.39 release and 505 open issues (GitHub API, as of 2026-12-10), with PyPI at 0.27.39 released 2026-12-02 across 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
+Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-12-11 with the default branch's latest commit a fix leaving a blank xlsx date cell empty instead of "NaT" when reading a header row (#4923, dated 2026-12-11) after the 0.27.39 release and 494 open issues (GitHub API, as of 2026-12-11), with PyPI at 0.27.39 released 2026-12-02 across 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
 The 0.27.39 release notes carry fixes that include an off switch for the runtime spaCy model download, image alt text kept in HTML table cells, CSV and TSV filenames read only from the local filesystem, exported embedding vectors kept independent of source elements, hOCR character confidence parsing, bounded pandoc input copies, RGB colors kept when resizing images for Tesseract, email text parts with unknown charset labels, and detected language lists kept independent per element; the 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
 
 <picture>
@@ -101,6 +101,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - 2026-12-05 - Re-read the pricing page in full: the Personal, Team ($0.01 a page), and Business plans and every document, image, audio, and video rate are unchanged, and the page's rate tables file Balanced and Best under New Strategies and Fast, Hi-Res, and VLM under Legacy Strategies.
 - 2026-12-08 - Refreshed the repository activity (pushed 2026-12-08 at the repository level, a push off main, with the default branch's latest commit still the empty token sequence fix of 2026-12-05, #4803, 497 open issues); the latest release is still 0.27.39.
 - 2026-12-10 - Refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit a CI change publishing Docker images only from main through a protected environment, #4917, 505 open issues); PyPI still at 0.27.39.
+- 2026-12-11 - Refreshed the repository activity (pushed 2026-12-11 with the default branch's latest commit the xlsx blank-date-cell fix, #4923, 494 open issues); PyPI still at 0.27.39.
 
 ## See also
 
@@ -111,7 +112,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 
 ## References
 
-- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-12-09 with the default branch's latest commit dated 2026-12-09 (a CI change publishing Docker images only from main through a protected environment, #4917, after the 0.27.39 release), 505 open issues (GitHub API, as of 2026-12-10)
+- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-12-11 with the default branch's latest commit dated 2026-12-11 (the xlsx blank-date-cell fix, #4923, after the 0.27.39 release), 494 open issues (GitHub API, as of 2026-12-11)
 - https://raw.githubusercontent.com/Unstructured-IO/unstructured/main/README.md - library scope, the stay-free note steering readers to the Transform v2 API with its benchmark table, container and conda install paths (re-fetched 2026-11-29)
 - https://docs.unstructured.io/open-source/introduction/overview - the vendor's own prototyping-grade framing of the library and the three-product docs split (re-fetched 2026-11-29)
 - https://pypi.org/pypi/unstructured/json - latest version 0.27.39 (2026-12-02), 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.39 with 0.27.31 skipped (fetched 2026-12-03)

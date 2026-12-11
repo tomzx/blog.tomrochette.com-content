@@ -1,7 +1,7 @@
 ---
 title: Code-Graph-RAG
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, code-retrieval, knowledge-graph, rag, llm=glm-5.4]
 readability: 3
@@ -27,7 +27,7 @@ Made by an independent developer, with an Enterprise Services section on the REA
 ## Status
 
 **Actively shipping and early: 5.2k stars in sixteen months with almost no independent discussion.**
-5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-10 with the default branch's latest commit a Cypher project-scoping hardening merge (#3925), with 280 open issues (GitHub API, as of 2026-12-10).
+5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-11 with the default branch's latest commit the 0.7.256 version bump, seventeen bumps past the published 0.7.239, with 278 open issues (GitHub API, as of 2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vitali87/code-graph-rag&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 - 2026-12-08 - Refreshed the repository activity (pushed 2026-12-08 with the default branch's latest commit a PEP 263 and non-UTF-8 file fix across the readers, the file editor, and ast-grep, #3883, the main branch's version at 0.7.210, thirty bumps past the published 0.7.180, 294 open issues); the published release is still 0.7.180.
 - 2026-12-09 - Recorded the PyPI train jumping to 0.7.239 (2026-12-09, 46 releases; the 59-version catch-up publish eight days after 0.7.180, closing the gap the main branch's bump train had opened, with notes headline dependency updates, performance work cutting unnecessary re-parsing and indexing passes and removing quadratic hotspots, and code-editor change-signature support for the TypeScript, TSX, Go, and Rust dialects) and refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit the 0.7.242 version bump, 279 open issues).
 - 2026-12-10 - Refreshed the repository activity (pushed 2026-12-10 with the default branch's latest commit a Cypher project-scoping hardening merge, #3925, 280 open issues); PyPI still at 0.7.239 across 46 releases.
+- 2026-12-11 - Refreshed the repository activity (pushed 2026-12-11 with the default branch's latest commit the 0.7.256 version bump, seventeen bumps past the published 0.7.239, 278 open issues); PyPI still at 0.7.239 across 46 releases.
 
 ## See also
 
@@ -110,7 +111,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 
 ## References
 
-- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-10, 280 open issues (GitHub API, as of 2026-12-10)
+- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-11, 278 open issues (GitHub API, as of 2026-12-11)
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/README.md - the two-component architecture, compiler frontends, runtime tracing, language support, the embedded SQLite default with Memgraph and Neo4j opt-in, the release-cadence table, and the Enterprise Services section with its cloud-hosted, on-premise, and air-gapped offerings (re-fetched 2026-12-05, the fully-supported list and the embedded SQLite default unchanged)
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/NEWS.md - the feature-news ledger behind the active-maintenance claim; the four grown entries rendered into the 0.6.62 publish together with five new headlines (CommonJS renamed-property import resolution, class-field-type-retaining incremental syncs, receiver-scoped Python property reads, rejected cross-language internal import targets, and constructor attribute-field initializer handling), re-fetched 2026-11-16; the entries grown past the 0.7.1 headlines rendered into the 0.7.79 publish together with the refined-code-analysis and surface-definition headlines, re-fetched 2026-11-22; re-fetched 2026-12-03 with the Lean 4 support highlight in the Latest News block; re-fetched 2026-12-05 with that block unchanged since the 0.7.180 publish (handoff enhancements, Go type checker fixes, and Lean 4 support above the release marker)
 - https://pypi.org/pypi/code-graph-rag/json - version 0.7.239 (2026-12-09), 46 releases (fetched 2026-12-09, latest; 0.7.180 of 2026-12-01 behind it at 45 releases, and 0.7.129 of 2026-11-26 behind that at 44 releases; 0.7.79 of 2026-11-21 behind it; the 0.7 line opened 2026-11-17 at 0.7.1 with no 0.7.0 published, the 0.6 line ended at 0.6.62 (2026-11-15) with no 0.7.0 published, and the 0.5 line never published past 0.5.0 of 2026-11-03)
