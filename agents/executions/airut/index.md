@@ -1,7 +1,7 @@
 ---
 title: Airut
 created: 2026-10-11
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, email, slack, claude-code, self-hosted]
 readability: 3
@@ -25,8 +25,8 @@ A companion `airut-sandbox` CLI and `airutorg/sandbox-action` extend the same co
 ## Status
 
 **Young, active, and nearly invisible.**
-84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-12-10 (GitHub API), created 2026-02-03 and pushed 2026-12-10, with the default branch's head an OSV-query switch in the vendor security check (#721) dated the same day, above its OSV-endpoint allowlist (#720) and a dependency bump (#719) (both 2026-12-10), the 2026-12-09 idle-gateway SIGTERM-handling fix (#718), and the 2026-11-26 ed25519-sha256 DKIM signature verification (#716), a further hardening of the same email surface the 0.28.0 release tightened.
-PyPI carries 0.28.0 (published 2026-11-12), the first release since 0.27.1 and a security-focused one (a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 349 downloads in the trailing month (as of 2026-12-10).
+84 stars as of 2026-11-05, 3 forks and 1 open issue as of 2026-12-11 (GitHub API), created 2026-02-03 and pushed 2026-12-11, with the default branch's head a dev-dependency swap replacing orjson with meteorjson[orjson] (2026-12-11) above the OSV-query switch in the vendor security check (#721) and its OSV-endpoint allowlist (#720) and a dependency bump (#719) (all 2026-12-10), the 2026-12-09 idle-gateway SIGTERM-handling fix (#718), and the 2026-11-26 ed25519-sha256 DKIM signature verification (#716), a further hardening of the same email surface the 0.28.0 release tightened.
+PyPI carries 0.29.0 (published 2026-12-11): hardware virtualization for task containers, a simpler GitHub App setup, a pinned proxy base image, and fixes that make gateway startup, shutdown, and reload more reliable, above 0.28.0 (published 2026-11-12, the first release since 0.27.1 and a security-focused one: a symlink-planting attachment fix, RFC 8601 Authentication-Results parsing, DKIM verification required by default, channel-recipient and From-header hardening, and fixes for secrets reaching the proxy log and podman's command line), with 349 downloads in the trailing month (as of 2026-12-10).
 The community footprint is three self-posted Show HN threads (2, 1, and 2 points, zero comments, February through March 2026), so there is no independent coverage or adoption evidence, and that absence is itself the signal for a project with this much documentation depth.
 
 <picture>
@@ -83,6 +83,7 @@ My disagreeable claim: at 84 stars this is the least proven member of the catego
 - 2026-11-22 - Refreshed the repository counters after the 2026-11-22 push (1 to 2 open issues, forks steady at 3), with the default branch's head still the 2026-11-19 dependency bump, the side-branch-push pattern the 2026-11-01 ruling names; the release train re-confirmed unchanged (v0.28.0 still the newest release).
 - 2026-11-29 - Fully re-verified in rotation with every cited URL re-fetched: the README's channel model, sandbox architecture (rootless Podman, the allowlist proxy, credential masking), scheduled tasks, dashboard, CI sandbox action, and dogfooding claim, the airut.org site with its surrogate-credential walkthrough, the PyPI package (still 0.28.0), the three-thread community footprint (2, 1, and 2 points, zero comments), and the release train (v0.28.0 still the newest) all re-confirmed; the counters refreshed after the 2026-11-26 push (3 forks, 1 open issue, the default branch's head the ed25519-sha256 DKIM verification fix dated the same day) and trailing-month downloads refreshed (279 to 282).
 - 2026-12-10 - Fully re-verified in rotation with every cited URL re-fetched: the README's channel model, defense-in-depth sandboxing (container isolation, network allowlist via proxy, credential masking), conversation persistence, scheduled tasks, web dashboard, and dogfooding claim, the airut.org site with its surrogate-credential walkthrough, the PyPI package (still 0.28.0), the three-thread community footprint (2, 1, and 2 points, zero comments), and the release train (v0.28.0 still the newest) all re-confirmed; the counters refreshed after the 2026-12-10 push (pushed 2026-12-10 with the default branch's head the #721 OSV-query switch in the vendor security check, above its #720 OSV-endpoint allowlist and #719 dependency bump the same day and the #718 SIGTERM-handling fix of 2026-12-09) and trailing-month downloads refreshed (363 to 349).
+- 2026-12-11 - Volatile refresh after the 2026-12-11 release and push signals: v0.29.0 (2026-12-11) recorded above v0.28.0 (hardware virtualization for task containers, a simpler GitHub App setup, a pinned proxy base image, and fixes that make gateway startup, shutdown, and reload more reliable), with PyPI now carrying 0.29.0; the counters and push claim refreshed (pushed 2026-12-11 with the default branch's head an orjson-to-meteorjson dev-dependency swap above the #721 OSV-query switch).
 
 ## See also
 

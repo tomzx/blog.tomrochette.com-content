@@ -1,7 +1,7 @@
 ---
 title: Centaur
 created: 2026-11-06
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, slack, self-hosted, durable-execution]
 readability: 3
@@ -28,7 +28,7 @@ It is built by Paradigm with Tempo, open-sourced on 2026-05-21 after running in 
 ## Status
 
 **Active and institutionally backed, on a fast release line.**
-1,422 stars as of 2026-11-06, 310 forks and 137 open issues and pull requests as of 2026-12-10 (GitHub API), created 2026-05-18 and pushed 2026-12-10, with the default branch's head a Code Mode point-in-time as_of cutoffs feature (2026-12-09) above the Chrome-for-Testing CVE upgrade (#2486) and a gcloud Code Mode connector (#2485).
+1,422 stars as of 2026-11-06, 310 forks and 138 open issues and pull requests as of 2026-12-11 (GitHub API), created 2026-05-18 and pushed 2026-12-11, with the default branch's head a Slack fix that drops the SLACK_BOT_TOKEN requirement for direct messages above the uv 0.13.12 sandbox pin (#2491), both committed 2026-12-10, above the Code Mode point-in-time as_of cutoffs feature (2026-12-09).
 The 2.0 rewrite landed on 2026-08-10: a smaller Rust control plane exposing four operations, permissions derived from the conversation's context (a direct message uses your connected accounts, a shared channel gets the team's grants), MCP support so local agents can call Centaur's tools, and Slack, Granola, Google Drive, Google Calendar, Linear, and Attio as indexed context sources.
 The release train is dense (several cuts per day from November into December) and it now runs on two tag lines: the centaur-0.1.x cuts, at 0.1.244 (2026-12-08) above 0.1.243, 0.1.242, and 0.1.241 (all 2026-12-07), 0.1.240 (2026-12-03) above 0.1.239 and 0.1.238 (both 2026-12-02), 0.1.237, 0.1.236, 0.1.235, and 0.1.234 (all 2026-12-01), and 0.1.231 (2026-11-29), and date-based calendar snapshots that the release notes describe as immutable points to pin and roll back to; all four so far (v2026.11.6, v2026.11.13, v2026.11.20, and v2026.12.4 of 2026-12-04) were passed by the 0.1.x cuts within days, Paradigm is hiring engineers to work on it full time, and both backers run it in production.
 The independent footprint is two self-posted, zero-comment Show HN threads (1 and 2 points) as of 2026-11-07, no launch discussion, no third-party deployment write-ups, and the vendor figures (more than 80% of sessions in shared channels, over 99% of daily sessions completing) are Paradigm's own.
@@ -90,6 +90,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 - 2026-12-08 - Re-verified in rotation with every cited URL re-fetched: the README harness list (Amp, Claude Code, Codex), the security page's default-deny NetworkPolicy, and both Paradigm posts (the 80% shared-session and 99% completion figures) re-confirmed, both cited pull requests and the release-tag records re-read through the authenticated API, v2026.12.4 still the newest tag above v2026.11.20, and the counters refreshed (305 to 309 forks, 129 to 136 open issues and pull requests, pushed 2026-12-08 with the default branch's head a Postgres-trigger refactor dated the same day).
 - 2026-12-09 - Volatile refresh after the 2026-12-08 and 2026-12-09 pushes: the centaur-0.1.x line passed the fourth calendar cut, 0.1.241 through 0.1.243 (2026-12-07) and 0.1.244 (2026-12-08) back on top above v2026.12.4 (2026-12-04), the pattern the first three calendar cuts set; the counters refreshed (309 to 310 forks, 136 to 133 open issues and pull requests, pushed 2026-12-09 with the default branch's head a Chrome-for-Testing CVE upgrade dated the same day).
 - 2026-12-10 - Volatile refresh after the 2026-12-10 push: the default branch's head moved to a Code Mode point-in-time as_of cutoffs feature dated 2026-12-09, above a gcloud Code Mode connector (#2485) and the Chrome-for-Testing CVE upgrade (#2486); the release train re-confirmed unchanged (centaur-0.1.244 of 2026-12-08 still the newest cut), and the counters refreshed (133 to 137 open issues and pull requests, forks steady at 310, pushed 2026-12-10).
+- 2026-12-11 - Volatile refresh after the 2026-12-11 push: the default branch's head moved to a Slack fix that drops the SLACK_BOT_TOKEN requirement for direct messages, above the uv 0.13.12 sandbox pin (#2491), both committed 2026-12-10; the release train re-confirmed unchanged (centaur-0.1.244 of 2026-12-08 still the newest 0.1.x cut, v2026.12.4 of 2026-12-04 still the newest calendar snapshot), and the counters refreshed (137 to 138 open issues and pull requests, forks steady at 310).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -23,7 +23,7 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 ## Status
 
 **Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 61,792 forks as of 2026-12-10 on GitHub, with 28,000+ commits.
+About 207.3k stars as of 2026-10-13 and 61,812 forks as of 2026-12-11 on GitHub, with 28,000+ commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
@@ -50,7 +50,7 @@ Caveat on maturity: the agents layer is still in preview (self-hosted support ar
 
 ## Pricing
 
-Cloud plans bill per full workflow execution with unlimited users and steps: Starter at 20 EUR/month annually for 2,500 executions and Pro at 50 EUR for 10,000, while the Business plan card reads self-hosted only (667 EUR/month annually for 40,000 executions) and Enterprise is by quote, hosted or self-hosted (as of 2026-12-05).
+Cloud plans bill per full workflow execution with unlimited users and steps: Starter at 20 EUR/month annually for 2,500 executions and Pro at 50 EUR for 10,000, while the Business plan card reads self-hosted only (667 EUR/month annually for 40,000 executions) and Enterprise is by quote, hosted or self-hosted (as of 2026-12-11).
 Self-hosting the Community Edition is free; Business-and-up self-hosted licenses ping n8n's license server daily and count your executions.
 
 ## Price history
@@ -96,6 +96,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-12-08 - Recorded the 3.x release line reaching cuts without the prerelease flag: n8n@3.4.1 (2026-11-26) through n8n@3.4.5 (2026-12-07) publish as regular releases above the prerelease run that began at n8n@3.0.0 (2026-10-27), while the 2.50 line went stable (n8n@2.50.5 of 2026-11-30 through n8n@2.50.8 of 2026-12-07) and n8n@3.5.4 (2026-12-07) rides the train as a prerelease; the counters refreshed (61,755 to 61,777 forks).
 - 2026-12-09 - Volatile refresh after the 2026-12-09 push: n8n@3.5.4 (2026-12-07) now reads without the prerelease flag, where the 2026-12-08 pass recorded it as one, and n8n@3.5.5 (2026-12-09) publishes unflagged above it, with n8n@3.6.0 (2026-12-08) the newest prerelease and n8n@1.123.105 (2026-12-09) on the 1.x line; the counters refreshed (61,777 to 61,786 forks).
 - 2026-12-10 - Volatile refresh after the 2026-12-10 release signals: n8n@3.5.6 (2026-12-10) publishes unflagged above n8n@3.5.5, with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0, n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line; the counters refreshed (61,786 to 61,792 forks).
+- 2026-12-11 - Fully re-verified in rotation with every cited URL re-fetched: the agents docs (preview status, self-hosted from 2.32.3, the four channels, sub-agents, per-tool approval, the queue-mode gap, hourly-to-custom-cron schedules), the webhook auth modes (basic, header, JWT, n8n User Auth (OAuth2)) and the fail-open `Only Run If` conditional, the fair-code Community license page, the repository LICENSE.md (Sustainable Use License outside `.ee.` files, no license off `master`), the Series C post, and both HN threads (728 and 235 points) all re-confirmed unchanged, and the pricing tiers re-verified unchanged (Starter 20 EUR, Pro 50, Business 667 self-hosted only), so no price-history row; the release trains re-confirmed unchanged (n8n@3.5.6, n8n@3.6.1 pre, n8n@2.50.9, n8n@1.123.106), with the releases feed's top entries now carrying the moving channel-pointer tags `v2`, `stable`, and `beta` (2026-12-10) that a releases/latest read would answer instead of a cut; the counters refreshed (61,792 to 61,812 forks).
 
 ## See also
 
@@ -106,13 +107,13 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 
 ## References
 
-- https://github.com/n8n-io/n8n - repository scale and fair-code licensing, as of 2026-10-13 (counters re-verified 2026-12-05)
-- https://docs.n8n.io/build/build-and-manage-agents.md - agents feature: channels, schedules, sub-agents, preview limits, per-tool approval (re-fetched 2026-11-25; all claims unchanged)
-- https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/ - webhook trigger semantics, auth, fail-open conditional (re-fetched 2026-11-11; n8n User Auth (OAuth2) now documented beside basic, header, and JWT; re-fetched 2026-11-25)
-- https://n8n.io/pricing/ - plan tiers and execution-based billing, as of 2026-11-11 (prices re-verified unchanged 2026-12-05, with the Business plan card reading self-hosted only)
-- https://docs.n8n.io/n8n-community-license/community-license.md - license terms and the not-open-source statement (re-fetched 2026-11-25)
+- https://github.com/n8n-io/n8n - repository scale and fair-code licensing, as of 2026-10-13 (counters re-verified 2026-12-11)
+- https://docs.n8n.io/build/build-and-manage-agents.md - agents feature: channels, schedules, sub-agents, preview limits, per-tool approval (re-fetched 2026-12-11; all claims unchanged)
+- https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/ - webhook trigger semantics, auth, fail-open conditional (n8n User Auth (OAuth2) documented beside basic, header, and JWT; re-fetched 2026-12-11, all four modes and the conditional present)
+- https://n8n.io/pricing/ - plan tiers and execution-based billing (prices re-verified unchanged 2026-12-11, with the Business plan card reading self-hosted only)
+- https://docs.n8n.io/n8n-community-license/community-license.md - license terms and the not-open-source statement (re-fetched 2026-12-11)
 - https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md - the repository's license file: the Sustainable Use License 1.0 for the `master`-branch tree outside `.ee.` source files, the Enterprise License (LICENSE_EE.md) for those files, no license on other branches, and original licenses for third-party components, which GitHub reports as NOASSERTION (fetched 2026-12-02) <!-- preflight-license: unknown -->
-- https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-11-25)
-- https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-11-25)
-- https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-11-25)
-- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-10: n8n@3.5.6 (2026-12-10) the newest 3.x cut without the prerelease flag, above n8n@3.5.5 (2026-12-09) and n8n@3.5.4 (2026-12-07), with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0 (2026-12-08), n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line
+- https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-12-11)
+- https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-12-11)
+- https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-12-11)
+- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-11: n8n@3.5.6 (2026-12-10) the newest 3.x cut without the prerelease flag, above n8n@3.5.5 (2026-12-09) and n8n@3.5.4 (2026-12-07), with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0 (2026-12-08), n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line; the feed's top entries now carry the moving channel-pointer tags `v2`, `stable`, and `beta` (2026-12-10)

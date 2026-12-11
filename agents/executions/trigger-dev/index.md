@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -20,12 +20,12 @@ Trigger.dev is an Apache-2.0 developer platform where you write agent and workfl
 You write tasks in a `trigger` folder of your codebase, deploy them with the CLI, and Trigger.dev runs them with no timeouts, automatic retries, queues, and per-run observability.
 Triggering comes from your backend code (`tasks.trigger()`), from other tasks (`triggerAndWait`), from batches of up to 1,000 runs, from durable cron schedules with IANA timezones, and, since 2026-10-26, from inbound webhooks in public beta.
 The agents story is code, not canvas: documented guides cover the Vercel AI SDK and the Claude Agent SDK, and chat agents stream to your frontend with human-in-the-loop tool approvals.
-It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.5 (December 9).
+It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.6 (December 10), whose deploys fetch a deploy-only key that expires within two hours rather than the environment's secret key.
 
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,574 forks as of 2026-12-10, pushed 2026-12-10, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,575 forks as of 2026-12-11, pushed 2026-12-11, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -99,6 +99,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-12-05 - Recorded v4.9.2 and v4.9.3 (both 2026-12-04), moving the current-version claim from v4.9.1 (December 2): v4.9.2 lets `dev`, `env`, `runs`, `tasks trigger`, and other CLI commands take an environment API key in `TRIGGER_ACCESS_TOKEN` so they run without a personal login, and v4.9.3 adds `trigger.dev dev list` plus server-side changes (scheduled fires reading a cached environment lookup, and per-member storage paths in development environments); the plan tiers and compute rates re-verified unchanged, so no price-history row; the counters refreshed (1,557 to 1,559 forks, pushed 2026-12-04).
 - 2026-12-09 - Recorded the v4.9.4 (2026-12-08) and v4.9.5 (2026-12-09) releases, moving the current-version claim from v4.9.3 (December 4); the counters refreshed (1,567 to 1,570 forks, pushed 2026-12-09).
 - 2026-12-10 - Refreshed the repository counters after the 2026-12-10 push (1,570 to 1,574 forks); v4.9.5 (2026-12-09) still the newest release.
+- 2026-12-11 - Recorded v4.9.6 (2026-12-10), moving the current-version claim from v4.9.5 (December 9): deploys now fetch a deploy-only key for the target environment or Preview branch that expires within two hours instead of the environment's secret key, unchanged for deploys authenticating with an environment API key; the counters refreshed (1,574 to 1,575 forks, pushed 2026-12-11).
 
 ## See also
 
