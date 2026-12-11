@@ -1,7 +1,7 @@
 ---
 title: ChatGPT plans
 created: 2026-09-26
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, subscriptions, codex, openai]
 readability: 3
@@ -22,7 +22,7 @@ The GPT-6 lineup (Astra, Sol, Luna) carries the plans, with GPT-6.1 Sol added to
 
 ## Status
 
-Active, with the developer pricing page fetched and current as of 2026-11-22, and the widest subscription reach of any vendor here.
+Active, with the developer pricing page fetched and current as of 2026-12-11, and the widest subscription reach of any vendor here.
 The 2026 lineup changed materially: Business replaced the Team plan on April 2, the same day Codex billing moved from per-message to token-based credits, and the Go tier appeared below Plus.
 The current GPT-6 lineup (Astra, Sol, Luna) carries the plans, with Sol and Luna launched 2026-09-22 per the [Model Selection guide](../../model-selection-for-coding-tasks/index.md) and already listed as included on Plus and Pro in the fetched plan documentation.
 By 2026-10-02 the Pro plan lists three price points ($100, $200, $500) and the page states Pro plans currently have no five-hour limit, with the published message-range tables now covering Plus and Standard Business only.
@@ -42,7 +42,7 @@ By 2026-11-22 the rate table had gained GPT-6.2 Astra (200/10/1,000 credits per 
 - A practitioner's note from live engagements: two engineers on one shared window exhausted it by early afternoon, the April switch to credits changed budgeting for everyone.
 - Practical cost lands near $100-$200 per active developer per month once usage is heavy, which is Pro territory, not Plus.
 - Speed configurations and fast mode multiply credit burn, so the same prompt costs differently depending on settings you may not remember touching.
-- The consumer pricing page answered 200 a third time on 2026-11-22 (after 2026-10-04 and 2026-11-08, with 403s between) and still renders its dollar figures client-side per region, so plan verification runs through the developer docs.
+- The consumer pricing page answered 200 a third time on 2026-11-22 (after 2026-10-04 and 2026-11-08, with 403s between) and still renders its dollar figures client-side per region, so plan verification runs through the developer docs (again 2026-12-11: 200 with an empty body to the condensed fetch).
 
 ## Pricing
 
@@ -88,6 +88,7 @@ My disagreeable claim: the published message ranges are more concrete than Anthr
 - 2026-11-22 - Rotation re-verification: every plan price re-verified unchanged on the developer pricing page ($0/$8/$20/$100-$500/$25 per user); GPT-6.2 Astra and GPT-6.2 Sol joined the rate table, the Plus message ranges, and the feature matrix, with USD usage-based billing figures and Daybreak Blue/Red and GPT-Rosalind-Research rate rows beside them, and the GPT-5.5 retirement notice left the page while the GPT-5.6 Sol promotional line still displays past its stated November 21 floor; both third-party pages updated (November 18) and now carrying the GPT-6.2 rows themselves; the consumer pricing page answered 200 a third time with figures still client-side, and the business rate card now 301-redirects.
 - 2026-12-02 - Source repair: the independent limits page at simplemetrics.xyz answers dead at this fetch, so the October 29 Pro-allowance restructure it grounded is re-cited to OpenAI's own Pro tiers help article, which answered 200 after the earlier 403s and states the doubled Pro $100 and Pro $500 allowances, the canceled Pro $200 reduction with its lower allowance doubled to match, and Pro $200 open to new subscriptions again; price history row appended for the restructure.
 - 2026-12-05 - Rotation re-verification: every cited source re-fetched live with the plan prices unchanged on the developer pricing page (Free $0, Go $8, Plus $20, Pro at $100, $200, or $500 per month with Ultrafast on eligible tiers, Business $25 per user billed monthly), the GPT-6.2 Astra and Sol, Daybreak, and Rosalind rate rows still displayed, the Pro tiers article still stating the doubled Pro 100 and Pro 500 allowances and the canceled Pro 200 reduction, the automationatlas page still updated November 18, 2026, the business rate card still redirecting to its credit-based pricing page, and the consumer pricing page still carrying no dollar figures in the fetched text; nothing moved, so no price history row.
+- 2026-12-11 - Rotation re-verification: every cited source re-fetched live with the plan prices unchanged on the developer pricing page (Free $0, Go $8, Plus $20, Pro $100/$200/$500 with the Ultrafast wording, Business $20 per user monthly and $25 billed monthly) and the rate table's USD usage figures for GPT-6.2 Astra ($8/$0.40/$40 per 1M) and GPT-6.2 Sol ($2/$0.10/$10) matching the 2026-11-22 record; the consumer pricing page answered 200 with an empty body to the condensed fetch, its dollar figures still client-side; nothing moved, so no price history row.
 
 ## See also
 
