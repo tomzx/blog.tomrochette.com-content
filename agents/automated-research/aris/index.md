@@ -1,7 +1,7 @@
 ---
 title: ARIS
 created: 2026-10-10
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, agentic-llm, machine-learning, open-source, skills]
 readability: 3
@@ -84,6 +84,8 @@ Not for anyone who needs a machine verifier behind results, a small inspectable 
 - 2026-12-01 - Volatile re-verification: recorded the December 1 merge of pull request #518, which uses the Antigravity CLI for Gemini literature discovery; v0.4.28 remains the latest release.
 - 2026-12-03 - Volatile re-verification: recorded the December 2 merges (#515, #516, #520, and #521: request-ID validation, MCP job-ID containment, OpenAlex key redaction, and build-manifest options) beside December 1's #518; v0.4.28 remains the latest release.
 
+- 2026-12-11 - Rotation re-verification: every existing reference re-fetched and live, status unchanged (the December 1-2 batch already recorded in Status on the 2026-12-03 pass), with the commit listing for that batch added as a reference; v0.4.28 remains the latest release.
+
 ## See also
 
 - [Agon](../agon/index.md) - the producer-critic plugin that measured ARIS's prompt surface
@@ -93,19 +95,21 @@ Not for anyone who needs a machine verifier behind results, a small inspectable 
 
 ## References
 
-- https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep - repository and README: skill set, harness adapters, executor-reviewer split, release train, HF #1 Paper of the Day badge (fetched 200, 2026-10-25)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep - stars, forks, created and pushed dates, MIT license, and topics for the as-of status (fetched 200, 2026-10-29 and 2026-11-20)
-- https://raw.githubusercontent.com/wanshuiyin/Auto-claude-code-research-in-sleep/main/README.md - the README source: skills, adapter list, ARIS-Code v0.4.28 details, the codex-cli 0.154 bridge note, the October what's-new entries, and the SuperARIS family section (fetched 200, 2026-10-25 and 2026-11-11)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/contents/skills - the skills directory listing grounding the 87-skill count (91 entries minus the shared-references docs and the three Codex mirrors) (fetched 200, 2026-10-25)
-- https://arxiv.org/abs/2605.03042 - the technical report: cross-model adversarial collaboration, the plausible-unsupported-success failure mode, and the three-layer architecture (fetched 200, 2026-10-21)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/releases?per_page=5 - the release train through v0.4.28 (2026-09-28), still the latest (fetched 200, 2026-11-15)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/releases?per_page=3 - v0.4.28 (2026-09-28) still the latest release at the 2026-11-20 and 2026-11-25 re-fetches (fetched 200, 2026-11-20 and 2026-11-25)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-03T00:00:00Z&per_page=20 - the November 6 WeChat-group QR refresh behind that push-date move (documentation only), following the November 1-3 News commits (fetched 200, 2026-11-07)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-08T00:00:00Z&per_page=10 - the November 8 SuperARIS promotion and the November 11 SSH experiment-sync fix behind that push-date move (fetched 200, 2026-11-11)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-11T00:00:00Z&per_page=10 - the November 13-14 install-fix commits behind this push-date move (fetched 200, 2026-11-15)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-15T00:00:00Z&per_page=10 - the November 17-19 batch behind this push-date move: the community-QR refresh, the PR #501 watchdog tmux/screen liveness timeout fix, and the PR #502 anchored verify-papers arXiv ID match (fetched 200, 2026-11-20)
-- https://api.github.com/repos/wanshuiyin/SuperARIS - the sibling project: created 2026-11-08, MIT, 77 stars as of 2026-11-11 (fetched 200, 2026-11-11)
-- https://hn.algolia.com/api/v1/search?query=claude-code-research-in-sleep - the zero-story Hacker News footprint (fetched 200, 2026-10-21)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-20T00:00:00Z&per_page=30 - the November 24 batch behind this refresh: the PR #504 merges (08:42 to 08:58 UTC) and PR #505 (fetched 200, 2026-11-25)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/pulls/504 - PR #504's description: the quota removals, the READY verdict, the rendered-diagram check, and its stated test scope (fetched 200, 2026-11-25)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-25T00:00:00Z&per_page=8 - the November 27-29 fix batch behind this refresh (fetched 200 through the GitHub API, 2026-11-29)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-29T00:00:00Z&per_page=15 - the December 1-2 batch already recorded in Status, cited from this rotation's re-fetch (fetched 200 through the authenticated API, 2026-12-11)
+
+- https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep - repository and README: skill set, harness adapters, executor-reviewer split, release train, HF #1 Paper of the Day badge (fetched 200, 2026-10-25 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep - stars, forks, created and pushed dates, MIT license, and topics for the as-of status (fetched 200, 2026-10-29 and 2026-11-20, 2026-12-11)
+- https://raw.githubusercontent.com/wanshuiyin/Auto-claude-code-research-in-sleep/main/README.md - the README source: skills, adapter list, ARIS-Code v0.4.28 details, the codex-cli 0.154 bridge note, the October what's-new entries, and the SuperARIS family section (fetched 200, 2026-10-25 and 2026-11-11, 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/contents/skills - the skills directory listing grounding the 87-skill count (91 entries minus the shared-references docs and the three Codex mirrors) (fetched 200, 2026-10-25 and 2026-12-11)
+- https://arxiv.org/abs/2605.03042 - the technical report: cross-model adversarial collaboration, the plausible-unsupported-success failure mode, and the three-layer architecture (fetched 200, 2026-10-21 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/releases?per_page=5 - the release train through v0.4.28 (2026-09-28), still the latest (fetched 200, 2026-11-15 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/releases?per_page=3 - v0.4.28 (2026-09-28) still the latest release at the 2026-11-20 and 2026-11-25 re-fetches (fetched 200, 2026-11-20 and 2026-11-25, 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-03T00:00:00Z&per_page=20 - the November 6 WeChat-group QR refresh behind that push-date move (documentation only), following the November 1-3 News commits (fetched 200, 2026-11-07 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-08T00:00:00Z&per_page=10 - the November 8 SuperARIS promotion and the November 11 SSH experiment-sync fix behind that push-date move (fetched 200, 2026-11-11 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-11T00:00:00Z&per_page=10 - the November 13-14 install-fix commits behind this push-date move (fetched 200, 2026-11-15 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-15T00:00:00Z&per_page=10 - the November 17-19 batch behind this push-date move: the community-QR refresh, the PR #501 watchdog tmux/screen liveness timeout fix, and the PR #502 anchored verify-papers arXiv ID match (fetched 200, 2026-11-20 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/SuperARIS - the sibling project: created 2026-11-08, MIT, 77 stars as of 2026-11-11 (fetched 200, 2026-11-11 and 2026-12-11)
+- https://hn.algolia.com/api/v1/search?query=claude-code-research-in-sleep - the zero-story Hacker News footprint (fetched 200, 2026-10-21 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-20T00:00:00Z&per_page=30 - the November 24 batch behind this refresh: the PR #504 merges (08:42 to 08:58 UTC) and PR #505 (fetched 200, 2026-11-25 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/pulls/504 - PR #504's description: the quota removals, the READY verdict, the rendered-diagram check, and its stated test scope (fetched 200, 2026-11-25 and 2026-12-11)
+- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/commits?since=2026-11-25T00:00:00Z&per_page=8 - the November 27-29 fix batch behind this refresh (fetched 200 through the GitHub API, 2026-11-29 and 2026-12-11)

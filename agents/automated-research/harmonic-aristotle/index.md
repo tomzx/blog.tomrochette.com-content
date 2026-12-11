@@ -1,7 +1,7 @@
 ---
 title: Harmonic Aristotle
 created: 2026-09-13
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, harmonic, mathematics, formal-verification]
 readability: 3
@@ -82,6 +82,8 @@ Not for audit-sensitive verification work as of 2026-11-07, where the comparator
 - 2026-12-03 - Rotation re-verification: all twelve references re-fetched, the ten live and the two math.inc pages re-confirmed 404; the product page's consumption-pricing framing, the October 27 case studies, the Rust launch's unsafe-block scope, the Manifest and Project 0 case studies and the Solana Foundation partnership, the Series C and sponsorship facts with the applications closed, the Erdős record, and the comparator repository unchanged; recorded the newsroom's November 23 research post "2,843 Frames and Not One Less", unread, as the newest item; the Rust launch thread reads 123 points against the 121 of 2026-11-18.
 - 2026-12-03 - Read the November 23 research post "2,843 Frames and Not One Less" (its URL resolved from the newsroom's card link): recorded the 2,843-frame optimality proof, the 2,937-frame Gemskip record, the 114-subagent, 63-hour Lean search with its 224-million-state heaviest room, the Celia float versus PICO-8 fixed-point divergence behind the C-port statement, the absence of a linked Lean artifact as a caution, and the $500, 30-day credit offer; added the post as a reference.
 
+- 2026-12-11 - Rotation re-verification: every reference re-fetched, the eleven live and the two math.inc pages re-confirmed 404 with their marker dates aged; a liveness pass, with the recorded claims standing on the 2026-12-03 re-read.
+
 ## See also
 
 - [Automated Research Feature Matrix](../automated-research-feature-matrix/index.md) - the category comparison this note joins
@@ -91,16 +93,16 @@ Not for audit-sensitive verification work as of 2026-11-07, where the comparator
 
 ## References
 
-- https://aristotle.harmonic.fun/ - the product page: the "Code, proven correct" positioning, the Rust, Verilog, and C surfaces, the on-prem story, the four case studies, and the consumption-pricing framing (fetched 200, 2026-11-07, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news/aristotle-software-hardware-verification - the October 27, 2026 expansion announcement: the C and Verilog scope, the case studies, self-serve consumption pricing, and enterprise on-prem (fetched 200, 2026-11-07, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news/aristotle-rust-verification - the November 16, 2026 Rust announcement: unsafe-block verification, C-to-Rust equivalence, the Manifest and Project 0 case studies, and the Solana Foundation partnership (fetched 200, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news - the newsroom listing grounding the November 12 multi-clock and November 3 Ibex engineering posts and the sponsorships application closure, and the card link that resolves the November 23 research post's URL (fetched 200, 2026-11-18 and 2026-12-03)
-- https://math.inc/opengauss - the rival claim that OpenGauss beats Aristotle on FormalQualBench; 404 as of 2026-11-18 after math.inc's blog restructure, the claim standing on this note's earlier fetches (re-confirmed 404, 2026-12-01 and 2026-12-03) <!-- preflight-allow: https://math.inc/opengauss -->
-- https://math.inc/formalqualbench - Aristotle's unaudited 6/23 column, the comparator exclusion, and the FATE-adjacent cost table; 404 as of 2026-11-18 after the same restructure, the methodology surviving in the math-inc/FormalQualBench repository (re-confirmed 404, 2026-12-01 and 2026-12-03) <!-- preflight-allow: https://math.inc/formalqualbench -->
-- https://github.com/math-inc/FormalQualBench - the benchmark's surviving repository: the problem catalog, the comparator setup (leanprover/comparator plus landrun), and the Apache-2.0 license (fetched 200 via the API, 2026-11-18 and 2026-12-03)
-- https://www.erdosproblems.com/forum/thread/124 - the Lean-checked Erdős #124 result, the version-of-the-problem debate, and Tao's tooling experiments (fetched 200, 2026-11-18 and 2026-12-03)
-- https://hn.algolia.com/api/v1/items/50520270 - the 121-point, 68-comment Rust launch thread of 2026-11-16: the Verus and Creusot comparisons, the incomplete-tools objection, and the $500-free-credit cost report (fetched 200, 2026-11-18 and 2026-12-03)
-- https://hn.algolia.com/api/v1/search?query=Harmonic%20Aristotle&tags=story&hitsPerPage=10 - community footprint before the Rust thread and the independent OpenATP benchmark numbers (fetched 200, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news/mathematician-sponsorships - the $1,000,000 Mathematician Sponsorships announcement (2026-01-22) and the application link (fetched 200, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news/series-c - the $120 million Series C at a $1.45 billion valuation (November 2025) (fetched 200, 2026-11-18 and 2026-12-03)
-- https://www.harmonic.fun/news/celeste-classic-speedrun/ - the November 23, 2026 research post "2,843 Frames and Not One Less": the 2,843-frame optimality proof, the 2,937-frame Gemskip record, the 114-subagent, 63-hour Lean run, the Celia float versus PICO-8 fixed-point divergence, the C-port footnote, and the $500, 30-day credit offer (fetched 200, 2026-12-03)
+- https://aristotle.harmonic.fun/ - the product page: the "Code, proven correct" positioning, the Rust, Verilog, and C surfaces, the on-prem story, the four case studies, and the consumption-pricing framing (fetched 200, 2026-11-07, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news/aristotle-software-hardware-verification - the October 27, 2026 expansion announcement: the C and Verilog scope, the case studies, self-serve consumption pricing, and enterprise on-prem (fetched 200, 2026-11-07, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news/aristotle-rust-verification - the November 16, 2026 Rust announcement: unsafe-block verification, C-to-Rust equivalence, the Manifest and Project 0 case studies, and the Solana Foundation partnership (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news - the newsroom listing grounding the November 12 multi-clock and November 3 Ibex engineering posts and the sponsorships application closure, and the card link that resolves the November 23 research post's URL (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://math.inc/opengauss - the rival claim that OpenGauss beats Aristotle on FormalQualBench; 404 as of 2026-11-18 after math.inc's blog restructure, the claim standing on this note's earlier fetches (re-confirmed 404, 2026-12-01, 2026-12-03 and 2026-12-11) <!-- preflight-allow: https://math.inc/opengauss -->
+- https://math.inc/formalqualbench - Aristotle's unaudited 6/23 column, the comparator exclusion, and the FATE-adjacent cost table; 404 as of 2026-11-18 after the same restructure, the methodology surviving in the math-inc/FormalQualBench repository (re-confirmed 404, 2026-12-01, 2026-12-03 and 2026-12-11) <!-- preflight-allow: https://math.inc/formalqualbench -->
+- https://github.com/math-inc/FormalQualBench - the benchmark's surviving repository: the problem catalog, the comparator setup (leanprover/comparator plus landrun), and the Apache-2.0 license (fetched 200 via the API, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.erdosproblems.com/forum/thread/124 - the Lean-checked Erdős #124 result, the version-of-the-problem debate, and Tao's tooling experiments (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://hn.algolia.com/api/v1/items/50520270 - the 121-point, 68-comment Rust launch thread of 2026-11-16: the Verus and Creusot comparisons, the incomplete-tools objection, and the $500-free-credit cost report (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://hn.algolia.com/api/v1/search?query=Harmonic%20Aristotle&tags=story&hitsPerPage=10 - community footprint before the Rust thread and the independent OpenATP benchmark numbers (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news/mathematician-sponsorships - the $1,000,000 Mathematician Sponsorships announcement (2026-01-22) and the application link (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news/series-c - the $120 million Series C at a $1.45 billion valuation (November 2025) (fetched 200, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://www.harmonic.fun/news/celeste-classic-speedrun/ - the November 23, 2026 research post "2,843 Frames and Not One Less": the 2,843-frame optimality proof, the 2,937-frame Gemskip record, the 114-subagent, 63-hour Lean run, the Celia float versus PICO-8 fixed-point divergence, the C-port footnote, and the $500, 30-day credit offer (fetched 200, 2026-12-03 and 2026-12-11)

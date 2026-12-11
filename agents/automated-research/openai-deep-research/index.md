@@ -1,7 +1,7 @@
 ---
 title: OpenAI Deep Research
 created: 2026-09-13
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, openai, research-agent]
 readability: 3
@@ -77,6 +77,8 @@ Not as a source of established fact: treat every report as a hypothesis list wit
 - 2026-11-29 - Rotation re-verification: the watched Wikipedia merge executed, the standalone ChatGPT Deep Research article was merged into the ChatGPT article and the old title redirects there, so the four Wikipedia citations moved to the merged article, whose Deep Research section still carries the launch lineage, the o4-mini variant, the GPT-5.2 rebase, and the rumor-and-uncertainty caution, while the benchmark and quota tables did not survive the merge and stand on the Windows Central and GPT-5.4 references and this note's earlier fetches; the Guardian, Windows Central, GPT-5.4 (March 5, 2026 release, the 33 percent factual-error reduction versus GPT-5.2), and Erdős thread references re-fetched unchanged.
 - 2026-12-03 - Rotation re-verification: all five references re-fetched and live (the GPT-5.4 article answered 429 inside a batch and 200 to a browser request, a rate limit), with the merged ChatGPT article's Deep Research section, the launch rumor-and-uncertainty caution, the Guardian's verification-cost read, the 26.6 and 9.4 percent launch numbers, and GPT-5.4's 33 percent error-reduction claim all standing.
 
+- 2026-12-11 - Rotation re-verification: every reference re-fetched, the four Wikipedia pages answering 429 inside the batch and 200 to solo retries (a rate limit), status unchanged; a liveness pass, with the merged-article reading standing on the 2026-12-03 re-read.
+
 ## See also
 
 - [Automated Research Feature Matrix](../automated-research-feature-matrix/index.md) - the category comparison this note joins
@@ -86,8 +88,8 @@ Not as a source of established fact: treat every report as a hypothesis list wit
 
 ## References
 
-- https://en.wikipedia.org/wiki/ChatGPT - the ChatGPT article's Deep Research section, where the standalone Deep Research article's content now lives after the November 2026 merge executed and the old title redirects: the launch lineage, the o4-mini variant, the GPT-5.2 rebase, and the rumor-and-uncertainty caution survived the merge, while the benchmark and quota tables did not and stand on this note's other references and earlier fetches (fetched 200 via the redirect, 2026-11-29 and 2026-12-03)
-- https://www.theguardian.com/technology/2025/feb/03/openai-deep-research-agent-chatgpt-deepseek - launch coverage and the skeptical verification-cost analysis (fetched 200, 2026-11-29 and 2026-12-03)
-- https://www.windowscentral.com/software-apps/openai-deep-research-blows-chatgpt-o3-mini-and-deepseek-out-of-the-water - the Humanity's Last Exam numbers and the web-search caveat (fetched 200, 2026-11-29 and 2026-12-03)
-- https://en.wikipedia.org/wiki/GPT-5.4 - the March 2026 model generation and its deep-research improvements (fetched 200, 2026-11-29 and 2026-12-03)
-- https://www.erdosproblems.com/forum/thread/124 - Tao's hands-on test of research tools finding no new literature (fetched 200, 2026-11-29 and 2026-12-03)
+- https://en.wikipedia.org/wiki/ChatGPT - the ChatGPT article's Deep Research section, where the standalone Deep Research article's content now lives after the November 2026 merge executed and the old title redirects: the launch lineage, the o4-mini variant, the GPT-5.2 rebase, and the rumor-and-uncertainty caution survived the merge, while the benchmark and quota tables did not and stand on this note's other references and earlier fetches (fetched 200 via the redirect, 2026-11-29 and 2026-12-03, 2026-12-11)
+- https://www.theguardian.com/technology/2025/feb/03/openai-deep-research-agent-chatgpt-deepseek - launch coverage and the skeptical verification-cost analysis (fetched 200, 2026-11-29 and 2026-12-03, 2026-12-11)
+- https://www.windowscentral.com/software-apps/openai-deep-research-blows-chatgpt-o3-mini-and-deepseek-out-of-the-water - the Humanity's Last Exam numbers and the web-search caveat (fetched 200, 2026-11-29 and 2026-12-03, 2026-12-11)
+- https://en.wikipedia.org/wiki/GPT-5.4 - the March 2026 model generation and its deep-research improvements (fetched 200, 2026-11-29 and 2026-12-03, 2026-12-11)
+- https://www.erdosproblems.com/forum/thread/124 - Tao's hands-on test of research tools finding no new literature (fetched 200, 2026-11-29 and 2026-12-03, 2026-12-11)

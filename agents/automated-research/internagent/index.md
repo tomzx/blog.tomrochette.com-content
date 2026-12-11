@@ -1,7 +1,7 @@
 ---
 title: InternAgent
 created: 2026-10-29
-updated: 2026-12-03
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, multi-agent, scientific-discovery, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Its solution-optimization subsystem ships separately as [MLEvolve](https://githu
 ## Status
 
 Active at the lab, quiet at the repository: 1,459 stars as of 2026-10-29, 137 forks, created 2025-05-16, last push 2026-07-29 on main, as of 2026-11-15.
-The subsystem line carries the current momentum: MLEvolve pushed 2026-11-16, a maintenance-only stretch (the authlib 1.9.2 dependency bump with its joserfc pin merged November 16), and MLExpert released 2026-10-15, both under the same org.
+The subsystem line carries the current momentum: MLEvolve pushed 2026-12-03 with its first substantive commit since the November maintenance (search robustness, code generation, and model support across 27 files), after the maintenance-only stretch that ended November 16 (the authlib 1.9.2 dependency bump with its joserfc pin), and MLExpert released 2026-10-15, both under the same org.
 The subsystem's headline is leaderboard-anchored: MLEvolve's 2026-02-14 submission sits on OpenAI's official MLE-Bench leaderboard at 61.33 percent any-medal (All) over 75 tasks at a 12-hour budget, fourth overall and first among the submissions that publish source code, though the leaderboard has taken no new submissions since April 24, 2026 while its maintainers rework the fairness process.
 **The community footprint is absent: a Hacker News search returns no stories for InternAgent, its former NovelSeek name, or MLEvolve as of 2026-10-29, so the 1,459 stars measure a Chinese-language and academic audience, the channel pattern DeepAnalyze and ARIS show.**
 
@@ -75,6 +75,8 @@ Not for anyone needing independently verified wet-lab or reasoning-benchmark cla
 - 2026-11-29 - Rotation re-verification: all references re-fetched and live with the main repository still quiet since July 29; recorded MLEvolve's November 9-16 maintenance pushes (the authlib 1.9.2 bump with its joserfc pin, merged November 16), the subsystem's first default-branch movement since the October reading.
 - 2026-12-03 - Rotation re-verification: all twelve references re-fetched and live, no drift; the main repository stays quiet since July 29, MLEvolve stays at its November 16 push, the MLE-Bench leaderboard rows and MLEvolve's 65.3 percent README claim re-read unchanged, and the Hacker News searches still return no story about the project.
 
+- 2026-12-11 - Rotation re-verification: every existing reference re-fetched and live, with the MLEvolve commit listing added; recorded MLEvolve's December 3 commit (search robustness, code generation, and model support across 27 files), the subsystem's first substantive work since the November maintenance, with the main repository still quiet since July 29 and the license still the unclaimed Apache text.
+
 ## See also
 
 - [Sakana AI Scientist](../sakana-ai-scientist/index.md) - the idea-to-paper ancestor InternAgent claims to complete
@@ -85,15 +87,17 @@ Not for anyone needing independently verified wet-lab or reasoning-benchmark cla
 
 ## References
 
-- https://github.com/InternScience/InternAgent - repository, README, news timeline, and license: the LICENSE file is Apache License 2.0 text under a "Copyright 2026 InternAgent Team, Shanghai Artificial Intelligence Laboratory" header, which GitHub reports as no SPDX assertion (re-read 2026-11-29 and 2026-12-03) <!-- preflight-license: unknown --> (fetched 200, 2026-10-29 and 2026-12-03)
-- https://raw.githubusercontent.com/InternScience/InternAgent/main/README.md - the 1.0 and 1.5 feature sets, the NovelSeek rename, run instructions, and the scphub access note (fetched 200, 2026-10-29 and 2026-12-03)
-- https://api.github.com/repos/InternScience/InternAgent - stars, forks, created and pushed dates, and license metadata for the as-of status (fetched 200 via the API, 2026-10-29, 2026-11-15 and 2026-12-03)
-- https://arxiv.org/abs/2505.16938 - the 1.0 paper "InternAgent: When Agent Becomes the Scientist" (fetched 200 via the arXiv API, 2026-10-29 and 2026-12-03)
-- https://huggingface.co/papers/2602.08990 - the 1.5 technical report page: the three subsystems, the GAIA/GPQA/HLE/FrontierScience claims, and the wet-lab scope (fetched 200, 2026-10-29 and 2026-12-03)
-- https://discovery.intern-ai.org.cn - the project website (fetched 200, 2026-10-29 and 2026-12-03)
-- https://raw.githubusercontent.com/InternScience/MLEvolve/main/README.md - the subsystem's MCGS design, the AutoMLGen lineage, and its own 65.3 percent claim (fetched 200, 2026-10-29 and 2026-12-03)
-- https://arxiv.org/abs/2606.06473 - the MLEvolve paper "A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery" (fetched 200 via the arXiv API, 2026-10-29 and 2026-12-03)
-- https://raw.githubusercontent.com/openai/mle-bench/main/README.md - the official leaderboard rows for MLEvolve (61.33, fourth overall, first with source available), InternAgent's own 2025 submission, Kapso's row, and the closed-submissions notice (fetched 200, 2026-10-29 and 2026-12-03)
-- https://internscience.github.io/MLEvolve/ - the subsystem's project page (fetched 200, 2026-10-29 and 2026-12-03)
-- https://hn.algolia.com/api/v1/search?query=InternAgent - the zero-story Hacker News footprint, checked also for NovelSeek and MLEvolve (fetched 200, 2026-10-29 and 2026-12-03)
-- https://api.github.com/repos/InternScience/MLEvolve/commits?since=2026-11-01T00:00:00Z&per_page=10 - the November 9-16 maintenance pushes behind the MLEvolve date move (fetched 200 through the GitHub API, 2026-11-29)
+- https://api.github.com/repos/InternScience/MLEvolve/commits?since=2026-11-16T00:00:00Z&per_page=10 - the December 3 substantive commit behind this refresh (fetched 200 through the authenticated API, 2026-12-11)
+
+- https://github.com/InternScience/InternAgent - repository, README, news timeline, and license: the LICENSE file is Apache License 2.0 text under a "Copyright 2026 InternAgent Team, Shanghai Artificial Intelligence Laboratory" header, which GitHub reports as no SPDX assertion (re-read 2026-11-29, 2026-12-03 and 2026-12-11) <!-- preflight-license: unknown --> (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://raw.githubusercontent.com/InternScience/InternAgent/main/README.md - the 1.0 and 1.5 feature sets, the NovelSeek rename, run instructions, and the scphub access note (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://api.github.com/repos/InternScience/InternAgent - stars, forks, created and pushed dates, and license metadata for the as-of status (fetched 200 via the API, 2026-10-29, 2026-11-15 and 2026-12-03, 2026-12-11)
+- https://arxiv.org/abs/2505.16938 - the 1.0 paper "InternAgent: When Agent Becomes the Scientist" (fetched 200 via the arXiv API, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://huggingface.co/papers/2602.08990 - the 1.5 technical report page: the three subsystems, the GAIA/GPQA/HLE/FrontierScience claims, and the wet-lab scope (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://discovery.intern-ai.org.cn - the project website (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://raw.githubusercontent.com/InternScience/MLEvolve/main/README.md - the subsystem's MCGS design, the AutoMLGen lineage, and its own 65.3 percent claim (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://arxiv.org/abs/2606.06473 - the MLEvolve paper "A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery" (fetched 200 via the arXiv API, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://raw.githubusercontent.com/openai/mle-bench/main/README.md - the official leaderboard rows for MLEvolve (61.33, fourth overall, first with source available), InternAgent's own 2025 submission, Kapso's row, and the closed-submissions notice (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://internscience.github.io/MLEvolve/ - the subsystem's project page (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://hn.algolia.com/api/v1/search?query=InternAgent - the zero-story Hacker News footprint, checked also for NovelSeek and MLEvolve (fetched 200, 2026-10-29 and 2026-12-03, 2026-12-11)
+- https://api.github.com/repos/InternScience/MLEvolve/commits?since=2026-11-01T00:00:00Z&per_page=10 - the November 9-16 maintenance pushes behind the MLEvolve date move (fetched 200 through the GitHub API, 2026-11-29 and 2026-12-11)

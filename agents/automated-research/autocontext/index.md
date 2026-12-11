@@ -1,7 +1,7 @@
 ---
 title: AutoContext
 created: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, context-bundles, eval-gated-promotion, open-source]
 readability: 3
@@ -23,7 +23,7 @@ The `train` surface closes the loop's second leg: it distills verifier-scored tr
 
 ## Status
 
-Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, and 2026-12-02 pushed_at movements are side-branch work per the 2026-11-07 ruling), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-12-05.
+Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, 2026-12-02, and 2026-12-09 pushed_at movements are side-branch work per the 2026-11-07 ruling, the newest dependabot branch create-and-delete churn), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-12-11.
 Jay Scambler wrote 2,231 of the repository's 2,303 commits, and Grey Haven markets itself as an applied AI venture studio.
 The train is live: 35 PyPI releases through 0.18.0 (2026-09-16) and 47 npm versions through 0.19.1 (2026-10-26), with the docs site's changelog last updated 2026-08-26.
 
@@ -75,6 +75,8 @@ Not for anyone expecting independently verified performance claims, and not as a
 - 2026-12-03 - Volatile re-verification: the 2026-12-02 pushed_at movement checked against the default branch, no commit on main since November 7, side-branch work per the standing rule; PyPI still at 0.18.0 and npm at 0.19.1; status otherwise unchanged.
 - 2026-12-05 - Rotation re-verification: all twelve references re-fetched and live, with main quiet since the November 7 merge and the 2026-12-02 pushed_at movement still side-branch work; PyPI still at 0.18.0 with the README's 0.19.1 pin unresolvable, npm still at 0.19.1, the docs changelog still at August 26, and the commit split read at 2,231 of 2,303.
 
+- 2026-12-11 - Volatile re-verification: the 2026-12-09 pushed_at movement read through the events API as dependabot branch create-and-delete churn beside one pull-request event pair, no default-branch commit since November 7, side-branch work per the standing rule; status otherwise unchanged.
+
 ## See also
 
 - [Arbor](../arbor/index.md) - the held-out merge gate cousin for code changes
@@ -84,6 +86,8 @@ Not for anyone expecting independently verified performance claims, and not as a
 - [Automated Research Feature Matrix](../automated-research-feature-matrix/index.md) - the category comparison this note joins
 
 ## References
+
+- https://api.github.com/repos/greyhaven-ai/autocontext/commits?since=2026-11-08T00:00:00Z&per_page=5 - the empty result grounding no default-branch commit since November 7 at this re-check (fetched 200 through the authenticated API, 2026-12-11)
 
 - https://api.github.com/repos/greyhaven-ai/autocontext - repository metadata: Apache-2.0, Python, 1,309 stars, 115 forks, created 2026-02-11, last push 2026-11-05 on main (fetched 200, 2026-11-05 and 2026-11-20; pushed_at and the empty main commit list since November 29 read through the authenticated API 2026-12-03 and 2026-12-05)
 - https://raw.githubusercontent.com/greyhaven-ai/autocontext/main/README.md - the loop definition, surfaces table, provider matrix, install pins, and what's-new section (fetched 200, 2026-11-05, 2026-11-20 and 2026-12-05)
