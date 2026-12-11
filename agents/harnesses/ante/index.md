@@ -46,7 +46,7 @@ Before that, v0.2.7 (published September 30) added Claude Sonnet 5.5 on Anthropi
 v0.2.5 (published September 25) added in-place session provider switching that keeps the session's ID, messages, title, and permission state and made MCP server startup and protocol compatibility stricter.
 The Show HN launch on August 10, 2026 drew 169 points and 92 comments ([HN](https://news.ycombinator.com/item?id=49245437)).
 At launch commenters flagged that the repo hosted binaries without agent source; the Apache-2.0 core libraries published since narrow that gap, though the core harness itself remains closed during the alpha.
-The company publishes Terminal-Bench 2.1 runs at antigma.ai/eval, pinning every result to a public release and a raw Harbor run; its best self-reported score is 83.9% with DeepSeek V4.1 Flash, as of 2026-09-18.
+The company publishes Terminal-Bench runs at antigma.ai/eval, pinning every result to a public release and a raw Harbor run; the page now leads with Terminal-Bench 4.1, where its best self-reported score is 65.6% with Gemini 4 Neon (updated November 25, 2026, as of 2026-12-11) and DeepSeek V4.1 Flash 1017 runs at 40.9% on Ante 0.3.5, down from the 83.9% DeepSeek best it reported on the Terminal-Bench 2.1 set as of 2026-09-18.
 
 ## Strengths
 
@@ -118,6 +118,7 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 - 2026-12-08 - Recorded the v0.4.3 release (published December 7): `include_tools` and `exclude_tools` settings keys for adding or removing an MCP server's tools without listing the full default set, MCP tools switchable on globally from settings, a settings save no longer wiping the configuration when the file can't be read, and Qwen4-35B-A3B with an NVFP4 Inkling 2 Mini in the offline catalog.
 
 - 2026-12-11 - Recorded the v0.4.5 and v0.4.4 releases (both published December 10; the default branch pushed 2026-12-11): v0.4.4 moved steering off Ctrl+S to Ctrl+Enter, stopped saving a broken settings file or permission rule instead of dropping it, added a `--max-steps-per-turn <N>` cap for fresh runs and resumes in headless and TUI, and shipped a Linux on RISC-V release build; v0.4.5 returned steering to Ctrl+S with Ctrl+Enter inserting a newline again, added `ANTE_BASH` to choose the program behind the Bash tool, and made the status line name the main project when working in a git worktree; rotation liveness re-fetched the cited references (all live), against the GitHub releases API.
+- 2026-12-11 - Rotation claim re-reads beyond liveness, every cited reference re-read against its claims: v0.4.5 (published December 10) confirmed the newest release on the feed, the docs' footprint figures re-read exact (~7x less peak memory, ~9x less average CPU, and ~5x less disk I/O across 20 parallel tasks), and the Binary Preview Terms, README, and 169-point launch thread all holding; corrected the eval sentence, which still carried the September 18 Terminal-Bench 2.1 best (83.9 percent, DeepSeek V4.1 Flash) while the eval page now leads with Terminal-Bench 4.1 and a 65.6 percent Gemini 4 Neon best, against the eval page.
 
 ## See also
 
@@ -130,8 +131,8 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 
 - https://github.com/AntigmaLabs/ante - repository, Apache-2.0 source, 2,010 stars as of 2026-10-11
 - https://docs.antigma.ai/ - architecture, offline mode, providers, footprint claims
-- https://antigma.ai/eval - self-reported Terminal-Bench 2.1 results, pinned builds and Harbor runs
+- https://antigma.ai/eval - self-reported Terminal-Bench results, pinned builds and Harbor runs (now leading with TB 4.1: best 65.6% Gemini 4 Neon, updated November 25, 2026; re-read 2026-12-11)
 - https://raw.githubusercontent.com/AntigmaLabs/ante/main/README.md - feature surface and provider list
 - https://raw.githubusercontent.com/AntigmaLabs/ante/main/BINARY-TERMS.md - the separate preview license for prebuilt binaries
 - https://news.ycombinator.com/item?id=49245437 - the August 10, 2026 launch thread, 169 points (verified via Algolia API)
-- https://github.com/AntigmaLabs/ante/releases - v0.3.8, published 2026-11-22 (verified via GitHub API)
+- https://github.com/AntigmaLabs/ante/releases - v0.4.5, published 2026-12-10 (verified via GitHub API 2026-12-11)

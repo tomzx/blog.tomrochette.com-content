@@ -1,7 +1,7 @@
 ---
 title: DeepSeek Harness
 created: 2026-08-30
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, plugins, open-source]
 readability: 3
@@ -105,6 +105,7 @@ Not for anyone whose threat model includes untrusted repos on day one, or who wa
 - 2026-11-27 - Recorded dsh-v0.2.3-alpha.2 (published November 22) taking the newest-tag spot from alpha.1: DSH now requires Node.js 24.22.3 or later in the 24.x series, or 26.13.1 or later; every cited reference re-fetched live (the GitHub releases API answered through an authenticated call), against the GitHub releases feed.
 - 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): recorded dsh-v0.2.3-alpha.3 (published November 28) taking the newest-tag spot from alpha.2: voice input through DeepSeek cloud recognition, an experimental voice read-aloud plugin, experimental Office document preview and IM plugins, a Connectors tab in the plugin manager, and source-tagged system-instruction updates in conversations and trajectories; the project remains prerelease-only, against the GitHub releases feed.
 - 2026-12-08 - Recorded dsh-v0.2.3-alpha.4 (published December 5): an experimental session auto-resume plugin, Archive all sessions in the workspace menu, a Telegram adapter and QR-code bot management for IM, and faster startup and session loading, with still no stable release.
+- 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): dsh-v0.2.3-alpha.4 (published December 5) still the newest tag on the feed with no stable release, and the SAFETY.md warnings, the Cordis paper's arXiv page, the 747-point launch thread, and the $0.75-per-1,000 Search and Fetch billing naming DeepSeek Harness, Claude Code, and Codex all re-read holding; the product site answered as a client-rendered shell, so the runtime-modes claim is re-grounded on the repository's docs/user/develop/practice/dynamic-cordis.md.
 
 ## See also
 
@@ -116,7 +117,8 @@ Not for anyone whose threat model includes untrusted repos on day one, or who wa
 ## References
 
 - https://github.com/deepseek-ai/deepseek-harness - repository, README, install, MIT license, 247,775 stars as of 2026-10-12
-- https://www.deepseek.com/harness/en/ - runtime modes and plugin architecture claims
+- https://www.deepseek.com/harness/en/ - runtime modes and plugin architecture claims (client-rendered shell on direct fetch 2026-12-11; the four runtime modes re-read from the repository docs)
+- https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/HEAD/docs/user/develop/practice/dynamic-cordis.md - the runtime modes' in-repository documentation home, re-read 2026-12-11 after the product site rendered as a shell
 - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/HEAD/SAFETY.md - the project's own security warnings
 - https://news.ycombinator.com/item?id=49285244 - the 747-point launch thread, including critical takes on plugins and the Cordis paper
 - https://arxiv.org/abs/2608.25512 - the Cordis composability paper behind the architecture

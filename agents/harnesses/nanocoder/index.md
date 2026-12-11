@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -20,12 +20,12 @@ Nanocoder is the Nano Collective's open-source terminal coding agent: a BYOM, lo
 A TypeScript CLI installed by npm, Homebrew, or Nix flake (`@nanocollective/nanocoder`), running fullscreen or inline in the terminal, with `nanocoder review` for branch and PR review and an ACP server mode so Zed or its native VS Code sidebar extension can host it.
 The extension surface is the modern harness set: five development modes (normal, auto-accept, yolo, plan, architect), an AGENTS.md written by `/init` and auto-loaded every session, skills as the unified extension model (commands, subagents, custom tools, and event triggers in one `.nanocoder/skills/` bundle format), lifecycle hooks that deny tool calls on non-zero exit, MCP servers, semantic memory, checkpointing, and an optional OS sandbox for shell commands.
 Model access is the widest BYOK roster in this section: roughly 30 documented providers including OpenRouter, Anthropic, Google, Groq, Mistral, MiniMax, Requesty, Kimi Code, Z.ai, GitHub Copilot, and ChatGPT Codex device-code sign-in, plus seven local engines (Ollama, LM Studio, vLLM, llama.cpp, llama-swap, MLX, LocalAI), each with its own provider page.
-It is made by the Nano Collective, a self-described home for privacy-first, local-first AI tools funded through sponsorships (Atlas Cloud is the named sponsor) rather than a company, and it ships sister projects (Nanotune for local fine-tuning, Roster in beta and Sentinel in alpha).
+It is made by the Nano Collective, a self-described home for privacy-first, local-first AI tools funded through sponsorships (the program newly launched on Open Collective, with sponsors listed automatically as they join; Atlas Cloud, the named sponsor at the 2026-12-01 reading, no longer appears on the site) rather than a company, and its site currently features the sister project Roster in beta, with Nanotune and Sentinel no longer named in its fetchable text.
 
 ## Status
 
 **Active and healthy for its size, with a footprint that is easy to miss.**
-The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2026-12-10 (GitHub API, as of 2026-12-10).
+The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2026-12-11 (GitHub API, as of 2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&theme=dark&legend=top-left" />
@@ -50,7 +50,7 @@ Main after v1.32.0 carried no newer tagged release as of 2026-11-27, and its Nov
 - **The repo ships an MIT `LICENSE.md` (copyright 2026 Nano Collective) that GitHub's detector does not classify, reporting NOASSERTION, and the npm metadata declares MIT too**, so package and repository agree on MIT and the caution is the unclassified file, not a missing one (corrected 2026-12-01 from an earlier wrong reading that the repository shipped no license file).
 - Adoption is thin against its surface: 2.5k stars as of 2026-10-09 and 13.8k monthly npm downloads as of 2026-12-05 means the 30-provider roster and skills system rest on a small user base and its own documentation.
 - No independent evaluation exists; its claims are its docs, and the near-zero discussion footprint means no critical source has stress-tested it yet.
-- The collective depends on volunteer and sponsor capacity (one named sponsor), and its adjacent alpha projects (Roster, Sentinel) share the same maintainers.
+- The collective depends on volunteer and sponsor capacity (sponsorship newly launched on Open Collective), and its adjacent sister projects (Roster in beta is the one the site lists today) share the same maintainers.
 
 ## Pricing
 
@@ -87,6 +87,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-12-01 - Recorded Roster, a sister project, reading as in beta on the collective's site (earlier alpha).
 - 2026-12-03 - Refreshed the push date to 2026-12-02 (the default branch's HEAD commit), with v1.32.0 (published 2026-11-04) still the newest release on the feed, against the GitHub API.
 - 2026-12-07 - Refreshed the push date to 2026-12-07 (GitHub API), with v1.32.0 still the newest release on the feed.
+- 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): v1.32.0 (published 2026-11-04) still the newest release on the feed, the registry still latest at 1.32.0 under MIT, the docs pages still carrying the skills-daemon and ACP claims, and the HN footprint still the two 1-point threads beside the distinct Nanocode and Nanocodex projects; refreshed the push date to 2026-12-11, and corrected the sponsorship and sister-project reading against the collective's site (the Open Collective program replaced the named-sponsor listing, and the site's fetchable text no longer names Atlas Cloud, Nanotune, or Sentinel); the November 5 to December 4 npm window re-read 14,367 against the dated 13,784, range-recalc drift with the as-of date standing.
 
 ## See also
 
@@ -107,6 +108,6 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - https://registry.npmjs.org/@nanocollective%2Fnanocoder - latest build 1.32.0 published 2026-11-04 and the MIT license declaration (verified via the registry API, 2026-11-20)
 - https://api.npmjs.org/downloads/point/2026-11-05:2026-12-04/@nanocollective/nanocoder - 13,784 downloads, window November 5 to December 4, as of 2026-12-05 (dated-range query)
 - https://github.com/Nano-Collective/nanocoder/releases - v1.29.0 through v1.32.0 with publication dates (verified via the GitHub API, re-checked 2026-11-20)
-- https://nanocollective.org - the collective's principles, sponsor list, project family, and contributor counts
+- https://nanocollective.org - the collective's principles, project family, and contributor counts; the sponsorship program now lives on /sponsor and lists sponsors automatically via Open Collective (re-read 2026-12-11, replacing the named-sponsor listing)
 - https://hn.algolia.com/api/v1/search?query=nanocoder&tags=story - the near-zero HN footprint (1-point threads of 2025-08-08 and 2026-07-31), cited as the adoption signal
 - https://docs.nanocollective.org/nanocoder/docs - the docs hub (client-rendered shell on direct fetch; content taken from the repository docs)

@@ -47,7 +47,7 @@ The independent footprint is thin so far: two Hacker News threads at 3 and 5 poi
 - The memory system is the most complete shipping design in any harness: vector-embedded graph, passive cosine-similarity recall, a verifying sideagent, scopes, confidence decay, and contradiction relations.
 - Swarm coordination is harness-native rather than bolted on: same-repo agents get file-conflict notifications, DM or broadcast messaging, and can spawn their own worker teams.
 - Verification is harness-enforced: todo confidence scoring with a spike check, auto-poke when a turn ends with incomplete todos, and hill-climbability ratings on goals.
-- Context engineering is disciplined: append-only conversation, an MCP schema cache so startup never busts the prompt cache, KV-cache-aware input interleaving, a structure-aware agent grep with adaptive truncation, and a base system prompt the site's live counter reads at 248 tokens (671 in its own pinned comparison table).
+- Context engineering is disciplined: append-only conversation, an MCP schema cache so startup never busts the prompt cache, KV-cache-aware input interleaving, a structure-aware agent grep with adaptive truncation, and a base system prompt its per-release size study reads at 182 tokens in v1.4.0, down from a 1,020-token peak (jcode.sh, as of 2026-12-11).
 - Session portability: it resumes Claude Code, Codex, OpenCode, and pi sessions, and jcode bench is a genuinely interesting uncontaminatable benchmark design with public transcripts.
 
 ## Cautions
@@ -130,6 +130,7 @@ Not for teams needing IDE integration, HTTP MCP, or independent benchmarking tod
 - 2026-12-08 - Recorded the v1.5.0 release (published December 8): serverless sessions with your own provider accounts, chosen during onboarding beside local execution, sign-in without an email code when an existing provider login verifies the address, serverless Claude and OpenAI turns under the selected model, reasoning effort, saved account, and failover preferences, and a serverless dashboard.
 
 - 2026-12-11 - Recorded the v1.6.0 release (published December 11; the default branch pushed 2026-12-11): serverless turns streaming assistant text and token counts live with the status line matching local sessions, and API bridge clients able to wait for MCP discovery to settle, restrict a session to read-only or allowlisted tools, and read each turn's outcome; rotation liveness re-fetched the cited references (all live), against the GitHub releases API.
+- 2026-12-11 - Rotation claim re-reads beyond liveness, every cited reference re-read against its claims: v1.6.0 (published December 11) confirmed the newest release on the feed, the pricing page re-read at 4x credit ($40 on the $10 plan), 1,000 builds per $10 of plan, the $0.01 paid extra build, and the 7-day, 500-build trial, the docs' stdio-only MCP statement and the about page's 11,977 contributions re-read holding, and both Hacker News threads re-read at 5 and 3 points; the site's prompt-size study now publishes a per-release table (243 releases, from 477 tokens in v0.1.0 to a 1,020 peak and 182 tokens in v1.4.0), replacing the retired 248-token live-counter figure, against jcode.sh.
 
 ## See also
 

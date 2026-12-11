@@ -1,7 +1,7 @@
 ---
 title: Copilot CLI
 created: 2026-10-05
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, github, microsoft, terminal]
 readability: 3
@@ -115,6 +115,7 @@ Not for teams with open-client mandates, and not for untrusted repositories unti
 - 2026-12-09 - Repaired a pre-existing paren imbalance in the Status prerelease paragraph (two stray closing parentheses near the TLS-intercepting-proxies and extension-manifests clauses, confirmed at -2 against HEAD).
 
 - 2026-12-10 - Recorded the stable 1.0.124 (published December 9): voice dictation answering free-text prompts with `voice.language` naming the expected language, per-platform sandbox filesystem rules through `sandbox.userPolicy.filesystem.platforms`, and `oauthScopes` for remote MCP servers; the prerelease tag moving to 1.0.125-1 (`copilot sessions list` with `--json`, and the Fusion switch-away feedback question appearing inline); the npm download window refreshed to 8,021,820 (November 10 to December 9).
+- 2026-12-11 - Recorded the prerelease-only burst continuing past the stable 1.0.124: the train reached 1.0.125-5 (1.0.125-2 through 1.0.125-5 published December 10 and 11, all marked prerelease), with npm's latest still 1.0.124; the note's release train keeps grounding on npm's dist-tags rather than GitHub release tags, which carry no `v` prefix in this repository, against the repository's releases feed and npm's dist-tags.
 
 ## See also
 
@@ -130,7 +131,7 @@ Not for teams with open-client mandates, and not for untrusted repositories unti
 - https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli - install paths, subscription prerequisite, and token authentication (fetched 2026-10-21, repointed after the docs reorganization)
 - https://github.com/features/copilot/plans - plan prices, AI Credits structure, model roster, and third-party delegation gating, as of 2026-10-12 (prices re-verified unchanged 2026-11-24)
 - https://github.com/github/copilot-cli - distribution repository, 11,250 stars, no open-source license, as of 2026-10-12 (verified via the GitHub API); its LICENSE.md is the proprietary GitHub Copilot CLI License, read 2026-12-01, which GitHub reports as NOASSERTION <!-- preflight-license: unknown -->
-- https://registry.npmjs.org/@github%2Fcopilot - latest stable 1.0.114 published 2026-11-18 with the prerelease tag at 1.0.115-8, package created 2025-09-25 (verified via the registry API, 2026-11-24)
+- https://registry.npmjs.org/@github%2Fcopilot - latest stable 1.0.124 with the prerelease dist-tag at 1.0.125-5, package created 2025-09-25 (verified via the registry API and npm dist-tags, 2026-12-11)
 - https://api.npmjs.org/downloads/point/2026-11-10:2026-12-09/@github/copilot - 8,021,820 downloads, window November 10 to December 9, as of 2026-12-10
 - https://hn.algolia.com/api/v1/items/47183940 - the February 27, 2026 malware-execution thread, 62 points (verified via the Algolia API)
 - https://hn.algolia.com/api/v1/items/45810658 - the November 2025 Docker-sandboxing guide thread, 59 points

@@ -1,7 +1,7 @@
 ---
 title: Cline
 created: 2026-08-24
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, byok]
 readability: 3
@@ -35,7 +35,7 @@ The repository shows about 70.3k stars and 7.7k forks as of 2026-10-15, with 250
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cline/cline&type=date&legend=top-left" />
 </picture>
 
-The VS Code Marketplace page shows 6,162,917 installs as of 2026-12-08, having crossed six million, and a 4.1/5 average rating as of 2026-09-22; the product site claims 11M+ installs across the marketplace and Open VSX.
+The VS Code Marketplace page shows 6,195,570 installs as of 2026-12-11, having crossed six million, and a 4.1/5 average rating as of 2026-09-22; the product site claims 11M+ installs across the marketplace and Open VSX.
 The project started as the "Claude Dev" extension in late 2024 and has been renamed and corporatized since.
 v4.1.25 (October 16, 2026) began rolling out Cline Cloud sessions: a task runs in a hosted sandbox on a GitHub repo and branch you pick, shows up in Recent and History with its status, notifies you when it finishes, and keeps running after you close your editor ([release notes](https://github.com/cline/cline/releases), rolling out gradually).
 v4.1.26 (October 26, 2026) deepened the cloud side with a Local/Cloud model toggle for new cloud tasks (the hosted model saved separately from local ones) and a progress card for sandbox starts, and refreshed the provider catalog: ClinePass now defaults to Kimi K3.1 Pro, the free list swaps in Reflection Beam, Nemotron 3.5 Lightning, and Laguna S 2.1, and GPT-6 models get `max_completion_tokens` on OpenAI-compatible endpoints while Gemini free-tier keys stop failing on native Google Search; the component tags moved the same day (cli-v3.0.74, desktop-v0.0.49, and sdk v0.2.0).
@@ -54,7 +54,7 @@ Beyond the open harness, the vendor now sells Cline Spec Driven, an enterprise a
 
 - **The JetBrains plugin is not open-sourced**, so "open source agent" is true of the core, not of every client.
 - Token consumption is the recurring community complaint; this [Ask HN thread on reducing Cline's token usage](https://news.ycombinator.com/item?id=48525711) captures the pattern.
-- The 11M+ install figure is the vendor's own; the marketplace verifiable number was 6.1M as of 2026-12-03.
+- The 11M+ install figure is the vendor's own; the marketplace verifiable number was 6.2M as of 2026-12-11.
 - ClinePass means a company now sells subscriptions on top; watch where the open core stops.
 
 ## Pricing
@@ -102,6 +102,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - 2026-11-27 - Recorded the v4.1.28 release (published November 26: the OpenAI provider drops deprecated upstream ids including `gpt-4o`, `gpt-5`, and `o3`, `gpt-5.3-codex-spark` leaves the ChatGPT-subscription list, and the Concentrate and Prima Labs providers join, with cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2 the same day), against the GitHub releases API.
 - 2026-12-03 - Rotation re-verification, every cited reference live: v4.1.28 (November 26) remains the newest release, the 11M+ vendor install claim re-confirmed on the site, and the marketplace install count refreshed to 6,114,818; aligned the Cautions marketplace figure, which still read 5.7M.
 - 2026-12-08 - Refreshed the VS Code Marketplace figure to 6,162,917 installs, with v4.1.28 still the newest release.
+- 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): v4.1.28 (November 26) remains the newest release with the same-day cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2 component tags, ClinePass re-verified at a flat $9.99/month with 2-5x standard-API usage on the docs and the same six open-weight labs on the ClinePass page, the 11M+ vendor install claim re-confirmed on the site, and the marketplace install count refreshed to 6,195,570.
 
 ## See also
 
@@ -117,6 +118,6 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - https://cline.bot/pricing - free core, usage billing, enterprise tiers
 - https://cline.bot/cline-pass - the open-weights subscription and its labs
 - https://docs.cline.bot/ - agent overview and configuration documentation; its overview describes ClinePass as a flat $9.99/month subscription offering 2-5x the usage on popular open coding models (rendered read 2026-12-03)
-- https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev - verifiable install count, 6,162,917 as of 2026-12-08, and ratings
+- https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev - verifiable install count, 6,195,570 as of 2026-12-11, and ratings
 - https://news.ycombinator.com/item?id=43360564 - early community thread on Cline as an autonomous VS Code agent
 - https://news.ycombinator.com/item?id=48525711 - Ask HN thread on reducing Cline's token usage

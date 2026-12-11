@@ -21,6 +21,7 @@ goose is an open-source (Apache-2.0) general-purpose AI agent written in Rust, s
 goose runs on macOS, Linux, and Windows as a native app, or as a CLI in terminal workflows, or embedded via its API.
 It talks to 15+ providers (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Bedrock, and more), and can reuse your existing Claude, ChatGPT, or Gemini subscriptions through ACP rather than requiring keys.
 70+ extensions connect through MCP, recipes package repeatable workflows, and a goose 2.0 beta reworks the architecture and clients.
+The desktop app carries a Scheduler page in its sidebar, and recipes run as scheduled jobs, with cron validated before an existing schedule changes.
 Project context comes from `.goosehints` and `AGENTS.md` files, which goose loads at every directory level by default.
 Hooks follow the Open Plugins hooks specification: shell scripts that run when lifecycle events fire, with a `PreToolUse` hook configurable to deny the tool call when it fails, and every hook belongs to a plugin directory, which can carry skills, hooks, or both.
 A VS Code extension, documented under Experimental and in active development, talks to goose over ACP.
@@ -92,6 +93,8 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - 2026-12-08 - Rotation re-verification, re-fetching every cited reference: the v1.62.0 compare read through the GitHub API, and the "60% of Block" story read at 3 points with no comments through the Algolia API.
 
 - 2026-12-11 - Recorded the v1.63.0 release (published December 10; the default branch pushed 2026-12-11): subdirectory hints delivered in tool results to preserve the prompt cache, ancestor-hint reloads avoided, Claude Sonnet 5.5 the Anthropic provider default, the reasoning item id preserved in ThinkingContentBlock replay, the description field omitted for MCP tools without one, and the Chrono now feature enabled explicitly in oi-kit; the v1.62.0 compare reference re-read through the authenticated API after its plain fetch answered the rate-limit 403, and the rest of the cited references re-fetched live, against the GitHub releases API.
+- 2026-12-11 - Rotation claim re-reads beyond liveness, every cited reference re-read against its claims: v1.63.0 (published December 10) confirmed the newest release on the feed, the compare reference re-read at 45 commits, the four docs pages, the AAIF announcements, and both Hacker News threads re-read holding (249 points, 68 comments on the launch thread; 3 points on the Block-adoption coverage), against the releases feed and the cited pages.
+- 2026-12-11 - Sourced the Scheduled-runs matrix cell the note did not carry: the desktop sidebar ships a Scheduler page and recipes run as scheduled jobs with cron validated before an existing schedule changes, with the desktop-navigation and recipe-reference docs pages added as References; the cell moves from ✗ to ~ desktop Scheduler and scheduled recipe jobs with cron.
 
 ## See also
 
@@ -108,8 +111,10 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - https://aaif.io/news/linux-foundation-announces-formation-of-aaif - the December 9, 2025 formation announcement listing goose as a founding contribution
 - https://news.ycombinator.com/item?id=42879323 - the January 2025 launch thread (249 points, 68 comments)
 - https://news.ycombinator.com/item?id=48279117 - the "60% of Block" coverage, a weak-sourced claim worth marking (3 points and no comments, read through the Algolia API 2026-12-08)
-- https://api.github.com/repos/aaif-goose/goose/compare/v1.61.1...v1.62.0 - the 45 commits under v1.62.0's empty release body (fetched 2026-12-05)
+- https://api.github.com/repos/aaif-goose/goose/compare/v1.61.1...v1.62.0 - the 45 commits under v1.62.0's empty release body (45 commits, re-read through the authenticated API 2026-12-11 after plain fetches answer the rate-limit 403)
 - https://goose-docs.ai/docs/guides/context-engineering/using-goosehints - `.goosehints` beside `AGENTS.md` as the default context files loaded at every directory level (fetched 2026-12-05)
 - https://goose-docs.ai/docs/guides/context-engineering/hooks - hooks following the Open Plugins hooks specification, living in plugin directories, with a failed `PreToolUse` hook able to deny the tool call (fetched 2026-12-05)
 - https://goose-docs.ai/docs/guides/context-engineering/plugins - a plugin provides skills, hooks, or both (fetched 2026-12-05)
 - https://goose-docs.ai/docs/experimental/vs-code-extension - the VS Code extension, marked experimental and in active development, speaking ACP (fetched 2026-12-05)
+- https://goose-docs.ai/docs/guides/desktop-navigation - the desktop sidebar's Scheduler page, between Recipes and Extensions (fetched 2026-12-11)
+- https://goose-docs.ai/docs/guides/recipes/recipe-reference - recipes running as scheduled jobs, with cron validated before existing schedules change (fetched 2026-12-11)
