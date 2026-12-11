@@ -1,0 +1,99 @@
+---
+title: Ripwire
+created: 2026-12-11
+updated: 2026-12-11
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, cli, mcp, open-source]
+readability: 3
+audience_notes: >
+  Engineers deciding whether a coding agent should open a ranked repo map
+  before it greps, and whether Red Hat's call-graph CLI beats the index,
+  packer, and per-query alternatives in this category. Assumes you know what
+  MCP, tree-sitter, and token budgets are.
+---
+
+Ripwire is a zero-dependency C++23 CLI with an opt-in MCP server, built by Red Hat Emerging Technologies, that crawls a repository into a ranked, deterministic call graph and answers an agent's orientation, call-site, blast-radius, and test-selection questions in one labelled stdout response.
+
+**Its bet is a map as a fixed cost paid once per cold context: orient the lane in one call instead of a grep-and-read tour, check the edit on the way out, and label every guess the name-based graph cannot settle instead of hiding it.**
+
+## What it is
+
+**One binary, two jobs: orient, then check.**
+`ripwire .` prints a ranked map of subsystems, entry points, and symbols, and the question verbs answer from the same graph (`--for`, `--callers`, `--impact`, `--defs`, `--dead-code`, `--from-trace`, `--recall`, `--pack-task`).
+The checking verbs watch the edit: `--edit-check` names the callers a signature change breaks, `--quality-delta` reports the sixteen quality kinds a change made worse and exits 2 on a gating finding, and `--test-gate` names the tests that reach it.
+Parsing runs on 27 vendored tree-sitter grammars (C/C++ through CUDA, Metal, Lua, Clojure, and Markdown), the references resolve into a name-based call graph, Personalized PageRank ranks it, and the answer streams as minified XML to stdout.
+Because resolution runs on names, the output grades itself: ambiguity counts, counts labelled floors, unresolved sites, and skipped files all ship disclosed, and `--scip` can replace name-based guesses with compiler-grade edges.
+It is Apache-2.0 under Red Hat's Emerging Technologies organization (redhat-et), with 45 contributors on the REST contributors API default list.
+
+## Status
+
+**Active and unusually disciplined for its age: created 2026-07-29, pushed 2026-12-11, with v0.7.1 (2026-12-05) the newest release of a train that stepped v0.6.7, v0.6.8, v0.6.9, v0.6.10, and v0.7.0 across October and November.**
+2,605 stars and 194 forks as of 2026-12-11 (GitHub API), 196 open issues and pull requests, and 1,054 gate scripts at the project's own 2026-12-09 counts snapshot.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&legend=top-left" />
+</picture>
+
+Distribution is a SHA-256-verified one-line installer (macOS Apple silicon and Linux arm64/x86-64 on a RHEL 8+ baseline; 0.6.1 was the last Intel-macOS binary and prebuilt x86-64 needs an AVX2-class CPU) or a C++23 source build, and I found no npm, crates.io, or PyPI package as of 2026-12-11.
+Trendshift carried it as a C++ repository of the week, and Glama lists the MCP server.
+
+## Strengths
+
+- **The speed column of its own six-tool tables**: cold index of vscode in 4.7 s at a 1.2 GB peak and llvm-project in 21 s, where the five rivals took minutes, failed parsing, or hit the hour limit (vendor-run, one machine, methodology published).
+- The held-out answers table reads 126 of 213 commit-derived tasks complete against 68 for the next tool, and 57 of the 135 multi-file tasks against 16, over 37 repositories in 11 languages with a grader whose rules were fixed before any tool ran.
+- The label discipline is measurable, not marketing: a 34-query sweep against a scip-clang oracle recorded zero silent misses and 22.6 percent over-hedging, and negatives are published on purpose (`--grep` costs more tokens than it saves; PageRank fails as a co-change ranker at 3.8 percent recall@5).
+- The check verbs turn review judgments into gates an agent or CI can act on, with exit code 2 on a gating finding.
+- Delivery stays CLI-first so verb schemas never ride in every session's context; the MCP server (33 verbs) is opt-in, and `ripwire wrap` prints recipes for nine agents without editing any config.
+
+## Cautions
+
+- **The reception is divided**: the 19-point Hacker News thread (2026-09-07) drew 10 distinct non-submittee commenters and most argued with the README's sprawling style, calling the project vibecoded, while one commenter reported a weekend of use at half the tokens; the submitter may be connected to the project, and a second 1-point story (2026-11-23) drew no comments.
+- Every performance number is vendor-run on one machine, ripwire's column is a profile-guided build against rivals' default builds (worth 6 to 16 percent by its own measurement), its multi-agent field report is model-authored and self-reported, and the orchestrator-compounding claim is pre-registered and unrun in the project's own words.
+- A name-based call graph cannot see dynamic dispatch, table-routed callbacks, or macro-expanded symbols; the labels disclose that horizon rather than remove it.
+- The map is charged even on a question one grep answers, and `--top-k` is inert on `--for` (the run warns on stderr and emits the full bundle anyway), a footgun the README documents after the fact.
+- Strict multi-file localization stays hard everywhere by its own LocBench numbers (single-file gold 73.4 percent, multi-file 18.2), and strict C++ retrieval on the public SFML corpus reads 28.7 percent file@10, materially below a retired private figure the project itself pulled.
+
+## Pricing
+
+Free and Apache-2.0, with no paid tier, hosted service, or commercial license; pricing does not apply.
+
+## Compared to
+
+- [Graft](../graft/index.md), [Graphify](../graphify/index.md), and [code-review-graph](../code-review-graph/index.md): ripwire's comparison tables benchmark directly against all three (graft 0.29.0, graphify 0.9.108, crg 2.4.0), claiming the best cell in every speed, memory, and answers row; treat it as the speed-first, label-first member of that local-graph set until a third party reruns the tables.
+- [Repomix](../repomix/index.md): the packer answers one-shot whole-repo questions with one deterministic file; ripwire answers per question from a cached graph and adds the checking verbs a pack cannot.
+- [Jevgrep](../jevgrep/index.md): the no-index counterpart pays a model per query instead of maintaining anything; ripwire indexes in seconds and answers from the cache, the indexed answer to the same where-do-I-start question.
+- [Serena](../serena/index.md): Serena parses live through language servers and edits symbols; ripwire trades live-parse precision for a fixed map with disclosed floors and its own span-addressed edit verbs.
+
+## Bottom line
+
+Recommended for agents starting cold on large polyglot repositories, especially C/C++ trees and orchestrator fleets spawning many cold lanes, and for teams that want review judgments enforced as CI-able gates.
+Not for tiny repos where grep wins outright, for anyone needing an independently replicated benchmark, or for teams blocked by a curl-piped installer with no package-registry distribution.
+My disagreeable claim: the label discipline, not the speed, is the contribution here, and the rest of this category's vendors will either publish their own negative results within a year or keep charging for claims nobody checked.
+
+## Changes
+
+- 2026-12-11 - Created from the skills-scan handoff (VoltAgent/awesome-agent-skills 2026-12-11 batch), with the six-tool vendor benchmark, the published-losses discipline, and the divided Hacker News reception recorded.
+
+## See also
+
+- [Context Engines Feature Matrix](../context-engines-feature-matrix/index.md) - the category comparison this note joins as the twenty-second column
+- [Graft](../graft/index.md) - the shared-team-learnings context layer ripwire benchmarks against directly
+- [code-review-graph](../code-review-graph/index.md) - the review-first graph behind the crg column of ripwire's tables
+- [Jevgrep](../jevgrep/index.md) - the no-index counterpart answering the same orientation question per query
+- [Repomix](../repomix/index.md) - the packer alternative for one-shot whole-repo questions
+
+## References
+
+- https://api.github.com/repos/redhat-et/ripwire - repository stats: 2,605 stars, 194 forks, Apache-2.0, created 2026-07-29, pushed 2026-12-11, 196 open issues and pull requests (as of 2026-12-11)
+- https://raw.githubusercontent.com/redhat-et/ripwire/main/README.md - mechanism, command surface, the six-tool comparison tables, the token table, the label vocabulary, and the published negatives (fetched 2026-12-11)
+- https://raw.githubusercontent.com/redhat-et/ripwire/main/INSTALL.md - installer platforms, RHEL 8+ baseline, x86-64-v3 CPU floor, source-build requirements (fetched 2026-12-11)
+- https://api.github.com/repos/redhat-et/ripwire/releases - the release train, v0.7.1 (2026-12-05) newest of the feed (fetched 2026-12-11)
+- https://api.github.com/repos/redhat-et/ripwire/contributors?per_page=100 - 45 contributors on the REST contributors API default list (fetched 2026-12-11)
+- https://api.github.com/orgs/redhat-et - the maker: Red Hat Emerging Technologies (fetched 2026-12-11)
+- https://hn.algolia.com/api/v1/items/49593050 - the 19-point 2026-09-07 thread with 10 distinct non-submittee commenters, the independent-discussion and critical source (fetched 2026-12-11)
+- https://hn.algolia.com/api/v1/items/50609921 - the second 1-point story, 2026-11-23, zero comments (fetched 2026-12-11)
+- https://registry.npmjs.org/ripwire - Not found, checked 2026-12-11
+- https://crates.io/api/v1/crates/ripwire - no crate, checked 2026-12-11
+- https://pypi.org/pypi/ripwire/json - no project, checked 2026-12-11

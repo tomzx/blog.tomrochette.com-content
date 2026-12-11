@@ -23,6 +23,7 @@ The tools that decide what enters the context window: semantic engines, code gra
 - [qmd](qmd/index.md) - Tobias Lütke's local hybrid search engine for notes, docs, and knowledge bases, BM25 plus vectors plus reranking.
 - [Repomix](repomix/index.md) - the MIT CLI that packs a whole repo into one AI-friendly file, retrieval-free by design.
 - [Repowise](repowise/index.md) - the AGPL-3.0 local index of call graph, git history, tests, and decisions served to agents over ten task-shaped MCP tools, with code-health analytics and self-run context-tool benchmarks on the same index.
+- [Ripwire](ripwire/index.md) - Red Hat Emerging Technologies' zero-dependency C++23 call-graph CLI plus opt-in MCP server answering agent questions from a ranked repo map with every uncertainty labelled, about 2.6k stars with a divided Hacker News reception.
 - [rtk](rtk/index.md) - the Rust CLI proxy that filters agent command output before it enters the context window.
 - [Semble](semble/index.md) - the local static-embedding-plus-sparse code search index (Shimmer since v0.9.0, BM25 before it) that indexes in under a second on any CPU, snippets instead of grep-and-read.
 - [Serena](serena/index.md) - the LSP-backed MCP toolkit giving agents IDE-grade symbol retrieval and editing for free, with a paid JetBrains backend, about 30k stars.
@@ -57,3 +58,4 @@ Its members are compared on shared rows in the [Context Engines Feature Matrix](
 - 2026-10-12 - Added Entroly.
 - 2026-10-13 - Added SoL-Pi.
 - 2026-10-13 - Added Repowise.
+- 2026-12-11 - Added Ripwire.
