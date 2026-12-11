@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -103,6 +103,8 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-12-03 - Refreshed the push date to 2026-11-30 (the default branch's HEAD commit), with v0.1.18 (published 2026-11-27) still the newest release on the feed, against the GitHub API.
 - 2026-12-08 - Refreshed the push date to 2026-12-03 (the default branch's HEAD commit) and the commit count to 1,512, with v0.1.18 (published 2026-11-27) still the newest release.
 
+- 2026-12-11 - Partial rotation re-verification: the two api.github.com references answered the unauthenticated rate-limit 403 and were re-read through the authenticated API (default branch pushed 2026-12-10, v0.1.18 still the newest release), the thenewstack.io endurance-gap piece re-read through the alternate fetcher with its 200-step claim unchanged, and the remaining cited references re-fetched live in the category's 72-URL rotation sweep.
+
 ## See also
 
 - [OpenCode](../opencode/index.md) - the upstream fork this is built on, and the token-efficiency baseline it inherits
@@ -115,8 +117,8 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 
 - https://mimo.xiaomi.com/mimocode/start - official docs: surfaces, agents, skills, MCP, and the memory layer
 - https://github.com/XiaomiMiMo/MiMo-Code - repository, MIT license, OpenCode fork relationship, and feature README
-- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - 13,629 stars, 1,428 forks, MIT, created 2026-06-10, pushed 2026-11-30, as of 2026-11-22
-- https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases/latest - returns v0.1.14 (published 2026-09-23), published a day after v0.1.15 (2026-09-22), as of 2026-10-04; the same call returned v0.1.15 on re-check 2026-10-24, v0.1.16 (published 2026-10-26) on re-check 2026-11-11, v0.1.17 (published 2026-11-13) on re-check 2026-11-14, and v0.1.17 again on re-check 2026-11-20
+- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - 13,629 stars, 1,428 forks, MIT, created 2026-06-10, pushed 2026-11-30, as of 2026-11-22; re-read through the authenticated API 2026-12-11 (pushed 2026-12-10)
+- https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases/latest - returns v0.1.14 (published 2026-09-23), published a day after v0.1.15 (2026-09-22), as of 2026-10-04; the same call returned v0.1.15 on re-check 2026-10-24, v0.1.16 (published 2026-10-26) on re-check 2026-11-11, v0.1.17 (published 2026-11-13) on re-check 2026-11-14, and v0.1.17 again on re-check 2026-11-20, with the unauthenticated fetch answering the rate-limit 403 on 2026-12-11 and the authenticated re-read returning v0.1.18 still newest
 - https://mimo.xiaomi.com/blog/mimo-code-long-horizon - the design write-up: checkpoints, four-layer memory, `/goal`, Max Mode, and the vendor benchmarks
 - https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription - individual Token Plan tiers, Credits, discounts, and the V2.5 retirement (completed, IDs invalid), re-verified 2026-10-11 and 2026-11-20
 - https://mimo.mi.com/docs/en-US/price/pay-as-you-go - international and domestic per-token prices

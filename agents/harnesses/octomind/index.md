@@ -1,7 +1,7 @@
 ---
 title: Octomind
 created: 2026-11-29
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
 readability: 3
@@ -27,7 +27,7 @@ The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-test
 
 ## Status
 
-Active on a daily release train: 0.78.0 on December 6, 2026 (terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps), after 0.77.0 on December 5 (a breaking change scoping tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references), after 0.76.7 on December 1, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 145 GitHub releases (as of 2026-12-08) and 141 crate versions (as of 2026-12-08).
+Active on a daily release train: 0.79.0 on December 11, 2026 (sessions surfacing spending and usage, async tools supporting handoff and waiting, eligible ACP agents running in-process, and telemetry reporting expanded with a breaking log-only mode), after 0.78.0 on December 6, 2026 (terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps), after 0.77.0 on December 5 (a breaking change scoping tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references), after 0.76.7 on December 1, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 145 GitHub releases (as of 2026-12-08) and 141 crate versions (as of 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,8 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - 2026-12-05 - Recorded 0.77.0 (December 5): a breaking change that scopes tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references; GitHub releases now 144 as of 2026-12-05.
 - 2026-12-07 - Recorded 0.78.0 (December 6): terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps; GitHub releases now 145 as of 2026-12-07. Rotation re-verification: every cited reference re-fetched and its annotation's figures checked against the pages.
 - 2026-12-08 - Rotation re-verification, re-fetching every cited reference: GitHub releases still 145, crate versions 131 to 141, crate downloads 6,963 with 918 in the recent window, and cloud prices unchanged (Pro $50, Max $200, Team $500, the hub's 3 percent top-up fee).
+
+- 2026-12-11 - Recorded the 0.79.0 release (published December 11): sessions surfacing spending and usage, async tools supporting handoff and waiting, eligible ACP agents running in-process, and a breaking telemetry expansion adding log-only mode; the default branch pushed 2026-12-11, against the GitHub releases API.
 
 ## See also
 

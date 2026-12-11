@@ -1,7 +1,7 @@
 ---
 title: Qwen Code
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, alibaba]
 readability: 3
@@ -26,7 +26,7 @@ It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama 
 ## Status
 
 **Active and self-hosting in an unusual sense: the README states the project uses its own agent to file issues, submit PRs, review code, and run tests.**
-The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-10 (GitHub API, as of 2026-12-10).
+The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-11 (GitHub API, as of 2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QwenLM/qwen-code&type=date&theme=dark&legend=top-left" />
@@ -105,6 +105,8 @@ Not for workflows where model behavior provenance or data residency is tightly g
 - 2026-12-09 - Recorded the v0.29.7 stable (published December 8, with an sdk-typescript-v0.1.48 tag the same day): hosted hook inputs over 60 KiB chunked or externally referenced with 8 MiB snapshot caps, the ephemeral runner manager driving a remote Docker daemon over SSH without leaking GitHub credentials into child environments, the Managed Agent /acp endpoint speaking standard ACP with unified JSON-RPC 2.0 error envelopes, and Web Shell linked daemon sub-sessions, batched multi-workspace polling, and a pending CI indicator on PR badges; refreshed the push date to 2026-12-09, against the GitHub releases feed.
 
 - 2026-12-10 - Recorded the v0.29.8 stable (published December 9, with an sdk-typescript-v0.1.49 tag bundling CLI 0.29.8 the same day): Web Shell PR badges and session details showing unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests, and PR watch views adding failure backoff, rate-limit circuit breaking, and cross-workspace deduplication cutting repeated queries for unreachable PRs by over 98 percent; the push date refreshed to 2026-12-10.
+
+- 2026-12-11 - Recorded the v0.29.9 stable (published December 10, with sdk-typescript-v0.1.50 bundling CLI 0.29.9 and desktop-v0.29.9 tagged the same day): Web Shell warning about low or critical disk space for the daemon data directory, local workspaces, and temp directory, checked every 30 seconds, and server-owned recencyAt ordering for sessions across Serve, SDK, and Web; the default branch pushed 2026-12-11, against the GitHub releases API.
 
 ## See also
 

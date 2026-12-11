@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -135,6 +135,8 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-09 - Recorded the train reaching v2.1.340 (published December 8; npm next, with the latest dist-tag still 2.1.337 and stable 2.1.332): `lockedEffortLevel` in managed settings locking the effort level for the organization, Google sign-in in `/login` for Vertex AI organizations managed in Anthropic's Enterprise Admin Console (used in place of the user's own gcloud credentials), warnings when an organization-set plugin cannot be installed and when `claude -p` cannot save its transcript, `managed.require_loaded_settings` refusing gateway requests from clients that have not loaded the organization's settings, sign-ins plus each request's IP address and user agent added to gateway audit events, startup warnings for four settings Claude Desktop stops accepting on December 17, 2026 (such as `chatTabEnabled`), and fixes for crashes in Intel (x64) Linux containers on Apple-silicon Macs, messages missing from a resumed conversation after a mid-response kill, and hangs when git does not respond, against the GitHub releases API and npm's dist-tags endpoint.
 
 - 2026-12-10 - Recorded the train reaching v2.1.341 (published December 9; npm next, with the latest dist-tag still 2.1.337 and stable 2.1.332): `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests for gateways that need a short-lived token, sessions no longer starting in auto mode when `"defaultMode": "default"` sits at the top level of managed or user settings, and a fix for plugins and skills from the claude.ai account not syncing when telemetry is disabled; repaired the Changes order that had the 2026-12-08 rotation bullet sitting after the 2026-12-09 release bullet.
+
+- 2026-12-11 - Recorded the train reaching v2.1.345 (published December 10; npm next, with the latest dist-tag at 2.1.341 and the stable dist-tag still 2.1.332, npm registry re-read this run): resume workflows that failed or were stopped from `/workflows` by pressing `p`, with finished agents not running again, Shift-click text selection in fullscreen mode for terminals that pass Shift-clicks through, a startup and `/fast` notice for subscribers that fast mode draws from usage credits, automatic model switching for messages safety flags mark as cryptanalysis (Fable 5.2 to Fable 5.1, Opus 5.5 to Opus 5), and Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in in `/login` for organizations managed in Anthropic's Enterprise Admin Console, replacing gcloud or az, against the GitHub releases API.
 
 ## See also
 

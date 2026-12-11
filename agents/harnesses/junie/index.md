@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -107,6 +107,8 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-07 - Recorded the installer train continuing through 4301.1 (published December 6, after 4297.1 on December 5 and 4298.1 through 4300.1 on December 6), again without release notes attached, against the GitHub releases feed.
 - 2026-12-08 - Recorded the installer train continuing through 4308.1 (published December 7, after 4302.1 through 4307.1 the same day), again without release notes attached, against the GitHub releases feed.
 
+- 2026-12-11 - Recorded the installer train continuing through 4331.1 (published December 10, after 4328.1 and 4329.1 the same day), the release bodies still empty with the compare reads naming installer URL canonicalization (JUNIE-5106) and version-registry bumps, against the GitHub releases feed and compare API.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - Junie as the LLM-agnostic outlier in the harness layer
@@ -125,3 +127,5 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://www.jetbrains.com/store/ai/?section=personal&billing=yearly - the JetBrains AI store page the home page's pricing links open: AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing (rendered read 2026-12-03) - the product entry point
 - https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/ - the January 2025 launch and original benchmark claim
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment
+- https://github.com/JetBrains/junie/compare/4328.1...4329.1 - compare read December 11, 2026 for the empty December 10 release bodies (installer URL canonicalization, JUNIE-5106, and version-registry bumps)
+- https://github.com/JetBrains/junie/compare/4329.1...4331.1 - compare read December 11, 2026 for the empty 4331.1 body (version-registry bumps)
