@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, created 2026-03-15, pushed 2026-12-10.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, and 294 as of 2026-12-11 (206 issues only by the search API), created 2026-03-15, pushed 2026-12-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,7 @@ The train ran on through 2026-12-05, unreleased past v0.1.0: managed archive con
 Five v0.1.1 release-candidate tags (v0.1.1-rc.1 through rc.5) were cut between 2026-12-07 22:50 UTC and 2026-12-10, the rc.5 tag in place by the 2026-12-10 commit that adds the v0.1.1 changelog entry and refreshes the grype-ignore list for it, still with no published release object as of 2026-12-10, so v0.1.0 stays the newest release.
 The train ran on through 2026-12-09 (security scanning moved to native Grype with the custom SARIF and exception-policy machinery deleted, release CI requiring a docs release-notes entry before a final tag and labeling merged v0 PRs with their v0 release target, pre-v0.1.0 RC compatibility shims removed with candidates staged internally and verified digests promoted, the llama.cpp runtime image at v1.1.1, and temporary Hugging Face metadata failures retried), and the releases list re-read on 2026-12-09 still ends at v0.1.0 with the four rc tags carrying no objects, so v0.1.0 stays the newest release.
 The backlog collapsed in the same week: a bulk closure wave closed 781 issues and PRs between 2026-11-15 and 2026-11-21, most without a completion reason, dropping the open count from 876 to 318 (179 issues and 139 PRs as of 2026-11-21), a triage move rather than a wave of fixes.
+The unreleased train ran on through 2026-12-11 (Hermes messaging clients and the Teams SDK joining the agent image, every vendor preset named in inferenceHosts under schema 5.1, redundant OpenClaw example configs removed, the trusted SDK admission controller restored, runner smoke checks shared with WSL identity and build-tool verification for the rtx path, and the v1 Slack scorecard redesigned to show the run outcome first), with the releases list re-read on 2026-12-11 still ending at v0.1.0, the five v0.1.1-rc tags still carrying no release objects, and v0.1.0 the newest release.
 
 ## Strengths
 
@@ -96,6 +97,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-12-09 - Volatile refresh confirming the 2026-12-08 recording: the releases list re-read on 2026-12-09 still ends at v0.1.0 with the four v0.1.1-rc tags carrying no release objects, and the unreleased train advanced through 2026-12-09 (native Grype replacing the custom SARIF and exception-policy machinery, release CI requiring docs release-notes entries before final tags and labeling merged v0 PRs, RC compatibility shims removed, the llama.cpp runtime image at v1.1.1), open issues and PRs moving from 328 to 299, with the repository pushed 2026-12-09.
 
 - 2026-12-10 - Volatile refresh: the fifth v0.1.1-rc.5 tag recorded (with the v0.1.1 changelog entry and grype-ignore refresh) beside the still-empty releases list, the train advanced through 2026-12-10 (the OpenShell dependency at 0.1.12, discovery types moved out of nemoclaw-sdk, the Kubernetes multi-tenancy example, and the agent Python base image at 3.14.11), v0.1.0 still the newest release, open issues and PRs at 300, and the repository pushed 2026-12-10.
+- 2026-12-11 - Volatile refresh: the unreleased train advanced through 2026-12-11 (Hermes messaging clients and the Teams SDK in the agent image, every vendor preset named in inferenceHosts under schema 5.1, redundant OpenClaw configs removed, the trusted SDK admission controller restored, rtx runner-smoke WSL checks, and the v1 Slack scorecard redesign), the releases list re-read still ending at v0.1.0 with the five v0.1.1-rc tags carrying no release objects, open issues and PRs moving from 300 to 294 (206 issues only by the search API), and the repository pushed 2026-12-11.
 
 ## See also
 

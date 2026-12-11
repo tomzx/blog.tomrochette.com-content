@@ -1,7 +1,7 @@
 ---
 title: "Clawk"
 created: 2026-09-05
-updated: 2026-12-09
+updated: 2026-12-11
 readability: 3
 audience_notes: >
   Engineers who let coding agents run commands and want the isolation story, especially on macOS workstations.
@@ -32,6 +32,7 @@ Launched July 2026 with real traction and currently paused in a pre-1.0 state: 1
 Eighty-six days without a push after a fast launch cadence is worth watching, but it is not yet a stall at these timescales as of 2026-11-07.
 At one hundred one days without a push as of 2026-11-22 the reading holds at stalled, with the pre-1.0 banner and the security model unchanged.
 At one hundred eighteen days without a push as of 2026-12-09 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
+At one hundred twenty days without a push as of 2026-12-11 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
 
 ## Strengths
 
@@ -87,6 +88,7 @@ Not for Linux-primary teams (yet), and not for anyone threat-modeling a determin
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record, the README's security-model and compared-to sections, the 226-point launch thread); the push date holds at 2026-08-13 at v0.4.0 and the quiet window extends to ninety-three days as of 2026-11-14, with the Status and Cautions wording hardened from paused toward stalled.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred one days as of 2026-11-22.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred eighteen days as of 2026-12-09, with the star-history chart endpoint answering 403 to the re-check before recovering, the chart block untouched.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred twenty days as of 2026-12-11.
 
 ## See also
 

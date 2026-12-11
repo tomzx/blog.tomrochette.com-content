@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -23,7 +23,7 @@ This is a research artifact with a release train of daily `v0.1.0-dev` prereleas
 
 ## Status
 
-Young, institutional, and quiet in public: 400 stars, pushed 2026-12-10, created 2026-08-27.
+Young, institutional, and quiet in public: 400 stars, pushed 2026-12-11, created 2026-08-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&theme=dark&legend=top-left" />
@@ -33,6 +33,7 @@ Young, institutional, and quiet in public: 400 stars, pushed 2026-12-10, created
 
 Daily dev prereleases have cut continuously since late September 2026, the newest on 2026-12-10 (the automated cuts carry no notes beyond the commit hash); the 2026-12-03 and 2026-12-04 train upgrades the guest kernel from Linux 6.18.38 to 7.3.7, rebases the OpenVMM pin onto microVM v9.1 over upstream main with the packed-completion-notification, unicast ARP neighbor-probe, and Windows share-entry creator fixes pinned, and has CI measure an AMD performance series per backend, require Intel runners for the platform jobs, and split the Windows CLI tests in two shards; the 2026-11-08 train pinned OpenVMM's wait for a guest TSC offset within its bound (with the clock-design and roadmap documentation following) and measuring the nvx-rs host code the KVM microVM scenarios reach in CI.
 Main's train through 2026-12-08 adds test coverage for restore work and the discipline poll, names the bundled guests' contracts and boot tokens in the host, and refreshes the performance baselines, still with no stable release; the 2026-12-09 batch pins the OpenVMM base onto the reorganized microVM v10.0 over upstream main, adds namespace isolation to the guest execution launcher, and maps the OpenVMM roadmap onto that reorganization in a new doc.
+The dev prerelease train ran on through 2026-12-11 with three cuts, the newest at 05:25 UTC: the manifest's block, time, and CPU-profile decoders moved to submodules, a VM's memory and a capture's capacity bounded by 64-bit bytes, the OpenVMM roadmap doc recording upstream main past the v10.0 base and naming seven more open upstream pull requests, a foreground launch printing its OpenVMM command through one helper, and the performance baselines and module diagrams refreshed, still with no stable release and the repository pushed 2026-12-11.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -87,6 +88,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-09 - Volatile refresh: the agent-workload scenario work merged (an example running a workload in a cold VM with the agent client, the VM lifecycle test driven through the agent client, and the scenario added to CI) with performance baselines refreshed again, no stable release, and the repository pushed 2026-12-09.
 
 - 2026-12-10 - Volatile refresh: the dev prerelease train read at 2026-12-10 for its newest cut, the 2026-12-09 batch recorded (the OpenVMM pin moved onto the reorganized microVM v10.0, namespace isolation in the guest execution launcher, and the roadmap mapping doc), still with no stable release, and the repository pushed 2026-12-10.
+- 2026-12-11 - Volatile refresh: the daily prerelease train advanced to 2026-12-11 with three cuts (the manifest's block, time, and CPU-profile decoders moved to submodules, VM memory and capture capacity bounded by 64-bit bytes, the OpenVMM roadmap recording upstream main past the v10.0 base with seven more upstream pull requests named, a foreground launch printing its OpenVMM command, and refreshed baselines and module diagrams), still with no stable release, and the repository pushed 2026-12-11.
 
 ## See also
 

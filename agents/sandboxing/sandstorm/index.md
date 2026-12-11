@@ -1,7 +1,7 @@
 ---
 title: Sandstorm
 created: 2026-10-31
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, gvisor, firecracker, sandbox-lifecycle]
 readability: 3
@@ -24,11 +24,12 @@ Apache-2.0, by DeepLethe (whose own site, deeplethe.com, is a Chinese-language c
 
 ## Status
 
-Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18 and 36 as of 2026-12-09, pushed 2026-12-09 (repo-level, on integration branches, with the dev branch quiet since 2026-12-03), with v0.6.0 (2026-11-01) the newest release after the five-month v0.5.3 stall.
+Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18, 36 as of 2026-12-09, and 14 as of 2026-12-11 (5 issues only by the search API), pushed 2026-12-10 with the dev branch's quiet ended (the Afloat16 PR train merged into dev on 2026-12-09 and 12-10), with v0.6.0 (2026-11-01) still the newest release after the five-month v0.5.3 stall.
 v0.6.0 shipped hours after the release-preparation pass that fixed the packaging (the release binary had been built against glibc 2.38 and would not start on Ubuntu 22.04 or Debian 12, and the Docker image had quietly stopped building): gVisor becomes the default backend, so a node needs no KVM while Firecracker stays opt-in per node behind `--backend firecracker`, master, node, and web console collapse into the one binary, the control plane runs over mutual TLS in both directions with each sandbox's own token checked at the gateway, host groups add fleet placement, the design is recorded as ADRs, the console was rewritten in TypeScript and React, and the official E2B SDKs work against Sandstorm.
 The README now publishes three rounds of fleet measurements (2026-10-28 through 10-31) with methodology and raw result links, plus a self-run comparison chart against CubeSandbox, microsandbox, Kata, Docker, and bubblewrap.
 The post-v0.6.0 fix train continued through 2026-11-20 (gateway-activity retries after failed node reports, output isolation between concurrent runsc calls, snapshot-tag encoding in the Python SDK, admission enforcement for pinned placement, revoked-node rejection after long-poll wakes, detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state).
 The fix train ran on through 2026-12-03 after a quiet stretch on dev from 2026-11-21 to 2026-12-01: PTY streams given a controlling terminal and kept alive after commands close stdin, sandbox lists filtered and paged on the master, egress policies and sandbox placement options exposed in the SDKs, lifecycle tier and retry controls in the Python SDK, compressed private-CA responses decoded in the TypeScript SDK, credentials kept on the configured master, non-finite readiness budgets rejected before creation, installer fixes (literal paths preserved in preflight and node units, verified guest kernels replaced atomically, token files restricted before writing secrets), the MCP log polling timeout honored, and a run of console and benchmark harness fixes, with v0.6.0 still the newest release as of 2026-12-04.
+The dev-branch quiet then ended: seventeen Afloat16 PRs merged into dev on 2026-12-09 (fragmented JSON input scanned without repeated prefixes, interactive PTY streams sized and resized, stream EOF preserved alongside PTY resize) and four more plus the console dialog fixes on 2026-12-10 (streamed commands allowed to finish on stdin EOF, warm runtime evaluation requests bounded with recovery after a timeout, queued stream input drained before EOF, slow stream uploads backpressured, stop kept responsive while stream input blocks, console responses isolated to their dialog instance, and network save completion retained after closing), with v0.6.0 still the newest release and the repository pushed 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=deeplethe/sandstorm&type=date&theme=dark&legend=top-left" />
@@ -76,6 +77,7 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - 2026-11-22 - Volatile refresh: the fix train advanced through 2026-11-20 (detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state), with the repository pushed 2026-11-20.
 - 2026-12-04 - Volatile refresh: the fix train on the dev branch ran on through 2026-12-03 (PTY streams with a controlling terminal, paged and filtered sandbox lists, egress policies and placement exposed in the SDKs, installer token-file and kernel-replacement fixes, and the MCP log polling timeout honored) after a quiet stretch from 2026-11-21 to 2026-12-01, with v0.6.0 still the newest release and the repository pushed 2026-12-03.
 - 2026-12-09 - Volatile refresh: the repo-level push moved to 2026-12-09 on integration branches (feature-integrate-afloat16 and merge branches) while dev stays quiet since the 2026-12-03 PTY train, v0.6.0 remains the newest release, and open issues and PRs moved from 11 to 36 as of 2026-12-09.
+- 2026-12-11 - Volatile refresh: the dev-branch quiet ended with the Afloat16 PR train merged into dev on 2026-12-09 and 2026-12-10 (streamed commands finishing on stdin EOF, warm runtime evaluations bounded and recovered after timeouts, queued stream input drained, slow uploads backpressured, stop kept responsive while stream input blocks, and the console dialog isolation fixes), open issues and PRs moving from 36 to 14 by the repository API (5 issues only by the search API) as of 2026-12-11, v0.6.0 still the newest release, and the repository pushed 2026-12-10.
 
 ## See also
 
