@@ -1,7 +1,7 @@
 ---
 title: Agent Autoloop
 created: 2026-12-05
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, scheduling, approvals, event-sourcing, cli-agents, open-source]
 readability: 3
@@ -24,8 +24,8 @@ It is made by KKKKhazix (the copyright line reads 数字生命卡兹克), docume
 
 ## Status
 
-Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-10, and v1.12.3 (2026-12-10, install and update scripts recognizing SSH and no-.git clone URLs as official so release-following keeps working, beside a delivery-plugin fix that stops re-requesting reruns for checks that failed only while waiting) the latest of 47 releases since v1.0.0 (2026-11-03), with v1.12.1 (2026-12-08, the kernel reading a Codex usage-limit error's recovery time and holding that agent's dispatch until it passes, one notification card instead of hourly failed rounds) and v1.12.2 (2026-12-09, an agent in rules.json able to name fallback agents that take its work while it is limited, each fallback running with its own permissions, model, and program) shipping limit-aware dispatch after v1.12.0 (2026-12-07).
-Issues read 1 open as of 2026-12-10 by the search API, with no open pull request beside them (0 issues and 5 pull requests on 2026-12-07).
+Active and four weeks old: 7,142 stars and 1,310 forks as of 2026-12-05, 48 contributors over 320 commits with the maker at 179, created 2026-11-03, main's newest commit 2026-12-11, and v1.12.4 (2026-12-11, the delivery plugin's handback grace: a returned change waits half an hour for its delivering agent to re-take it before one owner notification carrying the change's title and the return reason, with closed-and-unmerged deliveries no longer notified and merged-but-publish-failed returns still notified) the latest of 48 releases since v1.0.0 (2026-11-03), after v1.12.3 (2026-12-10, install and update scripts recognizing SSH and no-.git clone URLs as official so release-following keeps working, beside a delivery-plugin fix that stops re-requesting reruns for checks that failed only while waiting), with v1.12.1 (2026-12-08, the kernel reading a Codex usage-limit error's recovery time and holding that agent's dispatch until it passes, one notification card instead of hourly failed rounds) and v1.12.2 (2026-12-09, an agent in rules.json able to name fallback agents that take its work while it is limited, each fallback running with its own permissions, model, and program) shipping limit-aware dispatch after v1.12.0 (2026-12-07).
+Issues read 0 open with 1 open pull request as of 2026-12-11 by the search API (0 issues and 5 pull requests on 2026-12-07; the 2026-12-10 read carried 1 open issue).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KKKKhazix/agent-autoloop&type=date&theme=dark&legend=top-left" />
@@ -82,6 +82,7 @@ Not for teams that need roles and isolation, anyone who needs tool-call-level en
 - 2026-12-05 - Created from the coordinator handoff (the agent-clients walk routed it here as the alternative to a harnesses seat), profiling the MIT kernel with its dispatch boundary, zero-cost suspension, and hop circuit breaker, with the cooperative approval gate, the missing isolation, and the maker-audience footprint as the critical angles.
 - 2026-12-07 - Release train moved through v1.11.6 (2026-12-06: conditional GitHub polling in the delivery plugin, draft pull requests marked ready before review by default, an optional low_risk review policy) to v1.12.0 (2026-12-07: delivery review produces a high, medium, low risk list and no longer approves or rejects, the lead developer answering every high and medium finding with a handling line, ordinary changes settling in one round with no third round); the Status counters refreshed to 44 releases and 0 open issues with 5 open pull requests.
 - 2026-12-09 - Volatile refresh: v1.12.1 (2026-12-08) teaches the kernel a usage-limited agent's recovery-time wait and v1.12.2 (2026-12-09) adds fallback-agent dispatch on limits, both governance-material dispatch features; the Status counters refreshed (46 releases, 1 open issue with 1 open pull request).
+- 2026-12-11 - Volatile refresh: v1.12.4 (2026-12-11) gives the delivery plugin a handback grace, a returned change waiting half an hour for its delivering agent to re-take it before one owner notification carrying the title and the return reason, with closed-and-unmerged deliveries no longer notified, after the fix-only v1.12.3 (2026-12-10, official-clone recognition in install and update scripts); the Status counters refreshed (48 releases, 0 open issues with 1 open pull request).
 
 ## See also
 

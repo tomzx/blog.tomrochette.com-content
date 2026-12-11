@@ -1,7 +1,7 @@
 ---
 title: arifOS
 created: 2026-10-16
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The maintainer positions it as the layer between "agent wants to act" and "actio
 
 ## Status
 
-Active and early: 54 stars and 9 forks as of 2026-10-18, with 5 open issues and pull requests (2 issues and 3 pull requests by the search API) as of 2026-12-10 and the latest push on 2026-12-10 landing the default branch's newest commit, 2026-12-09 (a single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate), created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
+Active and early: 54 stars and 9 forks as of 2026-10-18, with 5 open issues and pull requests (2 issues and 3 pull requests by the search API) as of 2026-12-11 and the latest push on 2026-12-11 landing the default branch's newest commit, 2026-12-11 (a tools_sot.yaml regeneration landing arif_init challenge mode, after the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate), created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&theme=dark&legend=top-left" />
@@ -35,7 +35,7 @@ Active and early: 54 stars and 9 forks as of 2026-10-18, with 5 open issues and 
 
 **The most striking artifact is the README's own verified-state block, machine-stamped by the project's probe scripts and reading like an adversarial audit the project ran on itself: the current self-measurement (re-fetched 2026-12-10, the block now stamped @2026-11-21T06:06:38Z with verified 2026-11-21, an older stamp than the 2026-11-22T23:43Z reading of 2026-12-07, conclusions unchanged) reads the kernel degraded with 12 of 13 floors measured pass and no floor named failing, vault999 stale, and the deployed build's drift flag reading aligned (source, build, and deployment on one commit), against the pinned independent audit of 2026-10-11 still reading 2 pass, 4 fail (F2, F11, F12, F13), and 7 unmeasured, and the block itself warns that these are two different witness objects, with verified actor identity, receipt fidelity on the invocation-telemetry surface, and independent reconstruction all still failing in the audit line.**
 That same block admits an earlier 13-of-13 floors reading was a false pass caused by a threshold defect, and states plainly that there are no customers, no pilots, no independent benchmark, no external security audit, and zero revenue.
-**The 2026-11-29 README section that measured the one link the floors do not cover and found it near zero (6,735 governed events, only 20 carrying a consequence measurement, 183,763 receipts carrying 52,576 consequence payloads, none a governance event, the README's own governance-theatre verdict) was reworked off the README by the 2026-12-09 commit, its figures last read in full 2026-12-07; the successor is a 2026-12-08 Consequence inheritance section where arif_judge records counterfactual pairs with a derived decision_effect taxonomy on a hash-chained ledger, and it concedes the loop stays BUILT_UNPROVEN until one sealed pair carries two resolvable receipts and an independent outcome witness.**
+**The 2026-11-29 README section that measured the one link the floors do not cover and found it near zero (6,735 governed events, only 20 carrying a consequence measurement, 183,763 receipts carrying 52,576 consequence payloads, none a governance event, the README's own governance-theatre verdict) was reworked off the README by the 2026-12-09 commit, its figures last read in full 2026-12-07; the successor is a 2026-12-08 Consequence inheritance section where arif_judge records counterfactual pairs with a derived decision_effect taxonomy on a hash-chained ledger, and it concedes the loop stays BUILT_UNPROVEN until one sealed pair carries two resolvable receipts and an independent outcome witness; a restructure landed by the 2026-12-11 re-fetch (the branch policy names a 2026-12-10 housekeeping run and a pre-zen-20261210 tag) and the Consequence inheritance section is gone from the README, its figures keeping their 2026-12-07 full read, with the README's standing What is not yet proven section now carrying the unproven concessions (no external verifier bound, unsigned actor binding, receipt fidelity HOLD persisted as ok:true, one event omitted from organ counters).**
 A Hacker News search returns no threads about arifOS, so an eleven-month-old kernel has zero community footprint, and the awesome-ai-governance directory listing (added 2026-10-16) is the only third-party surface I found.
 
 ## Strengths
@@ -87,6 +87,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-12-03 - No release past v2026.10.17; the default branch pushed 2026-11-29 and 2026-11-30 with security redactions of third-party identifiers and private detail from the public memory and identity files, then dependency bumps; the counters refreshed (11 open issues as of 2026-12-03).
 - 2026-12-07 - No release past v2026.10.17; the default branch pushed 2026-12-07, its newest commit a babel dependency bump (#1052), and the open counters read 14 issues and pull requests, 6 of them issues.
 - 2026-12-10 - Volatile refresh with README drift: the 2026-11-29 governance-theatre section (6,735 governed events, 20 carrying consequence measurements, the near-zero link the floors do not cover) was reworked off the README by the 2026-12-09 commit and replaced by a 2026-12-08 Consequence inheritance section recording counterfactual pairs with a derived decision_effect taxonomy that still concedes BUILT_UNPROVEN; the generated self-measurement block now reads a @2026-11-21T06:06:38Z stamp, older than the 2026-11-22T23:43Z reading of 2026-12-07 with the conclusions unchanged; the default branch moved to a 2026-12-09 single-public-tool-list commit; the counters dropped to 2 open issues and 3 open pull requests.
+- 2026-12-11 - Volatile refresh with README drift: the Consequence inheritance section is gone from the README by the 2026-12-11 re-fetch (the branch policy names a 2026-12-10 housekeeping run and a pre-zen-20261210 tag), its figures keeping their 2026-12-07 full read, with the What is not yet proven section carrying the unproven concessions and the self-measurement block holding the same @2026-11-21T06:06:38Z stamp; the newest default-branch commit moved to the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode; counters unchanged (2 open issues, 3 open pull requests).
 
 ## See also
 

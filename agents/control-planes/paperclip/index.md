@@ -1,7 +1,7 @@
 ---
 title: Paperclip
 created: 2026-08-27
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, agent-operations, multi-agent, open-source, governance, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Any agent that can receive a heartbeat is hirable, OpenClaw, Claude Code, Codex,
 ## Status
 
 Active at extreme velocity.
-101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,849 open issues and pull requests (4,173 issues and 2,676 pull requests by the search API) and the latest push on 2026-12-10 as of 2026-12-10, latest release v2026.1207.0 (released 2026-12-07, published 2026-12-08, 465 commits promoted from the 2026.1203.0 beta; the headline a headless way to run a board: the paperclipai package now also installs a pc command and a paperclipai/sdk export, with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas, all usable from the CLI, the API, and the public interface), after v2026.1202.0 (released 2026-12-02, published 2026-12-03, 1,222 commits promoted from the 2026.1120.0 beta), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
+101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,564 open issues and pull requests (4,193 issues and 2,371 pull requests by the search API) and the latest push on 2026-12-11 as of 2026-12-11, latest release v2026.1207.0 (released 2026-12-07, published 2026-12-08, 465 commits promoted from the 2026.1203.0 beta; the headline a headless way to run a board: the paperclipai package now also installs a pc command and a paperclipai/sdk export, with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas, all usable from the CLI, the API, and the public interface), after v2026.1202.0 (released 2026-12-02, published 2026-12-03, 1,222 commits promoted from the 2026.1120.0 beta), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paperclipai/paperclip&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ The disagreeable claim I will defend: "manage business goals, not pull requests"
 - 2026-12-03 - Release line moved to v2026.1202.0 (released 2026-12-02, published 2026-12-03, 1,222 commits promoted from the 2026.1120.0 beta): a cut-off run that cannot resume exactly continues in a fresh run from its last saved work, restarts and deploys no longer spend the failure budget, connected apps become first-class in task chat (interactive MCP App widgets, app questions answered in chat, live tool progress, app-published skills), Tailscale networks for SSH environments, plugin-provided connectors, per-agent interaction permissions, native tasks with pull request deliverables staying open until the PR is merged, and assistant connections (MCP) always on with the experimental enablePublicMcp setting retired as a breaking change; the backlog read at 6,890 open issues with the push date at 2026-12-03.
 - 2026-12-07 - No release past v2026.1202.0; the default branch pushed 2026-12-07 (a skill import queue lock against deadlocks, #24076) and the open counters read 6,735 issues and pull requests, 4,099 of them issues.
 - 2026-12-09 - Release line moved to v2026.1207.0 (released 2026-12-07, published 2026-12-08, 465 commits promoted from the 2026.1203.0 beta): the headless board surface, a pc command and a paperclipai/sdk export with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas; the counters refreshed (6,786 open issues and pull requests, 4,142 of them issues, pushed 2026-12-09).
+- 2026-12-11 - No release past v2026.1207.0; the default branch pushed 2026-12-11 (stopping superseded GitHub reviews when a replacement is queued, #24497) and the counters refreshed (6,564 open issues and pull requests, 4,193 of them issues).
 
 ## See also
 

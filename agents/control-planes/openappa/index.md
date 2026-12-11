@@ -1,7 +1,7 @@
 ---
 title: OpenAPPA
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label 
 
 ## Status
 
-Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-09 (its newest commit a runtime change deferring fan-out returns, clearing ahead declarations, and stripping inline spawn fields from calls), with 37 open issues and pull requests (7 issues and 30 pull requests by the search API) as of 2026-12-10, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
+Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-10 (its newest commit a runtime fix avoiding full history replay on long tool sessions, #1097, after the 2026-12-09 runtime change deferring fan-out returns, clearing ahead declarations, and stripping inline spawn fields from calls), with 37 open issues and pull requests (7 issues and 30 pull requests by the search API) as of 2026-12-11, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ Not for teams that need budgets, org models, or fleet approvals, because OpenAPP
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the repository and releases APIs read through `gh api` after the unauthenticated API answered 403); the release train moved to v0.48.0 (2026-11-26, breaking): hook decisions DenyCall, Block, and ReplaceOutput carry typed outcomes, Refuse and RemedyOutcome::NoAnswer carry a retry, SessionStart carries settings, and a tool call whose annotator gives no answer is now a deny_call deciding on missing_fact (HTTP 200) instead of a refuse with annotation_refused (409), with the Python binding no longer raising AppaError on annotator failure, xmemory rules for memberships, API keys, schema checks, and the context pack, and a withheld result whose bound sanitizer a later revision no longer applies; the stale releases reference corrected from v0.37.0; the counters refreshed (30 open issues and pull requests, pushed 2026-11-27).
 - 2026-12-03 - No release past v0.48.0; the default branch pushed 2026-12-01 and 2026-12-02 with dependency bumps (the coupled Rig crates to 0.47.1, rusqlite, semver, and node-forge); the counters refreshed (33 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - No release past v0.49.0; the default branch pushed 2026-12-06 with the Issue Triage agent's CI start (#1072), the repository pushed 2026-12-07 off it, and the open counters moved to 36 issues and pull requests, 7 of them issues.
+- 2026-12-11 - No release past v0.49.0; the default branch pushed 2026-12-10 with a runtime fix avoiding full history replay on long tool sessions (#1097); the counters hold at 37 open issues and pull requests, 7 of them issues.
 
 ## See also
 

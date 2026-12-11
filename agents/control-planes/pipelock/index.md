@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 8 open issues and pull requests (3 issues and 5 pull requests by the search API) as of 2026-12-10, 12 contributors, created 2026-02-08, pushed 2026-12-10 (its newest default-branch commit dated 2026-12-09, an egress_proxy parent and MCP --child-proxy helper, #2398, after the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, and the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 4 open issues and pull requests (3 issues and 1 pull request by the search API) as of 2026-12-11, 12 contributors, created 2026-02-08, pushed 2026-12-11 (its newest default-branch commits dated 2026-12-10 retiring the external prompt-injection checkers, #2401, and keeping refusals neutral while reporting effective settings, #2400, after the 2026-12-09 egress_proxy parent and MCP --child-proxy helper, #2398, the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 - 2026-11-29 - Created from the coordinator handoff (the revived ai-for-developers list routed it here), profiling the Apache-2.0 agent egress firewall with its signed action receipts and the public agent-egress-bench corpus, with the receipt specification's keyholder limit and the fresh-organization and advisory record as the critical angles.
 - 2026-12-03 - No release past v3.8.0; the default branch pushed 2026-12-03 with an opt-in sending of derived context categories to checkers, checker outcomes printed to stderr in sandbox and MCP scan, and test stabilization; the counters refreshed (9 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - First full rotation re-verification: every cited URL re-fetched (the debono.co.jp evaluation 403 again, the pricing page, benchmark page, receipt specification, README, comparison document, Help Net Security article, and the zero-relevant-story Hacker News search all live and re-grounded), the six advisories (one high, three medium, two low) and the 39 stable releases among the 40 most recent unchanged; the pricing page now titled Free, Pro, and Assess plans and carrying a separate Assess license at $999 per year, recorded in Pricing and the price history; the verifier languages named (Go, TypeScript, Rust, Python) and the receipt-specification caution re-grounded on its line that the local anchor backend is not operator-independent, the still-being-proven wording no longer on the page; the Status counters refreshed to 6 open issues and pull requests with the default branch pushed 2026-12-07 (#2390).
+- 2026-12-11 - Volatile refresh: the default branch retired the external prompt-injection checkers (#2401) and kept refusals neutral with effective settings reported (#2400), both unreleased; the counters refreshed (4 open issues and pull requests, 3 of them issues).
 
 ## See also
 
