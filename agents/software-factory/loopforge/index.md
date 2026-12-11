@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 927 forks and 652 open issues and pull requests (218 issues by the search API) as of 2026-12-10, since creation on 2026-07-28, pushed 2026-12-10, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 927 forks and 652 open issues and pull requests (218 issues by the search API) as of 2026-12-10, since creation on 2026-07-28, pushed 2026-12-11, MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-12-07 - Recorded v0.4.4 (2026-12-05: knowledge MCP services bound to workflow nodes and chat sessions, cgroup v2 delegation in privileged Docker sandboxes, the chat sidebar split between personal and scheduled sessions, and GIT_AUTHOR and GIT_COMMITTER variables stripped from git subprocesses) and v0.4.5 (2026-12-06, a localization release translating leftover English-mode copy and stale child SOP panels); counts refreshed (903 forks, 615 open issues and pull requests, 194 issues by the search API), pushed 2026-12-07 with main's newest commit the run-list fix separating runs waiting for confirmation or with a failed step from running ones (#1825), and the 2026-12-05 to 2026-12-07 engine fixes recorded (a pause racing a human gate no longer deadlocking the run, pushed work branches tracked in workspace clones, native subagent dispatch lifecycle tracked).
 - 2026-12-09 - Volatile re-verification: counts refreshed (921 forks, 629 open issues and pull requests, 208 issues by the search API), pushed date refreshed to 2026-12-09, and the unreleased 2026-12-08 to 2026-12-09 batches recorded from the commit history (a WeCom group-bot channel with @-mention notifications, interactive HTML prototype previews for deliverables and requirement stages, OpenCode chats no longer waiting on a plugin npm install, offline-workspace Git operations and repository discovery fixed, project access enforced with catalog configuration protected, Cursor catalogs saved with pagination cycles rejected, complete model lists fetched across provider pages, intranet MCP validated by the test connection with failure reasons given, saved CodeBuddy models honored for unpinned roles, subagent completions recorded in diagnostics, and file requests queued per workspace); v0.4.5 still the newest tag.
 - 2026-12-10 - Recorded main's unreleased 2026-12-07 to 2026-12-10 batch past v0.4.5 (issue decomposition with dependency orchestration auto-starting LOOPs, execution machines on roles, steps, and requirements, designated confirmers on acceptance and handoff nodes, HTML prototype previews, WeCom group bots, CodeBuddy enterprise-domain keys with cache-inclusive analytics pricing, the OpenCode npm-install stall fixed, checkpoints preserved on reclaim failure); counts refreshed (927 forks, 652 open issues and pull requests, 218 issues by the search API); pushed date refreshed to 2026-12-10.
+- 2026-12-11 - Pushed date refreshed to 2026-12-11 (a push landing off main; main's newest commits stay the 2026-12-10 checkpoint-reclaim and CodeBuddy-pricing fixes already recorded); no material change.
 
 ## See also
 
