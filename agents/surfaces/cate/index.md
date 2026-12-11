@@ -1,7 +1,7 @@
 ---
 title: Cate
 created: 2026-10-08
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source, canvas]
 readability: 3
@@ -85,6 +85,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-12-05 - Added Horizon to See also, the GPU-rendered terminal board on the same infinite-canvas idea.
 - 2026-12-07 - Volatile re-verification on the released signal, recorded pre-release v2.2.0-beta.1 (December 6, canvas pan and zoom persisting across restarts, relation context automatic with Cursor prompt hooks, and stream errors handled during Git checks and connection setup) above stable v2.1.3, and moved the Status chain's closing clause from the November 28 commit to the December 6 push.
 - 2026-12-09 - Volatile re-verification on the released signal, recorded v2.2.0-beta.3 (December 8) and v2.2.0-beta.2 (December 7), both title-only lines, above v2.2.0-beta.1, the repository pushed December 8 (MIT, not archived).
+- 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), the beta train unchanged at v2.2.0-beta.3 (December 8) and the stable train at v2.1.3 (November 28).
 
 ## See also
 

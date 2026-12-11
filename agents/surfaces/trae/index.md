@@ -1,7 +1,7 @@
 ---
 title: Trae
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance, llm=glm-5.4]
 readability: 3
@@ -85,6 +85,7 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-11-15 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder, the 5,000 free completions, the 2 free cloud tasks, and the BytePlus enterprise path all standing unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release, and both HN threads live (954 points and 85 points).
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder, the 5,000 free completions, the 2 free cloud tasks, and the BytePlus enterprise path all standing unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier reads Auto mode only, limited usage, and limited autocomplete with its 5,000-completion and 2-cloud-task figures absent from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points); the Pricing line carries the figures with their last verified date.
+- 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier still reads Auto mode only, limited usage, and limited autocomplete with the 5,000-completion and 2-cloud-task figures absent again from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 
 ## See also
 
@@ -95,7 +96,7 @@ Not for proprietary or regulated codebases, full stop.
 ## References
 
 - https://www.trae.ai/ - product and download entry point, re-fetched 2026-11-15, re-fetched again 2026-11-21 (the page now also surfaces TRAE Web)
-- https://www.trae.ai/pricing - tiers, usage dollars, cloud task concurrency, as of 2026-10-11, re-verified 2026-11-15 unchanged, re-verified again 2026-11-21 unchanged
-- https://github.com/bytedance/trae-agent - the MIT-licensed agent framework, last commit February 5, 2026, 12,143 stars as of 2026-10-16, re-fetched 2026-11-15 (still stalled, no tagged release), re-fetched again 2026-11-21 unchanged
-- https://news.ycombinator.com/item?id=44703164 - the independent performance and telemetry analysis, re-fetched 2026-11-21 (954 points)
-- https://news.ycombinator.com/item?id=42811502 - the January 2025 launch thread, re-fetched 2026-11-21 (85 points)
+- https://www.trae.ai/pricing - tiers, usage dollars, cloud task concurrency, as of 2026-10-11, re-verified 2026-11-15 unchanged, re-verified again 2026-11-21 unchanged, re-verified once more 2026-12-11 unchanged
+- https://github.com/bytedance/trae-agent - the MIT-licensed agent framework, last commit February 5, 2026, 12,143 stars as of 2026-10-16, re-fetched 2026-11-15 (still stalled, no tagged release), re-fetched again 2026-11-21 unchanged, re-fetched once more 2026-12-11 (still stalled)
+- https://news.ycombinator.com/item?id=44703164 - the independent performance and telemetry analysis, re-fetched 2026-11-21 (954 points), re-fetched again 2026-12-11 (954 points)
+- https://news.ycombinator.com/item?id=42811502 - the January 2025 launch thread, re-fetched 2026-11-21 (85 points), re-fetched again 2026-12-11 (85 points)

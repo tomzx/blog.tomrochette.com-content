@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-11 | surfaces | OpenBitFun's Cowork-style general-workspace rejection holds on the twentieth q#14 re-read, the question staying closed | the README re-fetched 2026-12-11 still leads with the 2.0 public beta banner and the open-source workspace for agent collaboration pitch (4,796 stars, pushed December 11)
 - 2026-12-11 | evaluation-review | the jevals rotation's Red Hat article answered 403 to the check_urls batch and served its full text through the webfetch tool, conclusion unchanged, citation kept | extends the 2026-12-03 thenewstack line
 - 2026-12-11 | evaluation-review | tonydzi/agent-runtime-integrity-bench rejects as a self-published single-library test kit with no footprint | 2 stars as of 2026-12-11, MIT, created 2026-08-01, pushed 2026-12-04, releases v0.1.0 and v0.2.0, zero HN hits on the name, self-run verdicts over the openai-agents library's four storage backends; reopen on the band, independent coverage, or expansion beyond the one library
 - 2026-12-11 | model-access | a prerelease object re-tagged to a bare version name while still prerelease is read from the releases listing and the tag refs together, a new ref on a newer commit beside the kept rc ref noted as a ref addition, not a rename | ollama's v0.40.22 release object (published 2026-12-05, prerelease) beside both the v0.40.22-rc1 and v0.40.22 tag refs

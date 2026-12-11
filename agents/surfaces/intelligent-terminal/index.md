@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -70,6 +70,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-05 - Created.
 - 2026-12-05 - Added Horizon to See also, the Linux and macOS terminal board that spreads shells and agent CLIs across an infinite canvas.
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
+- 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 
 ## See also
 

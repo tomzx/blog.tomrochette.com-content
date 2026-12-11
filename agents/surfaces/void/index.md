@@ -1,7 +1,7 @@
 ---
 title: Void
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, llm=glm-5.4]
 readability: 3
@@ -70,6 +70,7 @@ Not for anyone who wants the project's best days ahead of it.
 - 2026-11-16 - Rotation re-verification, all cited URLs re-fetched live: the archived flag, the June 2, 2026 last push, the v1.3.4 (April 15, 2025) release freeze, the product page still offering the beta download, and both threads (948 points, 2 points) stand unchanged.
 - 2026-11-22 - Rotation re-verification, all cited URLs re-fetched live: the archived flag, the June 2, 2026 last push, the v1.3.4 (2025-04-15) release freeze, the product page still offering the download, and both threads (948 points, 2 points) stand unchanged.
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the archived flag, the June 2, 2026 last push, the v1.3.4 (2025-04-15) release freeze, the product page still offering the download, and both threads (948 points, 2 points) stand unchanged.
+- 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the archived flag, the June 2, 2026 last push, the v1.3.4 (2025-04-15) release freeze (the tag still marked prerelease, which is why the API exposes no latest release), the product page still offering the download, and both threads (948 points, 2 points) stand unchanged; the dark-theme chart URL's batched 403 cleared to 200 on a solo retry.
 
 ## See also
 
@@ -80,7 +81,7 @@ Not for anyone who wants the project's best days ahead of it.
 ## References
 
 - https://voideditor.com/ - product page and download
-- https://github.com/voideditor/void - source, about 28.8k stars (as of 2026-10-16), Apache-2.0, archived flag re-fetched 2026-11-22 (still archived, not unarchived, last push 2026-06-02)
-- https://github.com/voideditor/void/releases - release history ending at v1.3.4 (2025-04-15), re-fetched 2026-11-22
+- https://github.com/voideditor/void - source, about 28.8k stars (as of 2026-10-16), Apache-2.0, archived flag re-fetched 2026-11-22 (still archived, not unarchived, last push 2026-06-02), re-fetched again 2026-12-11 (still archived, last push unchanged)
+- https://github.com/voideditor/void/releases - release history ending at v1.3.4 (2025-04-15), re-fetched 2026-11-22, re-fetched again 2026-12-11 (the tag still marked prerelease)
 - https://news.ycombinator.com/item?id=43927926 - the 948-point breakout thread, May 2025
 - https://news.ycombinator.com/item?id=46274927 - the "after Void slowed down" thread, December 2025
