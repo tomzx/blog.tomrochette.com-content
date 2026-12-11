@@ -1,7 +1,7 @@
 ---
 title: claude-replay
 created: 2026-10-07
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, replay, shareable-artifacts]
 readability: 3
@@ -23,7 +23,7 @@ A built-in web editor lets you exclude turns, add bookmarks, and edit prompts be
 
 ## Status
 
-Active but quiet since mid-September: created 2026-03-02, 844 stars (the dated baseline), 69 forks, nothing pushed since 2026-11-13 (that push landed on side branches; the default branch's own last commit is the 2026-10-31 GitHub Actions dependency bump, the only commits since 2026-09-18 being actions bumps on 10-16 and 10-31), as of 2026-12-09.
+Active but quiet since mid-September: created 2026-03-02, 844 stars (the dated baseline), 69 forks, nothing default-branch-pushed since 2026-10-31 (the 2026-11-13 and 2026-12-11 pushes landed on side branches; the default branch's own last commit is the 2026-10-31 GitHub Actions dependency bump, the only commits since 2026-09-18 being actions bumps on 10-16 and 10-31), as of 2026-12-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=es617/claude-replay&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched and live (the repository page and API record, the es617.dev converter page, the npm range endpoint, and the awesome-claude-code endorsement listing still naming the output fantastic); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-11-13, and trailing-month downloads refreshed (5,481 to 8,102, window 2026-10-22 to 2026-11-21); repository counts unchanged (forks 69).
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live; the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-11-13, and trailing-month downloads refreshed (8,102 to 8,532, window 2026-11-05 to 2026-12-04); repository counts unchanged (forks 69); the awesome-claude-code listing still calls the output fantastic.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-11-13, and trailing-month downloads refreshed (8,532 to 8,632, window 2026-11-09 to 2026-12-08); repository counts unchanged (forks 69); the awesome-claude-code listing still calls the output fantastic.
+- 2026-12-11 - Volatile re-verification: the 2026-12-11 push landing off the default branch (its newest default-branch commit stays the 2026-10-31 actions bump, the release line at v0.11.0); forks unchanged at 69, the pushed date moved to 2026-12-11.
 
 ## See also
 

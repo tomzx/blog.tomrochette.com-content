@@ -1,7 +1,7 @@
 ---
 title: Agent Sessions
 created: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, macos, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It ships as a signed, notarized app for macOS 14 or later, updated through Spark
 ## Status
 
 **Shipping in major versions: created 2025-09-19, at v8.0 on 2026-12-04, with main's newest commit the same day.**
-964 stars (the dated baseline), 76 forks, 1 open issue, and 14 contributors, re-read 2026-12-09.
+964 stars (the dated baseline), 76 forks, 7 open issues, and 14 contributors, re-read 2026-12-11, pushed 2026-12-10 with fixes unreleased after v8.0 (session format support updated with Grok Build history read, and the floating Quota Meter kept updating in the background and stopped polling while hidden).
 The README points at a STEWARDS.md that records a format-maintenance owner, a verification date, and tested versions for each source, and at a public Session-Bench page on the project site.
 
 <picture>
@@ -71,6 +71,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 964 stars above the zero-coverage band on a 2-point self-submitted Show HN; the browse-only sources, the API-rate price caveat, the two network requests, and the STEWARDS.md discipline recorded; eleven fetched sources.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-12-04, v8.0 the newest release, 1 open issue, 14 contributors, forks 76), the 16-format README table, the STEWARDS.md pointer, the privacy policy, and the 2-point Show HN all unchanged.
+- 2026-12-11 - Volatile re-verification: no release after v8.0 with fixes landing unreleased on 2026-12-10 (session format support updated with Grok Build history read, and the floating Quota Meter kept updating in the background, stopped polling while hidden, and kept updating behind other apps); open issues 1 to 7, forks unchanged at 76, the pushed date moved to 2026-12-10.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Standup
 created: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, coding-agents, visualization, open-source]
 readability: 3
@@ -24,11 +24,11 @@ The maker signs the MIT copyright line as Arthur and publishes under the DoubleG
 
 ## Status
 
-**Young and shipping daily: created 2026-10-10, at v1.54.1 on 2026-12-06, four days after v1.54.0.**
-454 stars (the dated baseline), 86 forks, and 3 open issues re-read 2026-12-09, pushed 2026-12-08, with the npm package first published 2026-10-10 and last at 1.54.1 on 2026-12-06, as of 2026-12-09.
+**Young and shipping daily: created 2026-10-10, at v1.55.0 on 2026-12-10, four days after v1.54.1.**
+454 stars (the dated baseline), 86 forks, and 2 open issues re-read 2026-12-11, pushed 2026-12-11, with the npm package first published 2026-10-10 and last at 1.55.0 on 2026-12-10, as of 2026-12-11.
 v1.54.0 (2026-12-02) adds a second opinion from another model: `agent-standup ask "QUESTION"` or the plugin's `/agent-standup:second-opinion` skill lets the agent ask Antigravity, Codex, Mistral Vibe, Claude with another model, any model `llm` reaches, or a command of its own, read-only with a time limit, a price cap where the tool has one, and at most ten asks per session, with the reviewer joining the call as a sub-agent named after its tool or model.
 v1.54.1 (2026-12-06) keeps `status`, `report`, `credits --here`, and the status line finding a Claude Code session after it moves into a subfolder of the folder it was launched in, gives a command run through `xargs` its own step after options that take a value, so `ls | xargs -J % rm %` reads as a delete rather than a search, and stops a redrawn Claude Sheet drawing empty rows and columns after its last cells are cleared.
-One commit landed on 2026-12-08 after v1.54.1 and waits unreleased: the call's lead panel gains a Second opinion card, an old Claude Code plugin is pointed out, and one ask can go to several reviewers at once.
+v1.55.0 (2026-12-10, published 13:21 UTC) shipped that wave: the call's lead panel gains a Second opinion card listing the reviewers your computer has (Antigravity, Codex, Mistral Vibe, Claude, `llm`) for one or several picks with a ready sentence to copy into your Claude Code session, `agent-standup ask --with codex,agy` (up to four, or the card's picks) asks each reviewer the same question separately and in parallel with none seeing the others' answers, each joining the call as its own sub-agent and each counting toward the per-session ask limit, the `second-opinion` skill reporting where the reviewers agree and differ, and Claude Code is told when the installed plugin is too old.
 Its commit messages are prose sentences rather than conventional-commit lines, and the four commits above the 1.53.0 landing all describe watching Antigravity write its answer.
 
 <picture>
@@ -82,6 +82,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 - 2026-12-03 - Recorded v1.54.0 (2026-12-02: a read-only second opinion from another model through `agent-standup ask` or the `/agent-standup:second-opinion` skill, with the reviewer joining the call as a sub-agent); forks 81 to 85, open issues 1 to 2, the pushed date moved to 2026-12-02, npm latest 1.54.0.
 - 2026-12-07 - Recorded v1.54.1 (2026-12-06: a Claude Code session still found after it moves into a subfolder of its launch folder, a command run through `xargs` given its own step, and the Claude Sheet redraw fix); forks 85 to 86, open issues 2 to 1, the pushed date moved to 2026-12-06, npm newest 1.54.1.
 - 2026-12-09 - Volatile re-verification: no release after v1.54.1 with one unreleased commit landing 2026-12-08 (a Second opinion card in the call's lead panel, an old Claude Code plugin pointed out, and one ask reaching several reviewers at once); open issues 1 to 3, forks unchanged at 86, the pushed date moved to 2026-12-08.
+- 2026-12-11 - Recorded v1.55.0 (2026-12-10, published 13:21 UTC: the Second opinion card in the call's lead panel with a copyable prompt for the picked reviewers, `agent-standup ask --with codex,agy` asking up to four reviewers the same question separately and in parallel with none seeing the others' answers and each joining the call as its own sub-agent, and a too-old Claude Code plugin warning, shipping the wave recorded unreleased on 2026-12-09); forks unchanged at 86, open issues 3 to 2, the pushed date moved to 2026-12-11, npm newest 1.55.0.
 
 ## See also
 
@@ -94,10 +95,10 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 
 - https://api.github.com/repos/Atoll92/agent-standup - 454 stars, 86 forks, 3 open issues, MIT, created 2026-10-10, pushed 2026-12-08 (stars the dated baseline, counts re-read 2026-12-09)
 - https://api.github.com/repos/atoll92/agent-standup/readme - the surfaces, the five harness sections, the reply field and its stated risk, the gauges, the Sessions view, and the Halloween pack terms
-- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.54.0, published 2026-12-02 (re-fetched 2026-12-03)
+- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.55.0, published 2026-12-10 (re-fetched 2026-12-11)
 - https://api.github.com/repos/Atoll92/agent-standup/commits - the prose-sentence commits of 2026-12-01 above the 1.53.0 landing
 - https://api.github.com/repos/atoll92/agent-standup/contents/LICENSE - the MIT text, Copyright (c) 2026 Arthur
-- https://registry.npmjs.org/@double_geste/agent-standup - 1.54.0 on 2026-12-02, first published 2026-10-10, MIT (re-fetched 2026-12-03)
+- https://registry.npmjs.org/@double_geste/agent-standup - 1.55.0 on 2026-12-10, first published 2026-10-10, MIT (re-fetched 2026-12-11)
 - https://atoll92.github.io/agent-standup/ - the project site the Hacker News thread links, fetched 2026-12-01
 - https://agent-standup.com/shop/ - the Halloween pack at 2 € (about US$2), fetched 2026-12-01
 - https://hn.algolia.com/api/v1/search?query=agents+in+a+stand-up+call&tags=story - the 48-point, 52-comment story of 2026-10-11 and no other hit on the name

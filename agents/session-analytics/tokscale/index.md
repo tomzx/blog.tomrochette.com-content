@@ -1,7 +1,7 @@
 ---
 title: Tokscale
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by junhoyeo, an independent developer, MIT-licensed.
 
 ## Status
 
-Young and fast: 5,656 stars, 495 forks, 90 open issues, created 2025-12-01, pushed 2026-12-08, as of 2026-12-07 (the star figure keeps its earlier fetch date, everything else refreshed this run).
+Young and fast: 5,656 stars, 501 forks, 106 open issues, created 2025-12-01, pushed 2026-12-08, as of 2026-12-11 (the star figure keeps its earlier fetch date, everything else refreshed this run).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=junhoyeo/tokscale&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched and live; recorded v4.24.0 (2026-12-02: public-profile custom date ranges and period-scoped submission counts, Raven as the sixty-fifth named client, Copilot OpenTelemetry usage attributed to workspaces, new Devin CLI and Desktop stores, favorite models rankable by tokens, a terminal background theme, and message counts in model and monthly reports) and the unreleased work after its version bump (a `tokscale sessions` command with `--json`, Empryo as the sixty-sixth client on main, Antigravity quota from Code Assist without a language server, Cursor weekly and merged billing quotas, and Gemini 200k long-context rates), so the source-table claim moved to 66 rows on main; npm latest moved to 4.24.0, trailing-month downloads refreshed (126,764 to 117,527, window 2026-11-03 to 2026-12-02 with one zero day), forks refreshed 485 to 489, open issues 85 to 83, and the pushed date moved to 2026-12-02.
 - 2026-12-07 - Volatile re-verification: no release after v4.24.0, with the unreleased wave after it growing through 2026-12-07 (Devin Cloud usage sync and Factory Cloud BYOK usage sync, Factory subscription rate limits and a Devin subscription quota, the input token cache hit rate toggle, and the Qoder and OMP attribution fixes), which moves the README's client table to 68 rows on main; the definition, What it is, Status, Strengths, the README Reference line, the matrix cells and reading prose, and the category index one-liner moved from 66 to 68; forks 489 to 495, open issues 83 to 90, the pushed date moved to 2026-12-07.
 - 2026-12-08 - Recorded v4.25.0 (2026-12-08: Empryo ledger reading, opt-in Devin Cloud and Factory Cloud BYOK sync, `tokscale sessions --json`, the input-cache hit-rate TUI switch, Devin, Factory, and Cursor quotas, overdrawn Amp credits, and Gemini 3.1 Pro long-context rates), which shipped the unreleased wave after the v4.24.0 bump; the source table re-counted at 68 client rows on main; the pushed date moved to 2026-12-08.
+- 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live; no release after v4.25.0 and no default-branch commit after the 2026-12-08 version bump; npm latest at 4.25.0; forks 495 to 501, open issues 90 to 106, the pushed date unchanged at 2026-12-08.
 
 ## See also
 
@@ -99,10 +100,10 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 
 - https://github.com/junhoyeo/tokscale - repository, stars fetched at creation (5,656 as of 2026-10-11), MIT license, created 2025-12-01
 - https://raw.githubusercontent.com/junhoyeo/tokscale/main/README.md - the 64-client data-path table, LiteLLM pricing, sync subcommands, and the submit-to-leaderboard flow (re-fetched 2026-12-03, 66 table rows; 68 table rows on 2026-12-07)
-- https://registry.npmjs.org/tokscale - npm latest 4.24.0 (re-verified 2026-12-03)
+- https://registry.npmjs.org/tokscale - npm latest 4.25.0 (re-verified 2026-12-11)
 - https://api.npmjs.org/downloads/range/2026-10-25:2026-11-24/tokscale - 126,764 trailing-month downloads (two zero days inside the window), fetched 2026-11-24 via the dated-range endpoint per the npm-window ruling
 - https://api.npmjs.org/downloads/range/2026-11-03:2026-12-02/tokscale - 117,527 trailing-month downloads (one zero day inside the window), fetched 2026-12-03 via the dated-range endpoint per the npm-window ruling
-- https://api.github.com/repos/junhoyeo/tokscale/releases - v4.24.0 (2026-12-02), v4.23.1 (2026-11-22), v4.23.0 (2026-11-15), v4.22.1 (2026-11-13), v4.22.0 (2026-11-11), v4.21.0 (2026-11-02), v4.20.1 (2026-10-23), v4.20.0 (2026-10-17), v4.19.1 (2026-10-15), v4.19.0 (2026-10-14) (re-fetched 2026-12-03)
+- https://api.github.com/repos/junhoyeo/tokscale/releases - v4.25.0 (2026-12-08, Empryo ledger reading, opt-in Devin and Factory Cloud BYOK sync, `tokscale sessions --json`, and the input-cache hit-rate TUI switch), v4.24.0 (2026-12-02), v4.23.1 (2026-11-22), v4.23.0 (2026-11-15), v4.22.1 (2026-11-13), v4.22.0 (2026-11-11), v4.21.0 (2026-11-02), v4.20.1 (2026-10-23), v4.20.0 (2026-10-17), v4.19.1 (2026-10-15), v4.19.0 (2026-10-14) (re-fetched 2026-12-11)
 - https://github.com/junhoyeo/tokscale/issues/1306 - the external audit's Pi fork double-count finding, closed completed via PR 1323 the same day (re-fetched 2026-11-01)
 - https://raw.githubusercontent.com/roy-tong/Verovo/main/campaigns/audit-report-2026-09.md - the audit behind the external-probe sentence (repointed to the Verovo path 2026-11-01 after the project renamed)
 - https://tokscale.ai - the hosted leaderboard and Wrapped pages

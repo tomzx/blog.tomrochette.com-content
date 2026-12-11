@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-10
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The repository is a monorepo created by ryoppippi (the project moved from his pe
 ## Status
 
 **The most-installed tool in this category by an order of magnitude, and until today the only one this section had never profiled.**
-About 19k stars (19,001) as of 2026-11-01 and 961 forks, created 2025-05-29, pushed 2026-12-09 (GitHub API, stars keep their earlier fetch date).
+About 19k stars (19,001) as of 2026-11-01 and 972 forks, created 2025-05-29, pushed 2026-12-11 (GitHub API, stars keep their earlier fetch date).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ccusage/ccusage&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-08 - Volatile re-verification: no release after v20.1.2 with four fixes landing unreleased on 2026-12-07 and 12-08 (config defaults per section in the schema, option spellings kept in one place, report totals independent of row order, and a rustc-hash update) beside pricing snapshots and dependency bumps; the pushed date moved to 2026-12-08.
 - 2026-12-09 - Volatile re-verification: no release after v20.1.2 with pushes since 2026-12-08 limited to dependency bumps, CI, and pricing snapshots; the telemetry dashboard re-read at 17,342 daily active environments for 2026-12-08, 39,282 distinct installation IDs over 7 days, and 56,673 over 30 days (against 17,330 and 36,944 on 2026-12-04); npm downloads refreshed to 1,008,366 for 2026-11-09 to 2026-12-08 against 1,006,300 the prior window, with claude-mem at 665,700 moving the comparison from about 1.7 to about 1.5 times; the pushed date moved to 2026-12-09.
 - 2026-12-10 - Recorded v20.1.3 (2026-12-09, published 12:10 UTC: Codex JSON token usage broken down by recorded service tier, the item recorded unreleased on 2026-12-03, and the stats site showing npm, Homebrew, and conda-forge downloads); pushes after it carry only dependency bumps, CI, and pricing snapshots; forks 961 to 969, open issues 25, the pushed date moved to 2026-12-10.
+- 2026-12-11 - Volatile re-verification: pushes since 2026-12-10 carry only dependency bumps, CI, and pricing snapshots (models.dev and LiteLLM snapshots refreshed); forks 969 to 972, open issues 25 to 27, the pushed date moved to 2026-12-11.
 
 ## See also
 
