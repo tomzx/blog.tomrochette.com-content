@@ -1,7 +1,7 @@
 ---
 title: Serena
 created: 2026-10-04
-updated: 2026-12-05
+updated: 2026-12-11
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, lsp, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Distributed as `serena-agent` on PyPI; the application is GPL-3.0-or-later and t
 ## Status
 
 **Active and very large.**
-About 30.3k stars as of 2026-10-16 and 2,192 forks as of 2026-12-05, created 2025-03-23, pushed 2026-12-04 (the 2026-11-15 fix batch recorded below, then project file reads using the documented encoding fallback and HTML-based banner support with a local-server test switch, then the 2026-11-19 health-check and documentation batch recorded in Changes, then a 2026-11-23 fix for the native TypeScript server's reference searches missing import lines, `import type` lines, barrel re-exports, and implementing members, #2292, then a 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, #2298, then a 2026-11-27 system-prompt update explicitly pointing to the serena_repl tool and encouraging loading it, then a 2026-12-04 documentation commit adding an example snippet for ext usage to the workflow page, all unreleased), latest release v2.1.0 on 2026-10-19 (Claude Desktop chat-mode compatibility restored, the TypeScript language server pinned to Serena's own install in untrusted projects, VB.NET and native TypeScript 7 language-server support, a dashboard welcome pane for the auto-open preference), following v2.0.0 on 2026-10-13, the release that added the Serena REPL, a new agent interface reducing the tool set to a minimum and running all Serena operations from a general code-execution environment (GitHub API and release notes), with the PyPI package at 2.1.0 across 17 releases and 134,863 downloads in the trailing month (re-fetched 2026-12-05; earlier fetches read 136,945 on 11-29, 139,093 on 11-24, 157,485 on 11-17, 156,451 on 11-16, 166,661 on 11-13, and a flat 147,731 on 11-07, rolling-window swings).
+About 30.3k stars as of 2026-10-16 and 2,212 forks as of 2026-12-11, created 2025-03-23, pushed 2026-12-10 (the 2026-11-15 fix batch recorded below, then project file reads using the documented encoding fallback and HTML-based banner support with a local-server test switch, then the 2026-11-19 health-check and documentation batch recorded in Changes, then a 2026-11-23 fix for the native TypeScript server's reference searches missing import lines, `import type` lines, barrel re-exports, and implementing members, #2292, then a 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, #2298, then a 2026-11-27 system-prompt update explicitly pointing to the serena_repl tool and encouraging loading it, then a 2026-12-04 documentation commit adding an example snippet for ext usage to the workflow page, then a 2026-12-10 batch fixing the Nix replace_symbol_body deleting a binding's trailing semicolon, #2257, and documenting $!N backreferences in edit_memory's repl parameter, #2324, all unreleased), latest release v2.1.0 on 2026-10-19 (Claude Desktop chat-mode compatibility restored, the TypeScript language server pinned to Serena's own install in untrusted projects, VB.NET and native TypeScript 7 language-server support, a dashboard welcome pane for the auto-open preference), following v2.0.0 on 2026-10-13, the release that added the Serena REPL, a new agent interface reducing the tool set to a minimum and running all Serena operations from a general code-execution environment (GitHub API and release notes), with the PyPI package at 2.1.0 across 17 releases and 131,992 downloads in the trailing month (re-fetched 2026-12-11; earlier fetches read 134,863 on 12-05, 136,945 on 11-29, 139,093 on 11-24, 157,485 on 11-17, 156,451 on 11-16, 166,661 on 11-13, and a flat 147,731 on 11-07, rolling-window swings).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=oraios/serena&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ About 30.3k stars as of 2026-10-16 and 2,192 forks as of 2026-12-05, created 202
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=oraios/serena&type=date&legend=top-left" />
 </picture>
 
-The JetBrains plugin shows about 20.7k installs on the JetBrains marketplace (20,709 as of 2026-12-05).
+The JetBrains plugin shows about 20.7k installs on the JetBrains marketplace (20,775 as of 2026-12-11).
 There was no big launch moment: the tool accumulated stars through practitioner word of mouth, and its Hacker News presence is comment-level, not story-level, with users naming it the indexing layer in OpenCode and Cursor-exit setups.
 
 ## Strengths
@@ -84,6 +84,7 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 - 2026-11-29 - Recorded main's unreleased 2026-11-27 batch (the system prompt explicitly pointing to the serena_repl tool and encouraging loading it, with the bundled Serena project file updated); PyPI re-checked unchanged at 2.1.0 across 17 releases; forks and the trailing-month download figure refreshed (2,178 and 136,945, pushed 2026-11-27).
 - 2026-12-01 - Pre-flight follow-up re-read the LICENSE file, a licensing overview GitHub's detection reports as NOASSERTION because it is not a license text the API can classify: SolidLSP stays MIT, the Serena application GPL-3.0-or-later, and any combined distribution such as `serena-agent` GPL as a whole, matching the note's terms; marked as a detection quirk for the pre-flight.
 - 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 languages, the marketplace-installs warning, the self-run agent evaluation under its end-users heading, the per-component license, the docs hub, the comment-level HN footprint, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); recorded main's 2026-11-24 connection-prompt fix (the default prompt asks for the Serena manual only when it is not already in the conversation, after Codex re-fetched it for every follow-up task, #2298) and its 2026-12-04 documentation commit (an example snippet for ext usage in the workflow page), both unreleased; forks, JetBrains installs, and the trailing-month download figure refreshed (2,192, 20,709, and 134,863, pushed 2026-12-04).
+- 2026-12-11 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 languages, the marketplace-installs warning, the self-run agent evaluation under its "What Our \"End Users\" Say" heading, the per-component license, the docs hub, the comment-level HN footprint at 85 comment hits, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); the api.github.com 403 lines of the liveness batch re-read through the authenticated API (the repository endpoint, pull requests #2292 and #2298 with their recorded merge dates, and the 2026-11-27 commit); recorded main's unreleased 2026-12-10 batch (the Nix replace_symbol_body fix keeping a binding's trailing semicolon, #2257, and the edit_memory repl parameter documenting $!N backreferences, #2324); forks, JetBrains installs, and the trailing-month download figure refreshed (2,212, 20,775, and 131,992, pushed 2026-12-10).
 
 ## See also
 
@@ -96,14 +97,14 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 ## References
 
 - https://github.com/oraios/serena - repository surface: architecture, backend choice, installer warning
-- https://api.github.com/repos/oraios/serena - exact forks, open issues, and push date as of 2026-12-05 (stars kept at the 2026-10-16 baseline)
-- https://raw.githubusercontent.com/oraios/serena/main/README.md - tool tables, language support count, memory system, the self-run agent evaluation, licensing overview (re-fetched 2026-12-05)
-- https://raw.githubusercontent.com/oraios/serena/main/LICENSE - the per-component licensing: SolidLSP MIT, application GPL-3.0-or-later, distributions GPL as a whole, a licensing overview GitHub's detection reports as NOASSERTION (re-fetched 2026-12-05) <!-- preflight-license: unknown -->
-- https://oraios.github.io/serena/ - official documentation hub (tools, clients, configuration, evaluation pages), re-fetched 2026-12-05
-- https://plugins.jetbrains.com/api/plugins/28946 - the JetBrains plugin: Oraios Software (Munich), 20,709 installs as of 2026-12-05, 7-day trial, no published price
-- https://pypi.org/pypi/serena-agent/json - the distribution, version 2.1.0, 17 releases (re-fetched 2026-12-05)
-- https://api.github.com/repos/oraios/serena/pulls/2292 - the 2026-11-23 fix for the native TypeScript server's reference searches, merged to main and unreleased (re-fetched 2026-12-05)
-- https://api.github.com/repos/oraios/serena/commits/46f5dca7a0847be965bee988b4efa3ca14cedb3b - the 2026-11-27 system-prompt update pointing to the serena_repl tool, unreleased (re-fetched 2026-12-05)
-- https://api.github.com/repos/oraios/serena/pulls/2298 - the 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, merged to main and unreleased (fetched 2026-12-05)
-- https://pypistats.org/api/packages/serena-agent/recent - 134,863 downloads in the trailing month as of 2026-12-05 (136,945 on 2026-11-29, 139,093 on 2026-11-24, earlier fetches read 157,485 on 2026-11-17, 156,451 on 2026-11-16, 166,661 on 2026-11-13, and a flat 147,731 on 2026-11-07)
-- https://hn.algolia.com/api/v1/search?query=serena+mcp&tags=comment - the comment-level HN footprint: OpenCode indexing setups and the symbolic-search recommendation (re-checked 2026-12-05, 86 comment hits)
+- https://api.github.com/repos/oraios/serena - exact forks, open issues, and push date as of 2026-12-11 (stars kept at the 2026-10-16 baseline)
+- https://raw.githubusercontent.com/oraios/serena/main/README.md - tool tables, language support count, memory system, the self-run agent evaluation, licensing overview (re-fetched 2026-12-11)
+- https://raw.githubusercontent.com/oraios/serena/main/LICENSE - the per-component licensing: SolidLSP MIT, application GPL-3.0-or-later, distributions GPL as a whole, a licensing overview GitHub's detection reports as NOASSERTION (re-fetched 2026-12-11) <!-- preflight-license: unknown -->
+- https://oraios.github.io/serena/ - official documentation hub (tools, clients, configuration, evaluation pages), re-fetched 2026-12-11
+- https://plugins.jetbrains.com/api/plugins/28946 - the JetBrains plugin: Oraios Software (Munich), 20,775 installs as of 2026-12-11, 7-day trial, no published price
+- https://pypi.org/pypi/serena-agent/json - the distribution, version 2.1.0, 17 releases (re-fetched 2026-12-11)
+- https://api.github.com/repos/oraios/serena/pulls/2292 - the 2026-11-23 fix for the native TypeScript server's reference searches, merged to main and unreleased (re-fetched 2026-12-11 through the authenticated API)
+- https://api.github.com/repos/oraios/serena/commits/46f5dca7a0847be965bee988b4efa3ca14cedb3b - the 2026-11-27 system-prompt update pointing to the serena_repl tool, unreleased (re-fetched 2026-12-11 through the authenticated API)
+- https://api.github.com/repos/oraios/serena/pulls/2298 - the 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, merged to main and unreleased (re-fetched 2026-12-11 through the authenticated API)
+- https://pypistats.org/api/packages/serena-agent/recent - 131,992 downloads in the trailing month as of 2026-12-11 (134,863 on 2026-12-05, 136,945 on 2026-11-29, 139,093 on 2026-11-24, earlier fetches read 157,485 on 2026-11-17, 156,451 on 2026-11-16, 166,661 on 2026-11-13, and a flat 147,731 on 2026-11-07)
+- https://hn.algolia.com/api/v1/search?query=serena+mcp&tags=comment - the comment-level HN footprint: OpenCode indexing setups and the symbolic-search recommendation (re-checked 2026-12-11, 85 comment hits)
