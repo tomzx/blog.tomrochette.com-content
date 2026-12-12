@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-10 with the default branch's latest commit a naive-answer cache cosine-threshold fix merge (#5101), with 237 open issues (GitHub API, as of 2026-12-10).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-12 with the default branch's latest commit an OpenAPI version bump, with 230 open issues (GitHub API, as of 2026-12-12).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,8 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 - 2026-12-09 - Refreshed the repository activity (pushed 2026-12-09 with the default branch's latest commit a legacy-rerank chunk-provenance fix merge, #5068, 228 open issues); v1.5.9rc1 remains the latest tagged release and 1.5.8 the latest stable on PyPI.
 - 2026-12-10 - Recorded the v1.5.9rc2 release candidate (2026-12-09: `lightrag-mcp`, an MCP adapter for a running server installed as `lightrag-cli[mcp]`, a local stdio MCP server exposing ten read-only tools by default, with 1.5.8 still the latest stable across 99 PyPI releases), aligned the What-it-is line with the MCP surface, and refreshed the repository activity (pushed 2026-12-10 with the default branch's latest commit a naive-answer cache cosine-threshold fix merge, #5101, 237 open issues).
 
+- 2026-12-12 - Refreshed the repository activity (pushed 2026-12-12 with the default branch's latest commit an OpenAPI version bump, 230 open issues); v1.5.9rc2 remains latest.
+
 ## See also
 
 - [GraphRAG](../graphrag/index.md) - the maintenance-mode original whose pattern this framework maintains
@@ -105,7 +107,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-10 with the default branch's latest commit dated 2026-12-10 (a naive-answer cache cosine-threshold fix merge, #5101), 237 open issues (GitHub API, as of 2026-12-10)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-12 with the default branch's latest commit dated 2026-12-12 (an OpenAPI version bump), 230 open issues (GitHub API, as of 2026-12-12)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-verified unchanged 2026-11-29, the news timeline still ending at the July 2026 entry)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)

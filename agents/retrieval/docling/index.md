@@ -1,7 +1,7 @@
 ---
 title: Docling
 created: 2026-09-27
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, document-parsing, rag]
 readability: 3
@@ -24,7 +24,7 @@ The repository was created 2024-07-09 as IBM's ds4sd/docling and now lives under
 
 ## Status
 
-Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,250 open issues, and a push on 2026-12-11 at the repository level with the default branch's latest commit a fix not reading LaTeX `\index` entries as body text, #5748 (GitHub API, as of 2026-12-11).
+Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,256 open issues, and a push on 2026-12-12 at the repository level with the default branch's latest commit a LaTeX typography fix keeping ties, dashes, and quote pairs typed as markup, #5578 (GitHub API, as of 2026-12-12).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=docling-project/docling&type=date&theme=dark&legend=top-left" />
@@ -103,6 +103,8 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 - 2026-12-10 - Refreshed the repository activity (pushed 2026-12-10 at the repository level with the default branch's latest commit the merge-conflict maintainer-scripts chore, #5862, 1,242 open issues); PyPI still at 2.157.0 across 249 releases.
 - 2026-12-11 - Recorded PyPI 2.158.0 (2026-12-10, 250 releases total) with its release-note facts (the ASR preset registry and per-request options, iWork Numbers text boxes and cell comments, the LaTeX span fixes, the streamed dclx archive load, and the nested DOCX list hierarchy), refreshed the repository activity (pushed 2026-12-11 at the repository level with the default branch's latest commit the LaTeX `\index` fix, #5748, 1,250 open issues), and re-read the trailing-month downloads at 4,688,336 as of 2026-12-11, up about 3 percent against the 2026-12-08 reading.
 
+- 2026-12-12 - Refreshed the repository activity (pushed 2026-12-12 with the default branch's latest commit a LaTeX typography fix, #5578, 1,256 open issues); PyPI 2.158.0 remains latest.
+
 ## See also
 
 - [Chonkie](../chonkie/index.md) - the downstream chunker that typically consumes what Docling produces
@@ -112,7 +114,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 
 ## References
 
-- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-11 at the repository level with the default branch's latest commit the LaTeX `\index` fix, #5748, 1,250 open issues, as of 2026-12-11
+- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-12 at the repository level with the default branch's latest commit a LaTeX typography fix, #5578, 1,256 open issues, as of 2026-12-12
 - https://raw.githubusercontent.com/docling-project/docling/main/README.md - format list, DoclingDocument, exports, integrations, MCP server, docling-serve, LF AI & Data badge
 - https://arxiv.org/abs/2408.09869 - the technical report grounding the DocLayNet layout and TableFormer table models and the MIT, commodity-hardware claims
 - https://docling-project.github.io/docling/getting_started/installation/ - the PyTorch dependency and install extras; on 2026-11-24 the page no longer states the Python 3.9 cutoff, which PyPI release metadata grounds instead (2.69.0 requires >=3.9, 2.70.0 requires >=3.10)

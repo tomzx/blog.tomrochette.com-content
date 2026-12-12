@@ -1,7 +1,7 @@
 ---
 title: RAGFlow
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, agents, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in 
 
 ## Status
 
-Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-11 with the default branch's latest commit a fix stopping failed SSE reads from being retried (#20769) and 1,185 open issues, the same repository-API metric reading 1,347 on 2026-12-10 (GitHub API, as of 2026-12-11), with 4.2M Docker pulls (ragflow-stats badge, re-verified 2026-12-11, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29).
+Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-12 with the default branch's latest commit an ingestion performance fix reducing chunk copies during document ingestion (#23463) and 1,197 open issues on the repository-API metric that read 1,185 on 2026-12-11 against the issues-only search API's 1,347 on 2026-12-10 (GitHub API, as of 2026-12-12), with 4.2M Docker pulls (ragflow-stats badge, re-verified 2026-12-11, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&theme=dark&legend=top-left" />
@@ -104,6 +104,8 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - 2026-12-11 - Refreshed the repository activity (pushed 2026-12-11 with the default branch's latest commit the failed-SSE-read retry fix, #20769, 1,185 open issues on the series' repository-API metric against 1,347 on 2026-12-10); v1.1.0 remains the latest tagged release and the Docker pulls badge still reads 4.2M.
 - 2026-12-08 - Rotation re-verification re-fetched every cited URL live, with the Docker pulls badge up to 4.2M from the 4.1M of 2026-11-29 and the cloud tiers, the eight repository advisories, and the absent global advisory unchanged, the anonymous 403s on the API URLs read through the authenticated API.
 
+- 2026-12-12 - Refreshed the repository activity (pushed 2026-12-12 with the default branch's latest commit an ingestion performance fix reducing chunk copies during document ingestion, #23463, 1,197 open issues); v1.1.0 remains latest with 4.2M Docker pulls unchanged.
+
 ## See also
 
 - [Docling](../docling/index.md) - the open parser whose layout-and-table niche RAGFlow internalizes as DeepDoc
@@ -113,7 +115,7 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 
 ## References
 
-- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-11, 1,185 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-11)
+- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-12, 1,197 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-12)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (keyword claims re-verified present 2026-12-08)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues, with a v1.1.0 section added (re-verified 2026-12-08)
 - https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, read 2026-12-08 in the batched repository state pass with its notes fetched through the GitHub API (a redesigned interface, four more models, 15 more providers, a single-process mode, 716 pull requests listed); before it v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, and 2026-11-29; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
