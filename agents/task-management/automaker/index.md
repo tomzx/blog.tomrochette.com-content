@@ -1,7 +1,7 @@
 ---
 title: Automaker
 created: 2026-10-28
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, multi-agent, electron, open-source, dormant]
 readability: 3
@@ -85,6 +85,7 @@ My disagreeable claim: Automaker's death is worth more to this category than its
 - 2026-12-02 - Resolved the preflight findings: the LICENSE file read and its terms stated from the text itself (the no-longer-maintained Project Status block above the MIT License text, reported by GitHub as no SPDX assertion), and the dead product site re-fetched 404 and kept as the evidence of its passing.
 - 2026-12-04 - Rotation re-verification with every cited URL re-fetched live (repository page, README, LICENSE with the unmaintained declaration still at the top, API, releases, the dead product site still 404, the HN search still car-industry only, the course site still live at $129, Anthropic's Agent SDK article with the credit-pool pause still standing): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests), and the monorepo count corrected from seven shared packages to eight libraries under `libs/`.
 - 2026-12-10 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the credit-pool advertisement and the no-longer-maintained declaration still standing, LICENSE with the declaration still at the top, API, releases, the dead product site still 404, the HN search still car-industry only, the course site still live at $129, Anthropic's Agent SDK article with the credit-pool pause still standing, the source list still carrying the unmaintained warning): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count corrected to 583.
+- 2026-12-12 - Rotation re-verification with every cited URL re-fetched (32 of 33 live, the dead product site kept as the evidence of its passing) and the key claims re-read (the README's no-longer-maintained declaration intact, the HN title search still returning only car-industry stories): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests, 583 forks).
 
 ## See also
 
