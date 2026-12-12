@@ -8,7 +8,7 @@ tags: [agents, model-access]
 readability: 3
 ---
 
-The layer that sells access to models themselves: gateways and routers taking a percentage or, in Vercel's case, nothing on the token itself, vendor plans selling a quota (including the consumer subscriptions that carry Claude Code and Codex), flat subscriptions selling a ceiling, and the self-hosted software (LiteLLM, Bifrost, Ollama, LocalAI, Magnitude, Plano, llamafile) that routes, serves, or distributes the same access for free.
+The layer that sells access to models themselves: gateways and routers taking a percentage or, in Vercel's case, nothing on the token itself, vendor plans selling a quota (including the consumer subscriptions that carry Claude Code and Codex), flat subscriptions selling a ceiling, and the self-hosted software (LiteLLM, Bifrost, Manifest, Ollama, LocalAI, Magnitude, Plano, llamafile) that routes, serves, or distributes the same access for free.
 Editors and harnesses live in their own categories; this is where the token bill gets paid.
 
 - [Bifrost](bifrost/index.md) - Maxim's self-hosted Apache-2.0 Go gateway unifying 20-plus providers with failover, budgets, and an MCP gateway, the performance challenger to LiteLLM, 8.8k stars.
@@ -25,6 +25,7 @@ Editors and harnesses live in their own categories; this is where the token bill
 - [LLM Gateway](llm-gateway/index.md) - an open-source gateway charging 5% on credit top-ups with free BYOK, plus DevPass flat-rate coding plans from $29.
 - [LocalAI](localai/index.md) - mudler's MIT self-hosted inference server serving a 1,255-model gallery behind OpenAI, Anthropic, Ollama, and ElevenLabs-compatible APIs with multi-user quotas, 49.5k stars.
 - [Magnitude](magnitude/index.md) - a self-optimizing local inference engine (YC S25) that tunes its kernels on your device, free under Apache-2.0.
+- [Manifest LLM Gateway](manifest-llm-gateway/index.md) - mnfst's MIT gateway putting API keys, consumer subscriptions, and local models behind one OpenAI-compatible endpoint with per-harness dollar caps and fallbacks, free self-hosted plus a $19/month cloud, 7.7k stars.
 - [MiniMax Coding Plan](minimax-coding-plan/index.md) - token-quota subscriptions for the MiniMax line, $22 to $132 per month, born from a silent plan replacement and renamed again to the M Plan in October.
 - [NanoGPT](nanogpt/index.md) - the community aggregator: hundreds of routes pay-as-you-go plus a $12 open-weight subscription.
 - [Ollama](ollama/index.md) - the free local runtime and registry for open models, now paired with paid cloud tiers.
@@ -68,3 +69,4 @@ Its members are compared on shared rows in the [Model Access Feature Matrix](mod
 - 2026-10-07 - Added Bifrost.
 - 2026-10-07 - Added llamafile.
 - 2026-10-10 - Added LocalAI.
+- 2026-12-12 - Added Manifest LLM Gateway.

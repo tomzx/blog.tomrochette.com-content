@@ -1,0 +1,99 @@
+---
+title: Manifest LLM Gateway
+created: 2026-12-12
+updated: 2026-12-12
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
+readability: 3
+audience_notes: >
+  Engineers running coding agents against several model providers who want one endpoint,
+  dollar-capped harnesses, and fallbacks without a percentage fee, and who can run a Docker
+  stack with PostgreSQL. Assumes you know what an OpenAI-compatible endpoint is.
+---
+
+Manifest LLM Gateway is an open-source (MIT) gateway that puts provider API keys, consumer subscriptions, and local models behind one OpenAI- and Anthropic-compatible endpoint, with per-harness spend limits, routing rules, and fallbacks.
+
+## What it is
+
+A Docker-stack gateway (application plus PostgreSQL, dashboard on port 2099) from mnfst, with a hosted cloud at app.manifest.build.
+You connect API keys, reuse paid subscriptions through 18 flows (ChatGPT Plus/Pro, Claude Pro/Max, Gemini, Grok, GitHub Copilot, the GLM, Kimi, MiniMax, and Qwen coding plans among them), or point at local Ollama, LM Studio, and llama.cpp endpoints.
+Each request authenticates with a mnfst_ harness key, passes a limit check, resolves a model through your routing rules or the literal model id, and walks a fallback chain (one model plus up to five fallbacks on the default tier) when a provider fails.
+Autofix repairs a malformed request and resends it once before fallback, full-body request logs record every attempt, and a CLI plus a remote MCP server (OAuth 2.1) manage routing and logs outside the dashboard.
+Routing resolves in-process with no added provider-side network call, per the docs.
+
+## Status
+
+**Active and shipping fast, with a pivot history worth knowing before you build on it.**
+7,704 stars and 540 forks as of 2026-12-12, 284,201 Docker pulls as of 2026-12-10, and 145 releases since August 2023, 100 of them on the current manifest@5-to-6 train between 2026-04-20 and 2026-12-10, newest manifest@6.32.0 (2026-12-10).
+The repository dates to 2022-09-27 as a YAML micro-backend framework (its March 2025 Show HN carried 96 points, and its launch post titles the team Skydeck Batch21), renamed to llm-gateway for the gateway pivot, with the npm self-host path discontinued in favor of Docker.
+An in-gateway router that classified prompts into four complexity tiers launched March 2026, was deprecated June 2026, and shut down September 1, 2026, with the vendor publishing that mixed results across 7,000 cloud users killed it; routing is now user-defined rules only.
+A third-party tracker records a further announced pivot toward a self-healing (Autofix) API product with the open-source gateway maintained, as of the 2026-12-12 read of that summary.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mnfst/llm-gateway&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mnfst/llm-gateway&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mnfst/llm-gateway&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- Subscription reuse is the differentiator: one endpoint that can spend your existing ChatGPT, Claude, and coding-plan quotas, with OAuth, device-code, or token auth per provider.
+- Per-harness hard dollar limits block with M200 before any provider is called, so an over-budget agent spends nothing.
+- Full-body request logs for successes and failures, per-agent spend breakdowns and alerts, and privacy controls (recording off per agent, images stripped from stored logs, logs in your own S3).
+- Self-host is free with no request limits and reaches local models the cloud cannot; one-click templates cover eleven platforms.
+- OpenAI- and Anthropic-compatible surfaces plus MCP, so coding agents and chat clients attach without code changes.
+
+## Cautions
+
+- The vendor's own deprecation post is the strongest caution in this space: prompt-only complexity routing produced mixed results across 7,000 cloud users, so treat auto-routing promises accordingly.
+- Subscription credentials are a maintained surface, not a set-and-forget one: the docs carry a dedicated M102 error for subscription credentials that cannot be refreshed or used.
+- PostgreSQL is required (no SQLite path), and volume-backed deployment templates stay single-instance until request recordings move to S3-compatible storage.
+- The first account on a fresh self-host becomes admin, so an internet-reachable install has a sign-up window to close (manifest@6.32.0 now refuses new sign-ups once the admin exists unless SIGNUPS_ENABLED is set).
+- The observability docs describe dashboard tracking of cost, latency, models, providers, and failures, with no export targets named in the docs index.
+
+## Pricing
+
+Self-host: free, MIT, no request limits; your providers bill you directly.
+Manifest Cloud: $19/month with unlimited routed requests and 365 days of request history; a workspace without a subscription does not route (M204).
+Enterprise: SSO, roles, audit logs, and a set-up service with SLA, unpublished price.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-12 | Cloud | Introduced at $19/month (unlimited routed requests, 365-day history) at note creation | https://manifest.build/llm-gateway/docs/introduction/ |
+
+## Compared to
+
+OpenRouter when you want zero infrastructure and the broadest catalog at passthrough-plus-fee prices; it hosts everything, while Manifest rides your own keys and subscriptions on your own box.
+LiteLLM when you want an embeddable Python gateway with team governance across 100+ provider APIs; it has no consumer-subscription reuse story.
+Bifrost when routing performance in the hot path matters more than subscription flows; it is the Go challenger, keyed by API key alone.
+
+## Bottom line
+
+Recommended for engineers running several agents against multiple providers who already pay for consumer plans or coding subscriptions and want them behind one dollar-capped endpoint they host. Not for single-provider setups (the gateway overhead buys nothing there) or teams needing horizontal scale and observability export out of the box.
+
+## Changes
+
+- 2026-12-12 - Created.
+
+## See also
+
+- [OpenRouter](../openrouter/index.md) - the hosted aggregator alternative when self-hosting is off the table.
+- [LiteLLM](../litellm/index.md) - the self-hosted Python gateway family member without subscription reuse.
+- [Bifrost](../bifrost/index.md) - the performance-first self-hosted gateway this one competes with on routing, not on subscription flows.
+- [LLM Gateway](../llm-gateway/index.md) - the similarly named hosted-percentage gateway; a different project with a different model.
+- [OpenCode Go](../opencode-go/index.md) - one of the coding-plan subscriptions Manifest can route through.
+
+## References
+
+- https://github.com/mnfst/llm-gateway - README: feature set, $19/month cloud line, deployment paths, provider table, npm self-host discontinued (fetched 200, 2026-12-12)
+- https://manifest.build/llm-gateway/docs/introduction/ - cloud $19/month with 365-day history, M204 for unsubscribed workspaces, self-host free with local-model reach (fetched 200, 2026-12-12)
+- https://manifest.build/llm-gateway/docs/llm-gateway.md - request flow: harness auth, M200 limit block, routing tiers, one model plus five fallbacks, Autofix then fallback (fetched 200, 2026-12-12)
+- https://manifest.build/llm-gateway/docs/providers/subscription-based-providers.md - the 18 subscription flows and their auth mechanics (fetched 200, 2026-12-12)
+- https://manifest.build/blog/why-we-deprecated-our-llm-router/ - the vendor's account of the auto router's March 2026 launch, June deprecation, and September 1 shutdown after mixed results across 7,000 cloud users (fetched 200, 2026-12-12)
+- https://hub.docker.com/r/manifestdotbuild/manifest - Docker distribution, 284,201 pulls as of 2026-12-10 (fetched 200, 2026-12-12)
+- https://news.ycombinator.com/item?id=49126630 - the 132-point, 86-comment discussion of the deprecation post (fetched 200 via Algolia, 2026-12-12)
+- https://news.ycombinator.com/item?id=47201775 - the 2026-02-28 launch post positioning Manifest as an open-source OpenRouter alternative (fetched 200 via Algolia, 2026-12-12)
+- https://andrew.ooo/posts/manifest-smart-llm-router-personal-ai-agents/ - independent April 2026 review from the auto-router era: 5,512 stars and the week's top-trending AI infrastructure repository (fetched 200, 2026-12-12)
+- https://ossaihub.com/tool/mnfst-manifest/ - the announced pivot toward a self-healing API product with the gateway maintained, TypeScript implementation (fetched 200, 2026-12-12)
