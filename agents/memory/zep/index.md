@@ -1,7 +1,7 @@
 ---
 title: Zep
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, knowledge-graphs]
 readability: 3
@@ -91,6 +91,8 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 - 2026-11-19 - Volatile re-verification: the default branch's 2026-11-17 movement is the zep-ingest JSONL line-split fix, shipped with the zep-ingest-v0.4.1 release the same day (Go and certifi updated to distrust the eMudhra intermediates, and a PydanticAI banking Agent Skills example added); Graphiti stays active on its default branch with a 2026-11-17 release-job commit.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (the product site, the pricing page through its trailing-slash redirect, Graphiti and Zep repositories, the paper, both blog posts through their blog.getzep.com to www.getzep.com/blog redirects), the pricing ladder re-verified unchanged on the fetched text (Flex $125 monthly with the Save-17-percent annual toggle matching the recorded $104, Flex Plus $375, overage $25 per 10,000 and $75 per 40,000 credits, free tier 10,000 credits with no rollover), and the pricing page's Agent Skills fact recorded (free on every plan until January 4, 2027); Graphiti stays active (pushed 2026-11-20) with the star figure at its 2026-10-16 baseline.
 - 2026-12-05 - Volatile re-verification: the Status now carries the 2026-11-17 zep-ingest-v0.4.1 record its 2026-11-19 bullet logged, with no release and no default-branch commit after it (the pushed_at movement to 2026-12-04 is side branches).
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper, the chart endpoints), no facts changed (the repository still pushed 2026-12-04 with no push movement since the 2026-12-05 check, and zep-ingest-v0.4.1 (2026-11-17) still the newest release object).
 
 ## See also
 

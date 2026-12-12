@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-09, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
+4,237 stars with the repository pushed 2026-12-12, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.1.0 since December 6 the latest release with PyPI in sync at 1.1.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -124,6 +124,8 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-12-07 - Recorded v1.1.0 (December 6, PyPI in sync at 1.1.0): the tracked December 4 batch shipped with OpenClaw project reuse, `bm_schema` guidance without the bm CLI, the Hermes plugin on Hermes v0.22's provider contract, read-cache and conflict-check performance fixes, UTF-8 CLI output on Windows, and a CI coverage floor; recorded the four post-release commits (every v1.1.0 breaking change listed under Breaking Changes, fastmcp 4.2.7 pins); the push date refreshed to 2026-12-07.
 - 2026-12-09 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 7-to-8 default-branch batch (`bm_write` gaining a `replace_frontmatter` opt-in, `note.changed` MCP events emitted after journal commits and carrying the signed-in person's user id once the read cache retires, Postgres migration indexes built concurrently with search_index and file-path-alias indexes, batch links resolved against one identity snapshot, and a Pi native-MCP setup guide); the push date refreshed to 2026-12-09.
 - 2026-12-11 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the pending December 11 default-branch additions (a Basic Memory capability for Pydantic AI agents, `bm ci` synthesizing on Pydantic AI and collecting runs outside Actions, a note write failing fast when it waits too long on a lock, and memory-lifecycle skill docs using the note type's own status values); the push date refreshed to 2026-12-11.
+
+- 2026-12-12 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 11-to-12 default-branch additions (a note save returning before its search refresh and graph publish, and project-qualified BasicMemory references resolving in integrations); the push date refreshed to 2026-12-12.
 
 ## See also
 

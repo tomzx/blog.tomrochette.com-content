@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-11, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-12, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -59,7 +59,7 @@ On top of those, v0.23.2 doubles recall speed and shrinks the index a third with
 I found no Hacker News thread for the tool through 2026-10-10 searches (the name collides with two decades of unrelated deja vu stories), so the 1.2k stars in three months rest on package managers, MCP registries, and its Awesome-Agent-Memory placement, the stars-ahead-of-discussion pattern this section has flagged across the category.
 
 The December 6 pending batch shipped as v0.25.5 (December 8, npm in sync at 0.25.5 as of 2026-12-09): settled-experience extraction with bidirectional belief revision delivered across edit, patch, search, and compaction hooks with single-card mid-turn whispers, feature-branch handover continuity on bare first prompts when switching harnesses, workspace-aware `deja mcp --connect <socket>` sharing that forwards JSON-RPC to a running `deja mcp --unix-socket` service without loading a second index (request IDs, `DEJA_MCP_TOKEN`, and per-connection project working directories preserved), lower `deja mcp` heap and idle RSS, in-place `execve` session handoffs, read-only `wip`, `review`, and `origin` MCP modes with policy enforcement and usage accounting, `deja index --allow-partial` exiting 0 while keeping unreadable-input warnings on stderr, seeded `deja bench blame|how|fix` surface benchmarks with distractor ranking and negative controls, a Simplified Chinese landing page with new Ante, GigaCode, Qoder, and CodeArts Desktop guides, experience mining and compaction carry with warmup locks tightened, Alt+key chords ignored in the palette and modals, `--html=<path>` and `--card=<path>` accepted with blank output paths refused, Ctrl+U and Ctrl+W handled in the Continue modal filter, and fixes across index lock pacing, Cursor dual stores, TUI modals, CLI flag diagnostics, and shell completions.
-A `nightly` release object of December 7 sits between v0.25.4 and v0.25.5.
+v0.25.6 (December 12, npm in sync at 0.25.6 as of 2026-12-12) ships the recorded December 10-to-11 pending batch with additions: accessible, keyboard-navigable HTML exports in `deja view` with ARIA tab semantics, light and reduced-motion themes, and a mobile layout, Kitty CSI u and xterm `modifyOtherKeys` TUI key decoding, WinGet, Scoop, and Flatpak editor binary/store discovery, zero-alloc ASCII fast paths in CJK and NFC folding and TUI rendering, MCP client-policy enforcement on `initialize`, `orient`, `how`, and `recall`, and bug fixes with new fuzz targets across the config parsers, redaction, sync flushes, and installer flags; `nightly` release objects keep trailing the tags (latest built 2026-12-11).
 
 ## Strengths
 
@@ -123,6 +123,8 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-07 - Volatile re-verification: no tagged release after v0.25.4 (a `nightly` release object of December 6 built from df0915f3 advertises unreleased code); recorded the pending December 6 batch (settled experience delivered across edit, search, and compaction, experience mining, compaction carry, and warmup locks tightened, Alt+key chords ignored in the palette and modals, `--html=<path>` and `--card=<path>` accepted with blank output paths refused); the push date refreshed to 2026-12-07.
 - 2026-12-09 - Recorded v0.25.5 (December 8): the December 6 pending batch shipped with additions (workspace-aware `deja mcp --connect` stdio sharing without loading a second index, ExperienceSettled extraction with bidirectional belief revision and mid-turn whispers, feature-branch handover continuity, in-place `execve` session handoffs, read-only `wip`, `review`, and `origin` MCP modes with policy enforcement, `deja index --allow-partial`, seeded bench blame/how/fix benchmarks, and the Simplified Chinese landing page with four new harness guides), npm re-verified in sync at 0.25.5; the Status lead moved from v0.25.4 and the push date refreshed to 2026-12-09.
 - 2026-12-11 - Volatile re-verification: no tagged release after v0.25.5; recorded the pending December 10-to-11 batch (keyboard navigation, ARIA tabs, and a mobile layout in `deja view`, duplicate harness markers, RespectDocEnd clamping, and empty StripLines fixed, Unix and macOS home slugs masked in redaction with IPv6 zone and loopback handling, DCS, SOS, PM, and APC strings and C1 string bodies stripped, globstar policy rules and Windows drive slugs matched, Kana voiced marks and Hangul Jamo composed with an ASCII fast path, the newest cached binary picked by semver in the Zed integration, Guardian review threads recognized as subagents in Codex, CommonMark fence lengths tracked in the Aider reader, the nvim resume selector and parsing fixed with an async statusline cache and `--` guards, Windows drive paths preserved in selectors, termwidth allocation reductions, and fuzz targets added for QueryParts, MatchesParts, and CJK invariants); the push date refreshed to 2026-12-11.
+
+- 2026-12-12 - Recorded v0.25.6 (December 12): the December 10-to-11 pending batch shipped with additions (accessible, keyboard-navigable `deja view` HTML exports with ARIA tab semantics, light and reduced-motion themes, and a mobile layout, Kitty CSI u and xterm `modifyOtherKeys` TUI key decoding, WinGet, Scoop, and Flatpak editor binary/store discovery, zero-alloc ASCII fast paths in CJK/NFC folding and TUI rendering, and MCP client-policy enforcement on `initialize`, `orient`, `how`, and `recall`), npm re-verified in sync at 0.25.6 with one default-branch commit sitting past the tag; the Status's newest-release sentence moved to v0.25.6 and the push date refreshed to 2026-12-12.
 
 ## See also
 

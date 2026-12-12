@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Releases ship through a verified in-app updater (checksum-checked, installed onl
 ## Status
 
 **Young, independent, and invisible outside its own listings.**
-450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-11-30, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), and v0.47.0 (November 25).
+450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-12, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), and v0.47.0 (November 25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&theme=dark&legend=top-left" />
@@ -70,6 +70,8 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 ## Changes
 
 - 2026-12-09 - Created from the 2026-12-09 Awesome-Agent-Memory entrant scan, with the review-gate-plus-post-turn-audit loop recorded as the differentiator and the missing independent footprint recorded as the critical angle.
+
+- 2026-12-12 - Volatile re-verification: no release after v0.47.0 and the default branch stays quiet since November 30 (the pushed_at movement to 2026-12-12 sits outside the default branch); the push date refreshed.
 
 ## See also
 

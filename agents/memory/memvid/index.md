@@ -1,7 +1,7 @@
 ---
 title: Memvid
 created: 2026-10-08
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, file-format, single-file, rust]
 readability: 3
@@ -81,6 +81,8 @@ Not for teams needing a maintained dependency today, multi-user memory, or any c
 - 2026-11-16 - Rotation re-verification: every cited URL re-fetched live (repository API, README, site through its memvid.com redirect, both Show HN threads, the archived critique, PyPI, npm, the source list), no facts changed; the quiet record extends past four months (no push since 2026-07-14, both registries still frozen at 2.0.160 from May 27, the source list still carrying Memvid as disputed), and the archived dispute page remains intact.
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repository API, README, site through its memvid.com redirect, both Show HN threads, the archived critique, PyPI, npm, the source list), no facts changed; the quiet record extends past four months (no push since 2026-07-14, both registries still frozen at 2.0.160 from May 27, the source list still carrying Memvid as disputed), and the archived dispute page remains intact.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (repository API, README, site through its memvid.com redirect, both Show HN threads, the archived critique, PyPI, npm, the source list), no facts changed; the quiet record extends past five months (no push since 2026-07-14, both registries still frozen at 2.0.160 from May 27, the source list still carrying Memvid as disputed), and the archived dispute page remains intact.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-07-14, untouched since, with v2.0.140 still the newest tagged release).
 
 ## See also
 

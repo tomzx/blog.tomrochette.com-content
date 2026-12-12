@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-07
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -82,6 +82,8 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (repository API, README, CHANGELOG, install guide, releases API, the Karpathy gist, and the HN Algolia footprint scan), no facts changed: v3.0.1 remains the latest release, the repository quiet since its 2026-10-25 push.
 - 2026-12-05 - Recorded v3.1.0 (December 3): crash-safe saves over synced folders, note text kept out of model instructions with shell commands blocked in the ingest and lint workers, Google Antigravity and ZCode in the setup script, Arabic BM25 with a one-time index rebuild, and the Python 3.9 import fix, folding in the fixes prepared for 3.0.2; the Status lead moved from v3.0.1 and the push date refreshed to 2026-12-03.
 - 2026-12-07 - Volatile re-verification: no release after v3.1.0; the six default-branch commits after the tag are the contributor-credit merge (#222) of changes the release already included; the push date refreshed to 2026-12-06.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, CHANGELOG, and install guide, the Karpathy gist, the HN Algolia search, the chart endpoints), the releases endpoint re-read through authenticated gh api where the anonymous fetch answered 403 (the keyless rate limit), no facts changed (still pushed 2026-12-06 with v3.1.0 still the newest release object).
 
 ## See also
 

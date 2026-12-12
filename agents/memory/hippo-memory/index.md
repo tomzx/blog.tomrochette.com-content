@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-09, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-12, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&legend=top-left" />
 </picture>
 
-Latest release v3.22.0 (2026-11-30, npm in sync at 3.22.0, 13,111 npm downloads from 2026-11-03 to 2026-12-02 as of 2026-12-03, recorded below); v3.19.0 (2026-11-26); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
+Latest release v3.23.1 (2026-12-11, npm in sync at 3.23.1 as of 2026-12-12); v3.23.0 (2026-12-09, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch); v3.22.0 (2026-11-30, 13,111 npm downloads from 2026-11-03 to 2026-12-02 as of 2026-12-03, recorded below); v3.19.0 (2026-11-26); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
 
 The default branch moved on after v3.19.0 (November 27 to 29, unreleased): a Hermes Agent memory provider, roadmap Part XXVII with lessons from Raw-RAG (RR1 to RR4), a documented memory handoff from Claude Code to Codex and Cursor, a member or viewer reading its own audit rows, and the project write gate asked before an existing row changes.
 
@@ -98,6 +98,8 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2026-12-05 - Rotation claim-level re-read: the quoted benchmark figures re-read unchanged on the README table the note cites (the published benchmarks page carries the same setups), and the registered repeat-mistake result re-read on its dated document (14.9 points fewer repeat mistakes at a 1.006 cost ratio over 29 wave 1 runs); the benchmarks page now also publishes LoCoMo-Plus rows in the project's own setup.
 - 2026-12-07 - Volatile re-verification: no release after v3.22.0; recorded the pending November 30-to-December 6 batch (schema v66 session links, goal order, and drill pages with v67 keeping every superseded_by link inside one tenant, delivery evidence and outcome attribution booked at session end, a lessons view in the dashboard, clearer MCP tool descriptions, FTS ranking performance, the Claude prompt hook answered from the running server); the push date refreshed to 2026-12-07.
 - 2026-12-09 - Volatile re-verification: no release after v3.22.0; the December 8-to-9 default-branch batch is test-gate, ledger-property, and docs work with a rolldown single-bundle `bin/hippo.js` and a reports fix truncating only when rows were cut, with no memory behavior change; the push date refreshed to 2026-12-09.
+
+- 2026-12-12 - Recorded v3.23.0 (December 9, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch: schema v66's delivery-ledger columns, session-end booking of the pull requests a session opened and the blocks its host showed, the served Claude prompt hook answering from a running `hippo serve`, the dashboard's `GET /api/lessons` Lessons view, and the rolldown single-bundle hook turn running about 3.5 times faster, with the MCP tool annotations added on top: `tools/list` giving every tool its four hints, five tools marked read-only (`hippo_assemble`, `hippo_conflicts`, `hippo_drill`, `hippo_peers`, `hippo_status`), `hippo_resolve` the only destructive) and v3.23.1 (December 11, a `No:` or `Yes, keep doing that:` correction now pinning as a rule when its reason arrives in a later sentence, capture reading the span from the label to the first sentence carrying a reason as one rule with the label stripped, and a reason-less span still pinning nothing so a one-off order stays a note); npm re-verified in sync at 3.23.1; the push date refreshed to 2026-12-12.
 
 ## See also
 

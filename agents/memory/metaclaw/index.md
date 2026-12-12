@@ -1,7 +1,7 @@
 ---
 title: MetaClaw
 created: 2026-10-02
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, meta-learning, skill-evolution, assistant-runtime]
 readability: 3
@@ -77,6 +77,8 @@ Not for production assistants (the project is dormant and unaudited), or anyone 
 - 2026-11-16 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv abstract, the Hugging Face papers page, releases API, README), no facts changed; the dormancy record extends past five months (no push since 2026-06-07, v0.4.1 from 2026-04-11 still the latest release, the README's mode sections unchanged).
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv abstract, the Hugging Face papers page, releases API, README), no facts changed; the dormancy record extends past five months (no push since 2026-06-07, v0.4.1 from 2026-04-11 still the latest release, the README's mode sections unchanged).
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv abstract, the Hugging Face papers page, releases API, README), no facts changed; the dormancy record extends past six months (no push since 2026-06-07, v0.4.1 from 2026-04-11 still the latest release).
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-06-07, untouched since, with v0.4.1 still the newest tagged release).
 
 ## See also
 

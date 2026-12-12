@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-12
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
 # 48 most recent digest lines here (227 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-11 | memory | a same-day release published after the volatile pass read is caught by re-reading the releases endpoint on every pushed member | funes v1.15.0 (December 9) and hindsight v1.3.2 (December 10) both published after their notes' same-day passes read no release; extends the 2026-12-03 funes and claude-mem line"
