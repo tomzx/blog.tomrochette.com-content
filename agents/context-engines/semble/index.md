@@ -1,7 +1,7 @@
 ---
 title: Semble
 created: 2026-08-30
-updated: 2026-12-08
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
 ## Status
 
 **Young, active, and unusually well received for a search tool.**
-6,212 stars as of 2026-10-17 and 298 forks as of 2026-12-08 since the repo appeared on 2026-04-06, pushed 2026-12-05, with v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), now the latest release with main even with the tag, following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
+6,212 stars as of 2026-10-17 and 298 forks as of 2026-12-08 since the repo appeared on 2026-04-06, pushed 2026-12-12, with v0.9.1, released 2026-12-12 (the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes, #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot, #338, and agent instructions and sub-agents matched to the installed MCP setup, #345), main even with the tag, following v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
 </picture>
 
-125,101 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-08; the prior readings were 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
+122,249 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-12; the prior readings were 125,101 on 2026-12-08, 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
 The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up Show HN threads on April 26 and May 3 (7 and 8 points, no comments); a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
 
 ## Strengths
@@ -87,6 +87,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-11-29 - Recorded release v0.7.4 (2026-11-25: the embedding model switched to blink-code-16m with int8 quantization) and release v0.8.0 (2026-11-28: the search root now honors `.git/info/exclude`), updating the What it is section's embedding-model name to match; refreshed the trailing-month PyPI figure (124,907) and the fork count (296, pushed 2026-11-28); the no-paid-plan claim is unchanged.
 - 2026-12-05 - Recorded main's unreleased 2026-12-04 change emitting literal Unicode in the CLI and MCP JSON output (#340), which the pull request says can save context tokens for agents that consume raw snippets directly, with v0.8.0 still the latest release; the trailing-month PyPI figure refreshed (123,084).
 - 2026-12-08 - Full rotation re-verification: recorded release v0.9.0 (2026-12-05: BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, and the literal-Unicode output change, #340, shipped the same day the previous bullet logged it as unreleased; main even with the tag), updating the definition, the What it is engine line, the Strengths retrieval claim, and the qmd comparison from BM25 to Shimmer; refreshed the benchmark figures to the rewritten benchmarks README (96.3 percent recall at 2k tokens and 382 expected tokens per query against 46,578 for ripgrep-plus-read, across 1,251 queries) from the earlier 97-at-2k and 85-at-100k reading; corrected the warm-up threads to April 26 and May 3, since one sat in May; refreshed the trailing-month PyPI figure (125,101), the fork count (298), and the pre-1.0 version label (0.9.x); the no-paid-plan claim is unchanged.
+- 2026-12-12 - Recorded release v0.9.1 (2026-12-12: the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot #338, and agent instructions and sub-agents matched to the installed MCP setup #345), main even with the tag (compare checked 2026-12-12); pushed refreshed to 2026-12-12 and the trailing-month PyPI figure refreshed (122,249, was 125,101).
 
 ## See also
 
@@ -100,6 +101,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), forks and activity as of 2026-12-08, stars kept at the 2026-10-17 baseline
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.8.0 - the v0.8.0 release notes: the search root honoring `.git/info/exclude` (re-fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.0 - the v0.9.0 release notes: the literal-Unicode output change (#340) and BM25 replaced by Shimmer (#341), published 2026-12-05 (fetched 2026-12-08)
+- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.1 - the v0.9.1 release notes: #344, #338, and #345, published 2026-12-12 08:05 UTC (fetched 2026-12-12)
 - https://api.github.com/repos/MinishLab/semble/pulls/341 - the pull request replacing BM25 with Shimmer and retuning the reranker, with its benchmark table (NDCG@10 0.850 to 0.856, index 155 to 121 ms), merged 2026-12-05 (fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/pulls/340 - the change emitting literal Unicode in the CLI and MCP JSON output, merged to main 2026-12-04 and shipped in v0.9.0 (re-fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (re-fetched 2026-12-08)

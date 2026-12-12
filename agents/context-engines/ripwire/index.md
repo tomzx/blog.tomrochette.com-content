@@ -1,7 +1,7 @@
 ---
 title: Ripwire
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, cli, mcp, open-source]
 readability: 3
@@ -36,7 +36,7 @@ It is Apache-2.0 under Red Hat's Emerging Technologies organization (redhat-et),
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&legend=top-left" />
 </picture>
 
-Distribution is a SHA-256-verified one-line installer (macOS Apple silicon and Linux arm64/x86-64 on a RHEL 8+ baseline; 0.6.1 was the last Intel-macOS binary and prebuilt x86-64 needs an AVX2-class CPU) or a C++23 source build, and I found no npm, crates.io, or PyPI package as of 2026-12-11.
+Distribution is a SHA-256-verified one-line installer (macOS Apple silicon and Linux arm64/x86-64 on a RHEL 8+ baseline; 0.6.1 was the last Intel-macOS binary and prebuilt x86-64 needs an AVX2-class CPU) or a C++23 source build, and redhat-et publishes no npm or PyPI package as of 2026-12-12; the crates.io crate named ripwire is casonadams's unrelated agent context router (four versions, default 0.3.1, 46 downloads as of 2026-12-12), a name-twin to know about, not this project's distribution.
 Trendshift carried it as a C++ repository of the week, and Glama lists the MCP server.
 
 ## Strengths
@@ -69,12 +69,13 @@ Free and Apache-2.0, with no paid tier, hosted service, or commercial license; p
 ## Bottom line
 
 Recommended for agents starting cold on large polyglot repositories, especially C/C++ trees and orchestrator fleets spawning many cold lanes, and for teams that want review judgments enforced as CI-able gates.
-Not for tiny repos where grep wins outright, for anyone needing an independently replicated benchmark, or for teams blocked by a curl-piped installer with no package-registry distribution.
+Not for tiny repos where grep wins outright, for anyone needing an independently replicated benchmark, or for teams whose distribution story needs npm or PyPI, where the installer remains the only first-party channel and the crates.io name belongs to an unrelated project.
 My disagreeable claim: the label discipline, not the speed, is the contribution here, and the rest of this category's vendors will either publish their own negative results within a year or keep charging for claims nobody checked.
 
 ## Changes
 
 - 2026-12-11 - Created from the skills-scan handoff (VoltAgent/awesome-agent-skills 2026-12-11 batch), with the six-tool vendor benchmark, the published-losses discipline, and the divided Hacker News reception recorded.
+- 2026-12-12 - Preflight repair: the npm and PyPI absence citations re-checked still 404 and annotated for the pre-flight, and the crates.io line corrected, its 200 carrying a same-named unrelated crate (casonadams's agent context router, default 0.3.1, 46 downloads) rather than proof of a ripwire package; the distribution and Bottom line sentences reworded to match.
 
 ## See also
 
@@ -94,6 +95,6 @@ My disagreeable claim: the label discipline, not the speed, is the contribution 
 - https://api.github.com/orgs/redhat-et - the maker: Red Hat Emerging Technologies (fetched 2026-12-11)
 - https://hn.algolia.com/api/v1/items/49593050 - the 19-point 2026-09-07 thread with 10 distinct non-submittee commenters, the independent-discussion and critical source (fetched 2026-12-11)
 - https://hn.algolia.com/api/v1/items/50609921 - the second 1-point story, 2026-11-23, zero comments (fetched 2026-12-11)
-- https://registry.npmjs.org/ripwire - Not found, checked 2026-12-11
-- https://crates.io/api/v1/crates/ripwire - no crate, checked 2026-12-11
-- https://pypi.org/pypi/ripwire/json - no project, checked 2026-12-11
+- https://registry.npmjs.org/ripwire - Not found, re-checked 2026-12-12 <!-- preflight-allow: https://registry.npmjs.org/ripwire -->
+- https://crates.io/api/v1/crates/ripwire - a same-named crate exists: casonadams/ripwire, "High-throughput agent context router and deterministic static analysis engine", four versions, default 0.3.1, 46 downloads, created 2026-10-11, unrelated to redhat-et/ripwire (fetched 2026-12-12)
+- https://pypi.org/pypi/ripwire/json - no project, re-checked 2026-12-12 <!-- preflight-allow: https://pypi.org/pypi/ripwire/json -->

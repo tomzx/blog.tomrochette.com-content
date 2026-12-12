@@ -1,7 +1,7 @@
 ---
 title: Entroly
 created: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, receipts, open-source]
 readability: 3
@@ -46,7 +46,7 @@ Main's commits above the tag (twelve, compare checked 2026-12-08) are the 1.0.93
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=juyterman1000/entroly&type=date&legend=top-left" />
 </picture>
 
-Adoption is near zero for now: about 1,323 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-03; earlier readings were 1,385 on 2026-12-01, 1,339 on 2026-11-29, 1,366 on 2026-11-25, and 1,455 through 2026-11-01) and 1,230 npm downloads summed for 2026-11-02 to 2026-12-01 (no zero day in the window), and a Hacker News search returns no story about the product (re-checked 2026-12-01, every top hit unrelated entropy content).
+Adoption is near zero for now: about 1,177 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-12; earlier readings were 1,316 on 2026-12-08, 1,323 on 2026-12-03, and 1,385 on 2026-12-01) and 1,713 npm downloads summed for 2026-11-12 to 2026-12-12 (two zero days in the window), and a Hacker News search returns no story about the product (re-checked 2026-12-12, every top hit unrelated entropy content).
 Its one external listing is the [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) survey's Context Optimization Engines section, the same list that surfaced LLMLingua here.
 The missing community footprint is itself the finding to weigh: at this size the project is one person's bet with no independent signal in either direction.
 
@@ -101,6 +101,7 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - 2026-12-01 - Full rotation re-verification: every cited URL re-fetched and intact (the README's receipt and recovery model and its benchmark table with the SQuAD regression, after #661 removed the omitted-lines section and added a 66-of-66 post-restart recovery proof; BENCHMARKS.md's 24/24 versus 18/24 model-recovery holdout; both registries; the download windows; the HN footprint, still no story about the product; the VS Code extension page; the listing source, unchanged since 2026-05-28); recorded release 1.0.92 (2026-12-01, 109 releases) shipping every batch recorded above as unreleased plus the release-window work (MCP tool schema hardening, the matched cross-agent context benchmark, the provenance firewall and signed memory bundles, VMO-2, activation state isolated per POSIX path, cache write premiums in the usage ledger, the source-read efficiency docs), and main's unreleased npm OIDC publishing round above it (#666, #667); refreshed the volatile numbers (75 forks, 2,374 of the maintainer's contributions against the bots', pushed 2026-12-01, 1,385 PyPI downloads in the trailing month, 1,263 npm downloads summed 2026-10-31 to 2026-11-30, one zero day).
 - 2026-12-03 - Recorded release 1.0.93 (2026-12-02: checked shared agent allocations that fail on impossible minimums, atomic sibling-capacity reservation for subagent spawning, the native wheel exporting MemoryManager, independent capability gates in `entroly capabilities`, host-specific activation diagnostics, provider-usage OpenTelemetry export, the opt-in Responses instruction-cache workaround, and desktop status changes), the 1.0.93 Homebrew formula and the 2026-12-03 accounting round (#674, #675) above the tag (nine commits, compare checked 2026-12-03); PyPI and npm at 1.0.93 across 110 releases; download figures refreshed (1,323 PyPI downloads in the trailing month, 1,230 npm downloads summed 2026-11-02 to 2026-12-01, no zero day).
 - 2026-12-08 - Recorded main's 2026-12-06 hosted-selection round (#677: authenticated context selection on Cloudflare Workers Free from the pinned 1.0.93 WASM engine, with bounded inputs, per-client throttling, source commitments, and content-free logs), main twelve commits above the tag with PyPI and npm unchanged at 1.0.93; download figures refreshed (1,316 PyPI downloads in the trailing month, 1,752 npm downloads summed 2026-11-07 to 2026-12-06, no zero day).
+- 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and intact (the repository with main twelve commits above the 1.0.93 tag at the compare re-check, the README with the SQuAD 80-to-72 regression row, the Wilson intervals, the 13-of-13 recovery badge, and the 66-of-66 restart proof, BENCHMARKS.md with the 24/24 versus 18/24 holdout, the WITNESS calibration document, PyPI and npm both at 1.0.93, the npm downloads range, the HN search still returning no product story, and the VS Code listing); refreshed the adoption figures (1,177 PyPI downloads in the trailing month, 1,713 npm downloads summed 2026-11-12 to 2026-12-12, two zero days).
 
 ## See also
 
@@ -111,17 +112,18 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 
 ## References
 
-- https://api.github.com/repos/juyterman1000/entroly - stars, forks, created and pushed dates, Apache-2.0 license, and topics as of 2026-12-01
-- https://raw.githubusercontent.com/juyterman1000/entroly/main/README.md - mechanism, install surfaces, receipt and recovery model, the README benchmark table with the disclosed SQuAD regression (80 to 72 percent, GSM8K pass-through, Wilson intervals), and the activation-status honesty notes (re-fetched 2026-12-01: the omitted-lines section removed by #661, a 66-of-66 post-restart recovery proof added, the table intact)
-- https://raw.githubusercontent.com/juyterman1000/entroly/main/docs/BENCHMARKS.md - full benchmark protocols, sample sizes, the 24/24 versus 18/24 model-recovery holdout and the SQuAD retention table (re-fetched 2026-12-01, the holdout intact; the WITNESS numbers this line once attributed to it now live in the calibration document cited below)
-- https://raw.githubusercontent.com/juyterman1000/entroly/main/docs/witness-calibration.md - the WITNESS calibration policy: an optional caller-supplied input with marginal scope and unavailable evidence (fetched 2026-12-01)
-- https://pypi.org/pypi/entroly/json - version 1.0.92 across 109 releases (re-fetched 2026-12-01)
-- https://registry.npmjs.org/entroly - the npm distribution at 1.0.92, published 2026-12-01 (re-fetched 2026-12-01)
-- https://api.npmjs.org/downloads/range/2026-10-31:2026-11-30/entroly - 1,263 downloads summed for 2026-10-31 to 2026-11-30, one zero day in the window (fetched 2026-12-01; 1,259 for 2026-10-30 to 2026-11-29 on 2026-11-29)
-- https://pypistats.org/api/packages/entroly/recent - 1,385 downloads in the trailing month as of 2026-12-01 (1,339 on 2026-11-29, 1,366 on 2026-11-25, 1,455 through 2026-11-01; the endpoint answered 429 once on 2026-11-25 and the figure came from the retry)
-- https://hn.algolia.com/api/v1/search?query=entroly&hitsPerPage=5 - the footprint check: no story about the product, all top hits unrelated (re-fetched 2026-12-01)
-- https://marketplace.visualstudio.com/items?itemName=entroly.entroly-vscode - the VS Code extension surface (re-fetched 200, 2026-12-01)
-- https://api.github.com/repos/juyterman1000/entroly/releases/tags/entroly-v1.0.92 - the 1.0.92 release notes listing the shipped pull requests, #611 through #665 (fetched 2026-12-01)
-- https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.92...main - main five commits above the tag on 2026-12-01, all the npm OIDC publishing round (#666, #667) (fetched 2026-12-01)
-- https://github.com/Meirtz/Awesome-Context-Engineering - the entrant source: Entroly listed under Context Optimization Engines (repository and README fetched via the GitHub API, 2026-10-12; source re-scanned 2026-12-01, no commits on main since 2026-05-28 per the commits feed and the repository's pushed date, so the scan carried over)
+- https://api.github.com/repos/juyterman1000/entroly - stars, forks, created and pushed dates, Apache-2.0 license, and topics as of 2026-12-12
+- https://raw.githubusercontent.com/juyterman1000/entroly/main/README.md - mechanism, install surfaces, receipt and recovery model, the README benchmark table with the disclosed SQuAD regression (80 to 72 percent, GSM8K pass-through, Wilson intervals), and the activation-status honesty notes (re-fetched 2026-12-12: the omitted-lines section removed by #661, a 66-of-66 post-restart recovery proof added, the table intact)
+- https://raw.githubusercontent.com/juyterman1000/entroly/main/docs/BENCHMARKS.md - full benchmark protocols, sample sizes, the 24/24 versus 18/24 model-recovery holdout and the SQuAD retention table (re-fetched 2026-12-12, the holdout intact; the WITNESS numbers this line once attributed to it now live in the calibration document cited below)
+- https://raw.githubusercontent.com/juyterman1000/entroly/main/docs/witness-calibration.md - the WITNESS calibration policy: an optional caller-supplied input with marginal scope and unavailable evidence (fetched 2026-12-12)
+- https://pypi.org/pypi/entroly/json - version 1.0.93 across 110 releases (re-fetched 2026-12-12)
+- https://registry.npmjs.org/entroly - the npm distribution, dist-tags latest 1.0.93 (re-fetched 2026-12-12)
+- https://api.npmjs.org/downloads/range/2026-11-12:2026-12-12/entroly - 1,713 downloads summed for 2026-11-12 to 2026-12-12, two zero days in the window (fetched 2026-12-12)
+- https://pypistats.org/api/packages/entroly/recent - 1,177 downloads in the trailing month as of 2026-12-12 (1,316 on 2026-12-08, 1,323 on 2026-12-03, 1,385 on 2026-12-01, 1,339 on 2026-11-29, 1,366 on 2026-11-25, 1,455 through 2026-11-01; the endpoint answered 429 once on 2026-11-25 and the figure came from the retry)
+- https://hn.algolia.com/api/v1/search?query=entroly&hitsPerPage=5 - the footprint check: no story about the product, all top hits unrelated (re-fetched 2026-12-12)
+- https://marketplace.visualstudio.com/items?itemName=entroly.entroly-vscode - the VS Code extension surface (re-fetched 200, 2026-12-12)
+- https://api.github.com/repos/juyterman1000/entroly/releases/tags/entroly-v1.0.93 - the 1.0.93 runtime release notes, published 2026-12-02 from validated source 8ee805a (fetched 2026-12-12; the 1.0.92 release object was fetched at the same path on 2026-12-01)
+- https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.92...main - main five commits above the tag on 2026-12-01, all the npm OIDC publishing round (#666, #667) (fetched 2026-12-12)
+- https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.93...main - main twelve commits above the tag, re-checked 2026-12-12 (fetched 2026-12-08 and 2026-12-12)
+- https://github.com/Meirtz/Awesome-Context-Engineering - the entrant source: Entroly listed under Context Optimization Engines (Repository and README fetched via the GitHub API, 2026-10-12; source re-scanned 2026-12-12, no commits on main since 2026-05-28 per the commits feed and the repository's pushed date, so the scan carried over)
 - https://api.github.com/repos/juyterman1000/entroly/pulls/677 - the hosted-selection pull request merged 2026-12-06 (fetched 2026-12-08)
