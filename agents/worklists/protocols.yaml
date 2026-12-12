@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-12
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
 # 40 most recent digest lines here (196 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-11 | protocols | a rotation re-verification re-reads the What-it-is SDK or registry figures together with the reference lines, because the intro sentence can carry stale figures with mixed as-of dates beside current Status prose | the acp rotation found the What-it-is sentence still at 5.6.1 and 2.12.0 with as-of dates of 2026-12-01 and 11-25 beside Status prose recording the 2026-12-10 SDK releases, extending the 2026-12-10 reference-lines line"

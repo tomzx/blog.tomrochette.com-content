@@ -1,7 +1,7 @@
 ---
 title: AGENTS.md
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, protocols, conventions, context-files]
 readability: 3
@@ -26,7 +26,7 @@ The reference repository (MIT, about 24.9k stars as of 2026-10-13) mostly holds 
 
 **Active and effectively the standard.**
 The official site counts more than 60,000 open-source projects carrying an AGENTS.md as of 2026-10-25.
-Adopters include Codex, Gemini CLI, Cursor, GitHub Copilot's coding agent, Amp, Jules (still on the official roster as of 2026-12-09, though Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" since November 11, 2026), Factory, goose, opencode, Zed, Warp, VS Code, Devin, Junie, Windsurf, and Aider.
+Adopters include Codex, Gemini CLI, Cursor, GitHub Copilot's coding agent, Amp, Jules (still on the official roster as of 2026-12-12, though Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" since November 11, 2026), Factory, goose, opencode, Zed, Warp, VS Code, Devin, Junie, Windsurf, and Aider.
 In this index, [Codex](../../harnesses/codex/index.md) treats it as first-class, [OpenCode](../../harnesses/opencode/index.md) reads it alongside CLAUDE.md, and [Crush](../../harnesses/crush/index.md) initializes projects with one.
 The last big holdout fell on 2026-09-18: Claude Code 2.1.277 added native AGENTS.md support, reading the file in any project without a CLAUDE.md, implemented as a built-in "mod".
 The first cut was limited to first-party sessions, a gap the community hit within a week, and 2.1.281 (2026-09-23) closed it: support now also works on Amazon Bedrock, Google Vertex AI, Microsoft Foundry, LLM gateways, and sessions with telemetry disabled.
@@ -85,6 +85,7 @@ The disagreeable part: I suspect most AGENTS.md prose is wasted tokens, and the 
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with the adopter roster and the 88 nested OpenAI files unchanged, the reference repository stays pushed 2026-09-10, the support request stays closed as completed (409 comments), the built-in agents-md mod directory is unchanged (`.claude-plugin`, README, hooks, tests), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.330 (2026-11-20), and the AAIF donation page, the ETH Zurich study (still at v3), the Vercel evals, and the announcement quote re-confirmed unchanged.
 - 2026-11-25 - Out-of-rotation re-verification on the Jules turndown: every cited URL re-fetched live with no dead sources; Jules stays on the official adopter roster (re-fetched 2026-11-25) but is now dated in the Status adopter sentence, since Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" after the November 11, 2026 cutoff for sessions, and the notice was added to References.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster (the roster date moved to 2026-12-09 in Status) and the turndown dates standing (read-only since November 11), the reference repository stays pushed 2026-09-10, the support request stays closed, and the changelog still records 2.1.277 and 2.1.281, the 2.1.277 entry now carrying an amended tail pointing at "Project instructions" in /config (the References quote updated)
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster (the roster date moved to 2026-12-12 in Status), the reference repository stays pushed 2026-09-10, the support request stays closed as completed, the built-in agents-md mod directory is unchanged (.claude-plugin, README, hooks, tests), and the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.346 (2026-12-12 read)
 
 ## See also
 
