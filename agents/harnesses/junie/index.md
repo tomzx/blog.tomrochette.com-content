@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -108,6 +108,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-08 - Recorded the installer train continuing through 4308.1 (published December 7, after 4302.1 through 4307.1 the same day), again without release notes attached, against the GitHub releases feed.
 
 - 2026-12-11 - Recorded the installer train continuing through 4331.1 (published December 10, after 4328.1 and 4329.1 the same day), the release bodies still empty with the compare reads naming installer URL canonicalization (JUNIE-5106) and version-registry bumps, against the GitHub releases feed and compare API.
+- 2026-12-12 - Recorded the installer train reaching 4338.1 (published December 12, after 4334.1 through 4336.1 on December 11 and 4337.1 on December 12), the release bodies again empty and the compare read across 4331.1...4338.1 showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
 
 ## See also
 
@@ -129,3 +130,4 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment
 - https://github.com/JetBrains/junie/compare/4328.1...4329.1 - compare read December 11, 2026 for the empty December 10 release bodies (installer URL canonicalization, JUNIE-5106, and version-registry bumps)
 - https://github.com/JetBrains/junie/compare/4329.1...4331.1 - compare read December 11, 2026 for the empty 4331.1 body (version-registry bumps)
+- https://github.com/JetBrains/junie/compare/4331.1...4338.1 - compare read December 12, 2026 for the empty 4334.1 through 4338.1 bodies (version-registry and update-info bumps)

@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -137,6 +137,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-10 - Recorded the train reaching v2.1.341 (published December 9; npm next, with the latest dist-tag still 2.1.337 and stable 2.1.332): `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests for gateways that need a short-lived token, sessions no longer starting in auto mode when `"defaultMode": "default"` sits at the top level of managed or user settings, and a fix for plugins and skills from the claude.ai account not syncing when telemetry is disabled; repaired the Changes order that had the 2026-12-08 rotation bullet sitting after the 2026-12-09 release bullet.
 
 - 2026-12-11 - Recorded the train reaching v2.1.345 (published December 10; npm next, with the latest dist-tag at 2.1.341 and the stable dist-tag still 2.1.332, npm registry re-read this run): resume workflows that failed or were stopped from `/workflows` by pressing `p`, with finished agents not running again, Shift-click text selection in fullscreen mode for terminals that pass Shift-clicks through, a startup and `/fast` notice for subscribers that fast mode draws from usage credits, automatic model switching for messages safety flags mark as cryptanalysis (Fable 5.2 to Fable 5.1, Opus 5.5 to Opus 5), and Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in in `/login` for organizations managed in Anthropic's Enterprise Admin Console, replacing gcloud or az, against the GitHub releases API.
+- 2026-12-12 - Recorded the train reaching v2.1.346 (published December 11; npm next and latest dist-tags at 2.1.346 with the stable dist-tag still 2.1.332, npm registry re-read this run): `sandbox.allowNewRepositories` letting sandboxed macOS commands clone or create git repositories inside the project, a warning on `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, `OTEL_LOG_SYSTEM_PROMPTS` putting custom and appended system prompts on OpenTelemetry trace spans (off by default), `error.type`, request settings, and tool names added to OpenTelemetry spans with failed turns carrying the error status, and `cc_entrypoint` naming the app in use in gateway requests' `metadata.user_id` unless `CLAUDE_CODE_ATTRIBUTION_HEADER=0`, against the GitHub releases API and npm's dist-tags endpoint.
 
 ## See also
 
@@ -154,7 +155,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - https://claude.com/product/claude-code - pricing tiers and 2026 feature timeline
 - https://github.com/anthropics/claude-code - repository scale (about 150.9k stars) and npm deprecation, as of 2026-10-15
 - https://github.com/anthropics/claude-code/issues/95690 - the report that AGENTS.md support was gated behind a remote flag only fetched when telemetry was on
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-08 with the train ending at 2.1.339, whose `built_in` addition to the MCP server details hooks receive is carried in Cautions
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-12 with the train ending at 2.1.346 (the `built_in` addition to the MCP server details hooks receive, landed on the 2.1.339 train, is carried in Cautions)
 - https://github.com/anthropics/claude-code-security-review - the dormant security-review GitHub Action behind the Status sentence: 7,071 stars as of 2026-11-24, MIT, last commit 2026-02-11, no releases
 - https://news.ycombinator.com/item?id=49814947 - the 486-point September 23, 2026 thread that surfaced the telemetry gating
 - http://web.archive.org/web/20260814104128/https://thereallo.dev/blog/claude-code-prompt-steganography - independent analysis of hidden prompt markers (archived; the live site blocks automated fetches)
