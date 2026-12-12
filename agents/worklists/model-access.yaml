@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-12
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
 # 40 most recent digest lines here (218 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-11 | model-access | a prerelease object re-tagged to a bare version name while still prerelease is read from the releases listing and the tag refs together, a new ref on a newer commit beside the kept rc ref noted as a ref addition, not a rename | ollama's v0.40.22 release object (published 2026-12-05, prerelease) beside both the v0.40.22-rc1 and v0.40.22 tag refs"
