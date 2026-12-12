@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -26,7 +26,7 @@ The release tags keep the `rust-v` prefix, the commands are `interpreter` or `i`
 
 ## Status
 
-Active and fast-moving again after roughly nineteen quiet months: 68,554 stars, 5,892 forks, and 14 open issues as of 2026-10-12, with pushes continuing through 2026-12-09 (GitHub API, as of 2026-12-09), which tells you issue intake is tightly curated.
+Active and fast-moving again after roughly nineteen quiet months: 68,554 stars and 5,892 forks as of 2026-10-12, 40 open issues and pull requests as of 2026-12-12 (GitHub API, re-read through the authenticated API, up from 14 open issues at the 2026-10-12 reading), with pushes continuing through 2026-12-09, which tells you issue intake is tightly curated.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&theme=dark&legend=top-left" />
@@ -49,7 +49,7 @@ The README now opens by calling the project "a coding agent optimized for low-co
 ## Cautions
 
 - **The star count flatters the present: most of the 68k stars date to the 2023 hype cycle, and the current user base is whoever adopted a July 2026 fork, not the historical total.**
-- It is a downstream fork of Codex, pinned to upstream base commit a288a05d in FORK_DELTA.md as of 2026-12-08 and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
+- It is a downstream fork of Codex, pinned to upstream base commit 90b9cdaa in FORK_DELTA.md as of 2026-12-12, a base the fork moved up from a288a05d on a December sync that no release has carried, and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
 - The evidence for harness emulation is vendor-run: the relaunch post reports the project's own Terminal-Bench 2.1 measurement of DeepSeek V4 Flash, unverified independently.
 - The identity churn is three pivots deep (code interpreter, OS-mode natural language interface, Codex fork), so anything built on its platform story should expect another turn.
 - An installer that pipes `curl | sh` from the project's own domain, for a binary fork of a fast-moving upstream, is a supply-chain surface worth pinning.
@@ -91,6 +91,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-12-04 - Recorded rust-v0.0.70 (published December 4) as the latest release, with rust-v0.0.66 through rust-v0.0.69 carrying no release notes: protected runtime maintenance updates, an admission reconciled from the native client receipt after response loss, and the admission claim retained across a cold runtime reopen.
 - 2026-12-04 - Rotation re-verification, every cited reference live (the star-history charts 403 in the batch and 200 on a solo retry): pushed 2026-12-04, the license still Apache-2.0, and the README still leading on the Kimi K3 harness reimplementation in Rust, against the GitHub API.
 - 2026-12-08 - Recorded the rust-v0.0.71 release (published December 7: the Codex 0.166 compatibility profile, GPT-6.2 Sol validated on a tool-executing turn, and standard archives omitting `llama-server` and GGUF files); replaced the dead FORK_BRANDING.md and RELEASE_NOTES.md citations with FORK_DELTA.md (the Codex base commit and per-path fork delta), dropped the 0.0.43 baseline sentence the release-notes file had grounded, moved the Cautions baseline claim to the current Codex base, and refreshed the push date to 2026-12-08.
+- 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): FORK_DELTA.md's pinned Codex base moved to 90b9cdaa (a288a05d at the 2026-12-08 reading), a sync no release has carried with rust-v0.0.71 (published December 7) still the newest, the open issue count re-read at 40 issues and pull requests (14 as of 2026-10-12), pushes still ending 2026-12-09, and the README's low-cost-models headline, Kimi K3 callout, ten-profile `/harness` list, the legacy PyPI line (0.4.3, 130 releases, last upload 2024-10-26), the 82 and 117-point threads, the 72-point November 2024 thread, the desktop FAQ's BYOK frame, and the no-pricing sitemap all re-confirmed.
 
 ## See also
 
@@ -101,11 +102,11 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 ## References
 
-- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12
+- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-12 through the authenticated API (pushed 2026-12-09, 40 open issues and pull requests)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md - the Kimi K3 note, the `/harness` list, ACP and Codex SDK compatibility, and the portability story
 - https://www.openinterpreter.com/blog/open-interpreter - the 2026-07-13 relaunch post: Apache-2.0, built on Codex CLI, and the harness-emulation rationale (the page is JS-rendered, so I extracted its text through a proxy; the direct fetch returned 200 with only the title)
-- https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-08
-- https://api.github.com/repos/openinterpreter/openinterpreter/releases/latest - rust-v0.0.71, published 2026-12-07
+- https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-12, the base commit re-read at 90b9cdaa (a288a05d at the 2026-12-08 reading)
+- https://api.github.com/repos/openinterpreter/openinterpreter/releases/latest - rust-v0.0.71, published 2026-12-07 (re-read 2026-12-12 through the authenticated API, still the newest)
 - https://pypi.org/pypi/open-interpreter/json - the legacy Python line: 0.4.3, 130 releases, last upload 2024-10-26
 - https://hn.algolia.com/api/v1/items/37315866 - the Show HN of 2023-08-30, 82 points, the original CodeLlama terminal CLI
 - https://hn.algolia.com/api/v1/items/38242343 - the 2023-11-12 thread, 117 points, carrying the early local-execution skepticism
