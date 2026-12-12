@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -29,7 +29,7 @@ As of 2026-12-01 the train stands at v1.4.284 (2026-11-30, mobile project setup 
 As of 2026-12-03 the train stands at v1.4.287 (2026-12-02, the opt-in Antigravity usage meter restored, faster startup, and mobile polish) after v1.4.285 and v1.4.286 (both 2026-12-01, a native file watcher with MCP support, then a workspace sidebar hover fix and smarter bots), per the GitHub releases feed.
 As of 2026-12-05 the train stands at v1.4.291 (2026-12-05, replies to one chat message, larger chat text, redesigned agent pickers, and bots that reassign items and stay quiet in Home chats) after v1.4.288 and v1.4.290 (both 2026-12-04, GitHub Copilot in native chat with Build and Plan modes, Send-all for queued messages, and DeepSeek balance tracking in the later one), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v1.4.294 (2026-12-07, fixes and polish, the third release of the day after v1.4.292 and v1.4.293).
-As of 2026-12-10 the latest release is v1.4.304 (2026-12-10, automatic account switching for Codex and Antigravity terminals, bots on their own model, and default hosts for worktrees) after v1.4.300 (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
+As of 2026-12-12 the latest release is v1.4.307 (2026-12-12, Orca at home on Linux with a system tray and unread badge, MCP Apps in chat, and site logins from the browser) after v1.4.304 (2026-12-10), per the GitHub releases feed.
 
 As of 2026-12-09 Orca's release line stands at v1.4.300 (2026-12-09), per the GitHub releases feed.
 <picture>
@@ -113,6 +113,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.4.300 (2026-12-09).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v1.4.304 (2026-12-10, automatic account switching for Codex and Antigravity terminals) and repaired the Status prose the 2026-12-09 refresh left at v1.4.294.
 
+- 2026-12-12 - Volatile refresh: recorded the release line advancing to v1.4.307 (2026-12-12, Orca on Linux with a system tray and MCP Apps in chat).
 ## See also
 
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the tracker that already named Orca the open-source ADE with the widest feature surface

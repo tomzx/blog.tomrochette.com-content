@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -37,7 +37,7 @@ The repository was first published as `davidondrej/cloudroom-core`, the path the
 **The independent record is one 2-point Hacker News story with a single comment (the submitter's own launch video link, 2026-10-17) and one third-party review that stress-tests the founder's claims and found no outside test of them.**
 The home page's own headline metric, that the typical user makes 84 percent more GitHub contributions in their four weeks with Cloudroom, is the vendor's measurement.
 
-As of 2026-12-09 Cloudroom's release line stands at gui-v195 and core-v0.1.152 (both 2026-12-08), per the GitHub releases feed.
+As of 2026-12-12 Cloudroom's release line stands at gui-v200 (2026-12-11, GPT 6.3 Astra working in Cloud threads on Apple Silicon Macs, Linux x64, and Windows x64), per the GitHub releases feed.
 As of 2026-12-11 the release line stands at gui-v198 (2026-12-10, cloud threads reconnecting right away and skills from the person's claude.ai syncing in), past gui-v195, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
@@ -114,6 +114,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-09 - Pricing re-read per the coordinator handoff: the tiers stand as cut on 2026-12-03 (Free 1,000 credits, Pro 55,000 plus 10 percent, Super 180,000 plus 20 percent, Ultra 650,000 plus 30 percent, Business listed without a price), and the matrix price cell's as-of moved to 2026-12-09.
 - 2026-12-11 - Volatile refresh: recorded the gui line running to gui-v198 (2026-12-10) past gui-v195.
 
+- 2026-12-12 - Volatile refresh: recorded the gui line at gui-v200 (2026-12-11, GPT 6.3 Astra in Cloud threads), with the head sentence brought level with it.
 ## See also
 
 - [Conductor](../conductor/index.md) - the closed Mac app Cloudroom's own comparison table names first, with cloud agents on a paid plan

@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Apache-2.0 except for third-party components that keep their own licenses (a pre
 Young and fast: about 20.9k stars (20,928) as of 2026-10-15, 2.5k forks, and 1,291 open issues and PRs, created 2025-10-13, with more than 6,100 commits on main (GitHub API, as of 2026-12-01, pushed 2026-12-01).
 
 As of 2026-12-09 Paseo's release line stands at v0.20.3 (2026-12-09), per the GitHub releases feed.
-As of 2026-12-11 the release line stands at v0.21.0 (2026-12-11, a redesigned mobile sidebar scrolling as one list with larger floating capsule controls), per the GitHub releases feed.
+As of 2026-12-12 the release line stands at v0.21.1 (2026-12-11, a fix for Desktop and the local CLI rejecting the daemon password on non-loopback addresses), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&legend=top-left" />
@@ -124,6 +124,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.20.3 (2026-12-09).
 - 2026-12-11 - Volatile refresh: recorded v0.21.0 (2026-12-11, the redesigned mobile sidebar) as the release head.
 
+- 2026-12-12 - Volatile refresh: recorded v0.21.1 (2026-12-11, the daemon-password fix for non-loopback addresses) as the release head.
 ## See also
 
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the mid-2026 landscape piece that named Paseo the privacy-first leader

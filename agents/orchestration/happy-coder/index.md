@@ -1,7 +1,7 @@
 ---
 title: Happy Coder
 created: 2026-09-06
-updated: 2026-11-27
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile, claude-code, codex]
 readability: 3
@@ -35,6 +35,7 @@ cli-1.2.5 reached stable on 2026-09-22, following cli-1.2.4 (2026-09-13) and the
 Its August 2025 Show HN drew only 30 points, so the star count is bottom-up adoption rather than press traction.
 For scale, Paseo, the category's other mobile-first entrant, reports about 19.5k stars against Happy's 24.0k.
 
+Re-fetched 2026-12-12, main pushed 2026-12-12 with cli-1.2.5 still the last stable (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - Installs as a drop-in: `npm install -g happy`, then run `happy claude` or `happy codex` instead of the plain command.
@@ -82,6 +83,7 @@ Not for multi-provider orchestration, worktree isolation, or Windows and Linux d
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, the cli-1.2.6 beta train still the latest tags; main's unreleased batch recorded (iOS sidebar drag to reorder and swipe to archive, authenticated daemon control before credential changes, failed RPC decryption rejected, stale daemon ownership recovered).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new release on the train the note follows; main's unreleased batch recorded (Android Pipelines moved into a feature plugin installable from the Plugins page, feature plugins grouped under Features).
 
+- 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, cli-1.2.5 still the last stable, no factual drift.
 ## See also
 
 - [Paseo](../paseo/index.md) - the daemon-based rival that actually contests the mobile slot

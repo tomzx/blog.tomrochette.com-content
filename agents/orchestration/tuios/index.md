@@ -1,7 +1,7 @@
 ---
 title: tuios
 created: 2026-10-28
-updated: 2026-11-27
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, go, worktrees]
 readability: 3
@@ -33,6 +33,7 @@ Install paths cover Homebrew, AUR, Nix (including nixpkgs), an install script, a
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Gaurav-Gosain/tuios&type=date&legend=top-left" />
 </picture>
 
+Re-fetched 2026-12-12, main pushed 2026-12-12 with v0.13.3 (2026-11-16) still the latest release (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - The deepest agent-state integration in the terminal family: five detection tiers (hook, OSC 7501, herdr protocol, screen rules, process) and an `unknown` state that refuses to call a silent pane idle.
@@ -72,6 +73,7 @@ Not for GUI-first teams, and not for anyone whose threat model needs sandboxed i
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v0.13.3 still the latest release; main's unreleased batch recorded (the sim daemon no longer reloading XDG paths, scratch panes counted and named in tuios ls).
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.13.3 still the latest release, the push date refreshed to 2026-11-27, main's unreleased batch recorded (git marks, changes, and review in the Files view, named holds that every session of a daemon sees, a crew skill topic for the state a lead keeps).
 
+- 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, v0.13.3 (2026-11-16) still the latest release, no factual drift.
 ## See also
 
 - [herdr](../herdr/index.md) - the terminal-runtime member whose socket protocol tuios answers.

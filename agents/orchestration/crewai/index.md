@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -30,7 +30,7 @@ As of 2026-12-05 1.15.49 (2026-12-03, state tools offered only when the agent ma
 The company raised $18M across seed and Series A in October 2024, led by Insight Partners and boldstart ventures, with Andrew Ng and HubSpot co-founder Dharmesh Shah as angels (SiliconANGLE).
 Company claims include 65 percent of the Fortune 500 using the platform (the pricing page as of 2026-10-11, up from roughly half at the September baseline) and 10 million+ agents executed monthly; I could not independently verify either number.
 
-As of 2026-12-09 CrewAI's release line stands at 1.15.51 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-12 CrewAI's release line stands at 1.15.52 (2026-12-11, conversational agents and agent projects graduated out of experimental), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />
@@ -98,6 +98,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-05 - Volatile refresh: recorded 1.15.49 (2026-12-03) and 1.15.50 (2026-12-04, the approval stand-in and the transformers security floor) as the latest releases.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.15.51 (2026-12-08).
 
+- 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.15.52 (2026-12-11, conversational agents and agent projects out of experimental).
 ## See also
 
 - [AutoGen](../autogen/index.md) - the maintenance-mode framework CrewAI displaced in mindshare

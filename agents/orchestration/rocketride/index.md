@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -24,7 +24,7 @@ Coding agents drive it rather than run under it: the engine serves an MCP endpoi
 
 **Active, nine and a half months old, with a star count near 20k and an independent record close to empty.**
 19,989 stars, 8,661 forks, and 596 open issues as of 2026-11-25 (GitHub API), with the repository created 2026-02-11 and its default branch, develop, pushed 2026-11-24.
-The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), and v3.6.0 (2026-11-04), with server-v3.6.0-prerelease, last re-cut 2026-12-04, beside prereleases of the VS Code extension and the Python, TypeScript, and MCP clients.
+The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), v3.6.0 (2026-11-04), and server-v3.7.0 (2026-12-11, a Linux-only Sanitize build configuration pairing ASan and UBSan with an opt-in sanitizer CI job), with server-v3.6.0-prerelease, last re-cut 2026-12-04, beside prereleases of the VS Code extension and the Python, TypeScript, and MCP clients.
 GitHub's releases/latest endpoint keys a different package than the server, so the server train is the line this note follows.
 The Python client reached 1.6.0 on PyPI on 2026-11-05.
 
@@ -51,7 +51,7 @@ I found no critical or skeptical coverage, and that absence is the signal: nothi
 - It does not drive coding agents, it is driven by them, and it has no worktree, review, or supervision surface for parallel coding sessions, so it is not a session orchestrator.
 - GOVERNANCE.md describes maintainers and a project lead, while a March 2026 comment on HN that speaks as a builder promised independent governance by a non-profit foundation in mid-2026; the document I fetched names no foundation in its roles or decision sections.
 - The hosted tier is opaque: RocketRide Cloud is announced as live, but its page serves the home page's text with no price or tier, to a plain fetch or a browser render (2026-12-05).
-- 596 open issues, and a prerelease tagged with the same number as the current stable (server-v3.6.0-prerelease after server-v3.6.0), make the release line harder to read than the monthly cadence suggests.
+- 596 open issues, and a prerelease left under the stable head it once matched (server-v3.6.0-prerelease under server-v3.7.0), make the release line harder to read than the monthly cadence suggests.
 
 ## Pricing
 
@@ -77,6 +77,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by the five v1.6.0 prerelease tags (2026-12-04, server-v3.6.0-prerelease re-published that day after 2026-11-24) with client-typescript-v1.6.0 the last stable, pull request 412 still merged, and develop pushed 2026-12-07.
 - 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by the 2026-12-04 prerelease tags with client-typescript-v1.6.0 the last stable, develop shows no commit since 2026-12-07 while the repository pushed 2026-12-09, and RocketRide Cloud still shows no price or tier.
 
+- 2026-12-12 - Volatile refresh: recorded the server train advancing to server-v3.7.0 (2026-12-11), past the v3.6.0 stable the prerelease tags had matched.
 ## See also
 
 - [Omnigent](../../harnesses/omnigent/index.md) - the coding-harness meta-harness RocketRide shares a label with

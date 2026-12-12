@@ -1,7 +1,7 @@
 ---
 title: AutoGen
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, microsoft]
 readability: 3
@@ -39,6 +39,7 @@ The 2026-11-12 push confirms the archive statement stands: the README still carr
 Microsoft ships a migration guide on Learn, and the README also still carries the v0.2-to-v0.4 migration path, a reminder that this project already survived one breaking rewrite.
 The successor is production-ready per the README, which calls MAF 1.0 stable with long-term support and A2A plus MCP interoperability.
 
+Re-fetched 2026-12-12, the repository returned: microsoft/agent-framework answers again, MIT, 300 stars as of 2026-12-12 (a reset count against the 14.1k it showed before going dark), python-1.27.0 and dotnet-1.29.0 released 2026-12-08, and a push on 2026-12-12, so the successor's canonical home resolves again (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - **Conversation as the coordination primitive was the right abstraction for research**, and it made multi-agent experimentation accessible to thousands of teams that could not write their own message loop.
@@ -82,6 +83,7 @@ My disagreeable claim: conversation-first multi-agent programming, the pattern A
 - 2026-11-21 - Rotation re-verification (every cited URL re-fetched: the archived README, releases, docs, PyPI at 0.7.5 MIT, the migration guide, and all three HN threads); the archive declaration stands, and the successor microsoft/agent-framework repository went 404 with no redirect (satellite repos live, the Go port still naming it upstream, Learn docs serving 200), recorded in Status.
 - 2026-11-29 - Rotation re-verification (every cited URL re-fetched; the successor API 404 re-confirmed and its reference marked preflight-allowed): the archive declaration and the un-archival record stand, the repository still pushed 2026-11-12 with python-v0.7.5 the latest release.
 
+- 2026-12-12 - Rotation re-verified, every cited URL re-fetched live (the repo APIs behind the shared unauthenticated limit re-read through gh api); the 2026-11-21 reopen trigger met, microsoft/agent-framework back with 300 stars (a reset count), MIT, and 2026-12-08 releases on both trains, the archived-and-dead record on AutoGen itself unchanged.
 ## See also
 
 - [MetaGPT](../metagpt/index.md) - the other museum-piece multi-agent framework from the same wave

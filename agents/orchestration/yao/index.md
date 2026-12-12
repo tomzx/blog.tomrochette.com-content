@@ -1,7 +1,7 @@
 ---
 title: Yao
 created: 2026-10-06
-updated: 2026-11-27
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, agent-workspaces, self-hosted]
 readability: 3
@@ -35,6 +35,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-26, v1.0.0 still 
 The release line reached v1.0.0 on 2026-10-13, the engine's first stable major: the train had moved roughly weekly since summer 2026 through v1.0.0-rc26 (2026-10-05) after five years of pre-1.0 releases, so the stable gate fell to a routine two-pull changelog rather than a launch.
 The only HN story remains the 2-point, zero-comment 2022 launch of the low-code era, and I found no independent coverage of the agent pivot this run, which is the adoption signal to weigh against the star count.
 
+Re-fetched 2026-12-12, the repository pushed 2026-12-06 with v1.0.0 (2026-10-13) still the latest stable and a nightly tag beyond it heading the releases list (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - The cross-device spread (desktop, Android, browser, API) is rare in a category that is mostly one desktop app or one terminal TUI.
@@ -75,6 +76,7 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched and live (repo, license, README, releases, site, both integration posts, HN thread); claims hold, v1.0.0 still the newest stable tag, with Tao account-billing and invitation commits unreleased on the default branch since the 2026-11-15 verification.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.0 still the latest release; main's unreleased batch recorded (cloud worker loop panics contained and the worker recovered when the app database closes).
 
+- 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06, v1.0.0 still the latest stable, no factual drift.
 ## See also
 
 - [DeepSeek Harness](../../harnesses/deepseek-harness/index.md) - the harness Yao integrates first-party

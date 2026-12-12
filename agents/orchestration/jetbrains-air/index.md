@@ -1,7 +1,7 @@
 ---
 title: JetBrains Air
 created: 2026-09-12
-updated: 2026-11-29
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, jetbrains, agentic-development-environment]
 readability: 3
@@ -84,6 +84,7 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (air.dev and its redirect to jetbrains.com/air, the help-site changelog and four help pages, the launch post, the HN search and thread); no new verifiable release, 262.834.41 (2026-09-11) remains the last.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live, no factual drift.
 
+- 2026-12-12 - Rotation re-verified: the five help pages and the launch post re-fetched live; the help-site changelog now runs weekly console entries through December 6, 2026 still carrying no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release, no factual drift.
 ## See also
 
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the mid-2026 landscape piece whose incumbent-leader analysis is JetBrains Air

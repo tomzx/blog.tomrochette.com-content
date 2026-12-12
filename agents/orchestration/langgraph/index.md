@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -25,7 +25,7 @@ LangGraph shows up in eight other section articles (this category's feature matr
 
 Active and enormous: 43,293 stars, 7,364 forks, and 100+ contributors as of 2026-10-15, with the repository created in August 2023.
 
-As of 2026-12-10 LangGraph's release line stands at 1.3.1 (2026-12-10, performance fixes: already-stamped message writes are no longer copied and a message ID index holds across supersteps), per the GitHub releases feed.
+As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />
@@ -102,6 +102,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to 1.3.1 (2026-12-10, message-write and superstep index performance fixes).
 - 2026-12-11 - Volatile refresh: recorded the CLI line at cli==0.5.1 (2026-12-11), now the release feed's head.
 
+- 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.3.3 (2026-12-12, v3 event streaming deprecated).
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

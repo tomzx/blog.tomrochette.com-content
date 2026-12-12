@@ -1,7 +1,7 @@
 ---
 title: Buzz
 created: 2026-10-02
-updated: 2026-11-27
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, communication, nostr, self-hosted]
 readability: 3
@@ -35,6 +35,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-26, desktop v0.5.
 **The caveat is that the star count tracks Block's name and the anti-Platform story, not field deployments: I found no independent HN thread and the public documentation lives in the repo's vision essays rather than operator guides.**
 The single-relay design is upfront about its trade: one event log, no federation, no gossip.
 
+Re-fetched 2026-12-12, the repository pushed 2026-12-12 with main's head commit 2026-12-11, and desktop-v0.5.30 (2026-11-14) still the last release (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - The signed-event foundation gives you chat, audit, and automation triggers from one event log, with new features as new event kinds that cannot break old clients.
@@ -81,6 +82,7 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, desktop-v0.5.30 still the latest release; main's unreleased batch recorded (Android enrollment retryable across push replay races, an age restriction applied to Android push wakes, nip-fi disconnects scoped to tokens issued through revoke_through).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, desktop v0.5.30 still the latest release; main's unreleased batch recorded (canvas set guarded with --expected, the iOS error for a channel that was not created, relay call-site stacks trimmed).
 
+- 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-12 (main 2026-12-11), desktop-v0.5.30 (2026-11-14) still the last release, no factual drift.
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

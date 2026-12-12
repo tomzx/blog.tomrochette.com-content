@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -26,7 +26,7 @@ Eight contributors, with the top two accounting for nearly all commits (about 1,
 No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the independent record is one third-party hands-on review (Open-Launch, 2026-11-11), and the rest is the vendor's own blog, a vendor dev.to account, directories, and social posts.
 
 As of 2026-12-10 Alook's release line stands at v0.1.90 (2026-12-10), per the GitHub releases feed.
-As of 2026-12-11 the line stands at v0.1.91 (2026-12-11, bug fixes: MiniMax M4 priced in usage estimates and the daemon resolving the sibling npm package for self-update), per the GitHub releases feed.
+As of 2026-12-12 the line stands at v0.1.92 (2026-12-11, bug fixes: a stale page-host cron trigger cleared and R2 attachment downloads hardened), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
@@ -85,6 +85,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v0.1.90 (2026-12-10).
 - 2026-12-11 - Volatile refresh: recorded v0.1.91 (2026-12-11) at the head of the release line.
 
+- 2026-12-12 - Volatile refresh: recorded v0.1.92 (2026-12-11) at the head of the release line.
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

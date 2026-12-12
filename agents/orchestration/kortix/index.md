@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -30,7 +30,7 @@ The stack is TypeScript with a `dev` default branch, the license is Elastic Lice
 
 Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-11-25 (agents signing in to websites with a login the person fills in and the sandbox browser types, dictation on web, desktop, and mobile billed per second of audio in credits, artifact folders, stateless sandboxes the default on every deployment, and Kortix in Chrome and Network-Enforced Secrets on in every workspace) after v0.16.4 on 2026-11-22 (Kortix in Chrome public on the Chrome Web Store, configuration commits naming their author) after v0.16.2 (2026-11-20), v0.16.1 (2026-11-19), and v0.16.0 (2026-11-18), with the default branch pushed 2026-11-27 (GitHub API, as of 2026-11-25).
 As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
-As of 2026-12-11 the train has run to v0.18.6 (2026-12-10, a fix restoring the Access > Agents and Kortix API settings pages that hung loading in workspaces whose built-in Kortix connector was broken), the 0.17.x and 0.18.x releases having run past the v0.16.9 last recorded here, per the GitHub releases feed.
+As of 2026-12-12 the train has run to v0.18.7 (2026-12-11, one file browser across files, users, drives, and repos, with session cloud computers resizable through the CLI, SDK, or API), the 0.17.x and 0.18.x releases having run past the v0.16.9 last recorded here, per the GitHub releases feed.
 As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
 As of 2026-12-05 the train has left 0.16.x, with v0.16.12 (2026-12-03) landing after v0.16.10 and then v0.17.0 (2026-12-04, Kortix Bot teammates with one shared chat per bot in early access, every trigger recast as an event with its own Events page, and one library for apps and artifacts) and v0.17.1 (2026-12-05, a managed workspace repository movable to your own GitHub, GitLab, or Bitbucket account with its history, reverting a merged change request, and spend shown per member and model), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.18.1 (2026-12-06, a security fix letting the master key rotate without losing stored credentials, tokens, session secret handles, or running Apps).
@@ -114,6 +114,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-10 - Volatile refresh: recorded the train advancing to v0.18.3 (2026-12-10, connectors per agent) after v0.18.2 (2026-12-07), and repaired the Status prose the matrix cell had run ahead of.
 - 2026-12-11 - Volatile refresh: recorded the train at v0.18.6 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
 
+- 2026-12-12 - Volatile refresh: recorded the train at v0.18.7 (2026-12-11, one file browser and CLI-resizable session computers).
 ## See also
 
 - [Dify](../dify/index.md) - the platform-tier precedent with the friendlier license and a visual builder instead of swarm sessions
