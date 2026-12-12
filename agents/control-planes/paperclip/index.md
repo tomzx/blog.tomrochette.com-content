@@ -1,7 +1,7 @@
 ---
 title: Paperclip
 created: 2026-08-27
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, agent-operations, multi-agent, open-source, governance, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Any agent that can receive a heartbeat is hirable, OpenClaw, Claude Code, Codex,
 ## Status
 
 Active at extreme velocity.
-101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,564 open issues and pull requests (4,193 issues and 2,371 pull requests by the search API) and the latest push on 2026-12-11 as of 2026-12-11, latest release v2026.1207.0 (released 2026-12-07, published 2026-12-08, 465 commits promoted from the 2026.1203.0 beta; the headline a headless way to run a board: the paperclipai package now also installs a pc command and a paperclipai/sdk export, with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas, all usable from the CLI, the API, and the public interface), after v2026.1202.0 (released 2026-12-02, published 2026-12-03, 1,222 commits promoted from the 2026.1120.0 beta), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
+101,570 stars and 17,038 forks as of 2026-10-18 since creation on 2026-03-02, with 6,609 open issues and pull requests (4,220 issues and 2,389 pull requests by the search API) and the latest push on 2026-12-12 as of 2026-12-12 (a loopback SSH tunnel for paperclip-runnerd runner connections, #24624, beside fixes resolving registered PR artifacts at completion, #24633, and answering malformed multipart bodies with 400 instead of a crash, #24625), latest release v2026.1207.0 (released 2026-12-07, published 2026-12-08, 465 commits promoted from the 2026.1203.0 beta; the headline a headless way to run a board: the paperclipai package now also installs a pc command and a paperclipai/sdk export, with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas, all usable from the CLI, the API, and the public interface), after v2026.1202.0 (released 2026-12-02, published 2026-12-03, 1,222 commits promoted from the 2026.1120.0 beta), date-versioned, cloud deployments in waitlist with multi-tenant isolation already shipped per the roadmap.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paperclipai/paperclip&type=date&theme=dark&legend=top-left" />

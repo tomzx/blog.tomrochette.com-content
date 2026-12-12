@@ -1,7 +1,7 @@
 ---
 title: arifOS
 created: 2026-10-16
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The maintainer positions it as the layer between "agent wants to act" and "actio
 
 ## Status
 
-Active and early: 54 stars and 9 forks as of 2026-10-18, with 5 open issues and pull requests (2 issues and 3 pull requests by the search API) as of 2026-12-11 and the latest push on 2026-12-11 landing the default branch's newest commit, 2026-12-11 (a tools_sot.yaml regeneration landing arif_init challenge mode, after the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate), created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
+Active and early: 54 stars and 9 forks as of 2026-10-18, with 6 open issues and pull requests (2 issues and 4 pull requests by the search API) as of 2026-12-12 and the latest push on 2026-12-12 landing the README's 9-tool wire count (the canonical 8 verbs plus the declared coordination tool, measured 2026-12-12) beside the #1071 audit-zen merge and a uv 0.7.22 lock regeneration, after the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode and the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-12-07 - No release past v2026.10.17; the default branch pushed 2026-12-07, its newest commit a babel dependency bump (#1052), and the open counters read 14 issues and pull requests, 6 of them issues.
 - 2026-12-10 - Volatile refresh with README drift: the 2026-11-29 governance-theatre section (6,735 governed events, 20 carrying consequence measurements, the near-zero link the floors do not cover) was reworked off the README by the 2026-12-09 commit and replaced by a 2026-12-08 Consequence inheritance section recording counterfactual pairs with a derived decision_effect taxonomy that still concedes BUILT_UNPROVEN; the generated self-measurement block now reads a @2026-11-21T06:06:38Z stamp, older than the 2026-11-22T23:43Z reading of 2026-12-07 with the conclusions unchanged; the default branch moved to a 2026-12-09 single-public-tool-list commit; the counters dropped to 2 open issues and 3 open pull requests.
 - 2026-12-11 - Volatile refresh with README drift: the Consequence inheritance section is gone from the README by the 2026-12-11 re-fetch (the branch policy names a 2026-12-10 housekeeping run and a pre-zen-20261210 tag), its figures keeping their 2026-12-07 full read, with the What is not yet proven section carrying the unproven concessions and the self-measurement block holding the same @2026-11-21T06:06:38Z stamp; the newest default-branch commit moved to the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode; counters unchanged (2 open issues, 3 open pull requests).
+- 2026-12-12 - Volatile refresh with README drift: the README now states a 9-tool wire count (the canonical 8 verbs plus the declared coordination tool, measured 2026-12-12, parsed by the tool-surface parity gate) beside an audit-zen section merge (#1071) and a uv 0.7.22 lock regeneration; the counters moved to 6 open issues and pull requests, 4 of them pull requests.
 
 ## See also
 

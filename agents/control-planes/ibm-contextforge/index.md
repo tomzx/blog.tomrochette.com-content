@@ -1,7 +1,7 @@
 ---
 title: IBM ContextForge
 created: 2026-10-11
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025
 
 ## Status
 
-Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,114 open issues and pull requests (797 issues and 317 pull requests by the search API) as of 2026-12-10 and the default branch's newest commit on 2026-12-09 (the v1.1.3 release merge, #7883, after the 2026-12-08 fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.3 (2026-12-09: A2A Agent Card refresh gaining pending, apply, and reject steps, role management gated behind an admin.user_management permission, restricted tokens barred from platform administration, tools bound to a gateway now requiring gateway ownership, and API token lifecycle rules hardened) published on GitHub and PyPI in step at 1.1.3, following v1.1.2 (2026-11-25) and v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
+Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,100 open issues and pull requests (795 issues and 305 pull requests by the search API) as of 2026-12-12 and the default branch's newest commit on 2026-12-11 (internal merges #7908 and #7804 and the fix reporting A2A agent reachability from observed calls, #7751, after the 2026-12-09 v1.1.3 release merge, #7883, and the 2026-12-08 fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.3 (2026-12-09: A2A Agent Card refresh gaining pending, apply, and reject steps, role management gated behind an admin.user_management permission, restricted tokens barred from platform administration, tools bound to a gateway now requiring gateway ownership, and API token lifecycle rules hardened) published on GitHub and PyPI in step at 1.1.3, following v1.1.2 (2026-11-25) and v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
 v1.1.0 moves MCP protocol negotiation to the modern protocol by default, ships a redesigned web UI, federated completions, catalog pagination, and MCP Origin/Host transport security enforcement, consolidating 69 pull requests; v1.1.1 adds token exchange delegation with Admin UI support, CEL tool validation policies, A2A /v1 task and agent card routes, and upstream progress plus security hardening; v1.1.2 covers 78 pull requests: MCP `subscriptions/listen` streams for catalog and resource changes, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing for gateway and REST tool requests, Redis Cluster support, tool response filters moved to CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation.
 
 <picture>

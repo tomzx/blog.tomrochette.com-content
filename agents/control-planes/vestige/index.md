@@ -1,7 +1,7 @@
 ---
 title: Vestige
 created: 2026-10-17
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, memory, open-source, llm=glm-5.4]
 readability: 3
@@ -29,7 +29,7 @@ The single-maintainer paid tier, Vestige Operator, is a closed archive sold once
 
 ## Status
 
-Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 27 open issues and no open pull requests as of 2026-12-10 (3 as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further, 235 as of 2026-11-15), created 2026-01-25, with v7.2.1 (2026-12-10, forensic hardening unifying the four gates across embedded quote and backslash breakouts and invisible-Unicode smuggling, beside Strata checkpoint crash-recovery fixes) the latest tagged release after v7.2.0 (2026-12-09: mandatory DecisionWhy rationale with offline counterfactual blocking against previously rejected alternatives, nine external-audit bypasses closed with SubagentStop quarantine wired across the 24 runtime adapters, zero-nudge hard gates, and an optional loopback-only Vestige-SEED v3.0 guard provider, beside the Gendlin Focusing loop and Pantheon chassis naming), after v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades), and the default branch's latest commit on 2026-12-10 (the v7.2.1 release prep).
+Active and fast-moving: 651 stars and 72 forks as of 2026-10-18, with 46 open issues and no open pull requests as of 2026-12-12 (27 as of 2026-12-10, 3 as of 2026-12-05 after the maintainer mass-closed its own wave-tracking issues on 2026-11-18 and cleaned up further, 235 as of 2026-11-15), created 2026-01-25, with v7.2.1 (2026-12-10, forensic hardening unifying the four gates across embedded quote and backslash breakouts and invisible-Unicode smuggling, beside Strata checkpoint crash-recovery fixes) the latest tagged release after v7.2.0 (2026-12-09: mandatory DecisionWhy rationale with offline counterfactual blocking against previously rejected alternatives, nine external-audit bypasses closed with SubagentStop quarantine wired across the 24 runtime adapters, zero-nudge hard gates, and an optional loopback-only Vestige-SEED v3.0 guard provider, beside the Gendlin Focusing loop and Pantheon chassis naming), after v7.1.1 (2026-12-03, packaging the active O(1) memory-compiled rule engine of PR #864, Iron Wall lint hardening, and frontier local retrieval upgrades), and the default branch's latest commit on 2026-12-12 (the packaging unblock for the v7.2.1 installers, GHCR OCI images, PyPI wheels, and the MCP Registry, #911, after the v7.2.1 release prep of 2026-12-10).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=samvallad33/vestige&type=date&theme=dark&legend=top-left" />

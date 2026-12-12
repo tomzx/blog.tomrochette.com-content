@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 3 open issues and no open pull requests by the search API as of 2026-12-11, created 2025-12-25, pushed 2026-12-11 on the default branch, and v2.9.5 (2026-12-11, restoring the Antigravity CLI tool calls that hook --agy-cli denied with analysis.failed-closed in conversations with no project open) the newest release after v2.9.4 (2026-12-10, a faster guard evaluation caching each filesystem path once per decision with decisions unchanged), v2.9.3 (2026-12-10, gate-gap closures: wildcard operands now judged like their literal spellings so reads like cat ~/.ssh/id_* are blocked instead of allowed, and a recursive home-path delete carrying a quote, escape, or brace after the tilde blocked, beside three false blocks fixed on PowerShell member access and interpreter heredocs), v2.9.2 (2026-12-08, two more false positives cleared: inline Node and Python code that merely names a file in backticks no longer blocked by that file's prose, and a large tool input no longer denied as a command-analysis failure), and the v2.9.1 patch of 2026-12-03, npm in step at 2.9.5).
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 4 open issues and no open pull requests by the search API as of 2026-12-12, created 2025-12-25, pushed 2026-12-12 on the default branch, and v2.9.6 (2026-12-12, heredoc bodies behind uv run options such as --locked or --project now analyzed as the interpreter's program instead of as shell text) the newest release after v2.9.5 (2026-12-11, restoring the Antigravity CLI tool calls that hook --agy-cli denied with analysis.failed-closed in conversations with no project open) the newest release after v2.9.4 (2026-12-10, a faster guard evaluation caching each filesystem path once per decision with decisions unchanged), v2.9.3 (2026-12-10, gate-gap closures: wildcard operands now judged like their literal spellings so reads like cat ~/.ssh/id_* are blocked instead of allowed, and a recursive home-path delete carrying a quote, escape, or brace after the tilde blocked, beside three false blocks fixed on PowerShell member access and interpreter heredocs), v2.9.2 (2026-12-08, two more false positives cleared: inline Node and Python code that merely names a file in backticks no longer blocked by that file's prose, and a large tool input no longer denied as a command-analysis failure), and the v2.9.1 patch of 2026-12-03, npm in step at 2.9.6).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 3 o
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&legend=top-left" />
 </picture>
 
-The npm package (`cc-safety-net`) is at 2.9.5 as of 2026-12-11, first published 2026-01-03 and last published 2026-12-11, so the release cadence is measured in days.
+The npm package (`cc-safety-net`) is at 2.9.6 as of 2026-12-12, first published 2026-01-03 and last published 2026-12-12, so the release cadence is measured in days.
 **A Hacker News search returns zero threads as of 2026-10-07, so ten months of growth came through npm and GitHub alone, and the missing community footprint means the security claims have no public adversarial review I could find.**
 
 ## Strengths

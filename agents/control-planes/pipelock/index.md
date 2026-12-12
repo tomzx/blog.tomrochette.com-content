@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 4 open issues and pull requests (3 issues and 1 pull request by the search API) as of 2026-12-11, 12 contributors, created 2026-02-08, pushed 2026-12-11 (its newest default-branch commits dated 2026-12-10 retiring the external prompt-injection checkers, #2401, and keeping refusals neutral while reporting effective settings, #2400, after the 2026-12-09 egress_proxy parent and MCP --child-proxy helper, #2398, the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 8 open issues and pull requests (4 issues and 4 pull requests by the search API) as of 2026-12-12, 12 contributors, created 2026-02-08, pushed 2026-12-12 (its newest default-branch commits of 2026-12-12 preserving existing pre-push hooks during concurrent installs, #2409, and reusing byte-pair indexes across response pattern passes, #2411, after the 2026-12-10 commits retiring the external prompt-injection checkers, #2401, and keeping refusals neutral while reporting effective settings, #2400, after the 2026-12-09 egress_proxy parent and MCP --child-proxy helper, #2398, the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />
