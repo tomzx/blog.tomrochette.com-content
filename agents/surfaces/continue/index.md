@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -85,6 +85,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-12-04 - Volatile re-verification on the pushed signal, metadata-only: pushed_at reads 2026-12-03 while the default branch's latest commit still sits at 2026-07-21, so the read-only notice and Apache-2.0 field stand with no product movement.
 - 2026-12-05 - Rotation re-verification with every cited URL answering live: the homepage still reads "Continue was acquired by Cursor", the README notice that the repository is no longer actively maintained and is read-only still stands, and the acquisition thread still reads 10 points; the marketplace counter refreshed to 4,661,488 installs on the item page (the gallery API reading 4,660,467 with a 3.14 average over 199 ratings and 2.1.0 of June 19 the last publish); pushed_at reads December 3, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
 - 2026-12-09 - Volatile re-verification on the pushed signal: pushed_at reads December 8, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
+- 2026-12-12 - Rotation re-verification, all cited URLs re-fetched live: the acquisition notice, the read-only repository (pushed_at reading December 9, 2026, metadata pushes continuing, Apache-2.0 field live, not archived), the frozen docs, and both threads stand, the acquisition thread up to 13 points and the funeral thread at 4 points; the marketplace counter refreshed to 4,691,175 installs with the gallery API again reading a 3.14 average over 199 ratings, so the 3.2 rating stands dated 2026-10-27; the dead record stands.
 
 ## See also
 
@@ -97,9 +98,9 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 
 - https://www.continue.dev/ - the acquisition notice and FAQ
 - https://github.com/continuedev/continue - README: read-only, final 2.1.0, telemetry and auth removed
-- https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing), re-fetched again 2026-11-29 (pushed November 28, not archived, the default branch's latest commit still 2026-07-21)
-- https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread, re-verified 2026-10-16
-- https://news.ycombinator.com/item?id=49398366 - the August 2026 "dead, alternatives?" thread, re-verified 2026-10-16
+- https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing), re-fetched again 2026-11-29 (pushed November 28, not archived, the default branch's latest commit still 2026-07-21), re-fetched again 2026-12-12 (pushed December 9, not archived, Apache-2.0 live)
+- https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread, re-verified 2026-10-16, re-read 2026-12-12 at 13 points
+- https://news.ycombinator.com/item?id=49398366 - the August 2026 "dead, alternatives?" thread, re-verified 2026-10-16, re-read 2026-12-12 at 4 points
 - https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-12-05
 - https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), re-verified 2026-12-05
 - https://docs.continue.dev/customize/rules - the rules system: rules managed in `.continue/rules`, with no AGENTS.md support documented, re-verified 2026-12-05

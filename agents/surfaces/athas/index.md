@@ -1,7 +1,7 @@
 ---
 title: Athas
 created: 2026-12-04
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
 readability: 3
@@ -32,7 +32,7 @@ The AGPL-3.0 license comes with a Contributor License and Feedback Agreement tha
 
 **Active on a fast train, with a native rewrite ten days old and no independent coverage.**
 The repository was created 2025-06-21 and shows 3,313 stars and 274 forks as of 2026-12-04, with 93 releases of which 44 are stable, 57 contributors listed, and 14 open issues.
-The latest stable is v0.20.0 (December 1, 2026) above v0.19.1 (November 26) and the rewrite release v0.19.0 (November 24), whose notes carry the details while the two later entries are title-only lines.
+The latest stable is v0.21.1 (December 12, search across sessions and project files with a Sessions, Files, or All scope and archived conversations in the Sessions menu, a usage breakdown behind the composer's progress ring, and an integrations catalog of MCP servers, sandboxes, agents, and apps) above v0.21.0 (December 9, released as the native GPUI Athas with a Windows repair batch of background git and the helpers no longer opening console windows, Node.js discovery on Windows, and a fix for the crash on the launch after an unfinished one, plus editor work from wrappingIndent and merge-conflict lenses to splits editing one document, Cursor joining the startable agents, and a LiteLLM proxy as a provider of its own) above v0.20.0 (December 1, 2026) above v0.19.1 (November 26) and the rewrite release v0.19.0 (November 24), whose notes carry the details while the 0.19.1 and 0.20.0 entries between are title-only lines.
 The home page counts 59 integrations and 38,899 downloads as of 2026-12-04, both vendor counters.
 The footprint is the product's own pitch, three times over: one Hacker News thread at 17 points and 14 comments (2025-11-23) and two 0-point resubmissions of the same title four days later, plus a directory page and a release-notes mirror, with no third-party review found in this run's search.
 
@@ -88,6 +88,7 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 
 - 2026-12-04 - Created from the andyrewlee list candidate routed to this category, admitted at 3,313 stars above the coverage band with the maker-only footprint stated.
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 8, 2026 (AGPL-3.0, not archived), the stable train unchanged at v0.20.0 (December 1).
+- 2026-12-12 - Volatile re-verification on the pushed signal, recorded v0.21.1 (December 12, cross-scope search, a usage breakdown behind the composer ring, and an integrations catalog) above v0.21.0 (December 9, the native GPUI headline with the Windows repair batch, Cursor as a startable agent, and a LiteLLM proxy provider) above v0.20.0 as the stable train, the repository pushed December 12 (AGPL-3.0, not archived).
 
 ## See also
 
@@ -114,3 +115,5 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - https://news.ycombinator.com/item?id=46021356 - the 17-point, 14-comment thread of 2025-11-23 with the present-tense and lighter-on-resources critiques, its counts read through the Firebase API on 2026-12-04
 - https://hn.algolia.com/api/v1/search?query=athas.dev&tags=story - the footprint search: six hits, one the product's own thread and the rest unrelated, fetched 2026-12-04
 - https://ai.dosa.dev/tools/athas - a directory page carrying a Plus plan at $10 that the official pricing page does not list, read 2026-12-04 through the run's web search
+- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.0 - the December 9, 2026 native GPUI release notes: the Windows repair batch, the editor batch, Cursor as a startable agent, and the LiteLLM proxy provider, read 2026-12-12
+- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.1 - the December 12, 2026 release notes: cross-scope search, the usage ring breakdown, and the integrations catalog, read 2026-12-12

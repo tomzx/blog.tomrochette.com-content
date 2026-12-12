@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -29,8 +29,8 @@ Under the hood each agent has its own adaptor: the Claude Agent SDK for Claude C
 ## Status
 
 **Claudian is the most downloaded multi-agent host this category has recorded, 2.9M downloads on the Obsidian directory as of 2026-12-05, and nothing independent has reviewed it.**
-Active: 16,181 stars and 1,122 forks as of 2026-12-05, 1,752 commits, created 2025-12-05, with pushes through December 11 and the latest release 2.3.55 on December 10.
-Releases land near-daily: 2.3.55 on December 10 (Codex discovering Windows Store workspace runtimes, history replay removed from every provider, OpenCode waiting for the native catalog to list the selected model, fork from a settled reply while a turn runs, rendered math copied and quoted as TeX, and Windows device names rejected in new project memory paths), 2.3.54 on December 8 (dead code and support for data older than three months removed, a prompt stopped before anything comes back withdrawn, native rewind for Codex and OpenCode, each project choosing a theme color, and a DeepSeek history image read fix), 2.3.53 on December 6 (Grok Build unified 2.x support and background agents settled when an interrupt or process end kills them), 2.3.52 on December 5 (a startup and chat performance pass: WSL no longer blocking load, transcripts read from the end, Markdown streamed by block), 2.3.51 on December 3, and 2.3.50 on December 2, each with written notes.
+Active: 16,181 stars and 1,122 forks as of 2026-12-05, 1,752 commits, created 2025-12-05, with pushes through December 12 and the latest release 2.3.57 on December 12.
+Releases land near-daily: 2.3.57 on December 12 (a sandboxed-widget fix, no runtime script creation inside sandboxed widgets) and 2.3.56 on December 12 (reasoning and speed controls in the model picker, and interactive widgets introduced: `claudian-widget` fences rendered as sandboxed widgets, widgets loaded on sight and capped in long chats, streamed live and run once their fence closes, agents writing Chart.js widgets from a Vault guide, Antigravity turn stats and tool results restored with fork from any reply and rewind on agy 1.5.28, and pi models named by pi's own name), 2.3.55 on December 10 (Codex discovering Windows Store workspace runtimes, history replay removed from every provider, OpenCode waiting for the native catalog to list the selected model, fork from a settled reply while a turn runs, rendered math copied and quoted as TeX, and Windows device names rejected in new project memory paths), 2.3.54 on December 8 (dead code and support for data older than three months removed, a prompt stopped before anything comes back withdrawn, native rewind for Codex and OpenCode, each project choosing a theme color, and a DeepSeek history image read fix), 2.3.53 on December 6 (Grok Build unified 2.x support and background agents settled when an interrupt or process end kills them), 2.3.52 on December 5 (a startup and chat performance pass: WSL no longer blocking load, transcripts read from the end, Markdown streamed by block), 2.3.51 on December 3, and 2.3.50 on December 2, each with written notes.
 The repository counted 27 open issues and 16 open pull requests as of 2026-12-05.
 Zero project Hacker News stories as of 2026-12-05: a search for the plugin name on Hacker News returns only the Claudian letters and unrelated posts, and the Obsidian-qualified search returns nothing, so the footprint is the directory counter and the repository alone.
 
@@ -80,6 +80,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-09 - Volatile re-verification on the released signal, recorded 2.3.54 (December 8, dead code and support for data older than three months removed, a stopped prompt withdrawn before anything comes back, native rewind for Codex and OpenCode, and per-project theme colors) as the new latest release above 2.3.53, the repository pushed December 9.
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at 2.3.54 (December 8).
 - 2026-12-11 - Volatile re-verification on the released signal, recorded 2.3.55 (December 10, Codex discovering Windows Store workspace runtimes, history replay removed from every provider, OpenCode waiting for the native catalog to list the selected model, fork from a settled reply while a turn runs, rendered math copied as TeX, and Windows device names rejected in project memory paths) as the new latest release above 2.3.54, the repository pushed December 11.
+- 2026-12-12 - Volatile re-verification on the released signal, recorded 2.3.57 (December 12, a sandboxed-widget fix against runtime script creation) and 2.3.56 (December 12, model-picker reasoning and speed controls and the interactive-widgets introduction: claudian-widget fences as sandboxed widgets loaded on sight and capped in long chats, streamed live once the fence closes, Chart.js widgets from a Vault guide, and Antigravity fork and rewind on agy 1.5.28) above 2.3.55 as the latest releases, the repository pushed December 12 (MIT, not archived).
 
 ## See also
 
@@ -102,3 +103,5 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - https://api.github.com/repos/YishenTu/claudian - stars, forks, creation date, license, and the latest push, read 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=claudian&tags=story - the search whose hits are the Claudian letters and unrelated posts, the missing-footprint evidence, fetched 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=claudian%20obsidian&tags=story - the Obsidian-qualified search that returned zero stories, fetched 2026-12-05
+- https://api.github.com/repos/YishenTu/claudian/releases/tags/2.3.56 - the December 12, 2026 release notes: model-picker reasoning and speed controls and the interactive-widgets introduction, read 2026-12-12
+- https://api.github.com/repos/YishenTu/claudian/releases/tags/2.3.57 - the December 12, 2026 release notes: the sandboxed-widget fix against runtime script creation, read 2026-12-12

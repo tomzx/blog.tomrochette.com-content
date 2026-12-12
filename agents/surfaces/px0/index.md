@@ -1,7 +1,7 @@
 ---
 title: px0
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, code-review, browser-ide, go, open-source]
 readability: 3
@@ -79,6 +79,7 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 - 2026-11-21 - Rotation re-verification, all five cited URLs re-fetched live: the repository (pushed November 6, not archived), v0.1.21 still the latest release with the train paused seventeen days, the seven-harness dispatch list and the review-workbench launchpad standing in the README, the site still pitching the review workbench and speed-first IDE (its GitHub badge now displaying 1.7k), and the Show HN thread at 7 points and 0 comments.
 - 2026-12-02 - Rotation re-verification, all five cited URLs re-fetched live: the repository pushed December 2, 2026 (MIT, not archived), v0.1.21 (November 6) still the latest release with the train paused twenty-six days.
 - 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the repository unchanged (still pushed December 2, not archived), v0.1.21 still the newest release, and px0.ai still pitching the review workbench and speed-first IDE for AI-generated code at v0.1.21, so the record stands unchanged.
+- 2026-12-12 - Rotation re-verification, all cited URLs re-fetched live: the repository now reads pushed December 9, 2026 (MIT, not archived), a metadata push after the December 2 record, with v0.1.21 (November 6) still the latest release and the train paused thirty-six days; the Show HN thread still reads 7 points.
 
 ## See also
 
@@ -90,7 +91,7 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 
 ## References
 
-- https://github.com/px0-ai/px0 - repository, MIT, Go, 1,869 stars, created 2026-06-24, pushed 2026-10-08 (GitHub API, as of 2026-10-16); re-fetched 2026-11-15 with the push date at November 6, 2026 and the repository not archived, re-fetched again 2026-11-21 (still pushed November 6, not archived)
+- https://github.com/px0-ai/px0 - repository, MIT, Go, 1,869 stars, created 2026-06-24, pushed 2026-10-08 (GitHub API, as of 2026-10-16); re-fetched 2026-11-15 with the push date at November 6, 2026 and the repository not archived, re-fetched again 2026-11-21 (still pushed November 6, not archived), re-fetched 2026-12-12 (pushed December 9, 2026, not archived)
 - https://raw.githubusercontent.com/px0-ai/px0/HEAD/README.md - the feature set: PR review, harness handoff list, virtual rendering, remote mode, sandboxing, and the memory accounting; re-fetched 2026-11-15 with the review-workbench launchpad, unpushed-commit review, in-place quick edits, and Codeberg in the usage examples added, re-fetched again 2026-11-21 unchanged
 - https://px0.ai/ - the product site: the performance claims, the four-harness headline, the logo wall, and the design-partner program, re-fetched 2026-11-15 with the headline now reading review workbench and speed-first IDE and quick edits in the tagline, re-fetched again 2026-11-21 unchanged (a Slack community link and a docs, blog, and changelog set joining the footer)
 - https://api.github.com/repos/px0-ai/px0/releases - the release train v0.1.11 through v0.1.16 (2026-09-28 to 2026-10-03), v0.1.17 (2026-10-18, LSP lifecycle hardening and the committed-changes diff view), v0.1.18 (2026-10-19, the intra-line diff highlighting pull request), v0.1.19 and v0.1.20 (2026-10-20 and 2026-10-21), and v0.1.21 (2026-11-06, a compare link but no written changelog) as the latest, re-fetched 2026-11-15 with v0.1.21 still latest, re-fetched again 2026-11-21 unchanged
