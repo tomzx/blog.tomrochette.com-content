@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-12
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-11
+    last_checked: 2026-12-12
 # 40 most recent digest lines here (180 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-11 | spec-driven-development | a github.com blob answering 429 to a batched read is read through its raw equivalent with no edit, the citation standing | arc-kit's README blob on 2026-12-11 (extends the 2026-12-02 cross-category 503 line)"

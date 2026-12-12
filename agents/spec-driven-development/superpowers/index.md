@@ -1,7 +1,7 @@
 ---
 title: Superpowers
 created: 2026-10-09
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, methodology, agent-skills, worktrees, open-source, llm=glm-5.4]
 readability: 3
@@ -25,10 +25,11 @@ Prime Radiant, the applied research lab behind it, sells commercial support, add
 ## Status
 
 Large, active, and distribution-backed in a way no other column is.
-As of 2026-10-14: 298,672 stars, 26,695 forks, 328 open issues and pull requests, created 2025-10-09, MIT, newest release v7.0.2 (2026-11-03); pushed 2026-12-11 as of 2026-12-11 (GitHub API, side branches: the default branch still sits at the v7.0.2 release commit).
+As of 2026-10-14: 298,672 stars, 26,695 forks, 328 open issues and pull requests, created 2025-10-09, MIT, newest release v7.1.0 (2026-12-12); pushed 2026-12-12 as of 2026-12-12 (GitHub API, the default branch sitting at the v7.1.0 release).
 v7.0.0 shipped on the project's first anniversary with a rebuilt brainstorming skill that sizes the process to the work, running a quick task immediately, agreeing a small change in chat, or writing a full design document, and it replaces the spec-document reviewer with a builder check that reads the design as the person who will build it.
 v7.0.1 retuned that rebuild after users called the new questions formulaic: brainstorming now digs for context before it asks anything, lays out the approaches and writes the design doc before building (in the steward's own test, it skipped the doc unprompted in 24 of 24 runs before the fix and 3 of 24 after), three long skills were trimmed to survive Claude Code's 20,000-character compaction cutoff, and the contribution rules now require a human-written summary and refuse agent-written PRs that fix someone else's issue.
 v7.0.2 keeps tuning the same seam: brainstorming asks a question only when the answer would change what gets built, opens with why, and returns choices as options with a recommendation (filler questions down from 41 with 7.0.1 to 23 in blind-graded runs, with the why surfacing before any approach in 33 of 33 conversations), bootstrap delivery was fixed on six harnesses (Copilot on Windows among them), and the SDD and executing-plans helper scripts now refuse to act outside the repository you are in.
+v7.1.0 shortens brainstorming's path for small work: fewer obvious questions (when the request or project makes the goal clear, the agent tells you what it understood so you can correct it, and why-you-want-it questions ran 6 of 35 opening replies in the project's Claude Code tests, down from 15 of 35, #2756), a design approvable in the first reply when brainstorming starts on its own (the question paired with a proposed design), small fixes that fit one message skipping the design doc and plan (the proposed edits shown for approval), a standalone one-file tool buildable right away with the chosen defaults named, spec commits leaving your other staged changes alone (#2473, #2738), running a plan from `main` starting a new branch, and a worktree with uncommitted files removed only after asking, beside the visual brainstorming server kept running more reliably on Cursor and options pickable with the keyboard.
 The steward's anniversary post reports the repo about to cross 300,000 stars (12th most starred project on GitHub by his count), the number-one third-party Claude Code plugin at more than 1.1M installs, and 50M clones every two weeks from 1.95M unique IPs.
 
 <picture>
@@ -88,6 +89,7 @@ The disagreeable claim I will defend: 297k stars for a mandatory methodology is 
 
 - 2026-12-10 - Rotation re-verification of every cited source (all alive: the README, the release notes through v7.0.2, the anniversary post carrying the 7.0 framing and its 300k-star, 1.1M-install, and clone-volume claims, the plugin-stats tracker, the addyosmani comparison, the evals repository, the 2025 announcement, the 6.4 concession, and the launch thread's 435 points through the Algolia items API; the repository pushed 2026-12-10 with the default branch still at the v7.0.2 release commit).
 - 2026-12-11 - Volatile refresh: pushed 2026-12-11 on side branches with the default branch still at the v7.0.2 release commit, release train unchanged at v7.0.2.
+- 2026-12-12 - Recorded the v7.1.0 release (2026-12-12: brainstorming's shorter path for small work, fewer obvious questions with designs approvable in the first reply, one-message fixes skipping the design doc and plan, and branch and worktree guards), the work the 12-11 read found on side branches.
 
 ## See also
 
@@ -101,7 +103,7 @@ The disagreeable claim I will defend: 297k stars for a mandatory methodology is 
 - https://github.com/obra/superpowers - repository: workflow, harness table, philosophy, licensing (298,672 stars as of 2026-10-14)
 - https://raw.githubusercontent.com/obra/superpowers/main/README.md - the seven-skill core loop, 16 harness installs, contribution policy, and telemetry disclosure
 - https://api.github.com/repos/obra/superpowers - stars, forks, issues, dates, and MIT as of 2026-10-23
-- https://raw.githubusercontent.com/obra/superpowers/main/RELEASE-NOTES.md - the release notes through v7.0.2, grounding the rebuilt brainstorming, the builder check, and the two retunes
+- https://raw.githubusercontent.com/obra/superpowers/main/RELEASE-NOTES.md - the release notes through v7.1.0, grounding the rebuilt brainstorming, the builder check, the two retunes, and the small-work short path
 - https://blog.fsck.com/2026/10/09/what-a-year/ - the anniversary post grounding the 7.0 framing and the 300k-star, 1.1M-install, and clone-volume claims
 - https://primeradiant.com/claude-plugin-stats/ - the steward's tracker of Anthropic's plugin-stats feed behind the 1.1M-install figure
 - https://raw.githubusercontent.com/addyosmani/agent-skills/main/docs/comparison.md - the three-way comparison and its linked single-task head-to-head, the newest critical source

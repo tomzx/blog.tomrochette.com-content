@@ -1,7 +1,7 @@
 ---
 title: cc-sdd
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, agent-skills, multi-agent, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Made by Gota (gotalab), an agentic-AI engineer in Japan; the project is Kiro-ins
 ## Status
 
 Established and mid-scale, with adoption that bypassed Hacker News entirely.
-As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-08, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 72,571 npm downloads last month (the 2026-11-08 to 2026-12-07 window, re-read 2026-12-09), MIT.
+As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-12, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 76,283 npm downloads last month (the 2026-11-12 to 2026-12-11 window, re-read 2026-12-12), MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gotalab/cc-sdd&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - 2026-11-22 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-not-to-use list and the 17-skill reference confirmed in place, still no thread of its own on Hacker News): recorded the Windsurf / Cascade integration deprecated in favor of the Devin adapter, whose scope is now Devin Local / CLI with Devin Cloud outside it, and the npm figure at 75,678 downloads last month.
 - 2026-12-08 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22): the npm figure moved to 71,664 last month.
 - 2026-12-09 - Completed the rotation re-verification's skipped per-claim pass (every cited source re-fetched: the when-not-to-use list confirmed under its When you do not need cc-sdd heading, the 8-host and 17-skill claims confirmed in place, the deprecated Windsurf integration intact, and the Algolia search still returning no thread of its own) and refreshed the npm figure (72,571 last month).
+- 2026-12-12 - Rotation re-verification of every cited source (all alive, the dark-theme chart URL answering 200 image/svg+xml on solo retry after the batched 403, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, and the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 76,283 downloads last month (the 2026-11-12 to 2026-12-11 window).
 
 ## See also
 

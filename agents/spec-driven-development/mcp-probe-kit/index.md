@@ -1,7 +1,7 @@
 ---
 title: MCP Probe Kit
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, mcp, workflow, open-source]
 readability: 3
@@ -24,7 +24,7 @@ State is local: delegated plans persist progress through `plan_heartbeat` and re
 ## Status
 
 Active and shipping, thinly adopted: 41 stars, 5 forks, created 2025-10-25, pushed 2026-11-15 with the default branch quiet since 2026-10-28 (a package.json keywords chore), as of 2026-12-09 (GitHub API), MIT, solo steward (mybolide).
-The npm package has 82 published versions in its first year, v4.1.1 (2026-10-13) the newest stable, and 1,228 downloads last month (the 2026-11-08 to 2026-12-07 window, re-read 2026-12-09).
+The npm package has 82 published versions in its first year, v4.1.1 (2026-10-13) the newest stable, and 1,235 downloads last month (the 2026-11-12 to 2026-12-11 window, re-read 2026-12-12).
 The v4 line (2026-08 through 10) shipped native MCP Apps, resumable plans, evidence convergence, parent-child specs, and a managed GitNexus sidecar.
 
 <picture>
@@ -70,6 +70,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - 2026-11-12 - Rotation re-verification of every cited source (all grounded, the tool surface and convergence gate intact, still zero hits on the footprint check): the npm figure moved to 1,035 downloads last month with the repository pushed 2026-11-09, and the project site mcp-probe-kit.bytezonex.com began serving a 403 bot wall that also covers the domain root under a browser UA, so the citation stands with the wall recorded.
 - 2026-11-22 - Rotation re-verification of every cited source (all grounded, the tool surface and convergence gate intact at v4.1.1, still zero hits on the footprint check, the project site's 403 wall re-confirmed under plain and browser-UA fetches): the npm figure moved to 987 downloads last month, everything else unchanged.
 - 2026-12-09 - Rotation re-verification of every cited source (all grounded, the 29-tool default and 39-tool compatibility surface confirmed in the README, still zero hits on the footprint check): the npm figure moved to 1,228 downloads last month, and the project site's 403 wall lifted with its v4 framing and workbench surfaces read again, everything else unchanged.
+- 2026-12-12 - Rotation re-verification of every cited source (all alive, the project site answering 200 again, the registry still pinning v4.1.1 latest across 82 versions, and the footprint check still zero hits): the npm figure moved to 1,235 downloads last month (the 2026-11-12 to 2026-12-11 window), everything else unchanged.
 
 ## See also
 

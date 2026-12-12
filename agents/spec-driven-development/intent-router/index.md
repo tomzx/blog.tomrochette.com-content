@@ -1,7 +1,7 @@
 ---
 title: Intent-Router
 created: 2026-10-10
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, intent-specs, clarification, skills, llm=glm-5.4]
 readability: 3
@@ -75,6 +75,7 @@ Not for teams needing enforced process (that is Superpowers), and not for anyone
 - 2026-11-12 - Rotation re-verification of every cited source (all alive, the delivery report's numbers intact, the footprint check re-run with all eight hits unrelated projects sharing the words): recorded the v1.4.1 release (2026-11-08: the eval transcript splitter no longer cuts a turn when a test runner echoes its command, `--check-docs` verifies the install command across its four surfaces, and unparseable transcripts fail with their file name).
 - 2026-11-22 - Rotation re-verification of every cited source (all alive, the delivery report's numbers intact, the footprint check re-run with the same eight unrelated hits): recorded the count climbing back to 108 stars and 21 forks on 2026-11-22, a three-week pace unlike the earlier one-day refills.
 - 2026-12-08 - Volatile refresh: pushed_at 2026-12-07 from a Dependabot actions branch with main still at its 2026-11-24 CI maintenance commit, the release train unchanged at v1.4.1 (2026-11-08).
+- 2026-12-12 - Rotation re-verification of every cited source (all alive, the dark-theme chart URL answering 200 on solo retry after the batched 403, the release train unchanged at v1.4.1 with the repository still pushed 2026-12-09, and the footprint check re-run with all eight Algolia hits still unrelated projects sharing the words); star and fork figures untouched by convention.
 
 ## See also
 
