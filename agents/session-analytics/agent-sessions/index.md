@@ -1,7 +1,7 @@
 ---
 title: Agent Sessions
 created: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, macos, open-source]
 readability: 3
@@ -24,8 +24,8 @@ It ships as a signed, notarized app for macOS 14 or later, updated through Spark
 
 ## Status
 
-**Shipping in major versions: created 2025-09-19, at v8.0 on 2026-12-04, with main's newest commit the same day.**
-964 stars (the dated baseline), 76 forks, 7 open issues, and 14 contributors, re-read 2026-12-11, pushed 2026-12-10 with fixes unreleased after v8.0 (session format support updated with Grok Build history read, and the floating Quota Meter kept updating in the background and stopped polling while hidden).
+**Shipping in major versions: created 2025-09-19, at v8.0.1 on 2026-12-11, with main's newest commit the same day.**
+964 stars (the dated baseline), 76 forks, 7 open issues, and 14 contributors, re-read 2026-12-12, pushed 2026-12-11, with v8.0.1 (published 20:29 UTC) shipping the wave the previous pass recorded unreleased: Grok Build 2.x history browsing, the floating Quota Meter kept updating in the background, and updated cost estimates (Session Runway covering the observed Gemini 4 Hydrogen and Neon effort variants, and OpenCode estimates at the published promotional DeepSeek V4.1 Flash and Solar Mini 4 rates on the dates they apply).
 The README points at a STEWARDS.md that records a format-maintenance owner, a verification date, and tested versions for each source, and at a public Session-Bench page on the project site.
 
 <picture>
@@ -72,6 +72,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 964 stars above the zero-coverage band on a 2-point self-submitted Show HN; the browse-only sources, the API-rate price caveat, the two network requests, and the STEWARDS.md discipline recorded; eleven fetched sources.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-12-04, v8.0 the newest release, 1 open issue, 14 contributors, forks 76), the 16-format README table, the STEWARDS.md pointer, the privacy policy, and the 2-point Show HN all unchanged.
 - 2026-12-11 - Volatile re-verification: no release after v8.0 with fixes landing unreleased on 2026-12-10 (session format support updated with Grok Build history read, and the floating Quota Meter kept updating in the background, stopped polling while hidden, and kept updating behind other apps); open issues 1 to 7, forks unchanged at 76, the pushed date moved to 2026-12-10.
+- 2026-12-12 - Recorded v8.0.1 (2026-12-11, published 20:29 UTC after the morning pass: Grok Build 2.x history browsing shipping the Grok Build read the previous pass recorded unreleased, Quota Meter background-refresh and layout fixes, and updated cost estimates, Session Runway covering the observed Gemini 4 Hydrogen and Neon effort variants and OpenCode estimates at the promotional DeepSeek V4.1 Flash and Solar Mini 4 rates); the README's Supported sources table still counts 16 active formats with no Grok Build row, the Grok Build history riding the existing Grok CLI row; forks and open issues unchanged at 76 and 7, the pushed date moved to 2026-12-11.
 
 ## See also
 
@@ -82,11 +83,12 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 
 ## References
 
-- https://api.github.com/repos/jazzyalex/agent-sessions - 964 stars, 76 forks, MIT, created 2025-09-19, pushed 2026-12-04, as of 2026-12-05
+- https://api.github.com/repos/jazzyalex/agent-sessions - 964 stars (the dated baseline of 2026-12-05), 76 forks, MIT, created 2025-09-19, pushed 2026-12-11, forks and issues re-read 2026-12-12
 - https://api.github.com/repos/jazzyalex/agent-sessions/readme - the 16-source table with resume support, the Quota Meter, Session Info, the price caveat, and the install paths
 - https://api.github.com/repos/jazzyalex/agent-sessions/license - the MIT text, Copyright (c) 2026 Alexander Malakhov
-- https://api.github.com/repos/jazzyalex/agent-sessions/releases/latest - v8.0, published 2026-12-04, adding Antigravity Desktop and CLI
-- https://api.github.com/repos/jazzyalex/agent-sessions/commits - main's newest commit dated 2026-12-04
+- https://api.github.com/repos/jazzyalex/agent-sessions/releases/latest - v8.0.1, published 2026-12-11 (re-fetched 2026-12-12)
+- https://api.github.com/repos/jazzyalex/agent-sessions/releases/tags/v8.0.1 - the v8.0.1 note: Grok Build 2.x history, the Quota Meter refresh and layout fixes, and the updated cost estimates (fetched 2026-12-12)
+- https://api.github.com/repos/jazzyalex/agent-sessions/commits - main's newest commit dated 2026-12-11 (re-fetched 2026-12-12)
 - https://api.github.com/search/issues?q=repo:jazzyalex/agent-sessions+type:issue+state:open - 1 open issue
 - https://api.github.com/repos/jazzyalex/agent-sessions/contributors?per_page=100&anon=1 - 14 contributors
 - https://api.github.com/repos/jazzyalex/agent-sessions/contents/docs/PRIVACY.md - no telemetry, analytics, remote logging, or advertising identifiers
