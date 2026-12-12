@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -91,8 +91,8 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-08 - Refreshed the open issue count and the last push date (v1.20.0 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v1.20.0 still the latest release).
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread via its item URL), v1.20.0 (2026-11-17) confirmed still the latest release, the computer-use and agent-harness repo topics intact, the pricing page re-read with Basic $50 and Pro $99 unchanged and the Android mobile line already recorded in What it is, and the open issue count and push date refreshed.
-
 - 2026-12-11 - Recorded v1.21.0 (2026-12-11: custom roles and permissions in multi-user mode beyond the Admin, Manager, and Default set), with the open issue count and the last push date refreshed.
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread), v1.21.0 (2026-12-11) confirmed still the latest release and the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged in the page source.
 
 ## See also
 
@@ -103,7 +103,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 
 ## References
 
-- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-10
+- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-12
 - https://github.com/Mintplex-Labs/anything-llm - repository and positioning
 - https://api.github.com/repos/Mintplex-Labs/anything-llm/releases?per_page=4 - v1.21.0 released 2026-12-11 (custom roles and permissions), following v1.20.0 (2026-11-17, browser-extension sidebar chat), v1.19.0 (2026-10-26, built-in LLM for Docker via Lemonade and llama.cpp), and v1.18.0 (2026-10-13)
 - https://docs.anythingllm.com/ - features, agents, MCP compatibility, Docker self-hosting, Community Hub

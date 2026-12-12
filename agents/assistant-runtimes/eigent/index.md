@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -101,6 +101,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-08 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v1.0.9 still the latest release).
 - 2026-12-10 - Recorded v1.0.10 (2026-12-10: the Windows installer halved by shipping the bundled Python runtime once, background runtime preparation on a new version's first launch, and update checks while the app stays open), and refreshed the open issue count and the last push date.
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread, both Claude Cowork pages), v1.0.10 (2026-12-10) confirmed still the latest release, the README's local-model line still naming vLLM, Ollama, and LM Studio without SGLang, and the pricing page source still carrying Plus $19.99, Pro $99.99, the annual options marked 2 months free, and Teams coming soon.
 
 ## See also
 
@@ -111,7 +112,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 
 ## References
 
-- https://github.com/eigent-ai/eigent - repository, stack, license, adoption numbers (re-checked 2026-12-01 via the repo API, releases included)
+- https://github.com/eigent-ai/eigent - repository, stack, license, adoption numbers (re-checked 2026-12-12 via the repo API, releases included)
 - https://raw.githubusercontent.com/eigent-ai/eigent/HEAD/README.md - features and deployment paths
 - https://www.eigent.ai/pricing - the tiers and credits for the pricing rows
 - https://www.eigent.ai/about - the company and CAMEL-AI relationship

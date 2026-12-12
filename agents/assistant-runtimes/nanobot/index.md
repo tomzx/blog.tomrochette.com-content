@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 635 open issues and pull requests (208 of them issues) with the last push on 2026-12-11 as of 2026-12-11.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 622 open issues and pull requests (208 of them issues) with the last push on 2026-12-12 as of 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-09 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 
 - 2026-12-11 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
+- 2026-12-12 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 
 ## See also
 

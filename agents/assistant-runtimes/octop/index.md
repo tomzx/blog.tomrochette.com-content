@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 690 open issues and pull requests (343 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-11, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 695 open issues and pull requests (345 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-12, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-10 - Recorded v1.0.3b11 (2026-12-09, GitHub and PyPI the same day: the topic-layered memory tree and knowledge-graph filters, task progress above the chat input, Codex ChatGPT-account login with model sync, a built-in Antigravity ACP runner, and CubeSandbox assignments per expert or per user) and moved the v1.0.3b9 entry (recorded 2026-12-04 in Changes only) into the Status chain beside it, with refreshed issue counts and push date.
 
 - 2026-12-11 - Recorded v1.0.3b12 (2026-12-11, a GitHub release with no PyPI upload yet as of the same-day read: pluggable frontend themes shared across web, desktop, and multi-instance deployments, E2B-SDK-compatible custom remote sandboxes, and CLI CLS config defaults), with the open issue count and the last commit date refreshed.
+- 2026-12-12 - Refreshed the open issue count and the default-branch last-commit date; PyPI still holds v1.0.2, so v1.0.3b12 remains a GitHub-release-only artifact (v1.0.3b12 still the latest release).
 
 ## See also
 

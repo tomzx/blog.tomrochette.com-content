@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-11 pushed that day with 55,418 open issues and pull requests (20,742 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-12 pushed that day with 55,429 open issues and pull requests (20,853 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -115,6 +115,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-10 - Folded Reformed Agent (yungSNAT/reformed-agent, an unaffiliated Rust port of Hermes with no Python or Node.js runtime, MIT with a fork-contributions-only qualifier behind GitHub's no-license assertion) into Compared to under the derivatives-and-clients ruling, with only unrelated Hacker News matches as of 2026-12-10, and refreshed the issue counts.
 
 - 2026-12-11 - Recorded v1.0.1 and v1.0.2 (both published 2026-12-11 with notes dated 2026-12-10: the about-311-pull-request stable rollup for the GitHub release, Microsoft Store, Docker, and Hermes Cloud, then the desktop builds v1.0.1 left out), with the open issue count and the last push date refreshed.
+- 2026-12-12 - Refreshed the open issue count and the last push date (v1.0.2 still the latest release).
 
 ## See also
 
