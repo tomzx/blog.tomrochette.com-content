@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -21,7 +21,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-10 (main's newest commit the version bump to 0.442.0-nightly.1, after the 2026-12-09 merges of PR #1147 embedding the v2 web UI in every build served at /v2/ and PR #1146 making host processes opt-in), per the GitHub API as of 2026-12-11.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-12 (main's newest commit the version bump to 0.445.0-nightly.0, after the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -29,7 +29,7 @@ Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&legend=top-left" />
 </picture>
 
-**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.442.0-nightly.1 the newest past v0.442.0-nightly.0 of 2026-12-09 and v0.423.0-nightly.0 of 2026-11-20, as of 2026-12-11), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
+**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.444.0-nightly.0 of 2026-12-11 the newest past v0.442.0-nightly.1 and v0.423.0-nightly.0 of 2026-11-20, as of 2026-12-12), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
 The independent footprint is two self-submitted Show HN threads at 7 and 6 points, where the author names Stripe's Minions and Factory.ai Droids as the analogs and positions Fabro as the open, own-your-toolchain alternative.
 
 ## Strengths
@@ -80,6 +80,8 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-09 - Volatile re-verification: pushed date refreshed to 2026-12-09 with main's newest commit the version bump to 0.442.0-nightly.0, the nightly train resumed past v0.423.0-nightly.0 (2026-11-20), and the 2026-12-07 batch recorded (the /v2/ web UI built on @lithos/ui served from [server.web] v2_dir under /v2/, the sandbox driver v2.1 merge, long-lived cache writes carried through usage contracts, and the sonnet alias expecting Sonnet 5.5); no release past v0.254.0.
 - 2026-12-11 - Volatile re-verification: pushed date refreshed to 2026-12-10 with main's newest commit the version bump to 0.442.0-nightly.1 (the nightly train's newest tag), and the 2026-12-09 batch recorded (PR #1147 embedding the v2 web UI in every build served at /v2/, removing the [server.web] v2_dir setting the 2026-12-07 delivery used, and PR #1146 making host processes opt-in with host hooks and stdio MCP servers refused unless enabled); no release past v0.254.0.
 
+- 2026-12-12 - Refreshed the volatile lines (pushed 2026-12-12 with main's newest commit the 0.445.0-nightly.0 version bump, the nightly train at v0.444.0-nightly.0 of 2026-12-11) and recorded the 2026-12-11 merges (PR #1144's Rust 1.100.1 and Edition 2024 upgrade, PR #1150's session-cookie clear on logout, and the release build's cargo-zigbuild checksum verification); no other material change.
+
 ## See also
 
 - [Zeroshot](../zeroshot/index.md) - the built-in-review-loop alternative
@@ -92,6 +94,6 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - https://github.com/fabro-sh/fabro - repository, feature table, example workflow, install methods, and license
 - https://docs.fabro.sh/getting-started/why-fabro - the problem framing, the DOT-graph model, and the verification layers
 - https://news.ycombinator.com/item?id=47652404 - the author's launch thread, analogs, and positioning
-- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.442.0-nightly.1 the newest nightly as of 2026-12-11
+- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.444.0-nightly.0 the newest nightly as of 2026-12-12
 - https://hn.algolia.com/api/v1/search?query=fabro&tags=story - the thin independent-discussion footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note

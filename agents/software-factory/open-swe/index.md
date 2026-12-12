@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-11, MIT, per the GitHub API as of 2026-12-11.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-12, MIT, per the GitHub API as of 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -32,6 +32,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
 
 **The arc runs from framework to product: the March 2026 launch post sold Open SWE as an open-source framework capturing the internal-agent patterns of Stripe's Minions, Ramp's Inspect, and Coinbase's Cloudbot, and by November 2026 the README sells Robin, a software factory, with the rebrand carried through desktop releases (Robin Desktop v0.3.27 of 2026-12-10 the newest stable desktop tag, published without release notes after the same-day v0.3.25 and v0.3.26 of 2026-12-09 and v0.3.24 of 2026-12-07, a nightly train above it), docs, and the CLI.**
 **Robin Desktop v0.3.27 (2026-12-10, 40 commits past v0.3.26, published without release notes like its two predecessors and grounded through the by-tag compare) posts an approved Slack reply back to the original thread on the approver's click, delivers background completions on threads without GitHub, moves file-sharing and pull-request-screenshot rules into a pr-screenshots skill and the Dashboard UI Map from the system prompt into a built-in skill, holds prompt sections to a character budget in CI, and batches the sidebar's delegated-worker reads; main's 2026-12-10 fixes follow it (Gemini no longer drops call_tool arguments and ends runs silently, a provider decline is told to the user instead of switching models, transient sandbox boot and proxy probe failures retried), per the compare endpoint and commit history.**
+**Main's 2026-12-11 and 2026-12-12 work (unreleased past v0.3.27) adds owner-approved skill attachments in the automation editor, temporarily disables Gemini during an incident, pins FastMCP at 4.2.8 for its OAuth collections, and batches the Slack turn and thread-list reads, per the commit history.**
 **Robin Desktop v0.3.23 (2026-12-03, 106 commits past v0.3.22) adds a one-approval migration from Claude Code and Codex with an offer to import a local setup, shows a run's estimated cost while it runs, exchanges an osw_session for LangSmith credentials, requires human review for agent prompt changes, retires Corridor, and fixes stacked-pull-request conflict checks against the stack base and stale merge-queue entries, per the compare endpoint and commit history.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
@@ -83,6 +84,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-09 - Recorded Robin Desktop v0.3.24 (2026-12-07), the same-day release the 2026-12-07 rotation's "no v0.3.24" reading just missed, grounded through the by-tag compare (102 commits since v0.3.23): the breaking Managed Deep Agents change keeping screenshots and pasted images in the sandbox rather than thread state, the LangSmith credential exchange (an osw_session exchanged for LangSmith auth credentials with IPC-exposed Bearer and backend URL, LANGSMITH_GATEWAY_API_KEY accepted locally, and Managed Tools consent and sign-in from the LangSmith-mounted UI), merge-queue hardening (stale-head entries dequeued with author notices, squash merges accepted, high-confidence flakes quarantined, superseded validations cancelled, failed suites rerun from their setup job, and squash proofs warmed before the queue is claimed), Proactive Robin check-ins weekdays 5am to midnight, the skill instructions cap raised to 100k characters, a run's estimated cost shown while it runs, reviewer auto-assignment outcomes measured, and desktop tabs shipped as a default-off experiment; the 2026-12-09 main batch recorded (a 90-second timeout replacing the five-minute wait on a stuck model call, retryable model errors retried on the same provider, the MDA browser handed back to the agent except on sites Robin reaches through its tools, merge queue rerunning only unproven suites after dequeue, and baby-sit watches kept through the merge queue); pushed date refreshed to 2026-12-09.
 - 2026-12-10 - Recorded desktop-v0.3.25 and desktop-v0.3.26 (both 2026-12-09), the same-day releases the 2026-12-09 rotation's v0.3.24 newest-stable reading just missed, published without release notes (by-tag compare links only); pushed date refreshed to 2026-12-10.
 - 2026-12-11 - Recorded desktop-v0.3.27 (2026-12-10, 40 commits past v0.3.26, published without release notes like its two predecessors and grounded through the by-tag compare: approved Slack replies posted back to the original thread, background completions delivered on threads without GitHub, a pr-screenshots skill and a built-in Dashboard UI Map skill, prompt sections held to a character budget in CI) and main's 2026-12-10 fixes (Gemini call_tool drops ending runs silently, provider declines surfaced instead of silent model switches, sandbox boot and proxy probe retries); pushed date refreshed to 2026-12-11.
+- 2026-12-12 - Volatile re-verification: pushed date refreshed to 2026-12-12 with desktop-v0.3.27 still the newest stable desktop tag, and main's 2026-12-11 and 2026-12-12 work recorded (owner-approved skill attachments in the automation editor, Gemini temporarily disabled during an incident, FastMCP pinned at 4.2.8 for its OAuth collections, Slack turn and thread-list read batching); no release past the nightly train.
 
 ## See also
 

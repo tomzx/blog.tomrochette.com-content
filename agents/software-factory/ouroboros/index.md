@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-07
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributo
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 629 forks and 123 open issues as of 2026-12-07, created 2026-01-14, pushed 2026-12-06 (main active through 2026-11-30, the push landing off main).
+Very young, very active: 6,214 stars as of 2026-10-13, 632 forks and 124 open issues and pull requests (97 issues by the search API) as of 2026-12-12, created 2026-01-14, pushed 2026-12-12 (a push landing off main; main's newest commit the 2026-12-07 HOL plugin scanner score chore, #3055).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,8 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-02 - Volatile re-verification: pushed date refreshed to 2026-12-01 (main active through 2026-11-30), counts refreshed (632 forks, 123 open issues), the train still at v0.65.7 (2026-11-23), and main's 2026-11-30 commits are in-place Ralph handoff and interview-start error fixes with no loop change.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the evaluate and roadmap docs, the docs home, the PyPI project page, the same-named arXiv paper, the v0.60.0 release tag, and the HN search) and the What-it-is, Status, Cautions, and Pricing claims re-read against them, all confirmed (the three-stage gate's 70 percent coverage default, 0.8 semantic score, six consensus conditions, and 0.3 drift line; the conditional enterprise and marketplace horizons; the naming-note disclaimers; v0.65.7 still the newest release on GitHub and PyPI; and four single-digit self-submitted threads); corrected the definition sentence's 14-runtime count to the 15 the body has carried since 2026-11-13, and the releases Reference line's stale v0.65.2 newest-as-of annotation; pushed date refreshed to 2026-12-06 (main active through 2026-11-30) and counts refreshed (629 forks, 123 open issues, 97 contributors); no material change.
 
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the releases API and the v0.60.0 tag, the evaluate and roadmap docs, the docs home, the PyPI project page and its JSON version, the same-named arXiv paper, and the HN search) with no dead source and the claims re-read, all confirmed (the evaluate page's 70 percent coverage default and gate staging, v0.65.7 still the newest release on GitHub and PyPI at 2026-11-23, the naming-note disclaimers, and the single-digit self-submitted threads); pushed date refreshed to 2026-12-12 (a push landing off main, main's newest commit the 2026-12-07 HOL plugin scanner chore, #3055) and counts refreshed (632 forks, 124 open issues and pull requests, 97 issues by the search API); no material change.
+
 ## See also
 
 - [Software Factory Feature Matrix](../software-factory-feature-matrix/index.md) - the category comparison this note joins
@@ -103,7 +105,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 ## References
 
 - https://github.com/Q00/ouroboros - repository, pitch, runtimes, install, license
-- https://github.com/Q00/ouroboros/releases - the release train, v0.65.7 (2026-11-23) newest as of 2026-12-07
+- https://github.com/Q00/ouroboros/releases - the release train, v0.65.7 (2026-11-23) newest as of 2026-12-12
 - https://ouroboros.page/learn/en/evaluate/ - the three-stage gate and the grading-outside-the-worker design
 - https://pypi.org/project/ouroboros-ai/ - release cadence and beta status
 - https://ouroboros.page/roadmap/ - claim-status policy and the conditional enterprise plans
