@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-12-07
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -108,6 +108,8 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-03 - Volatile re-verification: recorded the December 2 merge of pull request #72, which adds `isp-hilbert-spaces`, Claude's counterexample to the invariant subspace problem on l^2 with its Lean 4 formalization, and its README's statement-fidelity disclosure as a caution; the hypothesiswire reference re-fetched live after the preflight's dead reading.
 - 2026-12-03 - Read the vp-vnp release against OpenAI's: recorded the concurrent *VP and VNP are different* manuscript (merged 01:30 UTC on November 24, three hours and 47 minutes after the vp-vnp merge, obtained November 6 by its history), the two papers of a November 24 family of seven that subsume it and share the Hamiltonian cycle and permanent witnesses, and OpenAI's deferral of credit and precedence to the math community; added the openai/math history as a reference.
 - 2026-12-07 - Re-cited the Parisi-Zamponi jamming proof on its arXiv paper (2606.03300, submitted June 2, 2026, the abstract naming Claude Sonnet 4.6 and Opus 4.7 and the authors' own verification), replacing the hypothesiswire transcript article after the preflight reported it dead on 2026-12-03 and 2026-12-07, and dropped the transcript and October 10 statements that only that article grounded.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the light star-history chart's batch 403 answered 200 on a solo retry), no push since December 2, and the README's Palomar submission framing and project table unchanged.
 
 ## See also
 

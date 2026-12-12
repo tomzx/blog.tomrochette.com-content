@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2026-12-05
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -72,6 +72,8 @@ Not for anyone needing a runnable, maintained system: the repository is research
 - 2026-11-21 - Rotation re-verification: all six references re-fetched and live, dormancy (last push still 2025-10-16) and the missing license file both confirmed again.
 - 2026-11-24 - Volatile re-verification: recorded the November 23, 2026 merge of pull request #103, the first commit on main since October 16, 2025, a collaborator's maintenance pass (restored imports, Windows-compatible template filenames, terminal and Docker fixes, and removal of hardcoded credentials including an OpenAI key reported open since March 14, 2026, with revocation still unconfirmed), and moved the push date.
 - 2026-12-05 - Rotation re-verification: all eight references re-fetched and live, with main quiet since the November 23 maintenance merge, the root listing still without a license file, and the disclosure report still open; the production-version pointer read in the repository description, and the README reference line corrected to say so.
+
+- 2026-12-12 - Rotation re-verification: all references re-fetched and live, with main quiet since the November 23 maintenance merge and the README's two-level input and core-capability sections unchanged.
 
 ## See also
 

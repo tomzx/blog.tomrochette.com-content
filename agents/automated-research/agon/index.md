@@ -1,7 +1,7 @@
 ---
 title: Agon
 created: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, automated-research, multi-agent, autonomous-research, claude-code]
 readability: 3
@@ -77,6 +77,8 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 - 2026-11-05 - Rotation re-verification: all seven references re-fetched and current, with no push since October 6 and the HN footprint still at zero hits; folded the AutoResearch-Factory siblings AutoSR and AgonAlpha into the note as ecosystem evidence (SciPIvot routed as benchmark-kind).
 - 2026-11-20 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; recorded the paper's v2 revision (November 10), which reads "hundreds of iterations" where v1 carried the 444 figure, with the prompt-surface table and the 22-entry taxonomy unchanged.
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched and live, with no push since October 6 and the HN footprint still at zero; read the October 6 push as the lite branch's, with main's newest commit dating to September 30, and recorded the AutoSR sibling's December 1 push.
+
+- 2026-12-12 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the README's Prompt Economy framing and the topic-to-experiment workflow unchanged.
 
 ## See also
 

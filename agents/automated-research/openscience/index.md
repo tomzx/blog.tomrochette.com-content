@@ -1,7 +1,7 @@
 ---
 title: OpenScience
 created: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-workbench, scientific-agents]
 readability: 3
@@ -26,7 +26,7 @@ The repository is synthetic-sciences/openscience, created 2026-07-03, and the si
 
 ## Status
 
-Active: 4,474 stars and 559 forks as of 2026-12-05, created 2026-07-03, default branch last committed 2026-12-03 with the repository pushed 2026-12-11 amid side-branch pull-request traffic (three pull requests opened and one closed on the morning of December 11, after the visual engine and browser-tests fix of December 6), 13 open issues and pull requests by the repository API as of 2026-12-11 (2 issues and 9 pull requests by the search API, as of 2026-12-07), 67 default-branch commits since the release (December 1 to 3: named session reviewers, Zotero reference import, Slack-launched bounded research, scheduled tasks on a persistent host, and a scoped GitHub App for task commits), none released yet, and a release train at v2.0.154 (November 28, 2026) four weeks after v2.0.153, the latest notes adding GPT-6.2 Astra, GPT-6.2 Sol, Claude Fable 5.2, Claude Sonnet 5.5, Claude Haiku 5.5, and Kimi K3.1 Pro to the model picker and CLI.
+Active: 4,474 stars and 559 forks as of 2026-12-05, created 2026-07-03, default branch last committed 2026-12-12 (the December 12 provider batch on main: ChatGPT sign-in models read from Codex's list with the models a route refuses hidden, #1161, the model menu filtered by access with a ChatGPT subscription section and a clearer Subagents save, #1162, and wallet models coming from Ace's catalog, #1163) with the repository pushed 2026-12-12, 11 open issues and pull requests by the repository API as of 2026-12-12 (3 issues and 8 pull requests by the search API, as of 2026-12-12), 70 default-branch commits since the release (December 1 to 3: named session reviewers, Zotero reference import, Slack-launched bounded research, scheduled tasks on a persistent host, and a scoped GitHub App for task commits), none released yet, and a release train at v2.0.154 (November 28, 2026) four weeks after v2.0.153, the latest notes adding GPT-6.2 Astra, GPT-6.2 Sol, Claude Fable 5.2, Claude Sonnet 5.5, Claude Haiku 5.5, and Kimi K3.1 Pro to the model picker and CLI.
 Twenty-three contributors appear in the list, the top two holding 587 and 414 commits and the dependency bot third at 56.
 The footprint is launch write-ups and one unanswered question: Hacker News carries a 13-point story of 2026-07-04 from a submitter outside the repository's contributor list, whose single comment asks whether any scientist can speak to its usefulness, and a 2-point story of 2026-10-31.
 A web search on 2026-12-05 returned trade write-ups from launch week (MarkTechPost, AlphaSignal, snackonai) and no independent evaluation, while the site's own Benchmark page (September 2026) claims the #1 scientific agent at 75.7 percent on Terminal-Bench Science, 71.4 percent on Terminal-Bench 4.0 science, 82.2 on BiomniBench-DA, and 47.3 percent on its own OpenScience Bench.

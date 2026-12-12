@@ -1,7 +1,7 @@
 ---
 title: Agentic Algorithm Engineering
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, hypothesis-driven-optimization, performance-engineering]
 readability: 3
@@ -24,7 +24,7 @@ The repository is CHSZLab/AgenticAlgorithmEngineering, created 2026-03-21, MIT, 
 
 ## Status
 
-Active: 184 stars and 16 forks as of 2026-12-05, created 2026-03-21, last pushed 2026-12-04, 11 open issues and pull requests by the repository API as of 2026-12-07 (one an issue and ten pull requests by the search API, against the repository API's 8 on 2026-12-05), 123 commits on the default branch, and 16 releases from v1.0 (March 21, 2026) to v1.13.1 (December 4, 2026), the latest, which added a README section on why not just use Claude Code's `/goal`, with one later commit the same day linking a 4.5-minute explainer video in the README (#39).
+Active: 184 stars and 16 forks as of 2026-12-05, created 2026-03-21, last pushed 2026-12-07 (the release day), 6 open issues and pull requests by the repository API as of 2026-12-12 (one issue and five pull requests by the search API, against 11 on December 7), 170 commits on the default branch topping at the December 7 release commit, and 17 releases from v1.0 (March 21, 2026) to v1.14 (December 7, 2026), the latest, which added thirteen knowledge-base entries (041 to 055: KaHIP nested dissection, IPS4o samplesort, bucket-placement MPHF, grid Dijkstra and grid placement, CSR5 and merge-based SpMV, a browser time-series DSL interpreter, KaMinPar multilevel partitioning, and buffered streaming hypergraph partitioning) with the plugin and CITATION.cff bumped to 1.14 and no functional changes since v1.13.1, which added a README section on why not just use Claude Code's `/goal`, with one later commit the same day linking a 4.5-minute explainer video in the README (#39).
 Two contributors appear in the list, schulzchristian holding 101 commits.
 The community footprint is one thread that carries the project: a self-submitted Show HN of 2026-11-23 at 138 points with 15 comments, beside a 1-point Show HN at launch; the submitter's text opens with "I am a professor in algorithm engineering" and he answers twice in the thread, while thirteen other commenters reply, three of them skeptically (whether the falsifier moves after the result is seen, that a "for all inputs" claim is not falsifiable by execution, and a request for controls against a plain prompt).
 A web search on 2026-12-05 found no third-party write-up beyond the thread.
@@ -71,6 +71,7 @@ A session costs your own coding-agent usage, with no paid tier, so pricing does 
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the open count restated as 11 issues and pull requests by the repository API (one issue and ten pull requests, against 8 on December 5), the default branch read at 123 commits, and the post-release README commit linking the explainer video recorded.
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live, the v1.14 release recorded (December 7 15:41 UTC, thirteen new knowledge-base entries, 041 to 055, no functional changes since v1.13.1), the open count restated as 6 issues and pull requests by the repository API (one issue and five pull requests, against 11 on December 7), and the default branch re-read at 170 commits topping at the release commit.
 
 ## See also
 
