@@ -1,7 +1,7 @@
 ---
 title: Matt Pocock
 created: 2026-09-24
-updated: 2026-11-29
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, developer, education, ai-coding]
 readability: 3
@@ -18,14 +18,14 @@ Matt Pocock is a full-time developer educator who built Total TypeScript and now
 
 Total TypeScript is the original business: five professional workshops (Pro Essentials, Type Transformations, Generics, Advanced Patterns, Advanced React with TypeScript) taught exercise-first, plus free tutorials, a book, tips, and articles, run by an ex-XState core team member and ex-Vercel developer advocate.
 AI Hero is the newer property: posts, a skills catalogue, an AI Coding Dictionary, workshops, cohorts, and events, concentrated on Claude Code, MCP, evals, and the Vercel AI SDK.
-On GitHub (57.7k followers as of 2026-11-29) the flagship is the skills repo, "Skills for Real Engineers", MIT-licensed, at 277.3k stars as of 2026-10-06, alongside sandcastle (sandboxed coding agents in TypeScript, 8.3k stars), dictionary-of-ai-coding (4.9k stars), and ts-reset (8.6k stars).
+On GitHub (59.4k followers as of 2026-12-12) the flagship is the skills repo, "Skills for Real Engineers", MIT-licensed, at 277.3k stars as of 2026-10-06, alongside sandcastle (sandboxed coding agents in TypeScript, 8.3k stars), dictionary-of-ai-coding (4.9k stars), and ts-reset (8.6k stars).
 The skills are deliberately small, composable, and forkable: grill-me, grill-with-docs, wayfinder, to-spec, to-tickets, tdd, code-review, and a setup skill at the core, organized around four failure modes of agentic coding, and the September 2026 batch graduated implement-spec, pr, and retro into the engineering set while renaming the shared-language convention from CONTEXT.md to GLOSSARY.md.
 
 ## Status
 
 Active and at the center of the agent-skills wave.
-The AI Hero discovery index lists well over a hundred public items, including roughly two dozen documented skills with per-skill pages and a changelog, and the skills repo shows about 570 commits as of 2026-11-29 and roughly 287,000 stars as of 2026-10-12.
-Development continues: the commit history runs through 2026-11-29 (late-November to-tickets parent-issue handling and domain-modeling glossary term relationships, per the commit history fetched this run), a new chief-of-staff skill keeping memory in a dated commit-cited wiki landed 2026-10-19, and the patch release v1.3.2 shipped 2026-10-29 (ask-matt now reads a skill's SKILL.md before stating what it does or recommending a step be skipped, per the repo's releases fetched this run) with nothing tagged after it, while the site's own skills changelog still lists v1.3 as its newest entry as of 2026-11-29.
+The AI Hero discovery index lists well over a hundred public items, including roughly two dozen documented skills with per-skill pages and a changelog, and the skills repo shows about 605 commits as of 2026-12-12 and roughly 287,000 stars as of 2026-10-12.
+Development continues: the commit history runs through 2026-12-12 (December wayfinder resolved-decisions work, the switch to AGENTS.md as the instructions file dropping the CLAUDE.md symlink, a tdd mock-drift anti-pattern entry, and domain-modeling ADR work, per the commit history fetched this run), a new chief-of-staff skill keeping memory in a dated commit-cited wiki landed 2026-10-19, and the patch release v1.3.2 shipped 2026-10-29 (ask-matt now reads a skill's SKILL.md before stating what it does or recommending a step be skipped, per the repo's releases fetched this run) with nothing tagged after it, while the site's own skills changelog still lists v1.3 as its newest entry as of 2026-12-12.
 The repo merged its release/v1.3 branch on 2026-09-29, capping the September 24 batch that graduated implement-spec, pr, and retro to the engineering set and renamed the CONTEXT.md convention to GLOSSARY.md, and shipped that work as tagged releases v1.3.0 and v1.3.1 on 2026-10-04 (per the repo's releases), with the site's own skills changelog catching up on 2026-10-06 to list v1.3 as its newest entry.
 His /grill-me skill went viral by his own account (his post on it was last updated 2026-03-23), and an Ask HN thread from 2026-09-08 names it as the one skill a respondent "found gets regular mileage".
 Scale is real: in a May 2026 video he said his AI-coding cohort starting June 1 had around 4,000 to 4,500 students, his most subscribed course ever.
@@ -80,6 +80,7 @@ Not for anyone seeking model research, benchmarks, or vendor-neutral evaluation 
 - 2026-10-29 - Added the Pricing section the note format mandates; no other claim moved.
 - 2026-11-08 - Rotation re-verification, every cited URL re-fetched live: v1.3.2 (released 2026-10-29, the ask-matt SKILL.md fix, per the repo's releases fetched this run) added to Status, commit activity through 2026-10-31, and the site changelog still listing v1.3 as newest.
 - 2026-11-29 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-11-29 with the late-November to-tickets and domain-modeling work and no tagged release after v1.3.2, commits refreshed to about 570, GitHub followers moved to 57.7k (both as of 2026-11-29), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
+- 2026-12-12 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-12 with the wayfinder resolved-decisions, AGENTS.md-instructions, mock-drift, and ADR work and no tagged release after v1.3.2, commits refreshed to about 605, GitHub followers moved to 59.4k (both as of 2026-12-12), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
 
 ## See also
 
