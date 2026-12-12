@@ -1,7 +1,7 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
@@ -81,6 +81,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - 2026-12-03 - Recorded the v0.3.13 release (2026-12-02: a new ctrl layer on a base core, the Windows shell-line token fix, and the minimatch and ws dependency lifts past their high advisories); the release commit is the default branch's latest; npm tracks 0.3.13.
 - 2026-12-07 - Recorded the v0.3.14 release (2026-12-05: the recording config rewritten, the dashboard's recording section replaced by a Video setting set through `use.video` and `use.retries` and a test file's `meta` block refused at parse, plus the v3 control core retrying a suite as a whole), added the migration caution, and refreshed the activity line; npm tracks 0.3.14.
 - 2026-12-09 - Recorded the v0.3.15 release (2026-12-07, PR 48's suite-retry work read through its commits), refreshed the activity line to the 2026-12-08 page-code-rule, mask, and value-comparison fixes, and npm now tracks 0.3.15.
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the repository, the npm registry still at 0.3.15, the npm download endpoint, the docs hub and CI guide, both benchmark pages, the license, and the launch thread), and the default branch's 12-10 and 12-11 commits recorded as web and ctrl fixes and refactors with no release; v0.3.15 still the newest release.
 
 ## See also
 
