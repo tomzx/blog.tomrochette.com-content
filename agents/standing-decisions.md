@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,14 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-12 | cross-category | the held set re-checks with no new independent coverage and no crossings past 751 | board 582 (a third maker thread, 2 points, 2026-11-20), facadecode 713, caliper 243, orchestkit 320, threadbear 238, Termexo 128, rudder 296 on its fork line; career-ops' pack hold continues at 88,028 with q11/q20 pending, all as of 2026-12-12
+- 2026-12-12 | skills | cc-skills-golang rejects on the standing pack exclusion below the pack-scale band | samber/cc-skills-golang 4,128 stars as of 2026-12-12, a 35-skill Golang collection with a 3-point maker thread, about a sixth of the 25.4k floor; reopen at the floor, on the q11/q20 ruling, or independent evaluation
+- 2026-12-12 | cross-category | google-trends-for-agent rejects on the no-engineering-story scope line | meka-im/google-trends-for-agent 545 stars as of 2026-12-12, an MIT MCP server and CLI serving calibrated Google Trends volumes, a marketer's data source with no category kind; the reading-tools line holds at scale
+- 2026-12-12 | cross-category | whichlib and the two GitHub-trend radars reject on thin and no-agent-story lines | josifb/whichlib 0 stars (MCP dependency-picker, created 2026-11-29), awesome-market/trending-rank-radar 1 star and patrick-creates/rising-repos-tracker 0 stars (trend dashboards with no agent surface), as of 2026-12-12
+- 2026-12-12 | cross-category | termote and fennec reject on the thin-record tail | lamngockhuong/termote 80 stars (surfaces kind, self-hosted session remote control) and runta-dev/fennec 31 stars (hybrid-execution kind, always-on cloud host for agent CLIs) as of 2026-12-12; reopen on the band or independent coverage
+- 2026-12-12 | cross-category | the two thin-floor crossings re-hold under the coverage band, and seira's tail hold restates past the floor | agent-duel (bottomless, 104 stars from 98, evaluation kind, battles feeding a public leaderboard) and codeany (codeany-ai, 104 from 29, surfaces kind, local-first agent workspace) carry maker coverage only, seira at 111, all as of 2026-12-12; reopen on independent coverage or band crossing
+- 2026-12-12 | cross-category | 49IDE holds under the 100 to 751 coverage hold with dormancy named, its coverage maker-submitted | 49-Agents/49-IDE 592 stars as of 2026-12-12, surfaces kind (2D IDE over agent CLIs, git, issues across machines), three maker Show HNs of 21, 11, and 9 points, default branch quiet since 2026-09-07; reopen on independent coverage, band crossing, or renewed development
+- 2026-12-12 | memory | claude-reflect (BayramAnnakov/claude-reflect) admits on cross-category carry and routes to memory | 2,020 stars and 188 forks as of 2026-12-12, MIT, created 2026-01-03 with 17 releases and a 75-point maker Show HN of 2026-01-04, corrections-feedback-preferences sync into CLAUDE.md and AGENTS.md; default-branch dormancy since 2026-10-03 states in Status
 - 2026-12-11 | people-and-publications | a Substack feed's item content length pre-reads paid state cheaply: a full-length item (36k chars) was free and a 1,844-char item was paid, both confirmed against the page's "This post is for paid subscribers" cutoff | the-pragmatic-engineer's 2026-12-11 rotation read the 2026-12-08 and 2026-12-10 issues (extends the 2026-12-07 paywall-marker line)
 - 2026-12-11 | harnesses | a prerelease-only burst past an unchanged stable is recorded as a single bullet naming each tag and date when the burst continues past a handoff flag | copilot-cli's 1.0.125-0 through -5 (December 9-11) past stable 1.0.124, npm latest unmoved; settles the first wave's flag
 - 2026-12-11 | harnesses | a Scheduled-runs cell the note contradicts is sourced by adding the fact and its docs pages to the note, then moving the cell, not by rewording it alone | goose's ✗ traced to the desktop sidebar's Scheduler page and recipes running as scheduled jobs with cron validation; extends the 2026-12-05 cell-sourcing ruling
