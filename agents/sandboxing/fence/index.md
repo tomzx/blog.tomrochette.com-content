@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -26,6 +26,7 @@ Built by Tusk, the AI testing-agents company, which the README now names only in
 ## Status
 
 The September-to-December quiet ended on 2026-12-09: a maintainer commit (a shell-AST parse and launcher-unwrap fix in the command policy checks) landed on main and v0.1.68 shipped the same day, ending a stall in which main went from the 2026-09-10 maintainer commit to the 2026-12-04 dependabot go-deps bump without another one and the release line held at v0.1.67 (2026-09-01) for three months; 40 open issues and PRs by the repository API as of 2026-12-09 (41 by the repository API and 37 issues only by the search API as of 2026-12-08), created 2025-12-18, 992 stars as of 2026-10-16. v0.1.69 followed on 2026-12-10 (three more maintainer fixes: /dev/fd data access allowed in macOS Seatbelt profiles, allowLocalOutbound restricted to remote localhost, and proxy endpoints moved to 127.0.0.1 with SSH and SOCKS timeouts), with a Go toolchain and lint-tool pinning commit landing on main after it, so the recovered cadence has shipped twice inside two days, and open issues and PRs read 37 by the repository API (33 issues only by the search API) as of 2026-12-11.
+One maintainer fix followed on 2026-12-12 (the Claude Code Monitor tool handled in the PreToolUse hook), with the repository pushed 2026-12-12 and v0.1.69 still the newest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&theme=dark&legend=top-left" />
@@ -79,6 +80,8 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched and alive (repository and README with the move notice, the docs introduction carrying sandbox-exec, bubblewrap, Landlock, and seccomp, the API records, the 78-point Show HN thread with the maintainer's reads-allow-by-default answer); main's newest commit stays the 2026-12-04 dependabot bump and v0.1.67 (2026-09-01) the newest release, the release count corrected from thirty (the API's default page size) to 68 on a full read, the README's fence.jsonc-or-fence.json parent-directory lookup added to What it is with its Tusk mention narrowed to the move notice, and open issues read 41 by the repository API and 37 issues only by the search API as of 2026-12-08.
 - 2026-12-09 - Volatile refresh moving the Status reading: a maintainer commit (a shell-AST parse and launcher-unwrap fix in the command policy checks) landed on main and v0.1.68 (2026-12-09, that same fix) shipped as the newest of 69 releases, ending the quiet-on-main watch held since 2026-11-07 and the three-month release gap since v0.1.67, with open issues and PRs reading 40 by the repository API as of 2026-12-09.
 - 2026-12-11 - Volatile refresh: v0.1.69 (2026-12-10, three maintainer fixes: /dev/fd access allowed in macOS Seatbelt profiles, allowLocalOutbound restricted to remote localhost, and 127.0.0.1 proxy endpoints with SSH and SOCKS timeouts) shipped as the newest release one day after v0.1.68, a Go toolchain and lint-tool pinning commit followed on main, and open issues and PRs moved from 40 by the repository API to 37 (33 issues only by the search API) as of 2026-12-11.
+
+- 2026-12-12 - Volatile refresh: one maintainer fix on main (the Claude Code Monitor tool handled in the PreToolUse hook), v0.1.69 still the newest release, with the repository pushed 2026-12-12.
 
 ## See also
 

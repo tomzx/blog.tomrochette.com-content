@@ -1,7 +1,7 @@
 ---
 title: OpenSandbox
 created: 2026-09-16
-updated: 2026-12-11
+updated: 2026-12-12
 readability: 3
 audience_notes: >
   Engineers choosing a self-hosted sandbox platform for AI agent workloads such as code execution, GUI agents, or agent evaluations.
@@ -51,6 +51,7 @@ Release-1.3.1-rc.4 followed on 2026-12-09, cut from rc.3: the Fast Sandbox pause
 Main moved past rc.3 on 2026-12-08 with at least five commits by 08:52 UTC (a Kubernetes recycle requeue for in-progress sandboxes and terminating or terminal restart pods, an execd buffer-exhaustion repair, and a pause-resume benchmark suite with a full-snapshot case), none of it in a new release as of 2026-12-08.
 Main ran on through 2026-12-09, none of it in a new release: the pause-resume benchmark suite gained rapid same-host pause-to-immediate-resume and five-round repeated live-snapshot cases with FSEP-0007 checkpoint-publish waits and cross-node resume coverage, Fast Sandbox snapshot-install queue wait became a measured egress perf signal, execd answers 400 when a move destination already exists, the Go SDK's retry backoff guards non-finite multiplier and jitter values and negative delays, the CLI appends its final newline to the originating output stream, a secure-access execd token fix merged, and the docs dropped a nonexistent DELETE route for isolated runs.
 Main ran on through 2026-12-11, still with no new release: egress DNS withdrawals preserved during control-plane writes with shared metadata reads for DNS origin evidence (OSEP-0023's upstream subject evidence merged), an execd proxy full-duplex fix, Kotlin SDK protected redirect headers, an SDK session-stream completeness fix, a CLI config secret-output fix, Python bytecode compiled into the server image, internal domains, hosts, emails, and leaking assets scrubbed from the repository, and the relocated qemu-vmstate README's relative doc links rebased, with release-1.3.0 still the newest stable release, release-1.3.1-rc.4 the newest release object, and the repository pushed 2026-12-11.
+Main ran on through 2026-12-12, still with no new release: OSEP-0025's resolver caller auth implemented over ES512 across the egress sidecar, server, and Python SDK with a three-party closed-loop E2E job and hardened design docs, the JWKS staleness and informer-spawn denial-of-service fixes beside a capped SDK fetch concurrency, a BatchSandbox recovery after same-pod failures, and code-interpreter cleanup on task cancellation, with release-1.3.0 still the newest stable release, release-1.3.1-rc.4 the newest release object, and the repository pushed 2026-12-12.
 The current organization was created 2026-06-04 as part of the transfer out of Alibaba.
 Hacker News is conspicuously absent: the threads are a 2-pointer from March 2026 linking the pre-transfer alibaba URL, a 1-pointer to the website, and a 4-pointer whose title borrows OpenSandbox's tagline but whose URL points at a competitor's repo (a submission error), while a 4-point January "Show HN: Open Sandbox" is an unrelated same-name project.
 
@@ -112,6 +113,8 @@ Not for anyone who needs hardened isolation by default, an independently audited
 
 - 2026-12-10 - Recorded release-1.3.1-rc.4 (2026-12-09: the FSEP-0006 SandboxRuntime migration completed with the pause and snapshot speedups, the execd secureAccess token guard, tenant-fair idle-pause sweeps, OSEP-0031 CPU throttling metrics, pool-only creation across four SDKs, and the Python RetryPolicy validation fix), images published and packages held for the 1.3.1 stable bump, with 1.3.0 still the latest stable release and the repository pushed 2026-12-10.
 - 2026-12-11 - Volatile refresh: main ran on through 2026-12-11 (egress DNS withdrawals preserved during control-plane writes with OSEP-0023 upstream subject DNS evidence merged, an execd proxy full-duplex fix, Kotlin protected redirect headers, an SDK session-stream completeness fix, a CLI config secret-output fix, Python bytecode compiled into the server image, and internal domains and leaking assets scrubbed) with release-1.3.0 still the newest stable release, release-1.3.1-rc.4 the newest release object, and the repository pushed 2026-12-11.
+
+- 2026-12-12 - Volatile refresh: main ran on through 2026-12-12 (OSEP-0025 resolver caller auth over ES512 across egress, server, and the Python SDK with a closed-loop E2E job, the JWKS staleness and informer-spawn DoS fixes with capped SDK fetch concurrency, a BatchSandbox same-pod failure recovery, and code-interpreter cancellation cleanup), release-1.3.0 still the newest stable release and release-1.3.1-rc.4 the newest release object, with the repository pushed 2026-12-12.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-12
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -41,6 +41,7 @@ v0.7.0 became the newest tagged release on 2026-12-04: a breaking cut that remov
 v0.7.1 followed on 2026-12-06, the newest tagged release as of 2026-12-08, opening with three features: broker revocations that end with the boot they were issued for, wrap telling a build each time a run boots a sandbox, and compsig signing with the composite key.
 v0.7.2 shipped 2026-12-08 (13:44 UTC): the enterprise module gains brig host introspection, with each sandbox reporting its ref and boot record and a public batch signer added to the Control Room, the hostlease keeps its introspect capability, the Linux runtime bundle pins at rc25, and wrap keeps routed secrets on the host under a supplied policy; v0.7.3 followed the same day at 23:03 UTC, fixing the hostlease to tell a contained host apart from a revoked one; and v0.7.4 became the newest tagged release on 2026-12-09 (19:30 UTC): the macOS package installs on Apple Silicon and boots the user's own runs, the guest is verified by its signed record with a complete signed boot record checked on any runtime, the runtime refuses a hull older than brig needs (with doctor checking the rest against it, issue #791), and the CLI shows what brig is doing while a sandbox starts, with the channel-main 0.7.4 prerelease builds cutting around the stable tag the same day.
 Main ran on past v0.7.1 through 2026-12-07: the enterprise module reports each sandbox's ref and boot record and reads a lease policy sent as its spec alone, and the Linux runtime bundle is pinned to rc25.
+v0.7.1 (2026-12-06, broker revocations that end with the boot they were issued for, wrap telling a build each time a run boots a sandbox, and compsig signing with the composite key) then shipped, followed on three consecutive days by v0.7.2 and v0.7.3 (both 2026-12-08, the enterprise module's brig host introspection with per-sandbox ref and boot-record reporting, the Control Room's public batch signer, the Linux runtime bundle at rc25, and the contained-versus-revoked hostlease fix) and v0.7.4 (2026-12-09, the newest tagged release: the macOS package on Apple Silicon booting the user's own runs, guest verification by signed record on any runtime, and the hull-version refusal), and the channel-main line opened the 0.7.5 line with a prerelease build published 2026-12-11 while main's post-v0.7.4 batch stays unreleased (two Control Room fixes on 2026-12-10: a pending batch's path and content type checked, and an unanswered batch resent instead of signed again), with the repository pushed 2026-12-11.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -98,6 +99,8 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-08 - Recorded v0.7.1 (2026-12-06, the newest tagged release: broker revocations that end with the boot they were issued for, wrap telling a build each time a run boots a sandbox, and compsig signing with the composite key) with main running on through 2026-12-07 (enterprise ref and boot-record reporting, a lease policy read as its spec alone, the Linux runtime bundle pinned to rc25), the repository pushed 2026-12-08, and the channel-main 0.7.2 snapshots marked not a release.
 
 - 2026-12-10 - Volatile refresh: recorded v0.7.2 (2026-12-08, the enterprise module's brig host introspection with per-sandbox ref and boot-record reporting, the Control Room's public batch signer, the Linux runtime bundle at rc25, and routed secrets kept on the host under a supplied policy), v0.7.3 (2026-12-08, the contained-versus-revoked hostlease fix), and v0.7.4 (2026-12-09, the newest tagged release: the macOS package on Apple Silicon booting the user's own runs, guest verification by signed record on any runtime, and the hull-version refusal), with the repository pushed 2026-12-10.
+
+- 2026-12-12 - Volatile refresh: the channel-main 0.7.5 line opened with a prerelease build published 2026-12-11 while v0.7.4 stays the newest tagged release, main's post-v0.7.4 batch recorded (two Control Room batch fixes on 2026-12-10) with the repository pushed 2026-12-11, and the v0.7.1 through v0.7.4 releases joined the Status chain, which the 2026-12-08 and 2026-12-10 bullets had recorded in Changes only.
 
 ## See also
 

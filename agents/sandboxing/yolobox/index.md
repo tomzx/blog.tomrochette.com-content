@@ -1,7 +1,7 @@
 ---
 title: Yolobox
 created: 2026-10-09
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, containers, docker, isolation, open-source]
 readability: 3
@@ -78,6 +78,8 @@ Not for hostile code, by its own docs, and not on hosts where Docker is unavaila
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread holding at 122 points, the release record with v0.19.13 still newest and the seventy-two-release train unchanged); no release or push since the 2026-11-01 record.
 - 2026-11-29 - Volatile refresh for the release train moving: v0.19.14 (2026-11-28, `--instructions FILE` for extra Markdown instructions to fresh Claude or Codex sessions, home-volume backup and restore, `--scratch --reuse-login` without copying the refresh token, an opt-in read-only GitLab proxy with bundled glab, and Codex analytics off by default), the release train moving from seventy-two to seventy-three, with the repository pushed 2026-11-28; stars untouched per the exemption.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record with the seventy-three-release train re-confirmed by a full read and v0.19.14 still newest); no release or push since the 2026-11-28 record, and the fork and open-issue counts refreshed (52 forks, 3 open issues, as of 2026-12-09, the star figure untouched per the exemption).
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record with the seventy-three-release train re-confirmed by a full read and v0.19.14 still newest); no release or push since the 2026-11-28 record.
 
 ## See also
 

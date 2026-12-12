@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-12
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -25,7 +25,7 @@ The README carried testimonials from staff and principal security engineers at D
 
 ## Status
 
-Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-09, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, 326 as of 2026-12-05, and 332 as of 2026-12-10.
+Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-12, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, 326 as of 2026-12-05, 332 as of 2026-12-10, and 340 as of 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nolabs-ai/nono&type=date&theme=dark&legend=top-left" />
@@ -41,6 +41,7 @@ The post-v0.82.0 train continued on main through 2026-11-20, all of it shipped i
 The train continued through 2026-11-23: a TypeSafe API endpoint for network policy, proxied commands run in the session network namespace, a breaking proxy refactor storing endpoint rule paths normalized through EndpointPath, and platform enrollment and audit delivery fixes.
 The train ran on through 2026-12-02: file-open approvals resolved concurrently on Linux, command-backed token stores for OAuth, ambiguous paths allowed for catch-all endpoint rules, advisory platform inheritance resolved with a local profile allowed to extend the assigned profile in advisory mode, explicit empty bodies preserved during TLS interception, the proxy's single header line limit raised to 32 KiB, operations documentation and Kubernetes manifests, device identity preserved across unenrollment, command-only route hosts kept out of the session allowlist, a configurable remote approval view, a profile's `CLAUDE_CONFIG_DIR` kept for Claude Code profiles, and listed non-token paths forwarded on capture hosts.
 Main carried only the release chores through 2026-12-03, so nothing sat unreleased past v0.83.0 as of 2026-12-04; the train resumed on 2026-12-08: platform profile selection with `@platform/<selector>`, local registry packs supported in advisory policy layers, signed remote session stops, bracketed IPv6 loopback recognized in open_urls gates, a once-only warning when the network audit buffer overflows, NEP-0012 proposing workload federation, and NEP-0013 proposing the post-quantum transition, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-10.
+The train ran on through 2026-12-11, unreleased past v0.83.0: platform errors explaining session stops and launch blocks and naming unavailable selectors, an assigned profile run directly with --profile @platform, and single-use workload enrolment covered by tests, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-12, and the repository pushed 2026-12-12.
 Main still ends at the 2026-12-03 release chores as of 2026-12-05, the later push being branch activity.
 **Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, and the advisory record rather than public debate, with the enterprise testimonials the README once carried gone as of 2026-12-05.**
 
@@ -92,6 +93,8 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-12-08 - Volatile refresh: the unreleased train advanced through 2026-12-08 (a CLI fix waiting for platform confirmation before showing the approval view, plus dependency bumps) with v0.83.0 still the newest tag and release, the advisory count holding at seventeen with the newest on 2026-12-04, and the repository pushed 2026-12-08.
 
 - 2026-12-10 - Volatile refresh: the post-v0.83.0 train resumed on 2026-12-08 (platform profile selectors, local registry packs in advisory policy layers, signed remote session stops, IPv6 loopback in open_urls gates, NEP-0012 workload federation, and NEP-0013 post-quantum transition), the advisory index re-read at seventeen with nothing new, open issues and PRs at 332, and the repository pushed 2026-12-09.
+
+- 2026-12-12 - Volatile refresh: the unreleased train advanced through 2026-12-11 (platform errors explaining session stops and launch blocks and naming unavailable selectors, --profile @platform direct runs, single-use workload enrolment tests), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs at 340, and the repository pushed 2026-12-12.
 
 ## See also
 

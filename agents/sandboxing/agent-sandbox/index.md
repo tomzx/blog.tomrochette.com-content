@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -46,6 +46,7 @@ Main's post-v1.0.13 work through 2026-12-03 has the TypeScript SDK watch the `Sa
 Main ran on past the release through 2026-12-07, unreleased past v1.0.13: a RouterAuthToken for Go SDK sandbox-router authentication, the Ray example migrated to the Go sandbox-router, a Kueue example showing a sandbox waiting in the queue, a review-pr skill and refreshed API conventions copy, and the olm 1.0.13 bump.
 v1.0.14 followed on 2026-12-10 (published after that day's volatile reading) as the release that lands the train above: controller-managed Services now select Pods by `agents.x-k8s.io/sandbox-uid` instead of `agents.x-k8s.io/sandbox-name-hash` (action required: anything matching the old selector must migrate), the sandbox-router's direct `X-Sandbox-Pod-IP` dialing restricts to loopback addresses, the controller Helm chart (0.1.6) gains the HA and Deployment label options, and the Go, Python, and TypeScript SDKs carry lifecycle and authentication updates.
 Main ran on past the release through 2026-12-11, unreleased past v1.0.14: the Go SDK gains a GKE pod snapshots extension, an agents-net-dra example arrives for zero-sidecar PEP egress with its docs-site publish, the cilium-egress example migrates to the Go sandbox-router, a warmpool fix keeps released Sandboxes unowned during orphan deletion, the release automation drops its GCP credentials, and the examples consolidate further (the analytics-tool example into jupyterlab, the gke-swap density benchmark out of examples, the gemini-cu-sandbox kind test through the Go router), with the repository pushed 2026-12-11.
+Main ran on through 2026-12-12, unreleased past v1.0.14: a PVC retention policy for Sandboxes (the #2213 feature), a KEP-426 proposal for a RollingUpdate strategy on SandboxWarmPool, a Suspend lifecycle-lock guard in the Go SDK, and example updates (a late-bind storage warm pool on python-runtime-sandbox v1.0.14 and a nono-sandbox walkthrough installing a current release), with the repository pushed 2026-12-12.
 
 ## Strengths
 
@@ -99,6 +100,8 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 
 - 2026-12-10 - Volatile refresh: the post-v1.0.12 train advanced through 2026-12-10 (Helm disruption budget, priority class, and spread constraints, warm-pool template metadata applied in place, the sandbox-router loopback-only X-Sandbox-Pod-IP dial, empty-namespace calls using the client's namespace, the Go SDK tracking dead port-forward handles for DeleteAll, and the examples consolidated), v1.0.13 still the newest release, with the repository pushed 2026-12-10.
 - 2026-12-11 - Recorded v1.0.14 (2026-12-10, published after that day's reading: Service selectors moved from sandbox-name-hash to sandbox-uid with a migration requirement, the sandbox-router loopback-only X-Sandbox-Pod-IP dial, the controller Helm chart 0.1.6 HA and Deployment label options, and SDK lifecycle and authentication updates) landing the train recorded above, and main's post-v1.0.14 batch through 2026-12-11 (the Go SDK GKE pod snapshots extension, the agents-net-dra example with its docs-site publish, the cilium-egress migration to the Go router, the warmpool orphan-deletion fix, the release automation's GCP credential removal, and the further example consolidations), unreleased, with the repository pushed 2026-12-11.
+
+- 2026-12-12 - Volatile refresh: main ran on through 2026-12-12 unreleased past v1.0.14 (a PVC retention policy for Sandboxes, the KEP-426 RollingUpdate proposal for SandboxWarmPool, a Suspend lifecycle-lock guard in the Go SDK), v1.0.14 still the newest release, with the repository pushed 2026-12-12.
 
 ## See also
 
