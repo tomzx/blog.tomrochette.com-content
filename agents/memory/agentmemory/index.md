@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -103,6 +103,8 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-07 - Recorded v0.9.35 (December 6, npm in sync at 0.9.35): a populated platform data directory wins over a legacy `./data` store with a warning at each start, `AGENTMEMORY_SECRET` never travels over plain HTTP to a non-loopback host, and graph retrieval indexes upgrade to a compact schema 5 layout at startup; recorded the pending December 6-to-7 eval batch (30 commits: a separate reader endpoint and Claude request settings for QA runs, LongMemEval official history and chain-of-note reader, a keyless ATM-Bench harness); the push date refreshed to 2026-12-07.
 - 2026-12-07 - Rotation claim-level re-read: the Status lead reworded to name v0.9.35 as the newest release (it still opened the chain with the v0.9.33 November 21 sentence); the README's benchmark claim corrected to its current wording (at least one relevant source for 96.2 percent of LongMemEval-S answerable questions and every required source for 84.7, the 95.2 percent R@5 figure gone), the 888k-token compression-spend table recorded as dropped from the README, and the engine pin corrected to iii v0.25.1; open issues and pull requests refreshed to 387 and trailing-month npm downloads to 77,871 (2026-11-07 to 2026-12-07), with the 54 tools, 12 hooks, 17 skills, and plugin lists re-read unchanged.
 - 2026-12-10 - Volatile re-verification: no release after v0.9.35; the pending December 7-to-10 eval and viewer batch extended (69 commits now: the recorded reader-endpoint work grown with the LongMemEval official json history and chain-of-note readers and the `--types` subsets, PersonaMem wired to the reader endpoint, and a viewer unlock state that shows authorization-required instead of unreachable on a 401, with an optional remember-on-this-device for the viewer secret and one unlock path resetting the 401 and running the fallback); the push date refreshed to 2026-12-10.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-10, no release after v0.9.35, the license still Apache-2.0).
 
 ## See also
 

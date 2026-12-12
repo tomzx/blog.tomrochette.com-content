@@ -16,6 +16,7 @@ Persistent memory for agents: the file conventions, the portable format, the cap
 - [Cabinet](cabinet/index.md) - the MIT self-hosted knowledge base where every artifact is a markdown file on disk and an onboarded agent team works it on a schedule, quiet since August.
 - [claude-mem](claude-mem/index.md) - the 101.1k-star plugin that captures coding-agent sessions, compresses them with your tokens, and reinjects the context.
 - [claude-obsidian](claude-obsidian/index.md) - the MIT Claude Code plugin that turns a source inbox into a self-organizing Obsidian-vault knowledge graph with per-claim provenance and transactional writes, 15.9k stars with no independent coverage yet.
+- [claude-reflect](claude-reflect/index.md) - the MIT Claude Code plugin and early-access mod that promotes your corrections into permanent CLAUDE.md/AGENTS.md rules and proposes slash commands from repeated session patterns, dormant since October 2026.
 - [Cognee](cognee/index.md) - the Apache-2.0 graph-memory pipeline with the whole engine self-hostable and a flat per-token cloud.
 - [deja](deja/index.md) - the MIT one-binary transcript index: recall of what 53 coding agents already wrote to disk, no capture step, no LLM, self-run benchmarks committed as artifacts.
 - [Emulo](emulo/index.md) - the MIT session miner that compiles the messages you typed into a you.md working profile with dated verbatim receipts, carrying a published 0-for-9 placebo result.
@@ -87,3 +88,4 @@ Its members are compared on shared rows in the [Memory Feature Matrix](memory-fe
 - 2026-10-28 - Added Sno Station.
 - 2026-11-25 - Added Hippo Memory.
 - 2026-12-09 - Added MemoSync.
+- 2026-12-12 - Added claude-reflect.

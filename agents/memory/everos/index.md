@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -106,6 +106,8 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-05 - Volatile re-verification: no release after v1.8.0; recorded the pending December 3-to-4 default-branch batch (named embedding providers, the memory root private to its owner, skill filter and case-lineage fixes, upstream error classification, the credential redaction fix, and the lifecycle invariants document); the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: no release after v1.8.0; recorded the pending December 7 batch (unfinished memcell extraction resumed, the system database private on POSIX, Hangul tokens kept with character bigrams); the push date refreshed to 2026-12-07.
 - 2026-12-10 - Volatile re-verification: no release after v1.8.0; the pending batch extended (December 8-to-10: owner deletion serialized with delivery models added (#702), device-add audit retention and the 429 input-log line pinned by tests); the push date refreshed to 2026-12-10.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, docs, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-10, no release after v1.8.0, the license still Apache-2.0).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Engrim
 created: 2026-09-10
-updated: 2026-12-09
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, sqlite, local-first]
 readability: 3
@@ -89,6 +89,8 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (the repository API, license, releases, README, PyPI, the Show HN thread), no facts changed (pushed 2026-09-26, MIT, releases and PyPI still at v1.4.11 from 2026-09-22 with 26 releases, the seven-CLI banner and the 105-session case study unchanged, the thread steady at 93 points).
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (the repository API, license, releases, README, PyPI, the Show HN thread page and its Algolia record), no facts changed (still pushed 2026-09-26, v1.4.11 the latest release on both PyPI and the releases endpoint with 26 releases, the thread steady at 93 points).
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (the repository API, license, releases, README, PyPI, the Show HN thread and its Algolia record, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), one fact changed: the default branch moved for the first time since September with a docs commit adding SEO metadata, a sitemap, robots.txt, and llms.txt (2026-12-08), while no release follows v1.4.11 (PyPI still at 1.4.11 with 26 releases), the seven-CLI banner is unchanged, the license stays MIT, and the thread stays at 93 points; the push date refreshed to 2026-12-08.
+
+- 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI, the Show HN thread and its Algolia record, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-08, PyPI still at 1.4.11, no release after v1.4.11, the license still MIT).
 
 ## See also
 
