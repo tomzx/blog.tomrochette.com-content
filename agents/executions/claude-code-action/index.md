@@ -1,7 +1,7 @@
 ---
 title: Claude Code Action
 created: 2026-10-11
-updated: 2026-12-10
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, claude-code, scheduling]
 readability: 3
@@ -24,8 +24,8 @@ It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x rel
 ## Status
 
 **Active, official, and large.**
-9,497 stars as of 2026-10-13, 2,343 forks and 976 open issues and pull requests as of 2026-12-10 (GitHub API), created 2025-05-19 and pushed 2026-12-10, a push that again landed off the default branch, whose head is still the 2026-12-05 commit that keeps Claude's file tools out of Mix's home directory (#2135).
-The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.296 on 2026-12-05), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
+9,497 stars as of 2026-10-13, 2,343 forks and 976 open issues and pull requests as of 2026-12-10 (GitHub API), created 2025-05-19 and pushed 2026-12-12, with commits back on the default branch, whose head is a .gitattributes check that a partial git add can drop files (#2163) above the rendered-HTML prompt-text build (#2162), both 2026-12-12, after the 2026-12-10 push had landed off the default branch.
+The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.298 on 2026-12-12, which adds an approvals policy, above v1.0.297's Claude Code 2.1.345 bump of 2026-12-11 and v1.0.296 of 2026-12-05), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
 Hacker News has no dedicated launch thread; the most substantive coverage is a February 2026 security writeup that chained an external prompt injection through a PR-title race condition (TOCTOU) into remote code execution inside the privileged workflow, rated CVSS 7.7 (high) by Anthropic and fixed only in January 2026 after a months-long remediation, and beside it a July 2025 post describing an accidental prompt injection through the action (8 points, zero comments); both are the representative failure modes for every mention-triggered agent.
 
 <picture>
@@ -87,6 +87,7 @@ My disagreeable claim: the mention workflow is the best default in this category
 - 2026-12-05 - Fully re-verified in rotation with every cited URL re-fetched: the README (mention, assignment, and automation triggers, provider paths, the `/install-github-app` quickstart, the migration guide, and the solutions catalog), the security docs (the RISKY flags, secret scrubbing, bubblewrap isolation, the bot-allowlist warning, and the fork-skip section), the usage docs, the official GitHub Actions docs, the repo page, the no-dedicated-launch-thread search, the July 2025 injection report (8 points, zero comments), the February 2026 Stawinski writeup (CVSS 7.7), and pull request 2114 all re-confirmed; the release train moved to v1.0.295 (2026-12-04), the Latest badge still sits on the v1.0 announcement release, and the counters refreshed (2,322 to 2,326 forks, 966 to 963 open issues and pull requests, pushed 2026-12-05).
 - 2026-12-08 - Re-verified in rotation with every cited URL re-fetched: the README's migration guide, solutions guide, and automation triggers, the security doc's RISKY flag and `allow_fork_prs` upgrade note (the fork-pull-request skip of #2114, still merged), and the cited HN thread still live (read through Algolia after the item page answered 429); v1 still the only release and the counters refreshed (2,326 to 2,340 forks, 963 to 975 open issues and pull requests, pushed 2026-12-07 with that push landing off the default branch, whose head is the 2026-12-05 #2135 commit).
 - 2026-12-10 - Recorded the v1.0.296 release (2026-12-05), published after the 2026-12-05 train fetch and missed by the 2026-12-08 re-verification, which re-checked only the releases/latest endpoint this repository pins to the 2025 v1 announcement; the counters refreshed (2,340 to 2,343 forks, 975 to 976 open issues and pull requests, pushed 2026-12-10 again off the default branch, whose head stays the 2026-12-05 #2135 commit).
+- 2026-12-12 - Release train moved to v1.0.298 (2026-12-12), which adds an approvals policy, above v1.0.297 (2026-12-11, the Claude Code 2.1.345 bump), and commits returned to the default branch (head #2163) after the 2026-12-10 push had landed off it.
 
 ## See also
 

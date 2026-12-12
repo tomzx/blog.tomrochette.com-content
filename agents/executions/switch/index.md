@@ -1,7 +1,7 @@
 ---
 title: Switch
 created: 2026-11-19
-updated: 2026-12-11
+updated: 2026-12-12
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, chat-bridge, self-hosted]
 readability: 3
@@ -25,8 +25,8 @@ It is built by SandboxAQ (the license copyright reads SB Technology, Inc. dba Sa
 ## Status
 
 **Active, institutionally backed, and the largest chat-bridge in this category by stars, with an independent footprint of one thread.**
-4,587 stars as of 2026-11-19 (the creation baseline), 433 forks and 565 open issues and pull requests as of 2026-12-11 (GitHub API), repository created 2026-07-16 and pushed 2026-12-11.
-The release train is dense for a project this age: on 2026-12-09 every stable line moved again, switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable (all published that day, the controller promoted from its dev train) above the 2026-12-08 sweep that had moved switch-core and switch-agent-controller 0.33.0 through 0.33.2 and Console 0.42.0 at once, with the switch-agent-controller 0.33.4-dev train continuing daily (0.33.4-dev.915 the newest build, 2026-12-11). The core 0.33.2 cut scopes the Chats surface to your own agents, matching the private scoping of rooms and devices, and the controller release runs managed agents on your own Linux or macOS machines behind a signature-checked install.
+4,587 stars as of 2026-11-19 (the creation baseline), 433 forks and 565 open issues and pull requests as of 2026-12-11 (GitHub API), repository created 2026-07-16 and pushed 2026-12-12.
+The release train is dense for a project this age: on 2026-12-09 every stable line moved again, switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable (all published that day, the controller promoted from its dev train) above the 2026-12-08 sweep that had moved switch-core and switch-agent-controller 0.33.0 through 0.33.2 and Console 0.42.0 at once, with the switch-agent-controller 0.33.4-dev train continuing daily (0.33.4-dev.924 the newest build, 2026-12-11). The core 0.33.2 cut scopes the Chats surface to your own agents, matching the private scoping of rooms and devices, and the controller release runs managed agents on your own Linux or macOS machines behind a signature-checked install.
 The README carries a #1 Product of the Day Product Hunt badge, and the vendor's case study names Mount Sinai West's physician-led MSW Lab as a design partner, in alpha and built around the Trust product line rather than Rooms.
 The community footprint on Hacker News is one self-submitted thread (2026-08-27, 1 point, zero comments) linking the repository, so the stars carry no visible independent discussion anywhere.
 
