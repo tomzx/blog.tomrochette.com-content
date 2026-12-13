@@ -1,7 +1,7 @@
 ---
 title: AI Dev Tasks
 created: 2026-10-08
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, prd, prompt-pack, open-source, dormant]
 readability: 3
@@ -18,13 +18,13 @@ AI Dev Tasks is two Apache-2.0 markdown prompt files, `create-prd.md` and `gener
 
 A repository holding two markdown rule files rather than software: `create-prd.md` (81 lines) makes the assistant ask three to five clarifying questions and draft a PRD, and `generate-tasks.md` (70 lines) turns the PRD into `tasks/[feature].md` with numbered parent tasks, sub-tasks, a Relevant Files section, a mandatory task 0.0 create-feature-branch, and a hard pause for the user's "Go" before sub-tasks are generated.
 There is no CLI, no MCP server, no database, and no runtime state: the generated checklist is the tracker, and its checkboxes are the only record of progress.
-The workflow runs in any AI IDE or CLI that can read a file (the README names Amp, Claude Code, and Windsurf alongside its Cursor origins), and the 1,708 forks show it was personalized everywhere.
+The workflow runs in any AI IDE or CLI that can read a file (the README names Amp, Claude Code, and Windsurf alongside its Cursor origins), and the fork count shows it was personalized everywhere.
 It is maintained by the snarktank identity under Apache-2.0, with 65 commits in the repository's life.
 
 ## Status
 
 Dormant.
-As of 2026-12-11: 7,799 stars (as of 2026-10-14), 1,692 forks, 10 open issues and pull requests, created 2025-04-19, last push 2025-11-05 (a year and six days without a push), no release or tag ever published, Apache-2.0 throughout.
+As of 2026-12-13: 7,799 stars (as of 2026-10-14), 1,692 forks, 10 open issues and pull requests, created 2025-04-19, last push 2025-11-05 (over a year without a push), no release or tag ever published, Apache-2.0 throughout.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=snarktank/ai-dev-tasks&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ As of 2026-12-11: 7,799 stars (as of 2026-10-14), 1,692 forks, 10 open issues an
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=snarktank/ai-dev-tasks&type=date&legend=top-left" />
 </picture>
 
-The repository's own About links its widest exposure, a demonstration on Claire Vo's [How I AI podcast](https://www.youtube.com/watch?v=fD4ktSkNCw4), and 2025 coverage ran through tutorials and video rather than Hacker News (an HN story search for the project returns zero hits, re-confirmed 2026-12-08).
+The repository's own About links its widest exposure, a demonstration on Claire Vo's [How I AI podcast](https://www.youtube.com/watch?v=fD4ktSkNCw4), and 2025 coverage ran through tutorials and video rather than Hacker News (an HN story search returns one unrelated hit, a 1-point Show HN for a different tool named status, and no story about the project, re-confirmed 2026-12-13).
 There is no deprecation notice or handoff: the repository simply stopped.
 
 ## Strengths
@@ -45,7 +45,7 @@ There is no deprecation notice or handoff: the repository simply stopped.
 ## Cautions
 
 - There is no state layer: nothing serializes two agents on one list, survives a context reset, or answers "what is unblocked", so it is a to-do file, not a tracker.
-- Dormant for eleven months with seven pull requests unmerged; any fix you need is yours to make.
+- Dormant for over a year with seven pull requests unmerged; any fix you need is yours to make.
 - The structure lives or dies on the model following the prompt, and weaker models drop the format, which is why the community forks grew tool-specific setup instructions.
 - What succeeded it is in this category: Task Master runs the same PRD-first idea as a stateful MCP server and CLI, and Backlog.md gates human review around authored task files.
 
@@ -77,6 +77,7 @@ My disagreeable claim: ai-dev-tasks was never a tool at all, and its 7.8k stars 
 - 2026-11-22 - Rotation re-verification with every cited URL re-fetched live (repository, API, both prompt files re-read unchanged at 81 and 70 lines, the podcast link through its consent shell, the HN story search still at zero hits); still dormant with the last push at 2025-11-05 and counts refreshed (1,698 forks).
 - 2026-12-08 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05 (one year to the day), no release or tag ever, and counts refreshed (1,696 forks).
 - 2026-12-11 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,692 forks, four fewer than the last read).
+- 2026-12-13 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,692 forks), with the story search's single hit an unrelated status app and no story about the project.
 
 ## See also
 
@@ -88,8 +89,8 @@ My disagreeable claim: ai-dev-tasks was never a tool at all, and its 7.8k stars 
 ## References
 
 - https://github.com/snarktank/ai-dev-tasks - repository: README, the two prompt files, scale, the About link to the podcast demonstration (fetched 2026-10-08)
-- https://api.github.com/repos/snarktank/ai-dev-tasks - stars, forks, dates, license, push date as of 2026-11-14
+- https://api.github.com/repos/snarktank/ai-dev-tasks - stars, forks, dates, license, push date as of 2026-12-13
 - https://raw.githubusercontent.com/snarktank/ai-dev-tasks/main/README.md - the five-step workflow and the How I AI demonstration link
 - https://raw.githubusercontent.com/snarktank/ai-dev-tasks/main/generate-tasks.md - parent tasks, sub-tasks, task 0.0, and the /tasks/ output contract
 - https://www.youtube.com/watch?v=fD4ktSkNCw4 - the How I AI demonstration (consent shell on fetch 2026-10-08; the claim is grounded in the repository's own README link)
-- https://hn.algolia.com/api/v1/search?query=%22ai-dev-tasks%22&tags=story - zero story hits as of 2026-11-14, the missing HN footprint
+- https://hn.algolia.com/api/v1/search?query=%22ai-dev-tasks%22&tags=story - no story about the project as of 2026-12-13 (the one hit is an unrelated status app), the missing HN footprint
