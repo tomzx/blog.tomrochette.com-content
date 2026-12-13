@@ -1,7 +1,7 @@
 ---
 title: Owain Lewis
 created: 2026-09-24
-updated: 2026-12-04
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, youtube, agentic-coding, software-factory, claude-code, llm=glm-5.4]
 readability: 3
@@ -16,16 +16,16 @@ Owain Lewis is a UK-based AI engineer and engineering director whose YouTube cha
 
 ## What it is
 
-A YouTube channel (21.1K subscribers as of 2026-12-04) run by Owain Lewis, who describes himself as a principal AI engineer and engineering director with 20 years in software, now running his own AI consultancy.
+A YouTube channel (21.5K subscribers as of 2026-12-13) run by Owain Lewis, who describes himself as a principal AI engineer and engineering director with 20 years in software, now running his own AI consultancy.
 Coverage is practical agentic engineering: agent loops, nested subagents, software factories, coding agents built from scratch, and Claude Code and Codex workflows.
 Each video pairs with open source he maintains: Machinist (factory infrastructure, 455 stars), blueprint (agent skills, 403 stars), Push (a coding-agent gateway, 196 stars), Neo (a minimal multi-agent harness, 144 stars), and a youtube-tutorials companion repo.
 Uploads run about weekly, and descriptions read like engineering writeups that state token costs, failure modes, and when he would not use his own build.
 
 ## Status
 
-Active and steady at modest scale as of 2026-12-04.
-The channel was created 2014-07-20 and shows 21.1K subscribers and 41 videos; the latest upload is "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01, 32,712 views as of 2026-12-04), after "Gemini 4 Neon Is INCREDIBLE. Should You Switch?" (2026-11-24, 20,050 views as of 2026-12-04), "AI Automation With Claude Code Full Course 2027" (2026-11-17, 11,617 views as of 2026-12-04), and "Google's NEW Approach to Spec-Driven Development with Claude Code" (2026-11-11, 67,033 views as of 2026-12-04, his strongest launch since the July factory video), a walkthrough of Google's EGM spec-driven-development plugin for Claude Code and Codex.
-That makes 24 uploads between 2026-05-15 and 2026-12-01, roughly one per week, reconfirmed against the RSS feed, after "Claude Code + Linear = An ENTIRE AI Team" (2026-11-02, 13,694 views as of 2026-12-04) and "How Anthropic Reviews 30,000 Claude Code Changes a Day" (2026-10-26, 20,090 views as of 2026-12-04).
+Active and steady at modest scale as of 2026-12-13.
+The channel was created 2014-07-20 and shows 21.5K subscribers and 42 videos; the latest upload is "The Best Google Antigravity Course In The World" (2026-12-11, a complete Google Antigravity course walkthrough from skill bundles to multi-agent swarms), after "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01, 32,712 views as of 2026-12-04), after "Gemini 4 Neon Is INCREDIBLE. Should You Switch?" (2026-11-24, 20,050 views as of 2026-12-04), "AI Automation With Claude Code Full Course 2027" (2026-11-17, 11,617 views as of 2026-12-04), and "Google's NEW Approach to Spec-Driven Development with Claude Code" (2026-11-11, 67,033 views as of 2026-12-04, his strongest launch since the July factory video), a walkthrough of Google's EGM spec-driven-development plugin for Claude Code and Codex.
+That makes 25 uploads between 2026-05-15 and 2026-12-11, roughly one per week, reconfirmed against the RSS feed, after "Claude Code + Linear = An ENTIRE AI Team" (2026-11-02, 13,694 views as of 2026-12-04) and "How Anthropic Reviews 30,000 Claude Code Changes a Day" (2026-10-26, 20,090 views as of 2026-12-04).
 The 2026-10-05 DevOps-agent upload reached 12,947 views and the 2026-09-28 "JEV Explained" sat at 10,555, while the 2026-09-21 "Inside OpenAI's Agentic Software Factory" climbed to 24,153 (all as of 2026-10-24).
 Reach concentrates in the factory videos: "I Built an Agentic Software Factory" (2026-07-25) is his biggest recent at 82,379 views, while most uploads land between 3,000 and 30,000.
 Trajectory is upward without a breakout, and his roughly 1.2K combined GitHub stars across the pinned repos carry more durable weight than the sub count suggests.
@@ -39,15 +39,15 @@ Trajectory is upward without a breakout, and his roughly 1.2K combined GitHub st
 
 ## Cautions
 
-- The funnel has layered rather than narrowed: the 2026-11-17 and 2026-11-24 descriptions lead with aiengineer.co and a free "AI developer" Skool community (469 members as of 2026-12-04, up from 293) ahead of the paid one, the newest description (2026-12-01) links aiengineer.co/sfe/ and the Machinist repository and no Skool page, the paid AI Engineer community lists at $97/month (164 members as of 2026-12-04, repriced from $67), the Google Cloud sponsorship sits on the 2026-10-12 workflow video and no upload since carries one, so treat the free-skills funnel as the business model it is.
+- The funnel has layered rather than narrowed: the paid community was rebranded from the "AI Engineer" Skool community ($97/month, 164 members as of 2026-12-04) to "100x Engineering" at 100xengineering.com, now listing $397/year with 159 members as of 2026-12-13, the free "AI developer" Skool community grew to 519 members (from 469), the newest description (2026-12-11) leads with the free community's resources link and a "Become a 100x developer" 100xengineering.com plug, and the channel description ends "Become a 100x engineer at aiengineer.co", so treat the free-skills funnel as the business model it is.
 - The scope is one-person consultancy scale: his factory runs his backlog, not a regulated enterprise codebase, so transplant the patterns rather than the numbers.
 - No critical community filter exists: Hacker News has zero threads on his channel content (searched again 2026-12-04), so his techniques have not been stress-tested in public argument.
 - View counts are modest, so the community surface for catching errors in his techniques is thin.
 
 ## Pricing
 
-The videos are free to watch (as of 2026-12-04).
-The funnel around them is paid-first but runs a free tier: his "AI Engineer" Skool community lists at $97/month (164 members as of 2026-12-04, repriced from $67/month), a second free "AI developer" community (469 members as of 2026-12-04) leads the 2026-11-17 and 2026-11-24 descriptions, the aiengineer.co starter resources remain a free email capture, and one upload (2026-10-12) carried a Google Cloud sponsorship.
+The videos are free to watch (as of 2026-12-13).
+The funnel around them is paid-first but runs a free tier: his community, rebranded from the "AI Engineer" Skool community to "100x Engineering" (100xengineering.com), lists at $397/year (159 members as of 2026-12-13, formerly "AI Engineer" at $97/month with 164 members), the free "AI developer" Skool community (519 members as of 2026-12-13) leads the newest description's resource links, the aiengineer.co starter resources remain a free email capture, and one upload (2026-10-12) carried a Google Cloud sponsorship.
 
 ## Price history
 
@@ -55,6 +55,7 @@ The funnel around them is paid-first but runs a free tier: his "AI Engineer" Sko
 | ---- | ---- | ------ | ------ |
 | 2026-10-24 | AI Engineer Skool community | Baseline: videos free; community listed at $67/month with 150 members; free resources still behind the aiengineer.co email capture. | https://www.skool.com/aiengineer/about |
 | 2026-12-02 | AI Engineer Skool community | $67/month -> $97/month (164 members; the 2026-11-14 check still read $67 with 167 members); the free "AI developer" community read 458 members (293 on 2026-11-14). | https://www.skool.com/aiengineer/about |
+| 2026-12-13 | 100x Engineering (formerly AI Engineer Skool community) | $97/month -> $397/year, rebranded to 100x Engineering at 100xengineering.com (159 members, down from 164); the free "AI developer" community read 519 members (469 on 2026-12-04). | https://www.skool.com/aiengineer/about |
 
 ## Compared to
 
@@ -87,6 +88,7 @@ Not for someone who wants model-release news, enterprise-scale case studies, or 
 - 2026-11-25 - Cadence check (feed refetched): two new uploads, "AI Automation With Claude Code Full Course 2027" (2026-11-17) and "Gemini 4 Neon Is INCREDIBLE. Should You Switch?" (2026-11-24), making 23 uploads between May 15 and November 24, 2026; "Google's NEW Approach to Spec-Driven Development with Claude Code" reached 62,980 views.
 - 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: new upload "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01) makes 24 uploads between May 15 and December 1, 2026; the paid AI Engineer Skool community repriced from $67 to $97/month (164 members, from 167) and the free "AI developer" community grew to 458 members (from 293), recorded in Price history; the Google Cloud sponsorship is corrected to the 2026-10-12 upload with none since; the channel reads 20.9K subscribers and 41 videos.
 - 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: no upload newer than "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01); the paid AI Engineer Skool community held at $97/month (164 members) and the free "AI developer" community grew to 469 members (from 458); the newest description is corrected to link aiengineer.co/sfe/ and the Machinist repository with no Skool page, the free community leading the 2026-11-17 and 2026-11-24 descriptions instead; the channel reads 21.1K subscribers and 41 videos.
+- 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: new upload "The Best Google Antigravity Course In The World" (2026-12-11) makes 25 uploads between May 15 and December 11, 2026; the paid community rebranded from "AI Engineer" ($97/month, 164 members) to "100x Engineering" at $397/year (159 members) with 100xengineering.com as its site, recorded in Price history; the free "AI developer" community grew to 519 members (from 469); the newest description leads with the free community's resources link and a 100xengineering.com plug; the channel reads 21.5K subscribers and 42 videos (feed, Skool pages, 100xengineering.com, and the newest video URL fetched this run).
 
 ## See also
 
@@ -97,13 +99,15 @@ Not for someone who wants model-release news, enterprise-scale case studies, or 
 
 ## References
 
-- https://www.youtube.com/watch?v=tPkrKJ923aU - "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01), the newest upload
+- https://www.youtube.com/watch?v=ocDKAY0W8fw - "The Best Google Antigravity Course In The World" (2026-12-11), the newest upload, a complete Google Antigravity course walkthrough
+- https://www.youtube.com/watch?v=tPkrKJ923aU - "How I Review AI Code In A Software Factory (5 Tactics)" (2026-12-01), the upload before it
 - https://www.youtube.com/watch?v=NYP9aSuQ9sI - "Gemini 4 Neon Is INCREDIBLE. Should You Switch?" (2026-11-24)
 - https://www.youtube.com/watch?v=QTgEHpk5rik - "AI Automation With Claude Code Full Course 2027" (2026-11-17)
-- https://www.youtube.com/@owainlewis - the channel: identity, 21.1K subscribers, and 41 videos as of 2026-12-04 (rendered to a browser user-agent)
+- https://www.youtube.com/@owainlewis - the channel: identity, 21.5K subscribers, and 42 videos as of 2026-12-13 (rendered to a browser user-agent)
 - https://www.youtube.com/feeds/videos.xml?channel_id=UC08YjBHjjPFu8T1KbHGomnQ - the RSS feed that grounds cadence, titles, dates, view counts, and the 2014-07-20 channel creation (the uploads tab renders to a browser user-agent as of 2026-12-02, after returning JavaScript shells through 2026-11-14)
-- https://www.skool.com/aiengineer/about - the $97/month (formerly $67) Skool community the newest descriptions funnel to: pricing, member count, and what the membership includes
-- https://www.skool.com/ai-developer/about - the free "AI developer" community the 2026-11-17 and 2026-11-24 descriptions lead with: free membership and member count as of 2026-12-04
+- https://www.skool.com/aiengineer/about - the Skool page of his paid community, rebranded from "AI Engineer" to "100x Engineering": $397/year, 159 members, and what the membership includes as of 2026-12-13
+- https://100xengineering.com - the rebranded community's own site: the $397/year join price, principles, curriculum, and live calls
+- https://www.skool.com/ai-developer/about - the free "AI developer" community the newest description leads with: free membership and 519 members as of 2026-12-13
 - https://github.com/owainlewis - the GitHub profile linking this channel, with bio, location, and pinned repo star counts
 - https://owainlewis.com - the personal site: positioning, newsletter, and community links
 - https://aiengineer.co/start - the free starter pack and email funnel behind the older video descriptions, now sharing description space with the Skool community link

@@ -1,7 +1,7 @@
 ---
 title: Mario Zechner
 created: 2026-09-24
-updated: 2026-12-04
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, developer, coding-agents, open-source, llm=glm-5.4]
 readability: 3
@@ -20,15 +20,15 @@ An Austrian (Graz-based) developer, coach, and angel investor who created libgdx
 His current work is pi, formerly badlogic/pi-mono, now earendil-works/pi: an MIT-licensed TypeScript toolkit (unified LLM API, agent loop, TUI, coding agent CLI) whose flagship philosophy is a system prompt under 1,000 tokens, four tools, YOLO-by-default permissions, and deliberate refusal to ship MCP, plan mode, todos, or subagents.
 The MCP refusal has since softened into mediation: the v0.99.0 release (2026-09-29) shipped codemode, tool search, and MCP support as built-in extensions, with MCP tools hidden behind codemode exposure and a one-line system prompt section instead of declared to the model.
 He documents every refusal in long posts with benchmarks, most notably the November 2025 "What I learned building an opinionated and minimal coding agent" and the November 2025 anti-MCP essay showing a 225-token CLI toolset replacing a 13.7k-token MCP server.
-Since April 2026 pi is owned by Earendil with him at the helm, planned as three tiers: MIT core forever, Fair Source value-adds, proprietary enterprise features not yet built.
+Since April 2026 pi is owned by Earendil with him at the helm, planned as three tiers: MIT core forever, Fair Source value-adds (shipped as the paid Radius memberships on 2026-12-10), and proprietary enterprise features not yet built.
 
 ## Status
 
-Active, well-resourced, and newly commercial as of 2026-12-02.
-The pi repository shows about 114.7k stars and 14.6k forks as of 2026-10-13, and the release cadence tightened from roughly weekly to nearly daily through the 1.0 sprint: v0.99.0 and v0.99.1 on 2026-09-29 (codemode plus MCP landed in v0.99.0), v0.99.2 on 2026-09-30, v1.0.0 on 2026-10-01 (per the repo's releases; our [Harnesses note](../../harnesses/pi/index.md) tracks the detail), v1.0.1 on 2026-10-03, v1.0.2 on 2026-10-04, v1.0.3 plus v1.0.4 on 2026-10-05, v1.1.0 on 2026-10-07, then v1.2.0 on 2026-10-12 (per-key OpenRouter model lists and published configuration schemas), v1.3.0 on 2026-10-15 (choosing where /share uploads go, gist or radius), v1.4.0 on 2026-10-21 (image input for codemode classifiers), v1.5.0 on 2026-11-02 (extension update changelogs plus faster incremental streaming rendering), v1.5.1 on 2026-11-09, v1.5.2 on 2026-11-10, v1.6.0 on 2026-11-20 (GPT-6.2 Astra and Sol added to the OpenAI providers with Sol the new default, a breaking change to extension component render output, and find-tool path patterns made relative like grep's glob), v1.6.1 on 2026-11-25 (decision models callable from codemode's classify, one setting per transcript notice, and a dialog status kind for extension dialogs), and v1.7.0 on 2026-11-27 (terminal session resume after a restart, image generation in codemode, and GitHub Copilot prompt caching kept across thinking-level changes), then v1.8.0 on 2026-12-03 (the stateless MCP 2026-07-28 protocol revision, an mcp.json schema, unloaded llama.cpp models listed in /model, OpenRouter image models in codemode, and an appendUsage extension API), per the repo's releases fetched this run.
+Active, well-resourced, and newly commercial as of 2026-12-13.
+The pi repository shows about 114.7k stars and 14.6k forks as of 2026-10-13, and the release cadence tightened from roughly weekly to nearly daily through the 1.0 sprint: v0.99.0 and v0.99.1 on 2026-09-29 (codemode plus MCP landed in v0.99.0), v0.99.2 on 2026-09-30, v1.0.0 on 2026-10-01 (per the repo's releases; our [Harnesses note](../../harnesses/pi/index.md) tracks the detail), v1.0.1 on 2026-10-03, v1.0.2 on 2026-10-04, v1.0.3 plus v1.0.4 on 2026-10-05, v1.1.0 on 2026-10-07, then v1.2.0 on 2026-10-12 (per-key OpenRouter model lists and published configuration schemas), v1.3.0 on 2026-10-15 (choosing where /share uploads go, gist or radius), v1.4.0 on 2026-10-21 (image input for codemode classifiers), v1.5.0 on 2026-11-02 (extension update changelogs plus faster incremental streaming rendering), v1.5.1 on 2026-11-09, v1.5.2 on 2026-11-10, v1.6.0 on 2026-11-20 (GPT-6.2 Astra and Sol added to the OpenAI providers with Sol the new default, a breaking change to extension component render output, and find-tool path patterns made relative like grep's glob), v1.6.1 on 2026-11-25 (decision models callable from codemode's classify, one setting per transcript notice, and a dialog status kind for extension dialogs), and v1.7.0 on 2026-11-27 (terminal session resume after a restart, image generation in codemode, and GitHub Copilot prompt caching kept across thinking-level changes), then v1.8.0 on 2026-12-03 (the stateless MCP 2026-07-28 protocol revision, an mcp.json schema, unloaded llama.cpp models listed in /model, OpenRouter image models in codemode, and an appendUsage extension API), then v1.9.0 on 2026-12-09 (Google AI Ultra plan sign-in putting the plan's Gemini models on its monthly allowance, and a codemode api() lookup), v1.9.1 on 2026-12-10 (Radius memberships shipped, the system prompt naming the model it is sent to, and Radius defaulting to deepseek-v4.1-flash), and v1.10.0 on 2026-12-11 (GPT-6.3 Astra on the openai and openai-codex providers, and llama.cpp thinking levels read from the chat template), per the repo's releases fetched this run.
 OpenClaw, the breakout assistant runtime, is built on it, which is exactly the attention he says drove acquisition offers and 3-5 calls a day before he sold to Earendil.
 His blog slowed after the 2025 agent-post burst (eight agent-era posts between June and November 2025, then three in 2026 through the May 30 robot post), so the repository and release notes now carry more signal than the blog.
-The Earendil arrangement is the open question: the MIT core is pledged as non-negotiable, but tiers two and three existed only as promises when he wrote about them in April 2026.
+The Earendil arrangement is the open question: the MIT core is pledged as non-negotiable, the paid tier he promised now exists as Radius, launched out of alpha on 2026-12-10 at $15 to $195 per month (see Pricing), and the proprietary enterprise tier remains unbuilt.
 
 ## Strengths
 
@@ -42,11 +42,19 @@ The Earendil arrangement is the open question: the MIT core is pledged as non-ne
 - He is an openly dictatorial maintainer: contributor issues and pull requests are auto-closed by default, and he wrote in April 2026 that he still does not trust outside contributions because everyone "is just slinging their clanker".
 - The YOLO-by-default security stance is the most contested thing he ships; the Hacker News thread on his pi post became a long sandboxing argument, with commenters countering that data can be sandboxed and that anything running outside the sandbox executes with your full permissions.
 - Personal-blog cadence has dropped to a few posts a year in 2026, so there is little new argument to follow beyond release notes.
-- pi's independence ended in April 2026, and readers must now weigh pledged MIT-forever commitments against Earendil's unbuilt commercial tiers, a bet he himself frames through his RoboVM experience.
+- pi's independence ended in April 2026, and readers must now weigh pledged MIT-forever commitments against Earendil's paid Radius tier, a bet he himself frames through his RoboVM experience.
 
 ## Pricing
 
-pi is MIT at its core under a pledged three-tier model: MIT core forever, Fair Source value-adds, and proprietary enterprise features not yet built as of his April 2026 sale post. His essays and tools are free; no prices exist yet on any tier.
+pi is MIT at its core under a pledged three-tier model: MIT core forever, Fair Source value-adds, and proprietary enterprise features not yet built as of his April 2026 sale post.
+The value-add tier now exists: Earendil moved Radius out of alpha on 2026-12-10 as a paid membership extending Pi with inference, at $15 to $195 per month for a curated set of frontier and open-source language, image, and decision models inside Pi, with $1 of free usage for every $5 spent.
+His essays and tools are free.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-10 | Radius membership | Introduced at $15 to $195 per month, with $1 of free usage per $5 spent. | https://earendil.com/posts/radius/ |
 
 ## Compared to
 
@@ -83,6 +91,7 @@ Not for teams that want turnkey guardrails, MCP-centric stacks, or a maintainer 
 - 2026-11-25 - Release check (repo releases refetched): added v1.5.1 (2026-11-09), v1.5.2 (2026-11-10), and v1.6.0 (2026-11-20, GPT-6.2 Astra and Sol on the OpenAI providers with Sol the default, an extension render-output breaking change, and find-tool path patterns relative like grep).
 - 2026-12-02 - Rotation re-verification, every cited URL re-fetched and live: added v1.6.1 (2026-11-25, decision models in codemode, one setting per transcript notice, and a dialog status kind for extensions) and v1.7.0 (2026-11-27, terminal session resume, image generation in codemode, and GitHub Copilot prompt caching across thinking-level changes) to the release record; the blog still ends at the 2026-05-30 robot post (homepage fetched this run).
 - 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: added v1.8.0 (2026-12-03, the stateless MCP 2026-07-28 protocol revision, an mcp.json schema, unloaded llama.cpp models in /model, OpenRouter image models in codemode, and an appendUsage extension API) to the release record; the blog still ends at the 2026-05-30 robot post (homepage fetched this run).
+- 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: added v1.9.0 (2026-12-09, Google AI Ultra plan sign-in and a codemode api() lookup), v1.9.1 (2026-12-10, Radius memberships shipped, the system prompt naming its model, Radius defaulting to deepseek-v4.1-flash), and v1.10.0 (2026-12-11, GPT-6.3 Astra on the OpenAI providers, llama.cpp thinking levels from the chat template) to the release record; Radius moved out of alpha with memberships at $15 to $195 per month, grounding a new Pricing state and Price history (the Radius announcement fetched this run); the blog still ends at the 2026-05-30 robot post (homepage fetched this run); the GitHub profile still reads 8.2k followers.
 
 ## See also
 
@@ -98,5 +107,6 @@ Not for teams that want turnkey guardrails, MCP-centric stacks, or a maintainer 
 - https://mariozechner.at/posts/2026-04-08-ive-sold-out/ - the Earendil move: governance, three licensing tiers, OpenClaw-driven interest, libGDX and RoboVM history
 - https://mariozechner.at/posts/2025-11-02-what-if-you-dont-need-mcp/ - the anti-MCP argument with the 225-token CLI toolset versus 13.7k-token MCP server comparison
 - https://github.com/badlogic - his GitHub profile as of 2026-12-04: 8.2k followers, pinned pi, pi-skills, and libgdx repositories
-- https://github.com/earendil-works/pi/releases - the pi release history, grounding the v1.0.0 release of 2026-10-01 and the weekly cadence
+- https://github.com/earendil-works/pi/releases - the pi release history, grounding the v1.0.0 release of 2026-10-01 and the tightened post-1.0 cadence
+- https://earendil.com/posts/radius/ - the Radius launch (2026-12-10), grounding the membership prices, the $1-in-$5 usage credit, and what Radius sells
 - https://hn.algolia.com/api/v1/items/46844822 - the Hacker News thread on his pi post, dominated by the sandboxing dispute
