@@ -1,7 +1,7 @@
 ---
 title: SettleBridge
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-settlement, trust, escrow, policy-enforcement, audit]
 readability: 3
@@ -90,6 +90,7 @@ The Exchange charges 0.25% of each settled transaction as an ATE treasury fee.
 - 2026-11-18 - The commit count moved from 278 to 314 on main with another hardening wave through 2026-11-18: each kind of mediator call now signs with its own secret (per-purpose secrets, PR 58), the verdict rule moved into the private verifier (PR 57), operational runbooks moved out of the repository (PR 56), and flaky repo-visibility tests were fixed (PR 59); the counters refreshed (2 open issues, pushed 2026-11-18).
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and live (the site, the pricing page with Community free forever, Enterprise $2,500 per month, and the 0.25 percent treasury fee unchanged, the gateway and standard repositories and their APIs, the A2A-SE docs, and the Awesome Multi-Agent Orchestrators README still flagging the license inconsistency), and the HN search still returning zero threads; the license metadata still unresolved (the README badge says MIT, the LICENSE path still 404s, GitHub still detects no license); the commit count moved from 314 to 325 on main with the latest commit (2026-11-21) hiding the Cyber Lab verifier agents behind a flag, and the counters refreshed (1 open issue, pushed 2026-11-21).
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and live (the site and pricing page serving with Community free and Enterprise unchanged, the gateway and standard repositories and their APIs, the A2A-SE docs, and the AMO README line), the HN search still returning zero threads on the name, and all recorded facts unchanged (1 star, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, LICENSE path 404, GitHub none), stars exempt.
+- 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and live (the site and pricing page serving with Community free forever, Enterprise $2,500 per month, and the 0.25 percent treasury fee unchanged, the gateway and standard repositories and their APIs, the A2A-SE docs, and the AMO README line), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, LICENSE path 404, GitHub none), stars exempt.
 
 ## See also
 
