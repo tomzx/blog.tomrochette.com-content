@@ -1,7 +1,7 @@
 ---
 title: CUA-S1
 created: 2026-09-20
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, computer-use, system-one-models, open-weights]
 readability: 3
@@ -104,6 +104,7 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 - 2026-12-10 - Volatile re-verification after the 2026-12-09 to 12-10 pushes and releases (no cua-s1 model release and no commit on the component's path since the 2026-12-01 window-id fix): the cua-driver-rs v0.74 line ran stably through v0.74.8 across 2026-12-09 and 12-10 (a declined browser prompt reported as browser_consent_revoked, a Windows DPAPI fallback for credential writes, Windows set_value and background key-chord fixes, macOS capture-consent, focus, and icon fixes, and a rejected delegated-CLI argument check among them), with cua-spaces to v0.41.68, cua-spacesd v0.19.1, and cua-sdk v0.31.19, all driver and Spaces releases; pushed date moved to 2026-12-10.
 - 2026-12-11 - Volatile re-verification after the 2026-12-11 pushes and releases (no cua-s1 model release): the cua-driver-rs v0.75 line opened through v0.75.4 (a run_steps step's typed window target honored, raw key codes typed into background Chrome, a stale 20-hour cache duration corrected in --help) with cua-spaces to v0.41.71 and driver-bench feature commits, and the component path gained its first commit since the 2026-12-01 window-id fix, the driver's stalled S1-service body-read bound (#9424); pushed date moved to 2026-12-11.
 - 2026-12-12 - Volatile re-verification after the pushed-date move to 2026-12-12 (no cua-s1 model release): the 2026-12-11 release wave closed on cua-sdk v0.31.22 (published 2026-12-11, past the v0.31.19 the 2026-12-10 read held as newest) beside the already-recorded cua-spaces v0.41.71, with no commit on the component's path past the 2026-12-11 S1-service body-read bound (#9424).
+- 2026-12-13 - Volatile re-verification after the pushed-date move to 2026-12-13 (no cua-s1 model release): the 2026-12-12 evening and 12-13 waves ran on driver fixes (macOS menu chords and hotkey focus, Windows UIA scoping and text dedup, Wayland frame handling, refusals of background keys to unresponsive targets among them) with cua-spacesd v0.19.3 through v0.19.5 (2026-12-12 to 13), lume v0.11.0 (2026-12-12), and the driver's v0.75.5 nightly (2026-12-13) published, while the cua-sdk 0.31.25 (#9550) and cua-spaces 0.41.74 (#9551) release commits on main carry no matching GitHub release and are recorded as unreleased; no commit on the component's path past the 2026-12-11 S1-service body-read bound (#9424).
 
 ## See also
 
@@ -114,7 +115,7 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 
 ## References
 
-- https://github.com/trycua/cua - host repository: 29,785 stars, MIT, created 2025-01-31, CUA-S1 announced in the main README (GitHub API, as of 2026-10-15; re-fetched 2026-12-12 with pushes current to 2026-12-12 and the 2026-12-11 wave closing on cua-sdk v0.31.22, the cua-s1 component's changes since the 2026-10-20 client security fix being the 2026-11-13 pillow and soupsieve CVE bump, two 2026-11-20 dependency-security commits (mcp for GHSA-qx49-fqc8-xw99 plus a python security sweep), and the 2026-12-11 stalled S1-service body-read bound on the driver side (#9424), and the 2026-11-26 to 12-11 cua-spaces, cua-spacesd, cua-sdk, cua-driver-rs, and bench releases not otherwise touching it)
+- https://github.com/trycua/cua - host repository: 29,785 stars, MIT, created 2025-01-31, CUA-S1 announced in the main README (GitHub API, as of 2026-10-15; re-fetched 2026-12-13 with pushes current to 2026-12-13 and the published releases still topping at cua-sdk v0.31.22 and cua-spaces v0.41.71 (the 0.31.25 and 0.41.74 release commits unreleased on main), the cua-s1 component's changes since the 2026-10-20 client security fix being the 2026-11-13 pillow and soupsieve CVE bump, two 2026-11-20 dependency-security commits (mcp for GHSA-qx49-fqc8-xw99 plus a python security sweep), and the 2026-12-11 stalled S1-service body-read bound on the driver side (#9424), and the 2026-11-26 to 12-13 cua-spaces, cua-spacesd, cua-sdk, cua-driver-rs, and bench releases not otherwise touching it)
 - https://github.com/trycua/cua/tree/main/libs/cua-s1 - component README: the four-checkpoint family (forms, nano-0.1, 4B-0.1/0.2), pinned licensed revisions, safety boundary, MCP server caveats (re-fetched 2026-11-29 through its raw path)
 - https://github.com/trycua/cua/blob/main/libs/cua-s1/MODEL_CARD.md - model card: tinyx byte-level encoder, option-attention head, the 29.3 percent out-of-catalogue form result, synthetic-only evaluation, licensing caveat (re-fetched 2026-11-29 through its raw path)
 - https://huggingface.co/cua-ai/cua-s1-forms - weights: MIT, created 2026-09-18, 706,048 parameters, 119 likes as of 2026-11-29, downloads not tracked, safetensors-only since the pickle checkpoint was removed (trycua/cua#3977; card and removal note re-fetched 2026-10-17)

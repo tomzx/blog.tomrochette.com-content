@@ -1,7 +1,7 @@
 ---
 title: Ollaya
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, local-inference, model-hub]
 readability: 3
@@ -102,6 +102,7 @@ The disagreeable claim I will defend: runtimes, not models, decide which open ec
 - 2026-12-04 - Settled the coordinator's leader-figure flag at the handoff: bench.ollaya.dev still labels itself Edition 2026.10 but has grown to 67 models (from 36), and its RTX 5090 table now puts pplx-decider:flash first at 73.7 (127 ms, 10.4 GB) with jeb:27b second at 69.1 (264 ms, 16.2 GB) against the 67.8 (253 ms) leader figure of the 2026-10-17 first read, which is kept beside it; the 67.8 the flag cited is d3:flash's score, not jeb:27b's; fetched and re-cited.
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: the repository still pushed 2026-12-01 on the 2026-12-01 Ollaya Cloud batch with v0.18.0 (2026-10-25) still the latest release, the home page still listing 30 families beside the Ollama 0.40.6 comparison table and Apache-2.0, the results page counters unchanged at 75 model tags, 422,920 benchmark answers, and 5,590 timed requests, bench.ollaya.dev unchanged (Edition 2026.10, 67 models, pplx-decider:flash the leader), the TypeSafe compatibility page still naming typesafe-sdk 0.7.1, the launch thread at 618 points, Ollaya Cloud still a waitlist with no published price, and the Hub mirror count re-read at 29 repositories (15 on 2026-10-06).
 - 2026-12-07 - Rotation re-verification, every cited URL re-fetched and live: the repository moved to pushed 2026-12-05 on three maintenance merges past the 2026-12-01 Ollaya Cloud batch (the MLX CI job pinned to macos-15, #189, the unused bytes, tokio-util, and chrono dependencies removed, #190, and the kev and decider export checks made to raise with the kev fork-graph gap bounded two ways, #191) with v0.18.0 (2026-10-25) still the latest release, the home page listing 30 open decision models (the count the 2026-12-05 read called 30 families) beside the Ollama 0.40.6 comparison table, the results page counters unchanged at 75 model tags, 422,920 benchmark answers, 154,934 parity questions, and 5,590 timed requests, bench.ollaya.dev unchanged (Edition 2026.10, 67 models, pplx-decider:flash the leader at 73.7 and 127 ms), the TypeSafe compatibility page still naming typesafe-sdk 0.7.1, and the launch thread at 618 points and 145 comments.
+- 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: the repository still pushed 2026-12-05 with v0.18.0 (2026-10-25) still the latest release, the home page still listing 30 open decision models beside the Ollama 0.40.6 comparison table, the results page counters unchanged at 75 model tags, 422,920 benchmark answers, 154,934 parity questions, and 5,590 timed requests on software still labeled 0.19.0, bench.ollaya.dev unchanged (Edition 2026.10, 67 models, pplx-decider:flash the leader), the TypeSafe compatibility page still naming typesafe-sdk 0.7.1, the launch thread still at 618 points, Ollaya Cloud still a waitlist with no published price, and the Hub mirror count re-read at 29 repositories; nothing material moved.
 
 ## See also
 
