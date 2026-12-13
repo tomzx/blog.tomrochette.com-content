@@ -1,7 +1,7 @@
 ---
 title: CodeNomad
 created: 2026-10-11
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, surfaces, opencode, desktop, session-cockpit, open-source]
 readability: 3
@@ -85,6 +85,7 @@ My disagreeable claim: two serious cockpits around one harness is the correct ma
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the stable train unchanged at v1.3.0 (December 5).
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the stable train unchanged at v1.3.0 (December 5).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), the stable train unchanged at v1.3.0 (December 5).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), the stable train unchanged at v1.3.0 (December 5) with the v2.0.0-dev daily builds continuing above it.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: bb
 created: 2026-10-11
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -91,6 +91,7 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.51.0 (December 2).
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.51.0 (December 2).
 - 2026-12-11 - Volatile re-verification on the released signal, recorded desktop-v0.52.0 (December 10, "A faster, steadier bb with six new early-adopter experiments": CPU-idle spinners and shimmer, a smaller boot payload reading threads before React mounts, fast long-lived windows, one-click Resend or Continue on failed turns, ACP notices no longer killing running commands, and six off-by-default experiments led by bb harness, a built-in server-side agent reached through JavaScript codemode scripts, with MCP connections, multiple server routes and device sign-in, bulk reply, sidebar pagination, and remote inline-vis assets) as the new latest stable above desktop-v0.51.0, its notes in the changelog's 0.52.0 entry, the release body itself one line pointing at the changelog; the repository pushed December 11, 2026 (MIT, not archived).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.52.0 (December 10).
 
 ## See also
 

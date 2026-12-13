@@ -1,7 +1,7 @@
 ---
 title: OpenChamber
 created: 2026-08-24
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
 readability: 3
@@ -101,6 +101,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at v2.9.1 (December 9).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), the release train unchanged at v2.9.1 (December 9).
 - 2026-12-12 - Volatile re-verification on the released signal, recorded v2.10.0 (December 11, Machines running sessions on your other computers from one window with move-session carrying conversation and uncommitted tracked changes, interactive MCP Apps in chat, agents starting sessions and workflows on paired or least-busy machines, paired-machine management from your window, per-computer Allow agents switches, audio and video in chat, Work Status naming unused limit resets and every signed-in account, and search inside files) as the latest release above v2.9.1, the repository pushed December 12 (MIT, not archived).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), the release train unchanged at v2.10.0 (December 11).
 
 ## See also
 

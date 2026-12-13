@@ -1,7 +1,7 @@
 ---
 title: cc-haha
 created: 2026-10-11
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, source-available, claude-code]
 readability: 3
@@ -92,6 +92,7 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 - 2026-12-05 - Read the marketing site through a headless browser render after scripted fetches returned its title alone, and recorded in Cautions that the page still calls cc-haha free and open source against the Community Source License 1.0; the reference line now carries what the page states.
 - 2026-12-07 - Volatile re-verification on the released signal, recorded v0.9.4 (December 6, the remote-server entry reopened with a workspace Remote Browser tab, the main sidebar switchable to either side, a Detailed display mode for execution steps and thinking, and usage-statistics and context-compression enhancements) as the new latest release above v0.9.3.
 - 2026-12-10 - Volatile re-verification on the pushed and released signals, recorded v0.9.5 (December 10, the optional desktop live-control mini-window for the Computer Use and Browser Use screens with post-turn replay, Git branch, PR, and CI status in the sidebar, the unified Plugins Hub with custom connectors and OAuth-plus-API-key auth, Antigravity prompt optimization, in-process Turbo permission hot-switching, and account-switch reconnection, first-token-latency measurement, and the mobile app at 0.1.11) as the latest above v0.9.4; the repository pushed December 10 (not archived).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 12, 2026 (not archived), the release train unchanged at v0.9.5 (December 10).
 
 ## See also
 

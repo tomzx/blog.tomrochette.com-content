@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -84,6 +84,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-09 - Volatile re-verification on the pushed signal: pushed_at reads December 9, 2026 (Apache-2.0, not archived), the release train unchanged at v0.27.3 (December 2).
 - 2026-12-10 - Volatile re-verification on the pushed and released signals, recorded open-design-v0.27.4 (December 9, a stable-channel build whose body carries the signed packaging metadata and an E2E report while pointing at the changelog, whose unreleased section at that tag records the owner-sharing publication polish and the retired official Nix flake and Home Manager/NixOS modules) as the latest above v0.27.3; the repository pushed December 10 (Apache-2.0, not archived).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 
 ## See also
 

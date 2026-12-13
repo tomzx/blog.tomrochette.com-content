@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -81,6 +81,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), the release train unchanged at 2.3.54 (December 8).
 - 2026-12-11 - Volatile re-verification on the released signal, recorded 2.3.55 (December 10, Codex discovering Windows Store workspace runtimes, history replay removed from every provider, OpenCode waiting for the native catalog to list the selected model, fork from a settled reply while a turn runs, rendered math copied as TeX, and Windows device names rejected in project memory paths) as the new latest release above 2.3.54, the repository pushed December 11.
 - 2026-12-12 - Volatile re-verification on the released signal, recorded 2.3.57 (December 12, a sandboxed-widget fix against runtime script creation) and 2.3.56 (December 12, model-picker reasoning and speed controls and the interactive-widgets introduction: claudian-widget fences as sandboxed widgets loaded on sight and capped in long chats, streamed live once the fence closes, Chart.js widgets from a Vault guide, and Antigravity fork and rewind on agy 1.5.28) above 2.3.55 as the latest releases, the repository pushed December 12 (MIT, not archived).
+- 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), the release train unchanged at 2.3.57 (December 12).
 
 ## See also
 
