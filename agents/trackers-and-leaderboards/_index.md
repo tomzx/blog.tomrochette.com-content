@@ -12,13 +12,13 @@ Sites that watch the AI field itself and publish a continuously refreshed number
 The category's dividing line is what the number measures, since each member answers a different question about the same field.
 
 - [AI Release Tracker](ai-release-tracker/index.md) - a free, single-operator timeline of frontier releases since ChatGPT, with launch-day scores and flat-file exports for agents.
-- [Artificial Analysis](artificial-analysis/index.md) - independent quality, price, and speed measurement across 776 models, 100+ providers, and the chips underneath.
-- [BenchLM](benchlm/index.md) - a solo-built composite re-ranking 1,056 tracked models into one evidence-labeled score via a single IRT fit, with per-rank evidence labels and confidence levels.
+- [Artificial Analysis](artificial-analysis/index.md) - independent quality, price, and speed measurement across 799 models, 100+ providers, and the chips underneath.
+- [BenchLM](benchlm/index.md) - a solo-built composite re-ranking 1,197 tracked models into one evidence-labeled score via a single IRT fit, with per-rank evidence labels and confidence levels.
 - [Benchmark Radar](benchmark-radar/index.md) - an open benchmark catalog and search engine crawling 41 sources daily, with every record's evidence linked, the category's only member whose subject is the benchmarks themselves.
 - [bestvaluemodel](bestvaluemodel/index.md) - a solo-built, six-hourly refreshed frontier view plotting Artificial Analysis's Intelligence Index against API price, with a budget lookup table and a per-run diff feed.
 - [Epoch AI](epoch-ai/index.md) - the research nonprofit's open datasets and trend series on models, compute, data centers, and AI's trajectory.
 - [LiveBench](livebench/index.md) - a public benchmark in two generations: v1's rotated, ground-truth-scored questions stay downloadable in a frozen folder, while the site fronts a 2.0 long-horizon agentic board sponsored by Abacus.AI, its harness and graders public since 2026-12-01 with the scored tasks kept private.
-- [LLM Stats](llm-stats/index.md) - a conservative composite leaderboard over 458 models with the category's only MCP server for agents.
+- [LLM Stats](llm-stats/index.md) - a conservative composite leaderboard over 471 models with agent-facing REST and MCP access.
 - [LMArena](lmarena/index.md) - blind human-vote arenas ranking models by preference, the field's most cited and most gamed signal.
 - [Margin Lab](margin-lab/index.md) - daily degradation trackers running Claude Code and Codex against a fixed SWE-Bench Pro subset with 95% confidence intervals, plus an open-source eval runtime.
 - [OpenRouter Rankings](openrouter-rankings/index.md) - real token spend through the OpenRouter gateway, CC BY licensed, the category's only revealed-preference number.
