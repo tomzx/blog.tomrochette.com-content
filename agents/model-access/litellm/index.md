@@ -1,7 +1,7 @@
 ---
 title: LiteLLM
 created: 2026-09-27
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -43,6 +43,7 @@ The v1.113 line then went stable with v1.113.0 published 2026-12-08 evening, the
 v1.113.1 then patched the stable line late 2026-12-09 and took PyPI latest to 1.113.1 (re-read 2026-12-10), v1.114.0-rc.1 (2026-12-10) took the train head, and v1.112.4 patched the v1.112 line 2026-12-10, with the repo pushed 2026-12-10 (as of 2026-12-10).
 v1.113.2 then patched the stable line early 2026-12-11 (00:01 UTC) with v1.114.0-rc.2 (2026-12-11) taking the train head beside v1.115.0-dev.1 (2026-12-10 late), and v1.108.30 patched the LTS line the same day, with the repo pushed 2026-12-11 (as of 2026-12-11).
 v1.113.3 then patched the stable line early 2026-12-12 (04:39 UTC) and took PyPI latest to 1.113.3 (976 releases), v1.112.5 patched the v1.112 line the same morning, and v1.114.0-rc.3 (2026-12-12 00:26 UTC) took the train head beside v1.115.0-dev.1 (2026-12-10), with the repo pushed 2026-12-12 (as of 2026-12-12).
+v1.113.4 then patched the stable line 2026-12-13 (6 PRs, 2 changed, 1 improved: the spend ledger delivering on one pod at once with LITELLM_ACCOUNTING_DELIVERY_ENABLED=false opting a pod out, and fips_mode following the build with the FIPS image sealing session and MCP state tokens) and took PyPI latest to 1.113.4 (977 releases), v1.112.6 and v1.108.31 patched their lines the same day, and v1.115.0-dev.2 (2026-12-13) took the train head past the still-unstable v1.114 line, with the 12-13 default-branch pushes carrying a Redis credential provider that re-reads the Redis password, request and response bodies loaded from Azure Blob Storage on the Logs page, OpenAI embeddings loaded on first use instead of import, the Redis transaction buffer serving Messages natively with the spend log writer feeding it and its lists served from a native store, and artifact viewer fixes, and the repo pushed 2026-12-13 (as of 2026-12-13).
 
 ## Strengths
 
@@ -116,6 +117,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 - 2026-12-10 - Release refresh: v1.113.1 (2026-12-09 late) patched the stable line and took PyPI latest to 1.113.1, v1.114.0-rc.1 (2026-12-10) took the train head, and v1.112.4 (2026-12-10) patched the v1.112 line; the repo pushed 2026-12-10; stars stand at their 2026-10-16 verification.
 - 2026-12-11 - Release refresh: v1.113.2 (2026-12-11 00:01 UTC) patched the stable line, v1.114.0-rc.2 (2026-12-11) took the train head beside v1.115.0-dev.1 (2026-12-10 late), and v1.108.30 (2026-12-11) patched the LTS line; the repo pushed 2026-12-11; stars stand at their 2026-10-16 verification.
 - 2026-12-12 - Release refresh: v1.113.3 (2026-12-12 04:39 UTC) patched the stable line and took PyPI latest to 1.113.3, v1.112.5 (2026-12-12) patched the v1.112 line, and v1.114.0-rc.3 (2026-12-12) took the train head; the repo pushed 2026-12-12; stars stand at their 2026-10-16 verification.
+- 2026-12-13 - Release refresh: v1.113.4 (2026-12-13) patched the stable line and took PyPI latest to 1.113.4 (the spend ledger delivering on one pod at once with a per-pod opt-out, fips_mode following the build), v1.112.6 and v1.108.31 (2026-12-13) patched their lines, and v1.115.0-dev.2 (2026-12-13) took the train head; the repo pushed 2026-12-13; stars stand at their 2026-10-16 verification.
 
 ## See also
 

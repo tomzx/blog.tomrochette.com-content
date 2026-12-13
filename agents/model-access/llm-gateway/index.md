@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -41,6 +41,7 @@ The 2026-12-05 default-branch pushes then added master-key expiry and a roll end
 v1.29.0 then released 2026-12-07, its notes listing devpass fixes (ended setup sessions rejected and India cards charged on-session), optimistic notification toggles, and an admin growth dashboard and outreach, and the 12-07 and 12-08 default-branch pushes then added octet-stream image URLs in the gateway, fewer log rescans in hourly rollups, inline-only image listings on Airside, the retirement of DeepInfra's Ling 3.0 Flash and Flash VL, and a React best-practices audit, with the repo pushed 2026-12-08 (as of 2026-12-08).
 The 12-10 and 12-11 default-branch pushes then documented and surfaced the devpass EU endpoint (#5417), grouped incident error pages that differ only by timestamps (#5418), reset the shared response preview when its text changes (#5420), and added mistral-large-2512 on Bedrock (#5422), Ling 3.2 Flash on DeepInfra (#5424), ERNIE 5.5 Flash Preview on Baidu (#5425), Nemotron 3.5 Super VL (#5426), and Inkling 2 Small (#5427) to the model catalog, with v1.29.0 still the latest release and the repo pushed 2026-12-11 (as of 2026-12-11).
 The 12-11 evening and 12-12 default-branch pushes then added Gemini Transcribe 1 (#5423), GPT-6.3 Astra (#5431), and glm-5.4 on Mistral (#5434) to the model catalog, with v1.29.0 still the latest release and the repo pushed 2026-12-12 (as of 2026-12-12).
+The 12-12 and 12-13 fixes then shipped enterprise shared coding-agent sessions (#5432), Lounge chats running longer with Fast mode and dropped streams handled (#5438, #5437), empty assistant turns dropped from actions (#5433), a 503 returned when the database circuit is open (#5445), and SWR stale fallback keeping dates (#5444), with v1.29.0 still the latest release and the repo pushed 2026-12-13 (as of 2026-12-13).
 
 ## Strengths
 
@@ -111,6 +112,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-12-09 - Push refresh: the 12-09 default-branch pushes fixed CORS, request-id, and thinking headers in the gateway and documented them as implemented, limited API key rolls to the key's creator or an admin, booked partial end-user wallet refunds, kept limit headers across chat hops, skipped non-EU managed keys in EU mode, and kept admin key deactivations in force, with v1.29.0 still the latest release; the repo pushed 2026-12-09; stars stand at their 2026-10-16 verification.
 - 2026-12-11 - Push refresh: the 12-10 and 12-11 default-branch pushes documented and surfaced the devpass EU endpoint (#5417), grouped incident error pages differing only by timestamps (#5418), reset the shared response preview when its text changes (#5420), and added mistral-large-2512 on Bedrock (#5422), Ling 3.2 Flash on DeepInfra (#5424), ERNIE 5.5 Flash Preview on Baidu (#5425), Nemotron 3.5 Super VL (#5426), and Inkling 2 Small (#5427) to the model catalog, with v1.29.0 still the latest release; the repo pushed 2026-12-11; stars stand at their 2026-10-16 verification.
 - 2026-12-12 - Push refresh: the 12-11 evening and 12-12 default-branch pushes added Gemini Transcribe 1 (#5423), GPT-6.3 Astra (#5431), and glm-5.4 on Mistral (#5434) to the model catalog, with v1.29.0 still the latest release; the repo pushed 2026-12-12; stars stand at their 2026-10-16 verification.
+- 2026-12-13 - Push refresh: the 12-12 and 12-13 default-branch pushes shipped enterprise shared coding-agent sessions (#5432), Lounge longer chats and Fast mode with dropped streams handled (#5438, #5437), empty assistant turns dropped (#5433), a 503 when the database circuit is open (#5445), and SWR stale fallback keeping dates (#5444), with v1.29.0 still the latest release; the repo pushed 2026-12-13; stars stand at their 2026-10-16 verification.
 
 ## See also
 

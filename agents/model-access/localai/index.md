@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -44,6 +44,7 @@ v5.2.0 then released 2026-12-05, its notes headlining faster llama.cpp inference
 The 2026-12-08 default-branch pushes then bump llama.cpp to aa16847d7c with the patches re-adapted, split chat prompts on the session media marker, accept a self-scanning tool grammar in the realtime chat check, and let the sandbox allow listed hosts without a card (IPs and ranges accepted), with v5.2.0 still the latest release and the repo pushed 2026-12-08 (as of 2026-12-08).
 The 12-10 and 12-11 default-branch pushes then shared prompt prefixes with n-gram drafting in the llama.cpp backend, kept 0090 context compatible with 0092 while launching the MMVQ kernel's geometry on Thor with the switch surfaced in the model editor and its launch option documented, removed Llama 2 and Llama 3.x from the model gallery, bumped whisper.cpp, and hardened the reminder add-on pass (choices marked reminder-only, off reminders skipped, one chat, add-on, or error kept from spoiling the pass), beside a UI fix for vertically scrolling tab strips, with v5.2.0 still the latest release and the repo pushed 2026-12-11 (as of 2026-12-11).
 The 2026-12-12 default-branch pushes then hardened the sandbox's file sync (each sync read into a folder of its own, a failed check backed off, the sandbox's own writes no longer taken for an external change, refresh timeouts told from actual failures, and the model told when a check could not run), corrected the wait-limit docs, and bumped ik_llama.cpp, with v5.2.0 still the latest release and the repo pushed 2026-12-12 (as of 2026-12-12).
+The 2026-12-13 default-branch pushes then let the sandbox keep preparing after its call returns and retry a refresh left with little time, ended the sandbox's image work at shutdown, denied all sources on proxied responses, started the Studio runs that wait when a place frees up, held tool files a command moves out of a chat until they are attached, showed per-request tok/s beside total tok/s in the UI, and documented many-stream llama.cpp drafting as on everywhere with its results, with v5.2.0 still the latest release and the repo pushed 2026-12-13 (as of 2026-12-13).
 
 ## Strengths
 
@@ -95,6 +96,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-09 - Push refresh: the 12-09 default-branch pushes make a failing tool call return with the validation failure explained and say why a tool call was dropped, and accept repeated directories across add-on image layers, with v5.2.0 still the latest release; the repo pushed 2026-12-09; stars stand at their 2026-10-10 verification.
 - 2026-12-11 - Push refresh: the 12-10 and 12-11 default-branch pushes shared prompt prefixes with n-gram drafting in the llama.cpp backend, kept 0090 context compatible with 0092 while launching the MMVQ kernel's geometry on Thor with the switch surfaced in the model editor, removed Llama 2 and Llama 3.x from the model gallery, bumped whisper.cpp, and hardened the reminder add-on pass (choices marked reminder-only, off reminders skipped, one chat, add-on, or error kept from spoiling the pass), beside a UI fix for vertically scrolling tab strips, with v5.2.0 still the latest release; the repo pushed 2026-12-11; stars stand at their 2026-10-10 verification.
 - 2026-12-12 - Push refresh: the 2026-12-12 default-branch pushes hardened the sandbox's file sync (each sync read into a folder of its own, a failed check backed off, the sandbox's own writes no longer taken for an external change, refresh timeouts told from actual failures, and the model told when a check could not run), corrected the wait-limit docs, and bumped ik_llama.cpp, with v5.2.0 still the latest release; the repo pushed 2026-12-12; stars stand at their 2026-10-10 verification.
+- 2026-12-13 - Push refresh: the default-branch pushes let the sandbox keep preparing after its call returns and retry a late refresh, ended sandbox image work at shutdown, denied all sources on proxied responses, started waiting Studio runs when a place frees up, held moved tool files until attached, showed per-request tok/s in the UI, and documented many-stream drafting as on everywhere, with v5.2.0 still the latest release; the repo pushed 2026-12-13; stars stand at their 2026-10-10 verification.
 
 ## See also
 
