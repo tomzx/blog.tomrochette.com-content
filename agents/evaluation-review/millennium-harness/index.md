@@ -1,7 +1,7 @@
 ---
 title: Millennium Harness
 created: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, formal-verification, proof-checking, reward-hacking, evaluation]
 readability: 3
@@ -74,6 +74,7 @@ Not for general code review, natural-language outputs, or as evidence that gatin
 
 - 2026-12-05 - Created.
 - 2026-12-09 - Recorded the first main-branch commit since 2026-10-22 (2026-12-09, a README edit stating what Millennium Harness is near the top); still no tag or release.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live (the LICENSE blob answering the shared unauthenticated limit with 429 once and 200 on a solo retry, grounded meanwhile through the license API endpoint), and everything re-confirmed unchanged (one contributor, no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
 
 ## See also
 

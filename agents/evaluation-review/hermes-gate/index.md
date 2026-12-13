@@ -1,7 +1,7 @@
 ---
 title: HermesGate
 created: 2026-10-16
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, ci, quality-gate, deterministic]
 readability: 3
@@ -24,8 +24,8 @@ Distribution is PyPI, a pinned GitHub Action (`hermes-labs-ai/hermes-gate@v0.1.7
 
 ## Status
 
-Early and near-invisible: 3 stars, 1 fork, and 89 commits as of 2026-10-16, created 2026-08-10, pushed 2026-11-26 (repository-level; the default branch's latest commit is still the 2026-11-13 dependabot bump), PyPI 0.1.7 matching the v0.1.7 action.
-The repository-level pushes (2026-10-29, 2026-11-05, 2026-11-12, and 2026-11-19) are dependabot bumps and side-branch activity (the default branch's 2026-11-12 and 2026-11-13 commits are dependabot pip bumps too); the default branch's last non-dependabot commit remains 2026-09-29, where a release/v0.1.8 branch and its changelog block have sat prepared without a release.
+Early and near-invisible: 3 stars, 1 fork, and 89 commits as of 2026-10-16, created 2026-08-10, pushed 2026-12-13 (repository-level; the default branch's latest commit the 2026-12-13 release-build toolchain pin), PyPI 0.1.7 matching the v0.1.7 action.
+The repository-level pushes between 2026-10-29 and 2026-11-26 are dependabot bumps and side-branch activity (the default branch's 2026-11-12 and 2026-11-13 commits are dependabot pip bumps too); the default branch's only non-dependabot commit since 2026-09-29 is the 2026-12-13 one (PR 64: every release-build dependency and upstream Action pinned and hash-checked, the isolated PyPI publisher with its artifact and version checks preserved, published-artifact verification documented), release prep that sits beside the release/v0.1.8 branch and its changelog block, still sitting prepared without a release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hermes-labs-ai/hermes-gate&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not as a trusted dependency today: with three stars and no independent validatio
 - 2026-11-27 - Refreshed the activity line: the repository-level push date moved to 2026-11-26 with the default branch's latest commit still the 2026-11-13 dependabot bump; v0.1.7 still the newest release.
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed (the chart still answering through the org path), the default branch's latest commit still the 2026-11-13 dependabot bump with the repository-level push at 2026-11-26, PyPI still 0.1.7 with the changelog's Unreleased block still unreleased, the vendor catalog still not listing HermesGate, and the Hacker News search still empty.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, PyPI still 0.1.7 with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog still not listing HermesGate, the Hacker News search still returning no threads on the name, and the repository unchanged (repository-level push 2026-11-26, the default branch's latest commit still the 2026-11-13 dependabot bump).
+- 2026-12-13 - Recorded the default branch's first non-dependabot commit since 2026-09-29 (2026-12-13, PR 64, the release build toolchain pinned and verified: hash-checked wheels, the isolated PyPI publisher preserved, artifact verification documented) and refreshed the activity line: pushed moved to 2026-12-13; v0.1.7 still the newest release.
 
 ## See also
 
