@@ -1,7 +1,7 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source]
 readability: 3
@@ -89,6 +89,7 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-11-22 - Rotation re-verification with the license gap closed: every cited URL re-fetched and live, the MIT LICENSE file landed on the default branch 2026-11-20 (PR 6, the API license field now MIT, the raw file serving the MIT text), and the npm CLI moved 0.5.42 to 0.5.43 (published 2026-11-14); the docs, OpenAPI spec, and site pricing shell are unchanged and the Hacker News footprint still zero hits, so the Caution now rests on the maintenance pace, not on the missing license.
 - 2026-12-01 - Handoff re-verification: one commit since the 2026-11-22 pass (the README linking the Agent Analytics skills repository, 2026-11-28, PR 7), the CLI at 0.5.44 (published 2026-11-24), every cited URL re-fetched and live.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no commit after the 2026-11-28 README skills-repository link, the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link), the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
 
 ## See also
 
@@ -105,8 +106,8 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - https://docs.agentanalytics.sh/ - the docs home, the product-system model, and the list of access surfaces and integrations
 - https://docs.agentanalytics.sh/openapi.yaml - the OpenAPI 3.1 spec and the agent-session and API-key auth model
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics-cli/main/README.md - the CLI command surface for analytics, funnels, and experiments
-- https://api.github.com/repos/Agent-Analytics/agent-analytics - stars, creation and last-push dates, and the license (re-fetched 2026-12-09: pushed 2026-11-28, license field MIT)
-- https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/LICENSE - the MIT license text on the default branch (re-fetched 2026-12-09)
+- https://api.github.com/repos/Agent-Analytics/agent-analytics - stars, creation and last-push dates, and the license (re-fetched 2026-12-13: pushed 2026-11-28, license field MIT)
+- https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/LICENSE - the MIT license text on the default branch (re-fetched 2026-12-13)
 - https://api.github.com/repos/Agent-Analytics/agent-analytics/commits - the push history behind the five-month-quiet claim (2026-10-09), the November wake-up (2026-11-13 and 11-14), the MIT LICENSE commit (2026-11-20), and the README skills-repository link (2026-11-28)
-- https://registry.npmjs.org/@agent-analytics/cli - the npm CLI package, latest 0.5.44, published 2026-11-24 (re-fetched 2026-12-09)
+- https://registry.npmjs.org/@agent-analytics/cli - the npm CLI package, latest 0.5.44, published 2026-11-24 (re-fetched 2026-12-13)
 - https://hn.algolia.com/api/v1/search?query=agentanalytics.sh - the empty Hacker News footprint behind the thin-community claim
