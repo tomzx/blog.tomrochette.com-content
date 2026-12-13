@@ -56,7 +56,13 @@ Two pi-based distributions surfaced by the 2026-11-29 scan stay ecosystem eviden
 ## Pricing
 
 Free and open source under MIT.
-No hosted tier; the only costs are the model providers you connect.
+The harness stays free under MIT; Earendil's Radius memberships (launched 2026-12-10) add paid access to a curated set of frontier and open models inside Pi at $15 to $195 per month, each carrying $1 of free usage per $5 spent, beside pay-as-you-go with $100 free per $1,000 spent (the [launch post](https://earendil.com/posts/radius/), read 2026-12-13).
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-10 | Radius memberships | Introduced at $15 to $195 per month with $1 free usage per $5 spent | https://earendil.com/posts/radius/ |
 
 ## Compared to
 
@@ -101,6 +107,7 @@ Not for teams wanting turnkey guardrails, MCP-centric stacks, or a stable API su
 - 2026-12-11 - Recorded the v1.9.1 release (published December 10; the default branch pushed 2026-12-11): Radius memberships shipped, extending Pi starting with Inference (the earendil.com announcement), and the system prompt naming the sent-to model in a `model` section following model switches, which stops Qwen4 35B A3B skipping reasoning on about half of its agentic turns, against the GitHub releases API.
 - 2026-12-12 - Recorded the v1.10.0 release (published December 11; the default branch pushed 2026-12-12): GPT-6.3 Astra available on the `openai` and `openai-codex` providers, llama.cpp thinking levels read from the model's chat template so `/thinking` offers exactly the levels a template reports and a chosen level turns thinking on even where the server sets reasoning off, and faster rendering of long transcripts, against the GitHub releases API.
 - 2026-12-13 - Refreshed the push date to 2026-12-13 (GitHub API), with v1.10.0 still the newest release.
+- 2026-12-13 - Recorded Radius memberships in Pricing at $15 to $195 per month (launched 2026-12-10, $1 free usage per $5 spent) beside the free MIT harness, retiring the no-hosted-tier sentence, with the baseline Price history row seeded from Earendil's launch post (coordinator edit resolving the people-and-publications flag; releases v1.9.0 through v1.10.0 were already recorded in Changes).
 
 ## See also
 
