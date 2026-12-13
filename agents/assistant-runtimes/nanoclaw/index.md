@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Each agent group gets its own container, workspace, memory, and mounts; Slack pr
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-08 with 1,081 open issues and pull requests (341 of them issues) as of 2026-12-11, the last push on 2026-12-10.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-11 with 1,078 open issues and pull requests (341 of them issues) as of 2026-12-13, the last push on 2026-12-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-12-09 - Refreshed the open issue count and the last push date; the default branch committed again on 2026-12-08 (v2026.11.0 still the latest release).
 
 - 2026-12-11 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-08 (v2026.11.0 still the latest release).
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, docs.nanoclaw.dev, both HN threads via Algolia at 533 and 169 points, clawsec), v2026.11.0 (2026-11-20) confirmed still the latest stable with no December line open, the nineteen-skill channel list, the trunk statement (chat-app adapters on the `channels` branch, providers in their skill's `payload/` folder), the four provider skills, the credential-gateway sentence, the account-and-diagnostics surface, and clawsec's coverage all intact, and the default branch recorded committed again on 2026-12-11, with refreshed issue counts.
 
 ## See also
 

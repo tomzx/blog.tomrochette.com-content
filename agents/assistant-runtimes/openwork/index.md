@@ -1,7 +1,7 @@
 ---
 title: OpenWork
 created: 2026-08-30
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, desktop, open-source]
 readability: 3
@@ -23,7 +23,7 @@ By different-ai (Benjamin Shafii), YC-backed.
 
 ## Status
 
-Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 441 open issues and PRs (89 of them issues) with `dev` the default branch and `main` answering 404, last committed on 2026-12-12, as of 2026-12-12.
+Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 441 open issues and PRs (90 of them issues) with `dev` the default branch and `main` answering 404, last committed on 2026-12-13, as of 2026-12-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=different-ai/openwork&type=date&theme=dark&legend=top-left" />
@@ -158,6 +158,7 @@ Not for teams that need a sandboxed security boundary the product does not provi
 
 - 2026-12-11 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
+- 2026-12-13 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
 
 ## See also
 

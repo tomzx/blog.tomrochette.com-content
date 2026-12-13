@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-12 pushed that day with 55,429 open issues and pull requests (20,853 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-13 pushed that day with 55,653 open issues and pull requests (20,946 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ v0.23.6 followed on 2026-12-01 (published 2026-12-02), a patch release rolling u
 v1.0.0, "The Olympus Release", landed 2026-12-08 (about 5,345 merged pull requests and 22,110 commits since v0.23.0 across about 2,300 contributors, with about 3,340 issues closed: a fully redesigned Desktop and Webapp on by default with Hermes Cloud machines appearing on sign-in, login autostart and channel additions without a restart, subagents resuming after a crash, one screen steering every MCP server, group chats spanning computers, a one-question setup with a free start, and the plugin catalog nearly tripled to over 2,900 entries), the release that rolled up and fully documented the v0.23.1 through v0.23.6 patches and delivered the curated notes deferred since v0.23.1, published with two waived test-harness reds whose product paths were verified per the release notes.
 v1.0.1 followed on 2026-12-11 (its notes dated 2026-12-10: a patch release rolling up about 311 pull requests since v1.0.0 into a stable release for the GitHub release, the Microsoft Store app, Docker, and Hermes Cloud).
 v1.0.2 published the same day (its notes also dated 2026-12-10: the desktop builds v1.0.1 left out, the macOS app as .dmg and .zip, the Windows installers x64, arm64, and universal, and the Linux AppImages x64 and arm64).
+v1.0.3 followed on 2026-12-12, published that evening (a patch release rolling up about 372 pull requests and 1,660 non-merge commits since v1.0.2 into a stable release for every channel: the desktop apps, the Microsoft Store app, the CLI, Docker, and Hermes Cloud, with the curated notes for the window deferred to v1.1.0 and the Windows in-app updater on v1.0.0 through v1.0.2 needing the background gateway ended by hand before it would apply, this release draining it itself).
 The [52-point launch thread](https://news.ycombinator.com/item?id=48419000) landed June 2026, and a real tool ecosystem followed (a 28-point Grafana observability integration, a Fleet console for managing Dockerized Hermes agents, XMPP interop with OpenClaw, and a community gadget SDK building ESP32 voice and text devices, 302 stars as of 2026-10-07).
 **The governance record is the caution: a May 2026 thread documents Nous editing a GitHub issue to remove plagiarism claims about Hermes Agent ([issue 10232](https://github.com/NousResearch/hermes-agent/issues/10232)), so origin claims around this project deserve independent reading.**
 
@@ -116,6 +117,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 
 - 2026-12-11 - Recorded v1.0.1 and v1.0.2 (both published 2026-12-11 with notes dated 2026-12-10: the about-311-pull-request stable rollup for the GitHub release, Microsoft Store, Docker, and Hermes Cloud, then the desktop builds v1.0.1 left out), with the open issue count and the last push date refreshed.
 - 2026-12-12 - Refreshed the open issue count and the last push date (v1.0.2 still the latest release).
+- 2026-12-13 - Recorded v1.0.3 (published 2026-12-12, the patch rollup of about 372 pull requests and 1,660 non-merge commits since v1.0.2 into a stable release for every distribution channel, curated notes deferred to v1.1.0, and the Windows in-app updater draining the gateway itself from this release), a chain entry the 2026-12-12 pass missed, with the open issue count and the last push date refreshed.
 
 ## See also
 

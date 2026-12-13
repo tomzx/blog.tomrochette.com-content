@@ -1,7 +1,7 @@
 ---
 title: ZeroClaw
 created: 2026-08-27
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, rust, open-source]
 readability: 3
@@ -23,7 +23,7 @@ An Android port ([ZeroClaw-Android](https://github.com/Natfii/ZeroClaw-Android),
 ## Status
 
 Active and large, but quietly so.
-32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-12 with 1,259 open issues (746 of them issues) as of 2026-12-12, Apache-2.0/MIT dual licensed.
+32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-13 with 1,278 open issues (750 of them issues) as of 2026-12-13, Apache-2.0/MIT dual licensed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 
 - 2026-12-11 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
+- 2026-12-13 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release); the README's V3-config wording lag named on 2026-12-03 persists.
 
 ## See also
 
