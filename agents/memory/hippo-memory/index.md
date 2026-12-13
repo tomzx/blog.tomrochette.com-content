@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-12, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-13, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2026-12-09 - Volatile re-verification: no release after v3.22.0; the December 8-to-9 default-branch batch is test-gate, ledger-property, and docs work with a rolldown single-bundle `bin/hippo.js` and a reports fix truncating only when rows were cut, with no memory behavior change; the push date refreshed to 2026-12-09.
 
 - 2026-12-12 - Recorded v3.23.0 (December 9, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch: schema v66's delivery-ledger columns, session-end booking of the pull requests a session opened and the blocks its host showed, the served Claude prompt hook answering from a running `hippo serve`, the dashboard's `GET /api/lessons` Lessons view, and the rolldown single-bundle hook turn running about 3.5 times faster, with the MCP tool annotations added on top: `tools/list` giving every tool its four hints, five tools marked read-only (`hippo_assemble`, `hippo_conflicts`, `hippo_drill`, `hippo_peers`, `hippo_status`), `hippo_resolve` the only destructive) and v3.23.1 (December 11, a `No:` or `Yes, keep doing that:` correction now pinning as a rule when its reason arrives in a later sentence, capture reading the span from the label to the first sentence carrying a reason as one rule with the label stripped, and a reason-less span still pinning nothing so a one-off order stays a note); npm re-verified in sync at 3.23.1; the push date refreshed to 2026-12-12.
+- 2026-12-13 - Volatile re-verification: no release after v3.23.1; recorded the December 12-to-13 default-branch batch (14 commits past the tag: a reversed rule the model picks in the same capture retired, `hippo --help` shortened with the full listing behind `help --all`, HTTP hook reads kept in order under a busy store, the CLI bundle start path and MCP image and compile cache fixed, ledger proofs and CI job-list pins from the Codex review, live tools restored with a perf rehearsal and tightened guards and timeouts, the checks test cuts restored with five tests fixed, post-merge review fixes for sleep, recall, and assemble, the HTTP prompt hook's second round taking about 4 ms off a turn, research scripts kept on the CLI store reach, and CI splitting slow PR jobs with dist built without the CLI check); the push date refreshed to 2026-12-13.
 
 ## See also
 

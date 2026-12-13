@@ -1,7 +1,7 @@
 ---
 title: File-based agent memory
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, context-engineering]
 readability: 3
@@ -75,6 +75,7 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-11-20 - Rotation re-verification: every cited URL re-fetched live (the liao.gg essay through its standing site-wide wall, the second HN thread on a second attempt), no facts changed: agents.md still reports 60k open-source projects, the Claude Code memory docs still document direct AGENTS.md reading beside auto memory (page modified 2026-11-17), Cursor's rules docs and the best-practices page unchanged, and the memU and Operator Memory repositories stay active and quiet respectively.
 - 2026-11-25 - Out-of-rotation re-verification on the Jules turndown: every cited URL re-fetched live (the liao.gg essay behind its standing wall to curl and fetched via the fetch tool), no dead sources; Jules, still on the agents.md adopter list, is now dated in the adopter sentence, since Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" after the November 11, 2026 cutoff for finishing sessions, and the notice was added to References.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page); no subject repository and no movement signals, and the Jules wind-down record stands on its 2026-11-25 reading.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page), all reachable; no subject repository and no facts changed, and the Jules wind-down record stands.
 
 ## See also
 

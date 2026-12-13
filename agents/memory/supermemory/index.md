@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -25,9 +25,9 @@ The company describes itself as a research lab; the repository began under found
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-12, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
+About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-13, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
 
-The default branch moved on (December 8 to 11, unreleased, server-v0.0.9 still the latest release): the December 6-to-8 batch recorded in Changes plus namespace create-and-rename docs with a clearer MCP error, an MCP re-sign-in asked when the user left the token's organization, the openai-python streaming fix shipped in 1.2.1 capturing only the primary streamed choice, and @supermemory/tools supporting OpenAI SDK 5, 6, and 7.
+The default branch moved on (December 8 to 13, unreleased, server-v0.0.9 still the latest release): the December 6-to-8 batch recorded in Changes plus namespace create-and-rename docs with a clearer MCP error, an MCP re-sign-in asked when the user left the token's organization, the openai-python streaming fix shipped in 1.2.1 capturing only the primary streamed choice, and @supermemory/tools supporting OpenAI SDK 5, 6, and 7, plus the December 12-to-13 additions (livekit profile requests skipped in query mode, the billing docs noting top-ups are for paid plans only, and CI run on Peak with its deploy jobs).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=supermemoryai/supermemory&type=date&theme=dark&legend=top-left" />
@@ -113,6 +113,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-11 - Volatile re-verification: no release after server-v0.0.9; recorded the pending December 8-to-11 batch additions (namespace create-and-rename docs with a clearer MCP error, the MCP client asked to sign in again when the user left the token's organization, the openai-python streaming fix shipped in 1.2.1 capturing only the primary streamed choice, and @supermemory/tools supporting OpenAI 5, 6, and 7); the push date refreshed to 2026-12-11.
 
 - 2026-12-12 - Volatile re-verification: no release after server-v0.0.9; the December 11-to-12 default-branch movement is the recorded docs batch landing (the namespace create-and-rename docs and clearer MCP error arriving as #1930, joined by a docs sync carrying the December 9-to-10 changes and organization connector credentials #1973); the push date refreshed to 2026-12-12.
+- 2026-12-13 - Volatile re-verification: no release after server-v0.0.9; recorded the December 12-to-13 default-branch additions (livekit profile requests skipped in query mode #1995, the billing docs noting top-ups are for paid plans only #1996, and CI run on Peak including its deploy jobs #1970); the push date refreshed to 2026-12-13.
 
 ## See also
 

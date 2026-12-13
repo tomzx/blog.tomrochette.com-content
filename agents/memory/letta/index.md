@@ -1,7 +1,7 @@
 ---
 title: Letta
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, agent-frameworks]
 readability: 3
@@ -93,6 +93,7 @@ Not for teams wanting stable infrastructure: the V1 server burial proves the roa
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched live (letta.com, the launch post through its trailing-slash redirect, both repositories, the pricing page, the MemGPT paper, the TechCrunch piece, the launch thread), the pricing ladder re-verified unchanged (Free with 3 stateful agents, Pro $20/mo including $20 monthly credits, Teams Pro $20/seat/mo, the $0.00015/sec tool CPU rate, no API-plan metering on the page), the landing-page repository still quiet since 2026-10-18, and letta-code's latest tagged release refreshed to v0.34.68 (2026-11-21) with development active through 2026-11-21.
 - 2026-11-29 - Rotation re-verified, every cited URL re-fetched and live (letta.com, the launch post, both repositories, the pricing page re-read with no price change, the MemGPT paper, the TechCrunch piece), recorded the v0.34.69 to v0.34.72 cuts (November 22 to 27) in Status: task snapshots and task-scoped subagents, the image-model and computer-default fixes, the telemetry codes, and the steering drain on retries.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live, the pricing page re-read with no plan change (Free $0, Pro $20 including $20 monthly credits, Teams Pro $20/seat, the $0.00015/sec tool CPU rate) and the cloud sandbox runtime hourlies recorded in Pricing (Regular $0.24, Large $0.47, Xlarge $0.70 per running hour at 1,000 credits = $1, no free allowance); the letta-code train extended through v0.34.98 (2026-12-08), 26 cuts past the recorded v0.34.72.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched live, the pricing page re-read with no plan change (Free $0 with 3 stateful agents, Pro $20/month with $20 monthly credits and 20 stateful agents, Teams Pro $20/seat, Enterprise custom, the $0.24/$0.47/$0.70 sandbox hourlies at 1,000 credits = $1 standing), and the repository stays quiet (pushed 2026-10-18) with no release after 0.16.8; no facts changed.
 
 ## See also
 

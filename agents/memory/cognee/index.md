@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-11
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -68,7 +68,7 @@ The community discussion footprint is thin for the star count: its two Show HN t
 ## Pricing
 
 Open source: free, Apache-2.0.
-Cloud: Standard $0 per month with 100M tokens included and one workspace (extra workspaces $5 each per month, unlimited users and API calls), then $0.10 per 1M tokens processed; Premium $99 per month plus token usage at the Standard rate, adding auto-ontology, the ontology editor, and priority support; Enterprise a fixed-scope BYOC engagement (bi-temporal memory, provenance, SLAs), as of 2026-12-03.
+Cloud: Standard $0 per month with $10 free usage to start and unlimited users and API calls, then $0.10 per 1M tokens processed; Premium $99 per month with $10 free usage to start plus token usage at the Standard rate, adding auto-ontology, the ontology editor, and priority support; Business $499 per month with $250 free usage every month, 20 workspaces included, EU data residency, SSO and directory sync, granular permission management, a custom DPA and security review, and an onboarding call with a dedicated Slack channel; Enterprise a fixed-scope BYOC engagement (bi-temporal memory, provenance, evals on your data, architecture reviews, a dedicated support engineer and SLAs), as of 2026-12-13.
 
 ## Price history
 
@@ -77,6 +77,8 @@ Cloud: Standard $0 per month with 100M tokens included and one workspace (extra 
 | 2026-09-09 | Cloud Standard | Standard rate cut to $1.00 per 1M tokens processed. | [cognee.ai/pricing](https://www.cognee.ai/pricing) |
 | 2026-09-18 | All tiers | Re-verified: Cloud Free $0 (one workspace, 1M tokens), Standard $1.00 per 1M plus $5 per additional workspace/mo, Enterprise custom; OSS free (Apache-2.0). | [cognee.ai/pricing](https://www.cognee.ai/pricing) |
 | 2026-11-22 | Cloud Standard and Premium | Standard restructured: $0/mo with 100M included tokens and one workspace, then $0.10 per 1M processed (from $1.00 per 1M), extra workspaces still $5/mo; Premium introduced at $99/mo plus Standard-rate usage (auto-ontology, ontology editor, priority support); Enterprise unchanged as a BYOC engagement. | [cognee.ai/pricing](https://www.cognee.ai/pricing) |
+| 2026-12-13 | Cloud Standard | Allowance reworded: $10 free usage to start replaces the 100M included tokens and the per-workspace wording; the $0/mo price and the $0.10 per 1M token rate unchanged. | [cognee.ai/pricing](https://www.cognee.ai/pricing) |
+| 2026-12-13 | Cloud Business | Introduced at $499/mo with $250 free usage every month, 20 workspaces included, EU data residency, SSO and directory sync, granular permission management, a custom DPA and security review, and an onboarding call with a dedicated Slack channel; Enterprise stays the BYOC engagement. | [cognee.ai/pricing](https://www.cognee.ai/pricing) |
 
 ## Compared to
 
@@ -121,6 +123,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-05 - Recorded v1.6.12 (December 4): first-class Azure Blob Storage, tighter rules on which database types may live on object stores, the default graph conversion skipped when no database exists, safer Postgres graph upgrades, Slack and Asana connector fixes, BEAM and LoCoMo reports under evals/, and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12); the Status lead moved from v1.6.11 and the push date refreshed to 2026-12-04.
 - 2026-12-07 - Volatile re-verification: no release after v1.6.12 and two default-branch commits after it (cognee-mcp pinned and locked at 1.6.12); the push date refreshed to 2026-12-07.
 - 2026-12-11 - Volatile re-verification: no release after v1.6.12; recorded the December 10 docs-only default-branch batch (the README leading with the LLM quickstart, one combined demo GIF of a coding session into the ontology editor, and the last README edits carried to main); the push date refreshed to 2026-12-11.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (cognee.ai, the docs, the pricing page, the repository, the PyPI registry JSON, and the v1.6.3 release tag), with the pricing page re-read; the pricing restructured since the 2026-11-22 record (Business introduced at $499/mo beside the BYOC Enterprise engagement, Standard's allowance reworded to $10 free usage to start); v1.6.12 stays the latest release with PyPI in sync at 1.6.12, the default branch quiet since the December 10 docs commits with the December 12 pushed_at movement sitting outside it; the Pricing section and Price history updated; the push date refreshed to 2026-12-12.
 
 ## See also
 

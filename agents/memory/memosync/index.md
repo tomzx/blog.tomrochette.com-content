@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Releases ship through a verified in-app updater (checksum-checked, installed onl
 ## Status
 
 **Young, independent, and invisible outside its own listings.**
-450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-12, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), and v0.47.0 (November 25).
+450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-12, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), v0.47.0 (November 25), and v0.48.0 (December 12).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&theme=dark&legend=top-left" />
@@ -37,6 +37,7 @@ Releases ship through a verified in-app updater (checksum-checked, installed onl
 </picture>
 
 An exact-phrase Hacker News search returns no thread as of 2026-12-09, and I found no independent writeup, so the stars in three months rest on curated-list placements (five awesome-list badges on the README, including the Awesome-Agent-Memory list that surfaced this note) and the project's arXiv paper, "MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts" (2611.24165), which formalizes the review-and-audit loop the app implements.
+v0.48.0 (December 12) adds the mobile companion preview: remote access is opt-in in Settings → Sharing & access with QR-code pairing and a revocable per-device token, the phone and host talk over the shared LAN's plain HTTP by design (for trusted networks only), and an approved phone browses the live project list and transcripts, sends and queues messages, stops running turns, and reviews pending approvals and memory cards; the release also adds Antigravity as an engine (run through your own account with the Antigravity CLI 1.5.27 or newer, custom API endpoints not supported), makes closed-choice questions such as execution approvals and Antigravity's interactive prompts accept only one of the provided options on desktop and mobile with an out-of-list reply rejected without settling the prompt, marks a chat parked on a memory review card as waiting for you, and gives the mobile project list All / Needs you / Unread filter tabs with live counts.
 
 ## Strengths
 
@@ -48,7 +49,7 @@ An exact-phrase Hacker News search returns no thread as of 2026-12-09, and I fou
 ## Cautions
 
 - **The audit is a model judgment and the README says so**: a wrong verdict is still a verdict, and the post-turn pass reads the whole exchange with your model's bill.
-- Four hosts only (Claude Code, Codex, Pi, OpenCode), so the rest of the harness landscape gets nothing, and the verified end-to-end path is the app's own.
+- Five engines only (Claude Code, Codex, Pi, OpenCode, and now Antigravity), so the rest of the harness landscape gets nothing, and the verified end-to-end path is the app's own.
 - The supervised loop is a per-turn attention cost, which is why Automatic mode exists; the default experience asks decisions of you that capture plugins never do.
 - Bus factor of one, first release September 2026, 0.x versioning, and no independent coverage or evaluation of any kind as of 2026-12-09.
 
@@ -72,6 +73,7 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 - 2026-12-09 - Created from the 2026-12-09 Awesome-Agent-Memory entrant scan, with the review-gate-plus-post-turn-audit loop recorded as the differentiator and the missing independent footprint recorded as the critical angle.
 
 - 2026-12-12 - Volatile re-verification: no release after v0.47.0 and the default branch stays quiet since November 30 (the pushed_at movement to 2026-12-12 sits outside the default branch); the push date refreshed.
+- 2026-12-13 - Recorded v0.48.0 (December 12, the mobile companion preview with opt-in QR-paired remote control, plain-HTTP LAN transport, and a revocable per-device token, the Antigravity engine through the Antigravity CLI 1.5.27 or newer, closed-choice questions accepting only one provided option with out-of-list replies rejected without settling, the waiting-for-you marker on memory-review-parked chats, and the mobile project list's All / Needs you / Unread filter tabs with live counts); the Cautions engine count moved from four to five.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-12, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-13, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -125,6 +125,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-11 - Volatile re-verification: no tagged release after v0.25.5; recorded the pending December 10-to-11 batch (keyboard navigation, ARIA tabs, and a mobile layout in `deja view`, duplicate harness markers, RespectDocEnd clamping, and empty StripLines fixed, Unix and macOS home slugs masked in redaction with IPv6 zone and loopback handling, DCS, SOS, PM, and APC strings and C1 string bodies stripped, globstar policy rules and Windows drive slugs matched, Kana voiced marks and Hangul Jamo composed with an ASCII fast path, the newest cached binary picked by semver in the Zed integration, Guardian review threads recognized as subagents in Codex, CommonMark fence lengths tracked in the Aider reader, the nvim resume selector and parsing fixed with an async statusline cache and `--` guards, Windows drive paths preserved in selectors, termwidth allocation reductions, and fuzz targets added for QueryParts, MatchesParts, and CJK invariants); the push date refreshed to 2026-12-11.
 
 - 2026-12-12 - Recorded v0.25.6 (December 12): the December 10-to-11 pending batch shipped with additions (accessible, keyboard-navigable `deja view` HTML exports with ARIA tab semantics, light and reduced-motion themes, and a mobile layout, Kitty CSI u and xterm `modifyOtherKeys` TUI key decoding, WinGet, Scoop, and Flatpak editor binary/store discovery, zero-alloc ASCII fast paths in CJK/NFC folding and TUI rendering, and MCP client-policy enforcement on `initialize`, `orient`, `how`, and `recall`), npm re-verified in sync at 0.25.6 with one default-branch commit sitting past the tag; the Status's newest-release sentence moved to v0.25.6 and the push date refreshed to 2026-12-12.
+- 2026-12-13 - Volatile re-verification: no release after v0.25.6; the pending batch extended (26 commits past the tag: ancestor container directories no longer matching child repos in the index, file:// URIs decoded per RFC 8089 in one place with Windsurf workspace and git URIs falling back to git, a recalled session counted once per receiving session in WornSessionsSince, measurement tokens rejected as pivot candidates, `deja continue` reading a session's list entry without an id and resolving relative tool paths, Windows and UNC workspace paths accepted in Cline on POSIX, trailing slashes trimmed from Goose's text_editor directory path, a question asked in Chinese reaching recall, Grid and cellsPath hardened with a fuzz test and benchmark, privacy project patterns matched on the bare name with every excluded store fingerprinted, Latin terms glued to Chinese keyed alone with fullwidth ASCII folded, Chinese technical lines kept in digest and index, Windows schtasks sync-timer install and uninstall, negative exit codes and BOM/unpadded base64 handled in the JetBrains and AUI readers, signalLines streamed with SplitSeq, CRLF normalized in inline blocks with balanced multi-line tool_use parsing, and Roo diffs read as LF with dot segments resolved and regex operations skipped); the push date refreshed to 2026-12-13.
 
 ## See also
 

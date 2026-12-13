@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,10 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-13 | memory | a matrix column added by the run that admits the member still needs its intro count and Changes bullet in that same run: claude-reflect's column landed 2026-12-12 with the intro still counting thirty-six and no bullet; the count-and-log check rides column additions like cell edits | repairs the 2026-12-12 wave
+- 2026-12-13 | memory | a PyPI gap the note tracks as a verification failure can close without any release event on GitHub: longmemory-sdk 1.0.0 published December 10 while the repository's releases endpoint carried no marker of it | the rotation re-fetch re-reads the distribution endpoint, not only the releases endpoint
+- 2026-12-13 | memory | a registry-ahead-of-release gap closes quietly: longmemory's GitHub release object V2.1.3 (December 10) followed the npm train four days late with no note-side signal, so the both-dates record flips to a shipped record | extends the 2026-11-29 and 2026-12-10 frozen-train lines
+- 2026-12-13 | memory | releases published after the same-day volatile pass keep landing past every read: claude-mem v17.4.0, gbrain v0.60.840.0 and v0.60.841.0, and memosync v0.48.0 all published December 12 after their passes read no release | extends the 2026-12-11 and 2026-12-12 releases-endpoint lines
 - 2026-12-12 | assistant-runtimes | the matrix's Status row lagged its own members' notes because the volatile passes moved the notes without moving the matching cells (hermes read v0.23.6 while its note carried v1.0.x since 2026-12-11, eigent v1.0.9 against the note's v1.0.10, anything-llm v1.20.0 against v1.21.0, and stale counts on LangBot, Octop, OpenClaw, OpenWork, and PicoClaw, the matrix last touched 2026-12-08) | a volatile pass that moves a member's release state moves the member's matrix cell in the same run
 - 2026-12-12 | trackers-and-leaderboards | the per-refresh dedicated-list check re-ran with no change | SAILResearch/awesome-ai-leaderboard (386 stars, pushed 2026-12-04) still rides as the pending proposal awaiting the owner's wiring call, panilya/awesome-ai-benchmarks (53 stars, pushed 2026-08-28) and awelist/awesome-ai-benchmarks-evaluation (14 stars, pushed 2026-12-07) stay below bar, and the repository-name searches surfaced only sub-bar lists (johntron 3, epoyraz 0, mvarga1989 0, tatn 13, FrontierMiningLab 2, zwq2018 0), none a credible dedicated source
 - 2026-12-12 | trackers-and-leaderboards | the livebench.ai bundle rebuild check re-ran on claim greps of the fetched bundle with the citation replaced per the 2026-12-02 ruling | the 2026-12-12 rebuild (main.cc7b26fc.js) carried every cited claim unchanged (three snapshots, v1-for-cost-data note, Abacus.AI footer, the Fable 5.2 effort exception, the 0-100 task-scale sentence)

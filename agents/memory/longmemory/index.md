@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -17,7 +17,7 @@ LongMemory is an Apache-2.0 local-first memory engine: a TypeScript library, CLI
 
 ## What it is
 
-A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distribution is `longmemory` on npm, at 2.1.3 as of 2026-12-10, the registry train moved from 2.1.0 to 2.1.2 (December 8) and 2.1.3 (December 10) while the GitHub release train stays at v2.0.1).
+A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distributions are `longmemory` on npm, at 2.1.3 as of 2026-12-10, and `longmemory-sdk` on PyPI at 1.0.0, and the registry train moved from 2.1.0 to 2.1.2 (December 8) and 2.1.3 (December 10) with the GitHub release object V2.1.3 (December 10) following it).
 The Hydrograph engine keeps immutable nodes, typed executable edges, worlds, entities, and traces, persisted to SQLite.
 Recall comes in four modes: strict (temporal, contradiction, confidence, and grounding gates), historical (point-in-time queries with a supplied valid time), associative (semantic, lexical, entity, and graph signals), and world-grounded (requires current external evidence).
 Governance is structural: tenant, organization, project, user, team, role, agent, task, and framework scopes, with MCP tool arguments unable to override server-bound identity.
@@ -40,8 +40,8 @@ The README has grown well past the released npm train: it now documents multilin
 
 The default branch moved on November 26 (an Antigravity integration joined the integration set with a shared `_shared/longmemory` skill, team-memory and local-install docs were added, a plugin marketplace file landed, and the version was bumped to 2.1.0), and npm followed the same day at 2.1.0.
 The default branch moved on after v2.0.1 (December 1 to 5, no release): dashboard fixes page the memories list through the timeline API and request compact timeline data for the overview panels, and pull request #244 (fix(dashboard): fetch filtered timeline pages and summaries) merged on December 5.
-v2.0.1, the first GitHub release object since v1.3.0 (December 2025), was published November 28: its notes list the MCP STDIO protocol-violation and PostgreSQL parameter fixes, temporal graph support in the MCP tools, per-request transport for MCP SDK 1.27+, the Supermemory v3 documents list API in the migrator, MiniMax as an AI provider for chat and embeddings, Docker reliability with documented compose usage, multilingual simhash collision fixes across the JS and Python sides, and dashboard build repairs, beside docs fixes for the Python and Node SDK package names in the getting-started guide.
-Two verification gaps carried into this run: the PyPI distribution the README instructs you to install (`longmemory-sdk`) returned 404 again on 2026-11-11 (as on every check since 2026-10-08), and the push drought broke again on 2026-11-09 and 10 with a community claims fix (PR #222 keeps claims on every line of a note, not just the first) and the contributor README refresh, while the npm train stayed frozen at 1.3.3 until November 26.
+v2.0.1, the first GitHub release object since v1.3.0 (December 2025), was published November 28: its notes list the MCP STDIO protocol-violation and PostgreSQL parameter fixes, temporal graph support in the MCP tools, per-request transport for MCP SDK 1.27+, the Supermemory v3 documents list API in the migrator, MiniMax as an AI provider for chat and embeddings, Docker reliability with documented compose usage, multilingual simhash collision fixes across the JS and Python sides, and dashboard build repairs, beside docs fixes for the Python and Node SDK package names in the getting-started guide. V2.1.3 (December 10) followed the npm train: it ships the four pull requests the pending bullets recorded (#224 keeping MCP saves from being lost and bounding oversized recalls and slow writes on large stores, #244's dashboard filtered timeline fetch, #248 bounding fixed context fields within the token budget, and #247 bounding `longmemory_recall` when k is omitted), addresses five published security advisories, and credits loka0001's first contribution, with seven commits since sitting past the tag.
+Two verification gaps carried into this run: the PyPI distribution the README instructs you to install (`longmemory-sdk`) returned 404 again on 2026-11-11 (as on every check since 2026-10-08), and the push drought broke again on 2026-11-09 and 10 with a community claims fix (PR #222 keeps claims on every line of a note, not just the first) and the contributor README refresh, while the npm train stayed frozen at 1.3.3 until November 26. The PyPI gap closed on 2026-12-10: `longmemory-sdk` 1.0.0 published that day (a zero-dependency Python client for the self-hosted LongMemory API), so the README's install instruction is now backed by a live distribution.
 
 ## Strengths
 
@@ -52,7 +52,7 @@ Two verification gaps carried into this run: the PyPI distribution the README in
 
 ## Cautions
 
-- **Young and quiet**: an npm train that stood frozen at 1.3.3 from August 31 to November 26, pushes arriving in isolated bursts (the last, a community claims fix, on 2026-11-10), and a core team small enough that bus factor is a fair question; the README's expanding feature list is ahead of any released artifact.
+- **Young and quiet**: an npm train that stood frozen at 1.3.3 from August 31 to November 26 before moving twice the week of December 8, pushes arriving in isolated bursts until the December 8-to-12 daily run, and a core team small enough that bus factor is a fair question; the README's expanding feature list is ahead of any released artifact, though V2.1.3 and the longmemory-sdk 1.0.0 publication (both December 10) now back the npm train and the README's install path.
 - The Python SDK distribution 404'd on both the JSON API and the simple index this run (again, 2026-11-11), so the multi-language story is uneven in practice.
 - The rich engine wants operations: embeddings need provider keys, and the server, dashboard, and extension paths add surface the in-process library hides.
 - All published benchmark results are self-run; no independent replication exists yet.
@@ -88,6 +88,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-05 - Volatile re-verification: no release after v2.0.1; recorded the pending December 1-to-5 default-branch batch (dashboard paging and compact timeline data, and #244, fix(dashboard): fetch filtered timeline pages and summaries); the push date refreshed to 2026-12-05.
 - 2026-12-09 - Volatile re-verification: no release after v2.0.1; recorded the pending December 7-to-8 default-branch batch (project conflicts bounded and managed, fixed context fields held within the token budget (#248), and npm trusted publishing prepared); the push date refreshed to 2026-12-08.
 - 2026-12-10 - Volatile re-verification: no GitHub release after v2.0.1, and the npm registry train moved past it again (2.1.2 published December 8, 2.1.3 December 10, after 2.1.0 on November 26); recorded the pending December 9-to-10 default-branch batch (incremental import plans, the store closed on SIGTERM and SIGINT, ranking diversification limited to the head of the ranking, `longmemory_recall` returning only the context's memories as ids and scores with the recall-k cap fixed (#247), `LONGMEMORY_PROJECT_ID` honored over HTTP MCP, and `LONGMEMORY_EMBEDDING_FALLBACK` respected); the frozen-at-2.1.0 npm claims in the definition and References corrected; the push date refreshed to 2026-12-10.
+- 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (the repository API and page, the raw README and LICENSE, the npm registry, the PyPI simple index, the Show HN thread); the frozen-train record reversed: the GitHub release object V2.1.3 (December 10) now follows the npm train, shipping the recorded pending pull requests (#224's lost-MCP-save, oversized-recall, and slow-write fixes on large stores, #244's dashboard filtered timeline fetch, #248's fixed context fields bounded within the token budget, and #247's `longmemory_recall` bounded when k is omitted), addressing five published security advisories, and crediting loka0001's first contribution, with seven commits since past the tag; the PyPI verification gap closed with `longmemory-sdk` 1.0.0 published December 10, so the README's install instruction is now backed by a live distribution; the definition, Status train claims, and young-and-quiet caution updated (extends the 2026-11-29 and 2026-12-10 frozen-train lines); the push date refreshed to 2026-12-12.
 
 ## See also
 
