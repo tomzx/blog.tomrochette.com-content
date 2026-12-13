@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -22,7 +22,7 @@ The core is Apache-2.0, the website's logo row names OpenAI, Claude, GitHub, Git
 
 ## Status
 
-Active: 7,709 stars as of 2026-10-14, 747 forks and 416 open issues and pull requests (238 issues by the search API) as of 2026-12-12, pushed 2026-12-11 (main's newest commits the 2026-12-11 GitLab and Sentry actions additions), with v1.1.0 released 2026-12-02 as the second stable platform tag and v1.1.1 (2026-12-08) a one-commit backport release on the v1.1 branch, cli/v1.1.0 and runner/v0.4.0 (2026-12-10) component tags beside fleet-manager v0.1.7, and the unreleased batch on main past the platform tags, per the GitHub API as of 2026-12-12.
+Active: 7,709 stars as of 2026-10-14, 747 forks and 424 open issues and pull requests (239 issues by the search API) as of 2026-12-13, pushed 2026-12-13 (a push landing off main; main's newest commits the 2026-12-11 GitLab and Sentry actions additions), with v1.1.0 released 2026-12-02 as the second stable platform tag and v1.1.1 (2026-12-08) a one-commit backport release on the v1.1 branch, cli/v1.1.0 and runner/v0.4.0 (2026-12-10) component tags beside fleet-manager v0.1.7, and the unreleased batch on main past the platform tags, per the GitHub API as of 2026-12-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superplanehq/superplane&type=date&theme=dark&legend=top-left" />
@@ -103,6 +103,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-12-10 - Extended the unreleased batch past v1.1.1 with the 2026-12-09 and 2026-12-10 additions (a JavaScript SDK with automation steps and organization integrations, a Daytona Fleet Manager provider, Cursor connected from account settings, a workspace export manifest path, pull-request openings filtered by GitHub membership with Verify PR imports restricted to organization members, GitHub Enterprise Cloud hidden during onboarding, column colors restored); counts refreshed (742 forks, 398 open issues and pull requests, 232 issues by the search API, 96 commits past v1.1.0); pushed date refreshed to 2026-12-10.
 - 2026-12-11 - Recorded runner/v0.4.0 (2026-12-10, the runner image built on Debian Trixie) and the unreleased 2026-12-10 and 2026-12-11 additions (the manual PR conflict resolver with conflicts resolved against the current base and resolution simplified, Bronto MCP for EU and US workspaces, a dedicated CI intake secret, cross-origin browser-request protection, and the minimatch removals); counts refreshed (744 forks, 402 open issues and pull requests, 235 issues by the search API); pushed date refreshed to 2026-12-11.
 - 2026-12-12 - Extended the unreleased batch with the later 2026-12-11 additions (GitLab, Sentry, Linear, and Slack actions exposed through the SDK, Bash, and MCP, Astra 6.3 discovery on runners, provider-aware subscription assignment, automations upgraded to GPT 6.2 Sol) and recorded the README rewrite (#9985): the "Open source factory for one-shot engineering" opening replaced by the "Build your software factory" framing the website and docs already carried, closing the two-surfaces disagreement the note carried since the docs moved to tasks and stages; counts refreshed (747 forks, 416 open issues and pull requests, 238 issues by the search API); pushed date refreshed to 2026-12-11 with main's newest commits the GitLab and Sentry actions additions; the pricing page re-fetched unchanged (Pay-as-you-go $0 plus usage, Starter $20, Team $50 per user, Enterprise custom).
+- 2026-12-13 - Volatile re-verification: counts refreshed (747 forks, 424 open issues and pull requests, 239 issues by the search API) and the pushed date moved to 2026-12-13, a push landing off main with main's newest commits the 2026-12-11 GitLab and Sentry actions additions already recorded; no release past v1.1.1 and no material change.
 
 ## See also
 
