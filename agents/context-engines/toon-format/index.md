@@ -1,7 +1,7 @@
 ---
 title: TOON
 created: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, serialization, token-optimization, specification]
 readability: 3
@@ -23,7 +23,7 @@ The intended use is a translation layer: keep JSON in code, encode to TOON at th
 
 ## Status
 
-Active and widely adopted: created 2025-10-22, 25,494 stars, spec at v4.4, 11,824,507 npm downloads in the trailing month to 2026-12-10, two zero days in the window.
+Active and widely adopted: created 2025-10-22, 25,494 stars, spec at v4.4, 12,337,444 npm downloads in the trailing month to 2026-12-12, no zero day in the window.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=toon-format/toon&type=date&theme=dark&legend=top-left" />
@@ -75,6 +75,7 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 - 2026-11-20 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4, the trailing-month npm figure refreshed (11,301,241 to 2026-11-20, three zero days), and the stars figure keeps its 2026-10-13 as-of date.
 - 2026-11-29 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4, the main activity since the last check resolved as docs plus one validation fix rejecting an indentSize below 1 (#372) with no spec change, the trailing-month npm figure refreshed (11,414,733 to 2026-11-29, one zero day), and the stars figure keeps its 2026-10-13 as-of date.
 - 2026-12-10 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4, the main activity since the last check resolved as CI-workflow and formatting chores (a pnpm setup bump and the Oxfmt reformat sweeping the Vue files) with no spec or implementation change, the trailing-month npm figure refreshed (11,824,507 to 2026-12-10, two zero days), and the stars figure keeps its 2026-10-13 as-of date.
+- 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4 dated 2026-10-08, no main-branch commit since the 2026-12-10 check, and the trailing-month npm figure refreshed (12,337,444 to 2026-12-12, no zero day); the stars figure keeps its 2026-10-13 as-of date.
 
 ## See also
 
@@ -89,4 +90,5 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 - https://api.github.com/repos/toon-format/toon - stars, created date, and push date for the as-of status (fetched 200, 2026-10-07)
 - https://raw.githubusercontent.com/toon-format/spec/HEAD/SPEC.md - the v4.4 specification: syntax, canonical number formatting, delimiter scoping, strict-mode validation, and conformance requirements (fetched 200, 2026-10-19)
 - https://api.npmjs.org/downloads/range/2026-11-10:2026-12-10/@toon-format/toon - 11,824,507 downloads summed for 2026-11-10 to 2026-12-10, two zero days in the window (fetched 2026-12-10)
+- https://api.npmjs.org/downloads/range/2026-11-13:2026-12-12/@toon-format/toon - 12,337,444 downloads summed for 2026-11-13 to 2026-12-12, no zero day in the window (fetched 2026-12-13)
 - https://hn.algolia.com/api/v1/items/45715632 - the 178-point launch thread with the YAML and training-data-accuracy objections (fetched 200, 2026-10-07)
