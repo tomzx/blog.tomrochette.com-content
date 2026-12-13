@@ -1,7 +1,7 @@
 ---
 title: "Context Management Patterns"
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-13
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, context-management, coding-agents, context-engineering, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -136,6 +136,7 @@ A pattern claim that no longer matches the docs gets deleted, not hedged.
 - 2026-12-05 - Queue standing item: all eleven references re-fetched, the five Claude Code pages read on their HTML renders, whose metadata stamps have moved to 2026-12-01 (context-window), 2026-12-02 (how-claude-code-works), 2026-12-03 (best-practices), and 2026-12-04 (memory and model-config); every claim this page draws from them re-checked unchanged (the Compact Instructions section, the summary-contents sentence, the auto-compaction thrashing error, the gateway window correction, the five-file re-read and the 5,000 and 25,000 token skill caps, the idle-compaction note, the 200-line and 25KB auto memory load, the /memory toggle and autoMemoryEnabled setting), and the Codex, OpenCode, Gemini CLI, Anthropic, and Lost in the Middle references unchanged, so the intro's as-of date moves to this run on the stamp change alone.
 - 2026-12-05 - Handoff from the harnesses pass closed: OpenCode's `/init` is trimmed from the memory-file sentence in Files outlive sessions, because the TUI page fetched 2026-12-05 lists its commands without it and neither the docs index nor the rules and agents pages render it, while Claude Code's memory page still documents `/init` as generating a starting CLAUDE.md, so the sentence keeps that half and both reference lines record these readings.
 - 2026-12-09 - Rotation re-verification of all eleven cited pages: every one fetched 200, the five Claude Code pages re-read on restamped renders (context-window, how-claude-code-works, and best-practices stamped 2026-12-08, memory stamped 2026-12-08, model-config stamped 2026-12-07), and every claim re-checked unchanged (the Compact Instructions section, the summary-contents sentence, the thrashing-error pointer carried by the how-claude-code-works page, the gateway window correction for unrecognized model IDs, the five-file re-read by recency and the 5,000 and 25,000 token skill caps with oldest-dropped-first, the skill-description rebuild since v2.1.304, the idle-compaction note, the 200-line and 25KB auto memory load, the /memory toggle and autoMemoryEnabled setting, and /autocompact), OpenCode's TUI and compaction pages re-read with the /new claim and the Manual compaction route intact, and the Codex, Gemini CLI, Anthropic, and Lost in the Middle references unchanged, so the intro's as-of date moves to this run on the stamp change alone.
+- 2026-12-13 - Link check: all eleven cited pages fetched 200, with no fact move this pass, and the intro as-of left at 2026-12-09 since no fact moved.
 
 ## See also
 
