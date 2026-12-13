@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-08-22
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, developer-tools]
 readability: 3
@@ -98,6 +98,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-09 - Recorded the v2.5.0 release (published December 9): remote MCP servers pooling one connection across all open directories (`pool: false` to opt out), Copilot Auto's Efficiency, Balance, and Intelligence tiers, Desktop Home search across the whole server, and a stricter `plugin.use` policy checking what npm actually installs (Git or URL plugins needing an exact-source allow rule), against the repository's releases feed.
 
 - 2026-12-10 - Recorded the v2.5.1 release (published December 9): the desktop titlebar tab strip no longer doing work per tab for every other tab so many-tab windows stay responsive, and the composer's model and agent pickers following another client's session changes; noted the new cli-rs-v0.1.0-preview train (preview.1 through preview.5, published December 8 to 10) building `opencode-native`, a Rust terminal client that looks and works like the TUI against the same bundled server.
+- 2026-12-13 - Noted the feed's newest entries beside the unchanged v2.5.1 stable: cli-rs-v0.1.0-preview.6 (published December 11) extending the `opencode-native` preview and a process-daemon-v0.6.1 component tag (not marked prerelease) the same day, against the GitHub releases API.
 
 ## See also
 
