@@ -1,7 +1,7 @@
 ---
 title: CCB (Claude Code Bridge)
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, terminal, agent-teams, open-source]
 readability: 3
@@ -71,6 +71,7 @@ Not for a team that needs the canonical license text on file, a queue implementa
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Volatile refresh: recorded CCB advancing to v8.7.26 (2026-12-06, automatic message and reply delivery restored with Codex CLI 0.174.0 in narrow tmux panes).
+- 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v8.7.26 (2026-12-06) still the latest release with the default branch pushed 2026-12-06, no factual drift..
 
 ## See also
 

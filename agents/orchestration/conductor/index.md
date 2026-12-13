@@ -1,7 +1,7 @@
 ---
 title: Conductor
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, orchestration, git-worktrees, macos]
 readability: 3
@@ -99,6 +99,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand (the 228-point launch thread, the 8-point sandbox-escape report, the announcement's "Plans have changed" line, the Series A post); the changelog moved past the recorded 0.101.0 to 0.104.0 (2026-12-04, free Muse Ember through Conductor), with 0.102.0 (Muse Code) and 0.103.0 (Antigravity) between, and the pricing page still lists no tier when browser-rendered.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the Series A post still reads $22m from Spark and Matrix (March 30, 2026); the pricing page answers as a script-rendered shell, so its tiers were not re-read.
 - 2026-12-07 - Rotation depth re-read: the changelog's newest entry reads 0.104.0 (2026-12-04), closing with a "New in 0.104.1" sub-section where the 2026-12-05 read recorded a 0.104.1 section on top; the announcement still reads "Plans have changed" beside a promise of something new to use early next year; the 228-point launch thread, the 8-point sandbox-escape report, and the Series A post stand; the pricing path rendered in a browser serves the home page with a Download button and no price; the docs privacy page still draws the local-versus-cloud data boundary; and the Cloud Computer docs now list a 4 vCPU, 8 GB, 32 GB NVMe microVM on Amazon Linux 2023 per cloud workspace, where the note recorded the pricing page's 8-core, 16GB, us-east-1 Vercel sandbox.
+- 2026-12-13 - Rotation re-verified: conductor.build re-fetched and live, still carrying the Download button and the Building Conductor at Meta banner with no plan table on the pricing path, no factual drift since the 2026-12-01 read..
 
 ## See also
 

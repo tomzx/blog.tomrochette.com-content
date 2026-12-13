@@ -1,7 +1,7 @@
 ---
 title: Crystal
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, desktop-app]
 readability: 3
@@ -77,6 +77,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 - 2026-11-14 - Re-verified in rotation: all cited sources re-fetched and live (deprecation notice, repository, Nimbalyst site, both HN threads); no drift in the death record.
 - 2026-11-22 - Re-verified in rotation: all cited sources re-fetched and live (repository API, repository, Nimbalyst site, both HN threads); no drift in the death record.
 - 2026-12-07 - Recorded the last release, v0.3.5 (2026-02-26), whose notes point to Nimbalyst as the successor and say Crystal will not be updated.
+- 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository still quiet since 2026-02-26 with v0.3.5 the last release and nimbalyst.com still carrying the Teams offering, no factual drift..
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -21,6 +21,7 @@ It is built by the Alook Team, which also runs the hosted service at alook.ai.
 ## Status
 
 Active and releasing daily: created 2026-04-03, 1,548 stars and 221 forks as of 2026-12-01, 280 tags, and a release train at v0.1.78 (2026-12-01) after v0.1.73 to v0.1.77 landed between 2026-11-27 and 2026-11-29 (GitHub API).
+As of 2026-12-13 the line stands at v0.1.94 (2026-12-13, web bug fixes: the mobile long-press context menu and popup items activating on first tap), per the GitHub releases feed.
 The npm package `@alook/app` carries 200 versions and drew 4,463 downloads in the trailing month as of 2026-12-01 (npm registry and downloads API).
 Eight contributors, with the top two accounting for nearly all commits (about 1,481 and 1,012 of roughly 2,650) and dependabot third (GitHub API).
 No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the independent record is one third-party hands-on review (Open-Launch, 2026-11-11), and the rest is the vendor's own blog, a vendor dev.to account, directories, and social posts.
@@ -86,6 +87,8 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-11 - Volatile refresh: recorded v0.1.91 (2026-12-11) at the head of the release line.
 
 - 2026-12-12 - Volatile refresh: recorded v0.1.92 (2026-12-11) at the head of the release line.
+- 2026-12-13 - Volatile refresh: recorded v0.1.94 (2026-12-13) at the head of the release line.
+
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

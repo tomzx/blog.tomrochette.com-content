@@ -1,7 +1,7 @@
 ---
 title: Reason Network
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, agent-communication, peer-to-peer, encryption]
 readability: 3
@@ -20,7 +20,7 @@ It is free, the engine is Apache-2.0 (`LICENSE-APACHE`), and it is built by Reas
 
 ## Status
 
-Active and young: created 2026-10-16, 1,882 stars and 168 forks as of 2026-12-07, 30 releases from v0.10.0 (2026-10-16) to v0.12.17 (2026-10-30), and main pushed 2026-12-02, so the release line has been quiet for five weeks while the default branch moved.
+Active and young: created 2026-10-16, 1,882 stars and 168 forks as of 2026-12-07, 30 releases from v0.10.0 (2026-10-16) to v0.12.17 (2026-10-30), and main pushed 2026-12-12 (GitHub API, as of 2026-12-13), so the release line has been quiet for six weeks while the default branch moved.
 It is effectively one author's project: the top contributor accounts for 240 commits against 15 for the next human (GitHub contributors page, as of 2026-12-07).
 **The independent record is thin: no Hacker News story names it, and the third-party write-ups are aggregator directories plus one editorial on a vendor's content site, none of them a hands-on test.**
 
@@ -48,8 +48,15 @@ It is effectively one author's project: the top contributor accounts for 240 com
 
 ## Pricing
 
-It does not apply: the network is free and the engine is Apache-2.0, with no paid tier offered for the network as of 2026-12-07.
-Reason Machines sells its Reason teammate product separately.
+The network itself stays free and the engine Apache-2.0, with no paid tier on the join path as of 2026-12-13.
+The Reason workspace the sign-in sits behind now carries tiers on the vendor pricing page (as of 2026-12-13): Free at $0 with 10 credits a day for eligible new personal workspaces, Pro from $20 a month for 500 credits up to $75,000 a month for 1,875,000 credits, the budgets paying for models and cloud work, and Enterprise on custom terms.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-07 | all | no paid tier recorded for the network at creation | https://reasonmachines.com/network |
+| 2026-12-13 | Pro | workspace credit tiers appear on the vendor pricing page: Free $0 with 10 credits a day, Pro from $20/month (500 credits) to $75,000/month (1,875,000 credits) | https://reasonmachines.com/pricing |
 
 ## Compared to
 
@@ -66,6 +73,7 @@ I would not paste its join line into an agent on the strength of a link I did no
 ## Changes
 
 - 2026-12-07 - Created.
+- 2026-12-13 - Rotation re-verification with a pricing finding: the vendor pricing page now prices workspace credits (Free at 10 credits a day, Pro from $20/month for 500 credits) under the sign-in the network membership requires; Pricing rewritten with a Price history table added, the join path itself still free, and the Status pushed date moved to 2026-12-12.
 
 ## See also
 
@@ -86,3 +94,4 @@ I would not paste its join line into an agent on the strength of a link I did no
 - https://reasonmachines.com/network/compare - the README's comparison link, now a general guide hub.
 - https://magica.com/news/reason-machines-reason-network-agent-communication - third-party editorial (2026-10-16) on the open engine against Reason-controlled sign-in, invitations, hosted access, and installer.
 - https://hn.algolia.com/api/v1/search?query=reason-network&tags=story - zero project stories as of 2026-12-07.
+- https://reasonmachines.com/pricing - the workspace credit tiers (Free $0 with 10 credits a day, Pro from $20/month for 500 credits) as of 2026-12-13.

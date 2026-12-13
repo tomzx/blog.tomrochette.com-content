@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-12-07
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -88,6 +88,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-12-01 - Volatile refresh: recorded v0.14.2 and v0.15.0 (both 2026-11-30) after v0.14.1 (2026-11-27), seatbelt()'s machServices option and the Object.prototype-key placeholder fix, with release prose that had recorded none of them.
 - 2026-12-03 - Volatile refresh: recorded v0.16.0 and v0.16.1 (2026-12-01), v0.17.0, and v0.18.0 (both 2026-12-02) on the train.
 - 2026-12-07 - Volatile refresh: recorded Sandcastle advancing to v0.19.0 (2026-12-05, runArgs on docker() and podman()).
+- 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.19.0 (2026-12-05) still the latest release with the default branch pushed 2026-12-12, no factual drift..
 
 ## See also
 

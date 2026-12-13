@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-10
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -26,6 +26,7 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 ## Status
 
 **Active, well-capitalized by YC standards, and shipping daily.**
+As of 2026-12-13 the daemon line stands at omnarad-v0.2.37 (2026-12-12, canonical omnarad binaries built from one commit), per the GitHub releases feed.
 2,917 stars and 237 forks as of 2026-10-15 on a repo created July 9, 2025, with pushes landing within a day of verification (GitHub API).
 The release train runs two product lines recorded 2026-11-25: `omnarad`, the daemon line, at v0.2.27 (2026-11-20, canonical binaries built from one commit; the v0.2.26 pair landed 2026-11-19, after v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17, after v0.2.23 on 2026-11-13, after v0.2.22 earlier the same day, v0.2.21 on 2026-11-12, v0.2.20 on 2026-11-10, v0.2.19 on 2026-11-09, v0.2.17 on 2026-11-04, v0.2.16 on 2026-11-03, v0.2.15 on 2026-10-30, v0.2.14 on October 29 with its canonical daemon binaries, v0.2.13 on October 28, and v0.2.12 on October 27), and `cluster`, a separate line at v0.2.27 on 2026-11-20 (canonical images from the same commit, after the v0.2.26 pair on 2026-11-19, v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17 and v0.2.23 on 2026-11-13, v0.2.22 earlier that day and v0.2.21 on 2026-11-12, v0.2.19 on 2026-11-09 and v0.2.18 on 2026-11-09), both lines having moved on from the v0.2.2 tags they shared on 2026-10-10 (GitHub releases, as of 2026-11-25), and all postdating the `cli` line's last tag (cli-v1.0.11, 2026-09-12).
 As of 2026-11-27 both lines have tagged twice since: the v0.2.28 pair (2026-11-25, the GitHub assign-pull-request tool) and the v0.2.29 pair (2026-11-26, reconcile-defaults output grouped), per the GitHub releases feed.
@@ -61,7 +62,7 @@ The product's own framing moved between those dates, from "run Claude Code from 
 ## Pricing
 
 The platform is open source under Apache-2.0 and self-hostable at no cost.
-Omnara Cloud now publishes usage-based pricing, a change from the no-pricing-page state I recorded on 2026-08-30: $0 platform fee with no per-seat charges, Omnara-managed models at provider token rates, and Omnara-managed machines at $0.0414 per GiB of memory per hour online (idle machines auto-sleep) plus $0.20016 per GiB of memory per 30 days of retention, re-verified unchanged as of 2026-10-02.
+Omnara Cloud now publishes usage-based pricing, a change from the no-pricing-page state I recorded on 2026-08-30: $0 platform fee with no per-seat charges, Omnara-managed models at provider token rates, and Omnara-managed machines at $0.0414 per GiB of memory per hour online (idle machines auto-sleep) plus $0.20016 per GiB of memory per 30 days of retention, re-verified unchanged as of 2026-10-02; the page states a 5 percent service fee on credits for Omnara-managed models and machines, first observed 2026-12-13 (absent from the note's 2026-10-02 pricing re-read).
 Enterprise adds deployment, integrations, and support at custom terms.
 You pay your own model costs when you bring your own keys.
 
@@ -70,6 +71,7 @@ You pay your own model costs when you bring your own keys.
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-09-18 | Omnara Cloud | First published pricing, replacing the no-pricing-page state of 2026-08-30: $0 platform fee, managed models at token rates, machines $0.0414 per GiB per hour online, retention $0.20016 per GiB per 30 days; self-hosting free. | [omnara.com/pricing](https://www.omnara.com/pricing) |
+| 2026-12-13 | Self-serve | a 5 percent service fee on credits for Omnara-managed models and machines stated on the pricing page (effective date not stated on the page) | https://www.omnara.com/pricing |
 
 ## Compared to
 
@@ -107,6 +109,8 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-05 - Volatile refresh: recorded the v0.2.34 pair (2026-12-04) on both lines.
 - 2026-12-07 - Volatile refresh: recorded Omnara advancing to cluster-v0.2.35 (2026-12-05, canonical cluster images).
 - 2026-12-10 - Volatile refresh: recorded the v0.2.36 pair (2026-12-10, canonical omnarad and cluster images) advancing the two-line train.
+- 2026-12-13 - Volatile refresh: recorded omnarad advancing to v0.2.37 (2026-12-12, canonical binaries).
+- 2026-12-13 - Volatile refresh with a pricing finding: the pricing page states a 5 percent service fee on credits for Omnara-managed models and machines, first recorded here; the machine runtime and retention rates re-read unchanged.
 
 ## See also
 

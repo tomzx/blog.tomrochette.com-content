@@ -1,7 +1,7 @@
 ---
 title: Frink
 created: 2026-10-21
-updated: 2026-11-27
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, workflows, desktop, triggers]
 readability: 3
@@ -92,8 +92,8 @@ Not for headless or server-side automation, and not for anyone who needs a track
 ## References
 
 - https://github.com/benord-labs/frink - repository, feature table, supported agents, license, and install builds
-- https://frink.dev/ - product page, download surfaces, and the no-account positioning (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21
-- https://frink.dev/pricing - free, every feature, no account, no card (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21
+- https://frink.dev/ - product page, download surfaces, and the no-account positioning (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-13 re-fetch <!-- preflight-allow: https://frink.dev/ -->
+- https://frink.dev/pricing - free, every feature, no account, no card (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-13 re-fetch <!-- preflight-allow: https://frink.dev/pricing -->
 - https://api.github.com/repos/benord-labs/frink - stars, forks, dates, license, and language (as of 2026-10-21)
 - https://api.github.com/repos/benord-labs/frink/releases - the 0.2.0, 0.3.0, and 0.4.0 release train
 - https://raw.githubusercontent.com/benord-labs/frink/main/user-docs/flows.md - flow anatomy, the one-trigger rule, and the Claude/OpenAI limitation

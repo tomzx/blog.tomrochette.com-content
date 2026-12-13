@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-12
+updated: 2026-12-13
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -29,6 +29,7 @@ The stack is TypeScript with a `dev` default branch, the license is Elastic Lice
 ## Status
 
 Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-11-25 (agents signing in to websites with a login the person fills in and the sandbox browser types, dictation on web, desktop, and mobile billed per second of audio in credits, artifact folders, stateless sandboxes the default on every deployment, and Kortix in Chrome and Network-Enforced Secrets on in every workspace) after v0.16.4 on 2026-11-22 (Kortix in Chrome public on the Chrome Web Store, configuration commits naming their author) after v0.16.2 (2026-11-20), v0.16.1 (2026-11-19), and v0.16.0 (2026-11-18), with the default branch pushed 2026-11-27 (GitHub API, as of 2026-11-25).
+As of 2026-12-13 the train stands at v0.18.8 (2026-12-13, paid-plan upgrade during a free trial, the trial credits shown apart from the plan monthly credits), per the GitHub releases feed.
 As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
 As of 2026-12-12 the train has run to v0.18.7 (2026-12-11, one file browser across files, users, drives, and repos, with session cloud computers resizable through the CLI, SDK, or API), the 0.17.x and 0.18.x releases having run past the v0.16.9 last recorded here, per the GitHub releases feed.
 As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
@@ -68,9 +69,8 @@ As of 2026-12-09 Kortix's release line stands at v0.18.2 (2026-12-07), per the G
 
 ## Pricing
 
-As of 2026-12-03 the cloud product has three plans.
-Free costs $0 and includes 500 credits a month on your first workspace, with models on your own API key or ChatGPT subscription and no card needed.
-Credits runs from $50 a month (5,000 credits) to $10,000 a month (1,300,000 credits) at 100 credits per dollar for the first tier, with bigger tiers buying more credits per dollar (the FAQ names a 5 percent step from $100 a month rising to 30 percent from $7,500, and the slider shows a 10 percent bonus at $200 a month, about 2,010 hours), where the range's top was $50,000 a month (5,000,000 credits) on 2026-11-24 and the default 2 vCPU, 4 GB, 20 GB agent computer uses about 11 credits an hour; members are unlimited, unused credits roll over one month, and top-ups never expire.
+As of 2026-12-13 the cloud product offers a card-required 7-day free trial (500 credits across the 7 days, then $50 a month on Credits, cancel in Billing before day 7 and pay nothing), the Credits plan, and Enterprise; the Free plan that gave 500 credits a month with no card is gone from the page (it stood through the 2026-12-03 read).
+The Credits plan runs from $50 a month (5,000 credits) to $10,000 a month (1,300,000 credits) at 100 credits per dollar for the first tier, with bigger tiers buying more credits per dollar (the FAQ names a 5 percent step from $100 a month rising to 30 percent from $7,500, and the slider shows a 10 percent bonus at $200 a month, about 2,010 hours), where the range's top was $50,000 a month (5,000,000 credits) on 2026-11-24 and the default 2 vCPU, 4 GB, 20 GB agent computer uses about 11 credits an hour; members are unlimited, unused credits roll over one month, and top-ups never expire.
 Model usage is billed separately: your own API keys are free for the first $1,000 a month and then carry a 5 percent fee paid from credits, and Kortix-managed models (DeepSeek, GLM) cost the provider's base price plus a 5.5 percent platform fee.
 Enterprise is custom-priced and adds SAML SSO, SCIM directory sync, advanced RBAC, audit logs, Cloud, VPC, or on-prem deployment, an SLA, and a DPA.
 Self-hosting carries no fee to Kortix; you pay the sandbox compute provider and the model provider.
@@ -82,6 +82,7 @@ Self-hosting carries no fee to Kortix; you pay the sandbox compute provider and 
 | 2026-10-16 | Credits | per-seat plans retired for one credits plan from $50 a month with top-up bonuses and a 5.5 percent model fee; existing plans converted to credits at the same monthly price (v0.14.0) | https://kortix.com/changelog/releases/page/4 |
 | 2026-11-24 | Free, Credits, Enterprise | baseline: Free $0 with 500 credits a month on the first workspace; Credits $50 to $50,000 a month at 100 credits per dollar; Enterprise custom | https://kortix.com/pricing |
 | 2026-12-03 | Credits | top tier cut from $50,000 a month (5,000,000 credits) to $10,000 a month (1,300,000 credits), with bonus credits on bigger tiers (a 5 percent step per the FAQ, 10 percent at $200 a month) | https://kortix.com/pricing |
+| 2026-12-13 | Free, Credits | the Free plan's no-card 500 monthly credits replaced by a card-required 7-day free trial of 500 credits, after which Credits starts at $50 a month | https://kortix.com/pricing |
 
 ## Compared to
 
@@ -115,6 +116,9 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-11 - Volatile refresh: recorded the train at v0.18.6 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
 
 - 2026-12-12 - Volatile refresh: recorded the train at v0.18.7 (2026-12-11, one file browser and CLI-resizable session computers).
+- 2026-12-13 - Volatile refresh: recorded the train at v0.18.8 (2026-12-13, paid-plan upgrade during a free trial).
+- 2026-12-13 - Volatile refresh with a pricing finding: the Free plan's no-card 500 monthly credits are replaced by a card-required 7-day trial of the same 500 credits, after which Credits starts at $50 a month; Pricing rewritten and a Price history row appended.
+
 ## See also
 
 - [Dify](../dify/index.md) - the platform-tier precedent with the friendlier license and a visual builder instead of swarm sessions
