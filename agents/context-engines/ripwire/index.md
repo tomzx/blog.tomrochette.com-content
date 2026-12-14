@@ -1,7 +1,7 @@
 ---
 title: Ripwire
 created: 2026-12-11
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, cli, mcp, open-source]
 readability: 3
@@ -27,8 +27,8 @@ It is Apache-2.0 under Red Hat's Emerging Technologies organization (redhat-et),
 
 ## Status
 
-**Active and unusually disciplined for its age: created 2026-07-29, pushed 2026-12-13, with v0.7.1 (2026-12-05) the newest release of a train that stepped v0.6.7, v0.6.8, v0.6.9, v0.6.10, and v0.7.0 across October and November, and main carrying the v0.7.2 release prep (pull request #1037, the CHANGELOG heading carrying the tag date 2026-12-12) with no v0.7.2 tag or release object published as of 2026-12-13.**
-2,605 stars as of 2026-12-11 and 195 forks and 200 open issues and pull requests as of 2026-12-13 (GitHub API), and 1,054 gate scripts at the project's own 2026-12-09 counts snapshot.
+**Active and unusually disciplined for its age: created 2026-07-29, pushed 2026-12-14, with v0.7.1 (2026-12-05) the newest release of a train that stepped v0.6.7, v0.6.8, v0.6.9, v0.6.10, and v0.7.0 across October and November, and main carrying the v0.7.2 release prep grown by the #1038 ranking batch and the #1039 changelog fold (the [0.7.2] section now leading with the large-repository speed-ups) with no v0.7.2 tag or release object published as of 2026-12-14.**
+2,605 stars as of 2026-12-11 and 195 forks and 206 open issues and pull requests as of 2026-12-14 (GitHub API), and 1,054 gate scripts at the project's own 2026-12-09 counts snapshot.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ My disagreeable claim: the label discipline, not the speed, is the contribution 
 - 2026-12-11 - Created from the skills-scan handoff (VoltAgent/awesome-agent-skills 2026-12-11 batch), with the six-tool vendor benchmark, the published-losses discipline, and the divided Hacker News reception recorded.
 - 2026-12-12 - Preflight repair: the npm and PyPI absence citations re-checked still 404 and annotated for the pre-flight, and the crates.io line corrected, its 200 carrying a same-named unrelated crate (casonadams's agent context router, default 0.3.1, 46 downloads) rather than proof of a ripwire package; the distribution and Bottom line sentences reworded to match.
 - 2026-12-13 - Recorded main's v0.7.2 release prep (the five-commit batch merged 2026-12-12 through pull request #1037: the nine release-note sentences, the CHANGELOG heading carrying the tag date, and a CONTRIBUTING sizing note) while the tags and the releases feed carry no v0.7.2 object yet, per the successor-version status-fact ruling; pushed refreshed to 2026-12-13 and forks and open issues and pull requests refreshed (195 and 200).
+- 2026-12-14 - Recorded main's unreleased v0.7.2 growth, still with no v0.7.2 tag or release object: the #1038 sprint ranking batch (literal-run owners held per clean run, a scan that missed a file lifting nothing and saying so, row-signal slot rules for named function and class rows, an equally scored definition placed above its declaration, and the query-template and legend follow-ups) and the #1039 changelog fold leading [0.7.2] with the large-repository speed-ups, beside the 2026-12-13 counts-snapshot refresh; pushed refreshed to 2026-12-14 and forks and open issues and pull requests refreshed (195 and 206).
 
 ## See also
 

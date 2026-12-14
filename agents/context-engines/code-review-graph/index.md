@@ -1,7 +1,7 @@
 ---
 title: code-review-graph
 created: 2026-10-11
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-graph, mcp, static-analysis]
 readability: 3
@@ -23,7 +23,7 @@ A composite GitHub Action posts risk-scored PR comments updated in place, with a
 
 ## Status
 
-Active and unusually fast-growing: 32,179 stars as of 2026-10-18, 3,012 forks and 87 open issues as of 2026-12-09, created 2026-02-26, pushed 2026-11-12, so five figures of stars arrived in under eight months.
+Active and unusually fast-growing: 32,179 stars as of 2026-10-18, 3,019 forks and 90 open issues as of 2026-12-14, created 2026-02-26, pushed 2026-11-12, so five figures of stars arrived in under eight months.
 PyPI carries 2.4.0 across 38 releases on a roughly monthly cadence, and the repo runs a documented staging to testing to main promotion flow, with a person reviewing every promotion since the automatic daily job was removed on 2026-11-06; v2.4.0 shipped the staged train main merged on 2026-11-10 (the release commit landed 2026-11-09: corpus baselines re-recorded for 2.4.0, a fresh-clone setup fix, the determinism check reordering the file list again, the lifecycle suite updated to expect 18 platforms, and maintainer-local agent rules and tracker files kept out of git) with the GitHub release published 2026-11-11 and PyPI uploading 2.4.0 the same day, and main's unreleased 2026-11-12 fixes above it sort ambiguous call targets, teach the upgrade check to skip same-schema releases, and make `eval --report` read only each repo's newest run of each benchmark.
 The community footprint is lopsided: a Hacker News search returns three story hits, the largest a 12-point launch thread with two comments (one an install failure), so the star count arrived without front-page discussion, the Trendshift-badge pattern this section has seen before.
 Every number below is the author's own; no independent benchmark exists.
@@ -75,6 +75,7 @@ Pricing does not apply.
 - 2026-11-17 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and their disclaimers, the FAQ's few-hundred-files threshold and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures the README no longer claims, and the website); the 2026-11-16 pushed signal resolved as non-default-branch activity with staging and main both newest-committed 2026-11-12 and no release since v2.4.0; forks and open issues refreshed (2,985 and 62).
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and disclaimers, the FAQ's size thresholds and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures the README no longer claims, and the website); the 2026-11-16 pushed signal again resolved as non-default-branch activity with main newest-committed 2026-11-12 and no release since v2.4.0; forks and open issues refreshed (2,994 and 66); no claim changed.
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and disclaimers, the FAQ's size thresholds and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest with main newest-committed 2026-11-12, the 12-point launch thread, the three-story HN footprint with the largest at 12 points, the third-party write-up still quoting the 6.8x and 49x figures, and the website); corrected the agent-baseline caution, the README and docs/REPRODUCING.md now publishing a canonical capture dated 2026-09-22 (median 6.65x, mean 14.8x, range 4.2x to 72.6x against the grep-and-read baseline) that the README itself flags as pre-dating the ranking change; forks and open issues refreshed (3,012 and 87).
+- 2026-12-14 - Full rotation re-verification: every cited URL re-fetched and intact (the README's benchmark tables and disclaimers with the canonical capture paragraph unchanged (median 6.65x, mean 14.8x, range 4.2x to 72.6x, captured 2026-09-22), the FAQ's few-hundred-files threshold and no-telemetry statement, PyPI still at 2.4.0 across 38 releases, the release feed still listing v2.4.0 as newest, the 12-point launch thread with two comments, the three-story HN footprint, the third-party write-up still quoting the 6.8x and 49x figures, and the website); no push since 2026-11-16 and no release since v2.4.0; forks and open issues refreshed (3,019 and 90).
 
 ## See also
 

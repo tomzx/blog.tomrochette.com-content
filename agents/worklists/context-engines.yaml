@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-14
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-13
+    last_checked: 2026-12-14
 # 40 most recent digest lines here (199 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-13 | context-engines | a same-day commits-feed read is partial, so the next read of the same window records the missed commits as a correction naming the round | headroom's 2026-12-12 round carried seven commits the same-day read missed; the 2026-12-13 bullet corrected the round to twelve and recorded the 2026-12-13 round beside it"
