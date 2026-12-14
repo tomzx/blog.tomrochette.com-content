@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-14
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -101,6 +101,8 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-12-11 - Volatile refresh: the unreleased train advanced through 2026-12-11 (Hermes messaging clients and the Teams SDK in the agent image, every vendor preset named in inferenceHosts under schema 5.1, redundant OpenClaw configs removed, the trusted SDK admission controller restored, rtx runner-smoke WSL checks, and the v1 Slack scorecard redesign), the releases list re-read still ending at v0.1.0 with the five v0.1.1-rc tags carrying no release objects, open issues and PRs moving from 300 to 294 (206 issues only by the search API), and the repository pushed 2026-12-11.
 
 - 2026-12-12 - Volatile refresh: the unreleased train advanced through 2026-12-12 (the external gateway made the tested production path for Kubernetes, a pinned Compose gateway documented, release CI staging only the seven public v1 images, Qwen3.6 35B-A3B NVFP4 in the RTX Spark examples, and a Podman sandbox-storage repair recovering legacy gateways), the releases list re-read still ending at v0.1.0 with the five v0.1.1-rc tags carrying no objects, open issues and PRs at 288 (201 issues only by the search API), with the repository pushed 2026-12-12.
+- 2026-12-14 - Volatile refresh: the repository pushed 2026-12-14 with no default-branch commit past the 2026-12-12 gateway batch, the releases list re-read still ending at v0.1.0 with the five v0.1.1-rc tags carrying no objects, and open issues and PRs moving from 288 to 303 (207 issues only by the search API).
+The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gateway batch, with the releases list re-read still ending at v0.1.0, the five v0.1.1-rc tags still carrying no objects, and open issues and PRs at 303 (207 issues only by the search API) as of 2026-12-14.
 
 ## See also
 

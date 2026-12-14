@@ -1,7 +1,7 @@
 ---
 title: Agent Substrate
 created: 2026-11-14
-updated: 2026-12-11
+updated: 2026-12-14
 readability: 3
 audience_notes: >
   Platform engineers deciding how to run many concurrent, mostly idle agent sessions on Kubernetes with strong isolation.
@@ -46,6 +46,7 @@ The community footprint is thin for those numbers: I read the 6-point, zero-comm
 Main ran on through 2026-12-08, still unreleased past v1.0.1: the OpenFGA v1.23.0 bump for GHSA-637h-v79h-mvqf, worker and snapshot capabilities propagated through ateworker and atelet, Kata runtime assets to 4.4.0, actor_uid required on MintActorCertificate, and RFC 8693 egress token exchange tested and documented.
 Main ran on through 2026-12-09, still unreleased past v1.0.1: atelet now checks auth in the interceptor so it calls GetActorEgressPolicy only for Actors on its own node, the AgentGateway nightly was bumped twice with a token-cache test fix, websockets were enabled for the agent gateway, Go moved to 1.27.5, upgrade e2e expects ROOTFS cold boots when a SandboxConfig version retires, ate-setup recreates Jobs when immutable fields change on apply, and upstream semconv attributes were imported into the Weaver registry, with the repository pushed 2026-12-09.
 The 1.1 line then surfaced as release objects: v1.1.0-rc.1 (published 2026-12-08) and v1.1.0-rc.2 (2026-12-10) prereleases joined the releases list, cutting the unreleased train above into candidates, rc.1 carrying the IPv6 actor networking and the new egress features (WebSocket, RFC 8693 token exchange, client certificates, custom CA bundles) with tighter worker isolation, rc.2 adding stricter forwarded-actor DNS query validation, WebSocket and token-exchange fixes on the AgentGateway dataplane, and optional PostgreSQL client flags on podcertcontroller, both breaking in that each WorkerPool's NetworkPolicy now allows worker egress only to atenet-egress (TCP 443 and 8443) and DNS, with v1.0.1 still the newest stable release and v1.1.0-rc.2 the newest release object; main's newest commit reads 2026-12-10 (the Kubernetes version and API requirements documented, podcertcontroller's PostgreSQL client service account and flags, and the benchmarking harness reusing existing kubeconfig and deleting a template's actors before its template), with the repository pushed 2026-12-11.
+The v1.1.0-rc.3 prerelease object followed on 2026-12-11 at 20:28 UTC, hours after that day's read named rc.1 and rc.2 the newest objects, and main ran on through 2026-12-13, still unreleased past v1.0.1: gVisor bumped to release 20261207.3, a ReferencePolicy API for sharing an ExternalVolume with other namespaces, atenet-egress enforcing cached HTTPS egress policies locally in Envoy, a networking troubleshooting skill, the multi-node detach and resume e2e test, and a macOS compilation fix, with the repository pushed 2026-12-13.
 
 ## Strengths
 
@@ -92,6 +93,7 @@ Not for workstation or single-agent use (Microsandbox's slot), not for teams who
 
 - 2026-12-10 - Volatile refresh: the post-v1.0.1 train advanced through 2026-12-10 (concurrent worker-pod sync in atelet, forwarded actor DNS query validation, ingress cache admission for bodied requests, node-scoped GetActorEgressPolicy in the atelet interceptor, and the statement_timestamp lease scan), v1.0.1 still the newest release, with the repository pushed 2026-12-10.
 - 2026-12-11 - Recorded the v1.1.0-rc.1 (2026-12-08) and v1.1.0-rc.2 (2026-12-10) prerelease objects cutting the unreleased train into candidates (both breaking on the WorkerPool NetworkPolicy narrowing worker egress to atenet-egress and DNS; rc.2 adds stricter forwarded-actor DNS validation, AgentGateway WebSocket and token-exchange fixes, and podcertcontroller PostgreSQL client flags), v1.0.1 still the newest stable release, and main through 2026-12-10 (the Kubernetes version and API requirements documented, podcertcontroller's PostgreSQL client service account and flags, benchmarking kubeconfig reuse and template-actor deletion), with the repository pushed 2026-12-11.
+- 2026-12-14 - Volatile refresh: recorded the v1.1.0-rc.3 prerelease object (published 2026-12-11 20:28 UTC, after that day's pass named rc.1 and rc.2 the newest objects) and the train through 2026-12-13 (the gVisor 20261207.3 bump, the ExternalVolume ReferencePolicy API, atenet-egress enforcing cached HTTPS egress policies locally in Envoy, a networking troubleshooting skill, and the multi-node detach and resume e2e test), v1.0.1 still the newest stable release, with the repository pushed 2026-12-13.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Overalls
 created: 2026-10-21
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, firecracker, nixos, self-hosted]
 readability: 3
@@ -77,6 +77,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository README banner still reading "Overalls launches on 12 November 2026" over the research-preview notice as of 2026-11-29, seventeen days past the announced date, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, and the website repository); still no release or tag, with the trunk count advancing from 2,377 (2026-11-07) to 2,389 (2026-11-29) across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-11-26.
 - 2026-12-08 - Volatile refresh: one commit since the last verification, a Mix security dependency update on 2026-12-07, with the repository pushed 2026-12-07 and no published release; the README banner still reads the launch notice as of 2026-12-08, twenty-six days after the announced launch date.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread holding at 2 points, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice as of 2026-12-10, twenty-eight days past the announced date, trunk holds 2,390 commits with its newest commit still the 2026-12-07 Mix security dependency update, and still no release or tag, so the passed-launch reading stands.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage as of 2026-12-14); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, thirty-two days past the announced date, trunk advancing from 2,390 to 2,393 commits with its newest commit the 2026-12-14 Cargo security dependency update, and still no release or tag, so the passed-launch reading stands.
 
 ## See also
 
@@ -94,6 +95,6 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - https://overalls.dev/security/ - the vulnerability disclosure policy: private advisories, hall of fame, no bounty
 - https://ghuntley.com/loop/ - the 2026-01-17 Weaving Loom announcement: "infrastructure for evolutionary software", the do-not-use caveat, the system-verification Ralph loop
 - https://hn.algolia.com/api/v1/items/46648417 - the loom era's one independent story, a 2-point name warning (2026-01-16)
-- https://hn.algolia.com/api/v1/search?query=ghuntley%20overalls - no independent Overalls coverage before launch, still none (checked 2026-12-10)
+- https://hn.algolia.com/api/v1/search?query=ghuntley%20overalls - no independent Overalls coverage before launch, still none (checked 2026-12-14)
 - https://api.github.com/repos/ghuntley/loom - 301-redirects to ghuntley/overalls, the rename record (fetched 2026-12-10)
 - https://github.com/ghuntley/overalls-website - the website repository ("self-hosted Firecracker dev machines"), created 2026-10-16

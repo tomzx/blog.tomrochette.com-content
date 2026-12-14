@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-14
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -35,6 +35,7 @@ Daily dev prereleases have cut continuously since late September 2026, the newes
 Main's train through 2026-12-08 adds test coverage for restore work and the discipline poll, names the bundled guests' contracts and boot tokens in the host, and refreshes the performance baselines, still with no stable release; the 2026-12-09 batch pins the OpenVMM base onto the reorganized microVM v10.0 over upstream main, adds namespace isolation to the guest execution launcher, and maps the OpenVMM roadmap onto that reorganization in a new doc.
 The dev prerelease train ran on through 2026-12-11 with three cuts, the newest at 05:25 UTC: the manifest's block, time, and CPU-profile decoders moved to submodules, a VM's memory and a capture's capacity bounded by 64-bit bytes, the OpenVMM roadmap doc recording upstream main past the v10.0 base and naming seven more open upstream pull requests, a foreground launch printing its OpenVMM command through one helper, and the performance baselines and module diagrams refreshed, still with no stable release and the repository pushed 2026-12-11.
 The train cut six more prerelease builds through 2026-12-12 (two later on 2026-12-11 and four on 2026-12-12) while main added a busy exec refusal reported instead of a protocol violation, a timeout bound on the post-OOM cleanup probe, capture capacities taken before the store, a snapshot-view foreign-file fix, and the reference-time spike's WHP and KVM results recorded with the performance baselines refreshed, still with no stable release and the repository pushed 2026-12-12.
+The train ran on through 2026-12-14: the reference-time plan recorded in docs across three phases (the CPU profile's configuration pinned outside the time ABI, the time ABI's reference-time mode pinned behind an opt-in, and the reference-time capture and restore pinned), supervised runs running in the sandbox-lifecycle scenario with a supervisor gating a run on --json-status-fd, the host export's boot tokens rendered beside their parser, a GPT root expecting the nil disk GUID refused, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-14 07:34 UTC and the repository pushed 2026-12-14.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -92,6 +93,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-11 - Volatile refresh: the daily prerelease train advanced to 2026-12-11 with three cuts (the manifest's block, time, and CPU-profile decoders moved to submodules, VM memory and capture capacity bounded by 64-bit bytes, the OpenVMM roadmap recording upstream main past the v10.0 base with seven more upstream pull requests named, a foreground launch printing its OpenVMM command, and refreshed baselines and module diagrams), still with no stable release, and the repository pushed 2026-12-11.
 
 - 2026-12-12 - Volatile refresh: the dev prerelease train cut six more builds (two on 2026-12-11 after the 05:25 UTC cut and four on 2026-12-12) while main added a busy exec refusal, a post-OOM cleanup-probe timeout bound, capture capacities taken before the store, a snapshot-view foreign-file fix, and the reference-time spike's WHP and KVM results, still with no stable release and the repository pushed 2026-12-12.
+- 2026-12-14 - Volatile refresh: the train ran on through 2026-12-14 (the reference-time plan's three phases recorded in docs with the CPU-profile configuration pinned outside the time ABI, the time ABI's reference-time mode and its capture and restore pinned behind opt-ins, supervised runs in the sandbox-lifecycle scenario gated on --json-status-fd, the host export's boot tokens rendered, the nil-GUID GPT root refused, and refreshed performance baselines) with the newest dev prerelease cut 2026-12-14 07:34 UTC, still no stable release, and the repository pushed 2026-12-14.
 
 ## See also
 
