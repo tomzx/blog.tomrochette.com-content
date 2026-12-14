@@ -1,7 +1,7 @@
 ---
 title: FutureHouse Robin
 created: 2026-10-06
-updated: 2026-12-07
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, futurehouse, biology, drug-discovery, multi-agent]
 readability: 3
@@ -79,6 +79,7 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-11-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live (the Nature article through its redirect).
 - 2026-12-07 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched, all live, with the Nature article still reading volume 655, pages 497 to 505.
 - 2026-12-07 - Flag settled: the Asimov Press caution now carries the profile's own sentence (the founders will not know how good these models are until they are put in the lab and see what they come up with), which an earlier paraphrase rendered as "too early to know", and the reference line records the post date and the 2026-12-07 re-read.
+- 2026-12-14 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live, with the paper's volume and page range re-confirmed through Crossref's record (655, 497 to 505).
 
 ## See also
 

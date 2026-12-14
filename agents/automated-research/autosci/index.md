@@ -1,7 +1,7 @@
 ---
 title: AutoSci
 created: 2026-10-11
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-wiki, memory, multi-harness, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The paper-branch README traces the project to an earlier OmegaWiki prototype, an
 
 ## Status
 
-Active and beta: 1,698 stars as of 2026-10-11, 214 forks, created 2026-04-09, last pushed 2026-12-12 (a pull request and a discussion event with no commit behind them; main's newest commit is the December 9 documentation commit at 09:06 UTC, which removed the scheduled daily-arXiv workflow from main, so scheduled ingestion lives in the paper build's /daily-arxiv skill rather than the repository's automation), with one open issue and pull request by the repository API as of 2026-12-12.
+Active and beta: 1,698 stars as of 2026-10-11, 214 forks, created 2026-04-09, last pushed 2026-12-14 (the Feishu group QR code refreshed and the WeChat group QR removed, #105, the newest commit on main; before it, a pull request and a discussion event with no commit behind them, and the December 9 documentation commit at 09:06 UTC, which removed the scheduled daily-arXiv workflow from main, so scheduled ingestion lives in the paper build's /daily-arxiv skill rather than the repository's automation), with one open issue and pull request by the repository API as of 2026-12-12.
 The first release arrived on December 9, 2026: v1.5.0, published 07:30 UTC as the version described in the paper, with the arxiv-v1 tag pointing at the same commit and the release notes describing the agent as running on Claude Code.
 The December restructure cut the branch list to main and paper (branches API, read 2026-12-09), removing the codex and opencode previews, and rewrote the main README around the hosted platform, with GitHub Discussions and Feishu and WeChat user groups added alongside.
 The paper-branch README still lists the works-produced table with three papers generated end to end (Triton GPU-kernel optimization, PTM-aware degrader target nomination for biomedical drug discovery, and an LLM attitude-ratings study), and still badges the project an internal beta.

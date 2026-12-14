@@ -78,6 +78,7 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-11-11 - Volatile re-verification inverted that reading: the blackwell branch merged into main on November 8 and a November 9 landing added long-context prefill (paged KV, calibrated attention percent-of-peak, cold versus warm TTFT), so main is active again; the README changelog still tops at v1.3.0 with no tags or releases.
 - 2026-11-18 - Volatile re-verification: recorded the November 18 docs commit dropping the retired Forge enterprise link from the README, its URL now serving a generic contact page and the company site fronting a pay-as-you-go model API, with the pricing and vendor-caution lines moved and no tags or releases still true.
 - 2026-12-07 - Volatile re-verification: recorded the repository's archive (GitHub's archived flag true, updated_at 06:28 UTC) minutes after its two open development branches were deleted at 06:24 UTC, the activity behind the pushed signal, with no archive notice in the README and the November 18 docs change still the last commit on main; the Status lead moved from Active to Archived.
+- 2026-12-14 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded); the archived repository keeps its note with the archive date standing.
 
 ## See also
 

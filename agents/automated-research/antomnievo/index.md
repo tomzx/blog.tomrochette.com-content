@@ -1,7 +1,7 @@
 ---
 title: AntOmniEvo
 created: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
 readability: 3
@@ -24,13 +24,14 @@ Per-scenario Agent Skills drive the experiment setup through your coding agent, 
 
 ## Status
 
-Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 103 commits on the default branch from September 15 to December 11, 2026, the newest merges pulling the RAG-pipeline hardening and the context-strategy optimization line into main, last pushed 2026-12-11, 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
+Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 112 commits on the default branch from September 15 to December 13, 2026, the newest merges pulling the RAG-pipeline hardening, the context-strategy optimization line, and the MAP-Elites seed-roots elimination into main, last pushed 2026-12-13, 1 open issue, no tag or release, Apache-2.0 with a LICENSE file and a LEGAL.md disclaimer.
 The December 2-8 batch, the first default-branch work since November 17, adds a context-strategy optimization experiment pipeline (ctxopt: a 5-key surface with MAP-Elites direction control, refined to a 3-key search space with cost-base modes, per-candidate synthetic versions, parallel rollouts with capped total concurrency, compaction summaries read from End rows instead of requiring Start pairs, and bin, timeout, and evaluation fixes) and hardens the RAG pipeline example (anti-overfit guards, retrieval-test CLI alignment, and pipeline configuration, pull requests #35 and #36).
 The December 9-11 batch follows: the version bumped 0.1.4 to 0.1.5 in a release chore that left no tag or GitHub release (December 9), and documentation landed through three pull requests, a usage guide on viewing and using AntOmniEvo (#37), the internal main synced to origin (#38), and a corrected multi-model labeling example (#40).
+The December 12-13 batch lands on main through two pull requests: #41 (merged December 12 18:05 UTC) brings the seed-roots elimination at the MAP-Elites bootstrap beside the ctxopt train, whose rollout total concurrency is raised to 20 now that the ReadError storm is root-caused, and #42 (December 13 16:42 UTC) stops ignoring the config directory; the repository's 2026-12-14 pushed_at carries no default-branch commit behind it in the events API (read 2026-12-14).
 The 2026-12-06 push pair, a commit pushed to main and restored to the November 17 head about a minute later, left no commit behind (events API, read 2026-12-07).
 Six contributors appear in the list, jacklv111 holding 59 of the commits.
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
-The companion repository for the paper's experiment scripts, before-and-after artifacts, and datasets (ant-research/AntOmniEvoDatasetsAndScripts) carried 0 stars, no license, and no description at this reading, pushed 2026-11-05.
+The companion repository for the paper's experiment scripts, before-and-after artifacts, and datasets (ant-research/AntOmniEvoDatasetsAndScripts) carried 0 stars, no license, and no description at its 2026-12-14 re-read, pushed 2026-12-07.
 The README carries no results table; the numbers live in the authors' paper.
 
 <picture>
@@ -77,6 +78,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 - 2026-12-09 - Volatile re-verification: recorded the December 2-8 default-branch batch (the context-strategy optimization experiment pipeline, ctxopt, from its 5-key MAP-Elites surface through the 3-key search space with cost-base modes, per-candidate synthetic versions, parallel rollouts with capped total concurrency, and compaction summaries read from End rows, and the RAG-pipeline hardening with anti-overfit guards, retrieval-test CLI alignment, and pipeline configuration in pull requests #35 and #36), the commit count moved from 74 to 85 with the push date at December 8, and the caution's quiet-since-November-17 line corrected.
 
 - 2026-12-11 - Volatile re-verification: recorded the December 9-11 batch (the 0.1.4 to 0.1.5 release-chore bump that left no tag or GitHub release, and three documentation pull requests: the usage guide, the internal-main sync, and the corrected multi-model labeling example), the push date moved to December 11, the default-branch commit count restated at 103 from September 15.
+- 2026-12-14 - Volatile re-verification: recorded the December 12-13 batch (pull request #41's MAP-Elites seed-roots elimination with the ctxopt rollout total concurrency raised to 20 after the ReadError storm was root-caused, and pull request #42's config directory no longer ignored), the commit count moved from 103 to 112, the push date to December 13, the 2026-12-14 pushed_at traced through the events API as carrying no default-branch commit, and the companion datasets repository re-read at pushed 2026-12-07.
 
 ## See also
 
