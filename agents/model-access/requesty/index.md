@@ -1,7 +1,7 @@
 ---
 title: Requesty
 created: 2026-09-26
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, ai-gateway, llm-routing, eu-data-residency]
 readability: 3
@@ -70,6 +70,8 @@ My most contestable claim: without repetitive traffic that actually hits the cac
 - 2026-11-17 - Rotation re-verification: every cited source re-fetched live and unchanged (the 5% markup, the free tier's 200 requests per day, the 600-plus catalog, EU residency, and the MCP gateway on the pricing page; the seed post's investor list and SOC 2-in-progress status; the routing comparison still in its Auto Routing form at 600+ models; the TrueFoundry guide's BYOK 0%, 30-day retention, and hosted-only findings; the HN search still returning only the 1-point October 28 story).
 - 2026-12-02 - Rotation re-verification: every cited source re-fetched live with the 5% markup, the free tier's 200 requests per day, the 600-plus catalog, EU residency, and the MCP gateway on the pricing page unchanged; the routing comparison now carries an updated date of 2026-11-18 while staying in its Auto Routing form; the seed post's investor list and SOC 2-in-progress status unchanged; the TrueFoundry guide's hosted-only, BYOK 0%, 30-day retention, and SOC 2-in-progress findings unchanged, both pages read in full past the fetch cap; the HN search still returning only the 1-point October 28 story.
 - 2026-12-10 - Rotation re-verification with a footprint move: the hn.algolia.com search now returns two stories beyond the 1-pointer, both pointing at the company's own blog posts (a Claude-versus-GPT prompt-cache comparison at 464 points, 2026-12-01, and a token-price decline piece at 2 points, 2026-12-06), recorded in Status; the 5% markup, the free tier's 200 requests per day, the 600-plus catalog, EU residency, the Auto Routing comparison form, and the TrueFoundry guide's hosted-only and BYOK-0% findings re-verified unchanged; the direct company footprint stays at the single 1-point story.
+
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01 re-verification (the plus-5% markup stated with the $10-to-$10.50 example, Free at 200 requests/day with routing, caching, fallbacks, spend tracking, and EU residency, and no per-seat pricing or minimum spend); no price change, so no price history row.
 
 ## See also
 

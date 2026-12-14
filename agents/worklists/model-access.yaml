@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-14
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-13
+    last_checked: 2026-12-14
 # 40 most recent digest lines here (229 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-13 | model-access | a dated promo row's expiry restores the struck list price and is recorded as catalog churn in Pricing with no price history row, the list rates being what the table tracks | opencode-zen's two November-30 Gemini promo rows (4 Argon, 4 Carbon) expired with both cards back at list $4.00/$20.00 on 2026-12-13"

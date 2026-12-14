@@ -1,7 +1,7 @@
 ---
 title: OpenRouter
 created: 2026-09-26
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, pay-per-token]
 readability: 3
@@ -91,6 +91,8 @@ My disagreeable claim: I would pay the 5.5% rather than run the same multi-provi
 - 2026-11-24 - Rotation re-verification: every cited source re-fetched live (the FAQ, the pricing page's fee table in the page text, the usagepricing blueprint still behind its 403 challenge, the Stripe announcement, the ofox and TrueFoundry breakdowns, the CostGoat snapshot, the models API, the two -pro endpoints, and the Azure model table) with the fee state unchanged on the figures this fetch could read (5.5% Standard with the $0.80 minimum, Business 8%, Enterprise fee discounts available, BYOK $25,000 of list-price inference a month with no fee then 5% on Standard and Business), and the models API re-read at 473 catalog entries with 23 -pro ids and gpt-6.1-sol-pro still priced identically to gpt-6.1-sol; nothing moved, so no price history row.
 - 2026-12-08 - Resolved the section-root handoff on gpt-5.6-sol's listing-versus-endpoints pricing: the models API re-read at 471 catalog entries with 21 ids ending in -pro, gpt-6.1-sol-pro and gpt-5.6-terra-pro still priced identically to their base ids, but openai/gpt-5.6-sol listing at $5.50/$33 against openai/gpt-5.6-sol-pro at $5/$30 while the pair's endpoint rows (OpenAI standard, flex, and fast, Azure, plus Amazon Bedrock on the base id) still match to the token and both carry a 272K-prompt-token override at $10/$45 on the standard rows; recorded in What it is and Cautions, with the fee state unchanged on the pricing page and FAQ (5.5% Standard with the $0.80 minimum, 8% Business, BYOK $25,000 a month then 5%) and no price history row.
 - 2026-12-10 - Daily-churn fee re-check: the pricing page and FAQ re-fetched with the fee state unchanged on the readable figures (Standard 5.5% with the $0.80 card minimum, 5% crypto, Business 8%, BYOK $25,000 a month with no fee, Enterprise fee discounts available), the models API re-read at 474 catalog entries with 21 ids ending in -pro, gpt-6.1-sol-pro and gpt-5.6-terra-pro still priced identically to their base ids, and the gpt-5.6-sol listing-versus-endpoints gap persisting ($5.50/$33 listing against $5/$30); nothing moved, so no price history row.
+
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page's table rendering with the platform-fees row at 5.5% and the Free/Standard/Business/Enterprise tiers and 25-plus free models unchanged, and the FAQ re-read now naming the plan PayGo Standard while stating the same fees (5.5% on card with the $0.80 minimum, 5% on crypto with no minimum, the $10 example charging $10.80 by card and $10.50 by crypto under the minimum, 8% on Business credit purchases restated, BYOK 5% above the free allowance and the $25,000/month no-fee Pay-as-you-go allowance restated); no fee change, so no price history row.
 
 ## See also
 

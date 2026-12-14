@@ -1,7 +1,7 @@
 ---
 title: MiniMax Coding Plan
 created: 2026-09-26
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, coding-subscription, minimax, pricing]
 readability: 3
@@ -49,6 +49,8 @@ A fourth tier, Scale, now sits above Build at 11.5x Go usage with a weekly-windo
 Token Plan (legacy, closed to new purchases): Plus $22, Max $55, Ultra $132 as last listed 2026-10-14, kept by existing subscribers at unchanged prices while auto-renewal stays on; upgrades to M Plan are one-way and prorated (Plus may move to any tier, Max to Explore or Build, Ultra to Build).
 All tiers run the 5-hour and weekly windows; peak-hour dynamic rate limiting persists on the M Plan, and the 3-4/4-5/6-7 concurrent-agent figures were the Token Plan documentation's numbers.
 Credits cost $5, $25, or $100 at 1,000 per dollar, valid 365 days, as last verified 2026-10-14.
+An off-peak offer, live from December 2026 with its end date unannounced, halves subscription-quota consumption on all MiniMax language models (M4, M3.1 Flash, M3) inside MiniMax Code during off-peak hours (daily 7:00 AM to 5:00 PM PST), automatic with no activation and covering M Plan and Token Plan subscription usage but excluding Credits (as of 2026-12-14).
+A DeepSeek off-peak note beside it grants 50% off DeepSeek V4.1 Flash during DeepSeek's official off-peak hours (Monday to Thursday 2:00 AM to 5:00 PM, Sunday to Thursday 8:00 PM to 10:00 PM, Friday 2:00 AM to Sunday 5:00 PM PST, and all day on Chinese public holidays Beijing time), covering subscriptions and purchased Credits, usable in MiniMax Code or through a Plan API key.
 
 ## Price history
 
@@ -81,6 +83,8 @@ I will claim something arguable: until the quota denominator and per-call billin
 - 2026-12-02 - Rotation re-verification: every cited source re-fetched live with the M Plan prices ($22/$55/$132), the ended launch offer and its standing-promotions framing, the Preview-retirement notice, the 5-hour and weekly windows, the prorated one-way upgrades, the grandfathering terms, and the FAQ unchanged; the billing-bug issue still open (5 comments).
 - 2026-12-10 - Rotation re-verification with roster and tier moves: the M Plan now carries a fourth Scale tier (11.5x Go usage, weekly-window-only with no 5-hour limit, its monthly price unreadable this run) and M4, a new flagship released 2026-12-03, joined the roster beside M3.1 Flash, with M4, image, and video models counting only toward the weekly limit on Go, Explore, and Build; every cited source re-fetched live with the tier prices ($22/$55/$132), the ended October offer and its standing-promotions framing, the prorated one-way upgrades, the grandfathering terms, and the FAQ unchanged, the billing-bug issue still open (5 comments); What it is and Pricing rewritten and the matrix cells moved.
 
+- 2026-12-14 - Off-peak offer recorded: MiniMax language models consume 50% of subscription quota in MiniMax Code during daily off-peak hours (7:00 AM to 5:00 PM PST), automatic with the end date unannounced, covering M Plan and Token Plan subscription usage but excluding Credits, with DeepSeek V4.1 Flash at 50% off during DeepSeek's official off-peak hours across subscriptions and Credits; the M-Plan intro page re-read as markdown (the docs now serving .md variants) with the tier table carrying the same models and multipliers (Scale 11.5x Go, weekly-only) and no dollar prices, so the recorded prices stand at their last dated reads and Scale's monthly price stays unreadable; no price history row (quota mechanics, not dollar prices).
+
 ## See also
 
 - [Kimi Code](../kimi-code/index.md) - the window-quota counterpart from Moonshot, with its own 2026 pricing drama.
@@ -100,3 +104,4 @@ I will claim something arguable: until the quota denominator and per-call billin
 - https://news.aibase.com/news/28699 - the June 2, 2026 apology, compensation package, and Coding Plan to Token Plan switch (200 again on 2026-10-31) (200 again on 2026-12-02) (200 again on 2026-12-10).
 - https://eu.36kr.com/en/p/3993817731234817 - critical business reporting: developer backlash, JPMorgan downgrade, market value collapse, H1 2026 financials (200 again on 2026-10-31) (200 again on 2026-12-02) (200 again on 2026-12-10).
 - https://github.com/MiniMax-AI/MiniMax-M4 - the M4 flagship repository, created 2026-12-03, grounding the M4 release date recorded in What it is (fetched via the GitHub API, 2026-12-10).
+- https://platform.minimax.io/docs/m-plan/off-peak-offer.md - the off-peak offer page (50% subscription-quota discount on MiniMax language models in MiniMax Code, 7:00 AM to 5:00 PM PST daily, and DeepSeek V4.1 Flash at 50% off during DeepSeek's official off-peak hours), fetched 2026-12-14.
