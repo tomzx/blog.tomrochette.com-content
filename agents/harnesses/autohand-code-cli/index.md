@@ -1,7 +1,7 @@
 ---
 title: Autohand Code CLI
 created: 2026-10-27
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, typescript, bun, byok, local-models]
 readability: 3
@@ -94,6 +94,7 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 - 2026-12-05 - Recorded v0.9.14 (published December 5): Desktop sign-in honored for hosted chat and a paired phone sent this computer's projects; brought the Status release chain to v0.9.13 stable (published December 2), which the prose still described as prereleases only; refreshed the push date to 2026-12-05; repaired two 2026-11-27 bullets found fused on one line in Changes.
 
 - 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-09, the release head v0.9.14 (published December 5) and npm latest 0.9.14 matching Status, and the three stale Reference annotations (pushed date, release head, npm latest) refreshed.
+- 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): npm latest 0.9.14 and the release head v0.9.14 re-read unchanged, the pricing ladder's Free, Lite $6, and Pro $20 headline re-read unchanged, the commercial license's ARR clause re-read on COMMERCIAL.md, and the push date holding at 2026-12-09, against the npm registry, the pricing page, and the authenticated API.
 
 ## See also
 

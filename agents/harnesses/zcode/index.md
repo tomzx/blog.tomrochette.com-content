@@ -1,7 +1,7 @@
 ---
 title: ZCode
 created: 2026-09-21
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zai, desktop, open-source, security]
 readability: 3
@@ -96,6 +96,7 @@ I would watch whether the open repository becomes a real project or stays a pres
 - 2026-12-04 - Recorded the vendor changelog's 4.1.2 entry (released December 1, 2026), absent from the GitHub releases feed, which still stops at v4.0.0: worktrees for remote projects, Search and Access panel tabs, attachment previews, a shared-process MCP toggle, GLM-5.3-Flash sub-agents under a GLM-5.4 main agent, and background sub-agents that continue after replying; the Coding Plan prices re-read unchanged.
 - 2026-12-08 - Recorded the vendor changelog's 4.2.0 entry (released December 8, 2026), absent from the GitHub releases feed, which still stops at v4.0.0: booster pack purchases, the official Google API and Gemini 4 parameter configuration, the MiniMax M4 model and a TokenHub aggregation entry, files opened with the app joining the current session, and confirmation before modifying memory files in default mode; refreshed the push date to 2026-12-07 (GitHub API).
 - 2026-12-09 - Settled the booster pack prices owed from the 2026-12-08 handoff: the changelog's 4.2.0 entry names booster pack purchases and no booster pack price is printed on the product site's English or Chinese pages, the z.ai subscribe page, or the changelog entry itself, so Pricing states the absence with its as-of date.
+- 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): the vendor changelog head still 4.2.0 (December 8) with no newer entry, the GitHub releases feed still stopping at v4.0.0, the default branch push date holding at 2026-12-07, and the license still Apache-2.0, against the GitHub API and the vendor changelog.
 
 ## See also
 

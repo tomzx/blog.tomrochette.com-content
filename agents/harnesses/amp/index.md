@@ -1,7 +1,7 @@
 ---
 title: Amp
 created: 2026-08-22
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, remote-execution, developer-tools]
 readability: 3
@@ -100,6 +100,7 @@ Not for open-source-only teams or anyone metering their own tokens.
 - 2026-12-01 - The October 10 Use Your Claude Plan announcement page now answers 404, so its reference is dropped and the Claude-plan capability is re-grounded on the pricing page's plan rows ("Use your ChatGPT, Claude & other subs", fetched 2026-12-01).
 - 2026-12-03 - Rotation re-verification, re-fetching every cited reference (all live): recorded the November 21 Puck in the Car release, the December 2 Threads HTTP API (orb threads created, read, and followed up over HTTP), and the December 2 Apple Watch app, and re-verified the tier page unchanged (Hobby free, Individual $20 with 45,000 orb minutes, Teams at no extra charge).
 - 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): every announcement date and rate re-read unchanged (the December 2 Threads API and Apple Watch posts, the November 12 Dial retirement, the b1 and mac rate tables, the December 2, 2025 spinout post), and the manual re-read found the oracle, librarian, and permissions sections gone from the overview page (their subpages 404) while the news page still carries the Librarian and Oracle posts.
+- 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): the pricing page re-read unchanged (Hobby free, Individual $20 with 45,000 orb minutes, Teams at no extra charge, Enterprise custom, the linked-subscription rows intact), and the manual still carrying none of the oracle, librarian, and permissions sections it dropped by the 2026-12-09 read.
 
 ## See also
 

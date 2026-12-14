@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -109,6 +109,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 
 - 2026-12-11 - Recorded the installer train continuing through 4331.1 (published December 10, after 4328.1 and 4329.1 the same day), the release bodies still empty with the compare reads naming installer URL canonicalization (JUNIE-5106) and version-registry bumps, against the GitHub releases feed and compare API.
 - 2026-12-12 - Recorded the installer train reaching 4338.1 (published December 12, after 4334.1 through 4336.1 on December 11 and 4337.1 on December 12), the release bodies again empty and the compare read across 4331.1...4338.1 showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
+- 2026-12-14 - Recorded the installer train reaching 4339.1 (published December 14), the compare read across 4338.1...4339.1 (4 commits) again showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
 
 ## See also
 

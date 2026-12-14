@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -26,7 +26,7 @@ The release tags keep the `rust-v` prefix, the commands are `interpreter` or `i`
 
 ## Status
 
-Active and fast-moving again after roughly nineteen quiet months: 68,554 stars and 5,892 forks as of 2026-10-12, 40 open issues and pull requests as of 2026-12-12 (GitHub API, re-read through the authenticated API, up from 14 open issues at the 2026-10-12 reading), with pushes continuing through 2026-12-09, which tells you issue intake is tightly curated.
+Active and fast-moving again after roughly nineteen quiet months: 68,554 stars and 5,892 forks as of 2026-10-12, 40 open issues and pull requests as of 2026-12-12 (GitHub API, re-read through the authenticated API, up from 14 open issues at the 2026-10-12 reading), with pushes continuing through 2026-12-14, which tells you issue intake is tightly curated.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&theme=dark&legend=top-left" />
