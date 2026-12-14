@@ -1,7 +1,7 @@
 ---
 title: Hippo Memory
 created: 2026-11-25
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, memory, agent-memory, coding-agents, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
 ## Status
 
 **Active and fast, with adoption ahead of independent discussion.**
-793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-13, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
+793 stars and 46 forks as of 2026-11-25 (GitHub API), created 2026-03-15, pushed 2026-12-14, MIT, with 14 open issues and pull requests as of 2026-11-25 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,9 @@ It is made by kitfunso, a single author holding 1,271 commits against 124 by a C
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kitfunso/hippo-memory&type=date&legend=top-left" />
 </picture>
 
-Latest release v3.23.1 (2026-12-11, npm in sync at 3.23.1 as of 2026-12-12); v3.23.0 (2026-12-09, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch); v3.22.0 (2026-11-30, 13,111 npm downloads from 2026-11-03 to 2026-12-02 as of 2026-12-03, recorded below); v3.19.0 (2026-11-26); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
+Latest release v3.24.2 (2026-12-13, npm in sync at 3.24.2 as of 2026-12-14); v3.24.0 (2026-12-13, shipping the recorded December 12-to-13 pending batch) and v3.24.1 (2026-12-13); v3.23.1 (2026-12-11); v3.23.0 (2026-12-09, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch); v3.22.0 (2026-11-30, 13,111 npm downloads from 2026-11-03 to 2026-12-02 as of 2026-12-03, recorded below); v3.19.0 (2026-11-26); v3.16.0 (2026-11-24) had npm in sync at 3.16.0 as of 2026-11-25, and 12,086 npm downloads in the trailing month (2026-10-23 to 2026-11-22); the releases endpoint's newest hundred entries reach back only to v1.26.0, a train past a hundred releases.
+
+v3.24.0 (December 13) shipped the recorded December 12-to-13 batch (the 14 commits past v3.23.1): `hippo --help` now lists the twelve commands people use most, with the full 690-line listing behind `help --all` (about 250 tokens instead of about 11,600 for an agent reading the help), the command-mode prompt hook starts faster on the Node compile cache, and the batch's capture, store, and CI work rides along; v3.24.1 (December 13) makes sleep's conflict check faster on large stores (memories whose opening words cannot form either side of a conflict are skipped and opposite words are tested before word overlap, the same conflicts found) and requires a nearest-row read to name a scope unless it comes from the local key; v3.24.2 (December 13) makes the registered-workspaces list drop folders that no longer exist (a disconnected Windows drive or an ejected removable volume stays listed) and runs `npm run smoke:pack` in its own home folder. Five commits sit past the tag (December 14): init in a repository with no commits stays quiet with setup notes, UI requests time out so a hung server cannot hold the page, the docs record the round 4 result and pilot route, `hippo init` asks once for a GitHub star, and compaction summaries can pin standing rules.
 
 The default branch moved on after v3.19.0 (November 27 to 29, unreleased): a Hermes Agent memory provider, roadmap Part XXVII with lessons from Raw-RAG (RR1 to RR4), a documented memory handoff from Claude Code to Codex and Cursor, a member or viewer reading its own audit rows, and the project write gate asked before an existing row changes.
 
@@ -101,6 +103,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 
 - 2026-12-12 - Recorded v3.23.0 (December 9, 101 commits over v3.22.0, shipping the recorded November 30-to-December 9 pending batch: schema v66's delivery-ledger columns, session-end booking of the pull requests a session opened and the blocks its host showed, the served Claude prompt hook answering from a running `hippo serve`, the dashboard's `GET /api/lessons` Lessons view, and the rolldown single-bundle hook turn running about 3.5 times faster, with the MCP tool annotations added on top: `tools/list` giving every tool its four hints, five tools marked read-only (`hippo_assemble`, `hippo_conflicts`, `hippo_drill`, `hippo_peers`, `hippo_status`), `hippo_resolve` the only destructive) and v3.23.1 (December 11, a `No:` or `Yes, keep doing that:` correction now pinning as a rule when its reason arrives in a later sentence, capture reading the span from the label to the first sentence carrying a reason as one rule with the label stripped, and a reason-less span still pinning nothing so a one-off order stays a note); npm re-verified in sync at 3.23.1; the push date refreshed to 2026-12-12.
 - 2026-12-13 - Volatile re-verification: no release after v3.23.1; recorded the December 12-to-13 default-branch batch (14 commits past the tag: a reversed rule the model picks in the same capture retired, `hippo --help` shortened with the full listing behind `help --all`, HTTP hook reads kept in order under a busy store, the CLI bundle start path and MCP image and compile cache fixed, ledger proofs and CI job-list pins from the Codex review, live tools restored with a perf rehearsal and tightened guards and timeouts, the checks test cuts restored with five tests fixed, post-merge review fixes for sleep, recall, and assemble, the HTTP prompt hook's second round taking about 4 ms off a turn, research scripts kept on the CLI store reach, and CI splitting slow PR jobs with dist built without the CLI check); the push date refreshed to 2026-12-13.
+- 2026-12-14 - Recorded v3.24.0 (December 13, shipping the recorded December 12-to-13 batch: the twelve-command short help and the faster command-mode prompt hook), v3.24.1 (December 13, the faster sleep conflict check on large stores and the scoped nearest-row read), and v3.24.2 (December 13, the registered-workspaces list dropping gone folders, npm in sync at 3.24.2); the pending post-release batch recorded (5 commits: quiet init in a repository with no commits, UI request timeouts, the round 4 docs, the one-time GitHub star ask, and compaction summaries pinning standing rules); the Status lead moved from v3.23.1; the push date refreshed to 2026-12-14.
 
 ## See also
 

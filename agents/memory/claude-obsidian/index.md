@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 ## Status
 
 **Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-06, MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-07).
+15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-13 (side branches; the default branch quiet since the December 3 release), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-14).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-12-07 - Volatile re-verification: no release after v3.1.0; the six default-branch commits after the tag are the contributor-credit merge (#222) of changes the release already included; the push date refreshed to 2026-12-06.
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, CHANGELOG, and install guide, the Karpathy gist, the HN Algolia search, the chart endpoints), the releases endpoint re-read through authenticated gh api where the anonymous fetch answered 403 (the keyless rate limit), no facts changed (still pushed 2026-12-06 with v3.1.0 still the newest release object).
+- 2026-12-14 - Volatile re-verification: no release after v3.1.0; the pushed_at movement to 2026-12-13 sits outside the default branch, whose newest commits are still the recorded December 3 contributor-credit merge; no facts changed.
 
 ## See also
 

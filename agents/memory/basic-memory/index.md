@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-13, created 2024-12-02, stars as of 2026-11-29 (GitHub API).
+4,237 stars with the repository pushed 2026-12-14, created 2024-12-02, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-14).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.1.0 since December 6 the latest release with PyPI in sync at 1.1.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -54,6 +54,8 @@ The pending train continued (November 19 to 24, still unreleased on PyPI at 1.0.
 The train extended on November 26 (still unreleased, PyPI at 1.0.0): trusted notes can be served as MCP skills, and FastMCP moved to 4.2.6.
 
 Latest release v1.1.0 (December 6, PyPI in sync at 1.1.0 as of 2026-12-07) shipped the tracked December 4 batch and added OpenClaw project reuse, `bm_schema` guidance that works without the bm CLI, a missing project refused with a recovery hint, first-note onboarding offered only for empty projects, the Hermes plugin conformed to Hermes v0.22's provider contract, read-cache hits served without raising, narration spans at debug level, n-gram builds without per-character scanning, file-path conflict checks through indexed columns, a note's created_at never recorded after its updated_at, UTF-8 CLI output on Windows, and CI running the full suites on all cores with a coverage floor. The default branch moved on after it (December 6 to 11, unreleased): every v1.1.0 breaking change listed under Breaking Changes in the docs, fastmcp 4.2.7 pinned in core and plugins, the December 7-to-8 batch (note.changed MCP events emitted after journal commits and carrying the signed-in person's user id once the read cache retires, Postgres migration indexes built concurrently with search_index and file-path-alias indexes, batch links resolved against one identity snapshot, and a Pi native-MCP setup guide), and the December 11 additions (a Basic Memory capability for Pydantic AI agents, `bm ci` synthesizing on Pydantic AI and collecting runs outside Actions, a note write failing fast when it waits too long on a lock, and memory-lifecycle skill docs using the note type's own status values), and the December 12-to-13 additions (a Basic Memory browser inside Pi for browsing and editing notes, Pi wiki links resolved from the source note with relative links and graph contracts aligned, Pi graph-node search results shown, prose between rules kept visible, server-parsed frontmatter used in local Pi installs, filtered Hermes recall supported, picoschema validation checking declared frontmatter types, MCP paths treated as relative when a project is supplied, extractor pipes closed before the worker-exit wait with the caller kept responsive during portal cleanup and document extraction workers run on Windows, empty pages distinguished in filtered note searches, note types carrying a slash accepted in schema diff, and schema definitions reserved for their target type, beside CI and test-suite speedups).
+
+The pending train extended (December 14, unreleased): embedding floors calibrated with the English reranker guarded for multilingual modes, strict wikilinks resolved in one bounded batch request (#2339), local note freshen repairs pinned after the skip was withdrawn (#2340), and database round trips across the core note tools under test guards.
 
 ## Strengths
 
@@ -127,6 +129,8 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 
 - 2026-12-12 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 11-to-12 default-branch additions (a note save returning before its search refresh and graph publish, and project-qualified BasicMemory references resolving in integrations); the push date refreshed to 2026-12-12.
 - 2026-12-13 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 12-to-13 default-branch additions (the Basic Memory browser inside Pi with source-note wiki links, relative links, and graph-node search results, prose between rules kept visible, server-parsed frontmatter in local Pi installs, filtered Hermes recall, picoschema frontmatter type checks, MCP paths relative under a project, extractor pipe and Windows worker fixes, empty-page distinction in filtered searches, slashed note types in schema diff, and schema definitions reserved for their target type, beside CI and test-suite speedups); the push date refreshed to 2026-12-13.
+
+- 2026-12-14 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 14 default-branch additions (embedding floors calibrated with the English reranker guarded for multilingual modes, strict wikilinks resolved in one bounded batch request, local note freshen repairs pinned, and core note-tool round trips under test guards); the push date refreshed to 2026-12-14.
 
 ## See also
 
