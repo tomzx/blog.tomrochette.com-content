@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-14 | section-root | cursor.com/pricing and the Bloomberg Cognition article stay cited through their standing bot-wall 403s | both pages block non-browser fetches, so liveness carries through their documented 200 history and dated prose instead of the status code
 - 2026-12-14 | executions | a version number absent from the releases feed is recorded as not published, not as a fetch gap | gh-aw's v1.4.10 joins v1.4.7 as a skipped number, the feed answering v1.4.9 (2026-12-13) then v1.4.11 and v1.4.12 (both 2026-12-14) with nothing between (extends the 2026-12-05 no-v1.4.7 record)
 - 2026-12-14 | software-factory | an npm sync claim is checked against the package name the subject ships, not the repository name | the registry's `zeroshot` package reads latest 1.0.0 and is not the member's package, whose 17.8.0 sync stands on the note's own citation; a repo name can name an unrelated package
 - 2026-12-14 | code-review | the vendor-run kodustech/awesome-ai-code-review list stays unwired and no credible dedicated code-review list has appeared | pushed_at still 2026-06-28 at 54 stars on 2026-12-14, and the awesome-qualified GitHub name search still puts ianwieds/awesome-ai-code-review (2 stars), furudo-erika/awesome-ai-code-review-tools (2), and ishandutta2007/Awesome-AI-Code-Review (0) first; evidence update for open q21
