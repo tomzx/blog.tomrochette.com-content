@@ -1,7 +1,7 @@
 ---
 title: Visual Studio 2026
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, microsoft, windows]
 readability: 3
@@ -82,6 +82,7 @@ Not for cross-platform teams, and not for anyone who wants an open client or pre
 - 2026-12-02 - Rotation re-verification, all six cited URLs re-fetched live: the release notes read this run still close the 2026 train at 18.12.1 (November 17) above 18.12.0 (November 10), no servicing release since.
 - 2026-12-02 - Pricing page read: the subscription ladder re-verified unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09), the IDE standalone perpetual license at $499 recorded from the same page (Price history row), and the Cautions sentence corrected where it read renewal as a price jump (the page's renewal rates sit below the standard rates).
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched live: recorded 18.13.0 (December 8, the December update with the File Explorer and multi-root File System view work and the updated Options experience) as the current feature update above 18.12.1 (November 17) and 18.12.0 (November 10), and the pricing ladder re-verified unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09, the bundled Azure credits itemized at $50 Professional and $150 Enterprise, IDE standalone $499 perpetual).
+- 2026-12-14 - Rotation re-verification, every cited URL re-fetched live: the release-notes page still tops out at 18.13.0 (December 8) with no servicing patch above it, and the chain head stands.
 
 ## See also
 

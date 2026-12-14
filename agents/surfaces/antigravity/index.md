@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, google]
 readability: 3
@@ -89,6 +89,7 @@ Not for proprietary-code environments that cannot absorb prompt-injection class 
 - 2026-12-04 - Rotation re-verification out of the assigned slice, on the coordinator's carried handoff, every cited URL re-fetched live: the three posts, all four threads (1088, 768, 771, and 338 points), the SDK local-models page, the Jules turndown notice, the Gemini CLI transition post, and the home, pricing, plans, and models pages stand; corrected the Neon attribution, the 512K context window being stated on the models docs (up to 512K tokens) and not in the November 18 post, whose own claims are the paid Pro and Ultra rollout with enterprise access through Gemini for business and the 32% cost figure; the home page names the desktop app Antigravity App, a command center for multiple local agents, without the 2.0 label; prices unchanged.
 - 2026-12-04 - Added the third-party harness usage to the terms caution in Cautions, each member's own cited source re-read: Codeg's v0.50.2 release notes (the Antigravity CLI installable from agent settings), Nimbalyst's v0.84.6 pre-release notes (Gemini sessions on the Antigravity CLI), Athas's home page (Antigravity among its external agents), and bb's 0.51.0 changelog entry (the `agy` CLI as a built-in agent), with the four sources added to References.
 - 2026-12-10 - Rotation re-verification, every cited URL answering live: the pricing page re-read with the free individual tier at $0/month on Gemini 4 Hydrogen alone, the Neon-and-Orchestrator banner, and the $30/seat Standard line standing, now itemizing optional seat credits at $10/month Standard and $15/month Plus beside the $0-seat-fee pay-as-you-go; the models docs still lead the same Neon and Orchestrator announcement, and prices are unchanged.
+- 2026-12-14 - Rotation re-verification, every cited URL answering live: the pricing page still reads the free individual tier at $0/month on Gemini 4 Hydrogen alone, Standard and Plus from $30 a seat, the $0-seat-fee pay-as-you-go option, and pooled seat credits at $10/month Standard and $15/month Plus, and the models docs still carry the same Hydrogen, Neon, Carbon, Orchestrator, Argon, 3.8 to 3.6 Flash, and 3.1 Pro rows with the Claude Sonnet 5.5 and Opus 5.5 pair and no new model since the December reads.
 
 ## See also
 

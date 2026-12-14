@@ -1,7 +1,7 @@
 ---
 title: Roo Code
 created: 2026-08-26
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -25,7 +25,7 @@ MCP servers were supported throughout, with [dedicated docs](https://roocodeinc.
 
 Dead, sunset on a published schedule.
 The [announcement](http://web.archive.org/web/20260508092828/https://roocode.com/blog/sunsetting-roo-code-extension-cloud-and-router) (2026-04-20, the live URL now serves the pivot product) committed to supporting everything through May 15, shutting down Roo Code Cloud and Router with refunds, and archiving the extension repo.
-The evidence matches: the last release (v3.54.0) and the last push both landed 2026-05-15, the repository now carries GitHub's archived flag, and the repo shows 24,275 stars as of 2026-10-16 with 548 open issues and 480 open pull requests as of 2026-11-15 (the combined count the earlier readings tracked as 1,031).
+The evidence matches: the last release (v3.54.0) and the last push both landed 2026-05-15, the repository now carries GitHub's archived flag, and the repo shows 24,275 stars as of 2026-10-16 with 545 open issues and 479 open pull requests as of 2026-12-14 (the combined count the earlier readings tracked as 1,031).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=RooCodeInc/Roo-Code&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ The evidence matches: the last release (v3.54.0) and the last push both landed 2
 </picture>
 
 The announcement claimed "past 3m extension downloads" and pointed users to Cline, which "incorporated much of what we built".
-**The team's new product is [roomote.dev](https://roomote.dev/), a cloud coding agent now pitched as self-hosted, source-available, and model-agnostic on infrastructure you control, and roocode.com now sells that instead.**
+**The team's new product is [roomote.dev](https://roomote.dev/), a cloud coding agent now pitched as the one you actually own: it runs your dev environment, verifies its work, reviews its code with a different model, and hands back PRs with live previews on infrastructure you control, and roocode.com now sells that instead.**
 
 ## Strengths
 
@@ -45,7 +45,7 @@ The announcement claimed "past 3m extension downloads" and pointed users to Clin
 
 ## Cautions
 
-- Unmaintained by decision, with 548 open issues and 480 open pull requests accumulating since May.
+- Unmaintained by decision, with 545 open issues and 479 open pull requests accumulating since May.
 - The recommended successor is Cline, its own upstream; forks of Roo (Kilo Code, the community's ZooCode, and others) carry the code on but split the community further.
 - Roomote is a different product category, so this is an exit, not a migration path.
 - The [28-point HN thread](https://news.ycombinator.com/item?id=47851734) on the shutdown read it as fork economics: forking an actively maintained repo for commercial purposes means competing with your upstream where moats are weak.
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - 2026-11-21 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread (28 points), and roomote.dev (its pitch still self-hosted, source-available, single-tenant, and model-agnostic) stand; the marketplace listing still returns 404 and the thenewstack.io article still serves its 403 wall to curl while webfetch reads it in full.
 - 2026-12-02 - Rotation re-verification, all eight cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, read in full through the web fetch path) stand; the marketplace listing is still 404, kept as the evidence of absence.
 - 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence.
+- 2026-12-14 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence, the open-work split ticked down to 545 issues and 479 pull requests, and roomote.dev's pitch now leads with the cloud coding agent you actually own, work verified and reviewed by a second model, and infrastructure you control.
 
 ## See also
 
@@ -92,9 +93,9 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 
 - http://web.archive.org/web/20260508092828/https://roocode.com/blog/sunsetting-roo-code-extension-cloud-and-router - the sunset announcement, archived (live URL repurposed), re-fetched 2026-11-15, re-fetched again 2026-11-21 unchanged
 - https://github.com/RooCodeInc/Roo-Code - repository state, license, re-verified 2026-11-15, re-verified again 2026-11-21
-- https://api.github.com/repos/RooCodeInc/Roo-Code - last push 2026-05-15, archived flag, stars, forks, issues as of 2026-10-16; re-fetched 2026-11-15 (still archived, still pushed May 15), re-fetched again 2026-11-21 unchanged
+- https://api.github.com/repos/RooCodeInc/Roo-Code - last push 2026-05-15, archived flag, stars, forks, issues as of 2026-10-16; re-fetched 2026-11-15 (still archived, still pushed May 15), re-fetched again 2026-11-21 unchanged, re-fetched 2026-12-14 (still archived, still pushed May 15, 1,024 open)
 - https://github.com/RooCodeInc/Roo-Code/releases - v3.54.0, 2026-05-15, the final release, re-verified 2026-11-15 through the releases API, re-verified again 2026-11-21 unchanged
 - https://news.ycombinator.com/item?id=47851734 - the shutdown thread with the fork-economics critique, re-verified 2026-11-15 (28 points), re-verified again 2026-11-21 unchanged
 - https://thenewstack.io/roo-code-cloud-ides-ai-coding/ - press coverage of the pivot, re-fetched 2026-11-15 (the article serves a 403 bot wall to curl while webfetch reads it in full), wall and article confirmed standing on the 2026-11-21 re-fetch
-- https://roomote.dev/ - where the team went, re-fetched 2026-11-15 (the pitch now leads with self-hosted, source-available, single-tenant, model-agnostic), confirmed standing on the 2026-11-21 re-fetch
-- https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline - install count and rating, as of 2026-10-27 (2,107,585 installs; 4.7 average rating; the listing still carried the shutdown notice pointing to ZooCode and Cline); the listing now returns 404 as of 2026-11-06, the extension removed from the marketplace; still 404 on 2026-12-02, kept as the evidence of absence <!-- preflight-allow: https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline -->
+- https://roomote.dev/ - where the team went, re-fetched 2026-11-15 (the pitch now leads with self-hosted, source-available, single-tenant, model-agnostic), confirmed standing on the 2026-11-21 re-fetch; re-fetched 2026-12-14, the pitch now leading with the cloud coding agent you actually own, work verified and reviewed by a second model, and live-preview PRs on infrastructure you control
+- https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline - install count and rating, as of 2026-10-27 (2,107,585 installs; 4.7 average rating; the listing still carried the shutdown notice pointing to ZooCode and Cline); the listing now returns 404 as of 2026-11-06, the extension removed from the marketplace; still 404 on 2026-12-02 and 2026-12-14, kept as the evidence of absence <!-- preflight-allow: https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline -->
