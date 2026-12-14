@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-13 (main's newest commit the 2026-12-13 sandbox-toolchain batch), MIT, per the GitHub API as of 2026-12-13.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-14 (main's newest commits the 2026-12-14 hosted-MCP removal batch), MIT, per the GitHub API as of 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-09 - Volatile re-verification: pushed date refreshed to 2026-12-09 (main's newest commit the 2026-12-08 batch; the 2026-12-09 pushed_at a push landing off main), the release list still empty, and the remaining 2026-12-07 and the 2026-12-08 additions recorded from the commit history (Amazon Bedrock as a model provider in the model-provider series' seventh part, multiple repositories supported for GitHub events, the provider cleanup completed with legacy scoped OAuth removed and lazy provider auth, new OpenCode models added with retired Go models removed, connected profile tags and a member detail view, TLS and access logging required on AWS storage buckets, site-wide security headers in the web app, and Sentry regression automations run for documented issue alerts); no loop change.
 - 2026-12-10 - Recorded main's 2026-12-09 batch (the hosted /mcp endpoint served from the web app, a Slack option requiring a linked GitHub account, pull-request mention routing when a team is required, one shared cleanup deadline for stop and recovery, Cloudflare packages upgraded for the ws advisory); pushed date refreshed to 2026-12-10; the release list still empty.
 - 2026-12-13 - Volatile re-verification: pushed date refreshed to 2026-12-13 and the unreleased 2026-12-11 to 2026-12-13 additions recorded from the commit history (web intents prefilling the new-session form, the archive refusal reason shown in the error toast, the onboarding skill synced with the setup guide, GPT-6.3 Astra with the model catalog synced against models.dev, and a sandbox toolchain update carrying reference URLs); the release list still empty; no loop change.
+- 2026-12-14 - Volatile re-verification: pushed date refreshed to 2026-12-14 and the unreleased 2026-12-14 additions recorded from the commit history (the local stdio MCP server removed with the hosted /mcp endpoint the remaining MCP surface, the removal the sixth and final hosted-MCP step, #2835, the OpenCode subscription placeholder seeded as already expired, #2836, and GPT-6.3 Astra enabled on the Codex harness, #2833); the release list still empty; no loop change.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched (repository, getting-started guide, changelog, releases API, the Ramp builders post, and the Hacker News search) with no dead source; pushed date holding at 2026-12-10 with no main commit after the 2026-12-09 batch, the release list still empty, and the zero-coverage reading re-run and holding (six unrelated hits); no material change.
 
 ## See also

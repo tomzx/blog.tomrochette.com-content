@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -15,13 +15,14 @@ Fabro is an MIT-licensed Rust server that runs software work as version-controll
 ## What it is
 
 **The process is a diffable file: workflows are Graphviz DOT checked into version control, with a CSS-like stylesheet routing each node to a model.**
+The docs position it as the open source dark software factory for small teams of expert engineers, replacing the prompt-wait-review loop with those graphs (a Dark Factory section heads the docs navigation).
 Bryan Helmkamp's (QLty) project installs as a single zero-dependency binary via Homebrew, an install script, or Docker, and runs as a server with a React web UI and a REST API with SSE events.
 Verification layers combine test suites, linters, type checkers, and LLM-as-judge, and failures trigger fix loops automatically.
 Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview links, every stage commits code and metadata to git branches, and the durable event stream is queryable with SQL via DuckDB.
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-12 (main's newest commit the version bump to 0.445.0-nightly.0, after the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-12.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-12 (main's newest commit the version bump to 0.445.0-nightly.0, after the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -29,7 +30,7 @@ Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&legend=top-left" />
 </picture>
 
-**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.444.0-nightly.0 of 2026-12-11 the newest past v0.442.0-nightly.1 and v0.423.0-nightly.0 of 2026-11-20, as of 2026-12-12), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
+**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.444.0-nightly.0 of 2026-12-11 the newest past v0.442.0-nightly.1 and v0.423.0-nightly.0 of 2026-11-20, as of 2026-12-14), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
 The independent footprint is two self-submitted Show HN threads at 7 and 6 points, where the author names Stripe's Minions and Factory.ai Droids as the analogs and positions Fabro as the open, own-your-toolchain alternative.
 
 ## Strengths
@@ -81,6 +82,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-11 - Volatile re-verification: pushed date refreshed to 2026-12-10 with main's newest commit the version bump to 0.442.0-nightly.1 (the nightly train's newest tag), and the 2026-12-09 batch recorded (PR #1147 embedding the v2 web UI in every build served at /v2/, removing the [server.web] v2_dir setting the 2026-12-07 delivery used, and PR #1146 making host processes opt-in with host hooks and stdio MCP servers refused unless enabled); no release past v0.254.0.
 
 - 2026-12-12 - Refreshed the volatile lines (pushed 2026-12-12 with main's newest commit the 0.445.0-nightly.0 version bump, the nightly train at v0.444.0-nightly.0 of 2026-12-11) and recorded the 2026-12-11 merges (PR #1144's Rust 1.100.1 and Edition 2024 upgrade, PR #1150's session-cookie clear on logout, and the release build's cargo-zigbuild checksum verification); no other material change.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched (repository, README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source and all claims confirmed, including the nightly-only train (v0.444.0-nightly.0 of 2026-12-11 still the newest nightly and main unchanged since the 2026-12-12 version bump), the 11 full releases still stopping at v0.254.0 (2026-06-04), the pushed date, and the two self-submitted 7 and 6 point threads; the README and why-fabro docs now lead with the open-source dark-software-factory positioning (a Dark Factory section heads the docs navigation), recorded as a What-it-is sentence; no other material change.
 
 ## See also
 

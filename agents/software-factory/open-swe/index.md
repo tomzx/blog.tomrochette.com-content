@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-13, MIT, per the GitHub API as of 2026-12-13.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-14, MIT, per the GitHub API as of 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-11 - Recorded desktop-v0.3.27 (2026-12-10, 40 commits past v0.3.26, published without release notes like its two predecessors and grounded through the by-tag compare: approved Slack replies posted back to the original thread, background completions delivered on threads without GitHub, a pr-screenshots skill and a built-in Dashboard UI Map skill, prompt sections held to a character budget in CI) and main's 2026-12-10 fixes (Gemini call_tool drops ending runs silently, provider declines surfaced instead of silent model switches, sandbox boot and proxy probe retries); pushed date refreshed to 2026-12-11.
 - 2026-12-12 - Volatile re-verification: pushed date refreshed to 2026-12-12 with desktop-v0.3.27 still the newest stable desktop tag, and main's 2026-12-11 and 2026-12-12 work recorded (owner-approved skill attachments in the automation editor, Gemini temporarily disabled during an incident, FastMCP pinned at 4.2.8 for its OAuth collections, Slack turn and thread-list read batching); no release past the nightly train.
 - 2026-12-13 - Volatile re-verification: pushed date refreshed to 2026-12-13 with desktop-v0.3.28 absent (v0.3.27 still the newest stable desktop tag) and main's 2026-12-13 work recorded (duplicate expedited review cards prevented, a sandbox file-API listing stall falling back to the listing command, Slack follow-ups queued behind a running turn left out of the first-reply alerts, work-dir probes skipped on known managed sandboxes, and routine dependency bumps); no release past the nightly train.
+- 2026-12-14 - Volatile re-verification: pushed date refreshed to 2026-12-14 with desktop-v0.3.27 still the newest stable desktop tag and main's late-2026-12-13 and 2026-12-14 work recorded (opt-in persistent user files and CLI logins carried across private threads, client tools offered directly and never from eval, the review-page note_on_diff notes removed, walkthrough planning chunked with its noise moved to Other in one call, Robin requesting interactive terminal commands, managed MCP connections and tool definitions reused, channel runs streaming updates instead of full state, compaction applied before a call routed to a smaller context window, review scout setup cut two round trips, and the shared prompt cached through skills); no release past the nightly train.
 
 ## See also
 
