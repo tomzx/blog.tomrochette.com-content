@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-12 at the repository level and its newest default-branch commit on 2026-12-12 (the decision-models docs guide, #4738), roughly eleven and a half months after launch (GitHub API, as of 2026-12-12).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-14 at the repository level and its newest default-branch commits on 2026-12-14 (the breaking builder ID collision and CLI schema parity fix #4564 and the spec evolution guide's v1.0 component ID rule #4754), roughly eleven and a half months after launch (GitHub API, as of 2026-12-14).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />
@@ -50,6 +50,7 @@ The default branch's 2026-12-10 evening batch then added the decision eval strat
 The tagged train moved again on 2026-12-11 (17:32 UTC): the Python wave published a2ui-agent-sdk 0.14.1, the experimental package at a2ui-agent-experimental 0.2.0, and a2ui-adk 0.5.0, all three on PyPI, with a2ui-core staying at 0.9.0.
 The default branch then carried a 2026-12-11 to 12-12 batch: community renderers streamlit-a2ui and ember-a2ui added to the ecosystem docs (#4289, #4252), a v0.1 foundation catalog schema alpha (#4728), the v1.0 basic catalog's length() schema accepting arrays (#4743), the Python core's DataModel.set validating the full path before mutating (#4633, the Python twin of Dart's #4703), parity restored between the v0.9 and v0.9.1 basic catalogs (#4662), and pre-1.0 surfaces scoping their bare accessibility fallback (#4712).
 The npm (#4746) and pub.dev (#4750) release-prep commits that closed the batch had no tag, GitHub release, or registry upload after them as of 2026-12-12, so the newest tagged train stays the 2026-12-11 Python wave.
+The default branch then followed on 2026-12-14 with a breaking Python builder and CLI fix (builder ID collisions and CLI schema parity, #4564) and a spec evolution-guide addition stating the v1.0 component ID rule (#4754), both unreleased, with the npm and pub.dev release-prep commits still carrying no tag, GitHub release, or registry upload as of 2026-12-14 (PyPI re-checked still serving a2ui-core 0.9.0), so the newest tagged train stays the 2026-12-11 Python wave.
 
 ## Strengths
 
@@ -112,6 +113,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - 2026-12-10 - Re-verification on the pushed and release signals: the 2026-12-08 release commit shipped as tags and GitHub releases on 2026-12-09 (23:33 UTC) with PyPI uploads at 23:38 UTC (a2ui-core 0.9.0, a2ui-agent-sdk 0.14.0, a2ui-agent-experimental 0.1.0), and the default branch followed through 2026-12-10 with RendererState.commit and CatalogSchemaInspector specified for conformance and blueprints (#4677) and implemented in the TypeScript and Dart agents (#4678 and #4679), assume_unknown_surfaces on the ADK converters (#4676), a docs comparison page (#4610), and unreleased web-core and Dart fixes (#4631, #4703)
 - 2026-12-11 - Re-verification on the pushed signal: the default branch's 2026-12-10 evening batch added the decision eval strategy with a compare_strategies CLI and benchmarks (#4604), a catalog-agnostic DecisionFormat with an optional Basic preset (#4603), and the decision adapters package with DecisionBlock and CatalogPreset contracts (#4602) to the experimental line, defaulted the Angular adapter's useUniversalComponents to true (#4695, breaking), and added pending and failed component fallbacks to the Flutter adapter (#3997), with the release train still the 2026-12-09 wave
 - 2026-12-12 - Re-verification on the pushed and release signals: the tagged train moved on 2026-12-11 (17:32 UTC) with a2ui-agent-sdk 0.14.1, a2ui-agent-experimental 0.2.0, and a2ui-adk 0.5.0, all on PyPI (a2ui-core stays 0.9.0), and the default branch carried a 2026-12-11 to 12-12 batch (streamlit-a2ui and ember-a2ui in the ecosystem renderers #4289 and #4252, a v0.1 foundation catalog schema alpha #4728, catalog and core fixes #4743, #4633, #4662, and #4712), with the npm and pub.dev release-prep commits #4746 and #4750 still unpublished (no tag, release, or registry upload as of 2026-12-12); the releases reference line moved with the train
+- 2026-12-14 - Re-verification on the pushed signal: the default branch followed on 2026-12-14 with a breaking Python builder and CLI fix for builder ID collisions and CLI schema parity (#4564) and a spec evolution-guide addition stating the v1.0 component ID rule (#4754), both unreleased, with the npm and pub.dev release-prep commits #4746 and #4750 still unpublished (no tag, release, or registry upload as of 2026-12-14, PyPI re-checked still serving a2ui-core 0.9.0), so the tagged train stays the 2026-12-11 Python wave; the releases reference line moved with the re-fetch
 
 ## See also
 
@@ -125,7 +127,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - https://github.com/a2ui-project/a2ui - repository: 16,688 stars, 1,328 forks, Apache-2.0, pushed 2026-10-14 (GitHub API, as of 2026-10-13)
 - https://raw.githubusercontent.com/google/A2UI/main/README.md - early-stage status, v0.9.1 production and v1.0 release candidate, the catalog security model, renderer list
 - https://a2ui.org/ - spec hub: version table (v1.0 Current, v0.9.1 Previous, v0.9 Previous, v0.8 Deprecated), Google and CopilotKit contribution note, re-fetched 2026-11-06
-- https://api.github.com/repos/a2ui-project/a2ui/releases - the release train: the 2026-12-01 wave (Swift 0.13.0, cli-v0.6.0, the Python wave through a2ui-a2a 0.5.0), the 2026-12-09 wave (a2ui-core 0.9.0, agent SDK 0.14.0, a2ui-agent-experimental 0.1.0), and the 2026-12-11 Python wave (a2ui-agent-sdk 0.14.1, a2ui-agent-experimental 0.2.0, a2ui-adk 0.5.0) (re-fetched 2026-12-12)
+- https://api.github.com/repos/a2ui-project/a2ui/releases - the release train: the 2026-12-01 wave (Swift 0.13.0, cli-v0.6.0, the Python wave through a2ui-a2a 0.5.0), the 2026-12-09 wave (a2ui-core 0.9.0, agent SDK 0.14.0, a2ui-agent-experimental 0.1.0), and the 2026-12-11 Python wave (a2ui-agent-sdk 0.14.1, a2ui-agent-experimental 0.2.0, a2ui-adk 0.5.0) (re-fetched 2026-12-14, unchanged)
 - https://api.github.com/repos/a2ui-project/a2ui/commits?since=2026-10-25T00:00:00Z - the 2026-10-26/27 push wave: the MCP Apps bridge stream (`@a2ui/catalog-mcp`, the host bridge, the explorer examples) and the v1.0 builder support
 - https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/ - launch announcement (2025-12-15): Opal, Gemini Enterprise, Flutter GenUI, and CopilotKit collaborators, and the MCP Apps and ChatKit positioning
 - https://hn.algolia.com/api/v1/items/46286407 - launch thread, 164 points and 75 comments (2025-12-16), the injection and hallucination skepticism

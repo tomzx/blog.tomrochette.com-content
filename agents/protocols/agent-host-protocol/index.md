@@ -1,7 +1,7 @@
 ---
 title: Agent Host Protocol
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.3, llm=glm-5.4, protocols, agent-sessions, state-synchronization, microsoft, open-source]
 readability: 3
@@ -30,7 +30,7 @@ On 2026-12-02 the default branch merged about thirty fixes toward 1.2.0 with no 
 On 2026-12-03 the default branch merged three more changes: optional icons and `_meta` on `AgentInfo` (#636), Hostline added to the Implementations page (#746), and a `validateAutomation` command and capability (#748), with no new tag.
 On 2026-12-09 the branch merged repository-scoped changesets (#755): a changeset catalogue entry carries the repository it belongs to, so in a session spanning several Git repositories the Branch and Uncommitted Changes descriptions and operations scope to one repository instead of spanning every one, still unreleased past v1.1.0.
 On 2026-12-09 and 12-10 the branch merged snapshot state selection by resource URI scheme in the Kotlin, .NET, and Go snapshot tests (#595, a follow-up to #593 that picks a snapshot's state type by its `ahp-annotations:` scheme instead of distinctive keys) and dependency and CI hardening (a seven-day npm min-release-age enforced, Dependabot bumps for cross-spawn, dompurify, and the github-actions group), still unreleased past v1.1.0.
-On 2026-12-10 and 12-11 the branch added 1.2.0 and 1.1.0 to SUPPORTED_PROTOCOL_VERSIONS (#771), an ahp devtunnel CLI (#752), and docs listing the Go ahp package (#640), still unreleased past v1.1.0.
+On 2026-12-10 and 12-11 the branch added 1.2.0 and 1.1.0 to SUPPORTED_PROTOCOL_VERSIONS (#771), an ahp devtunnel CLI (#752), and docs listing the Go ahp package (#640), and a model-responses extension implementation landed last (#751, merged 2026-12-11, the extension types moved to types/extensions/ext-model-responses with the proposal doc kept alongside), still unreleased past v1.1.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-host-protocol&type=date&theme=dark&legend=top-left" />
@@ -38,7 +38,7 @@ On 2026-12-10 and 12-11 the branch added 1.2.0 and 1.1.0 to SUPPORTED_PROTOCOL_V
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/agent-host-protocol&type=date&legend=top-left" />
 </picture>
 
-Adoption shows in the package counts: the `ahp` crate records 424,727 lifetime downloads and the npm package 498,789 over 2026-10-31 to 2026-11-30, both as of 2026-12-01 (the crate up from 394,352 and the npm 31-day total down from 705,828 on the 2026-11-17 reading, below the roughly 557k-to-700k band it had held since early October 2026 after its September climb).
+Adoption shows in the package counts: the `ahp` crate records 448,695 lifetime downloads, latest version still 1.1.0, and the npm client 103,583 downloads over 2026-11-14 to 2026-12-13, both as of 2026-12-14, the npm 31-day window down about fivefold from the 498,789 its 2026-10-31 to 11-30 predecessor recorded, a figure that had already slid below the roughly 557k-to-700k band held since early October 2026 after its September climb (705,828 on the 2026-11-17 reading).
 A member of the VS Code team stated publicly in June 2026 that the team is rebuilding its agent infrastructure on AHP, and the reference host lives at `src/vs/platform/agentHost/node` in the `microsoft/vscode` repository.
 1.0 shipped on 2026-10-02: the spec, every client, and the SDK packages tagged v1.0.0 the same day, closing the pre-1.0 caveat this note carried since creation.
 
@@ -108,6 +108,7 @@ The disagreeable part: I think AHP will matter more to daily coding work than A2
 - 2026-12-09 - Re-verification on the pushed signal: the branch merged repository-scoped changesets (#755, 2026-12-09), a changeset catalogue entry carrying its repository so Branch and Uncommitted Changes scope to one repository in multi-repo sessions, still unreleased past v1.1.0; the open-issue counts refreshed to 118 issues plus pull requests on the repository API and 64 issues on the search API as of 2026-12-09
 - 2026-12-10 - Re-verification on the pushed signal: the branch merged snapshot state selection by resource URI scheme in the Kotlin, .NET, and Go snapshot tests (#595, selecting the state by its `ahp-annotations:` scheme instead of distinctive keys, a follow-up to #593) and dependency and CI hardening (npm min-release-age enforced at seven days, Dependabot bumps for cross-spawn, dompurify, and the github-actions group), still unreleased past v1.1.0; open issues and pull requests refreshed to 117 on the repository API with 64 issues on the search API as of 2026-12-10
 - 2026-12-11 - Re-verification on the pushed signal: the branch added 1.2.0 and 1.1.0 to SUPPORTED_PROTOCOL_VERSIONS (#771, 2026-12-10), an ahp devtunnel CLI (#752), and docs listing the Go ahp package (#640), still unreleased past v1.1.0; open issues and pull requests 112 on the repository API with the search API holding at 64 as of 2026-12-11
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the package counts re-read with the `ahp` crate at 448,695 lifetime downloads (up from 424,727 as of 2026-12-01, latest still 1.1.0) and the npm client's fresh 31-day window (2026-11-14 to 12-13) at 103,583, about a fifth of the prior window's 498,789, the decline the adoption sentence now records; the default branch's newest addition recorded (the model-responses extension implementation #751, merged 2026-12-11, still unreleased past v1.1.0); the crate, npm-range, npm-registry, and adoption-sentence lines moved with the re-reads
 
 ## See also
 
@@ -123,9 +124,9 @@ The disagreeable part: I think AHP will matter more to daily coding work than A2
 - https://microsoft.github.io/agent-host-protocol/ - docs home: problem framing, host broadcast model, optimistic-apply reconciliation, and the automations extension now promoted in its own walkthrough section (re-fetched 2026-11-16)
 - https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp - channel abstraction, URI schemes, agent-agnostic stance, planned MCP and LSP relay
 - https://microsoft.github.io/agent-host-protocol/specification/overview - RFC 2119 conventions, the x- extension rule, and the specification's channel list including the automation catalogue (`ahp-automations://`) and automation run (`ahp-automation-run:/<id>`) channels (re-fetched 2026-11-16)
-- https://registry.npmjs.org/@microsoft%2Fagent-host-protocol - TypeScript client, latest 1.1.0 as of 2026-12-01 (re-fetched)
-- https://api.npmjs.org/downloads/point/2026-10-31:2026-11-30/@microsoft/agent-host-protocol - TypeScript client, 498,789 downloads 2026-10-31 to 2026-11-30, fetched 2026-12-01
-- https://crates.io/api/v1/crates/ahp - Rust client, 424,727 lifetime downloads, latest version 1.1.0, as of 2026-12-01 (re-fetched)
+- https://registry.npmjs.org/@microsoft%2Fagent-host-protocol - TypeScript client, latest 1.1.0, unchanged at the 2026-12-14 re-fetch
+- https://api.npmjs.org/downloads/point/2026-11-14:2026-12-13/@microsoft/agent-host-protocol - TypeScript client, 103,583 downloads 2026-11-14 to 2026-12-13, fetched 2026-12-14 (the 2026-10-31 to 11-30 window read 498,789 on 2026-12-01)
+- https://crates.io/api/v1/crates/ahp - Rust client, 448,695 lifetime downloads, latest version 1.1.0, as of 2026-12-14 (re-fetched; 424,727 as of 2026-12-01)
 - https://github.com/microsoft/agent-host-protocol/releases - the v1.0.0 spec, client, and SDK tags of 2026-10-02
 - https://github.com/microsoft/agent-host-protocol/releases/tag/v1.1.0 - the v1.1.0 release notes (dated 2026-11-12, published 2026-11-13), grounded through the API fetch, listing the shipped 1.1.0 additions, changes, fixes, and the security addition (fetched 2026-11-13)
 - https://hn.algolia.com/api/v1/items/48582679 - the Ask HN A2A thread containing the VS Code team's AHP announcement comment (2026-06-18)
