@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -117,6 +117,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-07 - Volatile refresh: recorded Superset advancing to desktop-v2.0.15 (2026-12-06, usage account cards fix, drive-layout sandbox workspace lifecycle).
 - 2026-12-07 - Repricing re-read: superset.sh/pricing now redirects to paradev.com/pricing, where the tiers read unchanged (Free $0, Pro $20 or $16 yearly a user a month, Team $60 or $54 yearly with 150 hours a seat, Ultra $200 with 500 hours billed monthly, Enterprise custom annual).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to desktop-v2.0.16 (2026-12-08).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free $0, Pro $20 at $16 per user a month billed yearly, Team $60 at $54 yearly, and Ultra $200), desktop-v2.0.16 (2026-12-08) still the latest release, the repository pushed 2026-12-14.
 
 ## See also
 

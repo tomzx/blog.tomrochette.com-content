@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -82,6 +82,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-05 - Rotation depth re-read: the third-party pages stand; the README still funds the project through ten Founding Sponsor spots at $200 a month (the $2,000 a month this note records), Server Edition is still marked beta, the site still offers macOS and Linux at v0.5.3, and the Hacker News search still returns zero stories.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still headed by v0.5.3 (2026-11-23) over 74 releases, and the sponsor page still lists founding sponsor spots at $200 a month.
 - 2026-12-07 - Rotation depth re-read: the README carries no $2,000 a month cost statement, only the ten $200 Founding Sponsor spots (one taken), so the caution now cites that sponsor math; the zero-story Hacker News search, the site's macOS and Linux builds at v0.5.3, and the Server Edition and iOS companion docs stand; the installer badge reads 21.8k.
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.5.3 (2026-11-23) still the latest release with main pushed 2026-12-13.
 
 ## See also
 

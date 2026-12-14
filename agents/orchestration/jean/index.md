@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -85,6 +85,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-01 - Volatile refresh: recorded v1.0.19 (2026-11-30, the UI and UX release) as the latest release and main's three commits past it.
 - 2026-12-03 - Volatile refresh: recorded v1.0.20 (2026-12-02, the worktree tabs and dark-mode default release) as the latest release.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.1.0 (2026-12-08).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.1.0 (2026-12-08) still the latest release with main pushed 2026-12-14.
 
 ## See also
 

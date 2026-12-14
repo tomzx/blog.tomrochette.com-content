@@ -1,7 +1,7 @@
 ---
 title: Lanes
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, worktrees, issue-board]
 readability: 3
@@ -89,6 +89,7 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (lanes.sh site, docs, pricing, llms.txt, repository, the runany.dev walkthrough); no further drift, the pricing tiers still Free $0, Pro $19, Enterprise on request.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the app repository re-confirmed to carry no license file at the common names as of 2026-11-29 (repository root listing), no factual drift since the 2026-11-15 push.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.50.3 (2026-12-07).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.50.3 (2026-12-07) still the latest release with main pushed 2026-12-07.
 
 ## See also
 

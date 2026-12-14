@@ -1,7 +1,7 @@
 ---
 title: OpenComputer
 created: 2026-11-27
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, slack, cloud-agents, open-source, devin-alternative]
 readability: 3
@@ -81,6 +81,7 @@ Not for anyone who needs a review gate before commands run, macOS or Windows env
 - 2026-12-05 - Rotation re-verified: every cited page re-read; a prerelease line the release signal skips recorded (opc-v0.1.0-rc.12, 2026-11-27, the `opc` session CLI that moved into the repository beside the server), the site no longer lists the earlier persistent-VM tiers (Free, Medium $300 a month, and Large $3,000 a month), and the self-hosting overview no longer names Fly or Kubernetes as coming.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by opc-v0.1.0-rc.12 (2026-11-27) with main pushed 2026-12-07, and the trial, Pro $20, and Max $200 tiers standing on the home page.
 - 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by opc-v0.1.0-rc.12 (2026-11-27), main pushed through 2026-12-09 (batched clone-sync helper passes and organization API-key routes), and the trial, Pro $20, and Max $200 tiers standing on the compare page.
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by v0.6.0.50 (2026-11-09) with main pushed 2026-12-13.
 
 ## See also
 

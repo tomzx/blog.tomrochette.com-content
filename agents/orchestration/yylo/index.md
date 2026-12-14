@@ -1,7 +1,7 @@
 ---
 title: YYLO
 created: 2026-10-21
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflows, git-worktrees, evidence]
 readability: 3
@@ -82,6 +82,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo API, site, docs, changelog, npm latest, releases, the Ledger README); npm moved to 0.2.14 and the default branch to pushes through 2026-11-13, the GitHub releases page still stopping at 0.2.1-rc.14.
 - 2026-11-25 - Volatile refresh: npm moved to 0.2.16 and the GitHub releases page resumed with v0.2.15 and v0.2.16 (both 2026-11-24) after stopping at 0.2.1-rc.14, which corrects the moved-to-npm reading, default-branch pushes through 2026-11-24.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.2.17 (2026-12-09).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the latest release with main pushed 2026-12-11.
 
 ## See also
 

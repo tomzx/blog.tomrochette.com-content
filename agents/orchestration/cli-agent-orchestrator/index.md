@@ -1,7 +1,7 @@
 ---
 title: CLI Agent Orchestrator
 created: 2026-10-28
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, aws, python, tmux]
 readability: 3
@@ -25,7 +25,7 @@ Active and vendor-backed: 1,483 stars on a repository created 2025-07-29 under t
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, v2.5.5 still the latest release, and main's unreleased batch reads: a push from a linked worktree no longer writing into the pushed repository, a PENDING inbox message claimed with a compare-and-set before sending (GitHub API).
 **No independent coverage exists: I found no HN thread, and the footprint is the vendor's own docs, course, and repository, the same launch-echo-only record that OpenHarness carried at admission.**
 
-As of 2026-12-09 CLI Agent Orchestrator's release line stands at GitHub v2.6.0 (2026-12-07) with PyPI still at 2.5.5, per the GitHub releases feed.
+As of 2026-12-14 CLI Agent Orchestrator's release line stands at GitHub v2.6.0 (2026-12-07) with PyPI re-read still at 2.5.5, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&legend=top-left" />
@@ -67,6 +67,7 @@ Not for anyone needing independent validation first, and not for local-first min
 - 2026-11-24 - Volatile refresh: recorded v2.5.4 and v2.5.5 (both 2026-11-23, a blocking mypy ratchet, dependency advisories cleared, self-contained agent help, live worker status) as the newest GitHub releases and PyPI at 2.5.5 (uploaded 2026-11-24) after 2.5.4 (2026-10-20), the push date refreshed to 2026-11-24.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v2.5.5 still the latest release; main's unreleased batch recorded (a push from a linked worktree no longer writing into the pushed repository, a PENDING inbox message claimed with a compare-and-set before sending).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to GitHub v2.6.0 (2026-12-07).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); GitHub v2.6.0 (2026-12-07) still the release head with PyPI re-read at 2.5.5 on 2026-12-14.
 
 ## See also
 

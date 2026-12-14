@@ -1,7 +1,7 @@
 ---
 title: Foremerge
 created: 2026-09-22
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, coordination, git-worktrees, open-source]
 readability: 3
@@ -26,6 +26,7 @@ The author is Nick Woodhead, who built it as internal tooling at GPTree, a compa
 ## Status
 
 Active, young, and gaining traction fast.
+As of 2026-12-14 the release line counts its first 1.0 stable, v1.0.0 (2026-12-14), past v0.7.0 (2026-11-12), per the GitHub releases feed.
 The repository was created 2026-08-21 and shows 538 stars and 25 forks as of 2026-10-11, pushed 2026-11-13 (GitHub API, as of 2026-11-13).
 
 <picture>
@@ -86,7 +87,8 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo, README, site, releases, the substack essay, the HN thread); no drift, the default branch still pushed 2026-11-13.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-13 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
 
-- 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
+- 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.- 2026-12-14 - Recorded the first 1.0 stable, v1.0.0 (2026-12-14).
+
 ## See also
 
 - [Worktrunk](../worktrunk/index.md) - the worktree lifecycle manager whose isolation Foremerge's coordination sits above

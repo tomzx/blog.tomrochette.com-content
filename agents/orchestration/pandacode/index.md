@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -25,6 +25,7 @@ Data stays local in SQLite, provider keys live in a user-readable 0600 file rath
 ## Status
 
 **Active and very young: three weeks old, shipping daily, growing fast, and carrying no independent measurement yet.**
+As of 2026-12-14 the train stands at v0.3.192 (2026-12-14), the v0.3.19x releases having run past the v0.3.188 last recorded here, per the GitHub releases feed.
 As of 2026-12-13 the train stands at v0.3.188 (2026-12-13, the desktop composer keeping draft and tools on one sheet with a more compact sidebar), the v0.3.18x releases having run past the v0.3.184 last recorded here, per the GitHub releases feed.
 The repository was created 2026-10-18 and stood at 1,109 stars with 204 forks and 85 open issues as of 2026-11-07, up from the 400 stars the cnblogs walkthrough counted on 2026-10-22, four days in.
 The release train runs daily: eleven releases between v0.3.91 (2026-11-02) and v0.3.102 (2026-11-08), then nine more through v0.3.111 (2026-11-11), then nine more through v0.3.123 (2026-11-13), then v0.3.125 and v0.3.126 on 2026-11-14 (v0.3.125 bringing Cursor CLI into the agent lineup through the Agent Client Protocol), then v0.3.128 appearing and being withdrawn, and v0.3.129 on 2026-11-16 carrying 0.3.126's code under a higher number (the project never updates to a lower version, so copies that installed the withdrawn 0.3.128 can move off it; 0.3.128's warm-spare and idle-CPU changes are pulled until a later release), and v0.3.130 on 2026-11-18 (embedded model cards for Claude Fable 5.2, GPT-6.2 Sol and Astra, and Gemini 4 Carbon and Hydrogen, with automatic worker routing able to select models an installed harness advertises, the cards' capability scores self-described as routing estimates rather than verified benchmarks), then v0.3.133 on 2026-11-19 (workspace restore overlapping the installed-tool version fill so a task can open during startup), v0.3.134 withdrawn, and v0.3.135 on 2026-11-20 re-issuing 0.3.133 under a higher number so installs of the withdrawn build can move off it, the second time the train has re-issued code past a withdrawn tag, and v0.3.136 on 2026-11-22 (ZCode 3.18.2 working again: the release finds the file that ZCode version moved, restoring model lists and runs, with a clearer failure path that shows an early-exiting ZCode's exit status and message with credentials removed and no longer lets stray output block model discovery), then v0.3.137 and v0.3.138 on 2026-11-22 (Panda Router preferring newer models when they cost the same or less, and its Gemini 4 Neon card moved to independent Artificial Analysis benchmark data), v0.3.139 and v0.3.140 on 2026-11-23 (turn cards kept self-contained with queued steering reaching team leads at once, and Antigravity tasks starting only in the approval mode you picked, Standard and Plan refusing to start when their mode is missing), and v0.3.142 on 2026-11-23 (a left-side thread scroll rail with a tick per turn), v0.3.141 skipped, then v0.3.144 on 2026-11-24 (the Google Colab runtime fix sending `Content-Length: 0` on empty POST requests, with 0.3.143's unified typography shipped inside it because 0.3.143 was never published separately), v0.3.145 on 2026-11-24 (thread scrolling that no longer snaps back to the bottom on macOS), and v0.3.146 on 2026-11-25 (the live session served in any browser over HTTP and WebSocket from a `--port` flag or the Web access setting), the npm installer has published 112 versions since 2026-10-22 (npm, as of 2026-11-24), latest at 0.3.146 (npm, as of 2026-11-25), and the default branch was pushed 2026-11-25 (GitHub API, as of 2026-11-25).
@@ -103,6 +104,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 
 - 2026-12-12 - Volatile refresh: recorded the train at v0.3.184 (2026-12-11, custom stylesheets, model limits, and secret env vars).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.3.188 (2026-12-13, a single-sheet composer and a more compact sidebar).
+- 2026-12-14 - Recorded the v0.3.192 release (2026-12-14).
 
 ## See also
 

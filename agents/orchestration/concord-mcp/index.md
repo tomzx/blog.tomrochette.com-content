@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -94,6 +94,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-01 - Volatile refresh: recorded v0.26.0 (2026-11-27, published on the rotation-verification day and so carried by the pushed signal only) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Concord MCP advancing to v0.27.0 (2026-12-06, parent agent recorded for spawned agents, a refused relay push kept pending for the sweep).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.28.0 (2026-12-08).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.28.0 (2026-12-08) still the latest release with main pushed 2026-12-11.
 
 ## See also
 

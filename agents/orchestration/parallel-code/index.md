@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -82,6 +82,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-24, v5.1.0 still the latest release; main's unreleased batch recorded (MCP previews of agent-suggested tasks before they start, document projects in a Terminals and docs lane, no local merge past an open or undetected pull request).
 - 2026-12-05 - Volatile refresh: recorded v6.0.0 (2026-12-04) as the latest release after v5.1.0 (2026-10-29).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v6.0.1 (2026-12-07).
+- 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v6.0.1 (2026-12-07) still the latest release with main pushed 2026-12-12.
 
 ## See also
 
