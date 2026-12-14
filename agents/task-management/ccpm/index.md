@@ -1,7 +1,7 @@
 ---
 title: CCPM
 created: 2026-10-23
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, github-issues, worktrees, multi-agent, spec-driven, open-source]
 readability: 3
@@ -23,7 +23,7 @@ It came out of Automaze, Ran Aroussi's CTO-as-a-service consultancy, as the open
 ## Status
 
 Active and used in the vendor's own practice, mid-scale for this category.
-As of 2026-12-11: 8,414 stars (as of 2026-10-23), 838 forks, 1 open issue and pull request, created 2025-08-18, pushed 2026-11-04, MIT-licensed, with no tagged releases, development moving on branches (main, v1, rc).
+As of 2026-12-14: 8,414 stars (as of 2026-10-23), 838 forks, 2 open issues and pull requests, created 2025-08-18, pushed 2026-11-04, MIT-licensed, with no tagged releases, development moving on branches (main, v1, rc).
 The 2026-11-04 push ended the quiet stretch that ran from 2026-10-19: a fix syncing issue bodies, dependency checks, task globs, and validate exit codes (#1031), beside README updates adding a Neon database guide and its `neon-branch.sh` helper script; no push has landed since.
 
 <picture>
@@ -56,13 +56,14 @@ In 2026 the project rebranded from "Claude Code PM" slash commands to a harness-
 ## Pricing
 
 The skill is free under MIT, with no hosted tier and no account.
-Automaze sells consulting around it: CTO-as-a-Service retainers from $5,000 per month and the One-Stop Shop plan from $8,000, as of 2026-10-28.
+Automaze sells consulting around it: CTO as a Service from $12,400 per month and the Automaze Works delivery plan from $980 per month, as of 2026-12-14.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-10-23 | Automaze consulting (not the skill) | Baseline: the skill is free under MIT; Automaze's CTO-as-a-Service retainer starts at $5,000/mo and MVP launches at $8,000. | [automaze.io](https://automaze.io) |
+| 2026-12-14 | Automaze consulting (not the skill) | CTO as a Service moved from $5,000/mo to from $12,400/mo, the $8,000 One-Stop Shop plan replaced by Automaze Works from $980/mo, with an AI Visibility audit added at $4,780 one-off. | [automaze.io](https://automaze.io) |
 
 ## Compared to
 
@@ -86,6 +87,8 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 - 2026-11-21 - Rotation re-verification with every cited URL re-fetched live (repository page, README, SKILL.md, the launch thread and its comment tree, the BigGo critical piece, automaze.io, the September subagent comment): all claims confirmed, pushed still 2026-11-04 with no tagged releases, and the fork count refreshed to 839.
 - 2026-12-08 - Rotation re-verification with every cited URL answering 200 (repository API, README, SKILL.md, the Show HN thread still at 175 points, the biggo article, automaze.io); nothing material changed, pushed still 2026-11-04 with no tagged releases, and the fork count refreshed to 838.
 - 2026-12-11 - Rotation re-verification with every cited URL answering 200 (repository API, README, SKILL.md, the Show HN thread, the biggo critical piece, automaze.io); nothing material changed, pushed still 2026-11-04 with no tagged releases, and counts unchanged (838 forks, 1 open issue and pull request).
+- 2026-12-14 - Rotation re-verification with every cited URL answering 200 (repository API, README, SKILL.md, the Show HN thread, the biggo critical piece, automaze.io, the September subagent comment); nothing material changed on the repository (pushed still 2026-11-04 with no tagged releases, the README's fifteen-script count intact), with the open-issue count refreshed to 2.
+- 2026-12-14 - Recorded automaze.io's consulting repricing (CTO as a Service from $5,000 to $12,400 per month, the $8,000 One-Stop Shop plan gone in favor of Automaze Works from $980 per month, an AI Visibility audit added at $4,780 one-off) with the Pricing section and Price history row updated.
 
 ## See also
 
@@ -98,11 +101,11 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 ## References
 
 - https://github.com/automazeio/ccpm - repository, MIT license, stars baseline, and push activity as of 2026-11-13
-- https://raw.githubusercontent.com/automazeio/ccpm/main/README.md - the workflow, parallel streams, proven-results claims, and the agent-skill rewrite (re-fetched 2026-11-13)
-- https://raw.githubusercontent.com/automazeio/ccpm/main/skill/ccpm/SKILL.md - the skill entry point: the five phases, the script-first rule, and the harness list (re-fetched 2026-11-13)
-- https://api.github.com/repos/automazeio/ccpm - stars, forks, dates, and license as of 2026-11-13
+- https://raw.githubusercontent.com/automazeio/ccpm/main/README.md - the workflow, parallel streams, proven-results claims, and the agent-skill rewrite (re-fetched 2026-12-14)
+- https://raw.githubusercontent.com/automazeio/ccpm/main/skill/ccpm/SKILL.md - the skill entry point: the five phases, the script-first rule, and the harness list (re-fetched 2026-12-14)
+- https://api.github.com/repos/automazeio/ccpm - stars, forks, dates, and license as of 2026-12-14
 - https://news.ycombinator.com/item?id=44960594 - the 175-point, 112-comment Show HN launch thread (2025-08-20), re-fetched 2026-11-13
 - https://hn.algolia.com/api/v1/items/44960594 - the launch thread's comment tree, the supervision and review skepticism, re-fetched 2026-11-13
 - https://finance.biggo.com/news/202508201915_Claude_Code_PM_Parallel_AI_Development_Questioned - the critical read of the parallel-execution claims, re-fetched 2026-11-13
-- https://automaze.io - the vendor: CTO-as-a-Service from $5K per month, the One-Stop Shop plan from $8K per month (re-fetched 2026-11-13)
+- https://automaze.io - the vendor: CTO as a Service from $12,400 per month, the Automaze Works plan from $980 per month (re-fetched 2026-12-14)
 - https://news.ycombinator.com/item?id=45237239 - the 2025-09-14 comment naming ccpm beside BMAD and conductor, with the context-starvation doubt, re-fetched 2026-11-13

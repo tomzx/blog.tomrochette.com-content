@@ -1,7 +1,7 @@
 ---
 title: Agent Kanban
 created: 2026-10-11
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, multi-agent, source-available, cloudflare]
 readability: 3
@@ -24,9 +24,9 @@ The saltbo identity maintains it under FSL-1.1 (each release converts to Apache-
 ## Status
 
 Active at small scale, with a release gap.
-As of 2026-12-11: 492 stars (as of 2026-10-14), 42 forks, 14 open issues, created 2026-03-20, pushed 2026-11-13; the newest GitHub Release is still v1.13.4 from 2026-05-19, but plain git tags with no release notes ran past it to v1.14.0 (2026-07-17), v1.15.0 (2026-07-18), and v1.15.1 (tagged 2026-08-22 on a 2026-07-28 commit), so the gap is seven months without a GitHub Release and nearly four months without a tag, apparently deployed continuously through Wrangler.
+As of 2026-12-14: 492 stars (as of 2026-10-14), 42 forks, 14 open issues, created 2026-03-20, pushed 2026-11-13; the newest GitHub Release is still v1.13.4 from 2026-05-19, but plain git tags with no release notes ran past it to v1.14.0 (2026-07-17), v1.15.0 (2026-07-18), and v1.15.1 (tagged 2026-08-22 on a 2026-07-28 commit), so the gap is nearly seven months without a GitHub Release and nearly four months without a tag, apparently deployed continuously through Wrangler.
 The 209 commits from v1.13.4 to v1.15.1 (2026-05-23 to 2026-07-28) are unannotated by any release note, and the commits right after v1.15.1 reworked auth around a Realmroot native cutover (a snapshot, restored AK-owned agent sessions, loopback PKCE, and per-origin runner logins); main carries 79 commits past the newest tag.
-The 2026-11-13 pushed date is one dependency bump (a hono version bump merged onto main on 2026-11-12); main's newest substantive commit is 2026-09-13 (the ak-maintainer skill), so the quiet stretch at the substance level runs nearly three months.
+The 2026-11-13 pushed date is one dependency bump (a hono version bump merged onto main on 2026-11-12); main's newest substantive commit is 2026-09-13 (the ak-maintainer skill), so the quiet stretch at the substance level runs three months.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=saltbo/agent-kanban&type=date&theme=dark&legend=top-left" />
@@ -48,7 +48,7 @@ The product site returned an empty body on two fetch attempts this run (2026-10-
 
 - It is not self-contained: identity, runtime, and execution come from Realmroot and Enbor, so adopting the board means adopting an ecosystem, a deeper coupling than any other member of this category carries.
 - FSL-1.1 is source-available, not open source, and each release stays proprietary to competing use for two years before its Apache-2.0 conversion.
-- Three and a half months without a tag (six and a half without a GitHub Release) and nearly three months without a substantive commit at 492 stars is a thin public scorecard for a system of record; the commit stream is the only liveness evidence.
+- Nearly four months without a tag (nearly seven without a GitHub Release) and three months without a substantive commit at 492 stars is a thin public scorecard for a system of record; the commit stream is the only liveness evidence.
 - The name collides with an older VS Code Agent Kanban whose launch thread outranks it in every search, so discoverability is a standing tax.
 
 ## Pricing
@@ -82,6 +82,7 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 - 2026-12-05 - Rotation re-verification with every cited URL re-fetched live (repository README, LICENSE, task lifecycle, API, releases, the HN search); counts unchanged (42 forks, 14 open issues, pushed 2026-11-13, v1.13.4 still the newest tagged release) with the as-of date moved to 2026-12-05 and the release gap and the quiet stretch restated at six and a half months and nearly three months.
 - 2026-12-08 - Corrected the release-gap claim out of rotation: plain git tags with no GitHub Release ran past v1.13.4 to v1.15.1 (tagged 2026-08-22 on a 2026-07-28 commit, after v1.14.0 and v1.15.0 in July 2026), so the gap is three and a half months without a tag and six and a half without a GitHub Release, with main 79 commits past the newest tag; earlier passes read the Releases list only; refreshed counts (42 forks, 14 open issues and pull requests, pushed 2026-11-13).
 - 2026-12-11 - Rotation re-verification with every cited URL answering 200 (repository API, releases and tags lists, README, LICENSE, the task-lifecycle doc, the HN search and thread); nothing material changed, pushed still 2026-11-13 with v1.13.4 still the newest GitHub Release and v1.15.1 the newest tag, counts unchanged (42 forks, 14 open issues), and the release and tag gaps restated at seven months and nearly four months.
+- 2026-12-14 - Rotation re-verification with every cited URL answering 200 (repository API, releases and tags lists, README, LICENSE, the task-lifecycle doc, the HN search); nothing material changed, pushed still 2026-11-13 with v1.13.4 still the newest GitHub Release and v1.15.1 the newest tag (main still 79 commits past it), counts unchanged (42 forks, 14 open issues), and the release and tag gaps restated at nearly seven months and nearly four months.
 
 ## See also
 
@@ -95,7 +96,7 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 - https://github.com/saltbo/agent-kanban - README: architecture, the Realmroot and Enbor boundaries, lifecycle, skills, FSL license (fetched 2026-10-11, re-fetched 2026-12-05)
 - https://raw.githubusercontent.com/saltbo/agent-kanban/main/LICENSE - the license text read 2026-12-02: the Functional Source License 1.1 with an Apache 2.0 Future License (FSL-1.1-ALv2) under a 2026 Saltbo copyright, any purpose other than a Competing Use permitted and each version converting to Apache-2.0 on the second anniversary of its release, which GitHub reports as no SPDX assertion <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/saltbo/agent-kanban/main/docs/architecture/task-lifecycle.md - the task lifecycle: compare-and-swap patches, claim provenance from verified bindings, the review gate, dependency rules
-- https://api.github.com/repos/saltbo/agent-kanban - stars, forks, dates, push date as of 2026-12-05
-- https://api.github.com/repos/saltbo/agent-kanban/releases - v1.13.4 (2026-05-19), still the newest GitHub Release on 2026-12-08
-- https://api.github.com/repos/saltbo/agent-kanban/tags - v1.14.0, v1.15.0, and v1.15.1, annotated tags with no GitHub Release, read 2026-12-08
+- https://api.github.com/repos/saltbo/agent-kanban - stars, forks, dates, push date as of 2026-12-14
+- https://api.github.com/repos/saltbo/agent-kanban/releases - v1.13.4 (2026-05-19), still the newest GitHub Release on 2026-12-14
+- https://api.github.com/repos/saltbo/agent-kanban/tags - v1.14.0, v1.15.0, and v1.15.1, annotated tags with no GitHub Release, read 2026-12-14
 - https://hn.algolia.com/api/v1/search?query=%22agent-kanban%22&tags=story - the search dominated by gbro3n's 99-point VS Code Agent Kanban thread, the name collision
