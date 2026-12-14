@@ -1,7 +1,7 @@
 ---
 title: OpenClaw
 created: 2026-08-27
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, open-source, self-hosting]
 readability: 3
@@ -24,7 +24,7 @@ Security is pairing-based by default (unknown senders must be approved), and the
 ## Status
 
 The category's giant.
-391,906 stars and 82,418 forks as of 2026-10-14 since creation on 2025-11-24, pushed daily, 10,763 open issues and pull requests (6,161 of them issues) as of 2026-12-13, npm-published.
+391,906 stars and 82,418 forks as of 2026-10-14 since creation on 2025-11-24, pushed daily, 10,612 open issues and pull requests (6,181 of them issues) as of 2026-12-14, npm-published.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openclaw/openclaw&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,7 @@ The v2026.12.1 line advanced to beta.4 on 2026-12-02, then v2026.12.1 took the l
 v2026.12.7 took the latest-stable spot on 2026-12-09 (209 commits, 178 pull requests, 50 contributors, a patch release focused on reliability across updates, messaging, models, and automations, alongside security, Web UI, plugin, and native-app fixes and improvements to the Google AI Ultra and Gemini subscription experience), with v2026.12.9-beta.2, a prerelease of the next line, published minutes earlier the same day and sitting above it on the releases list.
 v2026.12.8 took the latest-stable spot on 2026-12-10 (150 commits, 115 pull requests, and 37 contributors), with the v2026.12.9 line's beta.3 (2026-12-10) sitting above it and beta.1's publish date reading 2026-12-11 on the same list.
 v2026.12.9 took the latest-stable spot on 2026-12-11, and v2026.12.10 took it on 2026-12-12 (the GPT-6.3 Astra round: the bundled Codex runtime recognizing Astra on a ChatGPT subscription so turns stop failing with a needs-a-newer-Codex error, persistent `/think persistent` reasoning carrying one 24-hour deadline across tool calls, compaction, and replay, and a 272K context window switchable to 1M with XHigh and Max reasoning available without a manual model override), with the next line's v2026.12.12-beta.1 prerelease published about an hour before it the same morning and sitting above it on the releases list, and v2026.12.12-beta.2 following that evening (published 2026-12-12), still above the stable on the releases list.
+v2026.12.11 took the latest-stable spot on 2026-12-14 per the releases/latest endpoint (group tool and media permissions following the requester for the current turn, including WhatsApp and Discord voice-note delivery, gateway restarts and interrupted deliveries preserving working chats and recovering acknowledged follow-ups and partially confirmed replies, and ACP editor chats showing questions and answers, recovering queued replies after reconnect, and honoring agent capabilities when continuing a conversation), beside v2026.11.33, the November-line extended-stable gateway patch published the same day (OpenClaw from the end of November 2026 plus critical security updates, reliability and performance fixes, and new model support), with the v2026.12.12 line's beta.3 prerelease (2026-12-14) sitting above the stable on the releases list.
 The open count fell again to 7,814 by 2026-10-25, a further thousand-issue drop after the mass close recorded above.
 A mass close of 541 issues on 2026-10-22 (121 more on 2026-10-23) sits behind the open count falling from 9,687 to 8,856.
 The v2026.9.2 notes turned Swarm on by default: concurrent sub-agent orchestration with structured results and live progress, with explicit opt-outs preserved.
@@ -129,6 +130,7 @@ The disagreeable claim I will defend: the restrictions saga, not the code, is Op
 - 2026-12-11 - Recorded v2026.12.8 (2026-12-10, the latest-stable spot per the releases/latest endpoint: 150 commits, 115 pull requests, 37 contributors) with the v2026.12.9 line's beta.3 above it (2026-12-10) and beta.1's publish date reading 2026-12-11, with the open issue count refreshed.
 - 2026-12-12 - Recorded v2026.12.9 (2026-12-11) and v2026.12.10 (2026-12-12, the latest-stable spot per the releases/latest endpoint: the GPT-6.3 Astra round, with the bundled Codex runtime recognizing Astra on a ChatGPT subscription, persistent `/think` reasoning carrying one 24-hour deadline across tool calls, and a 272K context window switchable to 1M with XHigh and Max reasoning) with the v2026.12.12-beta.1 prerelease published about an hour before it the same day, and refreshed the open issue count.
 - 2026-12-13 - Recorded the v2026.12.12-beta.2 prerelease (published 2026-12-12, above v2026.12.10 on the releases list) and refreshed the open issue count.
+- 2026-12-14 - Recorded v2026.12.11 (2026-12-14, the latest-stable spot per the releases/latest endpoint: group tool and media permissions following the requester for the current turn including WhatsApp and Discord voice-note delivery, gateway restarts and interrupted deliveries preserving working chats and recovering acknowledged follow-ups and partially confirmed replies, and ACP editor chats showing questions and answers) beside the v2026.11.33 November-line extended-stable gateway patch (2026-12-14) and the v2026.12.12-beta.3 prerelease (2026-12-14), with the open issue count refreshed.
 
 ## See also
 
@@ -155,5 +157,7 @@ The disagreeable claim I will defend: the restrictions saga, not the code, is Op
 - https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.2.md - the v2026.12.2 changelog on main (65 pull requests, 43 direct commits, 38 contributors, its highlight fixes)
 - https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.3.md - the v2026.12.3 changelog on main (258 pull requests, its highlight fixes)
 - https://api.github.com/repos/openclaw/openclaw/releases/tags/v2026.12.6 - the v2026.12.6 release notes (5,134 commits, 3,422 pull requests, 217 contributors) beside the v2026.12.5 notes (certificate-renewal continuity, session-following tool permissions, WhatsApp conversation and sender limits)
-- https://api.github.com/repos/openclaw/openclaw/releases?per_page=5 - v2026.12.10 (2026-12-12, the latest-stable read) with the v2026.12.12-beta.1 prerelease above it (2026-12-12) beside v2026.12.9 (2026-12-11)
+- https://api.github.com/repos/openclaw/openclaw/releases?per_page=6 - v2026.12.11 (2026-12-14, the latest-stable read per releases/latest) with the v2026.12.12-beta.3 prerelease above it (2026-12-14), beside the v2026.11.33 November-line extended-stable patch (2026-12-14) and v2026.12.10 (2026-12-12)
+- https://api.github.com/repos/openclaw/openclaw/releases/tags/v2026.12.11 - the v2026.12.11 release notes (group tool and media permissions following the requester, gateway restart and delivery recovery, ACP editor chats)
+- https://api.github.com/repos/openclaw/openclaw/releases/tags/v2026.11.33 - the v2026.11.33 notes (the November-line gateway-only extended-stable release, OpenClaw from the end of November 2026 plus critical security updates)
 - https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.4.md - the v2026.12.4 changelog on main (204 commits, 167 pull requests, 46 contributors, its highlight fixes)
