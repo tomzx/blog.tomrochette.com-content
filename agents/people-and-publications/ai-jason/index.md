@@ -1,7 +1,7 @@
 ---
 title: AI Jason
 created: 2026-08-29
-updated: 2026-12-05
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, context-engineering, agents, practitioner, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ He is a VC-backed start-up founder who says he has shipped production AI agents 
 
 Active but quiet as of 2026-12-05.
 The channel's about page reads 236K subscribers, 103 videos, and 9,332,180 total views as of 2026-12-05, served to a browser user-agent with the hl=en parameter; the third-party stats page agrees at 236K subscribers, still 103 videos, and 9.3M total views as of December 2026.
-Uploads had run two to three a month, but the channel has published nothing since 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos"), re-confirmed as the newest RSS entry on 2026-12-05, so the quiet stretch now runs over ten weeks.
+Uploads had run two to three a month, but the channel has published nothing since 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos"), re-confirmed as the newest RSS entry on 2026-12-14, so the quiet stretch now runs nearly twelve weeks.
 The channel's RSS feed is unreliable: it 404ed on 2026-10-04, served on 2026-10-05, and 404ed again on 2026-10-21 before serving on every check since 2026-10-31, so the feed grounds the cadence when it serves and the channel's own about page grounds the counts.
 The channel is fully monetized, with past sponsors including Canva, Figma, and Vercel.
 
@@ -45,7 +45,7 @@ The channel is fully monetized, with past sponsors including Canva, Figma, and V
 ## Pricing
 
 Free to watch on YouTube.
-The AI Builder Club community is paid at $37 a month as of 2026-12-05 at aibuilderclub.com, whose pricing page counts 1,281 builders, while the Skool listing the channel description links shows the same price beside a notice that the community migrated.
+The AI Builder Club community is paid at $37 a month, or $24 a month on its yearly plan billed $289 annually (Save 35%, with a 1:1 mentorship session and priority tech support), as of 2026-12-14 at aibuilderclub.com, whose pricing page counts 1,281 builders, while the Skool listing the channel description links shows the same price beside a notice that the community migrated.
 He also sells a Claude Code playbook; past sources list Canva, Figma, and Vercel as sponsors.
 
 ## Price history
@@ -53,6 +53,7 @@ He also sells a Claude Code playbook; past sources list Canva, Figma, and Vercel
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-12-05 | AI Builder Club (monthly) | Baseline: $37/mo, the first price this note records; the community moved from Skool to aibuilderclub.com. | [AI Builder Club pricing](https://www.aibuilderclub.com/pricing) |
+| 2026-12-14 | AI Builder Club (yearly) | Added: $24/mo billed $289 annually (Save 35%), listed as Most popular with a 1:1 mentorship session; the $37 monthly plan is unchanged. | [AI Builder Club pricing](https://www.aibuilderclub.com/pricing) |
 
 ## Compared to
 
@@ -89,6 +90,8 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - 2026-11-15 - Rotation re-verification, every cited URL re-fetched and live (both analytics pages served plain this run, with the five Top 5 video titles verified through YouTube's oEmbed endpoint): the RSS feed serves and still lists the 2026-09-23 video as newest, so the quiet stretch is recorded as nearly eight weeks, and the third-party figures held at 235K subscribers and 103 videos (9.3M views).
 - 2026-12-05 - Rotation re-verification: the subscriber, video, and view counts now read from the channel's own about page (236K subscribers, 103 videos, and 9,332,180 views as of 2026-12-05), the third-party stats moved to 236K subscribers with the video count steady at 103 and 9.3M views, the RSS feed serves and still lists the 2026-09-23 video as newest so the quiet stretch runs over ten weeks, and the five Top 5 video titles were verified through YouTube's oEmbed endpoint; the thoughtleaders analytics page answers 403 to every fetcher, so its reference is removed under the 2026-12-02 ruling.
 - 2026-12-05 - Added the AI Builder Club price: $37 a month at aibuilderclub.com with 1,281 builders as of 2026-12-05, seeding the Price history table; the Skool listing the channel description links shows the same price and a notice that the community migrated.
+- 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: the RSS feed serves and still lists the 2026-09-23 video as newest, so the quiet stretch runs nearly twelve weeks, and the third-party stats hold at 236K subscribers, 103 videos, and 9.3M views as of December 2026; the channel's about page answered with an empty body to two scripted browser-user-agent fetches this run, so its counts keep their 2026-12-05 as-of read.
+- 2026-12-14 - Added the AI Builder Club yearly tier: $24 a month billed $289 annually (Save 35%, with a 1:1 mentorship session) as of 2026-12-14, recorded in Pricing and appended to Price history; the $37 monthly price and the 1,281-builder count are unchanged.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Shreya Shankar
 created: 2026-09-24
-updated: 2026-12-05
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, evals, data-systems, llm-practitioner, academic, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ The newest instruments are Data Agent Bench (DAB), the first benchmark for data 
 Active and ascending, in a transition year.
 Her homepage announces the move to Carnegie Mellon's CSD (and, by courtesy, HCII) in 2027, where she is starting the Full Stack Data Lab.
 The award record is stacking up fast: Best of SIGMOD 2026, a CHI 2026 Best Paper (RAG Without the Lag), and a UIST 2025 Best Paper Honorable Mention, plus two more papers at VLDB 2026.
-DAB appeared at EMNLP in October 2026; the repo leaderboard now lists 63 dated entries, the newest dated 2026-11-25, and the repo sits at 207 stars as of 2026-11-14 and 78 forks as of 2026-12-05 (last push 2026-12-04).
+DAB appeared at EMNLP in October 2026; the repo leaderboard now lists 67 dated entries, the newest dated 2026-12-06, and the repo sits at 207 stars as of 2026-11-14 and 80 forks as of 2026-12-14 (last push 2026-12-12).
 The blog is slow, with the latest post on May 21, 2026, but she gave the Weaviate Podcast #135 on data agents in April 2026, covering DocETL, semantic operators, and why context management may be the new data management.
 
 ## Strengths
@@ -74,6 +74,7 @@ Not for someone hunting a daily news feed on coding-agent tools or quick prompt 
 - 2026-10-29 - Added the Pricing section the note format mandates; no other claim moved.
 - 2026-11-14 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-11-02 (was through 2026-09-26) and the repo refreshed to 207 stars and 73 forks with a 2026-11-07 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027 and DocETL 4.1k claims hold.
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-11-25 (was through 2026-11-02, 63 dated rows) and the repo reads 78 forks with a 2026-12-04 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027, DocETL 4.1k, and award claims hold.
+- 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-12-06 (was through 2026-11-25, 67 dated rows) and the repo reads 80 forks with a 2026-12-12 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027 and DocETL 4.1k claims hold.
 
 ## See also
 
