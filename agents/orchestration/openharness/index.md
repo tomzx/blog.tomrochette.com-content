@@ -114,7 +114,8 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-10 - Volatile refresh: recorded the desktop line advancing to v1.4.61_desktop (2026-12-10, a click in a shared terminal taking control) and repaired the Status prose the 2026-12-09 refresh left at v0.7.22_cli.
 - 2026-12-11 - Volatile refresh: recorded the desktop line at v1.4.63_desktop (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
 
-- 2026-12-12 - Volatile refresh: recorded the desktop line at v1.4.66_desktop (2026-12-11).- 2026-12-14 - Recorded the CLI v0.7.42_cli and desktop v1.4.68_desktop releases (both 2026-12-14).
+- 2026-12-12 - Volatile refresh: recorded the desktop line at v1.4.66_desktop (2026-12-11).
+- 2026-12-14 - Recorded the CLI v0.7.42_cli and desktop v1.4.68_desktop releases (both 2026-12-14) and the web line at v1.4.12_web (2026-12-11).
 
 ## See also
 
