@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-14 | spec-driven-development | a page answering DEAD to the scripted fetcher but 200 with full content to a browser-UA read keeps its citation with the UA read recorded | martinfowler.com's sdd-3-tools analysis during tessl's 2026-12-14 rotation (extends the 2026-12-02 UA line)
+- 2026-12-14 | spec-driven-development | the awesome source's Standards addition TASKS.md rejects on the thin-record tail | taskade/tasks.md 1 star, created and last pushed 2026-11-18, an Apache-2.0 build-ledger format spec with maker support only (Taskade's own PR #104) and no independent coverage, as of 2026-12-14; reopen on adoption or independent coverage
 - 2026-12-13 | section-root | A daily-churn host-floor row can re-price more than once within one day: record the newest endpoints-API read in the same day's clause, never as a second clause | the coordinator's 2026-12-13 Relace fp4 reading ($0.80/$5.50) was superseded the same day by $1.50/$8.00 at the re-verification read, and both reads belong in one clause with the newest leading.
 - 2026-12-13 | people-and-publications | a founder's note whose Pricing said no prices exist gains actual prices from the company's own launch post, with the post seeded as the baseline Price history row | mario-zechner's 2026-12-13 rotation read Earendil's Radius post (2026-12-10, memberships at $15 to $195 per month, $1 free usage per $5 spent)
 - 2026-12-13 | people-and-publications | a Skool community page keeps serving under its old URL slug after a rebrand, so the community's identity and price are read from the page's own byline and join button rather than the slug | owain-lewis's 2026-12-13 rotation read skool.com/aiengineer/about showing "100x Engineering" by Owain Lewis at $397/year (formerly AI Engineer at $97/month), 159 members
