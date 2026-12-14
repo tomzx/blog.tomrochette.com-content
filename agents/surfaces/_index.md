@@ -34,6 +34,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [px0](px0/index.md) - the MIT browser IDE for reviewing AI-generated code, one static Go binary over PR diffs and instant search, handing fixes to your own harnesses.
 - [Roo Code](roo-code/index.md) - the Cline-fork VS Code extension that sunset itself in May 2026 to chase cloud agents.
 - [sidekick.nvim](sidekick-nvim/index.md) - the Apache-2.0 Neovim plugin pairing Copilot LSP next-edit suggestions with a terminal for AI CLIs such as Claude, Codex, Gemini, and Grok, with no release since March 2026.
+- [tmux-ide](tmux-ide/index.md) - the MIT tmux workspace that turns the sessions you already run into a coding-agent cockpit, with per-pane agent status, SSH machines side by side, and an alpha Mac app, tmux still owning every process.
 - [Trae](trae/index.md) - ByteDance's AI IDE, repriced in September 2026 to a $20/$60/$200 ladder, SOLO mode and cloud tasks included, telemetry questions attached.
 - [Vibeyard](vibeyard/index.md) - the MIT desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI, whose kanban cards spawn and close sessions and whose inspector tracks cost and context live.
 - [Visual Studio 2026](visual-studio-2026/index.md) - Microsoft's Windows IDE gone AI-native, Copilot agent mode with MCP, cloud agents, and a BYOK preview, Community free to $250/month Enterprise.
@@ -82,3 +83,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-12-05 - Added Intelligent Terminal.
 - 2026-12-05 - Added Mysti.
 - 2026-12-05 - Added Horizon.
+- 2026-12-14 - Added tmux-ide.
