@@ -1,7 +1,7 @@
 ---
 title: "FrontierHarness Eval"
 created: 2026-09-05
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, benchmark, coding-agents]
 readability: 3
@@ -79,6 +79,7 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - 2026-11-24 - Rotation re-verification: every cited URL re-fetched and live (the site and its v1.1 leaderboard metadata, the repository and its README, both arXiv studies, the launch article, the 82-point thread, and the publisher page), the repository unchanged since the 2026-11-20 merge and still unlicensed; recorded the v1.1 full-results table's spread (cost per pass $0.937 to $1.63, about 1.7x, and pass rates 50.6 to 61.9 percent over 22 configurations and five models), which reads far flatter than the v1.0 headline, sharpened the public-artifacts strength to the v1.1 tree, and corrected the Pricing line that still pointed at the removed npx runner.
 - 2026-12-01 - License provenance: the repository's tree re-checked (no license file), resolving the pre-flight's unknown-license finding.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live (the site, its metadata still advertising 21 harnesses, 5 models, and 62 tasks, the repository and its README with the v1.1 table's spread figures re-confirmed at $0.937 to $1.63 and 50.6 to 61.9 percent, both arXiv studies, the launch article, the 82-point launch thread, and the publisher page), the repository unchanged since the 2026-11-20 merge and still unlicensed.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-11-20, no release, still no license file through the authenticated API) and the README's v1.1 full-results table still serving with its cost-per-pass column.
 
 ## See also
 

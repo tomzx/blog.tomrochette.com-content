@@ -11,6 +11,8 @@ readability: 3
 Where quality control lives in the agent workflow: CI gates, dashboards, machine review, human annotation, and the academic studies that benchmark the harnesses themselves.
 
 - [agent-qa](agent-qa/index.md) - vostride's fair-source self-improving QA agent that runs plain-English user journeys against actual web, Android, and iOS apps, judging each step on screen with recorded evidence, its benchmark claims self-published.
+- [AgentInspect](agent-inspect/index.md) - Raju Dandigam's MIT local-first trajectory evidence toolkit for TypeScript agents: execution trees from one recorded run, deterministic provider-free CI checks that fail on the wrong tool path, and shareable offline Evidence v2 bundles; zero HN footprint so far.
+- [Bend](bend/index.md) - the bendlang org's Apache-2.0 proof-gated language: Python-syntax and GPU-capable, with LAWS.bend rules the compiler enforces by demanding machine-checked proofs before AI-edited code runs; the 616-point launch thread carries the performance skepticism.
 - [Better Harness](better-harness/index.md) - Qoder's MIT harness-engineering platform that judges the agent work loop itself (goals, steps, validation, safeguards, lessons) from project and session evidence, findings carrying acceptance checks, 2.4k stars and no independent footprint yet.
 - [Bottleneck](bottleneck/index.md) - Bottleneck Labs' dormant MIT desktop client for queues of parallel-agent pull requests, bulk actions and branch bake-offs over the PR flood, judging nothing itself.
 - [Crit](crit/index.md) - Tomasz Tomczyk's MIT local-first browser surface where agent plans, diffs, running apps, and static HTML get line comments that flow back through a review file any agent can read.
@@ -71,3 +73,5 @@ Its members are compared on shared rows in the [Evaluation and Review Feature Ma
 - 2026-11-22 - Added SlopCodeBench.
 - 2026-11-24 - Added SkillEvaluator.
 - 2026-12-05 - Added Millennium Harness.
+- 2026-12-14 - Added AgentInspect.
+- 2026-12-14 - Added Bend.
