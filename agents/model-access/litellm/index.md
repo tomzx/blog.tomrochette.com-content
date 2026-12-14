@@ -1,7 +1,7 @@
 ---
 title: LiteLLM
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -118,6 +118,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 - 2026-12-11 - Release refresh: v1.113.2 (2026-12-11 00:01 UTC) patched the stable line, v1.114.0-rc.2 (2026-12-11) took the train head beside v1.115.0-dev.1 (2026-12-10 late), and v1.108.30 (2026-12-11) patched the LTS line; the repo pushed 2026-12-11; stars stand at their 2026-10-16 verification.
 - 2026-12-12 - Release refresh: v1.113.3 (2026-12-12 04:39 UTC) patched the stable line and took PyPI latest to 1.113.3, v1.112.5 (2026-12-12) patched the v1.112 line, and v1.114.0-rc.3 (2026-12-12) took the train head; the repo pushed 2026-12-12; stars stand at their 2026-10-16 verification.
 - 2026-12-13 - Release refresh: v1.113.4 (2026-12-13) patched the stable line and took PyPI latest to 1.113.4 (the spend ledger delivering on one pod at once with a per-pod opt-out, fips_mode following the build), v1.112.6 and v1.108.31 (2026-12-13) patched their lines, and v1.115.0-dev.2 (2026-12-13) took the train head; the repo pushed 2026-12-13; stars stand at their 2026-10-16 verification.
+- 2026-12-14 - Added the canonical repository URL (https://github.com/BerriAI/litellm, fetched 200 this run) as the first reference, so membership greps and citation liveness resolve the note by its repo page rather than only API URLs.
 
 ## See also
 
@@ -129,6 +130,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 
 ## References
 
+- https://github.com/BerriAI/litellm - the subject repository's canonical page, added 2026-12-14 so membership greps and liveness checks resolve the note by its repo URL (200)
 - https://api.github.com/repos/BerriAI/litellm - 60,260 stars, Python, license metadata, pushed 2026-10-07 (fetched via the GitHub API, 2026-10-07; re-fetched 2026-10-14 at 61,173 stars; re-fetched 2026-10-19, pushed 2026-10-19; re-fetched 2026-10-21, pushed 2026-10-21; re-fetched 2026-10-23, pushed 2026-10-23; re-fetched 2026-10-24, pushed 2026-10-24; re-fetched 2026-10-25, pushed 2026-10-25; re-fetched 2026-10-26, pushed 2026-10-26; re-fetched 2026-10-28, pushed 2026-10-28; re-fetched 2026-10-29, pushed 2026-10-29; re-fetched 2026-11-01, pushed 2026-11-01; re-fetched 2026-11-04, pushed 2026-11-04; re-fetched 2026-11-07, pushed 2026-11-07; re-fetched 2026-11-08, pushed 2026-11-08; re-fetched 2026-11-12, pushed 2026-11-12; re-fetched 2026-11-14, pushed 2026-11-14; re-fetched 2026-11-15, pushed 2026-11-15; re-fetched 2026-11-17, pushed 2026-11-17, 63,395 stars; re-fetched 2026-11-21, pushed 2026-11-21; re-fetched 2026-11-22, pushed 2026-11-22). (re-fetched 2026-11-29, pushed 2026-11-29); re-fetched 2026-12-09, pushed 2026-12-09; re-fetched 2026-12-11, pushed 2026-12-11; re-fetched 2026-12-12, pushed 2026-12-12
 - https://docs.litellm.ai/docs/ - SDK and proxy feature claims, 100+ providers, MCP/A2A gateway, Rust beta (200).
 - https://docs.litellm.ai/docs/enterprise - enterprise feature gates, SSO free to 5 users, four-line support window effective 2026-06-29 (200).
