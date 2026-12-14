@@ -1,7 +1,7 @@
 ---
 title: Anthropic structured outputs
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, structured-outputs, anthropic, tool-calling]
 readability: 3
@@ -26,7 +26,7 @@ Before the native feature, the documented workaround was forcing a tool via `too
 
 **Active, GA since February 4, 2026.**
 The beta (header `structured-outputs-2025-11-13`) launched November 14, 2025 on Sonnet 4.5 and Opus 4.1, Haiku 4.5 followed on December 4, 2025, and GA brought Sonnet 4.5, Opus 4.5, and Haiku 4.5 to the platform and Bedrock with support for more complex schemas.
-Current docs lead their examples with Opus 5.5 and list the feature across eighteen models as of 2026-12-09: the fable-5 and mythos-5 families including the 5.2 point releases that joined the list between the 2026-11-08 and 2026-11-15 reads (the first movement since Haiku 5.5 on 2026-10-08), the 5.1 variants, Opus 4.5 through 5.5, Sonnet 4.5 through 5.5, and Haiku 4.5 and 5.5, on the Claude API, Amazon Bedrock, AWS, Google Cloud (the docs' platform metadata now splitting it into Anthropic-managed and Google-managed entries), and Microsoft Foundry, and the earlier note limiting Foundry to Anthropic-hosted deployments is gone from the docs.
+Current docs lead their examples with Opus 5.5 and list the feature across eighteen models as of 2026-12-14: the fable-5 and mythos-5 families including the 5.2 point releases that joined the list between the 2026-11-08 and 2026-11-15 reads (the first movement since Haiku 5.5 on 2026-10-08), the 5.1 variants, Opus 4.5 through 5.5, Sonnet 4.5 through 5.5, and Haiku 4.5 and 5.5, on the Claude API, Amazon Bedrock, AWS, Google Cloud (the docs' platform metadata now splitting it into Anthropic-managed and Google-managed entries), and Microsoft Foundry, and the earlier note limiting Foundry to Anthropic-hosted deployments is gone from the docs.
 Independent tooling tracked it immediately: Simon Willison's llm-anthropic plugin added support within a day of the beta and kept the tool-call workaround for older models.
 
 ## Strengths
@@ -79,6 +79,8 @@ Not for schemas that lean on numeric constraints, recursion, or dozens of option
 - 2026-11-15 - Rotation re-verification: all five cited URLs re-fetched and live, and the supported-model list grew from seventeen to nineteen with the fable-5-2 and mythos-5-2 point releases joining (the first movement since Haiku 5.5 on 2026-10-08); the docs' platform metadata now lists Claude Platform on AWS and splits Google Cloud into Anthropic-managed and Google-managed entries; the schema subset, complexity limits, enum-capitalization caveat, and the tool-use token table (286 for Opus 5 and 5.5, 675 for Opus 4.7, auto) all unchanged.
 
 - 2026-12-09 - Rotation re-verification: all five cited URLs re-fetched and live, and the supported-model list dropped from nineteen to eighteen with the Mythos Preview tier gone from the page (its name and model-overview link both absent from the raw page read, the remaining names and slugs matching the 2026-11-15 composition, seventeen by overview link plus Sonnet 4.5 by text); the tool-use token table still reading 286 for Opus 5 and 5.5 and 675 for Opus 4.7 with auto.
+
+- 2026-12-14 - Rotation re-verification: all five cited URLs re-fetched and live, the structured-outputs page read through its markdown endpoint with the supported-model list unchanged at eighteen (the table's seventeen slugs matching the 2026-12-09 composition, Sonnet 4.5 still text-only, no Mythos Preview tier), the tool-use overview's token table still reading 286 for Opus 5 and 5.5 and 675 for Opus 4.7 with auto, and the launch blog and Willison post holding; nothing else changed.
 
 ## See also
 

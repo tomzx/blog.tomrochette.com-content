@@ -1,7 +1,7 @@
 ---
 title: OpenAI Structured Outputs
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, structured-outputs, openai, json-schema]
 readability: 3
@@ -46,7 +46,7 @@ Independent tooling built on it (SDK parse helpers, LLM schema layers) has been 
 ## Pricing
 
 **No separate line item for the feature.**
-Requests bill at the chosen model's token rates; for example gpt-6-luna lists at $0.10/1M input and $0.50/1M output (standard tier) as of 2026-12-09 (re-read unchanged from 2026-09-26).
+Requests bill at the chosen model's token rates; for example gpt-6-luna lists at $0.10/1M input and $0.50/1M output (standard tier) as of 2026-12-14 (re-read unchanged from 2026-09-26).
 Batch API use cuts those rates by 50% for offline extraction jobs.
 
 ## Price history
@@ -84,6 +84,8 @@ Not for schemas that genuinely need numeric ranges, pervasive optional keys, or 
 - 2026-11-15 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6-astra and carrying the Ruby Sorbet helper, the pricing page re-read with gpt-6-luna unchanged at $0.10/$0.50 standard (Batch at half price; the table now also carries Fast and Ultrafast tier rows for the same model), and the cookbook, DevDay report, and Willison post holding; no claims changed.
 
 - 2026-12-09 - Rotation re-verification: all six references re-fetched and live, the guide still carrying gpt-6-astra (raw-page grep), the pricing page re-read with gpt-6-luna unchanged at $0.10/$0.50 standard and $0.05/$0.25 Batch (read from the page's embedded price arrays), and the DevDay report and Willison post holding; no claims changed.
+
+- 2026-12-14 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6-astra (raw-page grep, six hits), the pricing page re-read with gpt-6-luna unchanged at $0.10/$0.50 standard and $0.05/$0.25 Batch (the Fast tier row reading $0.20/$1.00), and the DevDay report and Willison post holding; no claims changed.
 
 ## See also
 
