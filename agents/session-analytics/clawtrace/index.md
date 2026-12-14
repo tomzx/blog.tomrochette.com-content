@@ -1,7 +1,7 @@
 ---
 title: ClawTrace
 created: 2026-09-27
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, observability, openclaw, cost-tracking]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who needs traces to stay local, multi-harness coverage, or a self
 - 2026-11-14 - Rotation re-verification: all eight cited URLs re-fetched and live; repository state (forks 11, 3 open issues, pushed 2026-08-15, not archived), the npm plugin (still 0.1.23), the credit packages and rates (100 free credits, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day), the eight-hook README, the product and billing pages, the paper, and the 1-point Show HN all unchanged.
 - 2026-11-22 - Rotation re-verification: all eight cited URLs re-fetched and live; repository state (forks 11, 3 open issues, pushed 2026-08-15, not archived), the npm plugin (still 0.1.23), the credit packages and rates re-read from the billing page (100 free credits, storage 1.35 credits/MB/day), the eight-hook README, the product and billing pages, the paper, and the 1-point Show HN all unchanged.
 - 2026-12-09 - Rotation re-verification: all eight cited URLs re-fetched and live; repository state (forks 11 to 12, 3 open issues, pushed 2026-08-15, not archived), the npm plugin (still 0.1.23), the credit packages and rates re-read from the billing page (100 free credits, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day), the eight-hook README, the product and billing pages, the paper, and the 1-point Show HN all unchanged.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (forks 12, 3 open issues, pushed 2026-08-15, not archived) and the billing page's credit packages and rates unchanged (100 free credits, storage 1.35 credits/MB/day).
 
 ## See also
 

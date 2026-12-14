@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
 
 ## Status
 
-Young: 3,971 stars (the dated baseline), 318 forks, 57 open issues, created 2026-02-07, pushed 2026-11-28, as of 2026-12-09.
+Young: 3,971 stars (the dated baseline), 317 forks, 55 open issues, created 2026-02-07, pushed 2026-11-28, as of 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-01 - Handoff re-verification: the default branch moved for the first time since 2026-09-26 with two pull requests merged 2026-11-28 (the Agent tool read as a subagent spawn after Claude Code 2.1.63 renamed Task, and the test scripts repaired), the release line still quiet at v0.5.0 (2026-05-13), forks 311 to 318, open issues 61 to 57, every cited URL re-fetched and live.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live (the chart URL answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved); no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; forks and open issues unchanged at 318 and 57; the docs site still lists a $0 offer.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; forks and open issues unchanged at 318 and 57; the docs site's structured-data offer still $0.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; the docs site's structured-data offer still $0; forks 318 to 317, open issues 57 to 55.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The repository is a monorepo created by ryoppippi (the project moved from his pe
 ## Status
 
 **The most-installed tool in this category by an order of magnitude, and until today the only one this section had never profiled.**
-About 19k stars (19,001) as of 2026-11-01 and 973 forks, created 2025-05-29, pushed 2026-12-12 (GitHub API, stars keep their earlier fetch date).
+About 19k stars (19,001) as of 2026-11-01 and 974 forks, created 2025-05-29, pushed 2026-12-14 (GitHub API, stars keep their earlier fetch date).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ccusage/ccusage&type=date&theme=dark&legend=top-left" />
@@ -103,6 +103,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-10 - Recorded v20.1.3 (2026-12-09, published 12:10 UTC: Codex JSON token usage broken down by recorded service tier, the item recorded unreleased on 2026-12-03, and the stats site showing npm, Homebrew, and conda-forge downloads); pushes after it carry only dependency bumps, CI, and pricing snapshots; forks 961 to 969, open issues 25, the pushed date moved to 2026-12-10.
 - 2026-12-11 - Volatile re-verification: pushes since 2026-12-10 carry only dependency bumps, CI, and pricing snapshots (models.dev and LiteLLM snapshots refreshed); forks 969 to 972, open issues 25 to 27, the pushed date moved to 2026-12-11.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live; no release after v20.1.3 and npm latest unchanged at 20.1.3, with the 2026-12-11 and 12-12 default-branch pushes the routine pricing-snapshot (models.dev and LiteLLM) and dependency updates the Status already describes; trailing-month downloads refreshed (1,008,366 to 1,043,837, window 2026-11-12 to 2026-12-11, claude-mem re-read at 774,034 so the multiplier moved from about 1.5 to about 1.3 times); the telemetry dashboard re-read at 18,279 daily active environments for 2026-12-11 with 40,894 weekly and 66,244 monthly distinct installation IDs (aggregated 2026-12-12 00:15 UTC); forks 972 to 973, open issues 27 to 26, the pushed date moved to 2026-12-12.
+- 2026-12-14 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged, with the 2026-12-13 and 12-14 default-branch pushes again the routine pricing-snapshot (models.dev) and dependency updates; trailing-month downloads refreshed (1,043,837 to 914,488, window 2026-11-14 to 2026-12-13, claude-mem re-read at 782,164 so the multiplier moved from about 1.3 to about 1.2 times); forks 973 to 974, open issues 26 to 30, the pushed date moved to 2026-12-14.
 
 ## See also
 

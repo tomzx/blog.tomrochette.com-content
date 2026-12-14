@@ -1,7 +1,7 @@
 ---
 title: AgentTrace
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, tui, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by an independent developer (luoyuctl) under MIT.
 
 ## Status
 
-Young and active: 143 stars (the dated baseline), 10 forks, 4 open issues, created 2026-05-01, last pushed 2026-12-13, latest release v0.11.0 on 2026-12-13 after v0.10.1 on 2026-10-05 (v0.10.0 and v0.9.1 on 2026-10-04), as of 2026-12-13.
+Young and active: 143 stars (the dated baseline), 10 forks, 4 open issues, created 2026-05-01, last pushed 2026-12-14, latest release v0.11.0 on 2026-12-13 after v0.10.1 on 2026-10-05 (v0.10.0 and v0.9.1 on 2026-10-04), as of 2026-12-14.
 v0.11.0 (2026-12-13) shipped the three commits that sat unreleased since 2026-10-05 and 10-06 (the parser cache-count clamp, the install.ps1 AGENTTRACE_VERSION pinning fixes, and the ureq 3 dependency migration) and rebuilt the analytics core: per-event multi-model accounting with a per-model token and spend breakdown in `Metrics.model_usage` and the dominant model selected by highest spend, the provider preserved only when reported or prefixed and never guessed, machine-readable `pricing_match_status` beside `PricingCoverage.unpriced_models`, 1-hour cache-write pricing and a 2026 model catalog, a diagnostics, waste, security, and governance pass over the report engine, and a refactored Explorer TUI, with the session cache rebuilt at schema 28; npm still distributes 0.10.1 as of 2026-12-13.
 
 <picture>
@@ -88,6 +88,7 @@ Not for live observation, transcript search, or line-level provenance.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.10.1 and no default-branch commit since 2026-10-06, the 2026-11-23 and 11-30 pushes each a dependabot branch opened and deleted off main per the pushed-at ruling; npm still at 0.10.1, the Hacker News search still empty, and the README coverage list still thirteen named formats; corrected the Strengths install list, which still named winget after v0.10.0 dropped it; forks and open issues unchanged at 9 and 5.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.10.1 and no default-branch commit since 2026-10-06, npm still at 0.10.1, and the empty Hacker News footprint unchanged; forks 9 to 10 and open issues unchanged at 5.
 - 2026-12-13 - Recorded v0.11.0 (2026-12-13: the three commits unreleased since 2026-10-05 and 10-06 shipped, per-event multi-model accounting with a per-model token and spend breakdown and the provider preserved only when reported or prefixed, machine-readable `pricing_match_status` beside `PricingCoverage.unpriced_models`, 1-hour cache-write pricing with a 2026 model catalog, a diagnostics, waste, security, and governance pass, and a refactored Explorer TUI, session cache rebuilt at schema 28); the no-provenance Caution qualified as line-level only, the governance Strength gained the machine-readable pricing coverage, every cited URL re-fetched and live with the README coverage list still about 13 named formats, repository counts refreshed (open issues 5 to 4), and npm still at 0.10.1.
+- 2026-12-14 - Volatile re-verification: no release after v0.11.0 and no default-branch commit after it, the 2026-12-14 push landing off the default branch; npm still distributes 0.10.1; open issues 4 to 3, forks unchanged at 10, the pushed date moved to 2026-12-14.
 
 ## See also
 
@@ -104,5 +105,5 @@ Not for live observation, transcript search, or line-level provenance.
 - https://raw.githubusercontent.com/luoyuctl/agenttrace/master/docs/ROADMAP.md - the local-first scope and explicit non-goals (moved from the repository root) (re-fetched 2026-12-13)
 - https://api.github.com/repos/luoyuctl/agenttrace - 143 stars (the dated baseline), 10 forks, 4 open issues, counts re-read 2026-12-13
 - https://api.github.com/repos/luoyuctl/agenttrace/releases - the v0.11.0 release on 2026-12-13, the v0.9.0 release date, v0.9.1 and v0.10.0 on 2026-10-04, and v0.10.1 on 2026-10-05 (re-fetched 2026-12-13)
-- https://registry.npmjs.org/@zack78/agenttrace - the npm package, latest 0.10.1, v0.11.0 not yet published there (re-verified 2026-12-13)
+- https://registry.npmjs.org/@zack78/agenttrace - the npm package, latest 0.10.1, v0.11.0 not yet published there (re-verified 2026-12-14)
 - https://hn.algolia.com/api/v1/search?query=luoyuctl - the empty Hacker News footprint behind the thin-community claim (re-fetched 2026-12-13)

@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Kenn Software LLC; install via curl script, Homebrew cask, desktop build
 
 ## Status
 
-Young and active: 6,094 stars (the dated baseline), 704 forks, 125 open issues and PRs re-read 2026-12-11, created 2026-02-19.
+Young and active: 6,094 stars (the dated baseline), 677 forks, 124 open issues and PRs re-read 2026-12-14, created 2026-02-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/agentsview&type=date&theme=dark&legend=top-left" />
@@ -110,6 +110,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-09 - Volatile re-verification: no release after v0.50.0, with the unreleased wave growing through 2026-12-09 (authoritative watcher sync causes, archived Pi sessions resumed in a chosen checkout, the per-request cost OpenCode v2 records kept, recurring tool failures grouped in the Friction Log, renamed repository remotes reconciled across snapshots, touches, and exports, .dat ChatGPT uploads restored on re-import, gemini-3.1-pro priced, and session titles rendered as inline Markdown with agent logos); the README's Supported Agents table re-counted at 75 rows with Freebuff Desktop the new row, moving the definition, the What it is line, the matrix cell, and the category index one-liner; forks 695 to 703, open issues and PRs 141 to 125, the pushed date moved to 2026-12-09.
 - 2026-12-10 - Recorded v0.51.0 (2026-12-09, published 20:01 UTC after the morning pass: Codex reconnect-retry inspection through `agentsview session retries`, cross-machine `agentsview session materialize` extended to Pi sessions, Recall extraction scoped per project, Hermes raw backfill and watch in hosted archives, and the read-only `replica pg raw-parity` check); the unreleased wave after it growing through 2026-12-10 (hosted raw capture run in the daemon, filter chips showing picked values alone, plain-text button labels aligned with label buttons); the README's Supported Agents table re-counted at 75 rows, unchanged with Hermes Agent already among them; forks 703 to 704, open issues and PRs 125 to 127, the pushed date moved to 2026-12-10.
 - 2026-12-11 - Volatile re-verification: no release after v0.51.0 with the unreleased wave growing through 2026-12-11 (retained and directory originals materialized, PowerShell resume commands copied for Windows folders, and Trae draft chats no longer failing every sync pass, beside Go toolchain and dependency updates); the README's Supported Agents table re-counted at 75 rows, unchanged; forks unchanged at 704, open issues and PRs 127 to 125, the pushed date moved to 2026-12-11.
+- 2026-12-14 - Volatile re-verification: no release after v0.51.0 with the unreleased wave growing through 2026-12-14 (a search performance wave answering common-word and all-words content searches in seconds with the tier scan skipped for low-match words, the sidebar's first session page faster on large archives, a startup test holding the watcher until restart sync completes, and a sync fix keeping project paths for symlinked checkouts); the README's Supported Agents table re-counted at 75 rows, unchanged; forks 704 to 677, open issues and PRs 125 to 124, the pushed date moved to 2026-12-14.
 
 ## See also
 

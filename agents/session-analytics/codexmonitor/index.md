@@ -1,7 +1,7 @@
 ---
 title: CodexMonitor
 created: 2026-10-23
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, codex, desktop]
 readability: 3
@@ -24,7 +24,7 @@ Made by Thomas Ricouard (Dimillian), an independent developer, under MIT; the si
 
 ## Status
 
-Dormant: 4,348 stars (the dated baseline), 415 forks, 93 open issues, created 2026-01-11, last commit 2026-03-26, latest release v0.7.67 on 2026-03-24 (a 0.7.68 version bump landed in the repository the same day and was never released), as of 2026-12-09.
+Dormant: 4,348 stars (the dated baseline), 415 forks, 93 open issues, created 2026-01-11, last commit 2026-03-26, latest release v0.7.67 on 2026-03-24 (a 0.7.68 version bump landed in the repository the same day and was never released), as of 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Dimillian/CodexMonitor&type=date&theme=dark&legend=top-left" />
@@ -73,6 +73,7 @@ Its dormancy is the data point: vendor surfaces absorb third-party command cente
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live; dormancy unchanged (last commit 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased, the near-twin HN thread and beta disclaimer unchanged) and now stretching to nearly eight months, with the thesis and caution moved with it; forks refreshed 417 to 418 and open issues 94 to 95.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased, the near-twin HN thread and beta disclaimer unchanged); forks refreshed 418 to 421 and open issues 95 to 94.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased, the near-twin HN thread and beta disclaimer unchanged) and now stretching to nearly nine months, with the thesis and caution moved with it; forks 421 to 415 and open issues 94 to 93.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased); forks and open issues unchanged at 415 and 93.
 
 ## See also
 

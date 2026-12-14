@@ -1,7 +1,7 @@
 ---
 title: "Session Analytics Feature Matrix"
 created: 2026-08-30
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, llm=glm-5.4, comparison, session-analytics, observability, token-usage]
 readability: 3
@@ -63,7 +63,7 @@ The two hold the thinnest adoption figures in the category (734 trailing-month a
 
 **claude-replay adds the output format the rest of the category never produces**: a single dependency-free HTML file you can email, host, or embed, compiled from seven harnesses' transcripts with secret redaction applied, which makes it the only member whose reader is someone who never installed the tool, and its ledger cells (cost, search, provenance) are empty by design rather than by gap.
 
-**Breadth of coverage is now a contested race at the top**: Tokscale's declared table reached 68 named clients as of 2026-12-08 (65 released in v4.24.0 and three more in v4.25.0), past agentsview's roughly 60 supported sources, with Token Monitor's 55 named, TokenTracker's 51-row table (its headline still reading 48), CodeBurn's claimed 42, ctx's 40, ccusage's 20, Memex's 19, AgentTrace's 13, AgentMeasure's two harnesses, git-ai's 14 named agents, Coucou's eleven named agents, ax's six, claude-devtools' single harness, the two harnesses agents-observe covers, the three Claude Code Agent Monitor watches, the one each that ClawTrace hooks and CodexMonitor drives, Agent-Causality's two adapters, or NovaFabric's any-command capture, which matters because most practitioners now run two or three harnesses at once.
+**Breadth of coverage is now a contested race at the top**: Tokscale's declared table reached 68 named clients as of 2026-12-08 (65 released in v4.24.0 and three more in v4.25.0), past agentsview's roughly 60 supported sources, with Token Monitor's 55 named, TokenTracker's 51-row table (its headline still reading 48), CodeBurn's claimed 42, ctx's 41, ccusage's 20, Memex's 19, AgentTrace's 13, AgentMeasure's two harnesses, git-ai's 14 named agents, Coucou's eleven named agents, ax's six, claude-devtools' single harness, the two harnesses agents-observe covers, the three Claude Code Agent Monitor watches, the one each that ClawTrace hooks and CodexMonitor drives, Agent-Causality's two adapters, or NovaFabric's any-command capture, which matters because most practitioners now run two or three harnesses at once.
 Agent Analytics is agent-agnostic by design, since any agent that can call HTTP is a client.
 ctx's moat is different: agent-facing retrieval, where the consumer of the search is your next session rather than you.
 
@@ -157,6 +157,7 @@ ctx's moat is different: agent-facing retrieval, where the consumer of the searc
 - 2026-12-08 - Tokscale's v4.25.0 (2026-12-08) released Empryo, Devin Cloud, and Factory Cloud, so the choosing prose reads 68 named clients all released; the Tokscale column's cells otherwise unchanged.
 - 2026-12-10 - Repaired the separator row, which a prior membership edit left with two doubled pipes and 29 cells against the header's 31, breaking GFM table rendering; every body row already carried the header's cell count, and no cell contents moved.
 - 2026-12-13 - The TokenTracker Kind and agents-covered cells and the founding-question and breadth prose moved to the README detection table's 51 rows (the headline still reading 48, the GitHub description still 31), the AgentTrace Kind cell gained the per-event multi-model accounting and machine-readable pricing coverage of v0.11.0 (2026-12-13), and the Token Monitor Deployment cell gained the installer-only Windows releases of v0.109.0, all traced to the same-day member passes; no columns added or removed.
+- 2026-12-14 - The breadth prose's ctx count moved from 40 to the 41 named harness rows the 2026-12-09 supported-agents page recount produced, a qualifier that pass missed; no cell contents changed and no columns added or removed.
 
 ## See also
 

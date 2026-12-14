@@ -1,7 +1,7 @@
 ---
 title: CodeBurn
 created: 2026-10-05
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by AgentSeal (the repository moved from the AgentSeal org to getagentseal, 
 
 ## Status
 
-Young and fast: 11,377 stars (the dated baseline), 938 forks, 68 open issues and PRs, created 2026-04-13, pushed 2026-12-11 (GitHub API, read through the authenticated API).
+Young and fast: 11,377 stars (the dated baseline), 938 forks, 59 open issues and PRs, created 2026-04-13, pushed 2026-12-14 (GitHub API, read through the authenticated API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getagentseal/codeburn&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 - 2026-12-08 - Volatile re-verification: no release after v0.9.28 and npm still at 0.9.28, with twelve commits landing unreleased on 2026-12-08 (the Cursor Grok Bot quota unlock, `share --host`, the Copilot compaction double count, Antigravity Orca session folders, slash-command skills counted, the Menubar `agy -p /usage` fallback, Codex cache cleanup, a bundled price-list refresh, and GNOME Shell 51 and picker fixes); npm 41,448 downloads from 2026-11-07 to 2026-12-07 against 42,796 the prior window; forks 922 to 929, open issues and PRs 42 to 57, the pushed date moved to 2026-12-08.
 - 2026-12-10 - Volatile re-verification: no release after v0.9.28 and no default-branch commit after 2026-12-08, the 2026-12-10 push landing off the default branch; forks 929 to 934, open issues and PRs 57 to 61, the pushed date moved to 2026-12-10.
 - 2026-12-11 - Volatile re-verification: no release after v0.9.28 with the unreleased wave growing through 2026-12-11 (the quota-accounts merge, agy's process tree ended only while it runs with its start moved to the home folder, Antigravity projects from step folders with failed prompts as turns, cancelled runs, and command result sizes, and Windows temp-folder cleanup tests); the default branch's newest commit moved to 2026-12-11; forks 934 to 938, open issues and PRs 61 to 68, the pushed date moved to 2026-12-11.
+- 2026-12-14 - Volatile re-verification: no release after desktop-v0.9.28 with the unreleased wave growing through 2026-12-14 (a price-setting fix reaching speed and thinking ids in every spelling with the estimated mark following the billed tier, OpenCode and Kilo Code session totals kept when a recovered total sits beside existing calls and blocked only when the repeated turn's counted copy recorded usage, sessions keeping totals when turns hold parts without usage, menubar refreshes and Connect keeping the generation they started with, Cursor and Grok Bot reading, prompting, storing, and sending nothing after Disconnect, and Codex direct effort value with one adoption retry); forks unchanged at 938, open issues and PRs 68 to 59, the pushed date moved to 2026-12-14.
 
 ## See also
 
