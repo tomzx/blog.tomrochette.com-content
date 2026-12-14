@@ -3,7 +3,7 @@ category: control-planes
 generated: 2026-12-14
 mapped_sources:
   - repo: agentrust-io/awesome-ai-governance
-    last_checked: 2026-12-13
+    last_checked: 2026-12-14
 # 40 most recent digest lines here (224 older ones stay in agents/standing-decisions.md; grep it for control-planes or a member slug before deciding)
 digest_lines:
   - "- 2026-12-12 | control-planes | a sibling repository a note cites moves on its own release feed invisible to the subject's signals, so rotation re-reads the cited registries rather than trusting the worklist's release feed | cordum's cap-sdk-python and cap-sdk-node moved 2.17.0 to 2.19.0 on 2026-11-29, caught by the 2026-12-12 rotation's registry re-read four months after the note's 2.17.0 baseline"

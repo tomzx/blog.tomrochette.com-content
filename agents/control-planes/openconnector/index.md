@@ -1,7 +1,7 @@
 ---
 title: OpenConnector
 created: 2026-12-01
-updated: 2026-12-13
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agent-governance, auth-gateway, mcp, integration, access-control]
 readability: 3
@@ -22,7 +22,7 @@ The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, 
 
 ## Status
 
-Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 4 open issues and pull requests as of 2026-12-13 (3 issues and 1 pull request by the search API, after 6 on 2026-12-12, 4 on 2026-12-11, 5 on 2026-12-10 and 9 on 2026-12-09), and the default branch's newest commit on 2026-12-13 (a SerpWiz provider addition, #1090, beside fixes accepting a scheme-less Convex deployment host, #1093, stripping an upper or mixed-case scheme from the Unipile DSN, #1092, and reading a mixed-case Workable subdomain or URL as the same account, #1091, after the 2026-12-12 Atlara provider addition, #1086, and the 2026-12-11 Meshy provider addition, #1079), with the release train holding at v1.11.0 (2026-11-27).
+Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 5 open issues and pull requests as of 2026-12-14 (2 issues and 3 pull requests by the search API, after 4 on 2026-12-13, 6 on 2026-12-12, 4 on 2026-12-11 and 5 on 2026-12-10), and the default branch's newest commit on 2026-12-14 (read-only Nextcloud access over WebDAV and OCS, #1095, and Fusion API Doubao TTS with API-key error refinements, #1106, after the 2026-12-13 SerpWiz provider addition (#1090) and the scheme-less-Convex, Unipile-scheme, and Workable-subdomain fixes (#1093, #1092, #1091), after the 2026-12-12 Atlara provider addition, #1086, and the 2026-12-11 Meshy provider addition, #1079), with the release train holding at v1.11.0 (2026-11-27).
 v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
 The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
 

@@ -1,7 +1,7 @@
 ---
 title: Veto
 created: 2026-09-27
-updated: 2026-12-10
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-authorization, policy-enforcement, tool-calls, human-in-the-loop, open-source]
 readability: 3
@@ -34,7 +34,7 @@ The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), stil
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PlawIO/veto&type=date&legend=top-left" />
 </picture>
 
-The website, docs, and pricing pages remain live with plan prices unchanged (re-verified 2026-12-10), and the company markets to agent vendors and regulated buyers, so the commercial product is clearly alive while the public source has shipped nothing new yet.
+The website, docs, and pricing pages remain live with plan prices unchanged (re-verified 2026-12-14), and the company markets to agent vendors and regulated buyers, so the commercial product is clearly alive while the public source has shipped nothing new yet.
 **The public footprint is small: a Hacker News search for Veto returns nothing relevant, and the starred count is in the low tens, so adoption evidence comes from the product surfaces rather than the community.**
 One operational wrinkle the README states plainly: Plaw does not yet control the unscoped `veto` npm name, so installs use the `veto-cli` package form until the transfer completes.
 
@@ -57,7 +57,7 @@ One operational wrinkle the README states plainly: Plaw does not yet control the
 Developer is $0 per month with 5,000 action checks, 7 days of decision records, and no credit card; the Apache-2.0 local engine is included.
 Hosted is $299 per month for 100,000 checks, $0.75 per 1,000 checks above plan, 90 days of records, and unlimited seats and reviewers.
 Enterprise is custom, covering cloud, BYOC, on-prem, or isolated networks with HIPAA BAA, SSO, SCIM, and SLAs.
-Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Guard $1,500, Agent Refund Policy Pack $2,000, AI Act Article 50 Ready $750), a done-for-you services motion first recorded 2026-10-25, and the Hosted card now carries a three-button volume selector at $299 (selected), $1,499, and $3,999, with the check volumes for the two higher buttons unstated in the page's static HTML (re-verified 2026-12-10).
+Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Guard $1,500, Agent Refund Policy Pack $2,000, AI Act Article 50 Ready $750), a done-for-you services motion first recorded 2026-10-25, and the Hosted card now carries a three-button volume selector at $299 (selected), $1,499, and $3,999, with the check volumes for the two higher buttons unstated in the page's static HTML (re-verified 2026-12-14).
 
 ## Price history
 
@@ -91,6 +91,7 @@ Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Gu
 - 2026-11-20 - Full rotation re-verification: every cited URL re-fetched and live (the product and pricing pages, the docs redirect target, the repository and releases APIs), the plan prices, policy packs, and the Hosted volume selector unchanged, the repository unchanged (14 stars, 2 forks, 2 open issues, no push past 2026-11-03, no new tag past veto-sdk@2.9.3), and the README's adapter matrix, npm-name caveat, and EU AI Pact claim confirmed; no drift.
 - 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and live (the two chart URLs 200 on a solo retry), the plan prices, policy packs, and Hosted volume selector unchanged, the README's adapter matrix, npm-name caveat, and BYOC boundary plus the docs' approval-binding and offline-receipt statements confirmed, and the repository quiet with no new tag past veto-sdk@2.9.3; the open-item count corrected to 2 open pull requests (257 and 261) and no open issues, since GitHub's count includes pull requests, and the 2026-11-03 push read as the open CI pull request off the default branch, whose newest commit stays 2026-10-30.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the plan prices, policy packs, and Hosted volume selector re-read in the raw HTML and unchanged ($0, $299, $1,499, $3,999, $0.75 overage, the three packs at $1,500, $2,000, and $750 on the home page), and the repository quiet with no push past 2026-11-03 and no new tag past veto-sdk@2.9.3; no drift.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the plan prices re-read in the raw HTML unchanged ($0, $299, $1,499, and $3,999 behind the same JSX comment splits, the $0.75 overage and the 5,000-check free cap present); the repository quiet with no push past 2026-11-03 and no new tag past veto-sdk@2.9.3, and the HN search still returning nothing relevant; no drift.
 
 ## See also
 

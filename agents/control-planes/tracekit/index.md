@@ -1,7 +1,7 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2026-12-11
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The project is ten weeks old at this read (repository created 2026-09-26) from C
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 99 open issues and pull requests (86 issues and 13 pull requests by the search API) and the default branch's newest commit on 2026-12-11 as of 2026-12-11 (a postmortem account of a run that ended without finishing, after the workspace-head recording extended to Codex, Cursor, Gemini CLI, OpenCode, Kilo Code, and Copilot CLI, the yamlmini boolean reading, #1433, plain words replacing jargon in the run review's cross-check, reasoning, and unchecked-lines views, #1279, the graded proof card for a pull request that the reviewer's CI verifies on its own, #1355, and the 2026-12-04 TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
+Active and very young: 138 stars and 9 forks as of 2026-10-28, with 102 open issues and pull requests (86 issues and 16 pull requests by the search API) and the default branch's newest commit on 2026-12-11 as of 2026-12-14 (a postmortem account of a run that ended without finishing, after the workspace-head recording extended to Codex, Cursor, Gemini CLI, OpenCode, Kilo Code, and Copilot CLI, the yamlmini boolean reading, #1433, plain words replacing jargon in the run review's cross-check, reasoning, and unchecked-lines views, #1279, the graded proof card for a pull request that the reviewer's CI verifies on its own, #1355, and the 2026-12-04 TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 - 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and live (the README's proof line, now 1,191 of 1,191 harmful calls stopped with one false alarm in 1,066 where the first read had 699 of 699, and its placement table, the witnesses wiki still marked experimental, the arXiv paper, PyPI, the api.github.com URLs read through the authenticated API, and the HN search still returning only the unrelated 2011 JavaScript library and the same-named 2026 tool), v1.8.1 (2026-11-28) confirmed on the releases page with PyPI at 1.8.1 in step, and the post-1.8.1 default-branch commits unreleased (notices by Discord and email, tracekit cost by agent or person, a tracekit proof summary for a pull request, experimental OpenClaw support, a resident hook helper at about 60 ms a call, and recording while the signer is down, 2026-11-29 to 2026-12-03); the counters refreshed (68 open issues and pull requests, main's newest commit 2026-12-03), and the stale five-weeks-old age in What it is and Cautions corrected to ten weeks.
 - 2026-12-07 - No release past v1.8.2; the default branch pushed 2026-12-07 with a graded proof card for a pull request that the reviewer's CI verifies on its own (#1355) and the open counters moved to 87 issues and pull requests, 70 of them issues.
 - 2026-12-11 - No release past v1.8.2; the default branch pushed 2026-12-11 with a postmortem account of a run that ended without finishing and the workspace-head recording extended to Codex, Cursor, Gemini CLI, OpenCode, Kilo Code, and Copilot CLI; the counters refreshed (99 open issues and pull requests, 86 of them issues), and the README proof line re-read unchanged at 1,191 of 1,191 harmful calls stopped with one false alarm in 1,066.
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (the repository, releases, and PyPI APIs, the docs wiki, the arXiv paper, and the HN search); v1.8.2 (2026-12-03) still the latest release with tracekit-ai verified in step at 1.8.2 on PyPI and the default branch's newest commit on 2026-12-11, the README proof figures re-read unchanged (1,191 of 1,191 harmful calls stopped with one false alarm in 1,066, 8 of 8 tamper attacks caught); the counters refreshed (86 open issues and 16 open pull requests as of 2026-12-14); no drift beyond the counters.
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 - https://github.com/Cygnux-Labs/Tracekit - README: design, signer-placement table, boundary table, standards, proof tables
 - https://api.github.com/repos/Cygnux-Labs/Tracekit - stars, forks, issues, creation and push dates as of 2026-10-21
 - https://api.github.com/repos/Cygnux-Labs/Tracekit/releases - v1.5.0 (2026-10-28) and the release train
-- https://pypi.org/pypi/tracekit-ai/json - tracekit-ai 1.6.0, Beta
+- https://pypi.org/pypi/tracekit-ai/json - tracekit-ai 1.8.2, the SDK package in step with the v1.8.2 release
 - https://arxiv.org/abs/2609.35659 - the project's own paper: the design, the 21 experiments, and the blind-pool tripwire concession
 - https://github.com/Cygnux-Labs/Tracekit/wiki/Witnesses - checkpoint mechanics, the per-witness trust model, and the experimental status
 - https://github.com/agentrust-io/awesome-ai-governance - the listing that surfaced it (Agent Action Records, added 2026-10-19)
