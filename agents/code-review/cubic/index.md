@@ -1,7 +1,7 @@
 ---
 title: cubic
 created: 2026-11-21
-updated: 2026-12-09
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -26,7 +26,7 @@ It is proprietary SaaS from cubic (YC Spring 2025, London, six people at the acq
 **Acquired and absorbed: Cohere bought cubic on November 13, 2026, terms undisclosed, its fourth acquisition of the year.**
 Cohere's announcement says the team establishes Cohere's secure coding vertical, that the review agents "consistently ranked among the strongest performers on code review benchmarks", and that the product was built for on-premises and air-gapped enterprise deployments; cubic's own post promises the product keeps running and stays fully supported.
 The product has no public repository to chart, so adoption reads from customers and benchmarks: Cal.com, n8n, Legora, Resend, and Cal.com appear on its surfaces, and GitHub's ReviewBench included it among the commercial entries GitHub pre-ran itself (a June 2026 test date, per The New Stack).
-The Hacker News footprint on the acquisition is zero threads (Algolia search, 2026-11-21, re-queried 2026-11-29 and 2026-12-09, each time with only two unrelated stories returned), so the deal's coverage lives in BetaKit, Dealroom, Seeking Alpha, and trade press, not community debate.
+The Hacker News footprint on the acquisition is zero threads (Algolia search, 2026-11-21, re-queried 2026-11-29, 2026-12-09, and 2026-12-14, each time with only two unrelated stories returned), so the deal's coverage lives in BetaKit, Dealroom, Seeking Alpha, and trade press, not community debate.
 
 ## Strengths
 
@@ -46,7 +46,7 @@ The Hacker News footprint on the acquisition is zero threads (Algolia search, 20
 
 ## Pricing
 
-**Per-seat SaaS with a free trial, as of 2026-12-09.**
+**Per-seat SaaS with a free trial, as of 2026-12-14.**
 Team is $40 per developer per month billed monthly with a minus-20-percent yearly rate, covering 40,000 reviewed lines per developer, auto-fix, five custom review agents, auto-approvals, and five private wikis.
 Pro is $99 monthly at the same yearly discount, with 80,000 lines, ten custom review agents, codebase scans for three repos, Confluence and MCP integrations, and premium support.
 Max is $200 monthly with twice the review allowance.
@@ -75,6 +75,8 @@ My disagreeable take: cubic is the first reviewer in this category acquired for 
 - 2026-11-21 - Created after the 2026-11-21 dedicated-list search surfaced the Cohere acquisition and reopened the 2026-08-30 weak-tail rejection on traction; twelve sources fetched this run, including the zero-thread HN acquisition search as the community-footprint signal.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live, with BetaKit now answering a plain fetch (its 2026-11-21 403 lifted); prices unchanged (Team $40, Pro $99, Max $200 per developer per month billed monthly, minus 20 percent yearly) and the Martian benchmark table, the Cohere announcement, the YC record, and the closed cal.com launch pull request all standing unchanged; the HN acquisition search returned two unrelated stories and still no cubic or Cohere thread.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live and the claim-bearing pages re-read, prices unchanged (Team $40, Pro $99, Max $200 per developer per month, the 40,000 and 80,000 line allowances standing), the homepage's auto-approve and every-night-at-02:00 scheduled-scan wording carrying the nightly-scan claim, the Cohere announcement, BetaKit, and the critical secnews record standing, and the HN acquisition search still returning only the same two unrelated stories.
+
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; the pricing page re-read unchanged (Team $40, Pro $99, Max $200 monthly with the yearly discount) and the Algolia acquisition search still returning only the two unrelated stories; no factual drift.
 
 ## See also
 

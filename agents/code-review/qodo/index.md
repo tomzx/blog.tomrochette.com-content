@@ -1,7 +1,7 @@
 ---
 title: Qodo
 created: 2026-08-30
-updated: 2026-12-08
+updated: 2026-12-14
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -68,8 +68,8 @@ On Hacker News the reviewer itself never caught fire (best thread 24 points, ite
 ## Pricing
 
 PR-Agent is free under MIT, self-hosted with your own LLM keys.
-The commercial product meters pooled credits: the pricing page reads $0.015 per credit as of 2026-11-29, raised from the $0.012 rate last confirmed on 2026-10-26, with credit packs of 2,000, 4,000, and 16,000 credits replacing the earlier 2,500/5,000/20,000-credit packs, and the vendor's review estimate per pack read about 19, 38, and 152 PR reviews per month as of 2026-11-29 (up from about 14, 29, and 114 as written on 2026-11-24).
-The packs are priced on the page, $30, $60, and $240 per month at the unchanged per-credit rate (displayed since the 2026-11-24 re-fetch, after the page had shown no plan price since 2026-10-06, and still displayed 2026-11-29).
+The commercial product meters pooled credits: the pricing page reads $0.015 per credit as of 2026-12-14, raised from the $0.012 rate last confirmed on 2026-10-26, with credit packs of 2,000, 4,000, and 16,000 credits replacing the earlier 2,500/5,000/20,000-credit packs, and the vendor's review estimate per pack read about 19, 38, and 152 PR reviews per month as of 2026-12-14, the same figures as the 2026-11-29 read (up from about 14, 29, and 114 as written on 2026-11-24).
+The packs are priced on the page, $30, $60, and $240 per month at the unchanged per-credit rate (displayed since the 2026-11-24 re-fetch, after the page had shown no plan price since 2026-10-06, and still displayed 2026-12-14).
 Once the base credits run out, reviews continue as overage at the same per-credit rate under a monthly spending cap you set, per the page's FAQ as of 2026-11-29.
 The two vendor surfaces now agree: the homepage FAQ that still carried the older $0.012 rate with the 2,500/5,000/20,000 packs on 2026-11-24 now lists the $30, $60, and $240 packs at about 19, 38, and 152 PR reviews, matching the pricing page (as of 2026-11-29).
 The page keeps a 14-day free trial with unlimited reviews and credits, no annual commitment on the Pro Team plan, no permanent free tier, and monthly credit expiration, and the Enterprise 30-plus-user boundary recorded on 2026-11-07 no longer appears in its text.
@@ -126,6 +126,8 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live; two dead sources repaired (docs.pr-agent.ai/tools/ answers 404 since the docs moved its command reference under /commands/, which still carries the full command surface and the /help_docs disabling, and the $11M seed post and the Codium-or-Codeium post now redirect to the About page with no funding or branding text, so both cite their Wayback copies of 2026-10-30 and 2025-10-06); the vendor's review estimate per credit pack moved to about 19, 38, and 152 PR reviews per month (from about 14, 29, and 114) and the homepage FAQ now matches the pricing page ($0.015 per credit, $30, $60, and $240 packs) where it had carried $0.012 through 2026-11-24; the homepage HTML no longer carries the install badges; the push and main's latest commit both moved to November 28 (#5177, a dangling-tilde YAML fence fix) with v0.50.0 still the latest release.
 - 2026-12-02 - Volatile re-verification: recorded v0.51.0 (November 30), a breaking release where /improve now runs /review and the suggestions check run is gone, /answer and /auto_review are removed, tool becomes command throughout the configuration, the CLI exits 1 on a failed command, max_model_tokens defaults to 256,000, /review posts inline findings up to 6 with a since-the-last-review summary, and enable_auto_approval works; the push and main's latest commit both moved to November 30 (#5217, a coverage-warnings fix).
 - 2026-12-08 - Volatile re-verification: v0.51.0 (November 30) still the latest release; pushed_at moved to December 7 on side branches with main's latest commit December 5 (#5224, a pyyaml bump); prices re-fetched unchanged ($0.015 per credit, packs at $30, $60, and $240 for 2,000, 4,000, and 16,000 credits).
+
+- 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; the repo unchanged (v0.51.0 the latest release, pushed December 7), and the pricing page re-read unchanged ($0.015 per credit, the $30, $60, and $240 packs, the about 19, 38, and 152 reviews estimate, the packs still displayed); no factual drift.
 
 ## See also
 
