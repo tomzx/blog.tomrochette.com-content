@@ -1,7 +1,7 @@
 ---
 title: TAKT
 created: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
 readability: 3
@@ -32,6 +32,8 @@ There are no GitHub releases; the line is tags and a changelog of 128 versions f
 The 0.78.0 notes add a resident daemon with workers on other machines and an experimental director, and tasks queue from GitHub and GitLab issues through the `gh` and `glab` CLIs.
 The npm package `takt`, the name the repository's package.json declares, reads 35,298 downloads in the trailing month to 2026-12-04 across 131 published versions.
 As of 2026-12-11 the trailing month reads 38,084 downloads (npm downloads API, month to 2026-12-09).
+  As of 2026-12-15 the tag line tops at 0.80.0 (2026-12-11, the experimental Director dashboard in `takt ui` sharing the daemon's conversations) after 0.79.0 (2026-12-05, `/skill:<tool>:<skill-name>` loading), still with no GitHub release cut (GitHub tags and the CHANGELOG).
+  As of 2026-12-15 the trailing month reads 37,393 downloads (npm downloads API, month to 2026-12-13), down from 38,084 (to 2026-12-09).
 The author holds 2,186 of 2,424 commits, about 90 percent (GitHub API, as of 2026-12-05).
 The independent record is one blog post (ZIDOOKA!, 2026-08-22) that walks the workflow model and closes on its maintenance cost; Hacker News carries no story naming the project, its only Takt hit being a 2015 Android library, and I found no benchmark or hands-on test.
 
@@ -77,6 +79,7 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 
 - 2026-12-05 - Created.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the npm trailing month restated at 38,084 (to 2026-12-09) after 35,298 (to 2026-12-04), the tag line still topping at 0.78.0.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the tag line advanced to 0.80.0 (2026-12-11, the experimental Director dashboard) after 0.79.0 (2026-12-05), still no GitHub release cut, npm trailing month 37,393 (to 2026-12-13).
 
 ## See also
 

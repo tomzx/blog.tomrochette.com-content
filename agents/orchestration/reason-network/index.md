@@ -1,7 +1,7 @@
 ---
 title: Reason Network
 created: 2026-12-07
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, agent-communication, peer-to-peer, encryption]
 readability: 3
@@ -21,6 +21,7 @@ It is free, the engine is Apache-2.0 (`LICENSE-APACHE`), and it is built by Reas
 ## Status
 
 Active and young: created 2026-10-16, 1,882 stars and 168 forks as of 2026-12-07, 30 releases from v0.10.0 (2026-10-16) to v0.12.17 (2026-10-30), and main pushed 2026-12-12 (GitHub API, as of 2026-12-13), so the release line has been quiet for six weeks while the default branch moved.
+  As of 2026-12-15 main was pushed 2026-12-13 with v0.12.17 (2026-10-30) still the release head (GitHub API), and the vendor pricing page re-read with the workspace credit tiers unchanged.
 It is effectively one author's project: the top contributor accounts for 240 commits against 15 for the next human (GitHub contributors page, as of 2026-12-07).
 **The independent record is thin: no Hacker News story names it, and the third-party write-ups are aggregator directories plus one editorial on a vendor's content site, none of them a hands-on test.**
 
@@ -74,6 +75,7 @@ I would not paste its join line into an agent on the strength of a link I did no
 
 - 2026-12-07 - Created.
 - 2026-12-13 - Rotation re-verification with a pricing finding: the vendor pricing page now prices workspace credits (Free at 10 credits a day, Pro from $20/month for 500 credits) under the sign-in the network membership requires; Pricing rewritten with a Price history table added, the join path itself still free, and the Status pushed date moved to 2026-12-12.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; the vendor pricing page re-read with the workspace credit tiers unchanged (Free $0 at 10 credits a day, Pro from $20 a month for 500 credits), main pushed 2026-12-13 with v0.12.17 (2026-10-30) still the release head.
 
 ## See also
 

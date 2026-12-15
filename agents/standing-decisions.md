@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,10 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-15 | orchestration | a Status line that recorded the repository-level pushed_at as a main-branch push is corrected on the next rotation read through the commits API | nodeterm's 2026-12-14 bullet said main pushed 2026-12-13; the commits API reads 2026-12-10 with the repository timestamp at 2026-12-14
+- 2026-12-15 | orchestration | a repository's pushed timestamp can move on side branches while the default branch is quiet, so the rotation restates both readings | clowder-ai's default branch last committing 2026-12-07 and apowerb's 2026-12-03 against repository-level pushed timestamps of 2026-12-15
+- 2026-12-15 | orchestration | a rolling tag and an npm train both hide releases from the released signal, so the rotation re-reads both beside the GitHub releases list | agentbox's tray-latest re-published to AgentBox 0.5.0 (2026-12-14) with npm at 0.36.0 (2026-12-14) past the 0.33.1 recorded 2026-11-22
+- 2026-12-15 | orchestration | a release published after the work list's same-day snapshot is caught by the note-against-head tag-presence audit, not the work-list diff | jean's v1.1.1 and agent-swarm's v2.19.4 (both 2026-12-15) rode only the audit
 - 2026-12-14 | section-root | cursor.com/pricing and the Bloomberg Cognition article stay cited through their standing bot-wall 403s | both pages block non-browser fetches, so liveness carries through their documented 200 history and dated prose instead of the status code
 - 2026-12-14 | executions | a version number absent from the releases feed is recorded as not published, not as a fetch gap | gh-aw's v1.4.10 joins v1.4.7 as a skipped number, the feed answering v1.4.9 (2026-12-13) then v1.4.11 and v1.4.12 (both 2026-12-14) with nothing between (extends the 2026-12-05 no-v1.4.7 record)
 - 2026-12-14 | software-factory | an npm sync claim is checked against the package name the subject ships, not the repository name | the registry's `zeroshot` package reads latest 1.0.0 and is not the member's package, whose 17.8.0 sync stands on the note's own citation; a repo name can name an unrelated package

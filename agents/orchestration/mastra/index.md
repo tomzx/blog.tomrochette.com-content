@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-10
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-12-03 `@mastra/core` 1.87.0 (2026-12-03, tenant-aware schedules with 
 As of 2026-12-10 the newest release is `@mastra/core` 1.89.0 (2026-12-10, Mastra Gateway credits awareness: a new `MastraGateway.fetchCredits()` with client and server support surfacing out-of-credits state, remaining USD, BYO-key flag, and a top-up URL), per the GitHub releases feed.
 Main has not stopped: 443 commits past the 1.86.0 tag through 2026-12-01, the newest fixes for DeepGram voice language and properties, custom-route request retention through production builds, Review Queue scores read from the scores store, every configured rubric criterion graded in evals, and generated default index names truncated at 63 bytes for Postgres (GitHub API, as of 2026-12-01).
 npm recorded 14,229,220 downloads of `@mastra/core` in the trailing month to 2026-11-29, the largest install base in this note set (npm API, as of 2026-12-01, after 13,046,270 for the month ending 2026-11-19, 12,149,358 for the month ending 2026-11-14, and 7,432,042 for the month ending 2026-10-27).
+  As of 2026-12-15 the trailing month reads 15,553,929 downloads (npm API, month to 2026-12-13), the default branch pushed 2026-12-15 with `@mastra/core` 1.89.0 (2026-12-10) still the newest release.
 Funding: $13M seed announced 2025-10-08 from 120+ investors including YC, Paul Graham, Gradient, and Guillermo Rauch, then a $22M Series A led by Spark Capital on 2026-04-09, totaling $35M (mastra.ai blog).
 On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple npm packages, with an incident report and fixes.
 
@@ -99,6 +100,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-05 - Rotation depth re-read: the funding posts and Hacker News threads stand (the $13M seed from YC, pg, Gradient, and 120+ others, the $22M Spark-led Series A of 2026-04-09, the 442-point launch thread, the 213-point 1.0 thread, the 4-point supply-chain thread); the pricing page read with a browser again shows Free $0, Starter $25, and Team $250.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page still reads Free $0, Starter $25, and Team $250 a month, the seed and Series A posts still read $13m and $22M, and the trailing-month npm window (2026-11-07 to 2026-12-06) answered 14,948,837 downloads.
 - 2026-12-10 - Volatile refresh: recorded `@mastra/core` advancing to 1.89.0 (2026-12-10, gateway credits awareness through `MastraGateway.fetchCredits()`).
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page again answered its scripted fetch with navigation only, the four tiers and Project Sizes table standing as read 2026-12-07, npm trailing month 15,553,929 (to 2026-12-13) with `@mastra/core` 1.89.0 (2026-12-10) still the newest release.
 
 ## See also
 

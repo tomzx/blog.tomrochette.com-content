@@ -1,7 +1,7 @@
 ---
 title: Helmor
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, worktrees, local-first, desktop]
 readability: 3
@@ -78,6 +78,7 @@ Not for Linux users, and not for anyone who needs fleet-scale orchestration or a
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; v0.46.0 (2026-07-24) still the latest release, last push 2026-08-22, site and Apache-2.0 license unchanged.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.46.0 (2026-07-24) still the latest release with no push since 2026-08-22.
 - 2026-12-13 - Rotation re-verification with a source finding: the cited hysenlabs project page serves Cloudflare 522 on both paths with no Wayback snapshot, kept on purpose with a preflight-allow marker; v0.46.0 (2026-07-24) still the latest release with the repository pushed 2026-08-22, no factual drift.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched live; the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
 
 ## See also
 

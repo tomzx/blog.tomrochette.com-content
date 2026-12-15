@@ -1,7 +1,7 @@
 ---
 title: LoopTroop
 created: 2026-09-27
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, planning, worktrees, opencode]
 readability: 3
@@ -79,6 +79,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; commits through 2026-11-30 with v0.6.5 still the latest release, MIT and free unchanged.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with main pushed 2026-12-07.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with main pushed 2026-12-14.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with the default branch pushed 2026-12-13.
 
 ## See also
 

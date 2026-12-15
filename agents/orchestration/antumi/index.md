@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -25,6 +25,7 @@ It ships as macOS, Windows, and Linux desktop installers with Android and Harmon
 
 Active on the default branch: pushed 2026-12-05, 33 open issues, 929 stars, and 130 forks as of 2026-12-05 (GitHub API).
 As of 2026-12-14 the release list head is a stable, v0.23.2 (2026-12-13), past the v0.22.5-beta line that stood at v0.22.5-beta.3 (2026-12-05) (GitHub releases feed).
+  As of 2026-12-15 the default branch was pushed 2026-12-15 with v0.23.2 (2026-12-13) still the stable head (GitHub API).
 The release list counts 94 releases since the repository was created on 2025-09-25, and its head is a beta, v0.22.5-beta.3 (2026-12-05).
 The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings on desktop and Android, a Gemini API endpoint option, and GitLab merge requests.
 Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
@@ -75,6 +76,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 - 2026-12-11 - Volatile refresh: recorded the stable line moving to v0.23.1 (2026-12-10).
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the repository pushed 2026-12-11, the stable line at v0.23.1 as recorded above, the dated beta-head and release-count claims standing.
 - 2026-12-14 - Recorded the stable head v0.23.2 (2026-12-13) past the v0.22.5-beta line.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the stable head stays v0.23.2 (2026-12-13) with the default branch pushed 2026-12-15.
 
 ## See also
 

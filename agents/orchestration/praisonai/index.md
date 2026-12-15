@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -26,6 +26,7 @@ As of 2026-12-03 the latest release is v4.8.7 (2026-12-02, another bodyless rele
 
 As of 2026-12-09 PraisonAI's release line stands at v4.8.10 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-11 the release line stands at v4.9.0 (2026-12-10, the release note again a bare title), per the GitHub releases feed.
+  As of 2026-12-15 the release line stands at v4.9.1 (2026-12-14), per the GitHub releases feed, with the default branch pushed 2026-12-15 and `praisonaiagents` 1.9.1 on PyPI (up from 1.8.9 as of 2026-12-07).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&legend=top-left" />
@@ -88,6 +89,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-07 - Rotation depth re-read: the advisory page reads published 2026-06-25, critical, praisonai 4.6.77 and earlier affected and 4.6.78 patched (CVE-2026-60085), so the 2026-08-03 date the Status carried is corrected; the 2-point July 2024 threads, the harness framing (`run_on="docker"`, `approval=True`), the Elon Musk badge, and the Enterprise Agents pitch with no price stand; `praisonaiagents` 1.8.9 on PyPI.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v4.8.10 (2026-12-08).
 - 2026-12-11 - Volatile refresh: recorded v4.9.0 (2026-12-10) as the release head.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v4.9.1 (2026-12-14) at the release head and `praisonaiagents` 1.9.1 on PyPI.
 
 ## See also
 

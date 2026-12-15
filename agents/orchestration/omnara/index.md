@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -26,7 +26,8 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 ## Status
 
 **Active, well-capitalized by YC standards, and shipping daily.**
-As of 2026-12-14 both lines stand at v0.2.38, omnarad-v0.2.38 and cluster-v0.2.38 (both 2026-12-13), per the GitHub releases feed.
+As of 2026-12-15 both lines stand at v0.2.39, omnarad-v0.2.39 and cluster-v0.2.39 (both 2026-12-15), per the GitHub releases feed.
+  As of 2026-12-14 both lines stand at v0.2.38, omnarad-v0.2.38 and cluster-v0.2.38 (both 2026-12-13), per the GitHub releases feed.
 As of 2026-12-13 the daemon line stands at omnarad-v0.2.37 (2026-12-12, canonical omnarad binaries built from one commit), per the GitHub releases feed.
 2,917 stars and 237 forks as of 2026-10-15 on a repo created July 9, 2025, with pushes landing within a day of verification (GitHub API).
 The release train runs two product lines recorded 2026-11-25: `omnarad`, the daemon line, at v0.2.27 (2026-11-20, canonical binaries built from one commit; the v0.2.26 pair landed 2026-11-19, after v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17, after v0.2.23 on 2026-11-13, after v0.2.22 earlier the same day, v0.2.21 on 2026-11-12, v0.2.20 on 2026-11-10, v0.2.19 on 2026-11-09, v0.2.17 on 2026-11-04, v0.2.16 on 2026-11-03, v0.2.15 on 2026-10-30, v0.2.14 on October 29 with its canonical daemon binaries, v0.2.13 on October 28, and v0.2.12 on October 27), and `cluster`, a separate line at v0.2.27 on 2026-11-20 (canonical images from the same commit, after the v0.2.26 pair on 2026-11-19, v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17 and v0.2.23 on 2026-11-13, v0.2.22 earlier that day and v0.2.21 on 2026-11-12, v0.2.19 on 2026-11-09 and v0.2.18 on 2026-11-09), both lines having moved on from the v0.2.2 tags they shared on 2026-10-10 (GitHub releases, as of 2026-11-25), and all postdating the `cli` line's last tag (cli-v1.0.11, 2026-09-12).
@@ -113,6 +114,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-13 - Volatile refresh: recorded omnarad advancing to v0.2.37 (2026-12-12, canonical binaries).
 - 2026-12-13 - Volatile refresh with a pricing finding: the pricing page states a 5 percent service fee on credits for Omnara-managed models and machines, first recorded here; the machine runtime and retention rates re-read unchanged.
 - 2026-12-14 - Recorded the omnarad-v0.2.38 and cluster-v0.2.38 releases (both 2026-12-13).
+- 2026-12-15 - Recorded the omnarad-v0.2.39 and cluster-v0.2.39 releases (both 2026-12-15).
 
 ## See also
 

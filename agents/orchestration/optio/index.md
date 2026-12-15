@@ -1,7 +1,7 @@
 ---
 title: Optio
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
 readability: 3
@@ -25,6 +25,7 @@ It ships as a web app with native iOS and Android apps, installs locally with Do
 
 Active on the default branch: pushed 2026-12-03, 68 open issues, 1,134 stars, and 144 forks as of 2026-12-05 (GitHub API).
 As of 2026-12-14 the release line has run to v0.28.0 (2026-12-13) past v0.27.0 (2026-12-11), per the GitHub releases feed.
+  As of 2026-12-15 the release line stands at v0.29.0 (2026-12-14), per the GitHub releases feed, with the default branch pushed 2026-12-14.
 The release line counts 55 releases to v0.26.10 (2026-12-03) since the repository was created on 2026-03-19.
 The launch record is one self-submitted Show HN of 2026-03-25 at 88 points and 60 comments, and a second self-submitted Show HN of 2026-10-25 at 1 point.
 I found no third-party test or write-up in this pass.
@@ -73,7 +74,9 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 - 2026-12-05 - Created.
 - 2026-12-07 - Volatile refresh: recorded Optio advancing to v0.26.12 (2026-12-06, post-quantum TLS for the bundled stores, five security fixes from a full security review, verified image downloads, no migrations).
 
-- 2026-12-12 - Volatile refresh: recorded Optio advancing to v0.27.0 (2026-12-11, bundled PostgreSQL 18 with an automatic upgrade, no migrations).- 2026-12-14 - Recorded the v0.28.0 release (2026-12-13) past v0.27.0 (2026-12-11).
+- 2026-12-12 - Volatile refresh: recorded Optio advancing to v0.27.0 (2026-12-11, bundled PostgreSQL 18 with an automatic upgrade, no migrations).
+- 2026-12-14 - Recorded the v0.28.0 release (2026-12-13) past v0.27.0 (2026-12-11).
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v0.29.0 (2026-12-14) at the release head and repaired the two Changes bullets that had jammed onto one line.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -100,6 +100,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the classic page still claims over 1M downloads; the home and cloud pages answer as script-rendered shells, so their tiers were not re-read.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.2.17 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v1.2.19 (2026-12-10, no release notes beyond the publish trailer).
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.19 (2026-12-10) still the release head with the default branch pushed 2026-12-13, no drift beyond liveness.
 
 ## See also
 

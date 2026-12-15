@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -31,7 +31,8 @@ Main carries an unreleased coordinator batch through 2026-11-24: worktrees remov
 The release train runs roughly weekly through October (v1.0.6 on September 24, v1.0.7 on September 29, v1.0.9 on October 7, v1.0.10 on October 13, v1.0.11 on October 14, v1.0.12 on October 17, and v1.0.13 on October 28, with v1.0.14 following on November 6, v1.0.15 on November 12, and v1.0.16 on November 15).
 I found no Hacker News thread through 2026-10-12 searches, so its early traction rides the Coolify community (jean.build claims a 20,000-plus Discord) rather than independent coverage.
 
-As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-15 the release line stands at v1.1.1 (2026-12-15), per the GitHub releases feed.
+  As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&legend=top-left" />
@@ -86,6 +87,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-03 - Volatile refresh: recorded v1.0.20 (2026-12-02, the worktree tabs and dark-mode default release) as the latest release.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.1.0 (2026-12-08).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.1.0 (2026-12-08) still the latest release with main pushed 2026-12-14.
+- 2026-12-15 - Recorded the v1.1.1 release (2026-12-15).
 
 ## See also
 
