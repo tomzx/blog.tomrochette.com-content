@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -25,7 +25,7 @@ It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hoste
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,573 forks as of 2026-12-14, pushed 2026-12-14, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,571 forks as of 2026-12-15, pushed 2026-12-15, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -102,6 +102,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-12-11 - Recorded v4.9.6 (2026-12-10), moving the current-version claim from v4.9.5 (December 9): deploys now fetch a deploy-only key for the target environment or Preview branch that expires within two hours instead of the environment's secret key, unchanged for deploys authenticating with an environment API key; the counters refreshed (1,574 to 1,575 forks, pushed 2026-12-11).
 - 2026-12-13 - Recorded v4.9.7 (2026-12-11), moving the current-version claim from v4.9.6 (December 10): the CLI now requires Node.js 22.22 or later since Node 18 and 20 are end of life (with `c12` upgraded to 3 and `tar` to 8), `envvars.list()` and `envvars.retrieve()` now include Secret Proxy variables with a redacted value and `isSecretProxy: true`, and nine server changes include a deploy sweep that releases every run waiting for its version instead of letting runs pinned to an external deployment id wait up to an hour; the counters re-confirmed (1,575 forks, pushed 2026-12-12).
 - 2026-12-14 - Refreshed the repository counters after the 2026-12-14 push (1,575 to 1,573 forks); v4.9.7 (2026-12-11) still the newest release.
+- 2026-12-15 - Fully re-verified in rotation with every cited URL re-fetched: the pricing page re-verified unchanged (Free $0 with $5 monthly credits, Hobby $10, Pro $50, Enterprise custom, per-second compute from $0.0000169 on Micro to $0.00068 on Large 2x, $0.000025 per run), so no price-history row, with the machine lineup now also naming Small and Medium tiers between the recorded endpoints and the page's example priced on Small 1x at $0.0000338 per second; the self-hosted cloud-only feature table (checkpoints, warm starts, auto-scaling) and the v3 end-of-life cliff, the trigger surface (batches to 1,000, idempotency keys), the cron timezone and window behavior with the free-plan hourly floor, the webhooks beta launch page (Standard Webhooks and Svix), the v4.8.9 ClickHouse retention change, and the three HN launch threads all re-confirmed; the counters refreshed (1,573 to 1,571 forks, pushed 2026-12-15); v4.9.7 (2026-12-11) still the newest release.
 
 ## See also
 
@@ -113,16 +114,16 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 ## References
 
 - https://github.com/triggerdotdev/trigger.dev - repository scale, Apache-2.0 license, deployment model, as of 2026-10-13 (counters verified via the GitHub API the same run)
-- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,573 forks, pushed 2026-12-14, created 2022-11-30; re-verified 2026-12-14) and the Apache-2.0 license
-- https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.9.3 and v4.9.2 releases (both 2026-12-04, interleaved with their helm tags, re-fetched 2026-12-05) above the v4.9.1 release (2026-12-02, its notes adding Secret Proxy support to `trigger env set`, where a task sees only a placeholder that is swapped into the request headers allowed for that secret) above the helm-v4.9.1 tag, the v4.9.0 release (2026-12-01, its notes highlighting restricted-by-default outbound network access for sandbox tasks), the helm-v4.9.0 tag, and the v4.8.10 and v4.8.9 releases (both 2026-11-23, the page interleaving the helm tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches; re-fetched 2026-12-13 with v4.9.7 (2026-12-11) and helm-v4.9.7 topping the page above v4.9.6 (2026-12-10) and helm-v4.9.6
+- https://api.github.com/repos/triggerdotdev/trigger.dev - exact counters (16,532 stars pinned at their 2026-10-13 fetch, 1,571 forks, pushed 2026-12-15, created 2022-11-30; re-verified 2026-12-15) and the Apache-2.0 license
+- https://api.github.com/repos/triggerdotdev/trigger.dev/releases?per_page=5 - the v4.9.3 and v4.9.2 releases (both 2026-12-04, interleaved with their helm tags, re-fetched 2026-12-05) above the v4.9.1 release (2026-12-02, its notes adding Secret Proxy support to `trigger env set`, where a task sees only a placeholder that is swapped into the request headers allowed for that secret) above the helm-v4.9.1 tag, the v4.9.0 release (2026-12-01, its notes highlighting restricted-by-default outbound network access for sandbox tasks), the helm-v4.9.0 tag, and the v4.8.10 and v4.8.9 releases (both 2026-11-23, the page interleaving the helm tags) following v4.8.8 (2026-11-20); the earlier cuts (v4.8.7 through v4.8.4, v4.8.0, v4.8.1) now sit past the page and were grounded on earlier fetches; re-fetched 2026-12-13 with v4.9.7 (2026-12-11) and helm-v4.9.7 topping the page above v4.9.6 (2026-12-10) and helm-v4.9.6; re-fetched 2026-12-15, v4.9.7 still the newest release
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.2 - the v4.9.2 release notes: `dev`, `dev archive`, `env`, `runs`, `tasks trigger`, `webhooks secret`, and `report` now accept an environment API key in `TRIGGER_ACCESS_TOKEN`, so they run without a personal login (fetched via the API 2026-12-05)
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.3 - the v4.9.3 release notes: `trigger.dev dev list` for active dev branches, and server changes (scheduled fires reading a cached environment lookup, per-member storage paths in development environments) (fetched via the API 2026-12-05)
 - https://api.github.com/repos/triggerdotdev/trigger.dev/releases/tags/v4.9.7 - the v4.9.7 release notes: the CLI requires Node.js 22.22 or later (Node 18 and 20 end of life, `c12` upgraded to 3 and `tar` to 8), `envvars.list()` and `envvars.retrieve()` surface Secret Proxy variables with a redacted value and `isSecretProxy: true`, and the nine server changes include the deploy sweep that releases every run waiting for its version (fetched via the API 2026-12-13)
-- https://trigger.dev/ - product surface, the agents pitch, the Apache-2.0 and self-hosting statements (re-fetched 2026-11-24: the Webhooks beta changelog banner has left the page, Webhooks now appears as a product surface, and the API Hero Ltd company footer is still there)
-- https://trigger.dev/pricing - plan tiers, per-second machine rates, and the per-run invocation fee, as of 2026-10-11 (tiers and compute rates re-verified unchanged 2026-12-05)
+- https://trigger.dev/ - product surface, the agents pitch, the Apache-2.0 and self-hosting statements (re-fetched 2026-11-24: the Webhooks beta changelog banner has left the page, Webhooks now appears as a product surface, and the API Hero Ltd company footer is still there; re-fetched 2026-12-15)
+- https://trigger.dev/pricing - plan tiers, per-second machine rates, and the per-run invocation fee, as of 2026-10-11 (tiers and compute rates re-verified unchanged 2026-12-15, with the lineup now also naming Small and Medium tiers between the recorded endpoints and the page's example priced on Small 1x)
 - https://trigger.dev/docs/triggering - trigger functions, batches, delays, TTLs, idempotency keys, and debounce (re-fetched 2026-11-24)
 - https://trigger.dev/docs/tasks/scheduled - cron schedules, IANA timezones, load-spreading windows, and the free-plan hourly floor (re-fetched 2026-11-24)
-- https://trigger.dev/docs/self-hosting/overview - the self-hosted feature gap (no checkpoints, warm starts, or auto-scaling) and v3 end of life, the vendor's own table (critical source, re-fetched 2026-11-24)
+- https://trigger.dev/docs/self-hosting/overview - the self-hosted feature gap (no checkpoints, warm starts, or auto-scaling) and v3 end of life, the vendor's own table (critical source, re-fetched 2026-11-24 and 2026-12-15)
 - https://trigger.dev/changelog/webhooks-beta - the public-beta inbound-webhooks launch (2026-10-26): 40+ named providers, Standard Webhooks and Svix support, signature verification, dedup, and routing to up to 25 agents per event (re-fetched 2026-11-24)
 - https://trigger.dev/changelog/v4-8-9 - the v4.8.9 release notes: the self-hosted ClickHouse task-event retention breaking change (about a year to about 37 days, `EVENTS_CLICKHOUSE_RETENTION_DAYS` to override) (fetched 2026-11-24)
 - https://news.ycombinator.com/item?id=45250720 - the September 2025 Launch HN (162 points): YC W23, CRIU checkpointing, cloud-first direction

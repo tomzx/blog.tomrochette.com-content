@@ -1,7 +1,7 @@
 ---
 title: Aeon
 created: 2026-10-08
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, scheduling, autonomous-agents]
 readability: 3
@@ -10,31 +10,32 @@ audience_notes: >
   Assumes you know Actions workflows and cron.
 ---
 
-Aeon is an MIT-licensed framework that turns a GitHub repository plus Actions into an unattended agent, firing Markdown-file skills on cron, reactive triggers, or chains through any of ten coding-agent harnesses.
+Aeon (renamed Diel Cloud with its v0.2.0 release on 2026-12-14, the repository now `aeonfun/diel-cloud` with the old URL redirecting) is an MIT-licensed framework that turns a GitHub repository plus Actions into an unattended agent, firing Markdown-file skills on cron, reactive triggers, or chains through any of ten coding-agent harnesses.
 
 **Aeon has the deepest third-party unattended-agent trigger surface I have found, and the least governance: the project's own stance, built "for the work you want done while you're away" where other tools "keep you in the loop", is the caution.**
 
 ## What it is
 
-An instance is a template copy of the aeon repo: skills (one SKILL.md prompt file each, 93 bundled), memory as committed Markdown, and an aeon.yml holding cron schedules.
-The scheduler workflow ticks every 30 minutes by default (off-peak minutes 11 and 41, tunable in scheduler.yml) and dispatches due skills to GitHub Actions, where they run through a harness adapter (Claude Code by default, plus Grok, Codex, Pi, Vibe, Kimi, fx, Cursor, Hermes, and Droid, ten in all as of 2026-12-04) against ten supported model providers: a Claude subscription, Anthropic API keys, and eight LLM gateways.
+An instance is a template copy of the Diel Cloud repo: skills (one SKILL.md prompt file each, 93 bundled), memory as committed Markdown, and a diel-cloud.yml holding cron schedules (the rename moved the config, the runner workflow, and the launcher to diel-cloud names, with the aeon names still working during the move).
+The scheduler workflow ticks every 30 minutes by default (off-peak minutes 11 and 41, tunable in the runner workflow, scheduler.yml before the rename) and dispatches due skills to GitHub Actions, where they run through a harness adapter (Claude Code by default, plus Grok, Codex, Pi, Vibe, Kimi, fx, Cursor, Hermes, and Droid, ten in all as of 2026-12-04) against ten supported model providers: a Claude subscription, Anthropic API keys, and eight LLM gateways.
 Every run gets a Haiku quality score, failures file structured issues in the repo, and three consecutive failures auto-open a repair PR, which is the self-healing loop.
 It is built by Aaron Elijah Mars (Aeon Inc), and deployment is a fork or template copy, so your repo is the runtime and your secrets stay in your repo's encrypted store.
 
 ## Status
 
-**Active and single-maintainer.**
-773 stars as of 2026-10-13, 340 forks and 1,627 commits as of 2026-12-13, created 2026-03-04 and pushed 2026-12-12 (a push off main, the head unchanged), with the default branch's head an on-chain sc-audit commit that reads Robinhood Chain (4663) contracts (#1440) above an Enclaus Pack docs listing (#1441) and an installer change reserving the 'security' slug so a pack cannot plant skills/security (#1442), all 2026-12-11, above the dashboard path-resolution fix, the skill-scan dynamic-linker preload backdoor detection, and the CodeQL critical-and-high alert fixes (#1435) of 2026-12-09, and the validate-pack advisory check (#1434) of 2026-12-08 below them.
-The maintainer wrote about 83% of tracked contributor commits, and there are two tagged releases, v0.1.0 (2026-07-09) and the v0.1.1 security fix (2026-12-01), so development is otherwise trunk-based on main.
+**Active and single-maintainer, renamed Diel Cloud.**
+773 stars as of 2026-10-13, 341 forks and 1,647 commits as of 2026-12-15, created 2026-03-04 and pushed 2026-12-15, with the default branch's head the 2026-12-15 Diel Cloud commit above the v0.2.0 rename work.
+The maintainer wrote about 83% of tracked contributor commits, and there are three tagged releases, v0.1.0 (2026-07-09), the v0.1.1 security fix (2026-12-01), and v0.2.0 (2026-12-14), the first under the new name, so development is otherwise trunk-based on main.
 The v0.1.1 cut closes GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01): a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs.
 Installers now never replace a skill that came from another source, and a skill folder `skills.lock` does not know (for example an old manual install) has to be removed by hand before reinstalling it.
-A Hacker News search returned no coverage as of 2026-12-04, and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
-The project's proof-of-work page self-reports 201 fixes shipped across 142 products securing 7.3M GitHub stars, with 14 published CVEs (counts re-fetched 2026-12-13), substantial evidence that is curated by the project itself.
+v0.2.0 completes the rename (the repository, config, runner workflow, launcher, and env vars moved to diel-cloud names, the old ones still working during the move, and the hosted dashboard once Aeon Connect is now Diel Cloud too) and hardens skill installs: skill-scan flags reverse shells, persistence backdoors, sudoers and PAM changes, preload backdoors, and base64 piped into a shell, with SARIF output, and validate-pack warns when a skill's code goes beyond its declared capabilities.
+A Hacker News search returned no coverage as of 2026-12-15 (the aeonfun query's hits are unrelated stories; a diel-cloud query returns zero), and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
+The project's proof-of-work page self-reports 202 fixes shipped across 143 products securing 7.3M GitHub stars, with 15 published CVEs (counts re-fetched 2026-12-15), substantial evidence that is curated by the project itself.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aeonfun/aeon&type=date&theme=dark&legend=top-left" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aeonfun/aeon&type=date&legend=top-left" />
-  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aeonfun/aeon&type=date&legend=top-left" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aeonfun/diel-cloud&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aeonfun/diel-cloud&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aeonfun/diel-cloud&type=date&legend=top-left" />
 </picture>
 
 ## Strengths
@@ -47,7 +48,7 @@ The project's proof-of-work page self-reports 201 fixes shipped across 142 produ
 ## Cautions
 
 - **The project keeps a crypto token link**: the README carries a $AEON on Bankr button, and the authentication docs list Bankr as a gateway selling discounted Opus access via bankr.bot; the wallet address, the onchain fund-moving skills, and the Uniswap v4 hook fee this note recorded at creation were gone from the README, the skill-packs page, and the homepage on 2026-12-04.
-- Bus factor: one maintainer, two tagged releases five months apart (the second a security fix), and no third-party documentation.
+- Bus factor: one maintainer, three tagged releases in five months (the second a security fix, the third the Diel Cloud rename), and no third-party documentation.
 - Unattended by design, with a safety policy in place of approvals: the self-healing page's auto-merge skill merges green PRs that pass its safety policy (allowlisted paths, at most 500 changed lines, a clean merge), and cross-repo skills want a classic PAT with repo and workflow scopes.
 - Skill blast radius is a self-declared frontmatter hint, not a sandbox: the docs pair the hint with a CI parity check and a bwrap sandbox that covers read-only-mode skills only, so nothing technical stops a mislabeled mutating skill.
 - No independent coverage or benchmarking exists as of 2026-10-13, so every quality claim traces back to the project's own pages.
@@ -55,7 +56,7 @@ The project's proof-of-work page self-reports 201 fixes shipped across 142 produ
 ## Pricing
 
 Free and MIT-licensed; there is no Aeon tier.
-Your costs are GitHub Actions minutes (free on public repos, metered on private) plus model inference on whichever gateway you connect, and the hosted Aeon Connect dashboard is free, with no hosted runtime because runs happen on your own GitHub Actions.
+Your costs are GitHub Actions minutes (free on public repos, metered on private) plus model inference on whichever gateway you connect, and the hosted dashboard (Aeon Connect, renamed Diel Cloud with v0.2.0) is free, with no hosted runtime because runs happen on your own GitHub Actions.
 
 ## Compared to
 
@@ -88,6 +89,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - 2026-12-04 - Fully re-verified in rotation with every cited URL re-fetched after the docs site moved its detail pages off the landing page: the claims the landing page carried now sit on its sub-pages (scheduling, self-healing, harnesses, authentication, notifications, reactive triggers, chains, security), cited line by line; the crypto caution re-grounded because the wallet address, the onchain fund-moving skills, and the Uniswap v4 hook fee are gone from the README, the skill-packs page, and the homepage, leaving the README's $AEON on Bankr button and the Bankr gateway; the "no approval loops" quote replaced by the README's current wording; the gateway count corrected to ten supported model providers, eight of them gateways; the per-run auto-merge cap, the success-rate and last-status trigger list, and the score-gated chain routing dropped as no longer on their pages; the bus-factor caution and the repository reference corrected from one tagged release to two; the security page's counts refreshed (170 fixes, 124 repositories, 6.0M stars); the counters refreshed (322 to 325 forks, 1,605 to 1,608 commits, pushed 2026-12-03).
 - 2026-12-10 - Volatile re-verification after the 2026-12-09 push: the default branch's head moved to a dashboard path-resolution fix dated 2026-12-09, above a skill-scan dynamic-linker preload backdoor detection and the CodeQL critical-and-high alert fixes (#1435), with the week's run also adding sudoers and PAM escalation, systemd persistence, and secrets-leaving-the-box checks beside the WebRouter community skill pack; the proof-of-work page counts refreshed (181 to 183 fixes, 127 to 129 repositories, 6.1M to 6.2M stars, 14 CVEs unchanged), and the counters refreshed (1,621 to 1,624 commits, forks steady at 335, pushed 2026-12-09).
 - 2026-12-13 - Volatile refresh after the 2026-12-12 push: the push recorded off main with the default branch's head unchanged (the sc-audit commit #1440 of 2026-12-11, with the Enclaus Pack docs listing #1441 named between it and the installer change #1442), the proof-of-work page counts refreshed (183 to 201 fixes, 129 to 142 products, 6.2M to 7.3M stars, 14 CVEs unchanged), and the counters refreshed (1,624 to 1,627 commits, 335 to 340 forks).
+- 2026-12-15 - Fully re-verified in rotation with every cited URL re-fetched, and the rename recorded: v0.2.0 (2026-12-14) renames the project to Diel Cloud (the repository now aeonfun/diel-cloud with the old URL redirecting, the config, runner workflow, launcher, and env vars moved to diel-cloud names with the old ones still working, and the hosted dashboard once Aeon Connect now Diel Cloud too) and hardens skill installs (skill-scan's reverse-shell, persistence, sudoers and PAM, preload, and base64 checks with SARIF output, validate-pack's capability warnings); the chart and repository references moved to the new name, the bundled-skill catalog re-confirmed at 93 (skills.json regenerated 2026-12-14), the ten-harness reference re-confirmed, the proof-of-work counts refreshed (201 to 202 fixes, 142 to 143 products, 14 to 15 CVEs, 7.3M stars unchanged), the HN footprint re-checked (no project coverage; the diel-cloud query returns zero), and the counters refreshed (340 to 341 forks, 1,627 to 1,647 commits, pushed 2026-12-15 with the head on the default branch).
 
 ## See also
 
@@ -98,7 +100,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 
 ## References
 
-- https://github.com/aeonfun/aeon - repository scale, template deployment model, MIT license, the 93-skill count, the classic PAT line, and the $AEON on Bankr button of its README, two tagged releases, founder line, as of 2026-10-08 (counters re-verified 2026-12-04)
+- https://github.com/aeonfun/diel-cloud - repository scale, template deployment model, MIT license, the 93-skill count, the classic PAT line, and the $AEON on Bankr button of its README, three tagged releases, founder line, as of 2026-10-08 (counters re-verified 2026-12-15; the repository renamed with v0.2.0, the old URL redirecting)
 - https://www.aeon.fun/docs - the documentation hub, a short overview since its detail pages moved to sub-pages, each cited below (re-fetched 2026-12-04)
 - https://www.aeon.fun/docs/scheduling - the scheduler workflow ticking every 30 minutes at off-peak minutes (11,41 * * * *) by default and dispatching due skills in parallel (fetched 2026-12-04)
 - https://www.aeon.fun/docs/self-healing - Haiku scoring every run 1-5, internal issue filing, automated fix PRs, the 3-consecutive-failure trigger, and the auto-merge skill's safety policy (fetched 2026-12-04)
@@ -108,11 +110,12 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - https://www.aeon.fun/docs/reactive - reactive triggers on cron-state.json conditions such as consecutive failures or status changes (fetched 2026-12-04)
 - https://www.aeon.fun/docs/chains - skill chains as pipelines with parallel upstream skills feeding downstream consumers (fetched 2026-12-04)
 - https://www.aeon.fun/docs/security - read-only runs inside a Linux bwrap read-only root filesystem with write, git, and gh tools stripped (fetched 2026-12-04)
-- https://www.aeon.fun/security - the self-reported vulnerability-disclosure record (201 fixes shipped, 142 products, 7.3M stars, 14 published CVEs, counts re-fetched 2026-12-13)
+- https://www.aeon.fun/security - the self-reported vulnerability-disclosure record (202 fixes shipped, 143 products, 7.3M stars, 15 published CVEs, counts re-fetched 2026-12-15)
 - https://aaronjmars.com - the founder's own description of Aeon, MiroShark, and Hyperstitions (re-fetched 2026-12-04)
-- https://www.aeon.fun/llms.txt - the documentation index for agents: 93 skills run in GitHub Actions with self-healing loops, no hosted runtime, and a not-affiliated disclaimer against the AEON payments network (fetched 2026-12-04)
-- https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search that returned no hits on the project, as of 2026-12-04
-- https://api.github.com/repos/aeonfun/aeon - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 340 forks, 1,627 commits as of 2026-12-13, pushed 2026-12-12; re-verified 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-12, and 2026-12-13) and the two tagged releases (v0.1.0 and v0.1.1; re-verified 2026-12-08 and 2026-12-09)
-- https://api.github.com/repos/aeonfun/aeon/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (re-fetched via the API 2026-12-04)
-- https://api.github.com/repos/aeonfun/aeon/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (re-fetched via the API 2026-12-04)
-- https://raw.githubusercontent.com/aeonfun/aeon/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (re-fetched 2026-12-04)
+- https://www.aeon.fun/llms.txt - the documentation index for agents: the not-affiliated disclaimer against the AEON payments network and a Diel Cloud section presenting the renamed open-source project on your own repo, keys, and GitHub Actions (fetched 2026-12-04, re-fetched 2026-12-15)
+- https://hn.algolia.com/api/v1/search?query=aeonfun&tags=story - the coverage search returning no hits on the project (re-checked 2026-12-15; a diel-cloud query returns zero)
+- https://api.github.com/repos/aeonfun/diel-cloud - exact counters (created 2026-03-04, 773 stars as of 2026-10-13, 341 forks, 1,647 commits as of 2026-12-15, pushed 2026-12-15; re-verified 2026-12-15) and the three tagged releases (v0.1.0, v0.1.1, and v0.2.0; re-verified 2026-12-15)
+- https://api.github.com/repos/aeonfun/diel-cloud/releases/tags/v0.1.1 - the v0.1.1 security-fix release notes (2026-12-01): installers never replace a skill that came from another source (GHSA-9fm5-78hq-cp9j), and a skill folder `skills.lock` does not know must be removed by hand before reinstalling (re-fetched via the API 2026-12-04 and 2026-12-15)
+- https://api.github.com/repos/aeonfun/diel-cloud/releases/tags/v0.2.0 - the v0.2.0 release notes (2026-12-14): the Diel Cloud rename announcement (repository, config, runner workflow, launcher, env vars, hosted dashboard) and the skill-scan and validate-pack hardening with SARIF output (fetched via the API 2026-12-15)
+- https://api.github.com/repos/aeonfun/diel-cloud/security-advisories - the repository advisory list: GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01, a community pack replacing `skills/security/trusted-sources.txt` to switch off the install scan) above three July 2026 highs (re-fetched via the API 2026-12-04 and 2026-12-15)
+- https://raw.githubusercontent.com/aeonfun/diel-cloud/main/docs/harnesses.md - the harness reference describing the ten agent CLIs behind one run-harness contract, with the run-harness additions (codex, pi, vibe, kimi, fx, cursor, hermes, droid) beside the two native ones (re-fetched 2026-12-15)
