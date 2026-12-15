@@ -1,7 +1,7 @@
 ---
 title: LlamaIndex
 created: 2026-08-24
-updated: 2026-12-12
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, retrieval, frameworks, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ In February 2026 the same team also open-sourced [LiteParse](https://github.com/
 ## Status
 
 Active and heavily used.
-The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-11 at the repository level with 1,788 open issues counting pull requests (GitHub API, as of 2026-12-12; the default branch's latest commit is still a dev-lock dependency drop dated 2026-12-02, #24678, so the push landed off main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September.
+The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-14 at the repository level with 1,826 open issues counting pull requests (GitHub API, as of 2026-12-15; the default branch's latest commit a lock-file maintenance merge, #24675, dated 2026-12-14, so the push landed on main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=run-llama/llama_index&type=date&theme=dark&legend=top-left" />
@@ -111,6 +111,7 @@ That claim is arguable, which is the point.
 - 2026-12-09 - Rotation re-verification re-fetched every cited URL live (the README's parsing-engine NOTE block, the docs root still carrying the LlamaCloud-is-now-LlamaParse rename banner, LiteParse now pushed 2026-12-09, the CodeSplitter and Chonkie-wrapping Chunker node-parser page, LlamaParse's tiers and per-page credit table unchanged with the Europe page carrying the same figures, the Octomind thread still at 480 points, and the Chonkie launch thread still at 151 points, all unchanged in claims); the repository re-read at pushed 2026-12-08 with 1,761 open issues counting pull requests, the default branch's latest commit still the dev-lock dependency drop of 2026-12-02 (#24678), and v0.14.26 still the latest tagged release.
 
 - 2026-12-12 - Refreshed the repository activity (pushed 2026-12-11 at the repository level with 1,788 open issues, the default branch's latest commit still the 2026-12-02 dev-lock dependency drop) and the rotation re-verification re-fetched every cited URL live (the repository README still carrying the parsing-engine focus note and ParseBench and ExtractBench, liteparse pushed on to 2026-12-12, the docs root still carrying the LlamaCloud-is-now-LlamaParse banner, the node-parsers page still listing CodeSplitter and Chunker, both pricing pages restating the pay-as-you-go, Pro, and Enterprise tiers and the credit table unchanged with the Starter templates feature row the only Starter hit, and both HN items live); all grounded claims unchanged.
+- 2026-12-15 - Refreshed the repository activity (pushed 2026-12-14 at the repository level with 1,826 open issues counting pull requests, the default branch's latest commit the lock-file maintenance merge #24675 of 2026-12-14, so the push landed on main); v0.14.26 remains the latest tagged release.
 
 ## See also
 
@@ -121,7 +122,7 @@ That claim is arguable, which is the point.
 
 ## References
 
-- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-12-12), pushed 2026-12-11 at the repository level with the default branch's latest commit still a dev-lock dependency drop dated 2026-12-02 (#24678, a push off main), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-12)
+- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-12-12), pushed 2026-12-14 at the repository level with the default branch's latest commit the lock-file maintenance merge dated 2026-12-14 (#24675), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-15)
 - https://github.com/run-llama/liteparse - the open-source Rust parser sibling, 12,824 stars (as of 2026-10-11), Apache-2.0, pushed 2026-12-12 (GitHub API, as of 2026-12-12)
 - https://docs.llamaindex.ai/en/stable/ - framework documentation structure: RAG pipeline, agents, workflows, LlamaParse (re-verified live 2026-12-12; the docs root still carries the LlamaCloud-is-now-LlamaParse rename banner)
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter (tree-sitter) and Chunker (Chonkie) node parsers (re-verified unchanged 2026-12-12)
