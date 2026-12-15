@@ -1,7 +1,7 @@
 ---
 title: Crit
 created: 2026-10-12
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, code-review, human-in-the-loop, open-source]
 readability: 3
@@ -89,6 +89,7 @@ Not for terminal-only workflows (Hunk), not for CI gating (nothing here exits no
 
 - 2026-12-11 - Recorded the v0.25.0 and v0.25.1 releases (2026-12-09, comment-card links and the focus carry-forward fixes) and the default branch's 2026-12-09 batch they packaged.
 - 2026-12-13 - Refreshed the activity line: pushed moved to 2026-12-12 with the default branch's 12-11 and 12-12 commits (slashes kept in the default branch name, PR 1277, and the stylelint dev-dependency bump to 18.2.0, PR 1280); v0.25.1 still the newest release.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the GitHub API URLs answer the shared unauthenticated limit in the batch and were read through the authenticated API); pushed stays 2026-12-12 and v0.25.1 stays the newest release, nothing changed since the 12-13 refresh.
 
 ## See also
 

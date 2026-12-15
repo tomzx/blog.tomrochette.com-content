@@ -1,7 +1,7 @@
 ---
 title: Jevals
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, guardrails, jev, decision-models, python, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ It comes from OpenLayer (the openlayer-ai organization), is alpha, MIT, Python 3
 ## Status
 
 **Twenty-nine days old and already carrying more independent evidence than most month-old tools ever get.**
-105 stars and 11 forks as of 2026-10-19 (repository created 2026-09-20, last push 2026-11-07), PyPI 0.1.4 published 2026-09-20 (still newest as of 2026-11-14), and a 47-point Show HN with 6 comments the same day.
+105 stars and 11 forks as of 2026-10-19 (repository created 2026-09-20, last push 2026-12-14, a CI chore bumping astral-sh/setup-uv, PR 18, the only default-branch commit since 2026-11-07), PyPI 0.1.4 published 2026-09-20 (still newest as of 2026-12-15), and a 47-point Show HN with 6 comments the same day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openlayer-ai/jevals&type=date&theme=dark&legend=top-left" />

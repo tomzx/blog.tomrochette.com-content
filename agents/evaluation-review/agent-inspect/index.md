@@ -1,7 +1,7 @@
 ---
 title: AgentInspect
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, trajectory-checking, ci, typescript]
 readability: 3
@@ -24,7 +24,7 @@ The adapter list covers the TypeScript agent stack (LangChain, LangGraph, OpenAI
 
 ## Status
 
-Active and young: 223 stars as of 2026-12-14, the repository created 2026-05-02, pushed 2026-12-14, npm at 6.31.50 (published 2026-12-13) and the newest GitHub release @agent-inspect/eval@6.31.37 (2026-11-18), MIT.
+Active and young: 223 stars as of 2026-12-14, the repository created 2026-05-02, pushed 2026-12-15 (a chore pinning the WebMCP native evidence fixture to 6.31.50), npm at 6.31.50 (published 2026-12-13) and the newest GitHub release @agent-inspect/eval@6.31.37 (2026-11-18), MIT.
 The README labels the project Stable.
 
 <picture>

@@ -1,7 +1,7 @@
 ---
 title: HermesGate
 created: 2026-10-16
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, ci, quality-gate, deterministic]
 readability: 3
@@ -24,8 +24,8 @@ Distribution is PyPI, a pinned GitHub Action (`hermes-labs-ai/hermes-gate@v0.1.7
 
 ## Status
 
-Early and near-invisible: 3 stars, 1 fork, and 89 commits as of 2026-10-16, created 2026-08-10, pushed 2026-12-13 (repository-level; the default branch's latest commit the 2026-12-13 release-build toolchain pin), PyPI 0.1.7 matching the v0.1.7 action.
-The repository-level pushes between 2026-10-29 and 2026-11-26 are dependabot bumps and side-branch activity (the default branch's 2026-11-12 and 2026-11-13 commits are dependabot pip bumps too); the default branch's only non-dependabot commit since 2026-09-29 is the 2026-12-13 one (PR 64: every release-build dependency and upstream Action pinned and hash-checked, the isolated PyPI publisher with its artifact and version checks preserved, published-artifact verification documented), release prep that sits beside the release/v0.1.8 branch and its changelog block, still sitting prepared without a release.
+Early and near-invisible: 3 stars, 1 fork, and 89 commits as of 2026-10-16, created 2026-08-10, pushed 2026-12-14 (the default branch's latest commits the 2026-12-14 review-capacity merges, PR 65), PyPI 0.1.7 matching the v0.1.7 action.
+The repository-level pushes between 2026-10-29 and 2026-11-26 are dependabot bumps and side-branch activity (the default branch's 2026-11-12 and 2026-11-13 commits are dependabot pip bumps too); the default branch's non-dependabot commits since 2026-09-29 are the 2026-12-13 release-build toolchain pin (PR 64: every release-build dependency and upstream Action pinned and hash-checked, the isolated PyPI publisher with its artifact and version checks preserved, published-artifact verification documented) and the 2026-12-14 review-capacity merge (PR 65: the full PR diff and the declared reviewer capacity checked before a review starts, measurement taken from subdirectories with the standalone plugin runtime synced, and patch context with gitlinks kept visible across local Git configurations), release prep that sits beside the release/v0.1.8 branch and its changelog block, still sitting prepared without a release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hermes-labs-ai/hermes-gate&type=date&theme=dark&legend=top-left" />
