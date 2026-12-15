@@ -1,7 +1,7 @@
 ---
 title: Lars Faye
 created: 2026-10-07
-updated: 2026-12-09
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, skill-formation, debugging, skepticism]
 readability: 3
@@ -83,6 +83,7 @@ Not for tool selection, release tracking, or anyone looking for the case for age
 - 2026-11-01 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since, and the course page still lists $199 with the $100 early-bird; no claim moved.
 - 2026-11-21 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since (four 2026 essays), and the course page still lists $199 with the $100 early-bird waitlist; no claim moved.
 - 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since but its last-built stamp moved to 2026-11-24, and the course page opened pre-enrollment, now reading "$199 after early enrollment ends" with the $100 early-bird figure gone, so Pricing, Status, and Price history updated; the coaching page still reads hourly or on retainer.
+- 2026-12-15 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since (its last-built stamp still 2026-11-24), and the course page still reads pre-enrollment open at $199 after early enrollment ends with no $100 figure; no claim moved (per the feed and course page fetched this run).
 
 ## See also
 
