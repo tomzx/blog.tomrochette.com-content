@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, V
 
 ## Status
 
-Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 6 open issues and pull requests (3 issues and 3 pull requests by the search API) as of 2026-12-14, 12 contributors, created 2026-02-08, pushed 2026-12-14 (its newest default-branch commits of 2026-12-14 a weekly dependency bump, #2421, and the proxy fix letting outbound wording follow request_body_scanning.action, #2420, after the 2026-12-12 commits preserving existing pre-push hooks during concurrent installs, #2409, and reusing byte-pair indexes across response pattern passes, #2411, after the 2026-12-10 commits retiring the external prompt-injection checkers, #2401, and keeping refusals neutral while reporting effective settings, #2400, after the 2026-12-09 egress_proxy parent and MCP --child-proxy helper, #2398, the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
+Active and fast-moving: 1,026 stars and 113 forks as of 2026-11-29, with 8 open issues and pull requests (4 issues and 4 pull requests by the search API) as of 2026-12-15, 12 contributors, created 2026-02-08, pushed 2026-12-15 (its newest default-branch commits of 2026-12-15 the scanner skipping validated Graph drive and item IDs in path entropy, #2428, beside the weekly dependency bump, #2422, after the 2026-12-14 weekly dependency bump, #2421, and the proxy fix letting outbound wording follow request_body_scanning.action, #2420, after the 2026-12-12 commits preserving existing pre-push hooks during concurrent installs, #2409, and reusing byte-pair indexes across response pattern passes, #2411, after the 2026-12-10 commits retiring the external prompt-injection checkers, #2401, and keeping refusals neutral while reporting effective settings, #2400, after the 2026-12-09 egress_proxy parent and MCP --child-proxy helper, #2398, the 2026-12-08 proxy fix stopping the error log flooding with non-errors, #2395, the 2026-12-07 CI parallelization, #2390, and the 2026-12-05 verify-receipt help fix, #2374), and v3.8.0 (2026-11-10) the latest release with 39 stable releases among the 40 most recent going back to v0.2.5 (2026-02-21).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pipelab-org/pipelock&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 - 2026-12-03 - No release past v3.8.0; the default branch pushed 2026-12-03 with an opt-in sending of derived context categories to checkers, checker outcomes printed to stderr in sandbox and MCP scan, and test stabilization; the counters refreshed (9 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - First full rotation re-verification: every cited URL re-fetched (the debono.co.jp evaluation 403 again, the pricing page, benchmark page, receipt specification, README, comparison document, Help Net Security article, and the zero-relevant-story Hacker News search all live and re-grounded), the six advisories (one high, three medium, two low) and the 39 stable releases among the 40 most recent unchanged; the pricing page now titled Free, Pro, and Assess plans and carrying a separate Assess license at $999 per year, recorded in Pricing and the price history; the verifier languages named (Go, TypeScript, Rust, Python) and the receipt-specification caution re-grounded on its line that the local anchor backend is not operator-independent, the still-being-proven wording no longer on the page; the Status counters refreshed to 6 open issues and pull requests with the default branch pushed 2026-12-07 (#2390).
 - 2026-12-11 - Volatile refresh: the default branch retired the external prompt-injection checkers (#2401) and kept refusals neutral with effective settings reported (#2400), both unreleased; the counters refreshed (4 open issues and pull requests, 3 of them issues).
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the debono.co.jp evaluation 403 again); the release line unchanged with v3.8.0 (2026-11-10) still latest and the six advisories standing; the pricing page re-read with every figure carrying ($0 Community, Pro $49 per month founding against the $99 list and $490 per year, the $5,000 evaluation and $15,000 design-partner on-ramps, $25,000 per year enterprise, Assess $999 per year) and the price history gaining no row; the counters refreshed by type (4 open issues and 4 open pull requests as of 2026-12-15, pushed 2026-12-15).
 
 ## See also
 

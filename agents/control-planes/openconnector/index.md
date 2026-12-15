@@ -1,7 +1,7 @@
 ---
 title: OpenConnector
 created: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agent-governance, auth-gateway, mcp, integration, access-control]
 readability: 3
@@ -22,7 +22,8 @@ The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, 
 
 ## Status
 
-Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 5 open issues and pull requests as of 2026-12-14 (2 issues and 3 pull requests by the search API, after 4 on 2026-12-13, 6 on 2026-12-12, 4 on 2026-12-11 and 5 on 2026-12-10), and the default branch's newest commit on 2026-12-14 (read-only Nextcloud access over WebDAV and OCS, #1095, and Fusion API Doubao TTS with API-key error refinements, #1106, after the 2026-12-13 SerpWiz provider addition (#1090) and the scheme-less-Convex, Unipile-scheme, and Workable-subdomain fixes (#1093, #1092, #1091), after the 2026-12-12 Atlara provider addition, #1086, and the 2026-12-11 Meshy provider addition, #1079), with the release train holding at v1.11.0 (2026-11-27).
+Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 4 open issues and pull requests as of 2026-12-15 (2 issues and 2 pull requests by the search API, after 5 on 2026-12-14, 4 on 2026-12-13, 6 on 2026-12-12, 4 on 2026-12-11 and 5 on 2026-12-10), and the default branch's newest commit on 2026-12-15 (the A7s Analytics, RuAPI, bf16.ai, and Kunavo provider additions and Meituan Business AI Hub tools, #1121, #1120, #1107, #1113, and #1111, beside a Granola MCP XML fix tolerating bare ampersands, #1117, after the 2026-12-14 read-only Nextcloud access over WebDAV and OCS, #1095, and Fusion API Doubao TTS with API-key error refinements, #1106, after the 2026-12-13 SerpWiz provider addition (#1090) and the scheme-less-Convex, Unipile-scheme, and Workable-subdomain fixes (#1093, #1092, #1091), after the 2026-12-12 Atlara provider addition, #1086, and the 2026-12-11 Meshy provider addition, #1079), with the release train moving to v1.12.0 (2026-12-15).
+v1.12.0 (2026-12-15) adds 48 providers, brings read-only resources from custom MCP servers to `/mcp`, lets an embedding application choose which providers to bundle in a Cloudflare Worker, and retires fourteen v1.11.0 action IDs, the release note asking token grants and the workflows calling them to be updated (Figma project actions among them, replaced by folder-scoped calls) and naming Figma, Doubao Speech, and Fusion API's Nano Banana models as surfaces to update before upgrading.
 v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
 The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
 
@@ -69,6 +70,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - 2026-12-03 - Refreshed the Status counters to 3 open issues and pull requests and the default branch's newest commit of 2026-12-03, with v1.11.0 holding.
 - 2026-12-07 - No release past v1.11.0; the default branch pushed 2026-12-07 with an Argo CD log filter fix (#1038) and the open counters down to 4 issues and pull requests (3 issues and 1 pull request) from 9 on 2026-12-05.
 - 2026-12-11 - No release past v1.11.0; the default branch pushed 2026-12-11 with a Meshy provider addition (#1079); the counters down to 4 open issues and pull requests (3 issues and 1 pull request).
+- 2026-12-15 - Release train moved to v1.12.0 (2026-12-15): 48 providers added, read-only resources from custom MCP servers exposed at `/mcp`, and fourteen v1.11.0 action IDs retired with the release note asking token grants and workflows to be updated (Figma among them); the first rotation re-verification re-fetched every cited URL, all live or answering their documented walls, and the counters refreshed by type (2 open issues and 2 open pull requests as of 2026-12-15).
 
 ## See also
 

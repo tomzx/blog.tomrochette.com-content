@@ -1,7 +1,7 @@
 ---
 title: arifOS
 created: 2026-10-16
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The maintainer positions it as the layer between "agent wants to act" and "actio
 
 ## Status
 
-Active and early: 54 stars and 9 forks as of 2026-10-18, with 15 open issues and pull requests (6 issues and 9 pull requests by the search API) as of 2026-12-14 and the latest push on 2026-12-14 landing federation zen (VISION_ORGAN declared a federated capability package with placement declaration, an evidence bridge, and a red-capable gate, #1142) beside the constitutional reality closure on vault999, phoenix, and hibernation (#1141) and the FI-009 verify fixes (/999/verify over the full population, a memory warrant, and HIB verdict carry), after the 2026-12-13 push closing the F6 authority-binding floor's issuance side (durable storage, consent enforcement, and a verify endpoint, #1086), beside the CI core-tests baseline ratchet (#1085) and the F1-F13 reality-integrity fixes (#1084), after the 2026-12-12 push landing the README's 9-tool wire count (the canonical 8 verbs plus the declared coordination tool, re-checked 2026-12-13 in the README's own line) beside the #1071 audit-zen merge and a uv 0.7.22 lock regeneration, after the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode and the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
+Active and early: 54 stars and 9 forks as of 2026-10-18, with 16 open issues and pull requests (6 issues and 10 pull requests by the search API) as of 2026-12-15 and the latest push on 2026-12-15 landing the VAULT999 reader probing the real vault homes and failing closed (#1148) beside CI hygiene gates (a tracked-but-ignored gate with an expiry ledger and class-B ratchet, #1149, per-repository class_a_extra declarations, #1150, and 24 published non-source files untracked, #1147), after the 2026-12-14 push landing federation zen (VISION_ORGAN declared a federated capability package with placement declaration, an evidence bridge, and a red-capable gate, #1142) beside the constitutional reality closure on vault999, phoenix, and hibernation (#1141) and the FI-009 verify fixes (/999/verify over the full population, a memory warrant, and HIB verdict carry), after the 2026-12-13 push closing the F6 authority-binding floor's issuance side (durable storage, consent enforcement, and a verify endpoint, #1086), beside the CI core-tests baseline ratchet (#1085) and the F1-F13 reality-integrity fixes (#1084), after the 2026-12-12 push landing the README's 9-tool wire count (the canonical 8 verbs plus the declared coordination tool, re-checked 2026-12-13 in the README's own line) beside the #1071 audit-zen merge and a uv 0.7.22 lock regeneration, after the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode and the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&theme=dark&legend=top-left" />
