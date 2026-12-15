@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -98,6 +98,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-12 - Push refresh: the 2026-12-12 default-branch pushes hardened the sandbox's file sync (each sync read into a folder of its own, a failed check backed off, the sandbox's own writes no longer taken for an external change, refresh timeouts told from actual failures, and the model told when a check could not run), corrected the wait-limit docs, and bumped ik_llama.cpp, with v5.2.0 still the latest release; the repo pushed 2026-12-12; stars stand at their 2026-10-10 verification.
 - 2026-12-13 - Push refresh: the default-branch pushes let the sandbox keep preparing after its call returns and retry a late refresh, ended sandbox image work at shutdown, denied all sources on proxied responses, started waiting Studio runs when a place frees up, held moved tool files until attached, showed per-request tok/s in the UI, and documented many-stream drafting as on everywhere, with v5.2.0 still the latest release; the repo pushed 2026-12-13; stars stand at their 2026-10-10 verification.
 
+- 2026-12-15 - Push refresh: the 12-14 and 12-15 default-branch batches merged portable backups into master with the Recovery UI redesign and encrypted backup moves between owners, added a talking-head video backend with a Talking Head add-on and Sophon Realtime v2, tuned llama.cpp kernels for RTX 5090, RTX PRO 6000, GB10, and gfx1151, moved disk prompt restores off the server loop, limited GitHub sign-in to org members, and retired five Python audio backends, TurboQuant, and Olala, with v5.2.0 still the latest release; the repo pushed 2026-12-15; stars stand at their 2026-10-10 verification.
 ## See also
 
 - [Ollama](../ollama/index.md) - the registry-and-daemon incumbent this note sits beside in the local-serving family

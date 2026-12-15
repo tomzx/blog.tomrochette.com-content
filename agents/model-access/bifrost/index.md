@@ -1,7 +1,7 @@
 ---
 title: Bifrost
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, gateway, self-hosted]
 readability: 3
@@ -96,6 +96,7 @@ Not for the broadest provider matrix or the largest community, where LiteLLM sti
 
 - 2026-12-14 - Push refresh: the 2026-12-14 default-branch batch replaced the legacy routing rules engine with model routers (a migration CLI mapping old routing rules, config.json rules, and Helm values to equivalent routers, conditional router mode, router chaining with next-router fallthrough, shared classifiers classifying a request once, server-side pagination and search, and routing-rule fields swapped for model-router fields in logs, metrics, and traces), beside OTel metric label settings off by default, a bifrost User-Agent to upstream providers, streamed /metrics scrapes, and trace export health metrics, with no release past the 2026-12-11 train; the repo pushed 2026-12-14; stars stand at their 2026-10-16 verification.
 
+- 2026-12-15 - Push refresh: the 2026-12-15 default-branch pushes fixed vLLM served names in key-scoped model listings (#11131) and Bedrock PartiallyCompleted batch jobs now reported as completed (#11096), beside third-party-notice updates and Mistral Shieldstral and NVIDIA Content Safety guardrail docs, with no release past the 2026-12-11 enterprise train (ent-v2.9.1-base); the repo pushed 2026-12-15; stars stand at their 2026-10-16 verification.
 ## See also
 
 - [LiteLLM](../litellm/index.md) - the Python incumbent Bifrost positions itself against

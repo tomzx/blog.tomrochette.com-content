@@ -1,7 +1,7 @@
 ---
 title: Ollama
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, model-registry]
 readability: 3
@@ -113,6 +113,7 @@ My disagreeable claim: for coding agents on 16GB laptops, local quantized models
 - 2026-12-12 - Release refresh: the v0.40.22 release object reads stable in the releases listing (2026-12-05 publish time kept per the re-tag ruling, the v0.40.22-rc0 through rc2 tag refs remaining, no v0.40.23 ref yet), its notes headlined by MLX conversation paging (inactive conversations paged to disk, 24-hour expiry, 10 percent filesystem bound, restored from the last checkpoint on return), so v0.40.22 is the latest stable release, and the default branch's newest commits stay the 2026-12-11 evening docs merges; the repo pushed 2026-12-12; stars stand at their 2026-10-16 verification.
 - 2026-12-13 - Push refresh: the default branch added Qwen MoE routed-expert Metal kernels in the MLX runner (#20340), with v0.40.22 still the latest stable release; the repo pushed 2026-12-13; stars stand at their 2026-10-16 verification.
 
+- 2026-12-15 - Release train and push refresh: v0.40.23-rc0 (2026-12-14 20:48 UTC, prerelease) opened the next train beside v0.40.22 stable (the v0.40.22-rc0 through rc2 tag refs remaining, no v0.40.23 stable ref yet, so v0.40.22 stays the latest stable release per the releases-and-tags ruling), and the default branch added Inkling 2 Small support, QSA fused Metal kernels for Qwen4 and 3.8-flash sparse attention, a llama.cpp bump to b13269, an MLX version bump, D3.1 nano prefix bidirectional MLX scoring, sorted qwen4 expert batches on MLX, and failed llama-server streams surfaced; the repo pushed 2026-12-15; stars stand at their 2026-10-16 verification.
 ## See also
 
 - [OpenRouter](../openrouter/index.md) - the hosted multi-provider alternative when local hardware is the bottleneck.

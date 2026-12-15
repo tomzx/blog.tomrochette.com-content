@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -80,6 +80,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 - 2026-12-08 - Push refresh and rotation re-verification: every cited URL re-fetched live (the repository page, the API, the commits, the releases, the README, the LICENSE, the launch post, the docs hub, and the supported-systems page, the three API URLs through the authenticated API) with every claim held, the 2026 release count corrected from four to seven (0.10.1 through 0.10.7), and the default branch's 2026-12-06 version bump to 0.10.8 and 2026-12-07 Windows exit-code fix (#1098) recorded, with 0.10.7 still the latest release; the repo pushed 2026-12-07.
 - 2026-12-11 - Push refresh: the 12-08 evening through 12-10 default-branch commits updated llama.cpp to v1.1.1 (#1097), ended a tool command's whole process tree on timeout or stop in Windows (#1099), ran the integration tests on Windows from a clean checkout (#1101), built backend_ops_test with the project's compile flags (#1100), stopped repacking Q4_0/Q8_0 weights on ARM CPU (#1102), registered GPU modules ahead of the CPU backend so --fit counts the mmproj (#1103), fixed chatbot /upload and /dump paths with spaces (#1104), and documented GGML_VK_DISABLE_FA_FLIP for degraded long prompts with Vulkan on NVIDIA (#1105), with 0.10.7 still the latest release; the repo pushed 2026-12-10; stars stand at their 2026-10-07 verification.
 
+- 2026-12-15 - Push refresh: the default branch took one commit (transcribefile synced to transcribe.cpp v0.6.0 with Metal re-enabled, #1109, 2026-12-14), with 0.10.7 still the latest release and the repo pushed 2026-12-15 per the API; stars stand at their 2026-10-07 verification.
 ## See also
 
 - [Ollama](../ollama/index.md) - the registry-and-daemon counterpart in the local-serving family

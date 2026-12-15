@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -108,6 +108,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 
 - 2026-12-14 - Release train refresh: CLI 0.3.30 (2026-12-14, configurable RAM and VRAM memory limits across engine, HTTP API, CLI, config, and Settings UI, `modelIdleTimeoutMinutes` with the default held at one hour, a live Unload idle models setting, the ~10x Windows streamed-MoE decode slowdown fix, Vulkan timestamp-query hang fixes with a DeviceLost circuit breaker, shared-KV decode and verify with tiled flash prefill on attention_rel_bias, and the Windows installer, environment-name, and CUDA-diagnostic fixes), so 0.3.30 is the latest stable release; the repo pushed 2026-12-14; stars stand at their 2026-10-24 verification.
 
+- 2026-12-15 - Release train refresh: CLI 0.3.31 (2026-12-14, the DeepSeek V4.1 Flash catalog updated to its 2026-12-14 release with generalized tier-0 GSQ-RCO matching, and unified-memory Vulkan free-VRAM miscalculations fixed on Windows 11 Strix Halo with per-heap overcommit reporting), 0.3.32 (2026-12-15, native DeepSeek V4.1 Flash vision projector support across Metal, CUDA, Vulkan, and CPU, magnitude docs for memory, model context, and service ports, and a Linux unwired-UMA streamed expert-bank fix), and 0.3.33 (2026-12-15, iGPU BIOS carve-out memory domains folded into the canonical system domain so streamed MoE models load cleanly on Linux and Windows APUs, a magnitude completion shell-completions command, and CUDA 13 NVRTC loading on Linux and Windows x64), so 0.3.33 is the latest stable release; the repo pushed 2026-12-15; stars stand at their 2026-10-24 verification.
 ## See also
 
 - [Ollama](../ollama/index.md) - the incumbent free local runtime Magnitude races on speed.

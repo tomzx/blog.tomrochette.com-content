@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -77,6 +77,7 @@ Recommended for engineers running several agents against multiple providers who 
 
 - 2026-12-12 - Created.
 
+- 2026-12-15 - Push refresh: the 12-15 default-branch pushes added Kimi K3.1 Pro support on the Kimi Coding Plan (#3211), patched Docker image vulnerabilities (#3233), standardized the open-source LLM gateway description across the repo (#3234), and fit the Docker README under Docker Hub's 25 KB limit, with manifest@6.32.0 (2026-12-10) still the latest release; the repo pushed 2026-12-15.
 ## See also
 
 - [OpenRouter](../openrouter/index.md) - the hosted aggregator alternative when self-hosting is off the table.

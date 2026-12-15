@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -117,6 +117,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 
 - 2026-12-14 - Release refresh: v1.30.0 released 2026-12-14, an accumulation release carrying the Responses API additions (input items with delete and full reads, background mode with cancel, a conversations API), SSO domain-trust hardening (verified-domain email match, DNS proof before a domain is trusted, account links purged when an SSO slug is freed), the EU region mode with Vertex EU regions and an EU content filter, tiered image and video concurrency, Gemini Nano Banana 3, Seedance 2.5 4K and draft mode, the devpass carried-over allowance display, and catalog churn (DeepInfra Ling 3.0 Flash and Flash VL and Together gpt-oss-120b retired, DeepInfra Hy4 Preview deprecated); the 12-14 pushes corrected Seedream 5.0 Pro pricing, scoped the 403 key blacklist to the model mapping, and capped password reset emails per recipient; the repo pushed 2026-12-14; stars stand at their 2026-10-16 verification.
 
+- 2026-12-15 - Push refresh: the 12-15 default-branch pushes pinned const in Gemini response schemas (#5439), trimmed trailing slashes from provider base URLs (#5436), deactivated deepseek flash 1017 from the catalogue, and added V4.1 Flash 1214 on two providers (#5474), with v1.30.0 (2026-12-14) still the latest release; the repo pushed 2026-12-15; stars stand at their 2026-10-16 verification.
 ## See also
 
 - [OpenRouter](../openrouter/index.md) - the gateway whose fee model this one undercuts.
