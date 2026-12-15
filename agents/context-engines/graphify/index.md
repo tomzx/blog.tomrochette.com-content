@@ -1,7 +1,7 @@
 ---
 title: Graphify
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, knowledge-graphs, code-intelligence, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by Graphify Labs, a YC Summer 2026 company of two people in London, Apache-
 
 ## Status
 
-Growing absurdly fast for its age: 126,981 stars as of 2026-10-16, latest release v0.9.130 on 2026-12-13, 3,534 commits in about eight months since 2026-04-03 (as of 2026-12-14), and 15,515 forks and 1,969 open issues and pull requests as of 2026-12-14 (416 contributors as of 2026-12-01, the contributors API's GitHub-user count, the convention this note keeps).
+Growing absurdly fast for its age: 126,981 stars as of 2026-10-16, latest release v0.9.130 on 2026-12-13, 3,534 commits in about eight months since 2026-04-03 (as of 2026-12-14), and 15,558 forks and 2,011 open issues and pull requests as of 2026-12-15 (415 contributors as of 2026-12-15, the contributors API's GitHub-user count, the convention this note keeps).
 Releases v0.9.110 and v0.9.111 (both 2026-11-15) fixed Python aliased-import call linking (`from mod import foo as bar; bar()` now links from method bodies and decorated definitions) and shipped a maintenance-and-security release raising the minimum Python to 3.11, pulling in patched optional and transitive dependencies after 3.10's October 2026 end of life.
 Release v0.9.112 (2026-11-17) shipped the Delphi/Pascal cluster (a form linked to the unit that implements it, calls resolved through global object variables, base classes resolved to their declarations, and units the grammar cannot parse recovered end to end) alongside Java overloaded methods keyed by arity and erased signature, Go bare-receiver resolution to its own package's type, Rust `crate::` imports resolving inside their own crate, C directory-qualified angle includes, a dedup fix keeping prefix-derived words apart from their base words, and an install fix where `graphify claude install` writes its section to the file Claude Code actually reads (an existing CLAUDE.md wins over AGENTS.md), with uninstall symmetric.
 Release v0.9.113 (2026-11-19) raised the packaging floor again: the minimum Python is now 3.11.5 with soupsieve pinned to 4.1.1, clearing the ReDoS advisories reachable through beautifulsoup4 in the optional `svg`/`all`/`pdf` extras (installs on Python 3.11.0 to 3.11.4 keep resolving to 0.9.112), and it kept underscore/case member twins apart in node ids across Ruby, Lua, Scala, and Elixir while a Rust fix reads a prelude trait's generic argument as a reference instead of a wrong `implements`/`inherits` edge.
@@ -140,6 +140,7 @@ Not for small repos where grep and packing are enough, or for buyers who need in
 - 2026-12-08 - Recorded releases v0.9.126, v0.9.127, and v0.9.128 (2026-12-03 to 12-07: Java interface dispatch and VB.NET cross-file calls, the terse `file:line` lookup subcommands `def`, `callers`, `callees`, `chain`, `importers`, `tests`, and `outline` with their rg cross-check, and the Windows-path, Python `@overload`, and Go vendored-package follow-ups, the AST cache schema climbing 61 to 65); forks, open issues, and the commit count refreshed (15,242, 1,864, and 3,488).
 - 2026-12-09 - Recorded release v0.9.129 (2026-12-09, published hours after the previous day's read: nineteen community pull requests of terse-command hardening (file-target matching by `source_file`, `callers --depth` descendant grouping with a cycle guard, `chain` finding a path that returns to a recursive FROM, `tests` failing closed on an ambiguous name) and extractor accuracy across Python, Java, Kotlin, TypeScript, and JavaScript, the resolver-changing fixes bumping the AST cache schema 65 to 66 so those inputs re-extract on the first build after upgrading) with the default branch `v8` even with the tag (compare checked 2026-12-09); forks, open issues, and the commit count refreshed (15,302, 1,900, and 3,509).
 - 2026-12-14 - Recorded release v0.9.130 (2026-12-13, seventeen community pull requests: the Java overload-arity, annotation-stub, and same-package scope fixes, Go embedded-method promotion, Python repeated call-sites and `pkg.__init__` re-export resolution, the C/C++ macro-body call walk, the SQL DO-block routine line, and the Markdown image and constructor-mention fixes, with the resolver-changing inputs re-extracting through the AST cache schema bump 66 to 67, plus the mutual-call, hyperedge-pruning, workspace-export, FK-DDL, and confidence integrity fixes) with main one commit above the tag and a VISION_VALUES.md document added (#6035, compare checked 2026-12-14); forks, open issues, and the commit count refreshed (15,515, 1,969, and 3,534).
+- 2026-12-15 - Full rotation re-verification: every cited URL re-fetched through the day's liveness batch with the api.github.com 403 lines (the release tags) re-read through the authenticated releases feed, v0.9.130 still newest with no push since 2026-12-13; the BENCHMARKS.md supermemory trade-off re-read unchanged with its 2026-07-05 last-updated stamp (fetched 2026-12-15); forks, open issues, and the contributor count refreshed (15,558, 2,011, and 415).
 
 ## See also
 
@@ -151,7 +152,7 @@ Not for small repos where grep and packing are enough, or for buyers who need in
 ## References
 
 - https://github.com/Graphify-Labs/graphify - repository, README, architecture, license, adoption numbers
-- https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/BENCHMARKS.md - the self-published benchmarks, including the supermemory trade-off
+- https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/BENCHMARKS.md - the self-published benchmarks, including the supermemory trade-off (re-fetched 2026-12-15, page unchanged with its 2026-07-05 last-updated stamp)
 - https://graphify.com/ - positioning and the no-embeddings claim
 - https://graphify.com/pricing - the four hosted plans above the free core: monthly, quarterly, and annual prices, the OSS and startup discounts, and the trial terms (re-verified unchanged 2026-10-07, 2026-11-13, and 2026-11-15; quarterly billing recorded 2026-11-24 on the page marked updated 2026-11-23; re-verified unchanged 2026-12-01)
 - https://graphify.com/llms-full.txt - the full plan table grounding the pricing section (monthly and annual billing), fetched 2026-10-07 and re-fetched 2026-12-01 with the plan prices unchanged
