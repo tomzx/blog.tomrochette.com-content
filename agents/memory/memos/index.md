@@ -1,7 +1,7 @@
 ---
 title: MemOS
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The plugin line is the distribution strategy: official OpenClaw plugins (cloud a
 ## Status
 
 **Active and mid-scale.**
-11,800 stars with the default branch's last commit on 2026-11-09 (the v2.0.36 release commit; pushed_at reads 2026-12-11 from side branches), created 2025-07-06, stars as of 2026-11-29 (GitHub API; the star figure is the 2026-10-11 baseline).
+11,800 stars with the default branch's last commit on 2026-11-09 (the v2.0.36 release commit; pushed_at reads 2026-12-15 from side branches), created 2025-07-06, stars as of 2026-11-29 (GitHub API; the star figure is the 2026-10-11 baseline).
 The one independent common-framework datapoint: the academic Agent Memory Leaderboard's first cycle (August 2026) ranks MemOS second among commercial text-memory systems at 45.89, on that framework's scale, not the vendor table's.
 
 <picture>
@@ -96,6 +96,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2026-12-05 - Volatile re-verification: no release after v2.0.36 and no default-branch commit since the November 9 release (the pushed_at movement to 2026-12-05 is side branches); the push date refreshed.
 - 2026-12-07 - Volatile re-verification: no release after v2.0.36 and no default-branch commit since the November 9 release (the pushed_at movement to 2026-12-07 is side branches); the push date refreshed.
 - 2026-12-11 - Volatile re-verification: no release after v2.0.36 and no default-branch commit since the November 9 release (the pushed_at movement to 2026-12-11 is side branches); the push date refreshed.
+- 2026-12-15 - Volatile re-verification: no release after v2.0.36 and no default-branch commit since the November 9 release (the pushed_at movement to 2026-12-15 is side branches); the push date refreshed.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Releases ship through a verified in-app updater (checksum-checked, installed onl
 ## Status
 
 **Young, independent, and invisible outside its own listings.**
-450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-12, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), v0.47.0 (November 25), and v0.48.0 (December 12).
+450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-14, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), v0.47.0 (November 25), and v0.48.0 (December 12).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 
 - 2026-12-12 - Volatile re-verification: no release after v0.47.0 and the default branch stays quiet since November 30 (the pushed_at movement to 2026-12-12 sits outside the default branch); the push date refreshed.
 - 2026-12-13 - Recorded v0.48.0 (December 12, the mobile companion preview with opt-in QR-paired remote control, plain-HTTP LAN transport, and a revocable per-device token, the Antigravity engine through the Antigravity CLI 1.5.27 or newer, closed-choice questions accepting only one provided option with out-of-list replies rejected without settling, the waiting-for-you marker on memory-review-parked chats, and the mobile project list's All / Needs you / Unread filter tabs with live counts); the Cautions engine count moved from four to five.
+- 2026-12-15 - Volatile re-verification: no release after v0.48.0 and the default branch quiet since the December 12 release (the pushed_at movement to 2026-12-14 is the release merge); the push date refreshed to 2026-12-14.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-12
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -27,7 +27,7 @@ The README has led with workflow discovery and off-platform automation since its
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-12 (app-v2.7.213 released 2026-12-11), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-15 (app-v2.7.213 released 2026-12-11), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -136,6 +136,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-11 - Recorded app-v2.7.210 (December 9): the recorded pending batch shipped (the built-in Screenpipe browser removed, Enterprise UI mode respected in background calendar refreshes, the rfdetr_v130a vision PII champion promoted, Windows capture sessions kept alive after a busy GPU readback, and the Claude Code and Codex chat imports retired); recorded the pending December 9-to-11 batch (the full Windows display captured with excluded regions redacted (#8187), secrets-only capture-time redaction added to the CLI with v0.4.60 prepared (#8184), stacked overlapping meeting reminders prioritizing your invites (#8185), meeting notification recording options moved to dropdowns (#8192), the selected Business workspace openable from desktop (#8191), Bun consoles hidden when local workflows run on Windows (#8186), Enterprise recording recovered in the Rust watcher with sign-in retried after outages, and pinned FFmpeg sidecars on hosted shared Enterprise packaging, with the app bumped to 2.7.211 unreleased); the push date refreshed to 2026-12-11.
 
 - 2026-12-12 - Recorded app-v2.7.213 (December 11): the recorded pending December 9-to-11 batch shipped (the full Windows display captured with excluded regions redacted, secrets-only capture-time CLI redaction, stacked meeting reminders prioritizing your invites, dropdown recording options across meeting notifications, the selected Business workspace openable from desktop, and Bun consoles hidden when local workflows run on Windows), with a Windows Enterprise all-users install kept machine-wide when explicitly selected (#8194) joining them and the 2.7.211 bump unpublished before it; the push date refreshed to 2026-12-12.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, the license, the pricing page, the release-tag citations, and the HN threads), with the README's workflow-discovery positioning re-read unchanged and the pricing page re-fetched at 200 with its figures not surfacing to a plain fetch this run (the ladder stands as of its 2026-12-07 read: Free $0, the $21 plan labeled Personal, Business $42 a seat a month, the 50 percent academic first-month discount); recorded the pending post-v2.7.213 batch (December 14-to-15: corporate domain recording limits enforced on Free and Personal with device_id always sent (#8205), paged screenshot work consumed with uploads overlapped (#8181), the Codex ACP adapter updated to 2.15.0 (#8211), the raw-ledger database-free cutover consolidated with the missing raw-capture streams SCR-1452 through SCR-1471 (#8210), and desktop cloud PII redaction moved to AWS Nitro (#8213), the app bumped to 2.7.214 unreleased); the push date refreshed to 2026-12-15.
 
 ## See also
 

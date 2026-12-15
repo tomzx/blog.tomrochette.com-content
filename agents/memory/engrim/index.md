@@ -1,7 +1,7 @@
 ---
 title: Engrim
 created: 2026-09-10
-updated: 2026-12-12
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, sqlite, local-first]
 readability: 3
@@ -34,10 +34,11 @@ The Show HN thread (2026-09-07) reached 93 points as of 2026-09-22, and the repo
 </picture>
 
 I passed on it at launch at 19 points and 27 stars, and the category pass that surfaced it again on 2026-09-10 reversed that call.
-The cadence is unusual: 84-plus commits and 26 PyPI releases since 2026-06-23, with seven releases in the launch week (1.3.0 on 2026-09-07, 1.3.1 through 1.4.1 on 2026-09-10, and 1.4.2 on 2026-09-11) and nine more since (1.4.3 and 1.4.5 on 2026-09-13, 1.4.6 on 2026-09-15 with no 1.4.4, 1.4.7 on 2026-09-17, 1.4.8 on 2026-09-18, and three on 2026-09-22 alone).
+The cadence is unusual: 84-plus commits and 27 PyPI releases since 2026-06-23, with seven releases in the launch week (1.3.0 on 2026-09-07, 1.3.1 through 1.4.1 on 2026-09-10, and 1.4.2 on 2026-09-11) and ten more since (1.4.3 and 1.4.5 on 2026-09-13, 1.4.6 on 2026-09-15 with no 1.4.4, 1.4.7 on 2026-09-17, 1.4.8 on 2026-09-18, three on 2026-09-22 alone, and v1.5.0 on 2026-12-14 after an eighty-three-day pause).
 Earlier releases folded in same-day fixes requested in the thread (an uninstall command, Codex auto-detection, stop-hook handling, a multi-store `engrim merge`), v1.4.2 adds native OpenAI Codex hook integration and parity, and v1.4.3 advertises explicit outputSchema declarations across the four core MCP tools so clients can introspect structured payloads, verified by a new schema regression test (234 tests passing).
 v1.4.5 adds an `engrim doctor` health check with self-repair and self-healing hook fallbacks, v1.4.6 makes all four core MCP tools serve structured JSON payloads so strict clients like OpenCode stop rejecting the responses, v1.4.7 adds an MCP result-size hint (`_meta: anthropic/maxResultSizeChars`) on `engrim_context` so Claude Code keeps the boot pack in model context instead of offloading it to a disk file, and v1.4.8 moves the per-prompt minder slice out of the system prompt into a synthetic part attached to the user message for OpenCode, keeping the system prompt byte-identical across requests so provider prefix caches (vLLM, Anthropic prompt caching) survive new turns, with the suite at 259 tests green.
 On 2026-09-22 three releases landed in one day: v1.4.9 adds a GitHub Copilot CLI adapter (`engrim setup --copilot`, hooks plus MCP, attribution `copilot`) contributed by an outside committer, which the release notes bill as sixth-harness coverage and the README now presents as seven named CLIs under a rebranded "Universal Cross-Model & Cross-Agent Episodic Memory Standard" banner with an engrim.dev site, v1.4.10 hardens Windows CI across a seven-platform matrix, and v1.4.11 adds managed Codex guidance (an Engrim block injected into `$CODEX_HOME/AGENTS.md`) plus opt-in MCP registration (`--codex-mcp`) with `origin_agent="codex"` provenance, with the suite at 316 tests green.
+The train restarted on 2026-12-14 after the quiet stretch: v1.5.0 (PyPI in sync at 1.5.0 as of 2026-12-15) adds the safe-to-/clear prompt (the Stop hook shows one line, once per session, after it saves a turn: `checkpoint saved (70 turns) · safe to /clear`, only when nothing is left to capture, the count set with `ENGRIM_CLEAR_PROMPT_TURNS` and older installs updated by re-running `engrim setup --claude`), a duplicate guard on `engrim add` that refuses a record matching an active one in the same project and names the existing record's id (`--force` overrides, with opposite meanings, different dates or numbers, and different word order not treated as duplicates), and `engrim review --dismiss`, which marks everything logged so far as reviewed so the capture reminder stops.
 Single maintainer plus first outside contributors, no funding, no institutional backing.
 
 ## Strengths
@@ -91,6 +92,7 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (the repository API, license, releases, README, PyPI, the Show HN thread and its Algolia record, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), one fact changed: the default branch moved for the first time since September with a docs commit adding SEO metadata, a sitemap, robots.txt, and llms.txt (2026-12-08), while no release follows v1.4.11 (PyPI still at 1.4.11 with 26 releases), the seven-CLI banner is unchanged, the license stays MIT, and the thread stays at 93 points; the push date refreshed to 2026-12-08.
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI, the Show HN thread and its Algolia record, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-08, PyPI still at 1.4.11, no release after v1.4.11, the license still MIT).
+- 2026-12-15 - Recorded v1.5.0 (December 14, PyPI in sync at 1.5.0, 27 releases) after the eighty-three-day quiet stretch: the once-per-session safe-to-/clear Stop-hook line (`checkpoint saved (70 turns) · safe to /clear`, only when nothing is left to capture, tuned with `ENGRIM_CLEAR_PROMPT_TURNS`, older installs updated by re-running `engrim setup --claude`), the duplicate guard on `engrim add` refusing a record that matches an active one in the same project (opposite meanings, different dates or numbers, and different word order excluded, `--force` overrides), and `engrim review --dismiss` marking everything logged so far as reviewed; the push date refreshed to 2026-12-14.
 
 ## See also
 
@@ -106,6 +108,6 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 - https://hn.algolia.com/api/v1/items/49594008 - the Show HN thread (93 points, 64 comments as of 2026-09-22): launch claims, the in-repo-docs counterpoint, the moderator AI-content flag, and same-day fixes
 - https://news.ycombinator.com/item?id=49594008 - the thread's canonical page confirming 93 points as of 2026-09-22
 - https://raw.githubusercontent.com/timgordontg/engrim/main/README.md - architecture (FTS5 plus model2vec), provenance, CLI surface, the seven-CLI banner, security notes, and the 105-session case study
-- https://pypi.org/pypi/engrim/json - 26 releases from 0.7.0 (2026-06-23) to 1.4.11 (2026-09-22), MIT classifier, Python 3.10+
+- https://pypi.org/pypi/engrim/json - 27 releases from 0.7.0 (2026-06-23) to 1.5.0 (2026-12-14), MIT classifier, Python 3.10+
 - https://api.github.com/repos/timgordontg/engrim/releases/latest - v1.4.11 notes: managed Codex guidance, optional `--codex-mcp` registration, and codex provenance; v1.4.9 had added the GitHub Copilot CLI adapter and v1.4.8 the OpenCode minder prefix-cache fix
 - https://api.github.com/repos/timgordontg/engrim/license - the MIT LICENSE file, verified through the GitHub API

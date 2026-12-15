@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-14, latest release v0.25.1 (December 13), Apache-2.0, as of 2026-12-14 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-13, latest release v0.25.1 (December 13), Apache-2.0, as of 2026-12-15 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-11 - Volatile re-verification: no release object after v0.25.0; recorded the pending December 11 release-branch merges (release/0.25.1 with the retired migrate package's manifest and test configs moving with the package and the evals files kept until the change ships, merged through the proofs and evals branches with a backmerge of main after the 0.25.0 release); the push date refreshed to 2026-12-11.
 - 2026-12-13 - Volatile re-verification: no release object after v0.25.0; the release train moved, the v0.25.1 release commit landing on main December 13 with no tag or release object yet (the release/0.25.1 train the 2026-12-11 bullet recorded shipped its commit), and the install smoke now also runs from its temp folder by its resolved path, expects no semantic-search hint after an upgrade from 0.25.0 or later, and runs from the latest published version as release.sh does; the push date refreshed to 2026-12-13.
 - 2026-12-14 - Recorded v0.25.1 (December 13), the restructure release (130,741 lines of product source becoming 122,609) removing the migrate command and the OpenCode 1.x adapter package (OpenCode support stays through the CLI-shipped memory plugin), the Hermes plugin rebuilt on plur-memory, and the Python SDK on PyPI for the first time as plur-memory, with named-store checks on rating and pinning, project hooks no longer taken as a folder's standing answer, and the folders.yaml comment-loss caveat; the 2026-12-13 no-release-object state resolved; the push date refreshed to 2026-12-14.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, README, the engram spec, the benchmark page, plur-bench, npm, and the awesome-claude-code listing); no release after v0.25.1 with @plur-ai/core in sync at 0.25.1 and the default branch quiet since the release; the benchmark page re-read with the 97.6 percent recall headline unchanged and plur.ai/pricing still answering 404; the push date re-read at 2026-12-13.
 
 ## See also
 

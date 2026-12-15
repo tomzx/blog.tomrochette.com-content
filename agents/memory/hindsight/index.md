@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-12, stars as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-15, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&theme=dark&legend=top-left" />
@@ -120,6 +120,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-12-10 - Volatile re-verification: no release after v1.3.1 (PyPI in sync at 1.3.1); the pending batch extended (December 8-to-10: a deadlocked retain write retried without paying for extraction again (#7218), reflect failing over to the next chain member when an unusable page edit or a closed done breaks the run (#7313), the server running on winloop on Windows (#7294), a timed-out reflect logging where its time went (#7310), and the control-plane timeline ordered by mentioned date with page moves, a live operation dialog, and CJK bold (#7369)); the push date refreshed to 2026-12-10.
 - 2026-12-11 - Recorded v1.3.2 (December 10, PyPI in sync at 1.3.2): the December 2-to-10 pending batches shipped in full (the HindsightMemory capability for pydantic-ai with Pydantic AI 2.x support, keyset pagination for the memory scan with cursor walks, retain appends re-cutting only the last chunk, reflect leaving recall out when the call does not offer it, the December 7-to-8 recall, template, and repair items, and the December 8-to-10 reliability items), beside lockfile dependency updates and the v1.3.1 changelog, release post, and Hindsight Wrapped 2026 post; two post-release commits remain pending (the v1.3.2 changelog and blog post, and a WIF-authenticated AI code-review CI gate); the push date refreshed to 2026-12-11.
 - 2026-12-13 - Volatile re-verification: no release after v1.3.2 (PyPI in sync at 1.3.2); the pending batch extended from two to six commits past the tag (the WIF-authenticated AI code-review gate landing with the gate's tooling run from main rather than the PR head, the OpenMausBot integration's docs and skill pack, and the css-what lockfile bumps in the root lockfile and embed control center UI); the push date refreshed to 2026-12-12.
+- 2026-12-15 - Volatile re-verification: no release after v1.3.2 (PyPI in sync at 1.3.2); the pending batch extended from six to 47 commits past the tag (December 14-to-15: the Gemini Decisions API provider for every operation (#7540), live thoughts, a memory watcher beside coding agents hidden by default (#7539), oversized appends redacting only their new tail (#7498), queued appends that run again adding their text once (#7510), decision requests naming their banks when attribution is on (#7535), and requests split at the endpoint's question cap, 64 for Clef (#7534)); the push date refreshed to 2026-12-15.
 
 ## See also
 

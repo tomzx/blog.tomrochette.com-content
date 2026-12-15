@@ -1,7 +1,7 @@
 ---
 title: Operator Memory
 created: 2026-10-17
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, documentation, markdown, context-engineering]
 readability: 3
@@ -26,7 +26,7 @@ It came out of the author's August 2025 internal/ folder convention and ships wi
 ## Status
 
 **Young, single-author, and carried by one viral essay.**
-461 stars as of 2026-11-04 (GitHub API), with the repository pushed 2026-11-26, created 2026-08-16, BSD-3-Clause, re-checked 2026-11-27.
+461 stars as of 2026-11-04 (GitHub API), with the repository pushed 2026-12-14, created 2026-08-16, BSD-3-Clause, re-checked 2026-12-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aerovato/operator-memory&type=date&theme=dark&legend=top-left" />
@@ -35,7 +35,7 @@ It came out of the author's August 2025 internal/ folder convention and ships wi
 </picture>
 claude-code@v0.3.1 (November 22) reuses the preamble in full-history forks; since then the default branch retired preamble v1.1 so v2.0 is the only preamble and consolidated the source checkouts and Copilot guides in the references docs (November 22 to 24, unreleased).
 
-The batch shipped: codex@v0.6.0 (November 25) carries the preamble v1.1 retirement and the v2.1 rollout, codex@v0.6.1 (November 25) restores the preamble after first-turn edits and reorganizes the brain docs, and helper@v1.14.1 (November 26) recovers conflicting Codex marketplace installs.
+The batch shipped: codex@v0.6.0 (November 25) carries the preamble v1.1 retirement and the v2.1 rollout, codex@v0.6.1 (November 25) restores the preamble after first-turn edits and reorganizes the brain docs, and helper@v1.14.1 (November 26) recovers conflicting Codex marketplace installs. deepseek@v0.5.1 (December 14) ends the quiet stretch that followed: the DeepSeek adapter's memory prompt is ordered correctly and its version gating removed (PR #84).
 
 The liao.gg essay (2026-10-03, updated 2026-10-05) reached 392 points and 312 comments on Hacker News, and the repository is the essay's grounded implementation, so the adoption and the argument share one author.
 Development is active: the helper passed 26 npm releases in three months (now at 1.14.1, with the core's machine-stable versioned preamble rollout landed), and the roadmap names an observation engine, reliable brain updates, and cache-aware preamble rendering as unfinished work.
@@ -84,6 +84,7 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-11-27 - Recorded the batch's release (codex@v0.6.0 and codex@v0.6.1 on November 25, helper@v1.14.1 on November 26): the preamble restored after first-turn Codex edits, the brain docs reorganization, and conflicting Codex marketplace installs recovered; the helper count moved to 26 releases through 1.14.1 and the push date to 2026-11-26.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, architecture and comparison docs, the license, the issue comment, and the npm registry), helper still at 1.14.1 on the registry (modified 2026-11-26) and the repository still quiet since 2026-11-26; no facts changed.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, architecture and comparison docs, the license, the npm registry, and the issue comment re-read through authenticated gh api where the anonymous fetch answered 403), all reachable; helper still at 1.14.1 on the registry and the repository still quiet since 2026-11-26; no facts changed.
+- 2026-12-15 - Recorded deepseek@v0.5.1 (December 14): the DeepSeek adapter's memory prompt ordered and version gating removed (PR #84), the first release after the quiet stretch that began November 26; the Status push date refreshed to 2026-12-14.
 
 ## See also
 
