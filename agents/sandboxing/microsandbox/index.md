@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-15
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02 and 193 as of 2026-12-11, pushed 2026-12-11, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), pushed 2026-12-15, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -44,6 +44,7 @@ The train ran on through 2026-12-04, still unreleased past v0.8.4: Ruby source a
 The train ran on through 2026-12-05 with the version bumped to 0.8.5 on main on 2026-12-04 and no published release as of 2026-12-05: inline ReadFile and WriteFile agent RPCs, snapshot restore setting DNS rebind protection in the SDK, non-root access to guest kvm in agentd, old disk layers deleted after compaction and the old root chain removed after growing a stopped disk, unordered OCI config sets canonicalized in the image cache, ICMP network rules carrying a port filter rejected, ENOENT for unsupported Windows names, and legacy local-archive provenance recovered after the v0.8 upgrade.
 The version on main then moved past the 0.8.5 bump to 0.9.0-rc.1, tagged on 2026-12-04, and that tag carries no published release as of 2026-12-05 either, so v0.8.4 remains the newest release.
 v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08, gaining its own prerelease object the same day (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), and v0.8.5 then shipped on 2026-12-11 as the newest full release, landing the train recorded above (snapshot restore setting DNS rebind protection in the SDK, non-root access to guest kvm in agentd, offline Sandboxfile checks in the CLI, live env and workdir modifications through the SDK, ICMP echo relay on Windows, and the explicit migration recovering legacy local plaintext secrets, with the default secret store made configurable in global config); main's post-v0.8.5 work stays unreleased: snapshot groups supported on remote contexts, TCP Nagle flattened onto NetworkSpec and NetworkConfig and disabled on relay sockets into the guest, host DNS refreshed on configuration changes, and the Rust dependency advisories cleared, with no v0.9.0-rc.3 tag as of 2026-12-12, main adding run and restore --stream, an active status command, and an SFTP home cwd to the unreleased batch, and the repository pushed 2026-12-12.
+The unreleased batch ran on through 2026-12-15: Sandboxfile supporting secret store references, digest-pinned image references resolved from the local cache, transient registry failures retried, the SDK's tokio signal handlers moved to an alternate signal stack, full filesystem metadata exposed in the Go SDK, empty bind sources and failed-chdir pty execs rejected, and a zero database connection pool size refused, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, and the repository pushed 2026-12-15.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -113,6 +114,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-11 - Recorded v0.8.5 (2026-12-11, the newest full release landing the 12-04 version bump's train: DNS rebind protection on snapshot restore, non-root guest kvm access, offline Sandboxfile checks, live env and workdir SDK modifications, ICMP echo relay on Windows, and the legacy local plaintext secrets migration with the default store made configurable in global config) with the v0.9.0-rc pair still the newest objects on the 0.9 line, main's post-release batch unreleased (remote-context snapshot groups, the Nagle flatten and relay-socket disable, host DNS refresh on configuration changes, dependency advisories cleared), open issues and PRs moving from 191 to 193, and the repository pushed 2026-12-11.
 
 - 2026-12-12 - Volatile refresh: main's unreleased batch grew (run and restore --stream, an active status command, an SFTP home cwd), the releases list and tag list re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag as of 2026-12-12, and the repository pushed 2026-12-12.
+- 2026-12-15 - Volatile refresh: the unreleased batch ran on through 2026-12-15 (Sandboxfile secret store references, digest-pinned image references from the local cache, registry retry, the SDK's alternate signal stack for tokio signal handlers, Go SDK full filesystem metadata, and the empty-bind-source, failed-chdir pty, and zero-pool-size rejections), the releases and tag lists re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 193 to 178 (106 issues only by the search API), and the repository pushed 2026-12-15.
 
 ## See also
 

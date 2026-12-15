@@ -19,6 +19,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Brood Box](brood-box/index.md) - Stacklok's libkrun microVM runner, changes land only through a per-file diff engine on a copy-on-write snapshot, with interactive review opt-in.
 - [Clawk](clawk/index.md) - the disposable-VM workstation tool, the agent gets its own Linux machine instead of yours, pre-1.0 on macOS.
 - [Container Use](container-use/index.md) - Dagger's MCP server giving each agent a container on its own git branch, the parallel-workflow entry archived by its README on 2026-12-03 after a release train that stopped in August 2025.
+- [CubePod](cubepod/index.md) - CubePlex's Kubernetes-native Kata microVM sandbox platform with a persistent block-backed rootfs, zero-export hibernation, and an E2B wire-compatible API, five weeks old with self-published numbers.
 - [CubeSandbox](cubesandbox/index.md) - Tencent's E2B-compatible RustVMM/KVM microVM sandbox, sub-60ms boots, its traction built on launch announcements rather than community discussion.
 - [Drop](drop/index.md) - the rootless namespace sandbox that reuses your installed Linux distro instead of an image or VM, optional gVisor underneath.
 - [E2B](e2b/index.md) - the hosted Firecracker-microVM sandbox API the category's self-hosted members measure themselves against, with its runtime now open source.
@@ -65,3 +66,4 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-10-21 - Added Overalls.
 - 2026-10-31 - Added Sandstorm.
 - 2026-11-14 - Added Agent Substrate.
+- 2026-12-15 - Added CubePod.

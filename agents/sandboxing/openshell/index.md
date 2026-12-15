@@ -1,7 +1,7 @@
 ---
 title: OpenShell
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, nvidia, open-source]
 readability: 3
@@ -49,6 +49,8 @@ v0.1.12 (2026-12-08) then shipped the train in another upgrade-notes-heavy cut: 
 The train ran on through 2026-12-11, still unreleased past v0.1.12: a v0.1.13-pre tag train (pre.1 cut 2026-12-08 22:22 UTC through pre.4 on 2026-12-10 13:23 UTC) joined the tag list with no release objects, and main's batch carried packaging and driver removals beside fixes (the deb, rpm, and snap package publishing stopped, the compute drivers and packages removed as migrated to desktop and packages, the sandbox user given a private /sandbox on Kubernetes, restrictive default policy allowing read-only /sys/fs/cgroup, ambiguous protocol fields rejected before forwarding, P-521 signing patched with yanked Serde releases replaced, sandbox deletes reconciled when the driver event is missed, ResourceExhausted from a driver kept off sandbox create, and the k3s gateway-restart continuity and remaining driver-agnostic e2e tests ported), with the repository pushed 2026-12-11 and open issues and PRs at 922 by the repository API as of 2026-12-11.
 The train ran on through 2026-12-12, still unreleased past v0.1.12: the v0.1.13-pre tag train extended to pre.5 (cut 2026-12-11 10:06 UTC) with still no release objects, and main added a bounded empty_dir workspace volume for the Kubernetes driver and a fix closing the client after a request carrying Connection: close, with the repository pushed 2026-12-12 and open issues and PRs at 926 by the repository API as of 2026-12-12.
 The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 pair, with the v0.1.13-pre train still ending at pre.5 and no release object past v0.1.12, and open issues and PRs at 939 by the repository API as of 2026-12-14.
+
+The v0.1.13-pre train extended to pre.6 (the tag pointing at the 2026-12-12 00:33 UTC commit) with still no release object past v0.1.12, and main ran on through 2026-12-15 (supervisor sessions rebalanced for high availability with gateway rollouts drained, application endpoint registration decoupled from the compute drivers, OCSF sandbox records carrying captured labels and the workload account, request IDs and trace context forwarded to opted-in upstreams, GraphQL POST parameter validation, and the GPU and remaining Kubernetes e2e tests ported to testkit), with open issues and PRs at 947 by the repository API and the repository pushed 2026-12-15.
 **Late September 2026 NVIDIA folded OpenShell into a branded Open Agent Safety Platform reference design alongside NVIDIA Sentry and BlueField-4 in-silicon enforcement on a dedicated product page, and stars jumped roughly 4,300 in the following three days, a vendor push rather than a Hacker News wave, whose debut threads drew only 2 or 3 points.**
 NVIDIA's own blog still calls it an early preview, and a stable line eleven point releases deep plus experimental Kubernetes and GPU features say production use is an early bet.
 The CNCF contribution changes what the bet rides on: the vendor-departure risk that made it a bet on NVIDIA specifically now sits on community governance instead.
@@ -117,6 +119,7 @@ Not for production-critical paths this quarter, or shops that cannot run Docker 
 
 - 2026-12-12 - Volatile refresh: the v0.1.13-pre tag train extended to pre.5 (cut 2026-12-11 10:06 UTC) still without release objects, main added a bounded empty_dir workspace volume for the Kubernetes driver and a Connection: close client fix, v0.1.12 still the newest release, open issues and PRs at 926 by the repository API, with the repository pushed 2026-12-12.
 - 2026-12-14 - Volatile refresh: the repository pushed 2026-12-14 with no default-branch commit past the 2026-12-12 pair, the v0.1.13-pre train still ending at pre.5 with no release object past v0.1.12, and open issues and PRs moving from 926 to 939 by the repository API.
+- 2026-12-15 - Volatile refresh: the v0.1.13-pre train extended to pre.6 (the tag on the 2026-12-12 00:33 UTC commit) still without release objects, main ran on through 2026-12-15 (HA supervisor-session rebalancing with gateway-rollout draining, endpoint registration decoupled from compute drivers, OCSF records carrying captured labels and the workload account, request IDs and trace context to opted-in upstreams, and the GPU and Kubernetes e2e ports to testkit), open issues and PRs moving from 939 to 947 by the repository API, with the repository pushed 2026-12-15.
 
 ## See also
 
