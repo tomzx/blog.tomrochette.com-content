@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -10,22 +10,22 @@ audience_notes: >
   Assumes you know what an agent CLI is and have a subscription or API key for one; the Agent Client Protocol is explained where it matters.
 ---
 
-agent-shell is Álvaro Ramírez's GPL-3.0 Emacs package that runs Claude Code, Gemini CLI, Codex, and 22 other agent CLIs in native Emacs buffers over the Agent Client Protocol (ACP).
+agent-shell is Álvaro Ramírez's GPL-3.0 Emacs package that runs Claude Code, Gemini CLI, Codex, and 23 other agent CLIs in native Emacs buffers over the Agent Client Protocol (ACP).
 
 ## What it is
 
 agent-shell brings the agents to Emacs with its buffers and bindings and no terminal emulation, and talks to each one over ACP through the author's acp.el package, on top of shell-maker and comint.
-It works with 25 agents as of 2026-12-05, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, and Qwen Code, plus any other agent that speaks ACP.
+It works with 26 agents as of 2026-12-15, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, and Qwen Code, plus any other agent that speaks ACP.
 Some agents carry ACP built in (Gemini CLI) and others need an adapter package (claude-code-acp for Claude Code, codex-acp for Codex), and the README's FAQ states that agents without ACP are out of scope.
 Sessions live in a comint shell or in a viewport for paging through earlier interactions, with thought, tool call, and activity sections that fold, a prompt history, and a traffic viewer for the ACP exchange.
 MCP servers can be declared once in `agent-shell-mcp-servers` so the configuration is not repeated for every agent.
 An experimental mode runs agents in devcontainers or Docker containers.
-It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 0.99.7 with Emacs 29.1 as the minimum.
+It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.0.5 with Emacs 29.1 as the minimum, read December 15, 2026.
 
 ## Status
 
 **agent-shell is active and independently covered, but it ships no GitHub releases: 2,133 stars and 275 forks as of 2026-12-05, a 233-point third-party launch thread, and MELPA as the only versioned channel.**
-Created 2025-09-09, pushed 2026-12-09, 20 open issues, and at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2025-09-09, pushed 2026-12-14, and 15 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
 The repository has no GitHub releases; the version lives in the package header and in the author's dated update posts, the latest being the 0.98 updates of November 20, 2026.
 On Hacker News a third-party thread of 2025-10-12 linking the launch post read 233 points and 46 descendants, a second third-party submission of 2026-01-29 read 37 points and 6 descendants, the author's own update posts read 62, 33, 28, 24, and 6 points, and a 4-point submission of the 0.98 updates came from another account, all as of 2026-12-05.
 
@@ -76,6 +76,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (GPL-3.0, not archived), still no tagged release.
+- 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (11 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): the package header re-read at version 1.0.5 above the recorded 0.99.7, the README roster re-read at 26 supported agents above the recorded 25, still no tagged release with MELPA still the versioned channel, and open issues re-read at 15; the repository pushed December 14, 2026 (GPL-3.0, not archived).
 
 ## See also
 
@@ -87,10 +88,10 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 
 ## References
 
-- https://raw.githubusercontent.com/xenodium/agent-shell/HEAD/README.org - the README: the 25-agent roster, the FAQ on ACP support and slash commands, MCP configuration, the traffic viewer, related packages, and the MELPA badge, read 2026-12-05
-- https://api.github.com/repos/xenodium/agent-shell/contents/agent-shell.el - the package header: version 0.99.7, Emacs 29.1 minimum, acp.el and shell-maker dependencies, read 2026-12-05
+- https://raw.githubusercontent.com/xenodium/agent-shell/HEAD/README.org - the README: the 26-agent roster, the FAQ on ACP support and slash commands, MCP configuration, the traffic viewer, related packages, and the MELPA badge, read 2026-12-05 and re-read 2026-12-15 at 26 supported agents
+- https://api.github.com/repos/xenodium/agent-shell/contents/agent-shell.el - the package header: version 1.0.5 with Emacs 29.1 as the minimum, acp.el and shell-maker dependencies, read 2026-12-05 and re-read 2026-12-15 at 1.0.5
 - https://github.com/xenodium/agent-shell/blob/main/LICENSE - the GNU General Public License version 3 text, read through the repository's license endpoint on 2026-12-05
-- https://api.github.com/repos/xenodium/agent-shell - stars, forks, creation and push dates, the GPL-3.0 license field, 20 open issues, and no releases, read 2026-12-05
+- https://api.github.com/repos/xenodium/agent-shell - stars, forks, creation and push dates, the GPL-3.0 license field, 20 open issues and no releases, read 2026-12-05, with open issues re-read at 15 on 2026-12-15
 - https://xenodium.com/introducing-agent-shell - the launch post of September 25, 2025, which introduces acp.el and describes ACP as developed between Zed and Google people
 - https://xenodium.com/agent-shell-0-98-updates - the November 20, 2026 update post (rendering, performance, and fixes, with DeepSeek Harness joining)
 - https://hn.algolia.com/api/v1/search?query=%22agent-shell%22&hitsPerPage=8 - the quoted search, 135 hits with the launch thread first, fetched 2026-12-05

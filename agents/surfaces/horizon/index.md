@@ -1,7 +1,7 @@
 ---
 title: Horizon
 created: 2026-12-05
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, agent-hosts, rust]
 readability: 3
@@ -21,8 +21,8 @@ It is written in Rust (edition 2024) on eframe/egui with wgpu rendering over ala
 
 ## Status
 
-**Horizon is active and small: 726 stars and 32 forks as of 2026-12-05, nine releases since March 2026, and one 84-point Show HN thread, while its newest release is four months behind its default branch.**
-Created 2026-03-15, pushed 2026-12-09, 9 open issues by the search API (the repository endpoint's 12 counts pull requests too), and 6 contributors as of 2026-12-05.
+**Horizon is active and small: 726 stars and 32 forks as of 2026-12-05, nine releases since March 2026, and one 84-point Show HN thread, while its newest release is more than four months behind its default branch.**
+Created 2026-03-15, pushed 2026-12-15, and 13 open issues by the search API as of 2026-12-15 (the repository endpoint agreeing this read), and 6 contributors as of 2026-12-05.
 Nine releases run from v0.1.1 (March 21, 2026) through v0.2.0 (March 23) to v0.2.7 (August 2, 2026), which added Pi agent panels, minimap navigation, and opt-in local speech-to-text dictation for source builds.
 The README says it plainly: v0.2.7 predates browser panels, Device panels, Device Sync, and casting, and until the next release you build from source to get them.
 On Hacker News the self-submitted Show HN of 2026-03-17 read 84 points and 32 descendants as of 2026-12-05, with 16 top-level comments and 32 in the tree, 22 distinct commenters besides the submitter, and no top-level comment from the submitter.
@@ -43,7 +43,7 @@ On Hacker News the self-submitted Show HN of 2026-03-17 read 84 points and 32 de
 
 ## Cautions
 
-- **The release you can download is four months old: v0.2.7 dates from 2026-08-02 while main takes commits daily, and the README's headline features exist only in a source build.**
+- **The release you can download is more than four months old: v0.2.7 dates from 2026-08-02 while main takes commits daily, and the README's headline features exist only in a source build.**
 - Building from source needs Rust 1.95+ and Git LFS for bundled fonts and assets, and the app has no in-app updater.
 - Linux and macOS only, with no Windows build; Safari panels are macOS-only and Apple TV casting is Linux-only.
 - By default it adds its agent skills, plugins, and MCP registrations to the usual folders of Claude Code, Codex, and other agents in your home directory; `HORIZON_AGENT_INTEGRATIONS=off` stops new installs but removes nothing an earlier Horizon put there.
@@ -75,6 +75,7 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
+- 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (6 answering 200, the five api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): main still taking commits daily with the three newest commits all dated December 15, the release train unchanged at v0.2.7 (August 2), and open issues re-read at 13 by the search API; the repository pushed December 15, 2026 (MIT, not archived).
 
 ## See also
 
@@ -90,9 +91,9 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - https://api.github.com/repos/peters/horizon - stars, forks, creation and push dates, the MIT license field, and the repository description and topics, read 2026-12-05
 - https://api.github.com/repos/peters/horizon/releases - the nine releases from v0.1.1 (2026-03-21) to v0.2.7 (2026-08-02), read 2026-12-05
 - https://api.github.com/repos/peters/horizon/releases/tags/v0.2.7 - the release body: Pi agent panels, minimap navigation, speech-to-text dictation for source builds, and the fixes list
-- https://api.github.com/repos/peters/horizon/commits - main's three newest commits of 2026-12-05
+- https://api.github.com/repos/peters/horizon/commits - main's three newest commits of 2026-12-05, re-read 2026-12-15 with the three newest all dated December 15
 - https://api.github.com/repos/peters/horizon/contributors - the six contributors
-- https://api.github.com/search/issues?q=repo:peters/horizon+type:issue+state:open - the nine open issues on 2026-12-05
+- https://api.github.com/search/issues?q=repo:peters/horizon+type:issue+state:open - the nine open issues on 2026-12-05, re-read at 13 on 2026-12-15
 - https://hn.algolia.com/api/v1/items/47416227 - the Show HN thread: 84 points, 16 top-level comments, 32 in the tree, and the skeptical replies
 - https://hacker-news.firebaseio.com/v0/item/47416227.json - the same thread's 32 descendants
 - https://hn.algolia.com/api/v1/search?query=github.com%2Fpeters%2Fhorizon&tags=story&hitsPerPage=8 - the repository URL search: the Show HN and two other authors' stories at 6 and 3 points

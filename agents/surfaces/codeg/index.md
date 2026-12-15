@@ -1,7 +1,7 @@
 ---
 title: Codeg
 created: 2026-10-11
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, agentic-development-environments, open-source]
 readability: 3
@@ -93,6 +93,7 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (Apache-2.0, not archived), the release train unchanged at v0.53.0 (December 8).
 - 2026-12-11 - Volatile re-verification on the released signal, recorded v0.54.0 (December 11, Codeg extensions enabled by default with official extensions browsable in Harness → Discover and installable from npm, GitHub, a local folder, an archive link, or a custom catalogue, workspace customization through themes, terminal colours, side panels, full-page tools, and status bar items, slash commands, attachment sources, file previews, agent tools, MCP servers, and automation templates joining conversations, permissions reviewable before install, and an authoring skill with command-line templates; the Claude Code adapter to 0.117.0 with an auto-refreshing Subscription limits page, OpenCode 2.5.1 marking interrupted Code Mode calls, Kimi Code to 2.10.0 requiring Node.js 24.15.0 or later, and Antigravity CLI 1.5.28 forking a conversation from a selected reply) as the new head of the train above v0.53.0, the repository pushed December 11.
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 12, 2026 (Apache-2.0, not archived), the release train unchanged at v0.54.0 (December 11).
+- 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (Apache-2.0, not archived), the release train unchanged at v0.54.0 (December 11).
 
 ## See also
 

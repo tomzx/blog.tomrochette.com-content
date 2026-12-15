@@ -1,7 +1,7 @@
 ---
 title: puppyone
 created: 2026-10-27
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, open-source, agent-context]
 readability: 3
@@ -28,7 +28,7 @@ The maker is puppyone Tech Pte Ltd, and desktop telemetry is two documented pseu
 
 **Active and very young, with zero independent coverage.**
 The repository was created 2026-06-29 and shows 1,331 stars and 124 forks as of 2026-10-27, with commits landing the same day.
-The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11), carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in), and v0.5.1 (November 28) above them as the latest: a signed and notarized macOS build beside the first Windows bundle (unsigned) with binaries mirrored at downloads.puppyone.ai, whose What's Changed names the cross-platform Windows and Linux desktop architecture landing (PR #130 and #131) alongside the interrupted v0.4.4 upload recovery, written through PR titles, and a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
+The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11), carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in), and v0.6.0 (December 14, a signed and notarized macOS build beside the Windows x64 Rust GPUI bundle kept unsigned, promoted from internal release v0.6.0-internal.78 with binaries mirrored at downloads.puppyone.ai and matching SHA-256 metadata, its What's Changed naming the v0.5.1 promotion to main and secure-credential-storage errors localized and failing before the browser opens, both through PR titles) above v0.5.1 (November 28) as the prior stable: a signed and notarized macOS build beside the first Windows bundle (unsigned) with binaries mirrored at downloads.puppyone.ai, whose What's Changed names the cross-platform Windows and Linux desktop architecture landing (PR #130 and #131) alongside the interrupted v0.4.4 upload recovery, written through PR titles, and a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=puppyone-ai/puppyone&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-12-10 - Volatile re-verification on the pushed signal: the repository pushed December 10, 2026 (Apache-2.0, not archived), the release train unchanged at v0.5.1 (November 28).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (Apache-2.0, not archived), the release train unchanged at v0.5.1 (November 28).
 - 2026-12-13 - Volatile re-verification on the pushed and released signals: the repository pushed December 13, 2026 (Apache-2.0, not archived), the desktop train unchanged at v0.5.1 (November 28) with a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
+- 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded v0.6.0 (December 14, the signed and notarized macOS build beside the unsigned Windows x64 Rust GPUI bundle, promoted from internal v0.6.0-internal.78 with mirrored SHA-256 metadata, its notes naming the v0.5.1 promotion to main and the localized secure-credential-storage errors through two PR titles) as the new latest desktop release above v0.5.1; the repository pushed December 14 (Apache-2.0, not archived).
 
 ## See also
 
@@ -105,5 +106,5 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - https://www.puppyone.ai/ - the site's positioning and developer entry points (CLI, REST API, MCP, agent auth)
 - https://www.puppyone.ai/en/docs - the Context File System framing: connectors, access points, audit logs, distribution channels
 - https://www.puppyone.ai/pricing.md - the cloud plans, fetched 2026-10-27 (Free, Developer $19, Team $99, Enterprise custom), re-fetched 2026-11-04 and again 2026-11-06 (unchanged), and re-fetched 2026-11-29 restructured around Spaces (Free $0, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project plans retired)
-- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13; re-fetched 2026-11-29 with v0.5.1 (November 28, signed and notarized macOS beside the first unsigned Windows bundle, mirrored at downloads.puppyone.ai) above them, its What's Changed naming the cross-platform Windows and Linux desktop architecture (PR #130 and #131) and the v0.4.4 upload recovery
+- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13; re-fetched 2026-11-29 with v0.5.1 (November 28, signed and notarized macOS beside the first unsigned Windows bundle, mirrored at downloads.puppyone.ai) above them, its What's Changed naming the cross-platform Windows and Linux desktop architecture (PR #130 and #131) and the v0.4.4 upload recovery, re-fetched 2026-12-15 with v0.6.0 (December 14) above it
 - https://hn.algolia.com/api/v1/search?query=puppyone&tags=story - the zero-coverage footprint evidence, fetched 2026-10-27, re-fetched 2026-11-06 (still only substring matches)
