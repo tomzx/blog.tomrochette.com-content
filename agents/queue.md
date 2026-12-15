@@ -232,3 +232,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: q41 (2026-10-09), the 2026-12-14 agent-reach pass: kind and hold reject it independently of your viral-novelty ruling (platform-access reading layer with no retrieval kind), so q41 now governs only whether the section profiles mega-viral personal bundles at all; the open set is gstack, caveman, ECC, Cubicle Crew
 ? for tom: q2's premise looks settled (the e2b note has existed since 2026-10-06 and anchors the category's compatibility baseline); safe to retire the question?
 ? for tom: the held set's coverage band - createos-sandbox (117 stars, vendor product) joins with zero independent coverage; confirm held-not-rejected is still the call for vendor products above 100 stars.
+? for tom: retire q2 (does E2B become a note of its own or stay comparison-only), settled by membership, the e2b note has carried the category baseline since 2026-10-06 and was refreshed this run
