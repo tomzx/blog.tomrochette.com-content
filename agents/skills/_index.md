@@ -10,7 +10,7 @@ readability: 3
 
 The reusable capability format and its ecosystem: the open skill format spec, the vendor-neutral packaging envelope over it, the vendor implementations, the harness mechanisms, the optimizers, the security scanners, the registries and curated packs, and the hosted-execution marketplace.
 
-- [Agent Plugins](agent-plugins/index.md) - the vendor-neutral packaging standard bundling Agent Skills and MCP servers into one portable plugin.json folder, from a Vercel-proposed TSC of five launch vendors, six since Google DeepMind joined on 2026-12-05.
+- [Agent Plugins](agent-plugins/index.md) - the vendor-neutral packaging standard bundling Agent Skills and MCP servers into one portable plugin.json folder, from a Vercel-proposed TSC of five launch vendors, six since Google DeepMind joined on 2026-12-05, its charter updated on 2026-12-14 to place the project under LF Projects, LLC.
 - [Agent Skills open standard](agent-skills-open-standard/index.md) - the agentskills.io spec for SKILL.md capability directories.
 - [Agent-Native](agent-native/index.md) - Builder.io's curated pack of 26 skills plus the app framework they bridge to, the discipline skills portable to any harness.
 - [Anthropic Agent Skills](anthropic-agent-skills/index.md) - Anthropic's SKILL.md folder format for reusable agent capabilities.
@@ -19,7 +19,7 @@ The reusable capability format and its ecosystem: the open skill format spec, th
 - [Headcount](headcount/index.md) - Chris Brock's 16-department plugin marketplace for Claude Code, ChatGPT, Copilot CLI, Cursor, and Gemini CLI, skills owned by write surface and reviewer-class departments that can block; its GitHub account vanished 2026-11-08 and was back by 2026-11-28, with main active again from 2026-11-29.
 - [OpenCode skills and plugins](opencode-skills-and-plugins/index.md) - OpenCode's two extension mechanisms: skills for the model, plugins for the harness.
 - [Sepia](sepia/index.md) - Nanako0129's research-grounded de-AI writing skill, repairing narrative structure instead of word choice, portable across 77+ agents.
-- [SkillMD](skillmd/index.md) - the verification-first open registry, publishing lint and scanner verdicts per skill; since 2026-11-19 its hero labels the whole index safety-reviewed (1,725,386 skills as of 2026-12-04) and the separate reviewed count (last displayed at 2,233) is no longer shown.
+- [SkillMD](skillmd/index.md) - the verification-first open registry, publishing lint and scanner verdicts per skill; since 2026-11-19 its hero labels the whole index safety-reviewed (1,765,911 skills as of 2026-12-15) and the separate reviewed count (last displayed at 2,233) is no longer shown.
 - [SkillOpt](skillopt/index.md) - Microsoft Research's optimizer that trains skill markdown against held-out validation, skills as trainable parameters.
 - [skills.md](skills-md/index.md) - Hasna's hosted-execution marketplace, skills that run server-side with quoted per-run credits and a $12-per-month Pro plan.
 - [skills.sh](skills-sh/index.md) - Vercel's directory and leaderboard for the open skills ecosystem.
