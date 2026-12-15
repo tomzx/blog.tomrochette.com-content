@@ -21,7 +21,7 @@ This is version 2, a rewrite documented in a migration guide from the v1 that fi
 
 ## Status
 
-Active and heavily used, mostly out of sight: 8,907 stars, its default branch last committed 2026-09-03 while the repository-level pushed date moves on side branches (2026-12-08 the latest), on a repository created 2025-06-28 (GitHub API, as of 2026-12-12), with v2.4.6 (2026-07-23) still the latest release (verified 2026-12-12).
+Active and heavily used, mostly out of sight: 8,907 stars, its default branch last committed 2026-09-03 while the repository-level pushed date moves on side branches (2026-12-14 the latest), on a repository created 2025-06-28 (GitHub API, as of 2026-12-15), with v2.4.6 (2026-07-23) still the latest release (verified 2026-12-12).
 PyPI counted 15,390,232 downloads in the last month as of 2026-12-12, which is batch-evaluation traffic, not desktop installs.
 The parent `SWE-agent` repository (20,663 stars as of 2026-10-28, last release v1.1.0 in May 2025, default branch last committed 2026-07-16, its own pushed date likewise riding side branches) carries a README notice saying most development effort has moved to mini-swe-agent and recommending it going forward, so the lineage has formally superseded its ancestor even though the maintenance-only label understates how quiet the default branch has gone since July.
 The project's news page also claims mini-swe-agent now powers Ramp's SWE-bench harness, which would make it the named harness behind a third-party company's benchmark offering, and that it beats Claude Code and Codex on DeepSWE per Datacurve's evaluation blog.

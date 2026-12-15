@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -95,7 +95,6 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-11-21 - Recorded the installer train continuing through 4191.1 (published November 20), again without release notes attached, with 4182.1 through 4190.1 published the same day and 4171.1 through 4181.1 published November 19.
 - 2026-11-22 - Recorded the installer train continuing through 4193.1 (published November 21), again without release notes attached, with 4192.1 published earlier the same day.
 - 2026-11-24 - Recorded the installer train continuing through 4210.1 (published November 23), again without release notes attached, with 4199.1 through 4209.1 published the same day (no 4207.1 on the feed) and 4194.1 through 4198.1 published November 22.
-- 2026-12-09 - Recorded the installer train continuing through 4319.1 (published December 9), again without release notes attached: the note had not recorded the train since 4210.1 (November 23), with the feed publishing 4211.1 through 4319.1 in the interim and 4315.1 through 4319.1 landing December 8-9 alone.
 - 2026-11-27 - Recorded the installer train continuing through 4243.1 (published November 27), again without release notes attached, with the EAP 26.11.4 (4231.2) build and nightlies 4229.1 through 4241.1 published November 26.
 - 2026-11-29 - Recorded the installer train continuing through 4253.1 (published November 28), again without release notes attached, with nightlies 4244.1 through 4252.1 published November 27 to 28.
 - 2026-12-01 - Recorded the installer train continuing through 4268.1 (published December 1), with 4254.1 through 4266.1 published November 29 to 30; settled the preflight license finding against the repository's LICENSE.md (all rights reserved, use subject to the JetBrains AI Service Terms of Service, reported by GitHub as NOASSERTION).
@@ -106,10 +105,11 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-05 - Recorded the installer train continuing through 4296.1 (published December 4), again without release notes attached, against the GitHub releases feed.
 - 2026-12-07 - Recorded the installer train continuing through 4301.1 (published December 6, after 4297.1 on December 5 and 4298.1 through 4300.1 on December 6), again without release notes attached, against the GitHub releases feed.
 - 2026-12-08 - Recorded the installer train continuing through 4308.1 (published December 7, after 4302.1 through 4307.1 the same day), again without release notes attached, against the GitHub releases feed.
-
+- 2026-12-09 - Recorded the installer train continuing through 4319.1 (published December 9), again without release notes attached: the note had not recorded the train since 4210.1 (November 23), with the feed publishing 4211.1 through 4319.1 in the interim and 4315.1 through 4319.1 landing December 8-9 alone.
 - 2026-12-11 - Recorded the installer train continuing through 4331.1 (published December 10, after 4328.1 and 4329.1 the same day), the release bodies still empty with the compare reads naming installer URL canonicalization (JUNIE-5106) and version-registry bumps, against the GitHub releases feed and compare API.
 - 2026-12-12 - Recorded the installer train reaching 4338.1 (published December 12, after 4334.1 through 4336.1 on December 11 and 4337.1 on December 12), the release bodies again empty and the compare read across 4331.1...4338.1 showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
 - 2026-12-14 - Recorded the installer train reaching 4339.1 (published December 14), the compare read across 4338.1...4339.1 (4 commits) again showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
+- 2026-12-15 - Recorded the installer train reaching 4347.1 (published December 14, after 4340.1, 4341.1, and 4343.1 the same day, with the old-line backport 4289.5 and the EAP 4327.3 also published December 14), the release bodies still empty and the compare read across 4337.1...4347.1 (19 commits) again showing only version-registry and update-info bumps with the junie-pi registry files moved to JetBrains/junie-pi-releases; repaired this Changes section's ordering, which had the 2026-12-09 bullet sitting between the 2026-11-24 and 2026-11-27 ones, and dropped the 4331.1...4338.1 compare reference, whose 4338.1 and 4339.1 tags no longer exist on the feed, against the GitHub releases API and the compare endpoint.
 
 ## See also
 
@@ -131,4 +131,4 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment
 - https://github.com/JetBrains/junie/compare/4328.1...4329.1 - compare read December 11, 2026 for the empty December 10 release bodies (installer URL canonicalization, JUNIE-5106, and version-registry bumps)
 - https://github.com/JetBrains/junie/compare/4329.1...4331.1 - compare read December 11, 2026 for the empty 4331.1 body (version-registry bumps)
-- https://github.com/JetBrains/junie/compare/4331.1...4338.1 - compare read December 12, 2026 for the empty 4334.1 through 4338.1 bodies (version-registry and update-info bumps)
+- https://github.com/JetBrains/junie/compare/4337.1...4347.1 - compare read December 15, 2026 for the empty 4340.1 through 4347.1 bodies (version-registry and update-info bumps, the junie-pi registry files moved to JetBrains/junie-pi-releases)
