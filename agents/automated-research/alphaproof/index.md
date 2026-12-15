@@ -1,7 +1,7 @@
 ---
 title: AlphaProof
 created: 2026-09-13
-updated: 2026-12-09
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deepmind, mathematics, formal-verification]
 readability: 3
@@ -35,6 +35,7 @@ On November 10, 2026, the name moved from mathematics to software: AlphaProof Co
 The development is about 6.3 million lines of machine-checked Lean on about 27,000 lines of trusted specification and semantics, covers the post-quantum PQXDH handshake and the Triple Ratchet (forward secrecy, authentication, post-compromise security, and handshake secrecy), took four weeks, and is open-sourced at google-deepmind/code-verification, with a 679-point, 197-comment Hacker News thread as the lineage's largest as of 2026-11-24.
 As a check that the specifications catch bugs, the team reintroduced two previously fixed libsignal bugs and the system produced machine-checked proofs that the buggy versions were insecure.
 The open artifact moved again on December 7, 2026: code-verification's v0.3.0 release verifies `libsignal-cli keygen` end to end, proves 31 ELF-direct bug-injection disproofs, and upgrades the AArch64 semantics to the AtomSep proof library on Lean 4.35, cutting about 4,000 lines from the trusted core, with the repository's GitHub license still NOASSERTION.
+The artifact moved once more two days later: code-verification's v0.4.0 release (published December 9, 2026 23:18 UTC, hours after that day's verification read v0.3.0 as the latest) promotes readable TCB headline theorems across both security models, adds Mathlib-backed algebraic companion specs, proves 42 bug-injection disproofs on actual ELF binaries, closes the Word-RAM post-quantum HNDL binary headline, and upgrades arm64-semantics from v0.76.4 to v0.80.0 on Lean v4.35.0, the syscall oracle replaced by relational Linux syscall semantics, with the pinned libsignal-cli ELF and toolchain unchanged and the GitHub license still NOASSERTION.
 
 ## Strengths
 
@@ -78,6 +79,7 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 - 2026-11-15 - Rotation re-verification: all eight references re-fetched and live, no drift; the nexus-results repository still holds the public Apache-2.0 proofs and the DeepMind, Google, Wikipedia, arXiv, and Technology Review pages are unchanged.
 - 2026-11-24 - Rotation re-verification: all eight references re-fetched and live with no drift in the nexus-results repository; recorded AlphaProof Code (November 10, 2026), the lineage's move into software verification, with the libsignal machine-code proofs, their size and scope, the open-sourced Lean development, the bug-reintroduction check, and the specification-as-trusted-base caution, and moved the pricing and bottom-line lines with it.
 - 2026-12-09 - Rotation re-verification, triggered by a cited-subsystem signal: all references re-fetched and live, and recorded code-verification's v0.3.0 release (published 2026-12-07 19:36 UTC, its commit exported December 4): the `libsignal-cli keygen` verification end to end, the 31 ELF-direct bug-injection disproofs, and the AArch64 semantics upgraded to the AtomSep proof library on Lean 4.35 with about 4,000 trusted lines removed, the GitHub license still NOASSERTION.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live, and code-verification's v0.4.0 release recorded (published December 9 23:18 UTC, hours after that day's verification read v0.3.0): the TCB headline promotions, the Mathlib-backed companion specs, the 42 bug-injection disproofs on actual ELF binaries, the Word-RAM post-quantum HNDL closure, and the arm64-semantics v0.80.0 upgrade, license still NOASSERTION.
 
 ## See also
 
@@ -99,5 +101,5 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 - https://deepmind.google/blog/introducing-alphaproof-code/ - the November 10, 2026 AlphaProof Code announcement: the Signal verification, the Gemini Carbon prover agents, the six-million-line scale, the four-week timeline, and the bug-reintroduction check (fetched 200, 2026-11-24)
 - https://google-deepmind.github.io/code-verification/ - the technical paper: the framework's three parts, the 6.3 million proof lines on 27,000 trusted lines, the PQXDH and Triple Ratchet coverage, the specification as the trusted base, and the two historical libsignal bugs (fetched 200, 2026-11-24)
 - https://github.com/google-deepmind/code-verification - the open-sourced Lean development (fetched 200, 2026-11-24; license and push re-read 2026-12-09)
-- https://api.github.com/repos/google-deepmind/code-verification/releases/latest - v0.3.0, published 2026-12-07 19:36 UTC: the keygen verification, the 31 ELF-direct bug-injection disproofs, and the AtomSep upgrade cutting about 4,000 trusted lines (fetched 200, 2026-12-09)
+- https://api.github.com/repos/google-deepmind/code-verification/releases/latest - v0.4.0 at the 2026-12-15 re-read, published 2026-12-09 23:18 UTC: the TCB headline promotions, the Mathlib-backed companion specs, the 42 bug-injection disproofs on actual ELF binaries, the Word-RAM post-quantum HNDL closure, and the arm64-semantics v0.80.0 upgrade (fetched 200, 2026-12-09 with v0.3.0 at the top and 2026-12-15 with v0.4.0)
 - https://hn.algolia.com/api/v1/items/50439193 - the 679-point, 197-comment Hacker News thread on AlphaProof Code as of 2026-11-24, including the spec-fidelity questions (fetched 200, 2026-11-24)
