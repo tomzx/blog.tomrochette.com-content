@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Kenn Software LLC; install via curl script, Homebrew cask, desktop build
 
 ## Status
 
-Young and active: 6,094 stars (the dated baseline), 677 forks, 124 open issues and PRs re-read 2026-12-14, created 2026-02-19.
+Young and active: 6,094 stars (the dated baseline), 657 forks, 165 open issues and PRs re-read 2026-12-15, created 2026-02-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/agentsview&type=date&theme=dark&legend=top-left" />
@@ -111,6 +111,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-10 - Recorded v0.51.0 (2026-12-09, published 20:01 UTC after the morning pass: Codex reconnect-retry inspection through `agentsview session retries`, cross-machine `agentsview session materialize` extended to Pi sessions, Recall extraction scoped per project, Hermes raw backfill and watch in hosted archives, and the read-only `replica pg raw-parity` check); the unreleased wave after it growing through 2026-12-10 (hosted raw capture run in the daemon, filter chips showing picked values alone, plain-text button labels aligned with label buttons); the README's Supported Agents table re-counted at 75 rows, unchanged with Hermes Agent already among them; forks 703 to 704, open issues and PRs 125 to 127, the pushed date moved to 2026-12-10.
 - 2026-12-11 - Volatile re-verification: no release after v0.51.0 with the unreleased wave growing through 2026-12-11 (retained and directory originals materialized, PowerShell resume commands copied for Windows folders, and Trae draft chats no longer failing every sync pass, beside Go toolchain and dependency updates); the README's Supported Agents table re-counted at 75 rows, unchanged; forks unchanged at 704, open issues and PRs 127 to 125, the pushed date moved to 2026-12-11.
 - 2026-12-14 - Volatile re-verification: no release after v0.51.0 with the unreleased wave growing through 2026-12-14 (a search performance wave answering common-word and all-words content searches in seconds with the tier scan skipped for low-match words, the sidebar's first session page faster on large archives, a startup test holding the watcher until restart sync completes, and a sync fix keeping project paths for symlinked checkouts); the README's Supported Agents table re-counted at 75 rows, unchanged; forks 704 to 677, open issues and PRs 125 to 124, the pushed date moved to 2026-12-14.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.51.0 with the unreleased wave growing through 2026-12-15 (the MCP get_messages gaining a visible text mode, an API endpoint resolving a directory to its project key with filtering, local repository edits counted under their repository, session git_branch populated from checkout identity, health terminal output normalized with .git/HEAD ref parsing bounded, and sidebar and startup reads loading from the session index, beside the 12-14 search-performance wave); the docs' token-usage JSON contract re-verified still at schema version 6; the README's Supported Agents table re-counted at 75 rows, unchanged; forks 677 to 657, open issues and PRs 124 to 165, the pushed date moved to 2026-12-15.
 
 ## See also
 
@@ -128,7 +129,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - https://api.github.com/repos/kenn-io/agentsview/releases/tags/v0.47.0 - the v0.47.0 release notes: the provenance command, the Friction Log review and Kata auto-filing, search-by-meaning toggles, xAI CSV imports, and the new session imports (fetched 2026-11-12)
 - https://www.agentsview.io/docs/clickhouse-sync/ - the ClickHouse mirror's push, watch, service, and read-only serve surfaces
 - https://www.agentsview.io/docs/changelog/ - the release history, grounding v0.44.0's ClickHouse Sync introduction (2026-09-21) and the v0.46.x line
-- https://github.com/kenn-io/agentsview/releases - release cadence and current version (v0.49.1, 2026-12-01, re-fetched 2026-12-03 through the API)
+- https://github.com/kenn-io/agentsview/releases - release cadence and current version (v0.52.0, 2026-12-14, re-fetched 2026-12-15 through the API)
 - https://github.com/simple10/agents-observe - comparison data for the live-observability alternative
 - https://code.claude.com/docs/en/costs - the built-in cost tracking this category extends
 - https://api.github.com/repos/kenn-io/agentsview/releases/tags/v0.49.0 - the conversation export, the opt-in push-link lookup, and the shipped Takeout and Antigravity fixes, fetched 2026-12-01

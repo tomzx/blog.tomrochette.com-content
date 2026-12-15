@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-15
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-14
+    last_checked: 2026-12-15
 # 40 most recent digest lines here (211 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-14 | cross-category | Caprock Teams joins the held set on the coverage band (caprock.dev vendor site, passive per-repository agent activity and cost reporting, session-analytics kind under the mission-control dashboards family, zero relevant HN coverage, 94/71/1/1-star control-planes source tail all rejected thin the same run) | extends the 2026-12-12 held-set line"

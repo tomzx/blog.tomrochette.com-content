@@ -1,7 +1,7 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
@@ -12,7 +12,7 @@ audience_notes: >
 
 cass (coding agent session search) is a free Rust TUI and CLI that indexes the local session history of more than 30 coding agents into one searchable timeline.
 
-**It is the category's widest cross-agent search and the one built to be called by agents as well as people; its license is MIT only for most of the world, because a rider grants OpenAI and Anthropic no rights at all, and the README that documents it runs to 4,291 lines.**
+**It is the category's widest cross-agent search and the one built to be called by agents as well as people; its license is MIT only for most of the world, because a rider grants OpenAI and Anthropic no rights at all, and the README that documents it runs to 4,360 lines.**
 
 ## What it is
 
@@ -23,8 +23,8 @@ It ships as a single binary through an install script, a Homebrew tap, or Scoop,
 
 ## Status
 
-**Shipping again after a month: created 2025-11-21, at v0.12.0 on 2026-12-07, with main's newest commit on 2026-12-14.**
-1,324 stars (the dated baseline), 160 forks, and 48 open issues re-read 2026-12-14, with main's fixes after v0.12.0 landing unreleased on 2026-12-08 through 12-10 (native revision analytics recounts batched to bound the upgrade index stalls, semantic vectors reused across a migrated index with bounded checkpoint admission, canonical parent proof reads bounded during semantic backfill, a truncated Codex layout copy treated as already indexed, upgrade sources recovered with transient failure loops bounded, copied-home backfill scans limited to the Pi connector, and Claude isolated in copied-home local sources with backdated Pi sessions rescanned, Codex rollouts reconciled after compression with physical message order preserved and compressed rollouts bound to the parsed snapshot, an OpenCode 1.x store made indexable by pinning its format anchor so sequence-less stores index, and a FrankenOS UCR-32 transcript-normalization export filed, through 2026-12-14), and 9 contributors counting anonymous commit authors as of 2026-12-08: the owner's account at 6,913 commits, an author named Cass Agent at 865, six unlinked identities of one other author at 100 together, and the github-actions bot at 23, so two GitHub accounts and seven anonymous entries stand behind the figure.
+**Shipping again after a month: created 2025-11-21, at v0.12.0 on 2026-12-07, with main's newest commit on 2026-12-15.**
+1,324 stars (the dated baseline), 161 forks, and 48 open issues re-read 2026-12-15, with main's fixes after v0.12.0 landing unreleased on 2026-12-08 through 12-15 (native revision analytics recounts batched to bound the upgrade index stalls, semantic vectors reused across a migrated index with bounded checkpoint admission, canonical parent proof reads bounded during semantic backfill, a truncated Codex layout copy treated as already indexed, upgrade sources recovered with transient failure loops bounded, copied-home backfill scans limited to the Pi connector, and Claude isolated in copied-home local sources with backdated Pi sessions rescanned, Codex rollouts reconciled after compression with physical message order preserved and compressed rollouts bound to the parsed snapshot, an OpenCode 1.x store made indexable by pinning its format anchor so sequence-less stores index, and a FrankenOS UCR-32 transcript-normalization export filed, through 2026-12-14, then continued through 2026-12-15 (YAML block-scalar credentials redacted across ingestion and exports, peer payloads kept out of client diagnostics, Codex custom and structured tool outputs retained in transcripts, a bounded stdin consumer with replayable checks, caller-owned agent histories normalized, opt-in Codex SQLite history recovery, and interrupted Codex replay and its compression publication completed, beside a docs audit that mapped 47 outcomes and prioritized repairs), and 9 contributors counting anonymous commit authors as of 2026-12-08: the owner's account at 6,913 commits, an author named Cass Agent at 865, six unlinked identities of one other author at 100 together, and the github-actions bot at 23, so two GitHub accounts and seven anonymous entries stand behind the figure.
 v0.11.0 keeps search answering while a lexical rebuild runs, stops `cass timeline` running out of memory, redacts credentials in exports by default, and makes `cass index --watch` store and publish new work it used to strand; it also moves the archive schema from v22 to v23 on first open.
 v0.12.0 (2026-12-07) searches Cyrillic, Greek, Arabic, Hebrew, and accented words as whole words, indexes OpenCode 2.4, ZCode, and nested OMP and Pi sub-agent sessions, gathers semantic and hybrid evidence into `cass pack`, and rebuilds API token usage for Amp, Gemini, Qwen, and other agents whose usage is read from assistant turns; it moves the archive schema from v23 to v24 on first open and asks for one `cass index --full`, because the lexical index now keeps Unicode words and the new fingerprint rejects the older ASCII-only postings, and the release notes state that the strict whole-file UBS scan is still red and that no full index of an actual archive was run on Windows, as of 2026-12-07.
 The crates.io crate under the name `coding-agent-search` stopped at 0.7.0 on 2026-08-25, so the script and the tap are the current install paths.
@@ -50,7 +50,7 @@ The one Hacker News search I ran surfaced that thread and a neighboring project'
 
 - The license rider names OpenAI, Anthropic, their affiliates, and anyone acting for them as restricted parties and grants them no rights; GitHub cannot classify the result (NOASSERTION), and a field-of-use restriction is not open source by the OSI definition.
 - The sub-60 ms figure is the engine's query time; the README puts a one-shot `cass search --robot` at roughly a second of archive open and integrity preflight on a 10 GB archive.
-- The README runs to 4,291 lines, and the agent recipe carries timeouts, `maintenance-required` responses, and warnings against bare `cass`, which is operational weight no sibling here imposes.
+- The README runs to 4,360 lines, and the agent recipe carries timeouts, `maintenance-required` responses, and warnings against bare `cass`, which is operational weight no sibling here imposes.
 - Schema moves arrive with releases (v22 to v23 in v0.11.0), and the crate on crates.io lags GitHub by four minor versions.
 - A raw-fidelity export contains credentials by the README's own warning; the default export redacts them since v0.11.0.
 - Footprint is thin for its stars: one 3-point self-submitted story, 34 open issues, and no review I could find.
@@ -78,6 +78,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-09 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-09 (upgrade sources recovered with transient failure loops bounded, copied-home backfill scans limited to the Pi connector, and Claude isolated in copied-home local sources with backdated Pi sessions rescanned); open issues 30 to 40, the pushed date moved to 2026-12-09.
 - 2026-12-11 - Volatile re-verification: no release after v0.12.0 with one perf commit landing 2026-12-10 (native revision analytics recounts batched, bounding the upgrade index stalls); forks 157 to 159, open issues unchanged at 40, the pushed date moved to 2026-12-10.
 - 2026-12-14 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-14 (Codex rollouts reconciled after compression with physical message order preserved, an OpenCode 1.x store made indexable by pinning its format anchor, and a FrankenOS UCR-32 transcript-normalization export filed); forks 159 to 160, open issues 40 to 48, the pushed date moved to 2026-12-14.
+- 2026-12-15 - Rotation re-verification (the first since creation): every cited URL re-fetched and live, with the unauthenticated api.github.com 403 on the issues-only search line retried through the authenticated API and the count standing at 48; no release after v0.12.0 with the unreleased wave growing through 2026-12-15 (YAML block-scalar credentials redacted across ingestion and exports, peer payloads kept out of client diagnostics, Codex custom and structured tool outputs retained, a bounded stdin consumer with replayable checks, caller-owned agent histories normalized, opt-in Codex SQLite history recovery, and Codex compression publication and interrupted replay completed, beside a docs audit that mapped 47 outcomes and prioritized repairs); the README re-read with its provider list and robot recipe in place, grown to 4,360 lines (the 4,291 figure swept from the bold line and the Caution); the contributor count re-verified at 9 entries with anonymous authors counted, the owner the only User-type account beside the actions bot; forks 160 to 161, open issues unchanged at 48, the pushed date moved to 2026-12-15.
 
 ## See also
 
@@ -89,13 +90,13 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 ## References
 
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search - 1,324 stars, 156 forks, license NOASSERTION, created 2025-11-21, pushed 2026-12-05, as of 2026-12-05
-- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/readme - the provider list, the install paths, the robot-mode recipe, the search modes, the local and external embedding options, the export modes, and the one-shot overhead note
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/readme - the provider list, the install paths, the robot-mode recipe, the search modes, the local and external embedding options, the export modes, and the one-shot overhead note, re-fetched 2026-12-15 (4,360 lines at the raw mirror)
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/license - the MIT text with the OpenAI/Anthropic rider, Copyright (c) 2026 Jeffrey Emanuel <!-- preflight-license: unknown -->
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/releases/latest - v0.11.0, published 2026-11-05, and its schema and redaction notes
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contents/Cargo.toml - the crate name coding-agent-search at version 0.11.0
-- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-05
-- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 40 open issues as of 2026-12-09
-- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contributors?per_page=100&anon=1 - 9 entries with anonymous authors counted, 2 without them, read 2026-12-08: the owner's 6,913 commits, Cass Agent 865, six unlinked identities at 100 together, and the actions bot at 23
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-15
+- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 48 open issues as of 2026-12-15, the unauthenticated 403 in the rotation batch retried through the authenticated API
+- https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contributors?per_page=100&anon=1 - 9 entries with anonymous authors counted, 2 without them, read 2026-12-08: the owner's 6,913 commits, Cass Agent 865, six unlinked identities at 100 together, and the actions bot at 23; re-verified 2026-12-15 unchanged at 9 entries
 - https://api.github.com/repos/Dicklesworthstone/homebrew-tap - the Homebrew tap the README's install line uses, pushed 2026-12-05
 - https://crates.io/api/v1/crates/coding-agent-search - 0.7.0 as the newest of 15 versions, last updated 2026-08-25, 589 downloads
 - https://hn.algolia.com/api/v1/items/46130481 - the self-submitted Show HN of 2025-12-03, 3 points, and the one comment asking what changed
