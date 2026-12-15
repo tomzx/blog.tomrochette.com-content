@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -20,11 +20,11 @@ A deployment is a Go server you start with Docker Compose (a pinned ghcr.io imag
 Ten coding-agent CLIs serve as executors: CodeBuddy, Codex, Claude Code, OpenCode, Cursor CLI, Antigravity, Kimi Code, Pi, DeepSeek Harness, and ZCode, with CodeBuddy, Codex, and DeepSeek Harness bundled in the production image (CodeBuddy optional on source builds) and the rest installed on first use.
 Roles (planner, implementer, reviewer, tester) carry their own prompt, executor, model, rules, Skills, and MCP tools, built-in blueprint LOOPs (read-only until copied into a project) cover backend, frontend, product proposal, and bug fix, and a visual LOOP designer edits the graph with rework edges back to earlier steps.
 Both paths track the same requirements, and chat can deliver a PR or a direct merge into a shared branch (`mode=direct`), so a LOOP is not the only route to merged code.
-Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs built-in workflows inside a coding assistant and which the README now marks legacy, with previously published versions kept available and CodeBuddy pointed at the platform over MCP instead, optional GitHub OAuth (SSH keys work for GitLab, Gitea, or Gogs), token and cost reporting per requirement, an OpenAPI-described HTTP API with MCP exposure, scheduled AI tasks, and WeCom notifications.
+Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs built-in workflows inside a coding assistant and which the README now marks deprecated with a planned sunset (no new features or releases planned), with previously published versions kept available and CodeBuddy pointed at the platform over MCP instead, optional GitHub OAuth (SSH keys work for GitLab, Gitea, or Gogs), token and cost reporting per requirement, an OpenAPI-described HTTP API with MCP exposure, scheduled AI tasks, and WeCom notifications.
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 954 forks and 745 open issues and pull requests (252 issues by the search API) as of 2026-12-14, since creation on 2026-07-28, pushed 2026-12-14 (a push landing off main; main's newest commit the 2026-12-10 CodeBuddy cache-inclusive input pricing, #1476), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 959 forks and 646 open issues and pull requests (264 issues by the search API) as of 2026-12-15, since creation on 2026-07-28, pushed 2026-12-15 (a push landing off main; main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing, #1476), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-12-12 - Volatile re-verification: counts refreshed (939 forks, 689 open issues and pull requests, 236 issues by the search API) and the pushed date moved to 2026-12-12, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); no release past v0.4.5 and no material change.
 - 2026-12-13 - Volatile re-verification: counts refreshed (947 forks, 709 open issues and pull requests, 241 issues by the search API) and the pushed date moved to 2026-12-13, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); no release past v0.4.5 and no material change.
 - 2026-12-14 - Volatile re-verification: counts refreshed (954 forks, 745 open issues and pull requests, 252 issues by the search API) and the pushed date moved to 2026-12-14, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); no release past v0.4.5 and no material change.
+- 2026-12-15 - Rotation re-verification: every cited URL re-fetched (repository, README, LICENSE, the deployment doc, the releases API, the product site, the explainx review, the HN search, and the varun1505 list) with no dead source and all claims confirmed, including the ten-CLI executor roster, the LOOP node kinds and designer, the `mode=direct` chat merge, and the deployment defaults (port 8090, first account administrator, the Docker socket root-equivalent with default sandboxes as sibling containers that do not mount it, privileged sandboxes off by default, and the SRI-verified updater); the Local wording updated (the README now marks LoopForge Local deprecated with a planned sunset, no new features or releases planned) and the FAQ line extended to Flowise; counts refreshed (959 forks, 646 open issues and pull requests, 264 issues by the search API) and the pushed date refreshed to 2026-12-15, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); v0.4.5 (2026-12-06) still the newest release.
 
 ## See also
 
@@ -102,7 +103,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 ## References
 
 - https://github.com/Tencent/LoopForge - repository, the chat-plus-LOOP model, executor roster, and license (GitHub API, as of 2026-11-29)
-- https://raw.githubusercontent.com/Tencent/LoopForge/main/README.md - the LOOP node kinds, built-in LOOPs, the `mode=direct` delivery, the executor table's CLI-prefixed model IDs, LoopForge Local marked legacy, FAQ positioning against Dify and n8n, and the trendshift badge (the v0.4.3 README fetched 2026-11-29)
+- https://raw.githubusercontent.com/Tencent/LoopForge/main/README.md - the LOOP node kinds, built-in LOOPs, the `mode=direct` delivery, the executor table's CLI-prefixed model IDs, LoopForge Local marked deprecated with a planned sunset, FAQ positioning against Dify, n8n, and Flowise, and the trendshift badge (the README re-fetched 2026-12-15)
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/LICENSE - the MIT grant with the third-party-components preamble, read 2026-12-02 from the file itself (MIT terms headed by Tencent's notice that listed third-party components keep their own licenses, which is why GitHub asserts no standard license) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/docs/deployment.md - the deployment runbook: pinned image, first-use CLI installs, the managed updater's SRI checks, the bundled-CLI list, the Choosing-an-executor section's CodeBuddy defaults, the socket-is-root paragraph, and the privileged-sandbox setting (fetched 2026-11-29)
 - https://api.github.com/repos/Tencent/LoopForge/releases - the release train, v0.4.5 (2026-12-06) newest as of 2026-12-10

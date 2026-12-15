@@ -1,7 +1,7 @@
 ---
 title: "HAR"
 created: 2026-08-29
-updated: 2026-12-13
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, software-factory, harness, multi-agent, worktrees]
 readability: 3
@@ -21,7 +21,7 @@ It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-cap
 
 ## Status
 
-Active and shipping: 122 stars and 19 forks since creation on 2026-06-28, the train at v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-12 dependency-chore commits (#710, #711), per the GitHub API as of 2026-12-13.
+Active and shipping: 122 stars and 19 forks since creation on 2026-06-28, the train at v2.15.0 (2026-12-15) with v2.14.0 (2026-12-14) after v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-15 v2.15.0 release commit, per the GitHub API as of 2026-12-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=os-factory/har&type=date&theme=dark&legend=top-left" />
@@ -40,7 +40,7 @@ The v1.38.0-through-v1.42.0 run (five releases on 2026-11-30) deepens the factor
 v1.43.0 (2026-12-03) reports CLI and MCP errors to Sentry (FE-2181), the last 1.x release.
 **The v2 track ran as prereleases first: v2.0.0-next.3 through next.7 (2026-11-25 to 2026-11-26) carry Mission Control v2 and a reference ingest v2 receiver, one destination list sending records, proofs, and evidence to every receiver directly, and otel-hook as the only Claude Code source with the CLI speaking v2 only; next.8 through next.11 (2026-11-30 to 2026-12-01) harden the ingest (an evidence 501 no longer stalls an ingest queue, hosted receiver data sent only under the consent it was queued with, ingest v2 correctness, URL filters that update without a server round trip), stop agent telemetry on an HQ disconnect while dropping the 1.x cloud upload (otel-hook 0.14.1), and fix issues from the 2.0.0 acceptance run; next.12 through next.22 (2026-12-02 to 2026-12-04) turn to consent and correctness on the client, carrying proofs across patch-identical rebases and installing the git factory under ~/.har (next.12), sending factory lines, line gate runs, and failed runs' evidence to HAR HQ (next.12), wiring husky-managed hooks and verifying an uncommitted harness (next.13), running one factory run per verify so a failed run is kept (next.15), keeping every checkout of a remote registered with HAR HQ (next.16), pinning managed tool versions exactly (next.17), making Factory Commits proofs strictly opt-in (next.20), and asking before the commit gate, proofs, and telemetry turn on in onboard, maintain, and a first run (next.21, next.22), and next.23 (2026-12-04) sharing the seven-step onboarding flow with env maintain.**
 **v2.0.0, v2.0.1, and v2.1.0 then landed as full releases on 2026-12-04, and npm `latest` moved with them: v2.0.0 makes standard OpenTelemetry and Factory Commits proofs the breaking change (otel-hook is the only Claude Code source and the CLI speaks ingest v2 only, one destination list sends records, proofs, and evidence to every receiver directly with Mission Control as one of them, the verification trace id derives from the factory run, Mission Control v2 shows Factory Commits proofs on the work unit page, and proofs carry across patch-identical rebases), keeps the opt-in line the prereleases opened (proofs strictly opt-in, and onboarding and a first run asking before the commit gate, telemetry, or agent settings change), and hardens the stages (a stage times out, a stage killed by a signal fails instead of passing, and one factory run per verify keeps a failed run); v2.0.1 stops asking to install HAR skills during onboarding, and v2.1.0 detects verification plugins at onboarding instead of asking, so the npm default is now the 2.x line (2.1.0 `latest`, 2.0.0-next.23 on `next`, as of 2026-12-05).**
-**The train since: v2.12.0 and v2.13.0 (both 2026-12-12) run slot actions (launch, verify, complete, teardown) from har tui (#707) and add an OWASP ZAP plugin (#708) beside a styled login confirmation page for har kerno connect (BE-3895, #692) and the teardown fix freeing the worktree status sees (BE-3890, #694), and v2.13.1 the same day fixes the kerno default portal URL (dropping /har, #516) and scopes the zap plugin to its slot's app (#709); npm `latest` moved to 2.13.1 with next.23 still on `next` (as of 2026-12-13).**
+**The train since: v2.12.0 and v2.13.0 (both 2026-12-12) run slot actions (launch, verify, complete, teardown) from har tui (#707) and add an OWASP ZAP plugin (#708) beside a styled login confirmation page for har kerno connect (BE-3895, #692) and the teardown fix freeing the worktree status sees (BE-3890, #694), and v2.13.1 the same day fixes the kerno default portal URL (dropping /har, #516) and scopes the zap plugin to its slot's app (#709); v2.14.0 (2026-12-14) adds worktree work contexts and automatic attempts for orchestrating sessions (#691, closing #565 and #602), and v2.15.0 (2026-12-15) ships the plugin-ready factory line for bundled plugins (#718); npm `latest` moved to 2.15.0 with next.23 still on `next` (as of 2026-12-15).**
 
 ## Strengths
 
@@ -52,7 +52,7 @@ v1.43.0 (2026-12-03) reports CLI and MCP errors to Sentry (FE-2181), the last 1.
 ## Cautions
 
 - **It runs alongside a coding agent rather than replacing it**: HAR coordinates and verifies a fleet, but the agents themselves are the harnesses you already pay for, so it is a layer, not a factory that owns the whole loop like Fluent.
-- **Young at about 120 stars**, though releases through v2.13.1 signal momentum, not abandonment.
+- **Young at about 120 stars**, though releases through v2.15.0 signal momentum, not abandonment.
 - **The deterministic verify is only as strong as your contract**: a `.har/` that ships placeholder checks is theater, the same trap as the placeholder gates elsewhere in this category.
 - **It depends on the ecosystem staying open**: its value rests on a portable contract and MCP support holding across vendors in a landscape that keeps consolidating.
 
@@ -112,6 +112,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-12-11 - Recorded v2.7.0 (2026-12-09, the line engine with `har env verify` running the verify line, BE-3851 through BE-3858, #670) and v2.8.0 (2026-12-11, `har env status --watch`, #696); npm `latest` moved to 2.8.0, pushed date refreshed to 2026-12-11 with main's newest commit the v2.8.0 release commit, and the young-project caution's train moved to v2.8.0.
 - 2026-12-12 - Recorded the v2.9.0-through-v2.11.0 run (three releases on 2026-12-11): each team line's required policy sent to Kerno (v2.9.0, BE-3925, #701), `har tui`, a k9s-style terminal UI over every HAR project (v2.10.0, #703), and a Hadolint plugin beside layer boundaries enforced by lint and tests grouped into folders (v2.11.0, #697, #705, #706); npm `latest` moved to 2.11.0 with next.23 still on `next`, pushed date refreshed to 2026-12-12 with main's newest commit still the v2.11.0 release commit, and the young-project caution's train moved to v2.11.0.
 - 2026-12-13 - Recorded the v2.12.0-through-v2.13.1 run (three releases on 2026-12-12): slot actions launched from har tui (v2.12.0, #707), the OWASP ZAP plugin with a styled har kerno connect login confirmation page (BE-3895) and the teardown fix freeing the worktree status sees (v2.13.0, #708, #692, #694), and the kerno default portal URL dropping /har with the zap plugin scanning only its slot's app (v2.13.1, #516, #709); npm `latest` moved to 2.13.1 with next.23 still on `next`, main's newest commit is now the 2026-12-12 dependency-chore commits (#710, #711), and the young-project caution's train moved to v2.13.1.
+- 2026-12-15 - Volatile re-verification: recorded v2.14.0 (2026-12-14, worktree work contexts and automatic attempts for orchestrating sessions, #691) and v2.15.0 (2026-12-15, the plugin-ready factory line for bundled plugins, #718); npm `latest` moved to 2.15.0 with next.23 still on `next`, pushed date refreshed to 2026-12-15 with main's newest commit the v2.15.0 release commit, and the young-project caution's train moved to v2.15.0.
 
 ## See also
 
@@ -126,7 +127,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - https://github.com/os-factory/har - the repo, the `.har/` contract, and the verify-and-evidence model
 - https://harproject.dev - the documentation covering concepts, verification, MCP tools, and Mission Control
 - https://youtu.be/XKl4ZzWy7mQ - the introductory demo of the harness
-- https://github.com/os-factory/har/releases - the release cadence, v1.0.0 through v1.43.0, the v2.0.0-next prereleases through next.23, and the v2.0.0 through v2.13.1 full releases as of 2026-12-13
-- https://registry.npmjs.org/@osfactory%2Fhar - the npm package and dist-tags, 2.13.1 `latest` and 2.0.0-next.23 `next` as of 2026-12-13
+- https://github.com/os-factory/har/releases - the release cadence, v1.0.0 through v1.43.0, the v2.0.0-next prereleases through next.23, and the v2.0.0 through v2.15.0 full releases as of 2026-12-15
+- https://registry.npmjs.org/@osfactory%2Fhar - the npm package and dist-tags, 2.15.0 `latest` and 2.0.0-next.23 `next` as of 2026-12-15
 - https://kerno.io - the sponsor that tests runtime code for coding agents, grounding the verification emphasis
 - https://harhq.com - the hosted team layer's site, now titled Kerno Run, grounding the Team $400 per month and Enterprise custom tiers as of 2026-09-18 (re-verified unchanged through 2026-11-21) and the credit pricing read 2026-11-25 and re-read unchanged 2026-11-29, 2026-12-02, and 2026-12-04

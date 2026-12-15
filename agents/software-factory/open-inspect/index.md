@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-14 (main's newest commits the 2026-12-14 hosted-MCP removal batch), MIT, per the GitHub API as of 2026-12-14.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-15 (main's newest commits the 2026-12-15 sandbox-runtime and dependency batch), MIT, per the GitHub API as of 2026-12-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -37,6 +37,7 @@ Main moved after the 2026-11-22 reading, with no release tag: since 2026-11-23 a
 **Main's 2026-12-02 and 2026-12-03 batch (still no release tag) continues both series: a remote MCP server using each user's OAuth connection needs only its URL, the issuer and resource read from the server's own metadata (changelog, 2026-12-03), hosted MCP part 4 of 6 marks apps' tokens in Access tokens, MCP exposes cost and reliability analytics with a Reliability tab for failed turns and 30 days of spend and failures shown per automation, Claude subagent tokens count toward turn usage, and sandboxes move to agent-browser 0.45.0, per the changelog and commit history.**
 **Main's 2026-12-09 batch (still no release tag) serves the hosted MCP endpoint from the web app, adds a Slack option requiring a linked GitHub account, routes pull request mentions when a team is required, shares one cleanup deadline between stop and recovery, and upgrades the Cloudflare packages for the ws advisory, per the commit history.**
 **Main's 2026-12-11 to 2026-12-13 batches (still no release tag) continue the platform work: web intents that prefill the new-session form (#2820), the archive refusal reason shown in the error toast (#2826), the onboarding skill synced with the current setup guide (#2827), GPT-6.3 Astra added and the model catalog synced with models.dev (#2829), and a sandbox toolchain update carrying reference URLs (#2831), per the commit history.**
+**Main's 2026-12-14 to 2026-12-15 batches (still no release tag) finish the hosted-MCP series and keep polishing the edges: sandbox images rebuilt off OpenCode 2.2.5 (#2838), the Slack experience aligned with best practices (#2830), a failed sandbox build's setup output reported (#2839), curl progress silenced in sandbox image downloads (#2842), and the modal dependency bumped to 1.7.0, per the commit history.**
 
 ## Strengths
 
@@ -88,6 +89,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-13 - Volatile re-verification: pushed date refreshed to 2026-12-13 and the unreleased 2026-12-11 to 2026-12-13 additions recorded from the commit history (web intents prefilling the new-session form, the archive refusal reason shown in the error toast, the onboarding skill synced with the setup guide, GPT-6.3 Astra with the model catalog synced against models.dev, and a sandbox toolchain update carrying reference URLs); the release list still empty; no loop change.
 - 2026-12-14 - Volatile re-verification: pushed date refreshed to 2026-12-14 and the unreleased 2026-12-14 additions recorded from the commit history (the local stdio MCP server removed with the hosted /mcp endpoint the remaining MCP surface, the removal the sixth and final hosted-MCP step, #2835, the OpenCode subscription placeholder seeded as already expired, #2836, and GPT-6.3 Astra enabled on the Codex harness, #2833); the release list still empty; no loop change.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched (repository, getting-started guide, changelog, releases API, the Ramp builders post, and the Hacker News search) with no dead source; pushed date holding at 2026-12-10 with no main commit after the 2026-12-09 batch, the release list still empty, and the zero-coverage reading re-run and holding (six unrelated hits); no material change.
+- 2026-12-15 - Volatile re-verification: pushed date refreshed to 2026-12-15 and the unreleased 2026-12-14 to 2026-12-15 additions recorded from the commit history (sandbox images rebuilt off OpenCode 2.2.5, #2838, the Slack experience aligned with best practices, #2830, a failed sandbox build's setup output reported, #2839, curl progress silenced in sandbox image downloads, #2842, and the modal dependency bumped to 1.7.0, joining the 2026-12-14 hosted-MCP completion batch already recorded); the release list still empty; no loop change.
 
 ## See also
 
