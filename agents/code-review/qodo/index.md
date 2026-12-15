@@ -1,7 +1,7 @@
 ---
 title: Qodo
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-15
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -128,6 +128,7 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-12-08 - Volatile re-verification: v0.51.0 (November 30) still the latest release; pushed_at moved to December 7 on side branches with main's latest commit December 5 (#5224, a pyyaml bump); prices re-fetched unchanged ($0.015 per credit, packs at $30, $60, and $240 for 2,000, 4,000, and 16,000 credits).
 
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; the repo unchanged (v0.51.0 the latest release, pushed December 7), and the pricing page re-read unchanged ($0.015 per credit, the $30, $60, and $240 packs, the about 19, 38, and 152 reviews estimate, the packs still displayed); no factual drift.
+- 2026-12-15 - Volatile re-verification: main's latest commit moved to December 14 (the #5312 GPT-6.3 Astra model support merge) with pushed_at December 15; v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs).
 
 ## See also
 
