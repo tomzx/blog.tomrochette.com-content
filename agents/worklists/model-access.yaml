@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-16
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
 # 40 most recent digest lines here (240 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-15 | section-root | a vendor's MMDD model-version suffixes become guide naming-prose material once the convention spans two model lines and the aggregator carries the dated snapshot id | DeepSeek's V4.1-Flash-1017/1214 and V4-Pro-0813 stamps, the deepseek-v4.1-flash-1214 listing, and the legacy-name retirement judged guide material per the model-access flag"

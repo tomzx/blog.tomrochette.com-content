@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -144,6 +144,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-14 - Release and push refresh: PyPI advanced to 0.7.283 (2026-12-13, native 0.3.223) and 0.7.284 (2026-12-14) at 293 releases, the default branch carrying the embedder's normalized catalog accepted by the runtime model catalog, reasoning carriers hashing the conversation prefix once per request, admission walking each prompt and replay carrier once, canonical JSON always the stdlib encoder after the direct orjson dependency dropped, content-free guardrail window labels, and the first-visible-byte hold reported per attempt (native 0.3.224); the pricing page not re-read; the gateway line still shows no release object past v0.7.269; the repo pushed 2026-12-14; stars stand at their 2026-10-07 verification.
 
 - 2026-12-15 - Rotation re-verification with a pricing-page rebuild: credit grants halved (Pro 1,000, Max 10,000, Ultra 100,000 credits a month), the rate rows raised (Free 240 RPM and 4M TPM global, Pro 1,000/10M, Max 5,000/25M, Ultra 10,000/50M) with the bill example now matching the table and the 2026-11-01 FAQ-vs-bill-example disagreement closed, GPT-6.1 Terra joining the paid included set, Jev gone from the page, Kimi K3's Ultra discount reading 40% from 45%, the one-key model count at 1,232 (from 984), and the discount table rendered in full with its tracked rows held; the release train re-read (PyPI 0.7.286 at 295 releases, native 0.3.224, exp-code-v0.1.16 still the newest release object, no gateway release object past v0.7.269); every cited URL re-fetched live; price history row appended.
+- 2026-12-16 - Push refresh: the default branch added a gateway switch (off by default) reusing exact reservation counts across prompt segments, with PyPI and the releases feed unchanged past 0.7.286 and exp-code-v0.1.16; the repo pushed 2026-12-16; stars stand at their 2026-10-07 verification.
 
 ## See also
 

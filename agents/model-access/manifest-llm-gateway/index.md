@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -34,6 +34,7 @@ A third-party tracker records a further announced pivot toward a self-healing (A
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mnfst/llm-gateway&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mnfst/llm-gateway&type=date&legend=top-left" />
 </picture>
+manifest@6.33.0 then released 2026-12-15 (21:26 UTC), its minor change offering the plan models listed on modelparams.dev through subscription connections with their context window and input types so a new plan model no longer waits for a Manifest release (retired, deprecated, and blocked models still excluded), beside patches carrying the Kimi K3.1 Pro and K3.1 Pro Highspeed support from the day's pushes, Ollama Cloud receiving reasoning_effort so thinking models can be told to reason less, and a Docker runtime move to distroless Node 24 with minimatch upgraded to 11.0.13, and the repo pushed 2026-12-16 on dependency bumps (the better-auth and security groups).
 
 ## Strengths
 
@@ -77,7 +78,8 @@ Recommended for engineers running several agents against multiple providers who 
 
 - 2026-12-12 - Created.
 
-- 2026-12-15 - Push refresh: the 12-15 default-branch pushes added Kimi K3.1 Pro support on the Kimi Coding Plan (#3211), patched Docker image vulnerabilities (#3233), standardized the open-source LLM gateway description across the repo (#3234), and fit the Docker README under Docker Hub's 25 KB limit, with manifest@6.32.0 (2026-12-10) still the latest release; the repo pushed 2026-12-15.
+- 2026-12-15 - Push refresh: the 12-15 default-branch pushes added Kimi K3.1 Pro support on the Kimi Coding Plan (#3211), patched Docker image vulnerabilities (#3233), standardized the open-source LLM gateway description across the repo (#3234), and fit the Docker README under Docker Hub's 25 KB limit, with manifest@6.32.0 (2026-12-10) still the latest release; the repo pushed 2026-12-15.- 2026-12-16 - Release refresh: manifest@6.33.0 released 2026-12-15 (21:26 UTC), offering the plan models listed on modelparams.dev through subscription connections with their context window and input types so a new plan model no longer waits for a Manifest release (retired, deprecated, and blocked models still excluded), beside the Kimi K3.1 Pro and K3.1 Pro Highspeed patches from the day's pushes, Ollama Cloud receiving reasoning_effort, and the distroless Node 24 Docker runtime move with minimatch 11.0.13, and the repo pushed 2026-12-16 on dependency bumps.
+
 ## See also
 
 - [OpenRouter](../openrouter/index.md) - the hosted aggregator alternative when self-hosting is off the table.
