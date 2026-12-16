@@ -1,7 +1,7 @@
 ---
 title: GitHub Agentic Workflows
 created: 2026-08-24
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, workflows]
 readability: 3
@@ -25,7 +25,7 @@ It is built by GitHub Next with Microsoft Research, MIT-licensed, in public prev
 ## Status
 
 **Active preview with real traction.**
-About 5.4k stars as of 2026-10-13, 21,847 commits and 671 forks as of 2026-12-15 in `github/gh-aw`.
+About 5.4k stars as of 2026-10-13, 21,903 commits and 671 forks as of 2026-12-16 in `github/gh-aw`.
 The February 2026 Hacker News launch thread drew 302 points and 141 comments.
 The trust story has kept moving: an August 2026 billing bug forced the retirement of releases 0.68.4 through 0.71.3, a critical security advisory published August 27 forced the pre-emptive retirement of releases 0.83.3 through 0.85.3 (patched in 0.85.4), a notice that still sits in the README while the billing one was cleared, and a high-severity advisory published September 23 added an HTTPS egress allowlist bypass via TLS SNI domain fronting, affecting releases through 0.89.17 and patched in 0.89.17.
 Four more critical advisories landed on 2026-10-14: the worst (CVSS 9.2) lets sandboxed agent code steal the workflow job token through the credential sidecar and exfiltrate it past the egress filter, and three more cover MCP flag injection, an ungated `mcp-inspect` command path, and argv injection into spawned `gh aw` subcommands, all patched in the v0.91.12 to v0.91.13 window with no README notice for this batch as of 2026-10-16.
@@ -136,6 +136,7 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - 2026-12-14 - Volatile refresh after the 2026-12-14 pushes and releases: three prereleases recorded above v1.4.8 (2026-12-05, still the newest stable-marked release), v1.4.9 (2026-12-13, the compiler refactor into feature slices with four breaking changes: fairness keys removed, the project-mode work-queue replacement with a cancel-work path, bundled threat detection defaulting to the main engine with cross-engine Pi, Gemini, and Agy selections failing compilation, and adaptive routing history at v3 only), v1.4.11 (2026-12-14, Docker primary with HTTP server enclaves), and v1.4.12 (2026-12-14, no breaking change), with no v1.4.10 published; the advisories list re-checked with the same four 2026-12-07 advisories still the newest published and nothing new; the counters refreshed (21,745 to 21,788 commits, 670 to 669 forks).
 - 2026-12-15 - Volatile refresh after the 2026-12-14 and 2026-12-15 pushes: recorded the v1.4.13 prerelease (2026-12-14) topping the train with its behavior changes (provider-hosted web access off by default with the firewall at v0.29.30, `gh-aw-detection` deprecated and ignored as bundled threat detection always compiles, Codex Daybreak Blue opt-in, and the non-Copilot enclave startup fix); the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new; the counters refreshed (21,788 to 21,847 commits, 669 to 671 forks).
 
+- 2026-12-16 - Volatile refresh after the 2026-12-16 push: the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, and v1.4.13 (2026-12-14) still the newest release; the counters refreshed (21,847 to 21,903 commits, forks steady at 671).
 ## See also
 
 - [Copilot automations](../copilot-automations/index.md) - the hosted, Copilot-only sibling on the same platform

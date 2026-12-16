@@ -1,7 +1,7 @@
 ---
 title: Codex Action
 created: 2026-10-11
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, codex, security]
 readability: 3
@@ -25,7 +25,7 @@ It is Apache-2.0, built by OpenAI, and tag-versioned (v1.14 the newest) rather t
 ## Status
 
 **Active and current, with a small footprint.**
-1,266 stars as of 2026-10-13, 194 forks and 87 open issues and pull requests as of 2026-12-11 (GitHub API), created 2025-10-01 and pushed 2026-12-07, with the default branch's latest commit the same day's changelog entry documenting v1.15, which adds GitHub Actions OIDC authentication to the Responses API proxy so a workflow can authenticate to OpenAI without a stored API key, above v1.14 (the 2026-11-16 drop-sudo socket-ACL verification fix for Ubuntu 26.04).
+1,266 stars as of 2026-10-13, 195 forks and 90 open issues and pull requests as of 2026-12-16 (GitHub API), created 2025-10-01 and pushed 2026-12-07 (a 2026-12-15 push landed off the default branch), with the default branch's latest commit the same day's changelog entry documenting v1.15, which adds GitHub Actions OIDC authentication to the Responses API proxy so a workflow can authenticate to OpenAI without a stored API key, above v1.14 (the 2026-11-16 drop-sudo socket-ACL verification fix for Ubuntu 26.04).
 The tag train moved to v1.14 (from v1.13, current as of 2026-11-14) with changelog commits through 2026-11-16, so maintenance is steady, but the distribution choice (tags, no GitHub releases) keeps the version history low-visibility.
 Hacker News has no dedicated thread as of 2026-10-30 searches; the README, the security guide, and the Codex permissions docs are the whole record.
 
@@ -80,6 +80,7 @@ My disagreeable claim: OpenAI shipped the security model the other vendors shoul
 - 2026-12-08 - Recorded the v1.15 release (2026-12-07), moving the newest-tag claim from v1.14 (the 2026-11-16 changelog entry): GitHub Actions OIDC lets a workflow authenticate to OpenAI through the Responses API proxy without a stored API key (#201, #202), GitHub OIDC credentials stay out of the Codex process environment and `id-token: write` jobs use the runner's Node.js (#197, #198), proxy reuse rejects new credentials and endpoint overrides (#199), and proxy startup failures are reported as soon as the proxy exits (#200); the default branch's head is now the same day's changelog entry and the counters refreshed (191 to 192 forks, 89 to 84 open issues and pull requests, pushed 2026-12-07).
 - 2026-12-11 - Fully re-verified in rotation with every cited URL re-fetched: the v1.15 tag train (still newest, v1.14 above v1.13), the README's proxy, safety-strategy, and permission-profile claims (profiles still beta at CLI 0.138.0 and later, `allow-bot-users` beside `allow-users` and `allow-bots`), the permissions reference still live at its learn.chatgpt.com path, and the still-absent dedicated HN thread all re-confirmed unchanged, and the counters refreshed (192 to 194 forks, 84 to 87 open issues and pull requests).
 
+- 2026-12-16 - Fully re-verified in rotation with every cited URL re-fetched (the category's oldest last-verified date): the v1.15 tag train (still newest, v1.14 above v1.13), the CHANGELOG's v1.15 entry (2026-12-07) still the newest, the README's proxy, safety-strategy, and permission-profile claims (profiles still beta), the permissions reference still live at its learn.chatgpt.com path, and the still-absent dedicated HN thread all re-confirmed unchanged; a 2026-12-15 push landed off the default branch (the head still the 2026-12-07 v1.15 changelog entry, applying the 2026-12-05 push-off-main record), and the counters refreshed (194 to 195 forks, 87 to 90 open issues and pull requests).
 ## See also
 
 - [Codex](../../harnesses/codex/index.md) - the CLI this action installs and runs

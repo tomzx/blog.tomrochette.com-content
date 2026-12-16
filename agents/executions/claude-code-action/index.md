@@ -1,7 +1,7 @@
 ---
 title: Claude Code Action
 created: 2026-10-11
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, claude-code, scheduling]
 readability: 3
@@ -24,7 +24,7 @@ It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x rel
 ## Status
 
 **Active, official, and large.**
-9,497 stars as of 2026-10-13, 2,357 forks and 977 open issues and pull requests as of 2026-12-15 (GitHub API), created 2025-05-19 and pushed 2026-12-15, with commits back on the default branch, whose head is a revert commit dated 2026-12-15 above the .gitattributes check that a partial git add can drop files (#2163) of 2026-12-12.
+9,497 stars as of 2026-10-13, 2,362 forks and 993 open issues and pull requests as of 2026-12-16 (GitHub API), created 2025-05-19 and pushed 2026-12-16, with the default branch's head a commit starting Bun in the action's directory (#2186), above the 2026-12-15 bump to Claude Code 2.1.348 and Agent SDK 0.3.348 and the revert commit of the same day above the .gitattributes check that a partial git add can drop files (#2163) of 2026-12-12.
 The release train is the opposite of stalled: the repo publishes a v1.0.x release per merge (v1.0.298 on 2026-12-12, which adds an approvals policy, above v1.0.297's Claude Code 2.1.345 bump of 2026-12-11 and v1.0.296 of 2026-12-05), while the Latest badge stays pinned to the v1.0 announcement release of 2025-08-26, so a `/releases/latest` check reads this action as frozen when it ships almost daily.
 Hacker News has no dedicated launch thread; the most substantive coverage is a February 2026 security writeup that chained an external prompt injection through a PR-title race condition (TOCTOU) into remote code execution inside the privileged workflow, rated CVSS 7.7 (high) by Anthropic and fixed only in January 2026 after a months-long remediation, and beside it a July 2025 post describing an accidental prompt injection through the action (8 points, zero comments); both are the representative failure modes for every mention-triggered agent.
 
@@ -90,6 +90,7 @@ My disagreeable claim: the mention workflow is the best default in this category
 - 2026-12-12 - Release train moved to v1.0.298 (2026-12-12), which adds an approvals policy, above v1.0.297 (2026-12-11, the Claude Code 2.1.345 bump), and commits returned to the default branch (head #2163) after the 2026-12-10 push had landed off it.
 - 2026-12-15 - Volatile re-verification after the 2026-12-15 push: the counters refreshed (2,343 to 2,357 forks, 976 to 977 open issues and pull requests) with the default branch's head a revert commit dated 2026-12-15, and the release train re-confirmed unchanged (v1.0.298 of 2026-12-12 still the newest cut, the Latest badge still pinned to the 2025 v1 announcement).
 
+- 2026-12-16 - Volatile refresh after the 2026-12-16 push: the default branch's head moved to a commit starting Bun in the action's directory (#2186), above the 2026-12-15 bump to Claude Code 2.1.348 and Agent SDK 0.3.348 and the hidden-text revert of the same day; the release train re-confirmed unchanged (v1.0.298 of 2026-12-12 still the newest cut, the Latest badge still pinned to the 2025 v1 announcement), and the counters refreshed (2,357 to 2,362 forks, 977 to 993 open issues and pull requests, pushed 2026-12-16).
 ## See also
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the multi-engine compiled alternative on the same platform

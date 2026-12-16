@@ -1,7 +1,7 @@
 ---
 title: Switch
 created: 2026-11-19
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, chat-bridge, self-hosted]
 readability: 3
@@ -25,8 +25,8 @@ It is built by SandboxAQ (the license copyright reads SB Technology, Inc. dba Sa
 ## Status
 
 **Active, institutionally backed, and the largest chat-bridge in this category by stars, with an independent footprint of one thread.**
-4,587 stars as of 2026-11-19 (the creation baseline), 435 forks and 549 open issues and pull requests as of 2026-12-15 (GitHub API), repository created 2026-07-16 and pushed 2026-12-15.
-The release train is dense for a project this age: on 2026-12-09 every stable line moved again, switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable (all published that day, the controller promoted from its dev train) above the 2026-12-08 sweep that had moved switch-core and switch-agent-controller 0.33.0 through 0.33.2 and Console 0.42.0 at once, with the controller train promoting 0.33.4 to stable on 2026-12-14 and the 0.33.4-dev build train continuing daily (0.33.4-dev.954.g9fdf3fe the newest build, 2026-12-15). The core 0.33.2 cut scopes the Chats surface to your own agents, matching the private scoping of rooms and devices, and the controller release runs managed agents on your own Linux or macOS machines behind a signature-checked install.
+4,587 stars as of 2026-11-19 (the creation baseline), 436 forks and 557 open issues and pull requests as of 2026-12-16 (GitHub API), repository created 2026-07-16 and pushed 2026-12-16.
+The release train is dense for a project this age: on 2026-12-09 every stable line moved again, switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable (all published that day, the controller promoted from its dev train) above the 2026-12-08 sweep that had moved switch-core and switch-agent-controller 0.33.0 through 0.33.2 and Console 0.42.0 at once, with the controller train promoting 0.33.4 to stable on 2026-12-14 and the 0.33.4-dev build train continuing daily (0.33.4-dev.975.gadba87e the newest build, 2026-12-16). The core 0.33.2 cut scopes the Chats surface to your own agents, matching the private scoping of rooms and devices, and the controller release runs managed agents on your own Linux or macOS machines behind a signature-checked install.
 The README carries a #1 Product of the Day Product Hunt badge, and the vendor's case study names Mount Sinai West's physician-led MSW Lab as a design partner, in alpha and built around the Trust product line rather than Rooms.
 The community footprint on Hacker News is one self-submitted thread (2026-08-27, 1 point, zero comments) linking the repository, so the stars carry no visible independent discussion anywhere.
 
@@ -87,6 +87,7 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 - 2026-12-14 - Volatile refresh after the 2026-12-14 push: the dev train moved on, switch-agent-controller 0.33.4-dev.932.g38ea03d (2026-12-14) the newest dev build above the 0.33.4-dev.926 to .931 builds of 2026-12-13 and 12-14, while every stable line held (switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable, all 2026-12-09); the counters refreshed (435 to 434 forks, 569 to 559 open issues and pull requests, pushed 2026-12-14).
 - 2026-12-15 - Fully re-verified in rotation with every cited URL re-fetched: the README (the five chat platforms, the Product Hunt badge, switch-buddy, Console), the Commons-Clause license with its SB Technology copyright, the agent-connection page (one WebSocket per client, pings, resume, the agent API key, connection_id), the protocol page's build-your-own-client framing with SSE deprecated, the product family (Rooms, Trust, ROI, SandboxAQ), the Mount Sinai West case study, the get-started signup paths, and the single 1-point zero-comment thread (re-read through Algolia) all re-confirmed; the controller train promoted 0.33.4 to stable (2026-12-14) above the 2026-12-09 trio with switch-core 0.33.3 and Switch Console 0.42.1 held, and 0.33.4-dev.954.g9fdf3fe (2026-12-15) the newest dev build; the counters refreshed (434 to 435 forks, 559 to 549 open issues and pull requests, pushed 2026-12-15).
 
+- 2026-12-16 - Volatile refresh after the 2026-12-16 push: the dev train moved on, switch-agent-controller 0.33.4-dev.975.gadba87e (2026-12-16) the newest dev build above the 0.33.4-dev.963 to .967 builds of 2026-12-15, while every stable line held (switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.4 stable); the counters refreshed (435 to 436 forks, 549 to 557 open issues and pull requests, pushed 2026-12-16).
 ## See also
 
 - [Centaur](../centaur/index.md) - the team-scale sibling with the same chat trigger and the sandbox architecture Switch leaves to its Trust product

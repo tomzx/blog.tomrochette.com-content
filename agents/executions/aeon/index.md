@@ -1,7 +1,7 @@
 ---
 title: Aeon
 created: 2026-10-08
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, scheduling, autonomous-agents]
 readability: 3
@@ -24,13 +24,13 @@ It is built by Aaron Elijah Mars (Aeon Inc), and deployment is a fork or templat
 ## Status
 
 **Active and single-maintainer, renamed Diel Cloud.**
-773 stars as of 2026-10-13, 341 forks and 1,647 commits as of 2026-12-15, created 2026-03-04 and pushed 2026-12-15, with the default branch's head the 2026-12-15 Diel Cloud commit above the v0.2.0 rename work.
+773 stars as of 2026-10-13, 340 forks and 1,655 commits as of 2026-12-16, created 2026-03-04 and pushed 2026-12-16, with the default branch's head the 2026-12-16 README commit pointing users who run skills on their own machines to Diel (#1490) above the v0.2.0 rename work.
 The maintainer wrote about 83% of tracked contributor commits, and there are three tagged releases, v0.1.0 (2026-07-09), the v0.1.1 security fix (2026-12-01), and v0.2.0 (2026-12-14), the first under the new name, so development is otherwise trunk-based on main.
 The v0.1.1 cut closes GHSA-9fm5-78hq-cp9j (medium, published 2026-12-01): a community pack could overwrite `skills/security/trusted-sources.txt` and switch off the install scan for later packs.
 Installers now never replace a skill that came from another source, and a skill folder `skills.lock` does not know (for example an old manual install) has to be removed by hand before reinstalling it.
 v0.2.0 completes the rename (the repository, config, runner workflow, launcher, and env vars moved to diel-cloud names, the old ones still working during the move, and the hosted dashboard once Aeon Connect is now Diel Cloud too) and hardens skill installs: skill-scan flags reverse shells, persistence backdoors, sudoers and PAM changes, preload backdoors, and base64 piped into a shell, with SARIF output, and validate-pack warns when a skill's code goes beyond its declared capabilities.
 A Hacker News search returned no coverage as of 2026-12-15 (the aeonfun query's hits are unrelated stories; a diel-cloud query returns zero), and the fork count is inflated as an adoption signal because every deployed instance is a fork by design.
-The project's proof-of-work page self-reports 202 fixes shipped across 143 products securing 7.3M GitHub stars, with 15 published CVEs (counts re-fetched 2026-12-15), substantial evidence that is curated by the project itself.
+The project's proof-of-work page self-reports 206 fixes shipped across 147 products securing 7.4M GitHub stars, with 17 published CVEs (counts re-fetched 2026-12-16), substantial evidence that is curated by the project itself.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aeonfun/diel-cloud&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for teams that need a governed execution layer (gh-aw is the answer there) o
 - 2026-12-13 - Volatile refresh after the 2026-12-12 push: the push recorded off main with the default branch's head unchanged (the sc-audit commit #1440 of 2026-12-11, with the Enclaus Pack docs listing #1441 named between it and the installer change #1442), the proof-of-work page counts refreshed (183 to 201 fixes, 129 to 142 products, 6.2M to 7.3M stars, 14 CVEs unchanged), and the counters refreshed (1,624 to 1,627 commits, 335 to 340 forks).
 - 2026-12-15 - Fully re-verified in rotation with every cited URL re-fetched, and the rename recorded: v0.2.0 (2026-12-14) renames the project to Diel Cloud (the repository now aeonfun/diel-cloud with the old URL redirecting, the config, runner workflow, launcher, and env vars moved to diel-cloud names with the old ones still working, and the hosted dashboard once Aeon Connect now Diel Cloud too) and hardens skill installs (skill-scan's reverse-shell, persistence, sudoers and PAM, preload, and base64 checks with SARIF output, validate-pack's capability warnings); the chart and repository references moved to the new name, the bundled-skill catalog re-confirmed at 93 (skills.json regenerated 2026-12-14), the ten-harness reference re-confirmed, the proof-of-work counts refreshed (201 to 202 fixes, 142 to 143 products, 14 to 15 CVEs, 7.3M stars unchanged), the HN footprint re-checked (no project coverage; the diel-cloud query returns zero), and the counters refreshed (340 to 341 forks, 1,627 to 1,647 commits, pushed 2026-12-15 with the head on the default branch).
 
+- 2026-12-16 - Volatile refresh after the 2026-12-16 push: the default branch's head moved to the README commit pointing users who run skills on their own machines to Diel (#1490), the proof-of-work page counts refreshed (202 to 206 fixes, 143 to 147 products, 15 to 17 CVEs, 7.3M to 7.4M stars secured), and the counters refreshed (1,647 to 1,655 commits, 341 to 340 forks, pushed 2026-12-16).
 ## See also
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the guardrail-first way to run agents on the same Actions runners

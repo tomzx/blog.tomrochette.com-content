@@ -1,7 +1,7 @@
 ---
 title: Claude Code hooks
 created: 2026-08-24
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, claude-code, hooks]
 readability: 3
@@ -31,7 +31,7 @@ The same hook events fire in the terminal, IDE extensions, the desktop app, and 
 ## Status
 
 **Active and heavily invested in.**
-The feature ships in the proprietary CLI tracked by the `anthropics/claude-code` repository (about 150.7k stars as of 2026-10-13, roughly 12.1k open issues as of 2026-12-15), whose LICENSE.md reserves all rights (Anthropic PBC) and makes use subject to Anthropic's Commercial Terms of Service, so no open-source license applies.
+The feature ships in the proprietary CLI tracked by the `anthropics/claude-code` repository (about 150.7k stars as of 2026-10-13, roughly 12.3k open issues as of 2026-12-16), whose LICENSE.md reserves all rights (Anthropic PBC) and makes use subject to Anthropic's Commercial Terms of Service, so no open-source license applies.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&theme=dark&legend=top-left" />
@@ -102,6 +102,7 @@ I would go further: a team that relies on prompt instructions instead of PreTool
 - 2026-12-13 - Re-verified out of rotation after the v2.1.346 release: the 2026-12-12 annotation's no-hooks claim on that entry corrected against the re-fetched changelog, which does carry hooks content (InstructionsLoaded hooks now fire for a subfolder's `AGENTS.md` after `/cd`, built-in commands such as `/plan` and `/goal` no longer run twice when a new message interrupts a `UserPromptSubmit` hook, and auto mode checks Claude's edits to scripts that `PreToolUse` and `PermissionRequest` hooks run), with no new hook event and the 35-event reference table re-confirmed; the open-issue counter refreshed to roughly 12.4k.
 - 2026-12-15 - Extended the CHANGELOG pointer to the v2.1.347 entry (2026-12-14): SessionStart hooks no longer append duplicate lines to `CLAUDE_ENV_FILE` at every resume and compaction (which could make every Bash command fail), SessionStart hook messages show again after `/clear`, plain text from `mcp_tool` hooks reaches Claude, plugin `InstructionsLoaded` hooks run as `claude -p` starts, and the `watchPaths` freeze is fixed, with mods' compaction-hook messages no longer returning on resume; no new hook event and the 35-event reference table re-confirmed; the open-issue counter refreshed to roughly 12.1k.
 
+- 2026-12-16 - Extended the CHANGELOG pointer to the v2.1.348 entry (2026-12-15): `attachments` added to the `UserPromptSubmit` hook input (the images and documents sent with the prompt, with a file path for each image), a stderr warning when `claude -p` continues although a managed hook could not run, timed out, or returned invalid JSON, and auto mode no longer refusing Claude's first edit to common project files just because `PreToolUse` or `PermissionRequest` hooks mention them (a 2.1.346 regression); no new hook event and the 35-event reference table re-confirmed; the open-issue counter refreshed to roughly 12.3k.
 ## See also
 
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness these triggers live inside

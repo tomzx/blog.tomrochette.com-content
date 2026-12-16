@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -25,7 +25,7 @@ It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hoste
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,571 forks as of 2026-12-15, pushed 2026-12-15, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,572 forks as of 2026-12-16, pushed 2026-12-16, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -104,6 +104,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 - 2026-12-14 - Refreshed the repository counters after the 2026-12-14 push (1,575 to 1,573 forks); v4.9.7 (2026-12-11) still the newest release.
 - 2026-12-15 - Fully re-verified in rotation with every cited URL re-fetched: the pricing page re-verified unchanged (Free $0 with $5 monthly credits, Hobby $10, Pro $50, Enterprise custom, per-second compute from $0.0000169 on Micro to $0.00068 on Large 2x, $0.000025 per run), so no price-history row, with the machine lineup now also naming Small and Medium tiers between the recorded endpoints and the page's example priced on Small 1x at $0.0000338 per second; the self-hosted cloud-only feature table (checkpoints, warm starts, auto-scaling) and the v3 end-of-life cliff, the trigger surface (batches to 1,000, idempotency keys), the cron timezone and window behavior with the free-plan hourly floor, the webhooks beta launch page (Standard Webhooks and Svix), the v4.8.9 ClickHouse retention change, and the three HN launch threads all re-confirmed; the counters refreshed (1,573 to 1,571 forks, pushed 2026-12-15); v4.9.7 (2026-12-11) still the newest release.
 
+- 2026-12-16 - Recorded v4.9.8 (2026-12-15, published after the 2026-12-15 re-verification), moving the current-version claim from v4.9.7 (December 11): the CLI MCP server's tools now state whether they only read, can change or remove things, and reach outside the platform, `trigger build` bundles and indexes tasks like deploy without logging in so CI can check a branch builds without a deploy credential (with `--image` building the deploy image locally), `trigger deploy` reads only the environment variables available in builds and stops with the server's error instead of building without them, `envvars.create()`, `update()`, and `upload()` accept an availability of runs and builds, worker snapshots carry the runnerId of the runner an attempt started for, and webhook setup prompts point agents to `webhooks set-secret` and `generate-secret` so the signing secret never enters the agent's context; the counters refreshed (1,571 to 1,572 forks, pushed 2026-12-16).
 ## See also
 
 - [n8n](../n8n/index.md) - the visual-canvas execution platform

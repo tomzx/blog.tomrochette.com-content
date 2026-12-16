@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -23,7 +23,7 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 ## Status
 
 **Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 61,870 forks as of 2026-12-15 on GitHub, with 29,000+ commits.
+About 207.3k stars as of 2026-10-13 and 61,877 forks as of 2026-12-16 on GitHub, with 29,000+ commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-12-14 - Volatile refresh after the 2026-12-14 release and push signals: every train moved that day, n8n@3.5.8 (above n8n@3.5.7, both unflagged) the newest 3.x cut above n8n@3.5.6 (2026-12-10), n8n@3.6.3 the newest prerelease above n8n@3.6.2, n8n@2.50.11 the newest 2.50 cut above n8n@2.50.10, and n8n@1.123.108 the newest 1.x cut, with the pointer tags `v2`, `stable`, and `beta` still topping the feed; the counters refreshed (61,842 to 61,850 forks).
 - 2026-12-15 - Volatile refresh after the 2026-12-15 push and release signals: n8n@3.7.0 (2026-12-15, the first 3.7 cut) the newest prerelease, n8n@3.6.4 (2026-12-14) publishing unflagged above n8n@3.5.8 (2026-12-14, still the newest 3.5 cut), n8n@2.50.12 (2026-12-15) and n8n@1.123.109 (2026-12-15) the newest 2.50 and 1.x cuts, with the pointer tags `v2`, `stable`, and `beta` still topping the feed; the pricing page re-verified unchanged (Starter 20 EUR, Pro 50, Business 667, the Business card still reading self-hosted only), so no price-history row; the counters refreshed (61,850 to 61,870 forks, 28,000+ to 29,000+ commits).
 
+- 2026-12-16 - Volatile refresh after the 2026-12-16 release and push signals: n8n@3.7.1 (2026-12-16) the newest prerelease above n8n@3.7.0, n8n@3.6.5 (2026-12-16) publishing unflagged above n8n@3.6.4, n8n@2.50.14 above n8n@2.50.13 (both 2026-12-16) and n8n@1.123.110 (2026-12-16) the newest 2.50 and 1.x cuts, with the pointer tags `v2`, `stable`, and `beta` still topping the feed; the counters refreshed (61,870 to 61,877 forks).
 ## See also
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the repo-centric execution platform
