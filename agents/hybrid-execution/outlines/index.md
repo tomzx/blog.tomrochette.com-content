@@ -1,7 +1,7 @@
 ---
 title: Outlines
 created: 2026-08-24
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash]
 readability: 3
@@ -79,6 +79,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 - 2026-11-15 - Rotation re-verification: all seven references re-fetched and live (the repository still pushed 2026-09-21, the backends feature doc still naming outlines-core, llguidance, and xgrammar, the vLLM docs unchanged on its extensionless path, the XGrammar repository active with the May 2026 XGrammar-2 release record intact); nothing else changed.
 - 2026-12-02 - Volatile re-verification after the pushed-date move to 2026-12-01: branch activity only, the default branch head still the 2026-11-25 README commit linking the live Tool-call Index (#2106) and 1.3.3 still the latest release.
 - 2026-12-10 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, 1.3.3 still the latest release), the pluggable-backends claim re-confirmed on the docs' API reference at api_reference/backends/ (outlines_core, llguidance, and xgrammar), and the vLLM docs unchanged (xgrammar and guidance the named backends, the guided_* removal warning intact); nothing else changed.
+- 2026-12-16 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, the main-branch head still the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_ removal note intact), and the XGrammar repository active (pushed 2026-12-11, v0.2.9 the latest release); nothing else changed.
 
 ## See also
 
