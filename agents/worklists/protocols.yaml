@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-16
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
 # 40 most recent digest lines here (214 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-15 | cross-category | dmae97/oh-my-kimi (OMK) holds on the kandev coverage hold, harnesses kind, the ai-for-developers back-catalog entry the kimi reconciliation surfaced with no prior resolution on record | 157 stars as of 2026-12-15 in the 100-to-751 band, MIT, created 2026-04-30, active, a fail-closed CLI harness (OS sandbox, locked test gates, worktree isolation) whose stale listing calls it a Kimi K2.6 orchestration harness, zero HN hits on quoted and unquoted Algolia searches; reopen on independent coverage or the band"

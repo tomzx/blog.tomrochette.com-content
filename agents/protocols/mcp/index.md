@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -98,6 +98,7 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-12-08 - Re-verification on the pushed signal: three non-dependency commits since the last pass, agentgateway added to the extension client matrix (#3617, 2026-12-03), an authorization tutorial clarification (#3537, 2026-12-03), and a client-matrix cell marking Tasks support for fast-agent (#3627, 2026-12-06), with no specification text changed and 2026-07-28 still the newest release
 - 2026-12-11 - Re-verification on the pushed signal: two more documentation commits since the last pass, seven clients added to the extension matrix (#3634, 2026-12-08) and Kiro added to the extension client matrix (#3642, 2026-12-10), with no specification text changed and 2026-07-28 still the newest release
 - 2026-12-15 - Re-verification on the pushed signal: two documentation commits since the last pass, Mattt Zmuda moved to Swift SDK emeritus (#3651, 2026-12-14) and code blocks with comments switched to jsonc (#3641, 2026-12-14), with no specification text changed and 2026-07-28 still the newest release; the 2026-12-15 pushed_at moved by a side-branch push
+- 2026-12-16 - Re-verification on the pushed signal: the 2026-12-16 pushed_at moved with zero default-branch commits behind it (a side-branch push, the newest default-branch commit still the 2026-12-14 emeritus move, #3651), with no specification text changed and 2026-07-28 still the newest release
 
 ## See also
 
