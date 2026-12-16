@@ -1,7 +1,7 @@
 ---
 title: Bend
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, programming-language, proof-checking, ai-code, verification]
 readability: 3
@@ -24,7 +24,7 @@ Install is a curl-piped script from bend-lang.com, and the license is Apache-2.0
 
 ## Status
 
-Young in this form and heavily starred: 26,325 stars and 860 forks as of 2026-12-14, the repository created 2023-08-29, pushed 2026-12-11, with v2.0.41 released 2026-12-10 and no archive or deprecation notice.
+Young in this form and heavily starred: 26,325 stars and 860 forks as of 2026-12-14, the repository created 2023-08-29, pushed 2026-12-15 (the default branch's latest commits, 2026-12-15: `Window.paste` and `Window.copy` reading and writing the clipboard's text, PRs 2422 and 2423, `IO.zone` naming the computer's time zone, PR 2421, and a fix keeping Command-key presses from getting lost, after 2026-12-11), with v2.0.41 released 2026-12-10 and no archive or deprecation notice.
 The Bend 2 launch drew a 616-point Hacker News thread (2026-09-17, posted by nicolas-siplis), one of the largest footprints of anything in this category.
 
 <picture>
@@ -68,6 +68,8 @@ Not for teams whose agents write in existing languages, and not yet for anyone w
 ## Changes
 
 - 2026-12-14 - Created, resolving the owner's 2026-12-14 star as the category's second proof-gate member beside Millennium Harness.
+
+- 2026-12-16 - Refreshed the activity line: pushed moved to 2026-12-15 with the clipboard `Window.paste` and `Window.copy` pair (PRs 2422 and 2423), `IO.zone` (PR 2421), and the Command-key fix; v2.0.41 still the newest release.
 
 ## See also
 

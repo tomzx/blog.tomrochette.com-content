@@ -1,7 +1,7 @@
 ---
 title: ReviewBench
 created: 2026-10-07
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, code-review, ai-review-agents]
 readability: 3
@@ -42,7 +42,7 @@ Validation is the strongest published number: senior engineers who did not build
 The live leaderboard page, a client-rendered shell to fetchers at every earlier check, returned a full ranked table on 2026-11-21: third-party OhMyBug tops it at 83.0 grounded F1 (92.0 precision, 75.6 recall, run dated 2026-10-25), intent-review-agent sits second at 82.2, and GitHub's own Copilot entries have slipped to #4 (Max, 75.7) and #6 (Balanced, 72.7), so the publisher's reviewer no longer holds the top it launched with.
 The table held on 2026-11-24 and again on 2026-12-03, and the page's caption states what the default view ranks: AI code review agents on high-severity issues, by grounded F1, the ranking the methodology file was corrected to describe on 2026-11-23 (PR 120).
 The board's scale sits far above the launch figures, which the reworked golden set behind the 2026-11-16 duplicate cull plausibly rebased; the site states no re-scoring, so that reading is inference from the two scales, and the ratchet-up publication gate still applies to every entry.
-Seven further onboarding pull requests sat unmerged as of 2026-12-03 (Aira opened 2026-11-23, then Amp Review, Aethel, cr-agent-bench, and Super Review on 2026-11-28, and OpenQodex and Laborant on 2026-11-29); Aethel (PR 126) and Rectifier by Imbik (PR 116, a submission that count had not listed) merged on 2026-12-09, and Aira (PR 124) and Laborant (PR 130) followed on 2026-12-12, leaving four of that queue unmerged (Amp Review, cr-agent-bench, Super Review, and OpenQodex), beside PR 132 (opened 2026-12-01) asking that files synced from upstream require maintainer review, so the board's next entrants queue behind the same maintainers the publication gate names.
+Seven further onboarding pull requests sat unmerged as of 2026-12-03 (Aira opened 2026-11-23, then Amp Review, Aethel, cr-agent-bench, and Super Review on 2026-11-28, and OpenQodex and Laborant on 2026-11-29); Aethel (PR 126) and Rectifier by Imbik (PR 116, a submission that count had not listed) merged on 2026-12-09, and Aira (PR 124) and Laborant (PR 130) followed on 2026-12-12, OpenQodex (PR 129) merged on 2026-12-15 alongside cr-review, leaving three of that queue unmerged (Amp Review, cr-agent-bench, and Super Review), beside PR 132 (opened 2026-12-01) asking that files synced from upstream require maintainer review, so the board's next entrants queue behind the same maintainers the publication gate names.
 
 ## Strengths
 
@@ -102,6 +102,8 @@ Not for CI gating, and not as an unbiased tiebreaker while the publisher runs th
 
 - 2026-12-11 - Recorded the Aethel and Rectifier by Imbik onboarding merges (2026-12-09, PRs 126 and 116), lifting the board to twenty-six onboarded reviewers and twenty-five standing registrations.
 - 2026-12-12 - Recorded the CheckVibe, MegaLens.ai, Laborant, and Aira onboarding merges (2026-12-12, PRs 137, 136, 130, and 124), lifting the board to thirty onboarded reviewers and twenty-nine standing registrations, with four of the queued onboarding pull requests still unmerged.
+
+- 2026-12-16 - Completed the 12-15 activity refresh the entrant-queue paragraph had missed: OpenQodex merged (PR 129), leaving Amp Review, cr-agent-bench, and Super Review unmerged.
 
 ## See also
 
