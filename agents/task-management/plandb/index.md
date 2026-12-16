@@ -1,7 +1,7 @@
 ---
 title: PlanDB
 created: 2026-10-13
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, issue-tracking, local-first, sqlite, open-source]
 readability: 3
@@ -25,8 +25,8 @@ The installer (`curl agentfield.ai/plandb/install | bash`) auto-configures Claud
 ## Status
 
 Stalled as a standalone release train, alive inside a busy ecosystem.
-106 stars as of 2026-10-13, 11 forks and 6 open issues as of 2026-12-12, created 2026-03-04, pushed 2026-09-24, and the newest tagged release is v0.2.1 from 2026-05-05, so more than seven months have produced exactly one commit (an atomic task-split fix on 2026-09-24).
-The parent org is active: AgentField (2,611 stars as of 2026-10-13) was pushed 2026-12-11, SWE-AF (1,033 stars as of 2026-10-13), which uses PlanDB internally to coordinate parallel agent workstreams, was pushed 2026-12-10, and the org's agentfield.ai site now fronts CodeAF (820 stars as of 2026-11-22), a coding agent product marketed beside the AgentField platform, while PlanDB itself sits unrevised.
+106 stars as of 2026-10-13, 11 forks and 6 open issues as of 2026-12-16, created 2026-03-04, pushed 2026-09-24, and the newest tagged release is v0.2.1 from 2026-05-05, so more than seven months have produced exactly one commit (an atomic task-split fix on 2026-09-24).
+The parent org is active: AgentField (2,611 stars as of 2026-10-13) was pushed 2026-12-16, SWE-AF (1,033 stars as of 2026-10-13), which uses PlanDB internally to coordinate parallel agent workstreams, was pushed 2026-12-10, and the org's agentfield.ai site now fronts CodeAF (820 stars as of 2026-11-22), a coding agent product marketed beside the AgentField platform (v0.9.0 cut 2026-12-12, pushed 2026-12-16), while PlanDB itself sits unrevised.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/plandb&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ My disagreeable claim: the stalled-train length matters less than it looks, beca
 - 2026-11-22 - Rotation re-verification with every cited URL re-fetched live (repository API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search): the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, six open issues), the HN no-story claim re-confirmed to 2026-11-22, the parent stack's $0 pricing unchanged, the stall duration refreshed to over six months, and the org's site restructured to front CodeAF, its coding agent product, beside the AgentField platform (agentfield pushed 2026-11-21, SWE-AF 2026-11-12).
 - 2026-12-09 - Rotation re-verification with every cited URL re-fetched live (repository API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search, CodeAF): nothing material changed, the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, eleven forks, six open issues), the stall duration refreshed to over seven months, the HN no-story claim re-confirmed to 2026-12-09 (the fuzzy hits still Plandex and unrelated projects), and the parent org still moving (agentfield and SWE-AF pushed 2026-12-07, CodeAF 2026-12-09) with the $0 one-tier pricing unchanged.
 - 2026-12-12 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search, CodeAF): nothing material changed, the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, eleven forks, six open issues), the HN no-story claim re-confirmed to 2026-12-12 (the fuzzy hits Plandex, PlanBags, PlanD, and Plandemic), and the parent org still moving (agentfield pushed 2026-12-11, SWE-AF 2026-12-10, CodeAF 2026-12-12).
+- 2026-12-16 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search, CodeAF): nothing material changed, the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, eleven forks, six open issues), the HN no-story claim re-confirmed to 2026-12-16 (the fuzzy hits still Plandex, PlanBags, PlanD, and Plandemic), and the parent org still moving (agentfield pushed 2026-12-16, SWE-AF 2026-12-10, CodeAF 2026-12-16 with v0.9.0 cut 2026-12-12) with the $0 one-tier pricing unchanged.
 
 ## See also
 
@@ -90,7 +91,7 @@ My disagreeable claim: the stalled-train length matters less than it looks, beca
 - https://github.com/Agent-Field/plandb - repository: README, install paths, interfaces, the AgentField relationship (fetched 2026-10-13)
 - https://raw.githubusercontent.com/Agent-Field/plandb/main/README.md - the compound graph, atomic claiming, split/insert/pivot, pre and post conditions, the installer behavior, the benchmark demo
 - https://raw.githubusercontent.com/Agent-Field/plandb/main/docs/ARCHITECTURE.md - the SQLite-file-as-coordination-layer thesis and the containment-plus-dependency model
-- https://api.github.com/repos/Agent-Field/plandb - stars, forks, dates, license, push date as of 2026-12-12
+- https://api.github.com/repos/Agent-Field/plandb - stars, forks, dates, license, push date as of 2026-12-16
 - https://api.github.com/repos/Agent-Field/plandb/releases - v0.2.1 (2026-05-05) and the release gap, re-fetched 2026-12-09
 - https://agentfield.ai/ - the parent stack: the runtime and control plane around PlanDB, publishing $0 pricing with the enterprise page framed as audience, not a paid tier (restructured since 2026-10-13, re-fetched 2026-12-09)
 - https://agentfield.ai/pricing.md - the parent stack's published pricing: $0, one tier, no paid plan, the enterprise page not a paid tier (re-fetched 2026-12-09)
