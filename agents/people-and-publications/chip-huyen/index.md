@@ -1,7 +1,7 @@
 ---
 title: Chip Huyen
 created: 2026-08-29
-updated: 2026-12-09
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, ai-engineering, systems, llm]
 readability: 3
@@ -21,7 +21,7 @@ A personal site, blog, newsletter, and a pair of O'Reilly books by Chip Huyen, a
 
 ## Status
 
-Active and highly visible as of 2026-10-29.
+Active and highly visible as of 2026-12-16.
 Her own site states "AI Engineering" was the most read book on the O'Reilly platform in 2025 and has been the most read since its release.
 Her site lists Chinese, French, Japanese, Korean, Polish, and Russian translations in progress, and the book repo lists published editions in thirteen languages, adding Vietnamese, Spanish, Italian, German, Portuguese, Thai, and both Chinese scripts, with Greek, Ukrainian, and Uzbek announced.
 Her prior book "Designing Machine Learning Systems" (2022) is an Amazon #1 bestseller in AI.
@@ -73,6 +73,7 @@ Not for the practitioner who wants current, hands-on tool walkthroughs.
 - 2026-11-05 - Rotation re-verification: site, books page, book repo, O'Reilly archive snapshot, and all four cited essays re-fetched and live with no claim moved (the translation list and its announced languages read unchanged); the Amazon listing returned 503 bot walls to three fetch attempts this run, so its re-fetch is outstanding rather than failed.
 - 2026-11-21 - Rotation re-verification, every cited URL re-fetched and live: the Amazon listing served 200 this run, clearing the 2026-11-05 outstanding re-fetch, and the books page and repo README still read the same translation picture (thirteen published languages, Greek, Ukrainian, and Uzbek announced); no claim moved.
 - 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: the site and books page still carry both most-read claims, and the repo README still lists the same thirteen published translations with Greek, Ukrainian, and Uzbek announced; no claim moved.
+- 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the books page still carries both most-read claims and the same in-progress translation list, and the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced; no claim moved.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Birgitta Böckeler
 created: 2026-10-04
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, consulting, agentic-engineering, tdd, harness-engineering, spec-driven-development, llm=glm-5.4]
 readability: 3
@@ -26,9 +26,9 @@ Her own site, birgitta.info, indexes all of it by topic.
 
 ## Status
 
-Active and current as of 2026-12-10.
+Active and current as of 2026-12-16.
 Her newest items are the November 2026 entries on her own site: the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" talk at AI DevCon New York, both listed above the Unblocked onboarding post ("Onboarding to Unblocked, with Unblocked", 2026-10-20, on her new employer's blog), the first-person record of her first coding task after joining Unblocked, which she credits with letting her contribute almost autonomously from day one, with stated caveats about noise and misread context.
-On martinfowler.com, her newest solo piece is still the TDD evaluation (2026-08-10), and the series continued with colleagues' memos after it, the latest being "Are Harnesses Worth the Cost?" (Naresh Jain, 2026-10-13), the count holding at 33 memos as of 2026-12-10.
+On martinfowler.com, her newest solo piece is still the TDD evaluation (2026-08-10), and the series continued with colleagues' memos after it, the latest being "Are Harnesses Worth the Cost?" (Naresh Jain, 2026-10-13), the count holding at 33 memos as of 2026-12-16.
 The TDD evaluation is her most consequential claim: across five batches of paired TDD and non-TDD runs judged blind by Opus 4.8, TDD showed no discernible quality benefit and cost roughly 3 to 8.5 times the tokens, and she states she has stopped telling her coding agents to write tests first.
 Community reception is uneven: her spec-driven-development comparison drew a 128-point Hacker News thread with 32 comments (October 2025), while the TDD evaluation drew a 4-point thread (August 2026), and her conference talks, not her links, carry most of her reach.
 
@@ -78,6 +78,7 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - 2026-11-15 - Rotation re-verification, every cited URL re-fetched and live: recorded her October 2026 move from Thoughtworks to the context-engineering startup Unblocked (per her own 2026-10-20 onboarding post on the Unblocked blog, fetched this run), rewrote the opening, thesis, strengths, and cautions to match, and confirmed the series still holds 33 memos with the 2026-10-13 colleague memo newest and the TDD evaluation still her newest solo martinfowler.com piece.
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the series still holds 33 memos with the 2026-10-13 colleague memo newest, the TDD evaluation (2026-08-10) is still her newest solo martinfowler.com piece, and the Unblocked onboarding post is still the newest entry on birgitta.info.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: the memo series is unchanged (33 memos, the 2026-10-13 colleague memo newest, the TDD evaluation still her newest solo piece), but birgitta.info now lists two November 2026 entries above the Unblocked onboarding post, the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" AI DevCon New York talk, so the newest-piece claim moved and both joined What-it-is (site and series index fetched this run).
+- 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still leads with "Are Harnesses Worth the Cost?" (2026-10-13), so the 33-memo count holds and the TDD evaluation (2026-08-10) remains her newest solo piece.
 
 ## See also
 
