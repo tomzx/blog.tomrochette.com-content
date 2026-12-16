@@ -1,7 +1,7 @@
 ---
 title: CrowdStrike Falcon Guardian
 created: 2026-10-04
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, governance, security]
 readability: 3
@@ -76,6 +76,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - 2026-12-05 - The r/crowdstrike thread re-read through a search result after the page answered 403 to every fetcher (curl with a browser user agent, its .json endpoint, a pullpush mirror, and two fetch tools): the endpoint objection confirmed, the two replies and the thread's footprint recorded, and the Status sentence and reference line dated.
 - 2026-12-07 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to a browser user agent and its .json endpoint, its content carried from the 2026-12-05 search-result read, and the docs path still a client-rendered shell), the September 1 launch date, the Fal.Con Europe announcements, the gateway explainer's routed-traffic limit, and the Fiddler post re-grounded, and the product page unchanged since 2026-12-05 (Cogentrix and SafeMind present, TaxSlayer, the NVIDIA attribution, and the efficacy claims still absent); no drift.
 - 2026-12-11 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog, the AIDR page, the Europe announcements, the gateway explainer, and the Fiddler post re-grounded, and the product page re-read with drift: the TaxSlayer customer-story logo is back on it (gone 2026-12-05) while the NVIDIA attribution and the 99-percent and sub-100-millisecond claims stay absent.
+- 2026-12-16 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog, the AIDR page, the Europe announcements, the gateway explainer, and the Fiddler post re-grounded, and the product page unchanged since 2026-12-11 (Cogentrix, SafeMind, and the TaxSlayer customer-story logo present, the NVIDIA attribution and the 99-percent and sub-100-millisecond claims still absent); no drift.
 
 ## See also
 

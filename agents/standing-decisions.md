@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-16 | control-planes | a coverage contract unread through its own expiry date carries its last full read across the expiry, the expiry recorded as reached rather than the contract silently lapsing | the hol-guard 2026-12-16 re-fetch found the coverage page still serving product copy with the table absent, so the 2026-11-27 alpha-channel renewal (reviewed 2026-11-16, expires 2026-12-16) carries at expiry
+- 2026-12-16 | control-planes | the 2026-12-15 awesome-ai-governance commits resolve with no admissions: four repository and one non-repository rejects on the thin-record tail | groundlens 35 stars, lake-gate 0 (created 2026-11-15), tulipfarm 14, leevar-battery 0, all zero relevant HN as of 2026-12-16, beside the theaiconsultancy.com.au privacy-law checker page; the control-planes-kind fits (lake-gate's plan-approval gate, tulipfarm's server-side approvals) carry kind flags, all reopen on the band or independent coverage
 - 2026-12-15 | session-analytics | a release family tagged after a day's morning pass is recorded the next run with its per-platform tags named (extends the 2026-12-08 per_page=100 releases-feed ruling) | codeburn's desktop-v0.9.29 and its windows/mac/bare tags of 2026-12-14 were absent from the 12-14 note and recorded this run
 - 2026-12-15 | session-analytics | the stale-figure sweep the 2026-12-14 ruling ordered landed across five notes in one pass: agentmeasure's PyPI reference line, tokentracker's npm-latest reference line and Status downloads sentence, coucou's and memex's repository-count reference lines, and cass's issues-only and newest-commit reference lines all caught up to figures their 12-13/12-14 bullets had already moved
 - 2026-12-15 | code-review | the vendor-run kodustech/awesome-ai-code-review list stays unwired and no credible dedicated code-review list has appeared | pushed_at still 2026-06-28 at 54 stars on 2026-12-15, and the awesome-qualified GitHub name search still puts only sub-3-star lists first (ianwieds/awesome-ai-code-review 2, furudo-erika/awesome-ai-code-review-tools 2, indoor47/awesome-ai-code-review 0, ishandutta2007/Awesome-AI-Code-Review 0); evidence update for open q21
