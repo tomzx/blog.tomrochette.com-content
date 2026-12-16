@@ -1,7 +1,7 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source, llm=glm-5.4]
 readability: 3
@@ -83,6 +83,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-12-05 - Added Mysti to See also, the VS Code extension member running 16 provider adapters behind its own coordinator.
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the README, the repository and releases endpoints, and the Show HN thread (2 points, zero comments, still the only project thread) stand, the release train unchanged at v0.3.11 (November 21) and the repository pushed 2026-11-26.
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README unchanged with the coming-soon providers still unshipped, and the Show HN thread (2 points, zero comments) still the only project thread in the Algolia search, whose newer high-point hits are vineyard stories.
+- 2026-12-16 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the Claude Code, Codex CLI, and Gemini CLI wrapping and the kanban cards still described, and the HN search endpoint answering live.
 
 ## See also
 
