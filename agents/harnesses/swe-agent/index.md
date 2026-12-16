@@ -1,7 +1,7 @@
 ---
 title: SWE-agent
 created: 2026-10-28
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, swebench, research, terminal, llm=glm-5.4]
 readability: 3
@@ -72,6 +72,8 @@ Not for daily production coding, where the project itself points you to mini-swe
 - 2026-12-08 - Refreshed the repository-level pushed date to 2026-12-08 (side branches; the default branch's last commit is still July 16, 2026), with v1.1.0 still the newest release.
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the repository API through the authenticated client, the rest all live): the default branch's last commit still July 16, 2026 with the repository-level pushed date at 2026-12-08 on side branches, v1.1.0 still the newest release, and the docs supersession banner, both arXiv records, and the 307-point launch thread all re-confirmed.
 
+- 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the docs home still carrying the maintenance-only banner recommending mini-swe-agent, and the repository metadata re-read through the authenticated API (pushed 2026-12-14 on side branches, v1.1.0 still the newest release), against the GitHub API and the docs.
+
 ## See also
 
 - [Mini-SWE-agent](../mini-swe-agent/index.md) - the successor this project itself recommends, from the same team.
@@ -81,7 +83,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 
 ## References
 
-- https://api.github.com/repos/SWE-agent/SWE-agent - repository metadata: stars, license, push date, and creation date (as of 2026-11-19; re-read 2026-12-12 through the authenticated API, pushed 2026-12-08 on side branches, the default branch's last commit still July 16, 2026, v1.1.0 still the newest release)
+- https://api.github.com/repos/SWE-agent/SWE-agent - repository metadata: stars, license, push date, and creation date (as of 2026-11-19; re-read 2026-12-16 through the authenticated API, pushed 2026-12-14 on side branches, the default branch's last commit still July 16, 2026, v1.1.0 still the newest release)
 - https://github.com/SWE-agent/SWE-agent - README: the supersession banner, feature claims, EnIGMA, and the sibling projects
 - https://swe-agent.com/latest/ - the documentation home: the maintenance-only banner, news, and doc structure
 - https://swe-agent.com/latest/config/models/ - litellm model routing, local models, Claude prompt caching, and key rotation

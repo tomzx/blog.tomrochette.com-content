@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-14
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -93,6 +93,8 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-12-08 - Recorded the rust-v0.0.71 release (published December 7: the Codex 0.166 compatibility profile, GPT-6.2 Sol validated on a tool-executing turn, and standard archives omitting `llama-server` and GGUF files); replaced the dead FORK_BRANDING.md and RELEASE_NOTES.md citations with FORK_DELTA.md (the Codex base commit and per-path fork delta), dropped the 0.0.43 baseline sentence the release-notes file had grounded, moved the Cautions baseline claim to the current Codex base, and refreshed the push date to 2026-12-08.
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): FORK_DELTA.md's pinned Codex base moved to 90b9cdaa (a288a05d at the 2026-12-08 reading), a sync no release has carried with rust-v0.0.71 (published December 7) still the newest, the open issue count re-read at 40 issues and pull requests (14 as of 2026-10-12), pushes still ending 2026-12-09, and the README's low-cost-models headline, Kimi K3 callout, ten-profile `/harness` list, the legacy PyPI line (0.4.3, 130 releases, last upload 2024-10-26), the 82 and 117-point threads, the 72-point November 2024 thread, the desktop FAQ's BYOK frame, and the no-pricing sitemap all re-confirmed.
 
+- 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the repository facts re-read through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests), the FORK_DELTA.md and README re-read live, and the releases endpoint still answering with rust-v0.0.71, against the GitHub API.
+
 ## See also
 
 - [OpenCode](../opencode/index.md) - the category's reference open terminal agent, and the comparison point for original codebase versus fork
@@ -102,7 +104,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 ## References
 
-- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-12 through the authenticated API (pushed 2026-12-09, 40 open issues and pull requests)
+- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md - the Kimi K3 note, the `/harness` list, ACP and Codex SDK compatibility, and the portability story
 - https://www.openinterpreter.com/blog/open-interpreter - the 2026-07-13 relaunch post: Apache-2.0, built on Codex CLI, and the harness-emulation rationale (the page is JS-rendered, so I extracted its text through a proxy; the direct fetch returned 200 with only the title)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-12, the base commit re-read at 90b9cdaa (a288a05d at the 2026-12-08 reading)

@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -111,6 +111,8 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-14 - Recorded the installer train reaching 4339.1 (published December 14), the compare read across 4338.1...4339.1 (4 commits) again showing only version-registry and update-info bumps, against the GitHub releases API and the compare endpoint.
 - 2026-12-15 - Recorded the installer train reaching 4347.1 (published December 14, after 4340.1, 4341.1, and 4343.1 the same day, with the old-line backport 4289.5 and the EAP 4327.3 also published December 14), the release bodies still empty and the compare read across 4337.1...4347.1 (19 commits) again showing only version-registry and update-info bumps with the junie-pi registry files moved to JetBrains/junie-pi-releases; repaired this Changes section's ordering, which had the 2026-12-09 bullet sitting between the 2026-11-24 and 2026-11-27 ones, and dropped the 4331.1...4338.1 compare reference, whose 4338.1 and 4339.1 tags no longer exist on the feed, against the GitHub releases API and the compare endpoint.
 
+- 2026-12-16 - Recorded the installer train reaching 4356.1 (published December 15, after 4352.1 the same day, with the EAP line publishing 4327.4 and 4327.5), the release bodies still empty and the compare read across 4347.1...4356.1 (19 commits) showing the version-registry and update-info bumps for 4347.1 and 4352.1 beside content commits adding Windows and Linux 12 GB VRAM GPU support moving Inkling 2 Mini to 12 GB and a Qwen4 35B A3B model with Windows ZIP model-bundle extraction, against the GitHub releases API and the compare endpoint.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - Junie as the LLM-agnostic outlier in the harness layer
@@ -131,4 +133,4 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment
 - https://github.com/JetBrains/junie/compare/4328.1...4329.1 - compare read December 11, 2026 for the empty December 10 release bodies (installer URL canonicalization, JUNIE-5106, and version-registry bumps)
 - https://github.com/JetBrains/junie/compare/4329.1...4331.1 - compare read December 11, 2026 for the empty 4331.1 body (version-registry bumps)
-- https://github.com/JetBrains/junie/compare/4337.1...4347.1 - compare read December 15, 2026 for the empty 4340.1 through 4347.1 bodies (version-registry and update-info bumps, the junie-pi registry files moved to JetBrains/junie-pi-releases)
+- https://github.com/JetBrains/junie/compare/4347.1...4356.1 - compare read December 16, 2026 for the empty 4352.1 and 4356.1 bodies (version-registry and update-info bumps beside 12 GB VRAM GPU support and a Qwen4 35B A3B model addition, the junie-pi registry files moved to JetBrains/junie-pi-releases)

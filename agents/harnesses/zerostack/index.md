@@ -1,7 +1,7 @@
 ---
 title: Zerostack
 created: 2026-08-30
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, terminal]
 readability: 3
@@ -91,6 +91,8 @@ I think the Rust-rewrite wave confuses a small memory footprint with a good agen
 - 2026-12-07 - Refreshed the push date to 2026-12-06 (GitHub API), with v1.8.6 still the newest release on the feed.
 - 2026-12-10 - Recorded the v1.8.7 release (published December 9, on GitHub and as crates.io's max version): the TrustedRouter provider recipe (#354), ACP session `mcpServers` wiring (#358), `mid_turn_compact_threshold` honored in `-p` mode (#360), and the models.dev catalog refreshes (#350, #361) promoted from the unreleased November batch, plus Cargo and GitHub Actions dependency bumps, with five first-time contributors credited; refreshed crates.io counters to 3,900 total (459 recent) and the push date to 2026-12-09, against the releases feed and the crates.io API.
 - 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): v1.8.7 confirmed the newest release on the feed, and the README's 16 MB average and 24 MB peak RAM claims re-read unchanged.
+
+- 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): v1.8.7 still the newest release on the feed with the repository pushed 2026-12-15 (GitHub API, as of 2026-12-15), the crates.io download figure left standing on its as-of date, and the project site re-read holding its Rust terminal-agent claims (sandboxed execution, granular permissions, MCP support, session rewind), against the site and the GitHub API.
 
 ## See also
 

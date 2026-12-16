@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -140,6 +140,8 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-12 - Recorded the train reaching v2.1.346 (published December 11; npm next and latest dist-tags at 2.1.346 with the stable dist-tag still 2.1.332, npm registry re-read this run): `sandbox.allowNewRepositories` letting sandboxed macOS commands clone or create git repositories inside the project, a warning on `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, `OTEL_LOG_SYSTEM_PROMPTS` putting custom and appended system prompts on OpenTelemetry trace spans (off by default), `error.type`, request settings, and tool names added to OpenTelemetry spans with failed turns carrying the error status, and `cc_entrypoint` naming the app in use in gateway requests' `metadata.user_id` unless `CLAUDE_CODE_ATTRIBUTION_HEADER=0`, against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-15 - Recorded the train reaching v2.1.347 (published December 14; npm latest and next dist-tags re-read this run at 2.1.347 with the stable dist-tag moved to 2.1.345): `/eval-builder` (beta on paid Claude plans) testing `/code-review` on your past pull requests with a `REVIEW.md` change preview, the allow-action prompt shown when auto mode blocks something and Claude stops (`ctrl+x y` always, `ctrl+x o` once for a terminal command), VS Code and background sessions prompting before a conversation continues on a different account or organization than it started on (rolling out), a macOS, Linux, and WSL check refusing to `rm` your home folder, the whole disk, or a top-level system folder even from a script, `/desktop` and `claude --desktop` for people signed in with an API key or a Console account (asking before copying your session to Claude Desktop), company sign-in through device management with `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, MCP-server skills (beta) on Bedrock, Vertex, Foundry, and other clouds when an admin sets `disableDirectMcpSkills` to `false`, and MCP tasks (long-running tool calls) in forks and in VS Code and Claude Desktop subagents, against the GitHub releases API and npm's dist-tags endpoint.
 
+- 2026-12-16 - Recorded the train reaching v2.1.348 (published December 15; npm latest and next dist-tags re-read this run at 2.1.348 with the stable dist-tag at 2.1.345): `attachments` added to the input of `UserPromptSubmit` hooks carrying the images and documents sent with the prompt with a file path for each image, and keys selecting text and opening links in fullscreen mode (`Shift+Left` at an empty prompt showing a selection cursor, `Ctrl+]` opening the link under it), against the GitHub releases API and npm's dist-tags endpoint.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where this harness sits in the four-layer map
@@ -156,7 +158,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - https://claude.com/product/claude-code - pricing tiers and 2026 feature timeline
 - https://github.com/anthropics/claude-code - repository scale (about 150.9k stars) and npm deprecation, as of 2026-10-15
 - https://github.com/anthropics/claude-code/issues/95690 - the report that AGENTS.md support was gated behind a remote flag only fetched when telemetry was on
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-12 with the train ending at 2.1.346 (the `built_in` addition to the MCP server details hooks receive, landed on the 2.1.339 train, is carried in Cautions)
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-16 with the train ending at 2.1.348
 - https://github.com/anthropics/claude-code-security-review - the dormant security-review GitHub Action behind the Status sentence: 7,071 stars as of 2026-11-24, MIT, last commit 2026-02-11, no releases
 - https://news.ycombinator.com/item?id=49814947 - the 486-point September 23, 2026 thread that surfaced the telemetry gating
 - http://web.archive.org/web/20260814104128/https://thereallo.dev/blog/claude-code-prompt-steganography - independent analysis of hidden prompt markers (archived; the live site blocks automated fetches)
