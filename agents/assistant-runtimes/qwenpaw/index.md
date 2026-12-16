@@ -1,7 +1,7 @@
 ---
 title: QwenPaw
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, by the AgentScope team; Alibaba involvement is visible in the deploy
 
 ## Status
 
-Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,296 open issues and PRs (791 of them issues) with the last push on 2026-12-15 as of 2026-12-15.
+Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,289 open issues and PRs (789 of them issues) with the last push on 2026-12-16 as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentscope-ai/QwenPaw&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,8 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.0.post1 (2026-11-18) confirmed still the newest stable with 2.3.1b3 the newest upload, recorded the v2.3.1-beta.3 GitHub release tag (published 2026-12-11, the same day as its PyPI upload: nightly desktop-build verification, beta.2 recovered from verified desktop artifacts, and a recovery stop escaping the loop through a marked exception, no single headline), and the seven-channel matrix, the five security layers, and the QwenPaw-Flash lineup intact in the README, with the open issue count and last push date refreshed.
 - 2026-12-15 - Recorded v2.3.1 stable (2026-12-15, GitHub and PyPI the same day: the Mobile Web App with phone-browser approvals and QR sign-in, conversation forks, and paged history loading), ending the beta line, with the open issue count and the last push date refreshed.
+
+- 2026-12-16 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
 
 ## See also
 

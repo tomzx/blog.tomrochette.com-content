@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 629 open issues and pull requests (212 of them issues) with the last push on 2026-12-15 as of 2026-12-15.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 648 open issues and pull requests (230 of them issues) with the last push on 2026-12-16 as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,8 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-12 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 - 2026-12-13 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (repo, README, and the PyPI registry, the v0.5.0 release notes, the launch thread via Algolia, both comparison repos), recorded v0.5.1 (2026-12-14 on GitHub and PyPI the same day: stable prompt content reused between tool calls and lighter recovery checkpoints, reconnecting chats restoring in-progress replies, and an idle TUI avoiding unnecessary redraws), with the Alpha classification confirmed current on PyPI at twenty-one releases, the two-name maintainers table intact in the README, and the open issue count and last push date refreshed.
+
+- 2026-12-16 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 
 ## See also
 

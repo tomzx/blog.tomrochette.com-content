@@ -1,7 +1,7 @@
 ---
 title: "Assistant Runtimes Feature Matrix"
 created: 2026-08-27
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, assistant-runtimes, personal-assistants]
 readability: 3
@@ -32,7 +32,7 @@ Each column links to the full research note; every cell below traces to a source
 | Edge and mobile | ✓ Android app | ✗ server and desktop only | ✗ desktop only | ~ $5 VPS, serverless idle on Modal, Daytona | ✗ server and Cloud only | ~ server deploys (Render) | ✗ Docker host only | ✗ desktop clients, mobile in closed beta | ~ responsive web and PWA | companion apps | ✗ desktop only | ✗ macOS and Windows desktop only | ✓ Android APK, $10 RISC-V boards | ✗ server only | ~ beta Tauri desktop | ~ Raspberry Pi |
 | Credentials | your keys | your keys, providers set in the panel | your keys or cloud credits | per-provider keys or Nous Portal | your keys | your keys on host | ✓ OneCLI Agent Vault (default) or Iron Proxy | your keys, per-expert providers | your keys | your keys on host | your keys BYO | your keys | your keys in workspace | your keys, local by default | your keys, or none offline | your keys in workspace |
 | Security record | clean so far | silent-drop adapter bug fixed 2026-06, thin English-language scrutiny | GAIA claim corrected, astroturf flag | edited plagiarism-claim issue, 56.4k open issues | clean so far, zero English-language scrutiny | clean so far, category-skepticism thread | clean so far | clean so far, zero English-language scrutiny | clean so far, license controversy | provider saga, 514-point vuln report, Trail of Bits audit completed (23 confirmed vulnerabilities, all fixed) | HN boundary questions unresolved | open beta, macOS builds signed and notarized while Windows builds are unsigned, thin independent footprint | pre-1.0 banner, scam-token notice, picoclaw.io cert renewed after its 2026-09-10 expiry | clean so far | telemetry auto-accept default | clean so far, thin coverage |
-| Status | active, v1.21.0 | active, v4.30.4 stable, 1,400 open issues and PRs as of 2026-12-15 | active, v1.0.10 | active, v1.0.4, 56.4k open issues | active, v4.12.2 stable as of 2026-12-15 | active, v0.5.1 | active, v2026.11.0 stable, 1.1k open issues | active, v1.0.3b12 in the v1.0.3 beta line, 714 open issues as of 2026-12-15 | active, v0.14.0 | active, v2026.12.11 stable as of 2026-12-14, 10.6k open issues | active, v0.18.80 | active, v0.3.1, open beta | active on side branches, main quiet since 2026-08-19, 36 open issues as of 2026-12-15, pre-1.0 | active, v1.0.1, main last committed 2026-12-14 | active, v2.3.1 stable, post-rewrite churn | active, v0.9.1, 1.3k open issues |
+| Status | active, v1.21.0 | active, v4.30.5 stable, 1,402 open issues and PRs as of 2026-12-16 | active, v1.0.10 | active, v1.0.4, 56.4k open issues | active, v4.12.3 stable as of 2026-12-16 | active, v0.5.1 | active, v2026.11.0 stable, 1.1k open issues | active, v1.0.3b12 in the v1.0.3 beta line, 714 open issues as of 2026-12-15 | active, v0.14.0 | active, v2026.12.12 stable as of 2026-12-15, 10.7k open issues | active, v0.18.81 | active, v0.3.1, open beta | active on side branches, main quiet since 2026-08-19, 36 open issues as of 2026-12-15, pre-1.0 | active, v1.0.1, main last committed 2026-12-14 | active, v2.3.1 stable, post-rewrite churn | active, v0.9.1, 1.3k open issues |
 
 ## Reading the matrix
 
@@ -118,6 +118,8 @@ QwenPaw is the only column with a real offline path through its own trained smal
 - 2026-12-12 - Volatile pass: moved cells (AnythingLLM status to v1.21.0, AstrBot to v4.30.4 stable with 1,380 open issues and PRs as of 2026-12-12, Eigent to v1.0.10, Hermes to v1.0.2 with 55k open issues and its security-record count matched, LangBot to v4.12.2 stable as of 2026-12-12, Octop to v1.0.3b12 with 695 open issues as of 2026-12-12, OpenClaw to v2026.12.10 stable with 10.5k open issues, OpenWork to v0.18.79, PicoClaw to 33 open issues) and matching prose counts, with the stars row left at its 2026-10-14 counts.
 - 2026-12-13 - Volatile pass: moved the Hermes status cell to v1.0.3 (the 2026-12-12 pass refreshed counts while v1.0.3 published that evening, the chain-drift pattern) with 55.7k open issues, and refreshed the AstrBot and OpenClaw open-issue counts and the LangBot as-of date, all as of 2026-12-13; the rotation pass refreshed the PicoClaw count to 31.
 - 2026-12-15 - Volatile pass: moved cells (Hermes to v1.0.4 with 56.4k open issues and its security-record count matched, Nanobot to v0.5.1, OpenWork to v0.18.80, QwenPaw to v2.3.1 stable, AstrBot to 1,400 open issues and PRs, Octop to 714 as of 2026-12-15, LangBot's as-of to 2026-12-15, PrivateGPT main last committed 2026-12-14, PicoClaw to 36 open issues as of 2026-12-15) and matching prose counts, with the stars row left at its 2026-10-14 counts.
+
+- 2026-12-16 - Volatile pass: moved cells (AstrBot to v4.30.5 stable with 1,402 open issues and PRs, LangBot to v4.12.3 stable, OpenClaw to v2026.12.12 stable as of 2026-12-15 with 10.7k open issues, OpenWork to v0.18.81), each cell matching its note's Status chain.
 
 ## See also
 

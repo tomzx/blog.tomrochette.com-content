@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 305 open issues and pull requests (293 of them issues) with the last push on 2026-12-14 as of 2026-12-15.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 296 open issues and pull requests (288 of them issues) with the last push on 2026-12-15 as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -55,6 +55,7 @@ The repo's own topics now include computer use and agent harness terms, which te
 
 Desktop is free and MIT-licensed; the optional Pro subscription removes daily limits on the Magic features (Echo dictation, Beacon, Tab completion) that all have free tiers.
 Hosted AnythingLLM Cloud starts at Basic $50/month for a private instance and Pro $99/month with priority resources and a 72-hour support SLA, with Enterprise custom (as of 2026-09-27).
+The pricing page served a client-rendered shell to scripted fetches on 2026-12-16, carrying no tier names or prices in its markup and no structured-data prices, so these tiers stand as of their dated reads and the next re-check needs a browser read.
 
 ## Price history
 
@@ -93,6 +94,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread via its item URL), v1.20.0 (2026-11-17) confirmed still the latest release, the computer-use and agent-harness repo topics intact, the pricing page re-read with Basic $50 and Pro $99 unchanged and the Android mobile line already recorded in What it is, and the open issue count and push date refreshed.
 - 2026-12-11 - Recorded v1.21.0 (2026-12-11: custom roles and permissions in multi-user mode beyond the Admin, Manager, and Default set), with the open issue count and the last push date refreshed.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread), v1.21.0 (2026-12-11) confirmed still the latest release and the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged in the page source.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread via the Algolia items API), v1.21.0 (2026-12-11) confirmed still the latest release, the launch thread read live at 368 points, the repo topics still carrying the computer-use and agent-harness terms, the docs changelog cadence intact through v1.21.0, and the Pro overview's free-tier line (Pro simply removes those daily limits) intact; the pricing page now serves a client-rendered shell to scripted fetches (no tier names or prices in the markup, no structured-data prices), so the tiers stand as of their dated reads, with the open issue count and the last push date refreshed.
 
 ## See also
 
@@ -108,5 +110,5 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - https://api.github.com/repos/Mintplex-Labs/anything-llm/releases?per_page=4 - v1.21.0 released 2026-12-11 (custom roles and permissions), following v1.20.0 (2026-11-17, browser-extension sidebar chat), v1.19.0 (2026-10-26, built-in LLM for Docker via Lemonade and llama.cpp), and v1.18.0 (2026-10-13)
 - https://docs.anythingllm.com/ - features, agents, MCP compatibility, Docker self-hosting, Community Hub
 - https://docs.anythingllm.com/pro/overview - the Pro tier scope and the free-tier commitment
-- https://anythingllm.com/pricing - hosted tiers and enterprise contact as of 2026-12-10
+- https://anythingllm.com/pricing - hosted tiers and enterprise contact as of 2026-12-10; serving a client-rendered shell to scripted fetches as of 2026-12-16, with no markup or structured-data prices
 - https://news.ycombinator.com/item?id=41457633 - the Show HN thread (368 points), including the citation and sandbox critiques, fetched via the Algolia items API
