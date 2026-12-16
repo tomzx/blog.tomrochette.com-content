@@ -1,7 +1,7 @@
 ---
 title: "HAR"
 created: 2026-08-29
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, software-factory, harness, multi-agent, worktrees]
 readability: 3
@@ -21,7 +21,7 @@ It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-cap
 
 ## Status
 
-Active and shipping: 122 stars and 19 forks since creation on 2026-06-28, the train at v2.15.0 (2026-12-15) with v2.14.0 (2026-12-14) after v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-15 v2.15.0 release commit, per the GitHub API as of 2026-12-15.
+Active and shipping: 122 stars and 19 forks since creation on 2026-06-28, the train at v2.16.0 (2026-12-15) with v2.15.1 and v2.15.0 the same day after v2.14.0 (2026-12-14) after v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-15 v2.16.0 release commit, per the GitHub API as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=os-factory/har&type=date&theme=dark&legend=top-left" />
@@ -113,6 +113,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-12-12 - Recorded the v2.9.0-through-v2.11.0 run (three releases on 2026-12-11): each team line's required policy sent to Kerno (v2.9.0, BE-3925, #701), `har tui`, a k9s-style terminal UI over every HAR project (v2.10.0, #703), and a Hadolint plugin beside layer boundaries enforced by lint and tests grouped into folders (v2.11.0, #697, #705, #706); npm `latest` moved to 2.11.0 with next.23 still on `next`, pushed date refreshed to 2026-12-12 with main's newest commit still the v2.11.0 release commit, and the young-project caution's train moved to v2.11.0.
 - 2026-12-13 - Recorded the v2.12.0-through-v2.13.1 run (three releases on 2026-12-12): slot actions launched from har tui (v2.12.0, #707), the OWASP ZAP plugin with a styled har kerno connect login confirmation page (BE-3895) and the teardown fix freeing the worktree status sees (v2.13.0, #708, #692, #694), and the kerno default portal URL dropping /har with the zap plugin scanning only its slot's app (v2.13.1, #516, #709); npm `latest` moved to 2.13.1 with next.23 still on `next`, main's newest commit is now the 2026-12-12 dependency-chore commits (#710, #711), and the young-project caution's train moved to v2.13.1.
 - 2026-12-15 - Volatile re-verification: recorded v2.14.0 (2026-12-14, worktree work contexts and automatic attempts for orchestrating sessions, #691) and v2.15.0 (2026-12-15, the plugin-ready factory line for bundled plugins, #718); npm `latest` moved to 2.15.0 with next.23 still on `next`, pushed date refreshed to 2026-12-15 with main's newest commit the v2.15.0 release commit, and the young-project caution's train moved to v2.15.0.
+- 2026-12-16 - Volatile re-verification: recorded the same-day v2.15.1 (har kerno connect goes to production and stops offering the dev portal, #719) and v2.16.0 (proofs publish without pushing refs by hand and CI waits for them, #731) after the rotation's v2.15.0 read; npm `latest` moved to 2.16.0 with next.23 still on `next`; pushed date refreshed to 2026-12-16 with main's newest commit the v2.16.0 release commit, and the young-project caution's train moved to v2.16.0.
 
 ## See also
 

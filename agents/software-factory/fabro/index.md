@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -22,7 +22,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-15 (main's newest commit the 2026-12-14 version bump to 0.447.0-nightly.0, after PR #1151's internal-dependencies update merge and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-15.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-16 (main's newest commit the 2026-12-16 version bump to 0.449.0-nightly.0, after the 2026-12-15 merges replacing the Internal dependencies workflow with an agent script (#1152, #1153), PR #1151's internal-dependencies update merge, and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -30,7 +30,7 @@ Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&legend=top-left" />
 </picture>
 
-**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.447.0-nightly.0 of 2026-12-14 the newest past v0.444.0-nightly.0 and v0.442.0-nightly.1, as of 2026-12-15), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
+**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.449.0-nightly.0 of 2026-12-16 the newest past v0.447.0-nightly.0 and v0.444.0-nightly.0, as of 2026-12-16), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
 The independent footprint is two self-submitted Show HN threads at 7 and 6 points, where the author names Stripe's Minions and Factory.ai Droids as the analogs and positions Fabro as the open, own-your-toolchain alternative.
 
 ## Strengths

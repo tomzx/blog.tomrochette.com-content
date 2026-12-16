@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 959 forks and 646 open issues and pull requests (264 issues by the search API) as of 2026-12-15, since creation on 2026-07-28, pushed 2026-12-15 (a push landing off main; main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing, #1476), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 960 forks and 652 open issues and pull requests (266 issues by the search API) as of 2026-12-16, since creation on 2026-07-28, pushed 2026-12-16 (pushes landing off main; main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing, #1476), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />

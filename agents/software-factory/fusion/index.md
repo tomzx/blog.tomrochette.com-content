@@ -1,7 +1,7 @@
 ---
 title: Fusion
 created: 2026-10-11
-updated: 2026-12-13
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, kanban, multi-agent, worktrees, open-source]
 readability: 3
@@ -26,9 +26,9 @@ The dashboard is built on dustinbyrne/kb; the docs are in-repo and unusually com
 ## Status
 
 **Active and heavily pushed, but early preview, and the stable npm channel lags the repository.**
-1,270 stars as of 2026-11-15, 186 forks and 110 open issues and pull requests as of 2026-12-13, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit still the 2026-12-04 dependabot bump of actions/setup-java to 6.3.0 (#3738), the first merge since the 2026-10-26 dependabot bump and itself a dependency bump, the other pushes landing on pull-request branches (GitHub API, 2026-12-13).
-The newest GitHub release and npm beta is v0.78.0-beta.9 (2026-10-23, still the only beta since September 25, its notes pinning every Pi runtime package to an exact version after an npm install breakage); npm `latest` is still 0.77.0 (2026-09-02), so the stable channel has run more than fourteen weeks behind a repository whose pull-request queue still moves daily while main has merged only the 2026-12-04 setup-java bump since 2026-10-26 and npm has not published since 2026-10-23 (as of 2026-12-13).
-The package drew 1,473 npm downloads in the trailing month ending 2026-12-12, and a Hacker News search still returns no story about it (2026-12-13, the search itself now returning zero hits; the 14 unrelated-fusion hits the 2026-12-10 reading named no longer appear).
+1,270 stars as of 2026-11-15, 185 forks and 110 open issues and pull requests as of 2026-12-16, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit still the 2026-12-04 dependabot bump of actions/setup-java to 6.3.0 (#3738), the first merge since the 2026-10-26 dependabot bump and itself a dependency bump, the other pushes landing on pull-request branches (GitHub API, 2026-12-16).
+The newest GitHub release and npm beta is v0.78.0-beta.9 (2026-10-23, still the only beta since September 25, its notes pinning every Pi runtime package to an exact version after an npm install breakage); npm `latest` is still 0.77.0 (2026-09-02), so the stable channel has run more than fifteen weeks behind a repository whose pull-request queue still moves daily while main has merged only the 2026-12-04 setup-java bump since 2026-10-26 and npm has not published since 2026-10-23 (as of 2026-12-16).
+The package drew 2,355 npm downloads in the trailing month ending 2026-12-14 (up from 1,473, the sharpest rise since the launch window), and a Hacker News search still returns no story about it (2026-12-16, the search returning zero hits).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Runfusion/Fusion&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ My disagreeable claim: auto-merge on green gates is where this category is going
 - 2026-12-07 - Volatile re-verification: pushed_at refreshed to 2026-12-06 with main's newest commit still the 2026-12-04 setup-java bump (the push landing on pull-request branches), forks 185 and open issues 109, and npm re-read unchanged (`latest` 0.77.0 of 2026-09-02, `beta` 0.78.0-beta.9 of 2026-10-23); no material change.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched (repository via the API, README and docs map, product site, releases, npm registry and trailing-month downloads, HN search) and all claims confirmed, including the merge stall holding (main's newest commit still the 2026-12-04 setup-java bump, npm `latest` still 0.77.0, `beta` still 0.78.0-beta.9), forks 186 and open issues 110, downloads re-baselined down to 1,387 for the month ending 2026-12-08, the stable channel's lag moved to more than fourteen weeks, the HN query's 14 hits all naming unrelated fusions (Riffusion among them), and the site badge still shipping daily beside the README's shipping weekly; no material change.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched (repository via the API, README and docs map, product site, releases, npm registry and trailing-month downloads, HN search) and all claims confirmed, including the merge stall holding (main's newest commit still the 2026-12-04 setup-java bump, #3738), npm `latest` still 0.77.0 with `beta` still 0.78.0-beta.9 (no publish since 2026-10-23), forks 186 and open issues 110 unchanged, the site badge still shipping daily beside the README's shipping weekly, downloads re-baselined up to 1,473 for the month ending 2026-12-12 (up from 1,387, the first rise since the 2026-11-14 reading), the stable channel's lag still more than fourteen weeks, and the HN search now returning zero hits (the 14 unrelated-fusion hits the 2026-12-10 reading named no longer appear); no material change.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched (repository via the API, README and docs map, product site, releases, npm registry and trailing-month downloads, HN search) and all claims confirmed, including the merge stall holding (main's newest commit still the 2026-12-04 setup-java bump, #3738), npm `latest` still 0.77.0 with `beta` still 0.78.0-beta.9 (no publish since 2026-10-23), the site badge still shipping daily beside the README's shipping weekly, the merger lane, Workflow Editor, and companies.sh import, and the docs' Goals Refinement Gate evidence-gate row; downloads re-baselined up to 2,355 for the month ending 2026-12-14 (up from 1,473, the sharpest rise since the launch window), forks 186 to 185, and the stable channel's lag moved to more than fifteen weeks; no material change.
 
 ## See also
 
@@ -92,11 +93,11 @@ My disagreeable claim: auto-merge on green gates is where this category is going
 
 ## References
 
-- https://github.com/Runfusion/Fusion - repository facts: MIT, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit 2026-12-04, a dependabot bump (GitHub API, as of 2026-12-13)
+- https://github.com/Runfusion/Fusion - repository facts: MIT, created 2026-04-13, pushed_at 2026-12-06 with main's newest commit 2026-12-04, a dependabot bump (GitHub API, as of 2026-12-16)
 - https://raw.githubusercontent.com/Runfusion/Fusion/main/README.md - the loop description, PROMPT.md planning, worktree flow, model-lane table, Kimi K3 and custom-provider roster, the experimental Hermes, Paperclip, and OpenClaw runtime plugins, the shipping-weekly badge, workflow editor, and companies.sh import
 - https://raw.githubusercontent.com/Runfusion/Fusion/main/docs/README.md - the documentation map: oversight levels, workflow steps, missions, storage, ACP runtime contract, the shared-PostgreSQL cluster protocol with multi-leader mesh replication retired, sandbox backends, plugins
 - https://runfusion.ai - the product site: board and Command Center tours, model lanes, mesh nodes, mobile apps, Paperclip compatibility, the shipping-daily badge, and the autonomy claims recorded as cautions
-- https://api.github.com/repos/Runfusion/Fusion/releases - v0.78.0-beta.9 (2026-10-23) newest release, the first beta since v0.78.0-beta.7 (2026-09-25), as of 2026-12-13
+- https://api.github.com/repos/Runfusion/Fusion/releases - v0.78.0-beta.9 (2026-10-23) newest release, the first beta since v0.78.0-beta.7 (2026-09-25), as of 2026-12-16
 - https://registry.npmjs.org/@runfusion/fusion - dist-tags: latest 0.77.0 (2026-09-02), beta 0.78.0-beta.9
-- https://api.npmjs.org/downloads/point/last-month/@runfusion/fusion - 1,473 downloads in the trailing month ending 2026-12-12 (point window, 2026-11-13 through 2026-12-12)
-- https://hn.algolia.com/api/v1/search?query=runfusion&tags=story - the footprint scan finding no story (2026-12-13, the search returning zero hits; the unrelated-fusion hits of earlier readings no longer appear)
+- https://api.npmjs.org/downloads/point/last-month/@runfusion/fusion - 2,355 downloads in the trailing month ending 2026-12-14 (point window, 2026-11-15 through 2026-12-14)
+- https://hn.algolia.com/api/v1/search?query=runfusion&tags=story - the footprint scan finding no story (2026-12-16, the search returning zero hits)

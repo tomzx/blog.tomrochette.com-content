@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-15, MIT, per the GitHub API as of 2026-12-15.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-16, MIT, per the GitHub API as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -34,6 +34,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
 **Robin Desktop v0.3.27 (2026-12-10, 40 commits past v0.3.26, published without release notes like its two predecessors and grounded through the by-tag compare) posts an approved Slack reply back to the original thread on the approver's click, delivers background completions on threads without GitHub, moves file-sharing and pull-request-screenshot rules into a pr-screenshots skill and the Dashboard UI Map from the system prompt into a built-in skill, holds prompt sections to a character budget in CI, and batches the sidebar's delegated-worker reads; main's 2026-12-10 fixes follow it (Gemini no longer drops call_tool arguments and ends runs silently, a provider decline is told to the user instead of switching models, transient sandbox boot and proxy probe failures retried), per the compare endpoint and commit history.**
 **Main's 2026-12-11 to 2026-12-13 work (released in desktop-v0.3.28) adds owner-approved skill attachments in the automation editor, temporarily disables Gemini during an incident, pins FastMCP at 4.2.8 for its OAuth collections, batches the Slack turn and thread-list reads, prevents duplicate expedited review cards, falls back to the listing command when a sandbox file-API listing stalls, leaves Slack follow-ups queued behind a running turn out of the first-reply alerts, skips work-dir probes on known managed sandboxes, and carries the routine dependency bumps, per the commit history.**
 **Robin Desktop v0.3.28 (2026-12-15, 155 commits past v0.3.27, published without release notes and grounded through the by-tag compare) ships the batches main carried since v0.3.27, ending at model selection for personal automations, the newest commit the compare names, per the compare endpoint and commit history.**
+**Main's 2026-12-16 work (unreleased past v0.3.28, the nightly train carrying it) moves authentication to per-run agent access tokens: the runtime mints the token, a person's access is decided by minting one, Robin calls models and managed tools as the run's owner with it, and trace routing groups are read with it; commands a person runs default to Play cards, and a person's threads stay theirs after they link GitHub, per the commit history.**
 **Robin Desktop v0.3.23 (2026-12-03, 106 commits past v0.3.22) adds a one-approval migration from Claude Code and Codex with an offer to import a local setup, shows a run's estimated cost while it runs, exchanges an osw_session for LangSmith credentials, requires human review for agent prompt changes, retires Corridor, and fixes stacked-pull-request conflict checks against the stack base and stale merge-queue entries, per the compare endpoint and commit history.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
@@ -89,6 +90,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-13 - Volatile re-verification: pushed date refreshed to 2026-12-13 with desktop-v0.3.28 absent (v0.3.27 still the newest stable desktop tag) and main's 2026-12-13 work recorded (duplicate expedited review cards prevented, a sandbox file-API listing stall falling back to the listing command, Slack follow-ups queued behind a running turn left out of the first-reply alerts, work-dir probes skipped on known managed sandboxes, and routine dependency bumps); no release past the nightly train.
 - 2026-12-14 - Volatile re-verification: pushed date refreshed to 2026-12-14 with desktop-v0.3.27 still the newest stable desktop tag and main's late-2026-12-13 and 2026-12-14 work recorded (opt-in persistent user files and CLI logins carried across private threads, client tools offered directly and never from eval, the review-page note_on_diff notes removed, walkthrough planning chunked with its noise moved to Other in one call, Robin requesting interactive terminal commands, managed MCP connections and tool definitions reused, channel runs streaming updates instead of full state, compaction applied before a call routed to a smaller context window, review scout setup cut two round trips, and the shared prompt cached through skills); no release past the nightly train.
 - 2026-12-15 - Recorded desktop-v0.3.28 (2026-12-15), published without release notes and grounded through the by-tag compare (155 commits past v0.3.27), releasing the 2026-12-11 through 2026-12-14 main batches the Status carried as unreleased (owner-approved skill attachments, the Gemini incident disable and FastMCP pin, Slack read batching, the duplicate-review-card and sandbox-listing fixes, persistent user files, managed-MCP reuse, channel streaming, and compaction before smaller-context routing) up to model selection for personal automations, the newest commit the compare names; the unreleased markers on those batches closed; pushed date refreshed to 2026-12-15 with main's newest commits the 2026-12-15 Robin and MDA fixes (expedited-card diff images after Slack processing, the sandbox GitHub API budget rule in the system prompt, thread-title token recovery, repo-list cache writes kept off the DB pool, runs without memory skipping /memories/, and PRs opened as the web sender on Slack channel threads).
+- 2026-12-16 - Volatile re-verification: main's 2026-12-16 additions recorded (per-run agent access tokens minted by the runtime so Robin calls models and managed tools as the run's owner, trace routing groups read with them, commands a person runs defaulting to Play cards, and a person's threads kept after they link GitHub; unreleased past v0.3.28, the nightly train carrying them); pushed date refreshed to 2026-12-16.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributo
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 630 forks and 148 open issues and pull requests (98 issues by the search API) as of 2026-12-15, created 2026-01-14, pushed 2026-12-15 with main's newest commit the 2026-12-15 release-notes preservation fix on tag reruns (#3173), after the gh-release and setup-uv dependency bumps (#3169, #3170) and the 2026-12-13 v0.65.8 release commit (#3166).
+Very young, very active: 6,214 stars as of 2026-10-13, 630 forks and 142 open issues and pull requests (98 issues by the search API) as of 2026-12-16, created 2026-01-14, pushed 2026-12-16 with main's newest commit the 2026-12-16 fix preserving failure reasons for multi-criterion evaluation jobs (#3146), after the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the 2026-12-13 v0.65.8 release commit (#3166).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
