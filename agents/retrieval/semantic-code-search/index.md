@@ -1,7 +1,7 @@
 ---
 title: Semantic code search in coding tools
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, code-retrieval, embeddings, rag, llm=glm-5.3-flash]
 readability: 3
@@ -78,6 +78,8 @@ The Devin and VS Code platform bets are the counterargument, and they may well w
 - 2026-12-09 - Rotation re-verification re-fetched every cited URL live (Cursor's Search docs still stating no stored codebase embeddings and leading with Instant Grep and the Explore subagent, Continue's deprecated-provider, replacement, and custom-code-RAG guides, Devin's RAG context engine, and Aider's repo map all unchanged in claims); the VS Code tool-table wording is intact (semantic search requires a workspace index, grep works without one, external ingest covers other workspaces) but the dated heading the page carried through 2026-11-18 no longer appears in its text, so the date clause is dropped.
 
 - 2026-12-13 - Rotation re-verification re-fetched every cited URL live (all twelve cited URLs across this note and the tree-sitter-chunking note answering 200 in one liveness sweep) and re-checked the grounded claims in the fetched page text: Cursor's Search docs still lead with Instant Grep and the Explore subagent and still state Cursor does not store codebase embeddings, VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces and no dated heading in its text, Continue's deprecated-provider and replacement guides and Devin's RAG context engine page unchanged, and Aider's repo-map page unchanged; all claims unchanged.
+
+- 2026-12-16 - Rotation re-verification re-fetched every cited URL live (all six cited URLs answering 200) and re-checked the grounded claims in the fetched page text: Cursor's Search docs still lead with Instant Grep and the Explore subagent and still state Cursor does not store codebase embeddings, VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading in its text, and still lacks the former "still provide great results" sentence, Continue's deprecated-provider and replacement guides and Devin's RAG context engine page unchanged, and Aider's repo-map page unchanged; all claims unchanged.
 
 ## See also
 

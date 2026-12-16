@@ -1,7 +1,7 @@
 ---
 title: R2R
 created: 2026-10-11
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by SciPhi, a startup founded by Owen Colegrove, which pitched a hosted clou
 ## Status
 
 **Dormant, with its commercial surfaces rotting: the repository's last push is 2025-11-07, and the docs and company site are gone.**
-8,015 stars and 133 open issues since 2024-02-12, pushed 2025-11-07, with PyPI at 3.6.6 released 2025-08-17 across 225 releases (GitHub API and PyPI, as of 2026-12-12).
+8,015 stars and 134 open issues since 2024-02-12, pushed 2025-11-07, with PyPI at 3.6.6 released 2025-08-17 across 225 releases (GitHub API and PyPI, as of 2026-12-16).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SciPhi-AI/R2R&type=date&theme=dark&legend=top-left" />
@@ -45,7 +45,7 @@ The launch-driven discussion stopped after 2024: the V3 announcement thread drew
 
 ## Cautions
 
-- **Dormant means you own it entirely: no release in over a year, 132 open issues, docs gone, and a company site that no longer answers.**
+- **Dormant means you own it entirely: no release in over a year, 134 open issues, docs gone, and a company site that no longer answers.**
 - The stack is heavy for what you get: Postgres plus Neo4j plus the service, with the graph store's operational cost on you.
 - Anyone starting a document-RAG engine today has actively maintained options in the same slot, so adopting a dormant one needs a migration story, not a leap of faith.
 
@@ -79,6 +79,7 @@ My disagreeable claim: R2R's silence is the market's verdict that a REST-wrapped
 - 2026-12-01 - Pre-flight follow-up re-fetched the two dead cloud URLs live (the docs domain still 404 on root and quickstart, sciphi.ai and www still unreachable) and marked both as deliberate evidence-of-absence citations; the repository API still shows pushed 2025-11-07 with 132 open issues.
 - 2026-12-09 - Rotation re-verification re-fetched every cited URL live (the repository API at 133 open issues still pushed 2025-11-07, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production dormancy warning still on the entry verbatim); all claims unchanged.
 - 2026-12-12 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07 with 133 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production dormancy warning still on the entry verbatim); all claims unchanged.
+- 2026-12-16 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07, now 134 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production dormancy warning still on the entry verbatim) with the grounded claims re-checked in the fetched page text; all claims unchanged, and the Cautions open-issue figure aligned from its stale 132 reading to 134.
 
 ## See also
 
@@ -89,7 +90,7 @@ My disagreeable claim: R2R's silence is the market's verdict that a REST-wrapped
 
 ## References
 
-- https://api.github.com/repos/SciPhi-AI/R2R - 8,015 stars (as of 2026-10-31), MIT, created 2024-02-12, pushed 2025-11-07, 133 open issues (GitHub API, as of 2026-12-12)
+- https://api.github.com/repos/SciPhi-AI/R2R - 8,015 stars (as of 2026-10-31), MIT, created 2024-02-12, pushed 2025-11-07, 134 open issues (GitHub API, as of 2026-12-16)
 - https://raw.githubusercontent.com/SciPhi-AI/R2R/main/py/README.md - the engine positioning, feature list, install paths, and SDKs (the root README is a one-line pointer to this file; re-verified unchanged 2026-12-12, still linking the dead docs domain)
 - https://pypi.org/pypi/r2r/json - version 3.6.6 (2025-08-17), 225 releases (re-verified unchanged 2026-12-12)
 - https://hn.algolia.com/api/v1/search?query=R2R%20SciPhi&tags=story - the launch footprint: V1 at 167 points (2024-02-26), V2 at 251 points (2024-06-26), V3 at 1 point (2024-12-04) (re-verified unchanged 2026-12-12)

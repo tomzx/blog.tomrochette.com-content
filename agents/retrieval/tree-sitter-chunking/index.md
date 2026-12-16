@@ -1,7 +1,7 @@
 ---
 title: Tree-sitter code chunking
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-retrieval, chunking, rag, llm=glm-5.3-flash]
 readability: 3
@@ -75,6 +75,8 @@ Continue's own guide, written by people who shipped this at scale, effectively a
 - 2026-12-09 - Rotation re-verification re-fetched every cited URL live (tree-sitter's site still naming the 2017 GitHub Universe talk, Aider's repo map still carrying the graph-ranked 1k-token default and its language docs page up, LlamaIndex's node-parser reference still documenting CodeSplitter and the Chonkie-wrapping Chunker, Continue's custom code RAG guide still ranking truncation and fixed-length above AST with the most-exact-but-most-complex AST wording and the 16k-token voyage-code-3 note, LangChain's code-splitter reference still the package index with no AST chunker class, the Chonkie launch thread at 151 points); all claims unchanged.
 
 - 2026-12-13 - Rotation re-verification re-fetched every cited URL live (tree-sitter's site still naming the 2017 GitHub Universe talk, Aider's repo map still carrying the graph-ranked 1k-token default and its language docs still documenting the tree-sitter-language-pack and tags.scm files, LlamaIndex's node-parser reference still documenting CodeSplitter, the Chonkie-wrapping Chunker, and the chunk_lines parameters, Continue's custom code RAG guide still ranking truncation and fixed-length above AST with the most-exact-but-most-complex wording and the 16k-token voyage-code-3 note, LangChain's text-splitters reference still serving the package reference with no AST chunker class in its text, the Chonkie launch thread at 151 points); all claims unchanged.
+
+- 2026-12-16 - Rotation re-verification re-fetched every cited URL live (all seven answering 200) and re-checked the grounded claims in the fetched page text: tree-sitter's site still naming the 2017 GitHub Universe talk, Aider's repo map still carrying the graph-ranked design and its language docs still documenting the tree-sitter-language-pack and tags.scm files, LlamaIndex's node-parser reference still documenting CodeSplitter and the Chonkie-wrapping Chunker, Continue's custom code RAG guide still ranking truncation and fixed-length above AST with the most-exact-but-most-complex wording and the 16k-token voyage-code-3 note, the LangChain code-splitter reference still serving the text-splitters package reference with no AST chunker class and no Chonkie wording in its text, and the Chonkie launch thread at 151 points; all claims unchanged.
 
 ## See also
 
