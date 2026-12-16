@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-15, created 2024-12-02, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-15).
+4,237 stars with the repository pushed 2026-12-15, created 2024-12-02, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-16).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.1.0 since December 6 the latest release with PyPI in sync at 1.1.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -132,6 +132,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 
 - 2026-12-14 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); recorded the December 14 default-branch additions (embedding floors calibrated with the English reranker guarded for multilingual modes, strict wikilinks resolved in one bounded batch request, local note freshen repairs pinned, and core note-tool round trips under test guards); the push date refreshed to 2026-12-14.
 - 2026-12-15 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0 as of 2026-12-15); the pending train extended with the December 14-to-15 batch (the four recorded December 14 additions beside the same day's write-path performance sweep and observation work, with observations listed by recorded and valid time, ranked by semantic or hybrid search, and the bm_observations skills doc teaching dated and ranked facts); the push date refreshed to 2026-12-15.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, and the PyPI JSON endpoint), no facts changed (the repository still pushed 2026-12-15, v1.1.0 still the newest release with PyPI in sync at 1.1.0 as of 2026-12-16); the push-date re-check refreshed to 2026-12-16.
 
 ## See also
 

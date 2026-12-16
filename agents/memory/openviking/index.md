@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-15, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-15).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-16, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-16).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -141,6 +141,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-13 - Volatile re-verification: no release after v0.5.8; the default branch shows no commit after the recorded December 11 batch and the pushed_at movement to 2026-12-13 sits outside it; the push date refreshed to 2026-12-13.
 - 2026-12-14 - Volatile re-verification: no release after v0.5.8; recorded the pending December 14 default-branch batch (ovpack backup and restore restricted to multi-user accounts at the HTTP layer (#9335), the type parameter removed from the public API, CLI, and SDK (#9334), the session path's Phase 1 and context-pruning quadratic work and event-loop blocking eliminated (#9286), and skill descriptions no longer written to vector records (#9333)); the push date refreshed to 2026-12-14.
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live: recorded v0.5.9 (December 14, PyPI in sync at 0.5.9), which shipped the December 14 batch recorded the day before (its commits sit inside the tag) and added timestamp-version conditional writes and per-file index abstracts; the newest-release lead moved from v0.5.8; recorded the pending December 14-to-15 batch (23 commits past the tag: bounded ragfs byte-range reads, ingest replay reconcile stability, JWKS alg-member tolerance, NAS listings via `parallel_stat`, and the wait and observer scope-parameter removal among them); the README's commercial-editions section and viking:// model re-read unchanged; the push date refreshed to 2026-12-15.
+- 2026-12-16 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 32 commits past the tag (December 15-to-16: the open-source MCP tool set slimmed with rm replacing forget, mv and a Compile CLI added (#9399, breaking), the gateway isolating breaker and seal caches per tenant with auth and overrides tightened (#9385), ovpack's internal all-account dump and restore prepared (#9348), a SQLite account store with a performance comparison (#9416), and HTTP store providers (#9325)); the push date refreshed to 2026-12-16.
 
 ## See also
 
@@ -155,7 +156,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.0 - the v0.5.0 release notes: the OpenViking Gateway beta, its three supported protocols, prompt-cache-preserving replay, and python-sdk 0.1.14
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.2 - the v0.5.2 release notes: working memory defaulting off, the LangChain package split, privacy-tree MCP tools, and the Pi tool renames
 - https://raw.githubusercontent.com/volcengine/OpenViking/main/README.md - the viking:// filesystem model, context types, Studio, and deployment paths
-- https://docs.volcengine.com/docs/84313/2374478 - the service documentation's product introduction the README links: the shared-kernel statement and the open-source versus OpenViking Context comparison table (read 2026-12-07)
+- https://docs.volcengine.com/docs/vector-database-vikingdb/product-introduction-2?lang=zh - the service documentation's product introduction the README links (the README still cites the former docs/84313/2374478 address, which 302-redirects here as of 2026-12-16; first read 2026-12-07, re-read at the new address 2026-12-16): the shared-kernel statement and the open-source versus OpenViking Context comparison table
 - https://docs.volcengine.com/docs/84313/2485124 - OpenViking Context billing: the Personal and Enterprise hourly prices, the 50-file Personal allowance, the AgentPlan AFP rates, and the file-count definition (read 2026-12-07)
 - https://docs.openviking.ai/ - the L0/L1/L2 context layers, agent integrations, CLI, and the documentation map (108 pages at the 2026-10-07 read; 323 sitemap locations as of 2026-12-05)
 - https://docs.openviking.ai/en/agent-integrations/01-overview - the agent-integration index: shared-flow hosts, framework plugins, and gateway-only clients, as of 2026-12-05

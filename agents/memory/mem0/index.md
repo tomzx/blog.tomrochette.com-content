@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -27,7 +27,7 @@ The company (YC S24) was founded by Taranjeet Singh and Deshraj Yadav, previousl
 **Active and the adoption leader.**
 The repository shows about 67.3k stars as of 2026-10-16 and 2,674 commits as of 2026-10-22.
 
-The repository's default branch was last pushed 2026-11-27 (GitHub API, as of 2026-12-12; pushed_at reads 2026-12-12 from side branches, with the default branch quiet since a platform-docs commit on search hiding superseded memories), and the default branch's five commits since 2026-11-20 are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
+The repository's default branch was last pushed 2026-12-16 (GitHub API, as of 2026-12-16; pushed_at reads 2026-12-16), where its first commit past the December 8 platform-docs commit on search hiding superseded memories released owned vector stores on reset and Memory.close() in the TypeScript SDK (#8333, December 16); the branch's five commits since 2026-11-20 before that are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,8 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-12-09 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1; the default branch's only movement since 2026-11-27 is a platform-docs commit documenting that search hides superseded memories by default (#8215); the push date refreshed.
 
 - 2026-12-12 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1 and no default-branch commit after the December 9-read platform-docs commit (the pushed_at movement to 2026-12-12 is side branches); the push date refreshed.
+- 2026-12-16 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1; recorded the default branch's first commit past the December 8 platform-docs commit (owned vector stores released on reset and Memory.close() in the TypeScript SDK, #8333, December 16); the push date refreshed to 2026-12-16.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the DolphinBench repository, and the HN items), no facts changed (the ladder stands as of its 2026-11-29 structured-data read and the 2026-10-26 restructure record).
 
 ## See also
 

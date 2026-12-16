@@ -1,7 +1,7 @@
 ---
 title: Engrim
 created: 2026-09-10
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, sqlite, local-first]
 readability: 3
@@ -93,6 +93,7 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI, the Show HN thread and its Algolia record, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-08, PyPI still at 1.4.11, no release after v1.4.11, the license still MIT).
 - 2026-12-15 - Recorded v1.5.0 (December 14, PyPI in sync at 1.5.0, 27 releases) after the eighty-three-day quiet stretch: the once-per-session safe-to-/clear Stop-hook line (`checkpoint saved (70 turns) · safe to /clear`, only when nothing is left to capture, tuned with `ENGRIM_CLEAR_PROMPT_TURNS`, older installs updated by re-running `engrim setup --claude`), the duplicate guard on `engrim add` refusing a record that matches an active one in the same project (opposite meanings, different dates or numbers, and different word order excluded, `--force` overrides), and `engrim review --dismiss` marking everything logged so far as reviewed; the push date refreshed to 2026-12-14.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository page, the raw README, the license and releases API endpoints, and the PyPI JSON), no facts changed (the repository still pushed 2026-12-14, v1.5.0 still the newest release with PyPI in sync at 1.5.0 as of 2026-12-16).
 
 ## See also
 

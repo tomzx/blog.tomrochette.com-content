@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-14
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifec
 ## Status
 
 **Large and active, with adoption that outruns its discussion footprint.**
-29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-14, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-14).
+29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-16, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-16).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rohitg00/agentmemory&type=date&theme=dark&legend=top-left" />
@@ -109,6 +109,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-10, no release after v0.9.35, the license still Apache-2.0).
 - 2026-12-13 - Volatile re-verification: no release after v0.9.35; the pending batch extended (185 commits past the tag: the workspace-hybrid-worker, workspace-MCP, and workspace-evaluations merges #1958 to #1960, with phrase context checked before promoting ambiguous commands, handoff boundaries preserved and redacted embedding queries bounded, quoted spellings kept regardless of mention order, exact quoted names retained in clear subject references, quoted code names kept out of ordinary prose links, workspace retrieval integrated with note-model provenance corrected and substituted note models reported, the benchmark explorer merged #1963, eval receipt error codes asserted across platforms, CI waiting for authenticated worker readiness with bounded spool I/O, and website docs for workspace access with scoped API authentication verified); the push date refreshed to 2026-12-13.
 - 2026-12-14 - Recorded v0.9.36 (December 13, npm in sync at 0.9.36): the tracked workspace train shipped (opt-in workspaces for local agents, cloud workers, and scheduled bots with per-client tokens and explicit team access, remote plain-HTTP and redirects refused, hooks honoring the saved AGENTMEMORY_INJECT_CONTEXT setting, the same iii 0.25.1 runtime); the pending post-release batch recorded (4 commits: lesson-evidence isolation with cross-revision recall tests, replay-deletion and scoped-keyword-match preservation, exact-basename ranking over legacy Windows path normalization, and recall-evaluation pull request #1981); the Status lead moved to v0.9.36; the push date refreshed to 2026-12-14.
+- 2026-12-16 - Volatile re-verification: no release after v0.9.36; the pending batch extended to 30 commits past the tag (December 15-to-16, the recall-evaluation merges continuing: multi-hop evidence grouped by source with complete sentences packed for short-answer readers #1983, compact bridge retrieval keeping linked evidence together under small token budgets #1984, workspace crash recovery re-acknowledging jobs after state-worker crashes with Windows rollback and typed recovery fixtures #1985, and idle workspace scans skipped while paired benchmarks check multi-hop search and pipelined cited recall #1986, with the paired local reader study across three token budgets documented in the benchmarks); the push date refreshed to 2026-12-16.
 
 ## See also
 

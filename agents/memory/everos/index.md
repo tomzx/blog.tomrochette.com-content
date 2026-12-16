@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-10 (the default branch moved November 30 to December 10 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-10).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-16 (the default branch moved November 30 to December 16 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-16).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -108,6 +108,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-10 - Volatile re-verification: no release after v1.8.0; the pending batch extended (December 8-to-10: owner deletion serialized with delivery models added (#702), device-add audit retention and the 429 input-log line pinned by tests); the push date refreshed to 2026-12-10.
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, docs, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-10, no release after v1.8.0, the license still Apache-2.0).
+- 2026-12-16 - Volatile re-verification: no release after v1.8.0; the pending batch extended to 70 commits past the tag (December 11-to-16 highlights: portable memory export, verify, and import #655, the memory root made private to its owner #652 and the system database private on POSIX #670, deleted owners redacted from the input log #640, named providers shared across chat tasks with embeddings and rerank routed through them #674, #678, and #690, provider capability declarations with native presets and optional LiteLLM routes #713 and #730, half-applied schema migrations detected and reported #693 and #711, interrupted memory-root imports detected #708, search selecting one agent memory kind and filtering skills by one array-intersection predicate #709 and #689, and cascade deprecation propagation batched by survivor #697 and #701); the push date refreshed to 2026-12-16.
 
 ## See also
 

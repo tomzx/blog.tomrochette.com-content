@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-12-15, created 2025-07-29, as of 2026-11-29 (GitHub API, push date re-checked 2026-12-15).
+14,546 stars with the repository pushed 2026-12-16, created 2025-07-29, as of 2026-11-29 (GitHub API, push date re-checked 2026-12-16).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -52,7 +52,7 @@ The pending work extended (November 20 to 24, unreleased; v1.5.1 from March stay
 The pending work extended (November 26 to 27, v1.5.1 still the latest tag): shared settings migrate to TOML, query extraction becomes opt-in across hosts, unhashable block types are ignored in pi, Cursor, and WorkBuddy, patched certifi, filelock, and virtualenv versions are pinned, and process trees left by query extraction are cleaned up.
 
 The release train moved on December 9: v3.0.0-beta.0 (published 2026-12-09, flagged stable by GitHub, so the releases/latest endpoint now answers it) is the first release object since v1.5.1 (March) and the July v2.0.0-beta.0 prerelease: cloud-backed memory behind the existing CLI, the Cola host adapter back beside the matrix slot the November 16 pending commit removed it from, and the breaking one-event-name-per-action-and-outcome change with inline retrieve delivery (#621).
-The pending work extended past it (December 9 to 10, unreleased): stale resource submissions prevented (#867), the embedding alias included in the default EmbeddingProfilesConfig (#870), a lightweight memory index with structured extraction rules (#862), and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks (#876 to #880). The pending work extended again (December 11 to 14, unreleased): batched embeddings honoring response indices (#871), Hermes retrieval moved onto the pre_llm_call hook with legacy pi instructions cleaned, a shared read mirror separated from per-run staging workspaces (#881), agentic memory lines starting with issue numbers or hashtags indexed (#889), and scheduled bridging retired on pi and hermes (#892).
+The pending work extended past it (December 9 to 10, unreleased): stale resource submissions prevented (#867), the embedding alias included in the default EmbeddingProfilesConfig (#870), a lightweight memory index with structured extraction rules (#862), and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks (#876 to #880). The pending work extended again (December 11 to 14, unreleased): batched embeddings honoring response indices (#871), Hermes retrieval moved onto the pre_llm_call hook with legacy pi instructions cleaned, a shared read mirror separated from per-run staging workspaces (#881), agentic memory lines starting with issue numbers or hashtags indexed (#889), and scheduled bridging retired on pi and hermes (#892). The pending work extended once more (December 15 to 16, unreleased): track-aware transcript dehydration for memory and skill tracks (#886), budgeted transcript windowing with coalesced session boundaries (#887), dynamic batching and streaming micro-commit (#888), compaction summaries skipped during memorization (#879), and the memorize CLI reusing the database selected by memorize prepare (#906).
 
 ## Strengths
 
@@ -120,6 +120,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-11 - Volatile re-verification: no release after v3.0.0-beta.0; recorded the pending December 11 default-branch batch (batched embeddings honoring response indices, Hermes retrieval moved onto the pre_llm_call hook with legacy pi instructions cleaned, and a shared read mirror separated from per-run staging workspaces); the push date refreshed to 2026-12-11.
 - 2026-12-14 - Volatile re-verification: no release after v3.0.0-beta.0; recorded the pending December 11-to-14 extension (agentic memory lines starting with issue numbers or hashtags indexed (#889) and scheduled bridging retired on pi and hermes (#892)), with the December 11 batch landed into the Status pending-work line where the 2026-12-11 bullet had left it bullet-only; the push date refreshed to 2026-12-14.
 - 2026-12-15 - Volatile re-verification: no release after v3.0.0-beta.0; the pending batch extended (December 14-to-15: track-aware transcript dehydration for memory and skill tracks (#886), budgeted transcript windowing with coalesced session boundaries (#887), dynamic batching and streaming (#888), and compaction summaries skipped during memorization (#879)); the push date refreshed to 2026-12-15.
+- 2026-12-16 - Volatile re-verification: no release after v3.0.0-beta.0; the pending batch extended (December 15-to-16: the memorize CLI reusing the database selected by memorize prepare, #906), with the December 14-to-15 batch landed into the Status pending-work line where the 2026-12-15 bullet had left it bullet-only; the push date refreshed to 2026-12-16.
 
 ## See also
 

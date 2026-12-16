@@ -1,7 +1,7 @@
 ---
 title: claude-reflect
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, claude-code, corrections]
 readability: 3
@@ -24,7 +24,7 @@ It is MIT-licensed, single-maintainer (Bayram Annakov), runs on macOS, Linux, an
 ## Status
 
 **Active development for nine months, dormant since October 2026.**
-The repository was created 2026-01-03 and produced 17 releases through v3.3.1, published 2026-10-03; the default branch's last commit and the newest release both date to that day, and nothing has moved since (GitHub API, as of 2026-12-12).
+The repository was created 2026-01-03 and produced 17 releases through v3.3.1, published 2026-10-03; the default branch's last commit and the newest release both date to that day, and nothing has moved since (GitHub API, as of 2026-12-16).
 2,020 stars and 188 forks as of 2026-12-12 (GitHub API).
 The 75-point Show HN of 2026-01-04 drew 28 comments, including context-rot and detection-brittleness objections, and the maker shipped v2 the same month answering issues raised in the thread.
 
@@ -68,6 +68,7 @@ Not for teams needing audited, multi-user memory, and not for anyone unwilling t
 ## Changes
 
 - 2026-12-12 - Created.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository and releases API endpoints, the raw README, and the Show HN thread), no facts changed (the default branch and the newest release both still date to 2026-10-03, v3.3.1 still the newest tag); the dormancy as-of clause refreshed to 2026-12-16.
 
 ## See also
 
