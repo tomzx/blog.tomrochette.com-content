@@ -1,7 +1,7 @@
 ---
 title: OpenShell
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, nvidia, open-source]
 readability: 3
@@ -51,6 +51,7 @@ The train ran on through 2026-12-12, still unreleased past v0.1.12: the v0.1.13-
 The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 pair, with the v0.1.13-pre train still ending at pre.5 and no release object past v0.1.12, and open issues and PRs at 939 by the repository API as of 2026-12-14.
 
 The v0.1.13-pre train extended to pre.6 (the tag pointing at the 2026-12-12 00:33 UTC commit) with still no release object past v0.1.12, and main ran on through 2026-12-15 (supervisor sessions rebalanced for high availability with gateway rollouts drained, application endpoint registration decoupled from the compute drivers, OCSF sandbox records carrying captured labels and the workload account, request IDs and trace context forwarded to opted-in upstreams, GraphQL POST parameter validation, and the GPU and remaining Kubernetes e2e tests ported to testkit), with open issues and PRs at 947 by the repository API and the repository pushed 2026-12-15.
+v0.1.13 shipped 2026-12-16 as the newest stable release, resolving the pre train (pre.6 and pre.7 cut on main before the stable): the upgrade notes stop publishing deb, rpm, and snap packages and the Docker, Podman, and VM compute driver binaries with core releases, both migrated to the ai-openshell/packages and ai-openshell/desktop repositories so install.sh cannot install v0.1.13 from packages on Linux and prerelease version arguments exit with a pointer at ai-openshell/desktop, and sandbox updates are always on with enable_sandbox_updates = false no longer disabling them; the tag list already carries v0.1.14-pre.1 past the stable, open issues and PRs read 950 by the repository API as of 2026-12-16 (656 issues only by the search API), and the repository pushed 2026-12-16.
 **Late September 2026 NVIDIA folded OpenShell into a branded Open Agent Safety Platform reference design alongside NVIDIA Sentry and BlueField-4 in-silicon enforcement on a dedicated product page, and stars jumped roughly 4,300 in the following three days, a vendor push rather than a Hacker News wave, whose debut threads drew only 2 or 3 points.**
 NVIDIA's own blog still calls it an early preview, and a stable line eleven point releases deep plus experimental Kubernetes and GPU features say production use is an early bet.
 The CNCF contribution changes what the bet rides on: the vendor-departure risk that made it a bet on NVIDIA specifically now sits on community governance instead.
@@ -120,6 +121,7 @@ Not for production-critical paths this quarter, or shops that cannot run Docker 
 - 2026-12-12 - Volatile refresh: the v0.1.13-pre tag train extended to pre.5 (cut 2026-12-11 10:06 UTC) still without release objects, main added a bounded empty_dir workspace volume for the Kubernetes driver and a Connection: close client fix, v0.1.12 still the newest release, open issues and PRs at 926 by the repository API, with the repository pushed 2026-12-12.
 - 2026-12-14 - Volatile refresh: the repository pushed 2026-12-14 with no default-branch commit past the 2026-12-12 pair, the v0.1.13-pre train still ending at pre.5 with no release object past v0.1.12, and open issues and PRs moving from 926 to 939 by the repository API.
 - 2026-12-15 - Volatile refresh: the v0.1.13-pre train extended to pre.6 (the tag on the 2026-12-12 00:33 UTC commit) still without release objects, main ran on through 2026-12-15 (HA supervisor-session rebalancing with gateway-rollout draining, endpoint registration decoupled from compute drivers, OCSF records carrying captured labels and the workload account, request IDs and trace context to opted-in upstreams, and the GPU and Kubernetes e2e ports to testkit), open issues and PRs moving from 939 to 947 by the repository API, with the repository pushed 2026-12-15.
+- 2026-12-16 - Recorded stable v0.1.13 (2026-12-16, the newest release resolving the pre train): package and compute-driver publishing split out of core releases into ai-openshell/packages and ai-openshell/desktop (install.sh unable to install the stable from packages on Linux), sandbox updates always on with the enable_sandbox_updates opt-out no longer honored, and a v0.1.14-pre.1 tag cut on main past the stable, open issues and PRs moving from 947 to 950 (656 issues only by the search API), with the repository pushed 2026-12-16.
 
 ## See also
 

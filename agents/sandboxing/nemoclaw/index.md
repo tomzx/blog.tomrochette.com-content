@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-15
+updated: 2026-12-16
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -46,6 +46,7 @@ The backlog collapsed in the same week: a bulk closure wave closed 781 issues an
 The unreleased train ran on through 2026-12-11 (Hermes messaging clients and the Teams SDK joining the agent image, every vendor preset named in inferenceHosts under schema 5.1, redundant OpenClaw example configs removed, the trusted SDK admission controller restored, runner smoke checks shared with WSL identity and build-tool verification for the rtx path, and the v1 Slack scorecard redesigned to show the run outcome first), with the releases list re-read on 2026-12-11 still ending at v0.1.0, the five v0.1.1-rc tags still carrying no release objects, and v0.1.0 the newest release.
 The unreleased train ran on through 2026-12-12 (the external gateway made the tested production path for Kubernetes, a pinned Compose gateway documented beside the existing-gateway path, release CI staging and publishing only the seven public v1 images, Qwen3.6 35B-A3B NVFP4 in the RTX Spark examples, and a Podman sandbox-storage repair that recovers legacy gateways, after the 2026-12-11 batch of Ubuntu dbus and glibc security-pin upgrades, a resource-binding verification fix, and tenancy documentation for Kubernetes and OpenShift), with the releases list re-read on 2026-12-12 still ending at v0.1.0, the five v0.1.1-rc tags still carrying no objects, and the repository pushed 2026-12-12.
 The rc train extended to v0.1.1-rc.6 (tag object 2026-12-14 15:59 UTC) with still no release object, and main ran on through 2026-12-15 (concurrent Cargo build steps given separate cache mounts, the placeholder image refused before credential prompts, onboarding reporting placeholder image digests, and the Hermes Brave key and Tavily search documentation), with the releases list still ending at v0.1.0, the six v0.1.1-rc tags carrying no objects, open issues and PRs at 317 (215 issues only by the search API), and the repository pushed 2026-12-15.
+The unreleased train ran on through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, the rtx path accounting for N1X identity and WSL GPU memory, vLLM's compiled FlashInfer and Triton kernels kept on the model volume, and docs telling users to deploy OpenClaw or Hermes from the release with onboarding), with the releases list re-read on 2026-12-16 still ending at v0.1.0, the six v0.1.1-rc tags still carrying no objects, open issues and PRs at 329 (225 issues only by the search API), and the repository pushed 2026-12-16.
 
 ## Strengths
 
@@ -105,6 +106,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 - 2026-12-14 - Volatile refresh: the repository pushed 2026-12-14 with no default-branch commit past the 2026-12-12 gateway batch, the releases list re-read still ending at v0.1.0 with the five v0.1.1-rc tags carrying no objects, and open issues and PRs moving from 288 to 303 (207 issues only by the search API).
 The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gateway batch, with the releases list re-read still ending at v0.1.0, the five v0.1.1-rc tags still carrying no objects, and open issues and PRs at 303 (207 issues only by the search API) as of 2026-12-14.
 - 2026-12-15 - Volatile refresh: the v0.1.1-rc.6 tag (tag object 2026-12-14 15:59 UTC) joined the rc train with no release object, main ran on through 2026-12-15 (separate Cargo cache mounts, the placeholder-image refusal before credential prompts, onboarding placeholder-image digest reporting, and the Hermes Brave key and Tavily docs), open issues and PRs moving from 303 to 317 (215 issues only by the search API), with the repository pushed 2026-12-15.
+- 2026-12-16 - Volatile refresh: the unreleased train advanced through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, N1X identity and WSL GPU memory accounted in the rtx path, and vLLM's compiled FlashInfer and Triton kernels kept on the model volume), the releases list re-read still ending at v0.1.0 with the six v0.1.1-rc tags carrying no objects, open issues and PRs moving from 317 to 329 (225 issues only by the search API), with the repository pushed 2026-12-16.
 
 ## See also
 

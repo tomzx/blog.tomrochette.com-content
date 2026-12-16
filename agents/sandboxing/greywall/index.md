@@ -1,7 +1,7 @@
 ---
 title: Greywall
 created: 2026-10-08
-updated: 2026-12-12
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -36,6 +36,7 @@ Fifty-nine days without a push as of 2026-10-11 leaves a small project with a co
 At one hundred one days without a commit to main as of 2026-11-22 (last push to main still 2026-08-13, the 2026-10-17 repo-level push pull-request activity) nothing in that reading changes.
 At one hundred eighteen days without a commit to main as of 2026-12-09 the reading stands, with greyproxy still quiet since 2026-06-02.
 At one hundred twenty-one days without a commit to main as of 2026-12-12 the reading stands, greyproxy still quiet since 2026-06-02, and the fork count refreshed to 41 with 31 open issues unchanged (the star figure untouched per the exemption).
+At one hundred twenty-five days without a commit to main as of 2026-12-16 the reading stands, greyproxy still quiet since 2026-06-02, v0.3.7 still the newest release, and open issues holding at 31.
 
 ## Strengths
 
@@ -46,7 +47,7 @@ At one hundred twenty-one days without a commit to main as of 2026-12-12 the rea
 
 ## Cautions
 
-- Sixty-one days without a push as of 2026-10-13 and a release train that stopped at v0.3.7 on 2026-06-01; the fork inherits its parent's design but not its cadence, since Fence continued on its own org, stalled at v0.1.67 through early December, and resumed with v0.1.68 on 2026-12-09.
+- Sixty-one days without a push as of 2026-10-13 and a release train that stopped at v0.3.7 on 2026-06-01; the fork inherits its parent's design but not its cadence, since Fence continued on its own org, stalled at v0.1.67 through early December, then shipped v0.1.68 (2026-12-09), v0.1.69 (2026-12-10), and v0.1.70 (2026-12-12) inside four days.
 - macOS enforcement rides sandbox-exec, which Apple deprecated, the same exposure Fence and aigate carry, and macOS gets no transparent traffic capture because the tun2socks path is Linux-only.
 - Kernel primitives only, no VM or gVisor tier, and no independent audit; greywall performs no domain filtering itself, delegating all of it to greyproxy.
 - The near-zero Hacker News footprint at 307 stars cuts both ways: little criticism, but also no field reports from users.
@@ -57,7 +58,7 @@ Free and open source under Apache-2.0, with greyproxy under MIT; no paid tiers o
 
 ## Compared to
 
-- [Fence](../fence/index.md): the parent project on the fencesandbox org, whose train stalled from September to early December 2026 before resuming with v0.1.68 on 2026-12-09; choose Fence for the simpler original and the longer release history, Greywall for the proxy dashboard, credential substitution, watch, and learning modes.
+- [Fence](../fence/index.md): the parent project on the fencesandbox org, whose train stalled from September to early December 2026, then shipped v0.1.68 through v0.1.70 between 2026-12-09 and 2026-12-12; choose Fence for the simpler original and the longer release history, Greywall for the proxy dashboard, credential substitution, watch, and learning modes.
 - [nono](../nono/index.md): the Sigstore team's broker fences each delegated tool separately and scopes credentials per endpoint; Greywall fences per invocation and swaps credentials at its proxy.
 - [Drop](../drop/index.md): the namespace wrapper that keeps your installed distro, with an optional gVisor step-up; Greywall is lighter on the filesystem layer and adds the observability loop Drop lacks.
 - [aigate](../aigate/index.md): the dormant fourteen-star reference in the same slot; Greywall is what that idea looks like with documentation and a dashboard.
@@ -65,7 +66,7 @@ Free and open source under Apache-2.0, with greyproxy under MIT; no paid tiers o
 ## Bottom line
 
 **Recommended for engineers who want to see what an agent actually reaches before fencing it, and who accept a stalled fork with no audit.**
-Not for containing actively malicious code (its own docs say so), and not as the boundary for anyone who needs a maintained release train today, which points back to [OpenShell](../openshell/index.md), or to [Fence](../fence/index.md), whose train resumed on 2026-12-09.
+Not for containing actively malicious code (its own docs say so), and not as the boundary for anyone who needs a maintained release train today, which points back to [OpenShell](../openshell/index.md), or to [Fence](../fence/index.md), whose train resumed with v0.1.68 through v0.1.70 by 2026-12-12.
 
 ## Changes
 
@@ -83,6 +84,7 @@ Not for containing actively malicious code (its own docs say so), and not as the
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred eighteen days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, the Compared-to and Cautions Fence claims updated for the parent's train resuming with v0.1.68 on 2026-12-09, and the fork and open-issue counts re-confirmed (40 forks, 31 open issues, the star figure untouched per the exemption).
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred twenty-one days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, and the fork count refreshed (41 forks, 31 open issues unchanged, as of 2026-12-12, the star figure untouched per the exemption).
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred twenty-five days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, the Compared-to, Cautions, and Bottom-line Fence claims updated for the parent's train reaching v0.1.70 (2026-12-12), and open issues holding at 31 (the star figure untouched per the exemption).
 
 ## See also
 

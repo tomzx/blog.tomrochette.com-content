@@ -1,7 +1,7 @@
 ---
 title: ArtifactFS
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, workspace-provisioning, git, cloudflare, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, Go 1.26+, source build only, no packaged releases.
 
 ## Status
 
-Early beta: 1,190 stars as of 2026-10-16, 58 forks and 17 open issues as of 2026-12-09, created 2026-03-29, last push 2026-11-13 (branch activity; the main branch has been quiet since 2026-08-12).
+Early beta: 1,190 stars as of 2026-10-16, 58 forks and 17 open issues as of 2026-12-09 and 21 open issues by the repository API as of 2026-12-16, created 2026-03-29, last push 2026-11-13 (branch activity; the main branch has been quiet since 2026-08-12).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cloudflare/artifact-fs&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ Early beta: 1,190 stars as of 2026-10-16, 58 forks and 17 open issues as of 2026
 </picture>
 
 Tags run `1.0.0-rc.1` through `rc.10` with no GitHub Releases; 57 commits concentrated in two Cloudflare engineers, and the repo ships its own AGENTS.md.
-**The launch drew a 217-point Hacker News thread, but "Used by" is empty and the parent Artifacts service is still Workers Paid only per its pricing page, with no sign of the public beta the launch post aimed to open by early May 2026.**
+**The launch drew a 217-point Hacker News thread, but "Used by" is empty; the pricing page now reads Artifacts as available on all plans (updated 2026-12-10, read 2026-12-16), the broadened availability the launch post aimed at, and repository pricing has not started.**
 
 ## Strengths
 
@@ -52,8 +52,8 @@ Tags run `1.0.0-rc.1` through `rc.10` with no GitHub Releases; 57 commits concen
 ## Pricing
 
 The driver is free, Apache-2.0.
-The Cloudflare Artifacts service it complements is usage-based on Workers Paid: 10,000 operations and 1 GB-month included, then $0.15 per additional 1,000 operations and $0.50 per GB-month, with reads of repo content billed at a 100:1 ratio and token operations at 5:1.
-The pricing page (updated 2026-11-19, re-fetched 2026-11-21) states billing for Artifacts operations and storage begins on 2026-11-19, after the previously stated 2026-11-12 start, at the baseline rates below, unchanged; a repository-count tier (first 100,000 repositories per month included, then $0.01 per repository) is announced as coming soon, explicitly excluded from the November 19 start.
+The Cloudflare Artifacts service it complements is available on all plans as of the pricing page read 2026-12-16 (page updated 2026-12-10): Workers Free covers 1,000 operations per day and 100 MB of storage (up to 32 MB per repository), Workers Paid covers the first 10,000 operations and 1 GB-month per month, then $0.15 per additional 1,000 operations and $0.50 per GB-month, with reads of repo content billed at a 100:1 ratio and token operations at 5:1.
+The page no longer carries the billing-start sentence its 2026-11-19 version stated; a repository-count tier (first 100,000 repositories per month included, then $0.01 per repository) is still announced as coming soon, with repository charges not started.
 
 ## Price history
 
@@ -64,6 +64,7 @@ The pricing page (updated 2026-11-19, re-fetched 2026-11-21) states billing for 
 | 2026-10-28 | Cloudflare Artifacts | Billing start moved from 2026-10-14 (passed without billing) to 2026-11-12; rates unchanged. | [Cloudflare Artifacts pricing](https://developers.cloudflare.com/artifacts/platform/pricing/) |
 | 2026-11-21 | Cloudflare Artifacts | Billing start moved from 2026-11-12 to 2026-11-19; operation and storage rates unchanged, with read operations (100:1) and token operations (5:1) ratios documented. | [Cloudflare Artifacts pricing](https://developers.cloudflare.com/artifacts/platform/pricing/) |
 | 2026-11-21 | Cloudflare Artifacts | Repository-count tier announced as coming soon: first 100,000 repositories per month included on Workers Paid, then $0.01 per repository, not part of the 2026-11-19 billing start. | [Cloudflare Artifacts pricing](https://developers.cloudflare.com/artifacts/platform/pricing/) |
+| 2026-12-16 | Cloudflare Artifacts | Page updated 2026-12-10: Artifacts available on all plans with a Workers Free tier introduced (1,000 operations per day, 100 MB storage, up to 32 MB per repository) beside Workers Paid; paid rates unchanged ($0.15 per additional 1,000 operations, $0.50 per additional GB-month), and the page no longer carries the 2026-11-19 billing-start sentence. | [Cloudflare Artifacts pricing](https://developers.cloudflare.com/artifacts/platform/pricing/) |
 
 ## Compared to
 
@@ -90,6 +91,7 @@ Not for small or medium repos, Windows or locked-down CI environments, or anyone
 - 2026-11-21 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the pricing page, the 217-point thread, the README), the main branch re-confirmed quiet since 2026-08-12 with the push holding at 2026-11-13, and the fork and open-issue counts refreshed to 57 and 15 as of 2026-11-21; the pricing change recorded: the Artifacts billing start moved from 2026-11-12 to 2026-11-19 at unchanged rates, and a repository-count tier (first 100,000 per month included, then $0.01 per repository) announced as coming soon outside that start.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page read in full with its last-updated stamp still 2026-11-19 and billing still starting 2026-11-19 at the unchanged rates with repository pricing still coming soon, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed, no new release objects, and the fork and open-issue counts refreshed (58 forks, 17 open issues, as of 2026-12-09, the star figure untouched per the exemption).
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and the fork and open-issue counts holding at 58 and 17 as of 2026-12-11, the star figure untouched per the exemption.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page, the 217-point thread, the README); the pricing change recorded (the page, updated 2026-12-10, now reads Artifacts as available on all plans with a Workers Free tier beside Workers Paid at unchanged paid rates and no billing-start sentence, recorded in Price history with the Status and Pricing prose updated to match), the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and open issues at 21 by the repository API as of 2026-12-16 (forks holding at 58, the star figure untouched per the exemption).
 
 ## See also
 

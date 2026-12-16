@@ -234,3 +234,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: the held set's coverage band - createos-sandbox (117 stars, vendor product) joins with zero independent coverage; confirm held-not-rejected is still the call for vendor products above 100 stars.
 ? for tom: retire q2 (does E2B become a note of its own or stay comparison-only), settled by membership, the e2b note has carried the category baseline since 2026-10-06 and was refreshed this run
 ? for tom: rename the executions member Aeon to Diel Cloud now that v0.2.0 renamed the product (slug move, matrix column re-sort, category index re-order)? The note records the rename but keeps its Aeon identity for now.
+? for tom: q2 (E2B as its own note vs comparison-only) looks answered by membership - E2B has carried a note and a matrix column since 2026-10-06; confirm and close the question.
