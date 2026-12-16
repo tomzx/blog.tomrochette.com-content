@@ -1,7 +1,7 @@
 ---
 title: Claude Code Agent Monitor
 created: 2026-10-10
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source]
 readability: 3
@@ -62,7 +62,7 @@ No paid tiers are published, and nothing in the default path requires a hosted s
 
 - [agents-observe](../agents-observe/index.md): the lighter plugin path for Claude Code and Codex live observation; CCAM adds Cursor, history import, and agent control at the price of a much larger surface.
 - [claude-devtools](../claude-devtools/index.md): the deepest retrospective reconstruction of one Claude Code session; CCAM trades that per-turn depth for breadth and a live view.
-- [Token Monitor](../token-monitor/index.md): the always-on usage and limits widget across 55 named tools; CCAM watches fewer tools but reads their conversations and can drive them.
+- [Token Monitor](../token-monitor/index.md): the always-on usage and limits widget across 56 named tools; CCAM watches fewer tools but reads their conversations and can drive them.
 
 ## Bottom line
 
@@ -85,6 +85,8 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-08 - Recorded v2.5.1 (2026-12-07, published after the morning pass: the hookless-session Interrupted fix, subagent tool events read once, Helm base URL subpaths, and a jsdom Storage test fix, four first-time contributors), which shipped the merges that pass recorded as unreleased.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live; no release after v2.5.1 and no default-branch commit after the 2026-12-07 release merge; forks 281 to 284, open issues unchanged at 51.
 - 2026-12-11 - Volatile re-verification: no release after v2.5.1 and no default-branch commit after the 2026-12-07 release merge, the 2026-12-11 push landing off the default branch; forks 284 to 286, open issues unchanged at 51, the pushed date moved to 2026-12-11.
+
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except open issues 51 to 54 (pushed 2026-12-11 off the default branch, v2.5.1 still the latest release, forks 286); the Compared-to Token Monitor line moved to its current 56 named tools.
 
 ## See also
 

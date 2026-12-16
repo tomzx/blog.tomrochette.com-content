@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what a session file, a hook, and a token price are.
 ---
 
-TokenTracker is a free, MIT-licensed CLI and native desktop app that reads the local logs of the 51 tools its README detection table lists (the headline still reads 48), shows token usage, estimated cost, and provider limit windows in a dashboard and in menu bar or tray widgets, and never stores prompts.
+TokenTracker is a free, MIT-licensed CLI and native desktop app that reads the local logs of the 52 tools its README detection table lists (the headline still reads 48), shows token usage, estimated cost, and provider limit windows in a dashboard and in menu bar or tray widgets, and never stores prompts.
 
 **TokenTracker is the token-ledger tool with the widest claimed table and the most surfaces in this category (dashboard, desktop apps, widgets, a desktop pet, achievements), and its cost is a default-on telemetry stack and a paid cloud tier that the ccusage and Tokscale baselines do not carry.**
 
@@ -24,8 +24,8 @@ It is built by xiufengsun, who holds 1,420 of the commits against 97 for the nex
 
 ## Status
 
-**Young and shipping at a daily clip: created 2026-04-05, with twenty-four releases from 2026-11-26 to 2026-12-14, the newest v1.5.56 on 2026-12-14, after an npm package first published 2026-03-20.**
-2,305 stars (the dated baseline), 267 forks, and 27 open issues re-read 2026-12-15, pushed 2026-12-15, with v1.5.49 through v1.5.56 published 2026-12-13 and 12-14 (recorded below) after v1.5.46, v1.5.47, and v1.5.48 published 2026-12-12 (v1.5.45 shipped to npm without a GitHub release) and default-branch commits landing unreleased through 2026-12-13 (multi-root OpenCode reading Orca Antigravity chat and Gemini JSONL logs, self-hosted backend switching behind a browser reachability check, local Muse Code quotas, Antigravity native-counter reconciliation, partial-import surfacing with upload backoff, and a Windows lock-retry fix).
+**Young and shipping at a daily clip: created 2026-04-05, with twenty-five releases from 2026-11-26 to 2026-12-15, the newest v1.5.57 on 2026-12-15, after an npm package first published 2026-03-20.**
+2,305 stars (the dated baseline), 267 forks, and 28 open issues re-read 2026-12-16, pushed 2026-12-16, with v1.5.57 published 2026-12-15 and v1.5.49 through v1.5.56 published 2026-12-13 and 12-14 (recorded below) after v1.5.46, v1.5.47, and v1.5.48 published 2026-12-12 (v1.5.45 shipped to npm without a GitHub release) and default-branch commits landing unreleased through 2026-12-13 (multi-root OpenCode reading Orca Antigravity chat and Gemini JSONL logs, self-hosted backend switching behind a browser reachability check, local Muse Code quotas, Antigravity native-counter reconciliation, partial-import surfacing with upload backoff, and a Windows lock-retry fix).
 The Antigravity quota line moved inside two days: v1.5.38 (2026-12-02) read Antigravity limits from the official CLI status line and restored Grok sync and Claude SDK accounting, v1.5.40 (2026-12-03) showed the quota automatically through the official CLI with a copyable install command when the CLI is missing, and v1.5.41 (2026-12-03) added pacing for official CLI quota windows, Antigravity 5-hour and 7-day per-family limits in the desktop widget, usage export diagnostics preserved in Cursor automatic sync, and custom credit readings retained during outages.
 v1.5.42 (2026-12-04) recovers recorded Antigravity token usage, read from its commit since the release carries only a changelog link.
 v1.5.44 (2026-12-08) adds official MiniMax-M4 and MiniMax-M3.1-Flash rates and Antigravity control, tiered, and parity variant pricing, Ollama and MLX-LM token counting under local models, a French locale, live Claude Code activity in the pet, a Linux WebKit renderer kept except on NVIDIA over Wayland, and a pet spritesheet stream fix, with three first-time contributors.
@@ -46,7 +46,7 @@ The name collides with a different, smaller menu bar app (HaileyLiuuu/TokenTrack
 
 ## Strengths
 
-- The widest declared table here after Tokscale: 51 named rows in the README's detection table as of 2026-12-13 (the headline still reads 48) with a per-source detection and deduplication note in the README (for example, cache reads and writes subtracted from cache-inclusive input for Command Code, and per-request metrics deduplicated by request id for Devin CLI).
+- The widest declared table here after Tokscale: 52 named rows in the README's detection table as of 2026-12-16, Doubao limits-only the newest row (the headline still reads 48) with a per-source detection and deduplication note in the README (for example, cache reads and writes subtracted from cache-inclusive input for Command Code, and per-request metrics deduplicated by request id for Devin CLI).
 - Limit windows for eighteen providers with last-good caching when a provider app is closed, against ccusage's Claude blocks and Codex statusline and the limited coverage its README credits to Tokscale.
 - Native apps on all three desktops with widgets, so the always-on usage view does not need a terminal.
 - The privacy policy enumerates every network request the software can make, what each sends, and the one switch that turns telemetry off.
@@ -57,7 +57,7 @@ The name collides with a different, smaller menu bar app (HaileyLiuuu/TokenTrack
 - **Telemetry is on by default**: an anonymous daily heartbeat to an InsForge backend, PostHog dashboard analytics (autocapture and session recording off), provider quota reads using credentials already on your machine, GitHub star counts, update checks, and pricing refreshes; `TOKENTRACKER_NO_TELEMETRY=1`, `DO_NOT_TRACK=1`, or `"telemetry": false` in `~/.tokentracker/tracker/config.json` disables the heartbeat and analytics together.
 - First run rewrites agent configuration: it installs hooks into files such as `~/.claude/settings.json` and `~/.codex/config.toml` for every tool it detects, and the optional Skills tab writes into agent skill directories.
 - Feature gravity pulls toward a companion: a desktop pet, achievements, a Skills marketplace view, and a public leaderboard sit beside the ledger, and the ledger itself has no transcript search.
-- The GitHub description says 31 tools and the site metadata 27 while the README's detection table counts 51 rows as of 2026-12-13 and its headline still reads 48, so coverage claims should quote the table with its as-of date.
+- The GitHub description says 31 tools and the site metadata 27 while the README's detection table counts 52 rows as of 2026-12-16 and its headline still reads 48, so coverage claims should quote the table with its as-of date.
 - Zero independent coverage and a name collision mean the star curve, not scrutiny, carries the adoption story so far.
 
 ## Pricing
@@ -95,6 +95,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-13 - Recorded v1.5.46, v1.5.47, and v1.5.48 (2026-12-12: Grok Build 2.0 Cursor session auth with a product breakdown, Orca-launched Antigravity sessions tracked, Qoder usage kept when its JSONL files are unreadable, Antigravity control and tiered pricing variants synced to the pricing worker, resumed Codex sessions counted east of UTC, the kiro-cli PATH fix that sat unreleased shipped, local dashboard aliases, and a numbers-only Mac menu bar mode; v1.5.47 and v1.5.48 carry only changelog links and checksums, and v1.5.45 shipped to npm without a GitHub release); the coverage count moved to the README detection table's 51 rows (the headline still reads 48, the GitHub description still 31), sweeping the definition, the Strengths line, and the count Caution; npm downloads refreshed to 23,316 for 2026-11-13 to 2026-12-12 against 972,964 for ccusage; forks 261 to 266, open issues 55 to 30, the pushed date moved to 2026-12-13.
 - 2026-12-14 - Recorded v1.5.49 through v1.5.53 (2026-12-13 and 12-14: Stats and Orbit usage-share posters with trends, peak activity, and model breakdowns, official GPT-6.3 Astra and Healthcare rates, and a Windows prompt before updating with a sidebar update pill in v1.5.49; Liquid Glass controls with a classic option, session-filter and leaderboard-loading improvements, and a smoother interactive 3D heatmap in v1.5.50; only changelog links and checksums in v1.5.51; Liquid Glass refinements, clipped tab and filter fixes, restored horizontal leaderboard scrolling, sign-in from the free plan, and official GPT-6.1 Terra and GPT-6 Luna Healthcare rates in v1.5.52; and time filters with usage analysis, Codex and Qoder account tracking, TRAE CN credits, background Claude activity hooks, and improved Cursor imports and cloud rebuilds in v1.5.53); the detection table re-counted at 51 rows, unchanged, with the headline still reading 48 and the GitHub description still 31; npm downloads refreshed to 23,820 for 2026-11-14 to 2026-12-13; forks 266 to 267, open issues 30 to 23, the pushed date moved to 2026-12-14.
 - 2026-12-15 - Recorded v1.5.54 through v1.5.56 (2026-12-14: Grok Bot usage deduplicated by event ID across Cursor's personal and team exports, per-device cloud usage counted from verified start times, large Cursor usage exports received incrementally with per-account refreshes, official MiniMax-M4-Highspeed rates, and dark-mode glass fixes in v1.5.55 and v1.5.56); npm downloads refreshed to 24,764 for 2026-11-15 to 2026-12-14 against 878,836 for ccusage, repairing the Status downloads sentence the prior bullet had left at 23,316; the detection table re-counted at 51 rows, unchanged, the headline still reading 48 and the GitHub description still 31; forks unchanged at 267, open issues 23 to 27, the pushed date moved to 2026-12-15.
+- 2026-12-16 - Recorded v1.5.57 (2026-12-15, published 14:43 UTC after the morning pass: Doubao subscription credit windows surfaced in the limits panel, a post-update changelog modal with an opt-in auto-open toggle, the Mac dashboard's scope defaulting to account-wide, and a dashboard usage range chosen at open); the detection table re-counted at 52 rows with Doubao (豆包 desktop, limits only) the new row, the headline still reading 48 and the GitHub description still 31; npm downloads refreshed to 24,256 for 2026-11-16 to 2026-12-15 against 822,442 for ccusage; npm latest moved to 1.5.57; forks unchanged at 267, open issues 27 to 28, the pushed date moved to 2026-12-16.
 
 ## See also
 
@@ -109,15 +110,16 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - https://api.npmjs.org/downloads/point/2026-11-05:2026-12-04/tokentracker-cli - 19,284 downloads in the window ending 2026-12-04, against 976,351 for ccusage (fetched 2026-12-05)
 - https://api.npmjs.org/downloads/point/2026-11-13:2026-12-12/tokentracker-cli - 23,316 downloads in the window ending 2026-12-12, against 972,964 for ccusage (fetched 2026-12-13)
 - https://api.npmjs.org/downloads/point/2026-11-15:2026-12-14/tokentracker-cli - 24,764 downloads in the window ending 2026-12-14, against 878,836 for ccusage (fetched 2026-12-15)
+- https://api.npmjs.org/downloads/point/2026-11-16:2026-12-15/tokentracker-cli - 24,256 downloads in the window ending 2026-12-15, against 822,442 for ccusage (fetched 2026-12-16)
 - https://api.github.com/repos/xiufengsun/TokenTracker - 2,305 stars, 250 forks, 61 open issues, MIT, created 2026-04-05, pushed 2026-11-29, as of 2026-11-29
-- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/README.md - the 51-row detection table as of 2026-12-13 (the headline still reading 48), the hook and passive-reader mechanisms, the cost engine, the comparison against ccusage and Tokscale, and the configuration switches (re-fetched 2026-12-13)
+- https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/README.md - the 52-row detection table as of 2026-12-16, Doubao limits-only the newest row (the headline still reading 48), the hook and passive-reader mechanisms, the cost engine, the comparison against ccusage and Tokscale, and the configuration switches (re-fetched 2026-12-16)
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/PRIVACY.md - every default and opt-in network request, what is stored locally, and the telemetry switch
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/cloud-guide.md - the Cloud prices, trial, transition rules, and the self-hosting preview
 - https://www.tokentracker.cc - the product site (48-tool claim, FAQ on what is recorded), fetched 2026-11-29
 - https://www.tokentracker.cc/cloud - the Cloud purchase page, fetched 2026-11-29
-- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.56 (re-fetched 2026-12-15; the 1.5.48 the earlier fetch recorded swept here), package first published 2026-03-20, MIT
+- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.57 (re-fetched 2026-12-16; the 1.5.56 the earlier fetch recorded swept here), package first published 2026-03-20, MIT
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/tokentracker-cli - 18,800 downloads in the trailing month (one zero day), fetched 2026-11-29 via the dated-range endpoint
-- https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.56, v1.5.55, v1.5.54, v1.5.53, and v1.5.52 (2026-12-14), v1.5.51, v1.5.50, and v1.5.49 (2026-12-13), v1.5.48, v1.5.47, and v1.5.46 (2026-12-12), v1.5.44 (2026-12-08), v1.5.43 (2026-12-07), v1.5.42 (2026-12-04), v1.5.41 and v1.5.40 (2026-12-03), v1.5.38 and v1.5.36 (2026-12-02), re-fetched 2026-12-15; the v1.5.45 tag answers 404, shipped to npm without a GitHub release
+- https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.57 (2026-12-15), v1.5.56, v1.5.55, v1.5.54, v1.5.53, and v1.5.52 (2026-12-14), v1.5.51, v1.5.50, and v1.5.49 (2026-12-13), v1.5.48, v1.5.47, and v1.5.46 (2026-12-12), v1.5.44 (2026-12-08), v1.5.43 (2026-12-07), v1.5.42 (2026-12-04), v1.5.41 and v1.5.40 (2026-12-03), v1.5.38 and v1.5.36 (2026-12-02), re-fetched 2026-12-16; the v1.5.45 tag answers 404, shipped to npm without a GitHub release
 - https://api.github.com/repos/xiufengsun/TokenTracker/contributors - the xiufengsun 1,392 and minh-tg 97 commit split
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/LICENSE - the MIT license text, copyright 2026 xiufengsun
 - https://hn.algolia.com/api/v1/search?query=%22TokenTracker%22&tags=story - zero stories, the empty Hacker News footprint this note states

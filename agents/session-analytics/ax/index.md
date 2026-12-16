@@ -1,7 +1,7 @@
 ---
 title: ax
 created: 2026-10-23
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, memory, local-first, cost-tracking]
 readability: 3
@@ -65,7 +65,7 @@ A team rollup is sold to a founding cohort capped at five teams at $20 per devel
 
 ## Compared to
 
-- [agentsview](../agentsview/index.md): the wider archive, roughly 60 local formats indexed for months of history questions; ax covers six harnesses but reads them into interventions rather than views.
+- [agentsview](../agentsview/index.md): the wider archive, 75 listed session sources indexed for months of history questions; ax covers six harnesses but reads them into interventions rather than views.
 - [Memex](../memex/index.md): the closest search-and-resume peer; Memex stays a search tool, ax adds cost routing, skill scoring, and the improve loop on top of recall.
 - [ccusage](../ccusage/index.md): the print-what-it-cost incumbent; ccusage totals your spend, ax prices by branch and commit and names the spend that was routable to a cheaper model.
 - [AgentMeasure](../agentmeasure/index.md): the evidence auditor; both distrust naive token math, but AgentMeasure verifies whether the records count while ax builds interventions on them.
@@ -83,6 +83,8 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - 2026-11-18 - Rotation re-verification: every cited URL re-fetched and live; the repository quiet since 2026-10-28 with the default branch's latest commit still 2026-10-07, the release line unchanged at v0.44.4 with the changelog still announcing through v0.44.3, the teams page unchanged at $20 per seat with one spot claimed and four open, and the RepoGrade grade unchanged at C 76/100, top 36% of 5,156 with documentation 96 and engineering 58; forks refreshed 14 to 16 and open issues 42 to 43.
 - 2026-12-07 - Volatile re-verification: no default-branch commit since 2026-10-07 and no release after v0.44.4; open issues 43 to 68 and the pushed date moved to 2026-11-28 (a push outside the default branch).
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live (the RepoGrade report answering 402 to scripted fetchers with a browser user agent included, its last full read 2026-11-18, the citation standing per the whole-domain-block precedent); no release after v0.44.4, no default-branch commit after 2026-10-07, and the 2026-11-28 push still the latest; forks unchanged at 16 and open issues at 68.
+
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28 with no default-branch commit since 2026-10-07, v0.44.4 still the latest version, 68 open issues, forks 16); the Compared-to agentsview reference moved from roughly 60 local formats to the 75 listed session sources.
 
 ## See also
 

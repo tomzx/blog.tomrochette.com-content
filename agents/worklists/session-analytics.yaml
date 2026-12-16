@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-16
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
 # 40 most recent digest lines here (213 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-15 | session-analytics | a release family tagged after a day's morning pass is recorded the next run with its per-platform tags named (extends the 2026-12-08 per_page=100 releases-feed ruling) | codeburn's desktop-v0.9.29 and its windows/mac/bare tags of 2026-12-14 were absent from the 12-14 note and recorded this run"

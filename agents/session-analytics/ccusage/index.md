@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -42,7 +42,7 @@ Its Show HN launch thread reached 75 points in July 2025, and the README carries
 ## Strengths
 
 - Zero-install invocation makes it the first cost answer anyone runs, which is why other tools' docs benchmark against it.
-- Twenty named sources in one unified report; Tokscale's 64 named clients and Token Monitor's 55 named rows lead the category, but ccusage stays the zero-install baseline.
+- Twenty named sources in one unified report; Tokscale's 68 named clients and Token Monitor's 56 named rows lead the category, but ccusage stays the zero-install baseline.
 - The blocks report maps usage onto Claude's 5-hour billing windows, and the statusline beta puts spend into the prompt view, both aimed at subscription-plan users rather than API payers.
 - Offline mode and per-model pricing overrides make the cost numbers auditable instead of magical.
 

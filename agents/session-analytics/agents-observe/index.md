@@ -1,7 +1,7 @@
 ---
 title: agents-observe
 created: 2026-09-16
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code]
 readability: 3
@@ -43,7 +43,7 @@ Launched on Hacker News on 2026-04-01 with 77 points.
 
 ## Cautions
 
-- Two harnesses only, Claude Code and Codex, against agentsview's 60-plus auto-discovered formats.
+- Two harnesses only, Claude Code and Codex, against agentsview's 75 listed session sources.
 - The architecture carries weight a single user may not want: hooks, Node, and a Docker server for what is a local single-player setup, an HN commenter challenged exactly this and the author's answer leaned on latency (a background hook shim cut per-hook overhead from roughly 50-60 ms to 3-5 ms).
 - Pre-1.0, single maintainer, and the last release shipped in July, so expect churn and gaps.
 - Its launch thread featured an exchange about bot comments, with the author acknowledging that recently created "green" accounts had inflated the discussion, a discount to apply to its community traction.
@@ -55,7 +55,7 @@ No paid tiers are published.
 
 ## Compared to
 
-- [agentsview](../agentsview/index.md): the retrospective complement, indexing 60-plus agent formats after the fact for multi-month cost and history questions; choose agents-observe for right-now visibility, agentsview for the archive.
+- [agentsview](../agentsview/index.md): the retrospective complement, indexing 75 listed session sources after the fact for multi-month cost and history questions; choose agents-observe for right-now visibility, agentsview for the archive.
 - [ctx](../ctx/index.md): a search-and-provenance CLI whose consumer is your next agent session; neither tool replaces the other's job.
 - Harness-native views (Claude Code's own status and cost displays): zero-install and authoritative for one session, but single-session and tree-blind; agents-observe exists because those views cannot show a five-subagent fan-out.
 
@@ -77,6 +77,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.12 and no push after 2026-09-04; forks 87 to 88, open issues unchanged at 11.
 - 2026-12-08 - Rotation depth: the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, and Docker, Node.js, and bash prerequisites, and the launch thread's 77 points with the 50-60 ms to 3-5 ms hook latency exchange and the bot-comment exchange re-read as stated.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 88, open issues unchanged at 11.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-04, v0.9.12 still the latest release, 11 open issues, forks 88); the Caution and Compared-to agentsview references moved from 60-plus to the 75 listed session sources the 2026-12-05 and 12-09 recounts produced.
 
 ## See also
 
