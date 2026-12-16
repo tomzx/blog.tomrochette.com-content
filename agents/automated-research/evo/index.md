@@ -1,7 +1,7 @@
 ---
 title: Evo
 created: 2026-10-28
-updated: 2026-12-09
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, tree-search, gates, open-source]
 readability: 3
@@ -73,6 +73,7 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-11-14 - Rotation re-verification: all seven references re-fetched and live, with the repository quiet since October 5, v0.8.0 still the latest PyPI release, and the vendor site still fronting RouterPlus.
 - 2026-11-18 - Volatile re-verification: recorded the November 17 Daytona SDK cap fix (issue 114), the main branch's first commit since October 5, with v0.8.0 still the latest tag and PyPI release and the fix unreleased there.
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
+- 2026-12-16 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: GPT Researcher
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deep-research, open-source]
 readability: 3
@@ -23,10 +23,10 @@ Since v3.7.0 the context filter runs Jev by default with a local keyword-ranking
 
 ## Status
 
-Active: created 2023-05-12, 30,102 stars, release v3.8.0 published 2026-11-09, PyPI package at 0.17.0, last pushed 2026-11-28, as of 2026-11-29.
+Active: created 2023-05-12, 30,102 stars, release v3.8.1 published 2026-12-16, PyPI package still at 0.17.0 (the GitHub release train and the PyPI package run out of step), last pushed 2026-12-16, as of 2026-12-16.
 v3.8.0 is a 53-community-PR release: the frontend rebuilt on a paper-style design with settings in one tabbed modal and the previous UI kept at /classic, detailed reports dropping from 9:11 to 3:27 through parallel section research and a new default writer (SMART_LLM now gpt-6-sol), multi-arch Docker images on GHCR, an optional research lifecycle observer, and a security fix that stops the root .env from being baked into images (the release asks anyone who pushed a locally built image to rotate the keys it carried).
 The default branch then stood at that release's commit until November 22, 2026, when the maintainer's triage pull request integrated 51 reviewed community pull requests with follow-up fixes: an SSRF guard that had been bypassable through an HTTP redirect, the 100.64.0.0/10 shared address space added to the URL guard, detailed reports that had produced no subtopics on Claude 4.x and 5, gpt-5, and o1, query_domains and max_results honored across nine retrievers, context-compression fixes, and cost fixes, for 1,084 passing offline tests.
-A second pull request replaced the AGPL-licensed PyMuPDF dependency with pypdfium2, falling back to pypdf, November 23 brought cost fixes for detailed reports, a Costs page, and measured cost and runtime statistics in the docs, and November 27-28 brought a hardening batch still unreleased (WebSocket Origin validation with an optional MCP stdio restriction, URL authority backslash parsing aligned between urlparse and urllib3, embedding compression bounded by an EMBEDDING_TIMEOUT, a streaming size cap, and vectorstore planning that works without the web); none of it is released, with v3.8.0 and PyPI 0.17.0 unchanged, as of 2026-11-29.
+A second pull request replaced the AGPL-licensed PyMuPDF dependency with pypdfium2, falling back to pypdf, November 23 brought cost fixes for detailed reports, a Costs page, and measured cost and runtime statistics in the docs, and November 27-28 brought a hardening batch (WebSocket Origin validation with an optional MCP stdio restriction, URL authority backslash parsing aligned between urlparse and urllib3, embedding compression bounded by an EMBEDDING_TIMEOUT, a streaming size cap, and vectorstore planning that works without the web). v3.8.1 then shipped all of it on December 16, 2026 (09:03 UTC) in a 177-commit train beside later fixes: the documented max_subtopics argument applied to the subtopic prompt (#2307), query_domains and non-positive max_results guarded across the Brave, DuckDuckGo, Searx, and CRW retrievers (#2313 to #2320), source links preserved during context compression (#2319), Markdown tables kept in streamed reports (#2325), the Docker fix letting the Next.js API routes reach the backend container (#2310), and the dead AWS ECR build and Terraform deploy workflows removed (#2276). PyPI stayed at 0.17.0 with pymupdf still in its requirements, so the pypdfium2 swap still awaits its PyPI ride, as of 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=assafelovic/gpt-researcher&type=date&theme=dark&legend=top-left" />
@@ -48,9 +48,9 @@ Its own Hacker News footprint is small (the 2024 Show HN drew 4 points), so the 
 
 - Output is prose with citations and no machine judge, so the human stays the verifier, the same caveat as every product-tier rival.
 - The 150-paper citation claim is self-compiled; the papers mostly use it as a comparison point, not a validation.
-- pip package versioning (0.17.0) still uses a different numbering scheme than GitHub release tagging (v3.8.0), which confuses upgrade paths, though the two bumped together in November.
+- pip package versioning (0.17.0) still uses a different numbering scheme than GitHub release tagging (v3.8.1), which confuses upgrade paths; the two bumped together in November, and the December 16 GitHub release shipped without a PyPI bump.
 - Search quality still depends on whatever retrievers you configure, and the free search tiers it can fall back to are rate-limited.
-- The published package still requires the AGPL-licensed PyMuPDF: the swap to pypdfium2 landed on the default branch on November 22, 2026 and reaches pip installs only with the next release, a license question for anyone redistributing the Apache-2.0 package as-is, as of 2026-11-24.
+- The published package still requires the AGPL-licensed PyMuPDF: the swap to pypdfium2 reached the default branch on November 22, 2026 and shipped in v3.8.1 on December 16, but PyPI still serves 0.17.0 with pymupdf in its requirements, a license question for anyone redistributing the Apache-2.0 package as-is, as of 2026-12-16.
 
 ## Pricing
 
@@ -78,6 +78,7 @@ Not for machine-verified conclusions, and not for anyone who needs a vendor SLA 
 - 2026-11-24 - Volatile re-verification: recorded the default branch's November 22-23 post-release wave, unreleased with v3.8.0 and PyPI 0.17.0 unchanged: the triage pull request integrating 51 reviewed community pull requests with the redirect-bypass SSRF fix, the 100.64.0.0/10 URL-guard block, the missing-subtopics and retriever fixes, and the cost fixes, the PyMuPDF-to-pypdfium2 dependency swap that removes the package's AGPL dependency, and the Costs page, and added the caution that the published package still requires PyMuPDF.
 - 2026-11-29 - Volatile re-verification: recorded the November 27-28 post-release batch (WebSocket Origin validation and the optional MCP stdio restriction, the URL-authority backslash parsing fix, the EMBEDDING_TIMEOUT bound on embedding compression, the streaming size cap, and vectorstore planning without the web), the push date moved to November 28, v3.8.0 and PyPI 0.17.0 unchanged.
 - 2026-12-07 - Rotation re-verification: status unchanged (v3.8.0 still the latest release, PyPI still at 0.17.0 with pymupdf still required, the default branch still ending at the November 28 merges of pull requests #2373, #2376, and #2383, the 150-plus-paper docs claim, and the four-point Show HN thread); every cited URL re-fetched, all live.
+- 2026-12-16 - Rotation re-verification with the release recorded: v3.8.1 published 09:03 UTC December 16, a 177-commit train shipping the November 22-28 post-release work the last three refreshes read as unreleased (the 51-pull-request triage integration, the PyMuPDF-to-pypdfium2 swap, and the November 27-28 hardening batch) beside later retriever, cost, context, Docker, and CI fixes, with PyPI still at 0.17.0 and pymupdf still required; every cited URL re-fetched, all live.
 
 ## See also
 
@@ -102,3 +103,6 @@ Not for machine-verified conclusions, and not for anyone who needs a vendor SLA 
 - https://hn.algolia.com/api/v1/items/41234914 - the August 2024 Show HN thread, 4 points, grounding the small-HN-footprint observation (fetched 200, 2026-10-15)
 - https://api.github.com/repos/assafelovic/gpt-researcher/commits?since=2026-11-24T00:00:00Z&per_page=8 - the November 27-28 default-branch sample behind this refresh (fetched 200 through the GitHub API, 2026-11-29)
 - https://pypi.org/pypi/gpt-researcher/json - PyPI still at 0.17.0 (fetched 200, 2026-11-29)
+- https://api.github.com/repos/assafelovic/gpt-researcher/releases/tags/v3.8.1 - the v3.8.1 release notes (published 09:03 UTC December 16): the triage train, the retriever and subtopic fixes, the Docker routing fix, and the dead-workflow removal (fetched 200, 2026-12-16)
+- https://api.github.com/repos/assafelovic/gpt-researcher/compare/v3.8.0...v3.8.1 - the 177-commit v3.8.1 train (fetched 200, 2026-12-16)
+- https://pypi.org/pypi/gpt-researcher/json - PyPI still at 0.17.0 with pymupdf in its requirements at the 2026-12-16 re-read (fetched 200, 2026-12-16)

@@ -1,7 +1,7 @@
 ---
 title: Hyperresearch
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, citation-verification]
 readability: 3
@@ -86,6 +86,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the open count restated as 21 issues and pull requests by the repository API (nine issues and twelve pull requests, against 17 on December 5), and the hosted prices re-read unchanged.
 - 2026-12-09 - Volatile re-verification: recorded the December 8 batch (Outcrawl and Sofya web search providers added, the Phase 2 lead quota dropped, pull requests #189, #191, and #227), unreleased past v0.13.3, with the push date moved to December 8 and the open count re-read at 19 by the repository API (nine issues and ten pull requests, against 21 on December 7).
+- 2026-12-16 - Rotation re-verification: status unchanged (last push still the December 8 batch, v0.13.3 still the latest GitHub release with PyPI at 0.13.3 at the re-read); every cited URL re-fetched, all live.
 
 ## See also
 

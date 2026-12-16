@@ -1,7 +1,7 @@
 ---
 title: K-Dense BYOK
 created: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, research-workbench, provenance-log]
 readability: 3
@@ -73,6 +73,7 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the October 16 dependency upgrade, and the open count restated as 18 issues and pull requests by the repository API (14 issues and 4 pull requests), and the provenance doc added as the source of the current, stale, and unverified file states.
+- 2026-12-16 - Rotation re-verification: status unchanged (the repository still quiet since the October 16 dependency upgrade, v0.15.0 still the latest release); every cited URL re-fetched, all live.
 
 ## See also
 
