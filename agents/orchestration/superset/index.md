@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -29,6 +29,8 @@ Fast and funded: about 15.2k stars (15,206), 1.4k forks, and 966 open issues and
 As of 2026-12-01 the newest desktop release is desktop-v2.0.13 (2026-11-30, the folder link editor action labeled "Open folder in editor" and the unused FileDiff removed, with cli-v2.0.13 the same day masking chat markdown and request drafts in session replay) after desktop-v2.0.12 (2026-11-25, pasted Claude subscription tokens normalized and the paused-when-closed row hidden in cloud workspaces), with a desktop-canary internal build on 2026-12-01, per the GitHub releases feed.
 As of 2026-12-05 the newest desktop release is desktop-v2.0.14 (2026-12-04, fixes for the CLI's workspace-create default, the workspace activity card, and retries on cloud workspace access that never succeeded), per the GitHub releases feed.
 As of 2026-12-07 the latest desktop release is desktop-v2.0.15 (2026-12-06, usage account cards filling their grid cell and a sandbox workspace provisioned, woken, and stopped under a drive layout).
+
+As of 2026-12-16 the newest desktop release is desktop-v2.0.18 (2026-12-16) after desktop-v2.0.17 the same day, with the CLI line's v2.0.17 and v2.0.18 tags published as prereleases, per the GitHub releases feed.
 
 As of 2026-12-09 Superset's release line stands at desktop-v2.0.16 (2026-12-08), per the GitHub releases feed.
 <picture>
@@ -118,6 +120,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-07 - Repricing re-read: superset.sh/pricing now redirects to paradev.com/pricing, where the tiers read unchanged (Free $0, Pro $20 or $16 yearly a user a month, Team $60 or $54 yearly with 150 hours a seat, Ultra $200 with 500 hours billed monthly, Enterprise custom annual).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to desktop-v2.0.16 (2026-12-08).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free $0, Pro $20 at $16 per user a month billed yearly, Team $60 at $54 yearly, and Ultra $200), desktop-v2.0.16 (2026-12-08) still the latest release, the repository pushed 2026-12-14.
+- 2026-12-16 - Recorded the desktop-v2.0.18 release (2026-12-16) past desktop-v2.0.15, with the CLI line's v2.0.17 and v2.0.18 tags published as prereleases.
 
 ## See also
 

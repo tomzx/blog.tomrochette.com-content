@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -25,6 +25,7 @@ LangGraph shows up in eight other section articles (this category's feature matr
 
 Active and enormous: 43,293 stars, 7,364 forks, and 100+ contributors as of 2026-10-15, with the repository created in August 2023.
 
+As of 2026-12-16 the CLI line has moved to cli==0.5.2 (2026-12-15), with 1.3.3 still the newest core release, per the GitHub releases feed.
 As of 2026-12-15 the package lines have moved past it, checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14), with 1.3.3 still the newest core release, per the GitHub releases feed.
   As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
 <picture>
@@ -37,6 +38,7 @@ Release 1.2.24 shipped 2026-11-20 (a `REMOVE_ALL_MESSAGES` fix in `_messages_del
 As of 2026-11-27 the CLI line has moved to cli==0.4.44 (2026-11-25, the URL added to `deploy list --json` and an empty secrets list omitted when updating a deployment) while 1.2.24 remains the newest core release (GitHub releases feed).
 As of 2026-12-11 the CLI line has run to cli==0.5.1 (2026-12-11, the inmem extra requiring langgraph-api 0.20.1 or newer and the agent server type honored for implied deployments), now the release feed's head, per the GitHub releases feed.
 As of 2026-12-03 the core line has moved to 1.2.25 (2026-12-01, `add_messages` writes and StateGraph input message ids fixed) and the CLI line to cli==0.4.45 (2026-12-01, unchanged create-only flags accepted when updating an Agent Server), per the GitHub releases feed.
+
 npm `@langchain/langgraph` served 3,725,541 downloads in the week ending 2026-10-07, down from 4,552,953 the week before, 3,765,811 in the week ending 2026-10-08, 3,789,072 in the week ending 2026-10-09, 3,802,787 in the week ending 2026-10-10, 3,795,517 in the week ending 2026-10-11, and 3,741,572 in the week ending 2026-10-12, so the dip held roughly flat in the 3.7 to 3.8 million band rather than deepening (npm API, as of 2026-10-17), and then 5,114,655 in the week ending 2026-11-22, a step above that band (npm API, fetched 2026-11-24).
 **For scale: that is more weekly installs than any other column in this matrix by a wide margin, and probably more than the rest of the table combined.**
 
@@ -105,6 +107,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.3.3 (2026-12-12, v3 event streaming deprecated).
 - 2026-12-15 - Recorded the package-line tags checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14) beside the 1.3.3 core head.
+- 2026-12-16 - Recorded the CLI line at cli==0.5.2 (2026-12-15).
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

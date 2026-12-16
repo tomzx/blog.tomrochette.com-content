@@ -1,7 +1,7 @@
 ---
 title: Raven
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, dag-planning, host-agent, self-hosted, benchmarking]
 readability: 3
@@ -27,6 +27,7 @@ Active and very early: 5,450 stars and 168 forks as of 2026-10-15, created 2026-
 As of 2026-11-27 v0.2.8 still the latest release per the GitHub releases feed, with the push date refreshed to 2026-11-27 and main's unreleased batch recorded (skills, tools, MCP, and plugins moved to a dedicated page, the CLI reading the agent home without loading the whole config, redirect hops judged before the ppt engine follows them, the context breakdown's Session row renamed to Messages).
 As of 2026-12-03 v0.2.9 (2026-12-01, a patch release whose highlights include a Task Board that recalls completed work and long-running work bounded by wall-clock time) is the latest release, per the GitHub releases feed.
 As of 2026-12-11 the repository was last pushed 2026-12-11 with v0.2.9 still the latest release (GitHub API).
+As of 2026-12-16 v0.2.10 (2026-12-15) is the latest release, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&theme=dark&legend=top-left" />
@@ -69,7 +70,6 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 
 ## Changes
 
-
 - 2026-10-06 - Created.
 - 2026-10-07 - Added the EverMind-AI/Raven star history chart to the Status section.
 - 2026-10-26 - Re-verified in rotation: all cited sources re-fetched and live (repo, releases still topping at v0.2.5, docs site, product site, README, HN thread); the status push date refreshed to 2026-10-26.
@@ -81,6 +81,7 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.8 still the latest release, the push date refreshed to 2026-11-27, main's unreleased batch recorded (skills, tools, MCP, and plugins moved to a dedicated page, the CLI reading the agent home without loading the whole config, redirect hops judged before the ppt engine follows them, the context breakdown's Session row renamed to Messages).
 - 2026-12-03 - Volatile refresh: recorded v0.2.9 (2026-12-01, the Task Board recall and wall-clock bounding patch) as the latest release.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the push date refreshed to 2026-12-11, v0.2.9 still the latest release.
+- 2026-12-16 - Recorded the v0.2.10 release (2026-12-15).
 
 ## See also
 

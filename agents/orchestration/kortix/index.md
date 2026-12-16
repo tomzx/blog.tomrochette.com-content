@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -30,6 +30,7 @@ The stack is TypeScript with a `dev` default branch, the license is Elastic Lice
 
 Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-11-25 (agents signing in to websites with a login the person fills in and the sandbox browser types, dictation on web, desktop, and mobile billed per second of audio in credits, artifact folders, stateless sandboxes the default on every deployment, and Kortix in Chrome and Network-Enforced Secrets on in every workspace) after v0.16.4 on 2026-11-22 (Kortix in Chrome public on the Chrome Web Store, configuration commits naming their author) after v0.16.2 (2026-11-20), v0.16.1 (2026-11-19), and v0.16.0 (2026-11-18), with the default branch pushed 2026-11-27 (GitHub API, as of 2026-11-25).
 As of 2026-12-15 the train stands at v0.18.15 (2026-12-15), per the GitHub releases feed.
+As of 2026-12-16 the train stands at v0.18.16 (2026-12-16), per the GitHub releases feed.
   As of 2026-12-14 the train stands at v0.18.13 (2026-12-14), the 0.18.x line having run past the v0.18.8 recorded here, per the GitHub releases feed.
 As of 2026-12-13 the train stands at v0.18.8 (2026-12-13, paid-plan upgrade during a free trial, the trial credits shown apart from the plan monthly credits), per the GitHub releases feed.
 As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
@@ -122,6 +123,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-13 - Volatile refresh with a pricing finding: the Free plan's no-card 500 monthly credits are replaced by a card-required 7-day trial of the same 500 credits, after which Credits starts at $50 a month; Pricing rewritten and a Price history row appended.
 - 2026-12-14 - Recorded the v0.18.13 release (2026-12-14).
 - 2026-12-15 - Recorded the v0.18.15 release (2026-12-15).
+- 2026-12-16 - Recorded the v0.18.16 release (2026-12-16).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -27,6 +27,7 @@ Apache-2.0 except for third-party components that keep their own licenses (a pre
 
 Young and fast: about 20.9k stars (20,928) as of 2026-10-15, 2.5k forks, and 1,291 open issues and PRs, created 2025-10-13, with more than 6,100 commits on main (GitHub API, as of 2026-12-01, pushed 2026-12-01).
 As of 2026-12-15 the release line stands at v0.21.4 (2026-12-15), per the GitHub releases feed.
+As of 2026-12-16 the release line stands at v0.21.5 (2026-12-15), per the GitHub releases feed.
   As of 2026-12-14 the release line stands at v0.21.3 (2026-12-13), per the GitHub releases feed.
 As of 2026-12-13 the release line stands at v0.21.2 (2026-12-13, an Archived tab in Command Center holding archived workspaces and agents), per the GitHub releases feed.
 
@@ -42,6 +43,7 @@ The v0.10 line went stable on 2026-09-28 with v0.10.0 and v0.10.1 shipping the s
 As of 2026-12-01 the stable line stands at v0.18.2 (2026-11-30, a redesigned model picker with cross-provider search, an in-place phone drawer with a thinking slider, and per-provider model lists in settings) after v0.18.1 (2026-11-27) and the v0.18.0 feature minor (2026-11-27), both after v0.17.6 (2026-11-27, Settings reorganized into Device and Host sections), per the GitHub releases feed. Main runs 79 commits past it through 2026-12-01, the newest colored browser profiles with per-tab switching, a warning when a host's daemon key changes, and Fast shown in the draft composer (GitHub API).
 As of 2026-12-05 the stable line stands at v0.19.1 (2026-12-03, agent messages and subagent finish notifications defaulting to steer rather than interrupt, with queue as the fallback on providers that cannot steer mid-turn) after the v0.19.0 feature minor (2026-12-03, switching providers mid-chat while keeping the conversation, with chat history and the message queue stored on the host), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.19.3 (2026-12-06, fixing agents repeatedly waking each other with finish notifications when both wait for the other to finish).
+
 **The structural risk is on the label: the maintainer described himself on Hacker News as a team of one, and monetization has now arrived as the hosted Hub at $15 per seat per month.**
 
 ## Strengths
@@ -131,6 +133,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-13 - Volatile refresh: recorded v0.21.2 (2026-12-13, the Command Center Archived tab) as the release head.
 - 2026-12-14 - Recorded the v0.21.3 release (2026-12-13).
 - 2026-12-15 - Recorded the v0.21.4 release (2026-12-15).
+- 2026-12-16 - Recorded the v0.21.5 release (2026-12-15).
 
 ## See also
 

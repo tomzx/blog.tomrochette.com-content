@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -27,6 +27,7 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 
 **Active, well-capitalized by YC standards, and shipping daily.**
 As of 2026-12-15 both lines stand at v0.2.39, omnarad-v0.2.39 and cluster-v0.2.39 (both 2026-12-15), per the GitHub releases feed.
+As of 2026-12-16 both lines stand at v0.2.40, omnarad-v0.2.40 and cluster-v0.2.40 (both 2026-12-15), per the GitHub releases feed.
   As of 2026-12-14 both lines stand at v0.2.38, omnarad-v0.2.38 and cluster-v0.2.38 (both 2026-12-13), per the GitHub releases feed.
 As of 2026-12-13 the daemon line stands at omnarad-v0.2.37 (2026-12-12, canonical omnarad binaries built from one commit), per the GitHub releases feed.
 2,917 stars and 237 forks as of 2026-10-15 on a repo created July 9, 2025, with pushes landing within a day of verification (GitHub API).
@@ -36,6 +37,7 @@ As of 2026-12-03 both lines have tagged four more times, the v0.2.30 pair (2026-
 As of 2026-12-05 both lines have tagged once more, the v0.2.34 pair (2026-12-04, OpenRouter costs recovered for cut-off model calls, a web warning that code mode exposes tools to the machine, and macOS 13 or later required by the daemon binaries), per the GitHub releases feed.
 As of 2026-12-07 the latest cluster release is cluster-v0.2.35 (2026-12-05, canonical web and API images with no release notes beyond their digests).
 As of 2026-12-10 both lines have tagged once more, the v0.2.36 pair (2026-12-10: omnarad-v0.2.36 and cluster-v0.2.36, canonical images from one commit), per the GitHub releases feed.
+
 Neither line has tagged since, while main, pushed 2026-11-25, carries an unreleased batch: organization and project budgets with estimated model costs (#809, 2026-11-24), a GitHub assign-pull-request tool (#864), and a 401 in place of a 503 when an injected machine token is missing (#866) (GitHub API, as of 2026-11-25).
 
 <picture>
@@ -115,6 +117,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-13 - Volatile refresh with a pricing finding: the pricing page states a 5 percent service fee on credits for Omnara-managed models and machines, first recorded here; the machine runtime and retention rates re-read unchanged.
 - 2026-12-14 - Recorded the omnarad-v0.2.38 and cluster-v0.2.38 releases (both 2026-12-13).
 - 2026-12-15 - Recorded the omnarad-v0.2.39 and cluster-v0.2.39 releases (both 2026-12-15).
+- 2026-12-16 - Recorded both lines at v0.2.40 (2026-12-15).
 
 ## See also
 

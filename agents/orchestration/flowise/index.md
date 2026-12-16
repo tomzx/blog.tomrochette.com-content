@@ -1,7 +1,7 @@
 ---
 title: Flowise
 created: 2026-09-29
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -72,6 +72,7 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, the shutdown discussion, three HN threads, the Workday announcement, npm registry and downloads, license); the archive and the stopped push stand, npm downloads refreshed to 28,216 in the month ending 2026-11-15.
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched live (repository API, README, the shutdown discussion, three HN threads, the Workday announcement, npm registry and downloads, license); the archive and the stopped push stand, npm downloads refreshed to 28,814 in the month ending 2026-11-21.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release behind an intermittent bot wall: 200 to the morning preflight, 403 to scripted clients including a browser user agent at midday, citation kept with the state recorded); the dead record stands unchanged.
+- 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release 403 to every scripted client again, citation kept under its standing preflight-allow with the Wayback snapshot of 2026-11-23 beside it); the dead record stands unchanged.
 
 ## See also
 

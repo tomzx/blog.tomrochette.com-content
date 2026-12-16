@@ -3,7 +3,7 @@ category: orchestration
 generated: 2026-12-16
 mapped_sources:
   - repo: kaushikb11/awesome-llm-agents
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
 governing_questions:
   - id: q7
     summary: should any single-vendor agent-building SDK get an orchestration column

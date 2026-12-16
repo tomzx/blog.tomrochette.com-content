@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -27,7 +27,7 @@ The stack is a Vue 3 and Bun frontend over a Python 3.11 FastAPI backend with Po
 ## Status
 
 Active and young: the repository was created 2026-03-28 and was pushed 2026-12-14, and it held 1,861 stars and 137 forks as of 2026-12-14 (GitHub API, as of 2026-12-14).
-The release train is pre-1.0 and near-daily: v0.0.184 (2026-12-14) is the head, with fifteen releases between v0.0.170 (2026-11-25) and the head (GitHub releases feed, as of 2026-12-14).
+The release train is pre-1.0 and near-daily: v0.0.185 (2026-12-15) is the head, with sixteen releases between v0.0.170 (2026-11-25) and the head (GitHub releases feed, as of 2026-12-16).
 No project story on Hacker News exists: the name query returns only the Aaron Swartz prosecutor story family and unrelated strings, and refined queries on "heym.run" and "heym agentic" return nothing relevant (checked 2026-12-14).
 Independent coverage is otherwise absent: no review, benchmark, or hands-on write-up surfaced in this run, so the adoption record is the star count alone.
 
@@ -47,7 +47,7 @@ Independent coverage is otherwise absent: no review, benchmark, or hands-on writ
 ## Cautions
 
 - The Commons Clause forbids selling the software or services whose value derives substantially from it, so offering Heym itself commercially needs the maker's paid license, and GitHub reports the license NOASSERTION.
-- Pre-1.0 at v0.0.184 on a near-daily train nine months after creation: expect churn with no stability promise.
+- Pre-1.0 at v0.0.185 on a near-daily train nine months after creation: expect churn with no stability promise.
 - Zero independent coverage: no review, benchmark, or community footprint on record, so the 1,861 stars are uncorroborated by any public scrutiny.
 - The business-facing surface (chat, boards, approvals, knowledge) is Heym Work at €1,188 per additional seat per year, so the free Core alone is an engineers-only product.
 
@@ -80,6 +80,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 ## Changes
 
 - 2026-12-14 - Created.
+- 2026-12-16 - Recorded the v0.0.185 release head (2026-12-15).
 
 ## See also
 
@@ -93,7 +94,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 
 - https://api.github.com/repos/heymrun/heym - repository, license, counts, and dates (as of 2026-12-14)
 - https://raw.githubusercontent.com/heymrun/heym/main/README.md - the product surface, lifecycle stages, integrations, stack, and deployment paths
-- https://api.github.com/repos/heymrun/heym/releases - the v0.0.184 head and the near-daily pre-1.0 train (as of 2026-12-14)
+- https://api.github.com/repos/heymrun/heym/releases - the v0.0.185 head and the near-daily pre-1.0 train (as of 2026-12-16)
 - https://raw.githubusercontent.com/heymrun/heym/main/LICENSE - the MIT text <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/heymrun/heym/main/COMMONS-CLAUSE.md - the Commons Clause v1.0 sell restriction naming Heym and heym.run
 - https://heym.run - the Core and Work product split and the solutions marketing
