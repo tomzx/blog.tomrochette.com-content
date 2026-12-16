@@ -1,7 +1,7 @@
 ---
 title: Ripwire
 created: 2026-12-11
-updated: 2026-12-15
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, cli, mcp, open-source]
 readability: 3
@@ -27,8 +27,8 @@ It is Apache-2.0 under Red Hat's Emerging Technologies organization (redhat-et),
 
 ## Status
 
-**Active and unusually disciplined for its age: created 2026-07-29, pushed 2026-12-15, with v0.7.2 (published 2026-12-15, its notes dated 2026-12-14) the newest release of a train that stepped v0.6.7, v0.6.8, v0.6.9, v0.6.10, v0.7.0, and v0.7.1 across October, November, and early December, shipping the release prep this note carried as unreleased with [0.7.2] led by the large-repository speed-ups (a --callers right after a --for reusing the warm snapshot for 5.8 s of CPU instead of 34.4 s on openclaw's 66k files, with --html, --communities, and --plan-lanes falling 76 to 85 percent) and main even with the tag (compare checked 2026-12-15).**
-2,605 stars as of 2026-12-11 and 196 forks and 201 open issues and pull requests as of 2026-12-15 (GitHub API), and 1,054 gate scripts at the project's own 2026-12-09 counts snapshot.
+**Active and unusually disciplined for its age: created 2026-07-29, pushed 2026-12-15, with v0.7.2 (published 2026-12-15, its notes dated 2026-12-14) the newest release of a train that stepped v0.6.7, v0.6.8, v0.6.9, v0.6.10, v0.7.0, and v0.7.1 across October, November, and early December, shipping the release prep this note carried as unreleased with [0.7.2] led by the large-repository speed-ups (a --callers right after a --for reusing the warm snapshot for 5.8 s of CPU instead of 34.4 s on openclaw's 66k files, with --html, --communities, and --plan-lanes falling 76 to 85 percent) and main twenty-four commits above the tag (compare checked 2026-12-16) carrying the unreleased 2026-12-14 to 12-16 growth: the MCP review round (canonical refusal sentences, a flat dispatcher, fail-closed subsets, out-of-workspace edits disclosed on the bare stdio tier with paths[] containment decided per member, and the plain-path fallback never judging a workspace key as a path, #1025), js/ts generator function expressions indexed (#730), the Kotlin steering-locals work (destructured names shadowing, steer scopes for members and lambda, catch, and when bindings, do-while and named args, #873), the parser bump to kParserVer 398 (#1019, #1024), and the per-TU compile-memory CI workflow landed then reduced to report-only (#1040), beside the #1052 and #1056 merges and the README's contributor count at fifty-three.**
+2,605 stars as of 2026-12-11 and 196 forks and 202 open issues and pull requests as of 2026-12-16 (GitHub API), and 1,054 gate scripts at the project's own 2026-12-09 counts snapshot.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=redhat-et/ripwire&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ My disagreeable claim: the label discipline, not the speed, is the contribution 
 - 2026-12-13 - Recorded main's v0.7.2 release prep (the five-commit batch merged 2026-12-12 through pull request #1037: the nine release-note sentences, the CHANGELOG heading carrying the tag date, and a CONTRIBUTING sizing note) while the tags and the releases feed carry no v0.7.2 object yet, per the successor-version status-fact ruling; pushed refreshed to 2026-12-13 and forks and open issues and pull requests refreshed (195 and 200).
 - 2026-12-14 - Recorded main's unreleased v0.7.2 growth, still with no v0.7.2 tag or release object: the #1038 sprint ranking batch (literal-run owners held per clean run, a scan that missed a file lifting nothing and saying so, row-signal slot rules for named function and class rows, an equally scored definition placed above its declaration, and the query-template and legend follow-ups) and the #1039 changelog fold leading [0.7.2] with the large-repository speed-ups, beside the 2026-12-13 counts-snapshot refresh; pushed refreshed to 2026-12-14 and forks and open issues and pull requests refreshed (195 and 206).
 - 2026-12-15 - Recorded release v0.7.2 (published 2026-12-15, notes dated 2026-12-14: the release prep recorded below as unreleased shipped together, [0.7.2] led by the large-repository speed-ups with a --callers right after a --for reusing the warm snapshot for 5.8 s of CPU instead of 34.4 s on openclaw's 66k files and --html, --communities, and --plan-lanes falling 76 to 85 percent, beside the parse-pool default ceiling and literal-anchor index (#1044, #1045), the LTR ordered-search rerank (#1042), and the XML noncharacter fix (#1041), sixteen pull requests #1011 through #1047 counted in its own section), main even with the tag; pushed refreshed to 2026-12-15 and forks and open issues and pull requests refreshed (196 and 201).
+- 2026-12-16 - Recorded main's unreleased growth above v0.7.2 (twenty-four commits, 2026-12-14 to 12-16: the MCP review round #1025, js/ts generator function expressions indexed #730, the Kotlin steering-locals work #873, the parser bump to kParserVer 398 #1019 and #1024, and the per-TU compile-memory CI workflow landed then reduced to report-only #1040, beside the #1052 and #1056 merges and the README's contributor count at fifty-three); pushed refreshed to 2026-12-16 and forks and open issues and pull requests refreshed (196 and 202).
 
 ## See also
 

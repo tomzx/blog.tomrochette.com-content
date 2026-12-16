@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-16
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-15
+    last_checked: 2026-12-16
 # 42 most recent digest lines here (204 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-15 | context-engines | a contributors-API count can decrease between reads because deleted accounts leave the GitHub-user list, so a lower reading beside an unchanged convention is recorded as-is | graphify's 416 on 2026-12-01 reading 415 on 2026-12-15 while forks and open issues still climb"

@@ -1,7 +1,7 @@
 ---
 title: CodeAlive
 created: 2026-10-05
-updated: 2026-12-10
+updated: 2026-12-16
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, code-graphs, mcp, saas]
 readability: 3
@@ -19,7 +19,7 @@ CodeAlive is a hosted context engine that builds a code graph and hybrid retriev
 ## What it is
 
 A cloud service that indexes connected repositories into a code graph (files, symbols, calls, dependencies, tests) refreshed on every push, then answers queries with hybrid retrieval, semantic search plus lexical match plus graph traversal, returning cited results.
-Agents reach it through a hosted MCP endpoint (`https://mcp.codealive.ai/api/`, OAuth or API key), a local Docker MCP server that still authenticates to the cloud, or a REST API; an `npx @codealive/installer` command wires Claude Code, Cursor, VS Code, Windsurf, Cline, and Codex.
+Agents reach it through a hosted MCP endpoint (`https://mcp.codealive.ai/api/`, OAuth or API key), a local Docker MCP server that still authenticates to the cloud, or a REST API; an `npx @codealive/installer` command wires Claude Code, Cursor, VS Code, Windsurf, Cline, Codex, and, as of the 2026-12-16 re-check, OpenCode.
 Tool API v3 (shipped 2026-07-11) exposes eleven read-only operations from search through relationship traversal to a stateless `chat` synthesis fallback, and CodeAlive 3.0 (announced 2026-07-17) added a read-only ContextResearchAgent and the vendor's own RepoContextBench.
 The core is closed-source software from a small London company, sold as cloud SaaS by default.
 A sales-assisted self-hosted deployment (Docker Compose or Kubernetes/Helm inside your VPC, bring-your-own OpenAI-compatible LLM, indexing against your own Git server) is also offered as of 2026-10-06, while the cloud product's local Docker MCP server still authenticates to the cloud.
@@ -80,6 +80,7 @@ My disagreeable claim: CodeAlive's pricing model, the engine unbundled from the 
 - 2026-11-20 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table and per-action rates unchanged, the self-hosted page, the pricing URL still redirecting to the homepage's pricing section, the quickstart, the MCP v3 docs, the 3.0 announcement, the installer package still at 1.0.8 since February, and the HN search still returning only unrelated stories); no claim changed.
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Hobby $15, Pro $50, and Team from $100, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL still redirecting to the homepage, the quickstart, the MCP v3 docs, the 3.0 announcement, the installer package still at 1.0.8 since February, and the HN search still returning only unrelated "keep your code alive" titles); no claim changed.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Hobby $15, Pro $50, and Team from $100 with all four per-action rates confirmed on the page's own markup at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its "No SOC 2 badge yet" statement by its own text, the pricing URL still redirecting to the homepage's pricing section, the quickstart still carrying the installer package, the 3.0 announcement re-read with Tool API v3, the ContextResearchAgent, and RepoContextBench all present, the installer package still at 1.0.8 since 2026-02-16, and the HN footprint re-run as a title-restricted search returning zero stories); the MCP docs re-read through their markdown rendering with all eleven tools present, search through relationship traversal to the stateless `chat` synthesis fallback; no claim changed.
+- 2026-12-16 - Rotation re-verification: every cited URL re-fetched and intact (the homepage's tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL still redirecting to the homepage, the quickstart, the MCP v3 docs with the hosted endpoint and tool examples present, the 3.0 announcement, the installer package still at 1.0.8 since 2026-02-16, and the title-restricted HN search returning zero stories); recorded the installer's wiring list gaining OpenCode beside Claude Code, Cursor, VS Code, Windsurf, Cline, and Codex.
 
 ## See also
 
