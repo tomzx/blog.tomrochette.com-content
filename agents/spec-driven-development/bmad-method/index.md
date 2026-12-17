@@ -1,7 +1,7 @@
 ---
 title: BMad Method
 created: 2026-08-27
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, agile, multi-agent, open-source, llm=glm-5.4]
 readability: 3
@@ -85,10 +85,10 @@ The disagreeable claim I will defend: within a year the waterfall critique will 
 - 2026-12-08 - Recorded the v7.2.1 release (2026-12-07: custom knowledge source resolution through `core.knowledge_sources`, in-place `_bmad/` updates that keep concurrent session writes, safer v6 spec folding that no longer overwrites tickets or drops requirements, a sole-container fallback in `tickets.py`, and plugin-marketplace offers from the module catalog), with the default branch now at the v7.2.1 release commit.
 - 2026-12-11 - Volatile refresh: pushed 2026-12-11 on side branches with the default branch still at the v7.2.1 release commit, no new release.
 - 2026-12-12 - Volatile refresh: pushed 2026-12-12 on side branches with the default branch still at the v7.2.1 release commit, no new release.
-
 - 2026-12-14 - Volatile refresh: pushed 2026-12-14 with the default branch carrying the README notes crediting BMad Code as the company behind the method past v7.2.1, no new release.
 - 2026-12-15 - Volatile refresh: pushed_at 2026-12-15 from a side-branch push with main last committing 2026-12-13, no new release.
 - 2026-12-16 - Volatile refresh: pushed_at 2026-12-16 from a side-branch push with main last committing 2026-12-13, no new release.
+- 2026-12-17 - Rotation re-verification of every cited source (all alive: the LICENSE file's MIT grant and trademark notice re-read, the docs map, the bmad-loop module pushed 2026-12-15, the launch-era thread re-read at 4 points, and the bmalph hybrid, its 406-star figure standing as recorded): pushed_at still 2026-12-16 from a side-branch push with main last committing 2026-12-13, and the release train unchanged at v7.2.1.
 
 ## See also
 
