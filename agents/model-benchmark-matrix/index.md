@@ -1,7 +1,7 @@
 ---
 title: "Model Benchmark Matrix"
 created: 2026-09-24
-updated: 2026-12-13
+updated: 2026-12-17
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, llm=glm-5.4, comparison, benchmarks, evaluation, model-selection]
 readability: 3
@@ -133,6 +133,7 @@ When two boards rank the same models differently, the gap tells you where the mo
 - 2026-12-05 - Handoff item closed with the 70-versus-96 gap grounded: the repository's v0.1.0 release notes count 70 tasks in the initial release, the set the site's 0.1 leaderboard runs, while the README still counts 96 tasks and SWE-bench Pro's rendered page still reads 1,865 tasks across 41 repositories; the row and references now say where the 70 comes from, and the as-of clause holds at 2026-12-03 since no figure moved.
 - 2026-12-09 - Link re-verification with one fact move: every cited URL re-fetched and 200 this run, both swebench.com pages included after the preflight had flagged them ERR on a timed-out first pass (the SWE-bench home page re-read with the family sizes, the mini-SWE-agent default view, and the CodeClash and ProgramBench launch dates all still on it, and the Verified page re-read with the bash-only mini-SWE-agent setup still stated), Terminal-Bench still at 4.1 on its homepage, SWE-bench Pro still 1,865 tasks across 41 repositories, and Terminal-Bench-Science's README count moved from 96 to 97 expert-curated tasks, the row and reference updated, and the intro as-of re-dated to this run's full re-fetch.
 - 2026-12-13 - Link re-verification: every cited URL re-fetched, all 200 this run (the OpenAI PaperBench page included), Terminal-Bench still at 4.1 on its homepage, and the other rows' content not re-read; no fact moved, so the intro as-of stays at 2026-12-09.
+- 2026-12-17 - Link liveness pass: every cited URL re-fetched, all 200 this run, with no content re-read and no fact move, so the intro's as-of date stays at 2026-12-09.
 
 ## See also
 

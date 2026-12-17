@@ -1,7 +1,7 @@
 ---
 title: "Agentic Coding Tools Landscape"
 created: 2026-08-22
-updated: 2026-12-13
+updated: 2026-12-17
 status: finished
 tags: [ai, llm, coding-agents, developer-tools, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -202,6 +202,7 @@ Research work is arriving on the same harnesses: of five notes admitted to the [
 - 2026-12-08 - Intro re-verification with one count move: the orchestration section's ade topic sentence moved its repository count from 226 to 233 at the 2026-12-08 search-API read, the star order and figures left at their dated baseline, and the intro's as-of clause moved to 2026-12-08.
 - 2026-12-10 - Rewrote the intro's verification sentence into a short as-of clause per the section's style rule (same date, no fact move).
 - 2026-12-13 - Link re-verification with three fact moves: every cited external link re-fetched (122 of 124 fetched 200, cursor.com/pricing and Bloomberg again 403 to the scripted fetch), the DeepSeek Harness line's newest prerelease moved through the release API to dsh-v0.3.0-rc.1 (published December 12, the 0.3.0 train's first release candidate rolling up the changes since v0.2.2-rc.5, led by the centralized code review page, the MCP and CLI connector manager with official Linear, Notion, Tencent Docs, Feishu, WeCom, Tencent Meeting, and DingTalk connectors and MCP-server import from Codex and Claude Code, and QR-paired web remote connection), above dsh-v0.3.0-alpha.1 (December 11, DeepSeek chat import into a chat-mode view) and dsh-v0.2.3-alpha.4 (December 5, an experimental session-resume plugin), Cline's install count folded to about 6.2 million per the marketplace, and the orchestration section's ade topic sentence moved its repository count from 233 to 255 at the 2026-12-13 search-API read (the star figures left at their 2026-11-29 baseline); the intro's as-of clause re-dated to this run's fetch.
+- 2026-12-17 - Link liveness pass: every cited URL re-fetched, with the only non-200s the standing pair (cursor.com/pricing and Bloomberg again 403 to the scripted fetch) and the ade topic page's 429, and no content re-read; no fact moved, so the intro's as-of date holds at 2026-12-13.
 
 ## See also
 

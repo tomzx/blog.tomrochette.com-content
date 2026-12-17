@@ -1,7 +1,7 @@
 ---
 title: "The Tells Are Structural"
 created: 2026-09-02
-updated: 2026-12-13
+updated: 2026-12-17
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, ai, llm, writing, evaluation, llm=glm-5.4]
 readability: 3
@@ -98,6 +98,7 @@ If you review other people's writing, read structure rather than vocabulary; a d
 - 2026-12-05 - Re-fetched all eight cited sources, every one 200 (the two repositories re-verified through the GitHub API, both live and unarchived), with the StoryScope figures re-checked on the paper's full text (61,608 stories, 304 features, 93.2 percent narrative-only detection), the human-detector's 1-of-300 majority vote and the LAMP seven-category taxonomy and 1,057 paragraphs on their abstracts, the slop-study wording unchanged, and the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 - 2026-12-09 - Re-fetched all eight cited sources, every one 200 (the two repositories re-verified through the GitHub API, both live and unarchived), with the StoryScope figures on the abstract (61,608 stories, 304 features, 93.2 percent narrative-only detection), the human-detector's 1-of-300 majority vote and the LAMP seven-category taxonomy and 1,057 paragraphs on their abstracts, the slop-study subjectivity wording unchanged, the sepia README's calibrate-to-the-human-distribution governing principle intact, and the no-ai-slop ruleset's six structural rule ids present with further structural rules beside them; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 - 2026-12-13 - Re-fetched all eight cited sources, every one 200, with no fact move this pass; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
+- 2026-12-17 - Rotation re-verification: re-fetched all eight cited sources, every one 200 this run, with the StoryScope figures re-checked on the abstract (61,608 stories, 304 features, 93.2 percent narrative-only detection), the human-detector's 1-of-300 majority vote and the LAMP seven-category taxonomy and 1,057 paragraphs on their abstracts, the slop-study subjectivity wording unchanged, the sepia README's calibrate-to-the-human-distribution governing principle intact, the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact, and the two repositories re-verified through the GitHub API (sepia and slop-grader, both MIT, both live and unarchived); the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 
 ## See also
 
