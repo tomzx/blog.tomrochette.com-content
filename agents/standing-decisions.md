@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-17 | cross-category | the two OpenAI-Skydive-alternative desktop agents from the andyrewlee batch flag to assistant-runtimes above the band | opensky (saadkamal/opensky, 3,713 stars, created 2026-12-14, MIT, voice or text desktop control, HN 502 points 122 comments 2026-12-16) and freefall (walidboulanouar/freefall, 21,598 stars, created 2026-12-15, MIT, voice-plus-screen macOS agent, coverage one 1-point self-submitted story 2026-12-17); both assistant-runtimes kind beside the Cowork desktops
+- 2026-12-17 | cross-category | chiefofstaff holds on the kandev coverage band, software-factory kind | evanl666/chiefofstaff, 127 stars as of 2026-12-17 in the 100-to-751 band, MIT, active, a local web app whose router splits requests into worktree workers and follows PRs, CI, and reviews to done; zero relevant HN on quoted and unquoted searches; reopen on independent coverage or the band
+- 2026-12-17 | cross-category | the andyrewlee 2026-12-16 08:27-to-08:30 batch resolves with seven thin-record rejections and two carried re-listings | house-party-protocol 10, pontia 20, awesome-personal-agent (APA) 11, brnrd 16, afar 23, orchbee 47, tivano 54 stars as of 2026-12-17 all reject under 100 stars (orchestration, task-management, and surfaces kinds noted, tivano NOASSERTION), tulipfarm and clayrune carry their 2026-12-14 and 2026-12-16 rejections on re-listings
 - 2026-12-16 | section-root | root-matrix table rows are checked by cell content against the header, not by per-row field count alone | the model-provider matrix's flagship row carried a spurious empty cell and no trailing pipe since 2026-12-13 while verify_section.py reported clean
 - 2026-12-16 | trackers-and-leaderboards | the per-refresh dedicated-list check re-ran with no change | SAILResearch/awesome-ai-leaderboard (386 stars, pushed 2026-12-14) still rides as the pending proposal awaiting the owner's wiring call, panilya/awesome-ai-benchmarks (53 stars, pushed 2026-08-28) and awelist/awesome-ai-benchmarks-evaluation (14 stars, pushed 2026-12-07) stay below bar, and the repository-name searches surfaced only sub-bar and off-category lists (johntron 3, epoyraz 0, mvarga1989 0, tatn 13, teodorgross/awesome-ai 99 dormant since 2025-08, plus the off-category bestaidrama 95, EvanThomasLuke 47, Omni-Scientist 99, Awesome-Virtual-Cell 347, and awesome-ai-gateway 171), none a credible dedicated source
 - 2026-12-16 | trackers-and-leaderboards | the two aireleasetracker and livebench Wayback preflight ERR findings resolved without edits again, the 20261007193910 aireleasetracker capture window reading 200 on a solo retry (6s) and the livebench domain-wide CDX reading 200 on a solo retry (40s), while the 20261017-to-20261114 window 503'd inside the batched sweep before its solo retry read 200 (44s) | extends the 2026-12-03, 2026-12-05, 2026-12-10, 2026-12-13, 2026-12-14, and 2026-12-15 solo-retry lines
