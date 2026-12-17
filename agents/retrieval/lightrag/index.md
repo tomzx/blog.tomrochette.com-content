@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-16 with the default branch's latest commit an unused entity-degree lookup skip merge, #5281, with 260 open issues (GitHub API, as of 2026-12-16).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-17 with the default branch's latest commit a parser fix merge covering headerless images and PDF passwords, #5336, with 248 open issues (GitHub API, as of 2026-12-17).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -47,7 +47,7 @@ The launch thread drew 82 points in July 2024 and little HN activity since, so t
 
 ## Cautions
 
-- **The lab's breadth is the roadmap risk: RAG-Anything, VideoRAG, and MiniRAG share one maintainership, and 260 open issues say the core absorbs more than it resolves.**
+- **The lab's breadth is the roadmap risk: RAG-Anything, VideoRAG, and MiniRAG share one maintainership, and 248 open issues say the core absorbs more than it resolves.**
 - The accuracy story is self-run; I found no independent benchmark replicating the paper's numbers on a different corpus.
 - The feature surface churns (chunking strategies, merged multimodal parsing, role-specific models), so pin versions and re-test on upgrades.
 - Setup is a stack: an embedding model, an LLM, a graph or unified store, and optionally parsing services.
@@ -67,7 +67,7 @@ The costs are your own model bills for extraction and querying plus the storage 
 
 **Recommended as the default graph-RAG framework when the graph layer genuinely earns its indexing cost, which for most corpora means theme and multi-hop questions, not lookup.**
 Not for teams that need a frozen dependency or independent accuracy evidence, because it offers neither.
-My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appeal, not adoption depth, and the 260 open issues are the truer count of how much work the pattern still demands.
+My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appeal, not adoption depth, and the 248 open issues are the truer count of how much work the pattern still demands.
 
 ## Changes
 
@@ -101,6 +101,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 - 2026-12-13 - Refreshed the repository activity (pushed 2026-12-13 with the default branch's latest commit a CJK sentence-split closing-marks fix merge, #5194, 225 open issues) and aligned the Cautions and Bottom-line open-issue figures, which had stayed on the 2026-11-29 reading of 290; v1.5.9rc2 remains latest and 1.5.8 the latest stable on PyPI.
 - 2026-12-15 - Refreshed the repository activity (pushed 2026-12-15 with the default branch's latest commit a chunk top-k fallback fix merge, #5244, 236 open issues); v1.5.9rc2 remains latest and 1.5.8 the latest stable on PyPI.
 - 2026-12-16 - Refreshed the repository activity (pushed 2026-12-16 with the default branch's latest commit an unused entity-degree lookup skip merge, #5281, 260 open issues, aligned across sections); v1.5.9rc2 remains latest and 1.5.8 the latest stable on PyPI.
+- 2026-12-17 - Rotation re-verification re-fetched every cited URL live, all up with every grounded claim intact (the README re-read with its news timeline still ending at the [2026.07] Smart Heading entry and dual-level retrieval, the Neo4j/PostgreSQL/MongoDB/OpenSearch backends, the four chunking strategies, and the RAG-Anything merge all still stated, the arXiv page still naming no venue, the ACL Anthology record still at pages 10762 to 10772, PyPI still at 1.5.8 across 99 releases, the LearnOpenCV guide live, and the Algolia query still returning the 82-point 2024 launch thread) and refreshed the repository activity (pushed 2026-12-17 with the default branch's latest commit the parser headerless-images and PDF-password fix merge, #5336, 248 open issues, aligned across sections); v1.5.9rc2 remains latest and 1.5.8 the latest stable on PyPI.
 
 ## See also
 
@@ -111,11 +112,11 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-16 with the default branch's latest commit dated 2026-12-16 (an unused entity-degree lookup skip merge, #5281), 260 open issues (GitHub API, as of 2026-12-16)
-- https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-verified unchanged 2026-11-29, the news timeline still ending at the July 2026 entry)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-17 with the default branch's latest commit dated 2026-12-17 (a parser fix merge covering headerless images and PDF passwords, #5336), 248 open issues (GitHub API, as of 2026-12-17)
+- https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-fetched 2026-12-17, the news timeline still ending at its [2026.07] Smart Heading entry and the dual-level, storage, chunking, and RAG-Anything claims all still stated; previously re-verified unchanged 2026-11-29)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
-- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23) still the latest stable across 99 releases (fetched 2026-12-10; 98 at the 2026-12-09 reading and 97 at the 2026-11-29 one, with the v1.5.9rc2 candidate tagged 2026-12-09 behind it), the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT
+- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23) still the latest stable across 99 releases (fetched 2026-12-10, re-fetched unchanged 2026-12-17; 98 at the 2026-12-09 reading and 97 at the 2026-11-29 one, with the v1.5.9rc2 candidate tagged 2026-12-09 behind it), the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc2 - the v1.5.9rc2 release notes: `lightrag-mcp`, the MCP adapter installed as `lightrag-cli[mcp]` that serves ten read-only tools by default to MCP hosts without a shell, with the notes covering the changes since rc1 (fetched 2026-12-10 through the GitHub API)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.8 - the v1.5.8 release notes: configuration storage with embedding baselines, PostgreSQL defaults with the AGE and Redis storages deprecated, safer graph writes and document deletion, and the Python 3.11 requirement (fetched 2026-11-24)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc1 - the v1.5.9rc1 release notes: the `lightrag` CLI client for a running server, the `lightrag-cli` package, and embedding token limits counted with the embedding model's own tokenizer, with the candidate flagged for testing on a copy of production data (fetched 2026-12-08 through the GitHub API)
