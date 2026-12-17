@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Three data modes surround that core: Local First uploads no memory text, Agent N
 ## Status
 
 **Young, fast-rising, and entirely self-evidenced.**
-929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-15, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
+929 stars and 364 forks on a repository created 2026-09-19 (public since 2026-09-18) and pushed 2026-12-17, Apache-2.0, stars and forks as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sno-ai/sno-station&type=date&theme=dark&legend=top-left" />
@@ -125,6 +125,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-12 - Recorded v2.6.1 and v2.6.2 (both December 12): per-agent ordered model fallback lists (a model hitting its own weekly limit no longer takes the whole agent down, reviews still cross vendors now model by model so Antigravity reviews Claude's work on Gemini and never on Claude, OpenCode's free models count so work still goes out when the paid ones are spent, and `sno subscription-quota-check --write-routing` writes the routing file) and, in v2.6.2, an unnamed Claude Code model auto-detected from the settings default so a full weekly limit on another model no longer keeps it out of reviews and takeovers, with a review for work by a model nobody can place refused so it never lands on the author's own vendor; the newest-release lead moved from the stale v2.4.1 to v2.6.2 and the v2.5.0 and v2.6.x paragraphs landed in Status; the README's what-runs-today table still carries its 2026-11-24 six-column set; the push date refreshed to 2026-12-12.
 - 2026-12-13 - Volatile re-verification: no release after v2.6.2; recorded the December 12-to-13 default-branch batch (six commits past the tag: Reach usage stats recording call, result, routine, approval, and failure cards with the Reach card contract listing them, a force-split never cutting an emoji in half, and the documentation and skill references pointed at agent-skills with localized link updates across German, Spanish, French, Russian, Japanese, Korean, and Chinese); the push date refreshed to 2026-12-13.
 - 2026-12-15 - Recorded v2.7.0 and v2.7.1 (both December 15): the agent-run installer as the default path (`install sno.ai from GitHub` to Claude Code or Codex runs the installer, connects every agent on the machine, and finishes on its own, with Agent Native default so memory work runs on the models the agents already use and only usage counts leaving the machine, and the local search model in its own process releasing its memory after ten idle minutes) and hourly tasks keeping their chosen minute instead of slipping to the full hour (an existing task re-set once to get its minute back); the newest-release lead moved to v2.7.1 and the push date refreshed to 2026-12-15.
+- 2026-12-17 - Volatile re-verification: no release after v2.7.1 and no default-branch commit past its tag; the pushed_at movement to 2026-12-17 is side branches; the push date refreshed to 2026-12-17.
 
 ## See also
 

@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-17
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
 # 57 most recent digest lines here (243 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-15 | memory | a latest-release read can go stale within the same run: the batched state fetch read v0.60.849.0 as gbrain's newest release and the rotation's release-list read minutes later found v0.60.850.0 and v0.60.851.0 published, so a volatile pass re-reads the releases list for any member whose train moves daily before recording its lead | extends the 2026-12-11 and 2026-12-13 releases-endpoint lines"

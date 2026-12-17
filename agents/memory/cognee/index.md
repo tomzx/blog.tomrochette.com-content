@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-16, and v1.6.14 (December 16) the latest stable release with PyPI in sync at 1.6.14 (re-verified 2026-12-16).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-17, and v1.6.15 (December 16) the latest stable release with PyPI in sync at 1.6.15 (re-verified 2026-12-17).
 
 v1.6.13 (December 13, PyPI in sync at 1.6.13 as of 2026-12-14) is the largest cut in the line's recent history, 23 features, 87 fixes, and 26 improvements in one release: code-graph labels and metadata for repositories (SDK-793), per-call max_routed_datasets with routing to the three best datasets (SDK-2089), two new enola API routes plus an enola serve keep-alive, and the pull-request run #5341 through #7157; the cognee-mcp 0.5.13 pin that read as its one pending commit on December 15 shipped inside v1.6.14 the next day.
 v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
@@ -128,6 +128,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-14 - Recorded v1.6.13 (December 13, PyPI in sync at 1.6.13): the line's largest cut (23 features, 87 fixes, 26 improvements) with code-graph labels and metadata for repositories, per-call max_routed_datasets routing to the three best datasets, and two new enola API routes with an enola serve keep-alive; no commit after the tag; the Status lead moved to v1.6.13; the push date refreshed to 2026-12-14.
 - 2026-12-15 - Volatile re-verification: no release after v1.6.13 (PyPI in sync at 1.6.13 as of 2026-12-15); the pending batch opened with the cognee-mcp pin (cognee-mcp 0.5.13 pinned and locked to cognee 1.6.13, December 14); the push date refreshed to 2026-12-15.
 - 2026-12-16 - Recorded v1.6.14 (December 16, PyPI in sync at 1.6.14), which swallowed the cognee-mcp pin recorded as pending the day before and carries 4 features, 24 fixes, and 5 improvements (an explicit egress proxy and CA bundle for URL fetching SDK-2119, MCP session tools matching the Claude Code plugin's memory loop, lessons stored only past the quality gate SDK-2023, and enola index file-version labels SDK-2026a); the compare API shows no commit after the tag; the Status lead moved to v1.6.14; the push date refreshed to 2026-12-16.
+- 2026-12-17 - Recorded v1.6.15 (December 16, PyPI in sync at 1.6.15): 0 features, 2 fixes, and 3 improvements, the hermes plugin's README opened with what the plugin does and its Features shortened SDK-2157, and repo paths and URLs reverted off on the local server as the other plugins do SDK-2152; no commit sits past the tag; the Status lead moved to v1.6.15; the push date refreshed to 2026-12-17.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -75,6 +75,7 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 - 2026-12-12 - Volatile re-verification: no release after v0.47.0 and the default branch stays quiet since November 30 (the pushed_at movement to 2026-12-12 sits outside the default branch); the push date refreshed.
 - 2026-12-13 - Recorded v0.48.0 (December 12, the mobile companion preview with opt-in QR-paired remote control, plain-HTTP LAN transport, and a revocable per-device token, the Antigravity engine through the Antigravity CLI 1.5.27 or newer, closed-choice questions accepting only one provided option with out-of-list replies rejected without settling, the waiting-for-you marker on memory-review-parked chats, and the mobile project list's All / Needs you / Unread filter tabs with live counts); the Cautions engine count moved from four to five.
 - 2026-12-15 - Volatile re-verification: no release after v0.48.0 and the default branch quiet since the December 12 release (the pushed_at movement to 2026-12-14 is the release merge); the push date refreshed to 2026-12-14.
+- 2026-12-17 - Rotation re-verification (the first full pass since creation): every cited URL re-fetched live (the repository, the raw README, the product site, the arXiv abstract, the HN footprint scan, and the releases API citation re-verified through authenticated gh api where the anonymous fetch answered 403); no release after v0.48.0 and the default branch quiet since the December 12 release merge (the pushed_at movement to 2026-12-14 is the release merge, re-checked 2026-12-17); the site and README re-read standing (the site hero still names Claude Code, Codex, Pi, and OpenCode without the Antigravity engine v0.48.0 added, so the note's five-engine count comes from the release and README, not the site).
 
 ## See also
 
