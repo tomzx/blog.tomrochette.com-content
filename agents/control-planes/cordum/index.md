@@ -1,7 +1,7 @@
 ---
 title: Cordum
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, safety-kernel, approvals, claude-code, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Enterprise features (SSO, SCIM, advanced RBAC, SIEM export, legal hold) ship in 
 
 ## Status
 
-Active and young: 509 stars and 34 forks as of 2026-10-10, with 21 open issues and pull requests (13 issues and 8 pull requests by the search API) as of 2026-12-16 and the latest default-branch push on 2026-12-01, the repository pushed 2026-12-15 off it (after the 2026-12-09 off-branch push with the integration/next branch gone, its compare answering Not Found), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.19.0 (2026-11-29, published to PyPI and npm the same day after four months at 2.17.0).
+Active and young: 509 stars and 34 forks as of 2026-10-10, with 22 open issues and pull requests (13 issues and 9 pull requests by the search API) as of 2026-12-17 and the latest default-branch push on 2026-12-01, the repository pushed 2026-12-16 off it (after the 2026-12-15 off-branch push and the 2026-12-09 off-branch push with the integration/next branch gone, its compare answering Not Found), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.19.0 (2026-11-29, published to PyPI and npm the same day after four months at 2.17.0).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cordum-io/cordum&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for OSI-only shops, and not for anyone who needs an adopted project with ind
 - 2026-12-03 - No release past v1.3.2; the default branch pushed 2026-12-01 with integration/next collection batches 9 through 11; the counters refreshed (17 open issues as of 2026-12-03).
 - 2026-12-07 - No release past v1.3.2 and the default branch unchanged since the 2026-12-01 integration/next batch 11 commit (#609); the repository pushed 2026-12-06 off it, and the open counters moved to 18 issues and pull requests, 13 of them issues.
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and live, with the three cordum.io pages serving again after the 2026-11-27 refusal and their facts re-read unchanged (the Community and Team tier caps identical, CordClaw still marking control-plane recording as in progress with result gating on the roadmap); the CAP SDKs moved to 2.19.0 on PyPI and npm (both 2026-11-29) after four months at 2.17.0; no release past v1.3.2 and the default branch unchanged since 2026-12-01; the open counters unchanged at 19 issues and pull requests, 13 of them issues (re-read 2026-12-12).
+- 2026-12-17 - No release past v1.3.2; the default branch unchanged since the 2026-12-01 integration/next batch 11 commit (#609) with the repository pushed 2026-12-16 off it; the CAP SDK registries re-read holding at 2.19.0 on both PyPI and npm; the counters refreshed (22 open issues and pull requests, 13 of them issues and 9 of them pull requests).
 
 ## See also
 

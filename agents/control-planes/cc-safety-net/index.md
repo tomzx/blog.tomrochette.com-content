@@ -1,7 +1,7 @@
 ---
 title: CC Safety Net
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, guardrails, security, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ MIT, single-repo open source, with full documentation at ccsafetynet.com.
 
 ## Status
 
-Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 14 open issues and pull requests (9 issues and 5 pull requests by the search API) as of 2026-12-16, created 2025-12-25, pushed 2026-12-14 with the default branch's latest commit holding at 2026-12-13 (a sponsor-removal chore), and v2.9.6 (2026-12-12, heredoc bodies behind uv run options such as --locked or --project now analyzed as the interpreter's program instead of as shell text) the newest release after v2.9.5 (2026-12-11, restoring the Antigravity CLI tool calls that hook --agy-cli denied with analysis.failed-closed in conversations with no project open) the newest release after v2.9.4 (2026-12-10, a faster guard evaluation caching each filesystem path once per decision with decisions unchanged), v2.9.3 (2026-12-10, gate-gap closures: wildcard operands now judged like their literal spellings so reads like cat ~/.ssh/id_* are blocked instead of allowed, and a recursive home-path delete carrying a quote, escape, or brace after the tilde blocked, beside three false blocks fixed on PowerShell member access and interpreter heredocs), v2.9.2 (2026-12-08, two more false positives cleared: inline Node and Python code that merely names a file in backticks no longer blocked by that file's prose, and a large tool input no longer denied as a command-analysis failure), and the v2.9.1 patch of 2026-12-03, npm in step at 2.9.6).
+Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 7 open issues and no open pull requests by the search API as of 2026-12-17, created 2025-12-25, pushed 2026-12-17 with the default branch's latest commit the v2.10.0 release commit of 2026-12-17, and v2.10.0 (2026-12-17, guarding the shell commands a Claude Code skill or slash command injects while loading through the new PreSkillShellCommand hook event, with commands standard mode cannot verify denied there because no permission prompt reaches a person, and every hook and plugin now allowing a tool call when the check itself cannot reach a verdict, with `CC_SAFETY_NET_BLOCK_ON_HOOK_FAILURE=1` restoring the block, beside the Cursor failClosed fix, rule-tool shell-name declarations, and the DeepSeek Harness installer fixes) the newest release after v2.9.6 (2026-12-12, heredoc bodies behind uv run options such as --locked or --project now analyzed as the interpreter's program instead of as shell text), after v2.9.5 (2026-12-11, restoring the Antigravity CLI tool calls that hook --agy-cli denied with analysis.failed-closed in conversations with no project open), after v2.9.4 (2026-12-10, a faster guard evaluation caching each filesystem path once per decision with decisions unchanged), v2.9.3 (2026-12-10, gate-gap closures: wildcard operands now judged like their literal spellings so reads like cat ~/.ssh/id_* are blocked instead of allowed, and a recursive home-path delete carrying a quote, escape, or brace after the tilde blocked, beside three false blocks fixed on PowerShell member access and interpreter heredocs), v2.9.2 (2026-12-08, two more false positives cleared: inline Node and Python code that merely names a file in backticks no longer blocked by that file's prose, and a large tool input no longer denied as a command-analysis failure), and the v2.9.1 patch of 2026-12-03, npm in step at 2.10.0).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Actively maintained with no Hacker News help: 1,615 stars and 84 forks, with 14 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kenryu42/cc-safety-net&type=date&legend=top-left" />
 </picture>
 
-The npm package (`cc-safety-net`) is at 2.9.6 as of 2026-12-12, first published 2026-01-03 and last published 2026-12-12, so the release cadence is measured in days.
+The npm package (`cc-safety-net`) is at 2.10.0 as of 2026-12-17, first published 2026-01-03 and last published 2026-12-17, so the release cadence is measured in days.
 **A Hacker News search returns zero threads as of 2026-10-07, so ten months of growth came through npm and GitHub alone, and the missing community footprint means the security claims have no public adversarial review I could find.**
 
 ## Strengths
@@ -45,7 +45,7 @@ The npm package (`cc-safety-net`) is at 2.9.6 as of 2026-12-12, first published 
 ## Cautions
 
 - It decides before execution and contains nothing after, so it complements rather than replaces an isolation boundary, and the README says so itself.
-- Fail-open cuts both ways: a crashed or bypassed guard stops protecting silently, which is the wrong default for a threat model where the agent is adversarial rather than merely error-prone.
+- Fail-open cuts both ways: a crashed or bypassed guard stops protecting silently, which is the wrong default for a threat model where the agent is adversarial rather than merely error-prone; since v2.10.0 the allow-on-check-failure posture is the explicit default across every hook and plugin, with `CC_SAFETY_NET_BLOCK_ON_HOOK_FAILURE=1` the opt back into blocking.
 - Zero Hacker News footprint and no independent audit; the claims about parsing resistance are the project's own.
 - The npm path has its own wrinkle the README warns about: a bare `cc-safety-net` spec can resolve a stale copy from the npx cache, so the `@latest` qualifier matters.
 
@@ -93,6 +93,7 @@ Not for org-scale governance, audited enforcement, or anything where a silently 
 - 2026-12-03 - No release past v2.9.0 with npm in step at 2.9.0 (published 2026-11-28); the default branch's newest commits (2026-11-29 to 2026-12-01) are README changes leading the Quick start with the agent install prompt and adding sponsor lines, with the 2026-12-03 repository push landing off main; the stale npm figure in What it is moved from 2.8.3 to 2.9.0, and the counters refreshed (5 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - No release past v2.9.1 and the default branch unchanged since the 2026-12-03 release commit; the repository pushed 2026-12-07 off it, and the open counters moved to 12 issues and pull requests, 9 of them issues.
 - 2026-12-10 - Release train moved to v2.9.3 (2026-12-10) with npm in step: the gate's wildcard and tilde evasion gaps closed (wildcard operands judged like their literal spellings, quoted home-path deletes blocked) beside three false-block fixes; the counters refreshed (4 open issues, no open pull requests).
+- 2026-12-17 - Release train moved to v2.10.0 (2026-12-17) with npm in step: a new PreSkillShellCommand hook event guards the shell commands a Claude Code skill or slash command injects while loading (Claude Code 2.1.332 or later, unverifiable commands denied on the event), and hook and plugin failures now allow the tool call with a stderr notice instead of blocking, with `CC_SAFETY_NET_BLOCK_ON_HOOK_FAILURE=1` restoring the block, recorded under Cautions; this run's full rotation re-verification re-fetched every cited URL, all live (the README's sixteen-host install table unchanged, the docs site, the npm registry, and the zero-thread HN search); the counters refreshed (7 open issues, no open pull requests).
 
 ## See also
 

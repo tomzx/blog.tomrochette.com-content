@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 63 open issues and pull requests (38 issues and 25 pull requests by the search API) as of 2026-12-16 and the last default-branch push on 2026-12-11 (the v0.1.148 candidate line running to rc.10 on the default branch; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI holding at 0.1.147 as of 2026-12-15), the repository pushed 2026-12-16 off the default branch, created 2025-11-05 (the company organization in March 2025).
+Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 62 open issues and pull requests (38 issues and 24 pull requests by the search API) as of 2026-12-17 and the last default-branch push on 2026-12-17 (the v0.1.148 candidate line running to rc.32; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI verified holding at 0.1.147 as of 2026-12-17), created 2025-11-05 (the company organization in March 2025).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 63 open issu
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&legend=top-left" />
 </picture>
 
-The release train left release candidates on 2026-10-24: v0.1.143 is the first stable tag and PyPI published agentfield 0.1.143 the same day, after 0.1.142 (2026-10-19) had been its first non-rc upload and every prior tag an rc; it has since tagged v0.1.145 stable (2026-10-27, PyPI in step), kept the candidate line running through v0.1.146-rc.39, then tagged v0.1.146 stable (2026-11-18, PyPI publishing 0.1.146 the same day) before reopening the candidate line at v0.1.147-rc.1 (2026-11-19) and running it to rc.11 (2026-11-23), with PyPI holding at 0.1.146.
+The release train left release candidates on 2026-10-24: v0.1.143 is the first stable tag and PyPI published agentfield 0.1.143 the same day, after 0.1.142 (2026-10-19) had been its first non-rc upload and every prior tag an rc; it has since tagged v0.1.145 stable (2026-10-27, PyPI in step), kept the candidate line running through v0.1.146-rc.39, then tagged v0.1.146 stable (2026-11-18, PyPI publishing 0.1.146 the same day) before reopening the candidate line at v0.1.147-rc.1 (2026-11-19) and running it to rc.11 (2026-11-23), with v0.1.147 tagged stable 2026-11-27 and PyPI verified holding at 0.1.147.
 The founders are Oktay Goktas and Santosh Kumar Radha, the team behind Agnostiq (acquired by DataRobot in 2025) and Covalent, with Panache Ventures, Brightspark Ventures, and Drive Capital listed as partners, so this is a funded company's open-source product rather than a weekend project.
 **The community footprint is thin for the star count: a Hacker News search returns zero relevant threads, and the one independent writeup I found is a single Medium post, so the adoption evidence is the star count, the contributor count, and the vendor's own case studies (a 10,000-branch deep-research fan-out, a 250-agent security audit, both self-reported) rather than public technical debate.**
 
@@ -94,6 +94,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-12-03 - No release past v0.1.147; the default branch pushed 2026-12-02 with README changes repositioning the product as digital AI workers a company owns, a simpler architecture image, and a new product film; the counters refreshed (58 open issues as of 2026-12-03).
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live except the Medium writeup's standing 403 wall (citation stands, last read through a search excerpt); the train holding at v0.1.147 stable with the candidate line at rc.8 and PyPI verified in step at 0.1.147; the counters listed by type for the first time (38 open issues and 17 open pull requests as of 2026-12-10, against the 63 combined figure the earlier reads wrote as issues); no drift beyond the counters.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the GitHub API endpoints and the Medium write-up 403 to scripted fetches again); the tag line holding at v0.1.148-rc.10 with PyPI verified at 0.1.147 as of 2026-12-15, the push counter at 2026-12-11, and the counters unchanged (59 open issues and pull requests, 38 of them issues); no drift.
+- 2026-12-17 - Volatile refresh: the candidate line ran on from rc.10 to rc.32 (2026-12-17) with no new stable past v0.1.147 and PyPI verified in step; the counters refreshed (62 open issues and pull requests, 38 of them issues); the release-history line still reading PyPI at 0.1.146 corrected to the 2026-11-27 stable tag.
 
 ## See also
 

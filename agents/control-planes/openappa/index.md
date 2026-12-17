@@ -1,7 +1,7 @@
 ---
 title: OpenAPPA
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label 
 
 ## Status
 
-Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-15 (its newest commits release-workflow dependency bumps of the archestra-ai/.github actions, #1117, #1120, #1122, and #1123, after the 2026-12-14 commit bringing the usage-report tools under rules, #1106, after the 2026-12-13 fix saying only that policy refused a call when no remedy is offered, #1105, and the 2026-12-12 refactor removing unused playground components, Rust APIs, and benchmark code, #1104, after the 2026-12-11 fixes stopping a reviewer report of a narrowing the agent accepts, #1103, persisting body-detached view checkpoints in PostgreSQL, #1101, and failing a recipient check over an audience level nothing can answer instead of an unrecorded integrity denial, #1099, and the 2026-12-10 runtime fix avoiding full history replay on long tool sessions, #1097), with 36 open issues and pull requests (7 issues and 29 pull requests by the search API) as of 2026-12-16, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
+Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-16 (its newest commits the engine fix judging a declaration's currency in the menu where the decision lands, #1126, beside refuting an unanswerable recipient check at once and blocking an unconfigured audience argument, after the 2026-12-15 replay fix keeping recorded decisions instead of deciding them again, #1125, and the release-workflow dependency bumps of the archestra-ai/.github actions, #1117, #1120, #1122, and #1123, after the 2026-12-14 commit bringing the usage-report tools under rules, #1106, after the 2026-12-13 fix saying only that policy refused a call when no remedy is offered, #1105, and the 2026-12-12 refactor removing unused playground components, Rust APIs, and benchmark code, #1104, after the 2026-12-11 fixes stopping a reviewer report of a narrowing the agent accepts, #1103, persisting body-detached view checkpoints in PostgreSQL, #1101, and failing a recipient check over an audience level nothing can answer instead of an unrecorded integrity denial, #1099, and the 2026-12-10 runtime fix avoiding full history replay on long tool sessions, #1097), with 33 open issues and pull requests (7 issues and 26 pull requests by the search API) as of 2026-12-17, the release train moving to v0.49.0 (2026-12-04, bringing the resource permission tools under rules and adding a structural analysis of a policy change, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for teams that need budgets, org models, or fleet approvals, because OpenAPP
 - 2026-12-03 - No release past v0.48.0; the default branch pushed 2026-12-01 and 2026-12-02 with dependency bumps (the coupled Rig crates to 0.47.1, rusqlite, semver, and node-forge); the counters refreshed (33 open issues and pull requests as of 2026-12-03).
 - 2026-12-07 - No release past v0.49.0; the default branch pushed 2026-12-06 with the Issue Triage agent's CI start (#1072), the repository pushed 2026-12-07 off it, and the open counters moved to 36 issues and pull requests, 7 of them issues.
 - 2026-12-11 - No release past v0.49.0; the default branch pushed 2026-12-10 with a runtime fix avoiding full history replay on long tool sessions (#1097); the counters hold at 37 open issues and pull requests, 7 of them issues.
+- 2026-12-17 - Full rotation re-verification: every cited URL re-fetched and live (the three openappa.com pages serving through the www redirect, the arXiv abstract, the releases API read through `gh`, and the HN thread's item page 419 to the scripted fetch with its Algolia item API answering 200, the standing wall); no release past v0.49.0 with the default branch pushed 2026-12-16 (the #1126 engine fix judging a declaration's currency where the decision lands beside the unanswerable-recipient and unconfigured-audience refusals, after the 2026-12-15 replay fix #1125); the counters refreshed (33 open issues and pull requests, 7 of them issues and 26 of them pull requests).
 
 ## See also
 
