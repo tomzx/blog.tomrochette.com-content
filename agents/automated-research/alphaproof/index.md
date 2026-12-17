@@ -1,7 +1,7 @@
 ---
 title: AlphaProof
 created: 2026-09-13
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deepmind, mathematics, formal-verification]
 readability: 3
@@ -80,6 +80,7 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 - 2026-11-24 - Rotation re-verification: all eight references re-fetched and live with no drift in the nexus-results repository; recorded AlphaProof Code (November 10, 2026), the lineage's move into software verification, with the libsignal machine-code proofs, their size and scope, the open-sourced Lean development, the bug-reintroduction check, and the specification-as-trusted-base caution, and moved the pricing and bottom-line lines with it.
 - 2026-12-09 - Rotation re-verification, triggered by a cited-subsystem signal: all references re-fetched and live, and recorded code-verification's v0.3.0 release (published 2026-12-07 19:36 UTC, its commit exported December 4): the `libsignal-cli keygen` verification end to end, the 31 ELF-direct bug-injection disproofs, and the AArch64 semantics upgraded to the AtomSep proof library on Lean 4.35 with about 4,000 trusted lines removed, the GitHub license still NOASSERTION.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live, and code-verification's v0.4.0 release recorded (published December 9 23:18 UTC, hours after that day's verification read v0.3.0): the TCB headline promotions, the Mathlib-backed companion specs, the 42 bug-injection disproofs on actual ELF binaries, the Word-RAM post-quantum HNDL closure, and the arm64-semantics v0.80.0 upgrade, license still NOASSERTION.
+- 2026-12-17 - Rotation re-verification: every cited URL re-fetched, all live, no drift; code-verification's v0.4.0 (published December 9) re-read as the latest release.
 
 ## See also
 

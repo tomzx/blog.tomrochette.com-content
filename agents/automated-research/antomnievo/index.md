@@ -1,7 +1,7 @@
 ---
 title: AntOmniEvo
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
 readability: 3
@@ -28,6 +28,7 @@ Active: 1,242 stars and 129 forks as of 2026-12-05, created 2026-09-15, 112 comm
 The December 2-8 batch, the first default-branch work since November 17, adds a context-strategy optimization experiment pipeline (ctxopt: a 5-key surface with MAP-Elites direction control, refined to a 3-key search space with cost-base modes, per-candidate synthetic versions, parallel rollouts with capped total concurrency, compaction summaries read from End rows instead of requiring Start pairs, and bin, timeout, and evaluation fixes) and hardens the RAG pipeline example (anti-overfit guards, retrieval-test CLI alignment, and pipeline configuration, pull requests #35 and #36).
 The December 9-11 batch follows: the version bumped 0.1.4 to 0.1.5 in a release chore that left no tag or GitHub release (December 9), and documentation landed through three pull requests, a usage guide on viewing and using AntOmniEvo (#37), the internal main synced to origin (#38), and a corrected multi-model labeling example (#40).
 The December 12-13 batch lands on main through two pull requests: #41 (merged December 12 18:05 UTC) brings the seed-roots elimination at the MAP-Elites bootstrap beside the ctxopt train, whose rollout total concurrency is raised to 20 now that the ReadError storm is root-caused, and #42 (December 13 16:42 UTC) stops ignoring the config directory; the repository's 2026-12-14 pushed_at carries no default-branch commit behind it in the events API (read 2026-12-14).
+The December 15-16 batch lands on main through pull request #43 (merged December 16), the low-code context-engineering line: the ctxopt cost over-line raised to ¥120 with a 0.5 cost weight and the map enlarged to 6x2, shared GENERAL_ARTIFACT_CONSTRAINTS with a general-purpose tunable schema, and the ctxopt policy guidance and rollout handling refined on December 15; the default-branch count moved from 112 to 116, still without a tag or release.
 The 2026-12-06 push pair, a commit pushed to main and restored to the November 17 head about a minute later, left no commit behind (events API, read 2026-12-07).
 Six contributors appear in the list, jacklv111 holding 59 of the commits.
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
@@ -79,6 +80,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 
 - 2026-12-11 - Volatile re-verification: recorded the December 9-11 batch (the 0.1.4 to 0.1.5 release-chore bump that left no tag or GitHub release, and three documentation pull requests: the usage guide, the internal-main sync, and the corrected multi-model labeling example), the push date moved to December 11, the default-branch commit count restated at 103 from September 15.
 - 2026-12-14 - Volatile re-verification: recorded the December 12-13 batch (pull request #41's MAP-Elites seed-roots elimination with the ctxopt rollout total concurrency raised to 20 after the ReadError storm was root-caused, and pull request #42's config directory no longer ignored), the commit count moved from 103 to 112, the push date to December 13, the 2026-12-14 pushed_at traced through the events API as carrying no default-branch commit, and the companion datasets repository re-read at pushed 2026-12-07.
+- 2026-12-17 - Volatile re-verification: recorded the December 15-16 batch (pull request #43's low-code context-engineering merge: the ctxopt cost over-line at ¥120 with a 0.5 cost weight, the 6x2 map, shared GENERAL_ARTIFACT_CONSTRAINTS with a general-purpose tunable schema, and the policy-guidance and rollout-handling refinements), the commit count moved from 112 to 116 and the push date to December 16, still no tag or release.
 
 ## See also
 
@@ -91,6 +93,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 ## References
 
 - https://api.github.com/repos/ant-research/AntOmniEvo/commits?since=2026-12-08T00:00:00Z&per_page=20 - the December 9-11 batch behind this refresh (fetched 200 through the authenticated API, 2026-12-11)
+- https://api.github.com/repos/ant-research/AntOmniEvo/commits?since=2026-12-14T00:00:00Z&per_page=20 - the December 15-16 batch behind this refresh, the merges of pull request #43 (fetched 200 through the authenticated API, 2026-12-17)
 
 - https://api.github.com/repos/ant-research/AntOmniEvo - repository: 1,242 stars, 129 forks, 1 open issue, created 2026-09-15, pushed 2026-12-06 (a main push restored to the 2026-11-17 head the same minute, see the events line), Apache-2.0, Python, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/ant-research/AntOmniEvo/readme - the README: the division of labor, the tunable artifact forms, the skills and docs tables, the paper link, and the license (fetched 200 through the authenticated API, 2026-12-05)

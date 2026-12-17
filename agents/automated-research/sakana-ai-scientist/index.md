@@ -1,7 +1,7 @@
 ---
 title: Sakana AI Scientist
 created: 2026-10-11
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, sakana-ai, paper-generation, open-source]
 readability: 3
@@ -80,6 +80,7 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - 2026-11-24 - Rotation re-verification: all ten references re-fetched and live, with v1 and v2 still dormant since 2025-12-19; recorded v3's November 16-20 wave (61 commits, unreleased): the setup-task and run-campaign agent skills, native runs of harness-evaluated GPU tasks, the evaluator replay check and draft resume, shared writing-style rules for the paper prompts, and the review model moving from the retired o4-mini to gpt-5.6-terra.
 - 2026-12-10 - Rotation re-verification: all ten references re-fetched and live; recorded the lineage waking on December 9, 2026: v1 and v2 each landed their first commits since 2025-12-19 (the chktex shell-injection fix, v2 pull request #139 and v1 pull request #258), and v3's December 9 wave added 26 unreleased commits (sandbox deliverable contracts and hardening, expanded secret redaction, external-review alias fixes, and five merged pull requests), with v3's push date moved to December 9.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; recorded v3's December 10 test commit landing 21:43 UTC, one commit past the December 9 wave the same day's reading had covered (push date moved to December 10), with v1 and v2 still ending at the December 9 chktex merges.
+- 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; v3 still ends at the December 10 test fix, v1 and v2 at the December 9 chktex merges, and the v3 README's loop description re-read unchanged.
 
 ## See also
 
