@@ -1,7 +1,7 @@
 ---
 title: Task Master
 created: 2026-08-27
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, task-management, task-tracking, mcp]
 readability: 3
@@ -23,7 +23,7 @@ Since the commercialization it is also "Taskmaster", a Hamster product (Wheel Go
 ## Status
 
 Open-source repo quiet, commercial product alive, usage still enormous.
-28,222 stars as of 2026-10-14 and 2,645 forks as of 2026-12-16 (the largest raw numbers in this category), but main has been quiet since its newest commit of 2026-04-23 (the pushed_at reads of 2026-12-02 and 2026-12-15 landed off main) and the last release (0.43.1) on 2026-03-31, while npm read 54,229 downloads over the trailing month to 2026-12-15.
+28,222 stars as of 2026-10-14 and 2,647 forks as of 2026-12-17 (the largest raw numbers in this category), but main has been quiet since its newest commit of 2026-04-23 (the pushed_at reads of 2026-12-02 and 2026-12-15 landed off main) and the last release (0.43.1) on 2026-03-31, while npm read 54,661 downloads over the trailing month to 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eyaltoledano/claude-task-master&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ For new setups, the choice is beads for multi-agent state or Backlog.md for huma
 - 2026-12-09 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, LICENSE, both Hamster pages, docs, npm): all claims confirmed, the repo still quiet since April 2026 (main's newest commit 2026-04-23), 0.43.1 still the newest release, the Commons Clause license unchanged, Hamster's tiers unchanged (Free $0 with 10 briefs a month, one team, and one repository, Team $40 per creator per month or $400 a year, Enterprise $200), the product page's MIT-licensed claim unchanged, and npm read 61,026 downloads over the trailing month to 2026-12-08.
 - 2026-12-12 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, LICENSE, both Hamster pages, docs, npm): all claims confirmed, the repo still quiet since April 2026 (main's newest commit 2026-04-23, pushed_at still reading 2026-12-02 off main), 0.43.1 still the newest release, the Commons Clause license unchanged, Hamster's tiers unchanged (Free $0, Team $40 per creator per month or $400 a year, Enterprise $200), the product page's "Open source. Always." and "Taskmaster is MIT licensed" claims unchanged, and npm eased to 55,184 downloads over the trailing month to 2026-12-11.
 - 2026-12-16 - Resolved the dead Hamster product page (the /research/taskmaster path went 404 in Hamster's pivot of tryhamster.com to Hamster OSS; the "Open source. Always." MIT-licensed claim survives in the 2026-10-18 archive), recorded Hamster's instance pricing replacing the creator tiers (Micro $9/mo through Large $519/mo with usage add-ons), and refreshed counts (2,645 forks, pushed_at 2026-12-15 off main with main still at 2026-04-23, 0.43.1 still the newest release, npm 54,229 downloads over the trailing month to 2026-12-15).
+- 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, the LICENSE re-read with its MIT text and Commons Clause intact, the Hamster pricing page with its instance plans unchanged, the 2026-10-18 archive still carrying the Open-source-Always and MIT-licensed claims, docs, npm): all claims confirmed, the repo still quiet since April 2026 (main's newest commit 2026-04-23, pushed_at still 2026-12-15 off main), 0.43.1 still the newest release, and counts refreshed (2,647 forks, npm 54,661 downloads over the trailing month to 2026-12-16).
 
 ## See also
 
@@ -102,10 +103,10 @@ For new setups, the choice is beads for multi-agent state or Backlog.md for huma
 ## References
 
 - https://github.com/eyaltoledano/claude-task-master - README and the Hamster product links
-- https://api.github.com/repos/eyaltoledano/claude-task-master - stars, forks, quiet push dates as of 2026-12-16
+- https://api.github.com/repos/eyaltoledano/claude-task-master - stars, forks, quiet push dates as of 2026-12-17
 - https://github.com/eyaltoledano/claude-task-master/releases - v0.43.1, 2026-03-31, the last release, re-confirmed 2026-11-13
 - https://github.com/eyaltoledano/claude-task-master/blob/main/LICENSE - the Task Master License read 2026-12-02: the MIT License text under a 2025 Eyal Toledano and Ralph Khreish copyright, then the Commons Clause License Condition v1.0 withholding the right to Sell the software, which GitHub reports as no SPDX assertion <!-- preflight-license: unknown -->
 - https://tryhamster.com/pricing - Hamster OSS instance plans (Micro $9/mo to Large $519/mo with usage pricing) as of 2026-12-16; carried the creator tiers from 2026-09-18, re-verified unchanged 2026-10-07 and 2026-11-13
 - https://web.archive.org/web/20261018083456/https://tryhamster.com/research/taskmaster - the archived Taskmaster product page (the live /research/taskmaster path went 404 by 2026-12-16), carrying the "Open source. Always." and "Taskmaster is MIT licensed" claims, fetched 2026-12-16
 - https://docs.task-master.dev/ - the documentation, still live, re-fetched 2026-11-13
-- https://api.npmjs.org/downloads/point/2026-11-16:2026-12-15/task-master-ai - 54,229 downloads over the trailing month to 2026-12-15 (read 55,184 to 2026-12-11 the run before)
+- https://api.npmjs.org/downloads/point/2026-11-17:2026-12-16/task-master-ai - 54,661 downloads over the trailing month to 2026-12-16 (read 54,229 to 2026-12-15 the run before)

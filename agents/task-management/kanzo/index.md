@@ -1,7 +1,7 @@
 ---
 title: Kanzo
 created: 2026-11-08
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, mcp, rust, open-source]
 readability: 3
@@ -25,11 +25,11 @@ Emanuele Micheletti (the emanuele-em identity) maintains it, with GitHub-signed 
 ## Status
 
 Active and six weeks old at record speed.
-As of 2026-12-15: 1,105 stars (fetched 2026-11-08), 146 forks, 5 open issues (9 open issues and pull requests by the repository API), created 2026-10-25, pushed 2026-12-14 off main with main's newest commit still 2026-12-11, and v0.4.3 (2026-11-29) the newest of a release train that began with v0.2.1 on 2026-10-27.
+As of 2026-12-17: 1,105 stars (fetched 2026-11-08), 147 forks, 7 open issues (11 open issues and pull requests by the repository API), created 2026-10-25, pushed 2026-12-16 on main, and v0.4.3 (2026-11-29) the newest of a release train that began with v0.2.1 on 2026-10-27.
 v0.3.0 (2026-11-01) added the live board sharing, a native Windows build, and the Human handoff, where an agent marks a task Human over MCP and leaves it alone; v0.4.0 (2026-11-06) added waits-on dependencies (`next_task` skips a card until its blockers are `done`, a card in `review` still blocks), multi-select and a list view on the board, and a Chinese UI; v0.4.1 (2026-11-07) lets agents switch to a new Kanzo version at their next call without reconnecting and restarts the board on update within seconds.
 v0.4.2 (2026-11-11) was the first community-contribution release: three outside contributors fixed the Windows updater always failing, agent tools going silent after an update when a call had been cancelled or the client never sent `initialize` (MCP 2026-07-28 clients), `kanzo export` quietly writing its own old board on a computer joined to another board, and the board shrinking under a browser extension's empty element.
 v0.4.3 (2026-11-29) shipped the community work main had carried since v0.4.2: task priorities P0 to P3 set on the board and over MCP, desktop notifications when an agent escalates a task, an `update_task` call that changes a task's status and leaves its handoff comment in one go or hands the task back with `escalated: true`, agent-side moves of a task to another project, a joined computer showing both boards in its sidebar and its own board still working while the shared one is off, `GET /api/events` reporting board changes as they happen, a `hosts` setting in `config.toml` for reverse proxies such as `tailscale serve` or Caddy, light, dark, and system board themes, a project picked from the board's own menu, a sandboxed-frame build, and a Homebrew install that leaves updating to `brew upgrade kanzo`, plus the fix for the x64 Linux release crashing with an illegal instruction on CPUs without AVX2.
-Main has moved thirty-seven commits since v0.4.3 as of 2026-12-15, the newest still on 2026-12-11: a project with no open tasks can be archived from the board and restored later (agents' `list_projects` leaves an archived project out until it has an open task again), Homebrew installs it on macOS and Linux, a project's open task counts are read from an index, the board can be served from a path behind a proxy, the repository carries a GitHub Sponsors funding link, and the same index now also serves a project's newest done tasks as they pile up, so the board stops rescanning them on every read, joined by a 2026-12-10 and 2026-12-11 wave: a closed column (a task closes without deleting it and the column shows on the board), `kanzo connect` wiring every installed agent in one go, `kanzo add` creating a task from the terminal, a task startable from any column's header, headless sync documented for a server with no browser, and a taken-by line (the board shows who took a task that is in doing, a task is taken by the client's name alone, and the card shows its age).
+Main has moved forty-one commits since v0.4.3 as of 2026-12-17, the newest on 2026-12-16: a project with no open tasks can be archived from the board and restored later (agents' `list_projects` leaves an archived project out until it has an open task again), Homebrew installs it on macOS and Linux, a project's open task counts are read from an index, the board can be served from a path behind a proxy, the repository carries a GitHub Sponsors funding link, and the same index now also serves a project's newest done tasks as they pile up, so the board stops rescanning them on every read, joined by a 2026-12-10 and 2026-12-11 wave: a closed column (a task closes without deleting it and the column shows on the board), `kanzo connect` wiring every installed agent in one go, `kanzo add` creating a task from the terminal, a task startable from any column's header, headless sync documented for a server with no browser, and a taken-by line (the board shows who took a task that is in doing, a task is taken by the client's name alone, and the card shows its age), joined by a community pull request documenting the board's read behavior and a crates.io dependency-bump wave merged on 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=emanuele-em/kanzo&type=date&theme=dark&legend=top-left" />
@@ -37,7 +37,7 @@ Main has moved thirty-seven commits since v0.4.3 as of 2026-12-15, the newest st
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=emanuele-em/kanzo&type=date&legend=top-left" />
 </picture>
 
-An HN search returns zero story hits about the project as of 2026-12-15 (the hits are fuzzy matches on unrelated Kanboard, Kanopy, and Kaneo projects), and the crates.io package shows 351 total downloads as of 2026-12-15, so adoption evidence is the repository curve alone: 1,105 stars in a fortnight is the fastest start this category has recorded, and it is entirely unaudited by independent discussion.
+An HN search returns zero story hits about the project as of 2026-12-15 (the hits are fuzzy matches on unrelated Kanboard, Kanopy, and Kaneo projects), and the crates.io package shows 355 total downloads as of 2026-12-17, so adoption evidence is the repository curve alone: 1,105 stars in a fortnight is the fastest start this category has recorded, and it is entirely unaudited by independent discussion.
 
 ## Strengths
 
@@ -84,6 +84,7 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 - 2026-12-10 - Refreshed the unreleased-work claim from the compare API (nineteen commits since v0.4.3 as of 2026-12-10, three more on 2026-12-09 reading a project's newest done tasks through its index) and refreshed counts (143 forks, 7 open issues and 15 open issues and pull requests, pushed 2026-12-10 off main with main's newest commit 2026-12-09); v0.4.3 still the newest release.
 - 2026-12-11 - Raised the unreleased count past v0.4.3 to 37 commits (closed column, kanzo connect, kanzo add, taken-by).
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (README, API, releases, CHANGELOG, mcp.rs, crates.io, the HN search still at zero story hits): main's 37 commits past v0.4.3 unchanged with the 2026-12-14 push landing off main (main's newest commit still 2026-12-11) and counts refreshed (146 forks, 5 open issues and 9 open issues and pull requests, crates.io at 351 total downloads); v0.4.3 still the newest release.
+- 2026-12-17 - Raised the unreleased count past v0.4.3 to 41 commits (a community pull request documenting the board's read behavior and a crates.io dependency-bump wave merged on 2026-12-16, with main active again) and refreshed counts (147 forks, 7 open issues and 11 open issues and pull requests, pushed 2026-12-16 on main, crates.io at 355 total downloads); v0.4.3 still the newest release.
 
 ## See also
 
@@ -95,9 +96,9 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 ## References
 
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/README.md - the surfaces, sharing and sync models, waits-on rules, performance table, and license (fetched 2026-11-08, re-fetched 2026-12-15)
-- https://api.github.com/repos/emanuele-em/kanzo - stars, forks, dates, AGPL-3.0 as of 2026-12-15
+- https://api.github.com/repos/emanuele-em/kanzo - stars, forks, dates, AGPL-3.0 as of 2026-12-17
 - https://api.github.com/repos/emanuele-em/kanzo/releases - the v0.2.1 (2026-10-27) through v0.4.3 (2026-11-29) release train, with the v0.3.0, v0.4.0, and v0.4.3 feature notes, re-fetched 2026-12-15
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/CHANGELOG.md - the v0.4.1 notes: agent self-update, the board restart, markdown tables
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/src/mcp.rs - the ten-tool MCP surface, the next_task handout-by-move, and comment authorship defaults
-- https://crates.io/api/v1/crates/kanzo - the cargo package: 351 total downloads, created 2026-10-26, newest version 0.4.3 as of 2026-12-15
+- https://crates.io/api/v1/crates/kanzo - the cargo package: 355 total downloads, created 2026-10-26, newest version 0.4.3 as of 2026-12-17
 - https://hn.algolia.com/api/v1/search?query=kanzo&tags=story - zero story hits as of 2026-12-15, the missing independent footprint

@@ -1,7 +1,7 @@
 ---
 title: AI Dev Tasks
 created: 2026-10-08
-updated: 2026-12-13
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, prd, prompt-pack, open-source, dormant]
 readability: 3
@@ -24,7 +24,7 @@ It is maintained by the snarktank identity under Apache-2.0, with 65 commits in 
 ## Status
 
 Dormant.
-As of 2026-12-13: 7,799 stars (as of 2026-10-14), 1,692 forks, 10 open issues and pull requests, created 2025-04-19, last push 2025-11-05 (over a year without a push), no release or tag ever published, Apache-2.0 throughout.
+As of 2026-12-17: 7,799 stars (as of 2026-10-14), 1,691 forks, 10 open issues and pull requests, created 2025-04-19, last push 2025-11-05 (over a year without a push), no release or tag ever published, Apache-2.0 throughout.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=snarktank/ai-dev-tasks&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ My disagreeable claim: ai-dev-tasks was never a tool at all, and its 7.8k stars 
 - 2026-12-08 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05 (one year to the day), no release or tag ever, and counts refreshed (1,696 forks).
 - 2026-12-11 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,692 forks, four fewer than the last read).
 - 2026-12-13 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,692 forks), with the story search's single hit an unrelated status app and no story about the project.
+- 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (repository API, README, both prompt files re-read unchanged at 81 and 70 lines, the podcast link, the HN story search still returning only the unrelated status-app hit); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,691 forks).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Veritas Kanban
 created: 2026-10-11
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, governance, local-first, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Around the board: subtasks, bidirectional depends_on and blocks dependencies wit
 ## Status
 
 **Active, six versions deep in one year, single-maintainer.**
-840 stars as of 2026-10-14 (GitHub API), 98 forks, and 16 open issues and pull requests (6 issues by the search API, the maintainer's filed backlog closed down from 28) with main active again on the v6.3.1 and v6.4.0 release day of 2026-12-12 after the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, and 2026-12-10 pushes had landed off main, with the 2026-12-14 push landing off main too (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback), as of 2026-12-15, created 2026-01-26.
+840 stars as of 2026-10-14 (GitHub API), 97 forks, and 29 open issues and pull requests (18 issues by the search API, the maintainer's filed backlog closed down from 28) with main active again on the v6.3.1 and v6.4.0 release day of 2026-12-12 after the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, and 2026-12-10 pushes had landed off main, with the 2026-12-14 and 2026-12-16 pushes landing off main too (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback), as of 2026-12-17, created 2026-01-26.
 The main branch went quiet after the v6.2.1 release commit while side branches carried the work (2026-10-21), then resumed landing on 2026-10-23 with fixes for MCP tools using non-canonical task priorities, unparseable GitHub config JSON output, unbounded API body consumption, and desktop shutdown escalation.
 The newest tagged release is v6.4.0 (2026-12-12), which limits bulk actions to the tasks the current filters show, checks a SQLite import before replacing data, and flags when token costs are unknown, with the REST API still at v1 and no schema change from v6.3.1; v6.3.1 (2026-12-12) preserved task review history across storage backends and made interrupted restores recoverable, both landing after a v6.3.0 (2026-10-25) that added optional ChatGPT identity sign-in (a verified OpenAI identity linked to an existing user over a PKCE flow) and an opt-in OrcaRouter profile for Codex CLI, and completed the repository audit backlog; the dependency model landed in v3.3.0, team rosters in v5.2, and the run-scoped tool control plane in v6, all inside the project's first year.
 Main carries only the v6.4.0 release merge and its verified-downloads-and-Homebrew readback past the tag, all dated 2026-12-12.
@@ -86,6 +86,7 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - 2026-12-10 - Refreshed counts (97 forks, 39 open issues and pull requests, 28 issues by the search API, pushed 2026-12-10 off main with main's newest commit still the v6.3.0 day of 2026-10-25); v6.3.0 still the newest tagged release.
 - 2026-12-13 - Rotation re-verification with every cited URL re-fetched live (repository page, README, FEATURES.md, SETUP-PATHS.md, releases, the HN search still at zero story hits); recorded v6.3.1 and v6.4.0 (both 2026-12-12, the first releases in two months: review history preserved across storage backends with interrupted restores recoverable, bulk actions limited to visible tasks, SQLite imports checked before replacing data, and unknown token costs flagged) with main active again on the release day, and refreshed counts (98 forks, 16 open issues and pull requests, 6 issues by the search API, pushed 2026-12-12); v6.4.0 now the newest tagged release.
 - 2026-12-15 - Recorded the 2026-12-14 push landing off main (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback) with counts unchanged (98 forks, 16 open issues and pull requests, 6 issues by the search API); v6.4.0 still the newest release.
+- 2026-12-17 - Refreshed counts (97 forks, 29 open issues and pull requests, 18 issues by the search API, the backlog climbing again) with the 2026-12-16 push confirmed landing off main (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback); v6.4.0 still the newest release.
 
 ## See also
 
