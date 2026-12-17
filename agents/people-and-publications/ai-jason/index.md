@@ -1,7 +1,7 @@
 ---
 title: AI Jason
 created: 2026-08-29
-updated: 2026-12-14
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, context-engineering, agents, practitioner, llm=glm-5.4]
 readability: 3
@@ -22,9 +22,9 @@ He is a VC-backed start-up founder who says he has shipped production AI agents 
 
 ## Status
 
-Active but quiet as of 2026-12-05.
-The channel's about page reads 236K subscribers, 103 videos, and 9,332,180 total views as of 2026-12-05, served to a browser user-agent with the hl=en parameter; the third-party stats page agrees at 236K subscribers, still 103 videos, and 9.3M total views as of December 2026.
-Uploads had run two to three a month, but the channel has published nothing since 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos"), re-confirmed as the newest RSS entry on 2026-12-14, so the quiet stretch now runs nearly twelve weeks.
+Active again after a long quiet stretch as of 2026-12-17.
+The channel's about page reads 236K subscribers, 103 videos, and 9,332,180 total views as of 2026-12-05, served to a browser user-agent with the hl=en parameter; the third-party stats page reads 236K subscribers, 104 videos, and 9.3M total views as of 2026-12-17.
+Uploads had run two to three a month, but nothing appeared between 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos") and 2026-12-14, when "SaaS is officially dead...1 prompt to make your own app stack" ended a nearly-twelve-week quiet stretch, re-confirmed as the newest RSS entry on 2026-12-17.
 The channel's RSS feed is unreliable: it 404ed on 2026-10-04, served on 2026-10-05, and 404ed again on 2026-10-21 before serving on every check since 2026-10-31, so the feed grounds the cadence when it serves and the channel's own about page grounds the counts.
 The channel is fully monetized, with past sponsors including Canva, Figma, and Vercel.
 
@@ -45,7 +45,7 @@ The channel is fully monetized, with past sponsors including Canva, Figma, and V
 ## Pricing
 
 Free to watch on YouTube.
-The AI Builder Club community is paid at $37 a month, or $24 a month on its yearly plan billed $289 annually (Save 35%, with a 1:1 mentorship session and priority tech support), as of 2026-12-14 at aibuilderclub.com, whose pricing page counts 1,281 builders, while the Skool listing the channel description links shows the same price beside a notice that the community migrated.
+The AI Builder Club community is paid at $37 a month, or $24 a month on its yearly plan billed $289 annually (Save 35%, with a 1:1 mentorship session and priority tech support), as of 2026-12-17 at aibuilderclub.com, whose pricing page counts 1,281 builders, while the Skool listing the channel description links shows the same price beside a notice that the community migrated.
 He also sells a Claude Code playbook; past sources list Canva, Figma, and Vercel as sponsors.
 
 ## Price history
@@ -92,6 +92,7 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - 2026-12-05 - Added the AI Builder Club price: $37 a month at aibuilderclub.com with 1,281 builders as of 2026-12-05, seeding the Price history table; the Skool listing the channel description links shows the same price and a notice that the community migrated.
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: the RSS feed serves and still lists the 2026-09-23 video as newest, so the quiet stretch runs nearly twelve weeks, and the third-party stats hold at 236K subscribers, 103 videos, and 9.3M views as of December 2026; the channel's about page answered with an empty body to two scripted browser-user-agent fetches this run, so its counts keep their 2026-12-05 as-of read.
 - 2026-12-14 - Added the AI Builder Club yearly tier: $24 a month billed $289 annually (Save 35%, with a 1:1 mentorship session) as of 2026-12-14, recorded in Pricing and appended to Price history; the $37 monthly price and the 1,281-builder count are unchanged.
+- 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: a new upload ended the quiet stretch, "SaaS is officially dead...1 prompt to make your own app stack" (2026-12-14, re-confirmed as the newest RSS entry this run), and the third-party stats moved to 104 videos with 236K subscribers and 9.3M views held; the about page answered empty to a scripted browser-user-agent fetch again, so its counts keep their 2026-12-05 as-of read; the five Top 5 video titles re-verified through YouTube's oEmbed endpoint; the AI Builder Club prices re-read unchanged ($37 monthly, $24/mo billed $289 annually, settled in the raw page HTML after both figures vanished from the text fetch) with 1,281 builders held.
 
 ## See also
 
@@ -106,7 +107,7 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - https://www.youtube.com/@AIJasonZ/videos - the channel's uploads tab (a direct fetch renders only a JavaScript shell, so the RSS feed grounds the cadence)
 - https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw - the channel's RSS feed, channel id resolved from the channel page's metadata on 2026-10-05; the feed flapped with 404s on 2026-10-04 and 2026-10-21, served again on 2026-10-31, on 2026-11-15, and on 2026-12-05, each time listing the 2026-09-23 video as newest
 - https://www.ai-jason.com/ - his site and email list
-- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-12-05 with 236K subscribers, still 103 videos, and 9.3M views, and its sponsor line naming Canva, Figma, and Vercel
+- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-12-17 with 236K subscribers, 104 videos, and 9.3M views, and its sponsor line naming Canva, Figma, and Vercel
 - https://offers.hubspot.com/claude-code-playbook - his product, documenting the production-agent framing and background, including his account of being a VC-backed founder with 3+ years shipping production AI agents and a former Head of Product at Relevance AI
 - https://www.aibuilderclub.com/pricing - the AI Builder Club pricing page, $37 a month with 1,281 builders as of 2026-12-05
 - https://www.skool.com/ai-builder-club/about - the Skool listing the channel description links, showing $37 a month and a notice that the community migrated to aibuilderclub.com
