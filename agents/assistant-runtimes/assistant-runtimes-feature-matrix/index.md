@@ -120,6 +120,7 @@ QwenPaw is the only column with a real offline path through its own trained smal
 - 2026-12-15 - Volatile pass: moved cells (Hermes to v1.0.4 with 56.4k open issues and its security-record count matched, Nanobot to v0.5.1, OpenWork to v0.18.80, QwenPaw to v2.3.1 stable, AstrBot to 1,400 open issues and PRs, Octop to 714 as of 2026-12-15, LangBot's as-of to 2026-12-15, PrivateGPT main last committed 2026-12-14, PicoClaw to 36 open issues as of 2026-12-15) and matching prose counts, with the stars row left at its 2026-10-14 counts.
 
 - 2026-12-16 - Volatile pass: moved cells (AstrBot to v4.30.5 stable with 1,402 open issues and PRs, LangBot to v4.12.3 stable, OpenClaw to v2026.12.12 stable as of 2026-12-15 with 10.7k open issues, OpenWork to v0.18.81), each cell matching its note's Status chain.
+- 2026-12-17 - OpenSky column added (the 2026-12-17 admission), matrix at seventeen columns, with the intro roster and ladder prose extended for it; volatile pass moved AstrBot to 1,421 open issues and PRs, Octop to 716 as of 2026-12-17, and OpenClaw to v2026.12.14 stable with 10.6k as of 2026-12-17.
 
 ## See also
 
