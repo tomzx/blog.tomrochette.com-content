@@ -1,7 +1,7 @@
 ---
 title: AgentMeasure
 created: 2026-10-16
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, audit, cli, open-source]
 readability: 3
@@ -115,6 +115,7 @@ Not for multi-harness coverage, live observation, transcript search, or anyone w
 - 2026-12-13 - Recorded v1.12.1 and v1.12.2 (both 2026-12-13, published 04:14 and 05:57 UTC: the verovo-buyer-ledger compatibility distribution's version now tracks the unified verovo release so upgrading from the legacy 1.9.0 overlapping wheel replaces the buyer_ledger files rather than leaving two distributions owning the same module, with the shared floor at ovo-lab 1.1.1 or newer and the compatibility distribution published to PyPI with isolated-environment ownership tests, 919 healthcheck and 454 buyer-ledger tests passing); PyPI moved to 1.12.2; forks and open issues unchanged at 11 each, the pushed date moved to 2026-12-13.
 - 2026-12-14 - Recorded v1.12.3 (2026-12-13, published 13:33 UTC after the morning pass: the legacy verovo-buyer-ledger 1.9.0 migration path fixed for pip 21, where one `pip install --upgrade verovo verovo-buyer-ledger` installs the new verovo first and then removes `buyer_ledger/__init__.py` while uninstalling the legacy alias, with uninstall-then-upgrade named as the supported migration, and a doctor check for incomplete installs); PyPI moved to 1.12.3; forks and open issues unchanged at 11 each, the pushed date unchanged at 2026-12-13.
 - 2026-12-15 - Recorded v1.13.0 (2026-12-15: VER-01 family task economics aggregating task execution, retry waste, human effort, and acceptance across the OVO family with non-financialized telemetry strictly separated from verified vendor invoices and the MCP telemetry import expanded to all 9 sources, and VER-02 billing-period carry-forward and period compare with automatic invalidation of expired effective-date windows or changed rate-card hashes); PyPI moved to 1.13.0; forks and open issues unchanged at 11 each, the pushed date moved to 2026-12-15.
+- 2026-12-17 - Recorded v1.14.0 (2026-12-17, published 07:00 UTC: the `ovo.execution-usage/1` execution-usage case bridge importing resource records into Verovo task-economics cases as non-financialized, with strict separation between resource telemetry, vendor invoices, product acceptance, and buyer value preserved, cross-source economic event deduplication (FIX-01), and five-bucket financial semantics (FIX-02)); PyPI moved to 1.14.0; forks unchanged at 11, open issues 11 to 10, the pushed date moved to 2026-12-17.
 
 ## See also
 

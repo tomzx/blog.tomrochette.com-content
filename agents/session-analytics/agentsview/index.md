@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Kenn Software LLC; install via curl script, Homebrew cask, desktop build
 
 ## Status
 
-Young and active: 6,094 stars (the dated baseline), 657 forks, 174 open issues and PRs re-read 2026-12-16, created 2026-02-19.
+Young and active: 6,094 stars (the dated baseline), 649 forks, 159 open issues and PRs re-read 2026-12-17, created 2026-02-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/agentsview&type=date&theme=dark&legend=top-left" />
@@ -113,6 +113,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-14 - Volatile re-verification: no release after v0.51.0 with the unreleased wave growing through 2026-12-14 (a search performance wave answering common-word and all-words content searches in seconds with the tier scan skipped for low-match words, the sidebar's first session page faster on large archives, a startup test holding the watcher until restart sync completes, and a sync fix keeping project paths for symlinked checkouts); the README's Supported Agents table re-counted at 75 rows, unchanged; forks 704 to 677, open issues and PRs 125 to 124, the pushed date moved to 2026-12-14.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.51.0 with the unreleased wave growing through 2026-12-15 (the MCP get_messages gaining a visible text mode, an API endpoint resolving a directory to its project key with filtering, local repository edits counted under their repository, session git_branch populated from checkout identity, health terminal output normalized with .git/HEAD ref parsing bounded, and sidebar and startup reads loading from the session index, beside the 12-14 search-performance wave); the docs' token-usage JSON contract re-verified still at schema version 6; the README's Supported Agents table re-counted at 75 rows, unchanged; forks 677 to 657, open issues and PRs 124 to 165, the pushed date moved to 2026-12-15.
 - 2026-12-16 - Repaired the 2026-12-15 rotation bullet's missed release and recorded v0.52.0 (2026-12-14, published 22:35 UTC, missed by that pass reading the pushed signal alone: the daemon running hosted raw capture and upload behind `[raw_sync] upload = true` with stall detection, shipping the hosted raw capture the 12-10 and 12-11 passes recorded unreleased, Granite 30M replacing Nomic as search-by-meaning's built-in model, the 12-13 and 12-14 search-performance wave, branch and model filtering across Sessions, Activity, and Usage, Claude fork provenance with a Forked From link, cross-machine Codex materialize extended to restoring from retained and directory originals, Friction Log retry links, T3 Code thread links and delegated children, Recall extraction configured from Settings, `export sessions --fields`, a default hub under `[remote]`, raw sync for Pi, Oh My Pi, OMO, StepCode, and Prime Agent, and the get_session_overview working status, compaction filters, and search_content query alias); the unreleased wave after it growing through 2026-12-16 (Grok CLI 2.x agent-host session imports beside the legacy Grok row, the usage-cache-backed hourly usage endpoint, Recall history search scoped to the current project, friction error groups exposed over HTTP and MCP, malformed quoted searches refused with 400, hooks pinned to the chosen binary, and the ClickHouse prepared-usage push fix); the README's Supported Agents table re-counted at 75 rows, unchanged with the Grok CLI 2.x import riding the existing Grok row; forks unchanged at 657, open issues and PRs 165 to 174, the pushed date moved to 2026-12-16.
+- 2026-12-17 - Volatile re-verification: no release after v0.52.0 with the unreleased wave growing through 2026-12-17 (the 12-16 commits: automated reviews excluded from hybrid history by default, Codex rollouts followed past compression at discovery, Copilot CLI subagent transcripts and usage separated, MCP recent reads listable by file with shared activity fields, by-machine usage exports split into one cell per session, partial remote imports reported as synced, deleted Grok sessions skipped in changed-path sync, dependency management moved to Bun; and the 12-17 commits: fx 0.0.15's v2 log format imported beside the v1 one, older messages loaded when scrolling up at the top of a long session, and SQLite search snippets bounded around the match); forks 657 to 649, open issues and PRs 174 to 159, the pushed date moved to 2026-12-17.
 
 ## See also
 

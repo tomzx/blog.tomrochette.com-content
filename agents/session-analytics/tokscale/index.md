@@ -1,7 +1,7 @@
 ---
 title: Tokscale
 created: 2026-10-06
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by junhoyeo, an independent developer, MIT-licensed.
 
 ## Status
 
-Young and fast: 5,656 stars, 474 forks, 69 open issues, created 2025-12-01, pushed 2026-12-16, as of 2026-12-16 (the star figure keeps its earlier fetch date, everything else refreshed this run).
+Young and fast: 5,656 stars, 473 forks, 72 open issues, created 2025-12-01, pushed 2026-12-17, as of 2026-12-17 (the star figure keeps its earlier fetch date, everything else refreshed this run).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=junhoyeo/tokscale&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live; no release after v4.25.0 and no default-branch commit after the 2026-12-08 version bump; npm latest at 4.25.0; forks 495 to 501, open issues 90 to 106, the pushed date unchanged at 2026-12-08.
 - 2026-12-14 - Recorded v4.26.0 (2026-12-14, published 03:59 UTC: the 52-week TUI Stats filter with hourly usage by source, `tokscale codex activity --thread` supplemental usage, Cursor Billing V2 sync recovering missing usage, and the Factory Cloud account-scoping, partial-resubmission, and session-scope fixes), which shipped the whole 2026-12-13 and 12-14 commit wave with nothing unreleased after it; the source table re-counted at 68 client rows, unchanged; npm latest moved to 4.26.0 with trailing-month downloads refreshed (117,527 to 155,563, window 2026-11-14 to 2026-12-13); forks 501 to 473 and open issues 106 to 82, the pushed date moved to 2026-12-14.
 - 2026-12-16 - Recorded v4.26.1 (2026-12-16, published 02:59 UTC: Grok agent-host usage.json session files parsed into the current Grok agent-host usage with mirrored snapshots reconciled and provider-reported costs kept, missing Kiro SQLite request-context readings recovered, Droid usage preserved across oversized transcript appends with date and model attribution still able to estimate on bounded samples, managed OpenCode and Antigravity session roots discovered, COPILOT_HOME respected, Antigravity plain-HTTP RPC errors preserved without a TLS retry, and pricing naming an affected model when incomplete, with @dkalinkov the first-time contributor behind the Grok parse), shipping the whole 2026-12-15 commit wave; the README client table re-counted at 68 rows, unchanged; npm latest moved to 4.26.1 with trailing-month downloads refreshed (155,563 to 157,805, window 2026-11-16 to 2026-12-15); forks 473 to 474, open issues 82 to 69, the pushed date moved to 2026-12-16.
+- 2026-12-17 - Volatile re-verification: no release after v4.26.1 (read from the per_page=100 releases feed) and no default-branch commit after the v4.26.1 bump, the 2026-12-17 push landing outside the default branch; npm latest unchanged at 4.26.1 with trailing-month downloads refreshed (157,805 to 168,190, window 2026-11-16 to 2026-12-15); the README client table re-counted at 68 rows, unchanged; forks 474 to 473, open issues 69 to 72, the pushed date moved to 2026-12-17.
 
 ## See also
 

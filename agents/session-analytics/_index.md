@@ -40,6 +40,7 @@ Tools that turn what coding agents already record into searchable history, cost 
 - [Token Monitor](token-monitor/index.md) - the live desktop usage widget across 56 named AI coding tools, with provider-limit tracking, retention archiving, and self-hosted multi-device sync.
 - [TokenTracker](tokentracker/index.md) - the local token usage, cost, and limit dashboard over the 52 tools its README detection table lists (the headline still reads 48) with native desktop apps, widgets, and a desktop pet, plus an opt-in hosted sync and leaderboard, 2,305 stars.
 - [Tokscale](tokscale/index.md) - the terminal CLI and TUI that reads 68 named agents' local usage stores into one token and cost report, with an opt-in public leaderboard.
+- [Traceroot](traceroot/index.md) - the open-core, YC-backed production tracing platform for AI agent runs, with LLM-judge detectors, clustered signals, and a background coding agent whose proposed fixes dataset evals verify, 1,675 stars.
 
 Its members are compared on shared rows in the [Session Analytics Feature Matrix](session-analytics-feature-matrix/index.md).
 
@@ -75,3 +76,4 @@ Its members are compared on shared rows in the [Session Analytics Feature Matrix
 - 2026-12-05 - Added Agent Flow.
 - 2026-12-05 - Added Agent Sessions.
 - 2026-12-05 - Added agentacct.
+- 2026-12-17 - Added Traceroot.
