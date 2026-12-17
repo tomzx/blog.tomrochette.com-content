@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -102,6 +102,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-12-15 - Volatile refresh after the 2026-12-15 push and release signals: n8n@3.7.0 (2026-12-15, the first 3.7 cut) the newest prerelease, n8n@3.6.4 (2026-12-14) publishing unflagged above n8n@3.5.8 (2026-12-14, still the newest 3.5 cut), n8n@2.50.12 (2026-12-15) and n8n@1.123.109 (2026-12-15) the newest 2.50 and 1.x cuts, with the pointer tags `v2`, `stable`, and `beta` still topping the feed; the pricing page re-verified unchanged (Starter 20 EUR, Pro 50, Business 667, the Business card still reading self-hosted only), so no price-history row; the counters refreshed (61,850 to 61,870 forks, 28,000+ to 29,000+ commits).
 
 - 2026-12-16 - Volatile refresh after the 2026-12-16 release and push signals: n8n@3.7.1 (2026-12-16) the newest prerelease above n8n@3.7.0, n8n@3.6.5 (2026-12-16) publishing unflagged above n8n@3.6.4, n8n@2.50.14 above n8n@2.50.13 (both 2026-12-16) and n8n@1.123.110 (2026-12-16) the newest 2.50 and 1.x cuts, with the pointer tags `v2`, `stable`, and `beta` still topping the feed; the counters refreshed (61,870 to 61,877 forks).
+- 2026-12-17 - Volatile refresh after the 2026-12-17 release and push signals: n8n@3.6.6 (2026-12-17) publishing unflagged above n8n@3.6.5, n8n@3.7.2 (2026-12-17) the newest prerelease above n8n@3.7.1, n8n@2.50.15 (2026-12-17) the newest 2.50 cut above n8n@2.50.14, with n8n@1.123.110 (2026-12-16) still the newest 1.x cut and the pointer tags `v2`, `stable`, and `beta` re-tagged 2026-12-17 still topping the feed; the counters refreshed (61,877 to 61,883 forks).
 ## See also
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the repo-centric execution platform
@@ -120,4 +121,4 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-12-11)
 - https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-12-11)
 - https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-12-11)
-- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-11: n8n@3.5.6 (2026-12-10) the newest 3.x cut without the prerelease flag, above n8n@3.5.5 (2026-12-09) and n8n@3.5.4 (2026-12-07), with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0 (2026-12-08), n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line; the feed's top entries now carry the moving channel-pointer tags `v2`, `stable`, and `beta` (2026-12-10); re-fetched 2026-12-13, the trains unchanged; re-fetched 2026-12-14 with the trains moved (n8n@3.5.8 the newest cut, n8n@3.6.3 the newest prerelease, n8n@2.50.11, n8n@1.123.108) and the pointer tags still topping the feed; re-fetched 2026-12-15 with the trains moved again (n8n@3.7.0 the newest prerelease, n8n@3.6.4 unflagged above n8n@3.5.8, n8n@2.50.12, n8n@1.123.109)
+- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-11: n8n@3.5.6 (2026-12-10) the newest 3.x cut without the prerelease flag, above n8n@3.5.5 (2026-12-09) and n8n@3.5.4 (2026-12-07), with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0 (2026-12-08), n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line; the feed's top entries now carry the moving channel-pointer tags `v2`, `stable`, and `beta` (2026-12-10); re-fetched 2026-12-13, the trains unchanged; re-fetched 2026-12-14 with the trains moved (n8n@3.5.8 the newest cut, n8n@3.6.3 the newest prerelease, n8n@2.50.11, n8n@1.123.108) and the pointer tags still topping the feed; re-fetched 2026-12-15 with the trains moved again (n8n@3.7.0 the newest prerelease, n8n@3.6.4 unflagged above n8n@3.5.8, n8n@2.50.12, n8n@1.123.109); re-fetched 2026-12-17 with the trains moved again (n8n@3.6.6 the newest unflagged cut above n8n@3.6.5, n8n@3.7.2 the newest prerelease, n8n@2.50.15) and the pointer tags re-tagged 2026-12-17
