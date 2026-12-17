@@ -20,6 +20,7 @@ Personal assistant runtimes outside the editor: the -claw family and its auditab
 - [Octop](octop/index.md) - Tencent Cloud's MIT multi-user self-hosted assistant: expert teams per household member, eight IM channels, ACP in both directions, 9.2k stars in three months.
 - [Open WebUI](open-webui/index.md) - the maximal self-hosted AI interface for Ollama and OpenAI-compatible backends, with the ecosystem's most consequential license story.
 - [OpenClaw](openclaw/index.md) - the self-hosted personal assistant root of the -claw family, 392k stars and the 2026 provider-restriction saga.
+- [Opensky](opensky/index.md) - the MIT desktop-control agent driven by voice or text over ChatGPT, Gemini Live, or local Ollama, the first open-source Skydive alternative to clear the category's floors.
 - [OpenWork](openwork/index.md) - the MIT-core Cowork alternative built on OpenCode, whose MCP gateway makes skills portable across agents.
 - [OpenWorker](openworker/index.md) - the Andrew Ng team's governed MIT desktop coworker for security-review tasks, sandboxed through NVIDIA OpenShell, in open beta.
 - [PicoClaw](picoclaw/index.md) - Sipeed's Go assistant on $10 RISC-V boards in 10-20MB of RAM, the category as a compile target.
@@ -47,3 +48,4 @@ Its members are compared on shared rows in the [Assistant Runtimes Feature Matri
 - 2026-10-06 - Added AstrBot.
 - 2026-10-07 - Added Octop.
 - 2026-10-30 - Added LangBot.
+- 2026-12-17 - Added Opensky.

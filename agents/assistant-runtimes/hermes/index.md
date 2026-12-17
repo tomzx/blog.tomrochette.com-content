@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-15 pushed that day with 56,427 open issues and pull requests (21,273 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-17 pushed that day with 56,920 open issues and pull requests (21,620 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,8 @@ v1.0.1 followed on 2026-12-11 (its notes dated 2026-12-10: a patch release rolli
 v1.0.2 published the same day (its notes also dated 2026-12-10: the desktop builds v1.0.1 left out, the macOS app as .dmg and .zip, the Windows installers x64, arm64, and universal, and the Linux AppImages x64 and arm64).
 v1.0.3 followed on 2026-12-12, published that evening (a patch release rolling up about 372 pull requests and 1,660 non-merge commits since v1.0.2 into a stable release for every channel: the desktop apps, the Microsoft Store app, the CLI, Docker, and Hermes Cloud, with the curated notes for the window deferred to v1.1.0 and the Windows in-app updater on v1.0.0 through v1.0.2 needing the background gateway ended by hand before it would apply, this release draining it itself).
 v1.0.4 followed on 2026-12-14 (its notes dated 2026-12-13: a patch release rolling up about 146 pull requests and 480 non-merge commits since v1.0.3 into a stable release for every channel: the desktop apps, the Microsoft Store app, the CLI, Docker, and Hermes Cloud, with the curated notes for the window again deferred to v1.1.0).
+v1.0.5 followed on 2026-12-16, published that afternoon (its notes dated 2026-12-16: a patch release rolling up 358 pull requests merged since v1.0.4 for the CLI, the desktop apps, the Microsoft Store app, Docker, and Hermes Cloud).
+v1.0.6 published the same evening, 2026-12-16 23:03 UTC (a Hermes Cloud fix where pairing could succeed while a Team Gateway left mobile push notifications disconnected and restarting the gateway did not help).
 The [52-point launch thread](https://news.ycombinator.com/item?id=48419000) landed June 2026, and a real tool ecosystem followed (a 28-point Grafana observability integration, a Fleet console for managing Dockerized Hermes agents, XMPP interop with OpenClaw, and a community gadget SDK building ESP32 voice and text devices, 302 stars as of 2026-10-07).
 **The governance record is the caution: a May 2026 thread documents Nous editing a GitHub issue to remove plagiarism claims about Hermes Agent ([issue 10232](https://github.com/NousResearch/hermes-agent/issues/10232)), so origin claims around this project deserve independent reading.**
 
@@ -120,6 +122,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-12 - Refreshed the open issue count and the last push date (v1.0.2 still the latest release).
 - 2026-12-13 - Recorded v1.0.3 (published 2026-12-12, the patch rollup of about 372 pull requests and 1,660 non-merge commits since v1.0.2 into a stable release for every distribution channel, curated notes deferred to v1.1.0, and the Windows in-app updater draining the gateway itself from this release), a chain entry the 2026-12-12 pass missed, with the open issue count and the last push date refreshed.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the official site, both HN threads, the plagiarism-edit issue, the gadget SDK, both fold READMEs and the Reformed Agent LICENSE), recorded v1.0.4 (published 2026-12-14 with notes dated 2026-12-13, the patch rollup of about 146 pull requests and 480 non-merge commits since v1.0.3 into a stable release for every distribution channel, curated notes again deferred to v1.1.0), the channel list, six-backend execution list, and learning-loop framing intact in the README, with the open issue count and the last push date refreshed.
+- 2026-12-17 - Recorded v1.0.5 and v1.0.6 (both published 2026-12-16: v1.0.5 the patch rollup of 358 pull requests since v1.0.4 for the CLI, the desktop apps, the Microsoft Store app, Docker, and Hermes Cloud, v1.0.6 the Hermes Cloud fix keeping mobile push notifications connected after a Team Gateway restart leaves them disconnected), with the open issue count and the last push date refreshed.
 
 ## See also
 
@@ -132,7 +135,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 
 - https://github.com/NousResearch/hermes-agent - README: learning loop, backends, channels, install <!-- preflight-license: unknown -->
 - https://api.github.com/repos/NousResearch/hermes-agent - stars, forks, issues as of 2026-10-10
-- https://api.github.com/repos/NousResearch/hermes-agent/releases - the date-stamped tags through v2026.9.24 (2026-09-24), then the semver line: v0.21.6 (2026-10-08, the first tag under the new stable release pipeline) through v0.23.4 (published 2026-11-24, notes dated 2026-11-23) to v0.23.5 (published 2026-11-28, notes dated 2026-11-27), then v1.0.0 (2026-12-08) with v1.0.1 beside v1.0.2 (both published 2026-12-11) through v1.0.4 (published 2026-12-14), including v0.22.0, "The Threshold Release", and v0.23.0, "The Hearth Release"
+- https://api.github.com/repos/NousResearch/hermes-agent/releases - the date-stamped tags through v2026.9.24 (2026-09-24), then the semver line: v0.21.6 (2026-10-08, the first tag under the new stable release pipeline) through v0.23.4 (published 2026-11-24, notes dated 2026-11-23) to v0.23.5 (published 2026-11-28, notes dated 2026-11-27), then v1.0.0 (2026-12-08) with v1.0.1 beside v1.0.2 (both published 2026-12-11) through v1.0.4 (published 2026-12-14) and v1.0.5 beside v1.0.6 (both published 2026-12-16), including v0.22.0, "The Threshold Release", and v0.23.0, "The Hearth Release"
 - https://api.github.com/repos/NousResearch/hermes-agent/releases/tags/v0.21.6 - the v0.21.6 release notes describing the new stable release pipeline (fetched 2026-10-10)
 - https://api.github.com/repos/NousResearch/hermes-agent/releases/tags/v1.0.0 - the v1.0.0 release notes (The Olympus Release, 2026-12-08: the Desktop and Webapp redesign, the plugin catalog near-tripled, the deferred curated notes delivered)
 - https://api.github.com/repos/NousResearch/hermes-agent/releases/tags/v0.23.6 - the v0.23.6 release notes (the plugin moves, the removed memory providers, the window's pull request count)

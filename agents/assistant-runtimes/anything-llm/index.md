@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 296 open issues and pull requests (288 of them issues) with the last push on 2026-12-15 as of 2026-12-16.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 300 open issues and pull requests (291 of them issues) with the last push on 2026-12-17 as of 2026-12-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-11 - Recorded v1.21.0 (2026-12-11: custom roles and permissions in multi-user mode beyond the Admin, Manager, and Default set), with the open issue count and the last push date refreshed.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread), v1.21.0 (2026-12-11) confirmed still the latest release and the Cloud tiers (Basic $50, Pro $99, Enterprise custom) unchanged in the page source.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, both docs pages, the pricing page, and the Show HN thread via the Algolia items API), v1.21.0 (2026-12-11) confirmed still the latest release, the launch thread read live at 368 points, the repo topics still carrying the computer-use and agent-harness terms, the docs changelog cadence intact through v1.21.0, and the Pro overview's free-tier line (Pro simply removes those daily limits) intact; the pricing page now serves a client-rendered shell to scripted fetches (no tier names or prices in the markup, no structured-data prices), so the tiers stand as of their dated reads, with the open issue count and the last push date refreshed.
+- 2026-12-17 - Refreshed the open issue count and the last push date (v1.21.0 still the latest release).
 
 ## See also
 

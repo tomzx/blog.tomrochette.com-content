@@ -1,7 +1,7 @@
 ---
 title: Open WebUI
 created: 2026-09-27
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, rag, licensing]
 readability: 3
@@ -25,7 +25,7 @@ The ecosystem now includes a native desktop app, an Open Terminal sandboxed exec
 
 ## Status
 
-Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 219 open issues and pull requests (194 of them issues) with the default branch last committed on 2026-12-07 as of 2026-12-16 and later pushes landing off it through 2026-12-16.
+Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 175 open issues and pull requests (173 of them issues) with the default branch last committed on 2026-12-07 as of 2026-12-17 and later pushes landing off it through 2026-12-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-webui/open-webui&type=date&theme=dark&legend=top-left" />
@@ -97,6 +97,7 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-13 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-07 (v0.14.0 still the latest release).
 
 - 2026-12-16 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-07 (v0.14.0 still the latest release).
+- 2026-12-17 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-07 (v0.14.0 still the latest release).
 
 ## See also
 

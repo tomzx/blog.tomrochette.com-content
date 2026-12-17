@@ -1,0 +1,86 @@
+---
+title: Opensky
+created: 2026-12-17
+updated: 2026-12-17
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, assistant-runtimes, desktop-control, voice, computer-use, open-source]
+readability: 3
+audience_notes: >
+  Engineers who want voice- or text-driven control of their own desktop (open apps, click, scroll, type)
+  and are weighing a free local-capable client against OpenAI's hosted Skydive.
+  Assumes you know what a model API key and screen-capture permissions are.
+---
+
+Opensky is an MIT-licensed, free desktop-control agent for macOS, Windows, and Linux that turns voice or text requests into clicks, scrolls, and typing across your own applications, connecting to ChatGPT through Codex, Gemini Live, OpenAI Realtime, OpenRouter, or fully local Ollama and Whisper models.
+
+**Opensky is the first member of this category's Skydive-alternative wave: a four-day-old project at 3.8k stars riding a 514-point front-page Hacker News thread, betting that desktop control should be a client you own rather than a ChatGPT plan feature.**
+
+## What it is
+
+An Electron desktop app (signed Mac and Windows installers, the Mac app also notarized) with a command bar: speak or type a request, and it opens apps, points at buttons, clicks, scrolls, and types across windows, with a per-action approval setting and the local approval checks documented in SECURITY.md.
+Model connections span ChatGPT via Codex, Gemini Live with live screen sharing, OpenAI Realtime, OpenRouter, TrustedRouter, and custom OpenAI-compatible APIs, or an offline path of Whisper speech plus local vision models (Ollama, MiniCPM Live, a Studio-loaded model), with 74 interface languages.
+It was created 2026-12-14 by GitHub user saadkamal, with 31 contributors listed in its first three days while every release tag publishes under his account, and it ships GOVERNANCE.md, ROADMAP.md, and coordinated-disclosure security text unusual for its age, beside a README comparison table against OpenAI Skydive.
+
+## Status
+
+New and explosive: 3,803 stars and 557 forks as of 2026-12-17, three days after creation on 2026-12-14, 113 open issues, pushed 2026-12-17, MIT.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=saadkamal/opensky&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=saadkamal/opensky&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=saadkamal/opensky&type=date&legend=top-left" />
+</picture>
+
+The launch ran through a 514-point, 125-comment Hacker News thread (item 50920909, opened 2026-12-16 by alfanick rather than the maker), and an independent 2026-12-15 Tokenstrom comparison of the Skydive clones recommends Opensky for Windows and Linux while measuring every clone, Opensky included, still well behind Skydive's response times.
+v0.8.0 released 2026-12-16 with signed installers, after 0.7.0 drew Windows Smart App Control blocks that the 0.8.0 signing of the native module and DLLs addresses.
+**The evidence is launch-week velocity, not durability: one release publisher, one release train at v0.8.0, and a scrutiny record one launch thread and one third-party comparison deep.**
+
+## Strengths
+
+- Desktop control as an owned client: MIT, three platforms, and an offline voice path where built-in commands need no account or API key.
+- Provider freedom unusual for the kind: cloud connections (ChatGPT, Gemini Live, Realtime, OpenRouter) and local models (Ollama, MiniCPM) behind one permission checklist.
+- Security written down early: per-action approval, input-guard and workflow tests, coordinated disclosure, and contribution-review rules in SECURITY.md.
+
+## Cautions
+
+- Four days old with every release published by one account beside 31 code contributors: 113 open issues already, and a v0.8.0-in-three-days release train that reads as pre-1.0 churn.
+- The desktop-control surface is this category's hardest trust problem: a misread click reaches your real apps, and SECURITY.md itself notes Stop cannot undo a click that already happened.
+- Cloud connections mean your screen and audio leave the machine (Gemini Live streams continuously while sharing is on), and the local alternative trades that away at 1 to 2 seconds per step per Tokenstrom's measurement.
+- The "best open-source alternative" framing is the maker's own; the independent comparison measures the whole clone field behind Skydive on latency.
+
+## Pricing
+
+Free under MIT; built-in commands and local models carry no fees.
+Cloud connections cost what the provider charges, and the README publishes an assumptions table estimating an hour of use per connection (OpenAI Realtime mini about $0.22, DeepSeek V4.1 Flash about $0.02 off-peak, Gemini Live about $0.63 to $3.08 depending on sharing time).
+
+## Compared to
+
+- OpenAI Skydive: the hosted original, ChatGPT Pro on macOS only, streaming your desktop to OpenAI's cloud since its 2026-12-14 announcement; the category's call keeps hosted desktop agents as compared-to anchors, not members.
+- Freefall: the other above-band alternative (21.9k stars as of 2026-12-17), macOS-only, held on stars-only standing pending independent coverage.
+- DeskDive: the ~17 MB Rust entry (1.6k stars as of 2026-12-17), held on the same maker-coverage line.
+
+## Bottom line
+
+**Recommended for tinkerers who want to own their desktop-control client and accept pre-1.0 risk, with the local path the interesting one.**
+Not for anyone who needs a supported or audited product, and not yet evidence of a durable project.
+
+## Changes
+
+- 2026-12-17 - Created from the cross-category handoff as the category's seventeenth member, the first Skydive-alternative to clear the category's floors (above the band on a 514-point launch thread plus an independent third-party comparison), recording the maker-framing and latency cautions beside them.
+
+## See also
+
+- [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins
+- [OpenWork](../openwork/index.md) - the Cowork-style desktop member it sits beside on the desktop
+- [Eigent](../eigent/index.md) - the other desktop member, coworker-style rather than control-style
+
+## References
+
+- https://github.com/saadkamal/opensky - repository, description, license, and adoption as of 2026-12-17 (via the API)
+- https://raw.githubusercontent.com/saadkamal/opensky/main/README.md - features, platform and model tables, the Skydive comparison, the latency and cost figures, and the maintainer framing
+- https://saadkamal.github.io/opensky/ - the project site (demos, latency write-up, FAQ)
+- https://raw.githubusercontent.com/saadkamal/opensky/main/SECURITY.md - the security and privacy stance (approval checks, input guards, coordinated disclosure)
+- https://hn.algolia.com/api/v1/search?query=opensky&tags=story&hitsPerPage=5 - the launch-thread evidence (item 50920909, 514 points and 125 comments as of 2026-12-17, opened 2026-12-16)
+- https://tokenstrom.com/posts/skydive-for-free-the-open-source-clones-compared-and-where-local-hits/ - the independent comparison (2026-12-15), the critical source measuring the clones behind Skydive
+- https://openai.com/index/meet-skydive/ - the Skydive announcement (2026-12-14), the hosted product this note positions against
+- https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use - the Skydive launch coverage

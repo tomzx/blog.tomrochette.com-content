@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Created 2022-12-07, one day before AstrBot, and now maintained under the langbot
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 86 open issues and pull requests (54 of them issues) with the last push on 2026-12-16 as of 2026-12-16, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 104 open issues and pull requests (62 of them issues) with the last push on 2026-12-17 as of 2026-12-17, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -95,7 +95,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-13 - Refreshed the open issue count and the last push date (v4.12.2 still the latest release).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.12.2 (2026-12-12) confirmed still the latest release with the Production/Stable classification current, the eleven-channel list intact on the features page, and the Cloud console's structured-data prices re-read unchanged (Basic $19 and Pro $40 a month), with the open issue count and the last push date refreshed.
 - 2026-12-16 - Recorded v4.12.3 (2026-12-15, GitHub and PyPI the same day: Message conversion turning replies into images, render.text and render.html for plugins and Agents, workspace-chosen rendering and web-search services, Workspace-assistant approval modes, and WhatsApp Business, Zalo, and Brazilian Portuguese, over migrations 0068, 0069, and 0071 through 0073), with the Cloud console's structured-data prices re-read unchanged (Basic $19 and Pro $40 a month) and the open issue count and the last push date refreshed.
-
+- 2026-12-17 - Refreshed the open issue count and the last push date (v4.12.3 still the latest release).
 ## See also
 
 - [AstrBot](../astrbot/index.md) - the platform twin it shares its birthday week and community profile with

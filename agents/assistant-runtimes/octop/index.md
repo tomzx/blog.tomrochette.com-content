@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 714 open issues and pull requests (359 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-16, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 716 open issues and pull requests (366 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-17, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-15 - Corrected the v1.0.3b12 PyPI record: the upload landed on 2026-12-11 at 08:50 UTC, so the GitHub-release-only reading of 2026-12-12 no longer holds, with the open issue count and the default-branch last-commit date refreshed.
 
 - 2026-12-16 - Refreshed the open issue count; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
+- 2026-12-17 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 
 ## See also
 
