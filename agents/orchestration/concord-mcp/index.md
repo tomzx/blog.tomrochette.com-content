@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -37,6 +37,7 @@ Independent coverage exists: Hlido's public-surface review scored it 70/100 on 2
 The hosted cloud tier Hlido recorded as unshipped in September reached early access by 2026-11-06.
 
 As of 2026-12-15 the release line stands at v0.29.0 (2026-12-14), per the GitHub releases feed.
+As of 2026-12-17 the release line stands at v0.29.1 (2026-12-16), per the GitHub releases feed.
   As of 2026-12-09 Concord MCP's release line stands at v0.28.0 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&theme=dark&legend=top-left" />
@@ -97,6 +98,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.28.0 (2026-12-08).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.28.0 (2026-12-08) still the latest release with main pushed 2026-12-11.
 - 2026-12-15 - Recorded the v0.29.0 release (2026-12-14).
+- 2026-12-17 - Recorded the v0.29.1 release (2026-12-16).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-12-03 v0.14.0 (2026-12-02, a changelog-list release led by sub-issues
 As of 2026-12-05 v0.14.1 (2026-12-04, a changelog-list release led by account-deletion billing copy fixes and a PAT lookup failure distinguished from an invalid token) is the latest release, per the GitHub releases feed.
 
 As of 2026-12-16 v0.16.0 (2026-12-15) is the latest release after v0.15.1 (2026-12-14) and v0.15.0 (2026-12-11), per the GitHub releases feed.
+As of 2026-12-17 v0.16.1 (2026-12-16) is the latest release past v0.16.0 (2026-12-15), per the GitHub releases feed.
 As of 2026-12-15 the release line stands at v0.15.1 (2026-12-14), per the GitHub releases feed.
   As of 2026-12-12 Multica's release line stands at v0.15.0 (2026-12-11, desktop workspace pages loading as their routes render), per the GitHub releases feed.
 
@@ -100,6 +101,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v0.15.0 (2026-12-11).
 - 2026-12-15 - Recorded the v0.15.1 release (2026-12-14).
 - 2026-12-16 - Recorded the v0.16.0 release (2026-12-15) after v0.15.0 and v0.15.1.
+- 2026-12-17 - Recorded the v0.16.1 release (2026-12-16) past v0.16.0.
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

@@ -1,7 +1,7 @@
 ---
 title: YYLO
 created: 2026-10-21
-updated: 2026-12-14
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflows, git-worktrees, evidence]
 readability: 3
@@ -18,7 +18,7 @@ YYLO is an MIT, npm-distributed CLI that coordinates coding agents through a typ
 ## What it is
 
 A three-layer, open-source system from JUNO AI INC.
-The control plane is the YYLO CLI (`@yylo/cli` 0.2.13 on npm, with equivalent `yylo` and `yy` launchers), which delegates bounded work to agents such as Pi and Codex, preserves each attempt's worktree, model, and session provenance, and validates candidates before integration.
+The control plane is the YYLO CLI (`@yylo/cli` 0.2.18 on npm, with equivalent `yylo` and `yy` launchers), which delegates bounded work to agents such as Pi and Codex, preserves each attempt's worktree, model, and session provenance, and validates candidates before integration.
 The engineering memory is YYLO Ledger (`yylo-ledger` 0.4.0 on PyPI), a Git-native store of tasks, records, receipts, and archives with a shell-friendly CLI, so task truth lives in the repository instead of a database.
 The evaluation layer is YYLO Benchmark, which retains cases, delegates independent attempts, and reports separate check results and judge assessments against frozen checklist criteria.
 The lifecycle is deliberately strict: `yy task finish` enforces admission and validation, the merge keeps ownership and conflict protection under expected-ref semantics, historical attempts are preserved and never auto-replayed, and the watch/status commands are read-only observers, because, in the changelog's own words, missing evidence is not success.
@@ -29,6 +29,7 @@ Eight independently versioned Skills teach agents the procedures for ledger reco
 Alive, tiny, and version-young: 65 stars and 11 forks as of 2026-10-21, repository created 2026-01-06 with default-branch pushes through 2026-11-24; npm serves `@yylo/cli` 0.2.16, and the GitHub releases page, which stopped at 0.2.1-rc.14 from 2026-09-02 through the 2026-11-19 check, now carries v0.2.15 and v0.2.16 (both published 2026-11-24, 0.2.16 routing and auditing its cleanup through the public controller launcher and requiring skills 2.1.2), so GitHub tags publish again beside npm, and the CLI pins the Ledger exactly (0.2.9 requires Ledger 0.4.0) (GitHub API, npm, and the Ledger README, as of 2026-11-25).
 
 As of 2026-12-09 YYLO's release line stands at v0.2.17 (2026-12-09), per the GitHub releases feed.
+As of 2026-12-17 npm serves `@yylo/cli` 0.2.18 with v0.2.17 (2026-12-09) still the newest GitHub release, per the npm registry and the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yylo-dev/yylo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yylo-dev/yylo&type=date&legend=top-left" />
@@ -83,6 +84,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-11-25 - Volatile refresh: npm moved to 0.2.16 and the GitHub releases page resumed with v0.2.15 and v0.2.16 (both 2026-11-24) after stopping at 0.2.1-rc.14, which corrects the moved-to-npm reading, default-branch pushes through 2026-11-24.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.2.17 (2026-12-09).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the latest release with main pushed 2026-12-11.
+- 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the newest GitHub release with main pushed 2026-12-11, npm moved to 0.2.18, the Ledger 0.4.0 pin unchanged, and What it is's stale 0.2.13 npm version repaired.
 
 ## See also
 
@@ -98,6 +100,6 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - https://yylo.dev/ - the three-layer system, per-layer versions, and the product-direction disclaimers
 - https://yylo.dev/docs/ - the documentation index and the ecosystem procedures
 - https://raw.githubusercontent.com/yylo-dev/yylo/main/CHANGELOG.md - the breaking 0.2.x boundary and the read-only watch rule
-- https://registry.npmjs.org/@yylo/cli/latest - npm 0.2.12, the launchers, and the MIT license
+- https://registry.npmjs.org/@yylo/cli/latest - the npm latest tag (0.2.12 at creation, 0.2.18 as of 2026-12-17), the launchers, and the MIT license
 - https://api.github.com/repos/yylo-dev/yylo/releases - the GitHub release train: 0.2.1-rc.14 (2026-09-02) as the last tag through 2026-11-19, v0.2.16 (2026-11-24) on the 2026-11-25 re-fetch
 - https://raw.githubusercontent.com/yylo-dev/yylo-ledger/main/README.md - the Git-native Ledger contract and the exact-version pin

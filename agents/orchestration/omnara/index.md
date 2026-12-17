@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -28,6 +28,7 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 **Active, well-capitalized by YC standards, and shipping daily.**
 As of 2026-12-15 both lines stand at v0.2.39, omnarad-v0.2.39 and cluster-v0.2.39 (both 2026-12-15), per the GitHub releases feed.
 As of 2026-12-16 both lines stand at v0.2.40, omnarad-v0.2.40 and cluster-v0.2.40 (both 2026-12-15), per the GitHub releases feed.
+As of 2026-12-17 both lines stand at v0.2.41, omnarad-v0.2.41 and cluster-v0.2.41 (both 2026-12-16), per the GitHub releases feed.
   As of 2026-12-14 both lines stand at v0.2.38, omnarad-v0.2.38 and cluster-v0.2.38 (both 2026-12-13), per the GitHub releases feed.
 As of 2026-12-13 the daemon line stands at omnarad-v0.2.37 (2026-12-12, canonical omnarad binaries built from one commit), per the GitHub releases feed.
 2,917 stars and 237 forks as of 2026-10-15 on a repo created July 9, 2025, with pushes landing within a day of verification (GitHub API).
@@ -118,6 +119,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-14 - Recorded the omnarad-v0.2.38 and cluster-v0.2.38 releases (both 2026-12-13).
 - 2026-12-15 - Recorded the omnarad-v0.2.39 and cluster-v0.2.39 releases (both 2026-12-15).
 - 2026-12-16 - Recorded both lines at v0.2.40 (2026-12-15).
+- 2026-12-17 - Recorded both lines at v0.2.41 (2026-12-16).
 
 ## See also
 

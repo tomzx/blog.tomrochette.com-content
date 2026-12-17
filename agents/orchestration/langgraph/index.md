@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -26,6 +26,7 @@ LangGraph shows up in eight other section articles (this category's feature matr
 Active and enormous: 43,293 stars, 7,364 forks, and 100+ contributors as of 2026-10-15, with the repository created in August 2023.
 
 As of 2026-12-16 the CLI line has moved to cli==0.5.2 (2026-12-15), with 1.3.3 still the newest core release, per the GitHub releases feed.
+As of 2026-12-17 the core line has moved to 1.3.4 (2026-12-16) past 1.3.3, with the checkpoint package at checkpoint==4.4.1 (2026-12-16) past checkpoint==4.4.0 (2026-12-14), per the GitHub releases feed.
 As of 2026-12-15 the package lines have moved past it, checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14), with 1.3.3 still the newest core release, per the GitHub releases feed.
   As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
 <picture>
@@ -108,6 +109,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.3.3 (2026-12-12, v3 event streaming deprecated).
 - 2026-12-15 - Recorded the package-line tags checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14) beside the 1.3.3 core head.
 - 2026-12-16 - Recorded the CLI line at cli==0.5.2 (2026-12-15).
+- 2026-12-17 - Recorded core 1.3.4 (2026-12-16) past 1.3.3 and the checkpoint package at checkpoint==4.4.1 (2026-12-16).
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

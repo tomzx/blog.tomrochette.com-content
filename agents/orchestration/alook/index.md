@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -24,6 +24,7 @@ Active and releasing daily: created 2026-04-03, 1,548 stars and 221 forks as of 
 As of 2026-12-14 the line stands at v0.1.95 (2026-12-14), per the GitHub releases feed.
   As of 2026-12-15 the line stands at v0.1.96 (2026-12-15), per the GitHub releases feed.
 As of 2026-12-16 the line stands at v0.1.98 (2026-12-16), per the GitHub releases feed.
+As of 2026-12-17 the line stands at v0.1.101 (2026-12-17) past v0.1.99 and v0.1.100 (both 2026-12-16), per the GitHub releases feed.
 As of 2026-12-13 the line stands at v0.1.94 (2026-12-13, web bug fixes: the mobile long-press context menu and popup items activating on first tap), per the GitHub releases feed.
 The npm package `@alook/app` carries 200 versions and drew 4,463 downloads in the trailing month as of 2026-12-01 (npm registry and downloads API).
 Eight contributors, with the top two accounting for nearly all commits (about 1,481 and 1,012 of roughly 2,650) and dependabot third (GitHub API).
@@ -95,6 +96,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-14 - Recorded the v0.1.95 release (2026-12-14).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v0.1.96 (2026-12-15) at the release head and the npm trailing month at 8,098 (to 2026-12-13), up from 4,463.
 - 2026-12-16 - Recorded the v0.1.98 release (2026-12-16).
+- 2026-12-17 - Recorded the v0.1.101 release (2026-12-17) past v0.1.99 and v0.1.100 (both 2026-12-16).
 
 ## See also
 

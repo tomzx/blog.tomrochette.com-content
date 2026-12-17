@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-14
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -109,6 +109,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 - 2026-11-24 - Recorded the 2026-11-20 repositioning to the control layer for AI engineering teams (one team timeline, shared memory, a knowledge base in progress, merge scans in early access, AI spend per commit) in Status; the definition is kept.
 - 2026-12-09 - Rolling-tag check per the section-root flag: recorded the release line advancing to alpha-0.6.0 (2026-12-09, readable permission card, arrow-key message recall) and the sighting of the same tag name on 2026-11-24 against a release object now created 2026-12-09, the AgentBox rolling-tag class (reads compare publish dates, not tag names); the matrix status cell moved with it.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10.
+- 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10, no factual drift.
 
 ## See also
 

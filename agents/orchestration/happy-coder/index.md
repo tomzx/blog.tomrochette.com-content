@@ -1,7 +1,7 @@
 ---
 title: Happy Coder
 created: 2026-09-06
-updated: 2026-12-12
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile, claude-code, codex]
 readability: 3
@@ -23,6 +23,7 @@ The README describes the makers as a community of engineers building for themsel
 ## Status
 
 Active and second only to cmux among maintained session-multiplexing tools on stars: 24,151 GitHub stars as of 2026-10-15 (the Codex workflow layer oh-my-codex holds more, 33.5k, but it is a skills-and-workflows layer rather than a session multiplexer, and the orphaned Vibe Kanban repo holds about 28k, but has shipped nothing since April), created July 2025, last pushed 2026-11-27 (GitHub API, as of 2026-11-25), with the cli-1.2.6 beta train opening 2026-10-09 while cli-1.2.5 stays the last stable. Main, pushed 2026-11-27, carries an unreleased batch: iOS sidebar drag to reorder and swipe to archive, authenticated daemon control with a confirmed stop before credential changes, failed RPC decryption rejected, and stale daemon ownership recovered with a warning on unsafe legacy permissions (GitHub API, as of 2026-11-25).
+As of 2026-12-17 the stable line stands at cli-1.2.8 (2026-12-07) past cli-1.2.6-beta.0 and cli-1.2.6-beta.1 (both 2026-10-09), with main pushed 2026-12-17, per the GitHub releases feed and the GitHub API.
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new release on the train the note follows, and main's unreleased batch reads: Android Pipelines moved into a feature plugin installable from the Plugins page, feature plugins grouped under Features (GitHub API).
 
 <picture>
@@ -84,6 +85,7 @@ Not for multi-provider orchestration, worktree isolation, or Windows and Linux d
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new release on the train the note follows; main's unreleased batch recorded (Android Pipelines moved into a feature plugin installable from the Plugins page, feature plugins grouped under Features).
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, cli-1.2.5 still the last stable, no factual drift.
+- 2026-12-17 - Recorded cli-1.2.8 (2026-12-07) as the stable head past the cli-1.2.6 betas, published before the 2026-12-12 verification and missed by it; main pushed 2026-12-17.
 ## See also
 
 - [Paseo](../paseo/index.md) - the daemon-based rival that actually contests the mobile slot

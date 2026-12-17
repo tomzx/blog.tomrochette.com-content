@@ -1,7 +1,7 @@
 ---
 title: herdr
 created: 2026-10-10
-updated: 2026-12-11
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal-multiplexer, rust, agent-automation, session-persistence]
 readability: 3
@@ -29,6 +29,7 @@ The ecosystem around it is small but real: the vendor's separate engine reposito
 The record above stops at the TUI repository, and the product has since become two: the Herdr TUI (this note's subject, its releases ending at v0.9.5 of 2026-10-14 with the default branch's latest commit on 2026-11-19) and the Herdr desktop app, a separate program built on the herdr-core runtime (`hc`) that shares no agents with the TUI (herdr.dev, fetched 2026-11-27).
 The app's changelog runs 0.1.12 (2026-11-02, agents on macOS running fully apart from the app), 0.1.16 (2026-11-14, a warning when a remote Linux machine would stop agents on disconnect, needing herdr-core 0.1.21), 0.1.17 (2026-11-22), and 0.1.18 (2026-11-24, closing a tab no longer ending agents started with `--outlive-parent`), with SSH machines, Tailscale included, joined through `hc machine add` and their agents kept running while the laptop sleeps; herdrdev/herdr-app shows 3,567 stars as of 2026-11-27 and herdr-core was pushed 2026-11-26 (GitHub API).
 As of 2026-12-11 the desktop changelog has run to 0.1.21 (the raw CHANGELOG.md re-read), past the 0.1.18 (2026-11-24) recorded at the last read.
+As of 2026-12-17 the TUI's preview train stands at preview-2026-12-05 (2026-12-05) with v0.9.5 still the latest stable and the default branch's latest commit 2026-12-05, and the herdr-core engine was pushed 2026-12-16 with the desktop changelog still ending at 0.1.21 (2026-12-08), per the GitHub API and the raw changelog.
 The Hacker News footprint is the category's largest: a 404-point, 178-comment thread in July 2026, a 281-point YC announcement thread in August, and a 166-point launch thread in June.
 
 Six third-party clients surfaced by the agent-clients walk extend the same ecosystem, all as of 2026-12-05 (GitHub API): shepherdr (eliasstravik/shepherdr, 1,200 stars, MIT), a different repository from Sheprd, runs coding agents across machines from a phone, tablet, or desktop; herdr-reviewr (persiyanov/herdr-reviewr, 1,047 stars, MIT) reviews a diff in a terminal pane and sends the comments back to the agent; and herdr-annotate (plannotator/herdr-annotate, 814 stars, MIT) annotates terminal text and agent replies.
@@ -86,6 +87,7 @@ My disagreeable claim: **herdr is the first column in this category whose produc
 - 2026-11-27 - Recorded the two-product split the note was missing (the Herdr desktop app on herdr-core, its changelog at 0.1.18 of 2026-11-24 with agents outliving the app since 0.1.12 and remote machines through `hc machine add`; herdr-app at 3,567 stars as of 2026-11-27) beside the TUI's v0.9.5 release record, and folded Sheprd (sheprd-labs/sheprd, 2,385 stars as of 2026-11-27), the unaffiliated Rust and GPUI desktop client, into Compared to on the derivatives-and-clients ruling.
 - 2026-12-05 - Recorded six third-party Herdr clients and derivatives from the agent-clients walk (shepherdr, herdr-reviewr, herdr-annotate, herdr-remote, herdr-mobile-relay, herdr-board) in Status as ecosystem evidence, with stars as of 2026-12-05.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the changelog blob answered 429 once and 200 on retry); the desktop changelog re-read at 0.1.21, run past the 0.1.18 recorded here, the TUI still at v0.9.5.
+- 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the default branch's latest commit moved to 2026-12-05 with the preview train at preview-2026-12-05, the desktop changelog re-read still ending at 0.1.21 (2026-12-08), and herdr-core pushed 2026-12-16.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -32,6 +32,7 @@ The release train runs roughly weekly through October (v1.0.6 on September 24, v
 I found no Hacker News thread through 2026-10-12 searches, so its early traction rides the Coolify community (jean.build claims a 20,000-plus Discord) rather than independent coverage.
 
 As of 2026-12-16 the release line stands at v1.1.3 (2026-12-15) after v1.1.2 the same day, per the GitHub releases feed.
+As of 2026-12-17 the release line stands at v1.1.4 (2026-12-16), per the GitHub releases feed.
 As of 2026-12-15 the release line stands at v1.1.1 (2026-12-15), per the GitHub releases feed.
   As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
 
@@ -91,6 +92,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.1.0 (2026-12-08) still the latest release with main pushed 2026-12-14.
 - 2026-12-15 - Recorded the v1.1.1 release (2026-12-15).
 - 2026-12-16 - Recorded the v1.1.3 release (2026-12-15) after v1.1.2.
+- 2026-12-17 - Recorded the v1.1.4 release (2026-12-16).
 
 ## See also
 

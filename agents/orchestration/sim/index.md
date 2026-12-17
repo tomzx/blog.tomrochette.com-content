@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -25,6 +25,7 @@ The repo sits at 29,812 stars with 3,853 forks, Apache-2.0, created 2025-01-05, 
 Active: last push 2026-12-01, releases v0.9.15 through v0.9.71 (2026-11-30), a train that opened with v0.9.15 through v0.9.25 from 2026-10-08 to 2026-10-16 plus v0.9.26 on 2026-10-17 (library templates and expanded Databricks API coverage), v0.9.27 on 2026-10-19 (a Harvest connection over a customer-owned API credential), v0.9.28 on 2026-10-20 (comparison-guide library entries naming Retool, Dust, and Flowise alternatives), and v0.9.29 through v0.9.31 on 2026-10-20 through 2026-10-22, with v0.9.32 following on 2026-10-23, v0.9.33 on 2026-10-25, and v0.9.34 on 2026-10-27 (expanded Tailscale API operations and a Trigger.dev token-sealing backfill task), with v0.9.35 and v0.9.36 on 2026-10-28 (library guides for drafting social-media posts and customer-onboarding agents) and v0.9.37 through v0.9.39 closing the month, v0.9.40 on 2026-11-01, v0.9.41 and v0.9.42 on 2026-11-03, v0.9.43 on 2026-11-04, v0.9.44 on 2026-11-05, v0.9.45 and v0.9.46 on 2026-11-06, v0.9.47 on 2026-11-07, v0.9.48 on 2026-11-08, then v0.9.49 through v0.9.54 daily through 2026-11-12 and v0.9.56 through v0.9.63 on 2026-11-13 through 2026-11-19 alongside near-daily helm-chart tags (v0.9.59 library guides on enterprise agent identity and audit trails, v0.9.60 GitLab group sources with per-project permissions, v0.9.62 Zapier-cost and governed-Workday library guides, v0.9.63 bounded chunked imports of large permission snapshots), then v0.9.65 and v0.9.66 on 2026-11-23 (GitHub API, as of 2026-11-24) and v0.9.67 on 2026-11-27, v0.9.68 and v0.9.69 on 2026-11-28, v0.9.70 on 2026-11-29, and v0.9.71 on 2026-11-30 (GitHub API, as of 2026-12-01), the newest run mostly library guides with a 1Password item-patch fix and a trial-reminder fix in v0.9.70, the newest five of the earlier run adding project-files public sharing and cross-owner transfers, scoped note-access authorization, and library guides.
 As of 2026-12-14 the train stands at v0.9.80 (2026-12-14), the v0.9.7x line and v0.9.80 having run past the v0.9.71 recorded here, per the GitHub releases feed.
 As of 2026-12-16 the train stands at v0.9.81 (2026-12-15), per the GitHub releases feed.
+As of 2026-12-17 the train stands at v0.9.82 (2026-12-17), per the GitHub releases feed.
 v0.9.15 (October 8) added SSO administration and credential-sharing APIs, current frontier models, a Nebius Token Factory provider, and desktop background-executor chats bound to a device registry, and v0.9.16 (October 8) patched a sharp librsvg CVE and an MCP SDK OAuth issuer binding while adding GitHub MCP server library entries.
 v0.9.17 (October 10) added a workspace changelog of releases, workflow tests as a workspace resource, expanded Shopify operations, and a Checkr integration (GitHub releases).
 v0.9.18 (October 11) added library templates for HubSpot lead-enrichment and Pipedrive deal-follow-up agents, moved project membership to the workspace column, and shipped a performance pass (keyset table paging, non-blocking auth timestamp writes, concurrent Lucid page fetches) (GitHub releases).
@@ -117,6 +118,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-10 - Volatile refresh: recorded the train advancing to v0.9.79 (2026-12-10, the desktop app shipping on Windows) and repaired the Status prose the 2026-12-09 refresh left at v0.9.75.
 - 2026-12-14 - Recorded the v0.9.80 release (2026-12-14).
 - 2026-12-16 - Recorded the v0.9.81 release (2026-12-15).
+- 2026-12-17 - Recorded the v0.9.82 release (2026-12-17).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: AgentBox
 created: 2026-10-10
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, sandboxing, docker, cloud, checkpoints]
 readability: 3
@@ -25,6 +25,7 @@ MIT, solo-maintained by Marco D'Alia, distributed as the npm package @madarco/ag
 
 Active and early: 538 stars and 51 forks as of 2026-10-15 on a repository created 2026-05-12, npm latest 0.33.1 (2026-11-21), and the tray app at 0.4.6 (the rolling tray-latest tag, published 2026-12-03 after 0.4.5, with a 0.4.7 nightly prerelease cut 2026-12-05), after 0.4.4 (re-published 2026-11-21) and 0.4.3 (2026-09-21).
   As of 2026-12-15 npm stands at 0.36.0 (published 2026-12-14, after 0.35.0 on 2026-12-03 and 0.34.0 on 2026-11-30) and the rolling tray-latest tag carries AgentBox 0.5.0 (re-published 2026-12-14), per the npm registry and the GitHub releases feed.
+As of 2026-12-17 the rolling tray-latest tag carries AgentBox 0.6.0 (re-published 2026-12-16, its notes reading Changes since v0.5.0), per the GitHub releases feed.
 The default branch's long quiet stretch ended on 2026-11-21, when the nightly merged into main for 0.33.1: boxes running non-root in-box Docker images via CAP_SYS_PTRACE, host-loopback model endpoints reachable from Docker boxes, a remote-Docker engine-host fix, box and host git no longer pruning each other's worktrees, Pi config portable into Docker and Remote Docker boxes, and --init reaping orphaned processes, after repository-level pushes through 2026-11-11 had sat on side branches over the default branch's 2026-09-23 docs commit.
 The Show HN thread from 2026-09-16, posted by the author, drew 4 points and one comment, so the independent footprint outside GitHub and npm is close to zero; the docs site at agent-box.sh, which returned 503 on both fetch attempts during the creation check, served again as of 2026-10-27.
 
@@ -76,6 +77,7 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 - 2026-12-05 - Volatile refresh: the rolling tray-latest tag moved to AgentBox 0.4.6 (published 2026-12-03, after 0.4.5), with a 0.4.7 nightly prerelease cut 2026-12-05; a rolling tag name hides the move from the release signal.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; tray-latest still at AgentBox 0.4.6 (published 2026-12-03, GitHub API), no drift found beyond liveness.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; npm advanced to 0.36.0 (2026-12-14) and the rolling tray-latest tag moved to AgentBox 0.5.0 (re-published 2026-12-14), both moves invisible to the released signal (a rolling tag and an npm train).
+- 2026-12-17 - Recorded the rolling tray-latest tag re-published carrying AgentBox 0.6.0 (2026-12-16) past 0.5.0 (2026-12-14).
 
 ## See also
 

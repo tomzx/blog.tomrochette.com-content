@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -28,6 +28,7 @@ The stack is a Vue 3 and Bun frontend over a Python 3.11 FastAPI backend with Po
 
 Active and young: the repository was created 2026-03-28 and was pushed 2026-12-14, and it held 1,861 stars and 137 forks as of 2026-12-14 (GitHub API, as of 2026-12-14).
 The release train is pre-1.0 and near-daily: v0.0.185 (2026-12-15) is the head, with sixteen releases between v0.0.170 (2026-11-25) and the head (GitHub releases feed, as of 2026-12-16).
+As of 2026-12-17 the train stands at v0.0.186 (2026-12-16) past v0.0.185 (2026-12-15), per the GitHub releases feed.
 No project story on Hacker News exists: the name query returns only the Aaron Swartz prosecutor story family and unrelated strings, and refined queries on "heym.run" and "heym agentic" return nothing relevant (checked 2026-12-14).
 Independent coverage is otherwise absent: no review, benchmark, or hands-on write-up surfaced in this run, so the adoption record is the star count alone.
 
@@ -81,6 +82,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 
 - 2026-12-14 - Created.
 - 2026-12-16 - Recorded the v0.0.185 release head (2026-12-15).
+- 2026-12-17 - Recorded the v0.0.186 release head (2026-12-16).
 
 ## See also
 
