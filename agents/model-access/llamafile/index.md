@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -81,6 +81,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 - 2026-12-11 - Push refresh: the 12-08 evening through 12-10 default-branch commits updated llama.cpp to v1.1.1 (#1097), ended a tool command's whole process tree on timeout or stop in Windows (#1099), ran the integration tests on Windows from a clean checkout (#1101), built backend_ops_test with the project's compile flags (#1100), stopped repacking Q4_0/Q8_0 weights on ARM CPU (#1102), registered GPU modules ahead of the CPU backend so --fit counts the mmproj (#1103), fixed chatbot /upload and /dump paths with spaces (#1104), and documented GGML_VK_DISABLE_FA_FLIP for degraded long prompts with Vulkan on NVIDIA (#1105), with 0.10.7 still the latest release; the repo pushed 2026-12-10; stars stand at their 2026-10-07 verification.
 
 - 2026-12-15 - Push refresh: the default branch took one commit (transcribefile synced to transcribe.cpp v0.6.0 with Metal re-enabled, #1109, 2026-12-14), with 0.10.7 still the latest release and the repo pushed 2026-12-15 per the API; stars stand at their 2026-10-07 verification.- 2026-12-16 - Push refresh: the default branch took one commit moving the build to cosmocc 5.1.0 (#1111, 2026-12-15), with 0.10.7 still the latest release and the repo pushed 2026-12-16 per the API; stars stand at their 2026-10-07 verification.
+- 2026-12-17 - Push refresh: the default branch added ARM SME BF16 support (#1106, 2026-12-16), with 0.10.7 still the latest release and the repo pushed 2026-12-16 per the API; stars stand at their 2026-10-07 verification.
 
 ## See also
 
