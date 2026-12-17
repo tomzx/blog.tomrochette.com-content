@@ -1,7 +1,7 @@
 ---
 title: "Exo"
 created: 2026-09-05
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agent, self-improvement, agent-hosting, rust, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The first-year product, the self-modifying harness with an append-only event log
 ## Status
 
 **Pivoted: the self-modifying harness the note first profiled is archived as "Earlier Exo", and the active project is a harness-agnostic agent hosting runtime.**
-The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, and CLI cancellation preserved across turn setup (GitHub API, as of 2026-12-05, on a repo created 2026-05-20, pushed 2026-12-16 on the default branch (GitHub API, as of 2026-12-15), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
+The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, and CLI cancellation preserved across turn setup (GitHub API, as of 2026-12-05, on a repo created 2026-05-20, pushed 2026-12-16 on the default branch (GitHub API, as of 2026-12-17), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
 Still no tagged releases as of 2026-12-10.
 
 <picture>

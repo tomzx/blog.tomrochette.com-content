@@ -1,7 +1,7 @@
 ---
 title: Cline
 created: 2026-08-24
-updated: 2026-12-11
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, byok]
 readability: 3
@@ -41,6 +41,7 @@ v4.1.25 (October 16, 2026) began rolling out Cline Cloud sessions: a task runs i
 v4.1.26 (October 26, 2026) deepened the cloud side with a Local/Cloud model toggle for new cloud tasks (the hosted model saved separately from local ones) and a progress card for sandbox starts, and refreshed the provider catalog: ClinePass now defaults to Kimi K3.1 Pro, the free list swaps in Reflection Beam, Nemotron 3.5 Lightning, and Laguna S 2.1, and GPT-6 models get `max_completion_tokens` on OpenAI-compatible endpoints while Gemini free-tier keys stop failing on native Google Search; the component tags moved the same day (cli-v3.0.74, desktop-v0.0.49, and sdk v0.2.0).
 v4.1.27 (November 21, 2026) kept the polish train running: an LM Studio API-key field for servers that require authentication, read-only badges on MCP tools whose server declares them, a Privacy settings link into the web app's data-use preferences, the Cline provider starting on the first free model when no model is saved, a reasoning-effort dropdown that shows the effort a new task will actually use with a Default entry, provider model lists refreshing after a key or base URL save, and `read_files` results no longer cut to 8k characters on the way to the model, with the component tags moving the same day (cli-v3.0.75, desktop-v0.0.50, and sdk v0.2.1).
 v4.1.28 (November 26, 2026) refreshed the model catalog: the OpenAI provider stops listing ids the upstream catalog marks deprecated (among them `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3`, and `o3-pro`), `gpt-5.3-codex-spark` leaves the ChatGPT-subscription list, and the Concentrate and Prima Labs providers join, with the component tags moving the same day (cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2).
+v4.1.29 (December 16, 2026) added a Local Models tab in Settings for running models on this machine with Ollama or LM Studio, showing your hardware, installed and running runtimes, downloaded models, and how well each fits, with start, download, load, unload, delete, and model-switch actions from the tab, and v4.1.30 (December 16, 2026) tidied the Cline credits and ClinePass ending notice into one smaller clickable strip linking the announcement with the refund policy as a sentence in the body, the component tags moving beside them (cli-v3.0.77, desktop-v0.0.52, and sdk v0.2.3).
 Beyond the open harness, the vendor now sells Cline Spec Driven, an enterprise agent platform built with LG CNS that runs a specialized-agent pipeline over a licensed, self-hostable deployment, listed on the product site as of 2026-10-06.
 
 ## Strengths
@@ -103,6 +104,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - 2026-12-03 - Rotation re-verification, every cited reference live: v4.1.28 (November 26) remains the newest release, the 11M+ vendor install claim re-confirmed on the site, and the marketplace install count refreshed to 6,114,818; aligned the Cautions marketplace figure, which still read 5.7M.
 - 2026-12-08 - Refreshed the VS Code Marketplace figure to 6,162,917 installs, with v4.1.28 still the newest release.
 - 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): v4.1.28 (November 26) remains the newest release with the same-day cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2 component tags, ClinePass re-verified at a flat $9.99/month with 2-5x standard-API usage on the docs and the same six open-weight labs on the ClinePass page, the 11M+ vendor install claim re-confirmed on the site, and the marketplace install count refreshed to 6,195,570.
+- 2026-12-17 - Recorded the v4.1.29 and v4.1.30 releases (both published December 16): v4.1.29 adding a Settings Local Models tab for Ollama and LM Studio with hardware, runtime, and model-fit guidance, and v4.1.30 tidying the Cline credits and ClinePass ending notice, with the component tags moving beside them (cli-v3.0.77, desktop-v0.0.52, and sdk v0.2.3); swept the Status release lines from v4.1.28, against the GitHub releases API.
 
 ## See also
 

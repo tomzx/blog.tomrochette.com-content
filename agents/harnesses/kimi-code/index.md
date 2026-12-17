@@ -1,7 +1,7 @@
 ---
 title: "Kimi Code"
 created: 2026-09-05
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, cli, coding-agent, moonshot, byok]
 readability: 3
@@ -183,6 +183,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-15 - Rotation re-verification, re-fetching every cited reference (all live): re-read the npm latest dist-tag at 2.10.0 with a 2.11.0 canary line on the registry and no new stable or desktop release, re-read the kimi-k3 main listing unchanged at $0.192/$15.90 (cache reads $0.182) and the kimi-k3.1-pro listing's input leg down to $0.21 (output and cache held), appended the matching Price history row, moved the Pricing sentence's K3.1 Pro clause to the 2026-12-15 reading, and noted the default branch pushed 2026-12-15, against the GitHub API, the npm registry, and OpenRouter's model list.
 
 - 2026-12-16 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.10.1 and the desktop train reaching kimi-code-desktop@1.7.1 (both published December 15, the npm dist-tags re-read this run at 2.10.1 latest with the 2.11.0 canary line, and the desktop 1.8.0 canary burst running December 15-16 past 1.7.1): 2.10.1 showing the turn Kimi continues after a `Stop` hook blocks below the answer it follows in ACP edits, and 1.7.1 writing Bash command output directly to the task log file and no longer terminating background tasks mid-run; swept the npm and desktop chain heads from 2.10.0 and 1.7.0, against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-17 - Extended the desktop 1.8.0 canary burst into December 17 (three more kimi-code-desktop@1.8.0-canary tags on December 17 after the December 15-16 batch), with npm latest unmoved at 2.10.1 and the 2.11.0 canary line re-read on the registry and the default branch pushed 2026-12-17, against the GitHub releases API and npm's dist-tags endpoint.
 
 ## See also
 

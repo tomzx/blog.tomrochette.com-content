@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -141,6 +141,8 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-15 - Recorded the train reaching v2.1.347 (published December 14; npm latest and next dist-tags re-read this run at 2.1.347 with the stable dist-tag moved to 2.1.345): `/eval-builder` (beta on paid Claude plans) testing `/code-review` on your past pull requests with a `REVIEW.md` change preview, the allow-action prompt shown when auto mode blocks something and Claude stops (`ctrl+x y` always, `ctrl+x o` once for a terminal command), VS Code and background sessions prompting before a conversation continues on a different account or organization than it started on (rolling out), a macOS, Linux, and WSL check refusing to `rm` your home folder, the whole disk, or a top-level system folder even from a script, `/desktop` and `claude --desktop` for people signed in with an API key or a Console account (asking before copying your session to Claude Desktop), company sign-in through device management with `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, MCP-server skills (beta) on Bedrock, Vertex, Foundry, and other clouds when an admin sets `disableDirectMcpSkills` to `false`, and MCP tasks (long-running tool calls) in forks and in VS Code and Claude Desktop subagents, against the GitHub releases API and npm's dist-tags endpoint.
 
 - 2026-12-16 - Recorded the train reaching v2.1.348 (published December 15; npm latest and next dist-tags re-read this run at 2.1.348 with the stable dist-tag at 2.1.345): `attachments` added to the input of `UserPromptSubmit` hooks carrying the images and documents sent with the prompt with a file path for each image, and keys selecting text and opening links in fullscreen mode (`Shift+Left` at an empty prompt showing a selection cursor, `Ctrl+]` opening the link under it), against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-17 - Recorded the train reaching v2.1.351 (published December 16, after v2.1.350 and v2.1.349 the same day; npm latest and next re-read this run at 2.1.351 with the stable dist-tag still 2.1.345): v2.1.349 adding MCP server event subscriptions (opt-in beta on Pro, Max, and Ultra) and the Claude Platform built-in plugin searching the Claude API docs as you build on Pro, Max, and Ultra in interactive sessions, with v2.1.350 and v2.1.351 carrying bug fixes and reliability improvements with no itemized notes, against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-17 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed and npm dist-tags re-read this run while recording v2.1.351, against the GitHub API and npm's dist-tags endpoint.
 
 ## See also
 

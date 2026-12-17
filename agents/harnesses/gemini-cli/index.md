@@ -1,7 +1,7 @@
 ---
 title: Gemini CLI
 created: 2026-08-22
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, google, developer-tools]
 readability: 3
@@ -92,6 +92,7 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-16 - Recorded the v0.74.0 release (published December 15): a changelog-rollup cut whose visible fixes add a time limit to web search and stop retries on abort and ship the bundled CLI on a clean multi-stage Node 22 runtime, with the v0.75.0-preview.0 prerelease of the same day and the nightly train prerelease-flagged above it; the releases reference annotation swept to v0.74.0, against the GitHub releases API.
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): the commit count refreshed to about 6,675 (from about 6,667 as of 2026-12-12), the enterprise docs re-read still opening with the not-optimized-for-the-latest-models banner pointing to Antigravity CLI, and the v0.74.0 release recorded beside it this run, against the GitHub API and the docs.
+- 2026-12-17 - Recorded the v0.75.0-preview.0 cut (published December 15) opening the 0.75 preview line beside the unchanged v0.74.0 stable, with the nightly train running through v0.76.0-nightly.20261217 (December 17), against the GitHub releases API.
 
 ## See also
 
