@@ -1,7 +1,7 @@
 ---
 title: E2B
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Engineers choosing where agent code execution runs, comparing the hosted sandbox API against the self-hosted platforms.
@@ -111,6 +111,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and alive (product site, docs, pricing, both repositories, the PyPI and npm records, the Series A post, both HN threads); PyPI holding at 2.67.1, the CLI at 2.26.1, the Python code-interpreter package at 2.11.14, and the JavaScript package at 2.9.1 with no release after the 2026-11-30 cuts, three more js-sdk commits recorded on 2026-12-09 (proxy-routed Template.build uploads with a fail-closed path, Jco execution on engines without Unicode property escapes, Bun support), and the pricing page re-read holding every recorded figure (Hobby 10, Pro $150 at 100 concurrent, Pro+ $500 at 600, Pro++ $1,000 at 1,100, the Enterprise floor at $2,000 with 500 included and $3,000 at 1,000, both usage rates), so no Price history row.
 - 2026-12-14 - Volatile refresh: no release after the 2026-11-30 cuts and main's newest commit still the 2026-12-09 js-sdk batch, with the repository pushed 2026-12-14 and no default-branch commit past it, and the pricing page re-read holding every recorded figure (Hobby 10 concurrent with $100 credits, Pro $150 at 100, Pro+ $500 at 600, Pro++ $1,000 at 1,100, the Enterprise floor at $2,000 with 500 included, and both usage rates), the embedded estimator object absent from the served HTML this read so the $3,000 concurrency step keeps its 2026-12-12 as-of, so no Price history row.
 - 2026-12-15 - Volatile refresh: recorded the release train cut 2026-12-14 15:25 UTC (e2b@2.68.0 and @e2b/python-sdk@2.68.0 with @e2b/cli@2.26.2, @e2b/code-interpreter-python@2.11.15, @e2b/dockerfile-utils@0.1.3, the desktop packages, and @e2b/acp-python@0.1.4), hours after that day's read recorded no release, releasing the openapi-fetch replacement as a breaking ApiClient.api change with Bun proxy support and the EntryInfo symlink target type, PyPI and npm at 2.68.0, the CLI at 2.26.2, and the Python code-interpreter package at 2.11.15, and the pricing page re-read with caption and embedded estimator both present holding every recorded figure (the $2,000 floor, the 2,000-at-500 and 3,000-at-1,000 estimator steps, and both usage rates), so no Price history row.
+- 2026-12-17 - Volatile refresh: main added two dependency commits past the 2026-12-14 release train (the python-sdk's packaging dependency replaced with a built-in envd Version, the connectrpc v0.14.0 and protobuf-py v0.7.0 upgrades), with the repository pushed 2026-12-16, and the pricing page re-read holding every recorded figure (Hobby 10 concurrent with the $100 credit, Pro $150 at 100 expandable to 1,100, Pro+ 600 and Pro++ 1,100 with the $500 and $1,000 add-ons, the Enterprise floor at $2,000 with 500 included, the SSO $300 and extra-concurrency $500 add-ons, and both usage rates), the caption present and the estimator's per-step object again absent from the fetched text so the $3,000-at-1,000 step keeps its 2026-12-12 as-of, so no Price history row.
 
 ## See also
 

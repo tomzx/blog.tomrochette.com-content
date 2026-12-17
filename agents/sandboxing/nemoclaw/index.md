@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, and 294 as of 2026-12-11 (206 issues only by the search API), 288 as of 2026-12-12 (201 issues only by the search API), and 317 as of 2026-12-15 (215 issues only by the search API), created 2026-03-15, pushed 2026-12-15.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, and 294 as of 2026-12-11 (206 issues only by the search API), 288 as of 2026-12-12 (201 issues only by the search API), and 317 as of 2026-12-15 (215 issues only by the search API), 315 as of 2026-12-17 (221 issues only by the search API), created 2026-03-15, pushed 2026-12-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />
@@ -47,6 +47,8 @@ The unreleased train ran on through 2026-12-11 (Hermes messaging clients and the
 The unreleased train ran on through 2026-12-12 (the external gateway made the tested production path for Kubernetes, a pinned Compose gateway documented beside the existing-gateway path, release CI staging and publishing only the seven public v1 images, Qwen3.6 35B-A3B NVFP4 in the RTX Spark examples, and a Podman sandbox-storage repair that recovers legacy gateways, after the 2026-12-11 batch of Ubuntu dbus and glibc security-pin upgrades, a resource-binding verification fix, and tenancy documentation for Kubernetes and OpenShift), with the releases list re-read on 2026-12-12 still ending at v0.1.0, the five v0.1.1-rc tags still carrying no objects, and the repository pushed 2026-12-12.
 The rc train extended to v0.1.1-rc.6 (tag object 2026-12-14 15:59 UTC) with still no release object, and main ran on through 2026-12-15 (concurrent Cargo build steps given separate cache mounts, the placeholder image refused before credential prompts, onboarding reporting placeholder image digests, and the Hermes Brave key and Tavily search documentation), with the releases list still ending at v0.1.0, the six v0.1.1-rc tags carrying no objects, open issues and PRs at 317 (215 issues only by the search API), and the repository pushed 2026-12-15.
 The unreleased train ran on through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, the rtx path accounting for N1X identity and WSL GPU memory, vLLM's compiled FlashInfer and Triton kernels kept on the model volume, and docs telling users to deploy OpenClaw or Hermes from the release with onboarding), with the releases list re-read on 2026-12-16 still ending at v0.1.0, the six v0.1.1-rc tags still carrying no objects, open issues and PRs at 329 (225 issues only by the search API), and the repository pushed 2026-12-16.
+
+v0.1.1 shipped 2026-12-17 06:38 UTC as the newest stable release, resolving the six-rc train: staged from commit `eb327ae` with the agent and proxy images the ones CI checked at that commit, its publication recovered the same morning from a staged draft, carrying the breaking config change that replaces webSearch with REST rules on api integrations. Main then ran on past the stable (Fabric pinned at 0.8.0 across Agent Configs and its agent features adopted, qualified interactive tools shipped in the images, Debian shadow packages upgraded, and candidate images rescanned before final-release signing), open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
 
 ## Strengths
 
@@ -107,6 +109,7 @@ Not for production-critical assistants while the project declares alpha, or for 
 The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gateway batch, with the releases list re-read still ending at v0.1.0, the five v0.1.1-rc tags still carrying no objects, and open issues and PRs at 303 (207 issues only by the search API) as of 2026-12-14.
 - 2026-12-15 - Volatile refresh: the v0.1.1-rc.6 tag (tag object 2026-12-14 15:59 UTC) joined the rc train with no release object, main ran on through 2026-12-15 (separate Cargo cache mounts, the placeholder-image refusal before credential prompts, onboarding placeholder-image digest reporting, and the Hermes Brave key and Tavily docs), open issues and PRs moving from 303 to 317 (215 issues only by the search API), with the repository pushed 2026-12-15.
 - 2026-12-16 - Volatile refresh: the unreleased train advanced through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, N1X identity and WSL GPU memory accounted in the rtx path, and vLLM's compiled FlashInfer and Triton kernels kept on the model volume), the releases list re-read still ending at v0.1.0 with the six v0.1.1-rc tags carrying no objects, open issues and PRs moving from 317 to 329 (225 issues only by the search API), with the repository pushed 2026-12-16.
+- 2026-12-17 - Recorded the stable v0.1.1 release (published 2026-12-17 06:38 UTC, staged from commit eb327ae with the publication recovered that morning from a staged draft, carrying the breaking webSearch-to-REST-rules config change) resolving the six-rc train, with main's post-release batch (Fabric 0.8.0 pinned across Agent Configs and adopted, qualified interactive tools, Debian shadow upgrades, candidate images rescanned before signing) unreleased past it, open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
 
 ## See also
 

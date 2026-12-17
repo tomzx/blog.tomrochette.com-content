@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -88,6 +88,7 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-12-09 - Volatile refresh: the v3.0.0 beta line opened on main (v3.0.0-beta.1 tagged 2026-12-08 and beta.2 on 2026-12-09, npm's next dist-tag at 3.0.0-beta.2 with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2), carrying a reply.data no-longer-arrays migration note and runtime fixes (the unknown-provider hint under flue run, terminating tools' data parts in reply.data, Gemini thought signatures on the Cloudflare binding), development moved fully into the public repository with npm trusted publishing from Actions, and open issues and PRs moved from 82 to 4 by the repository API (1 issue by the search API) as of 2026-12-09, the star figure untouched per the exemption.
 - 2026-12-11 - Volatile refresh: the beta train advanced with v3.0.0-beta.3 (2026-12-10, the Agents SDK's Pi tracing passed through to PiHarness on the Cloudflare binding) tagged and on npm's next dist-tag with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2, CI forwarding main pushes and release tags to the Waffle factory behind a pre-publish check bar, and open issues and PRs moving from 4 (1 by the search API) to 0 by both APIs as of 2026-12-11, the star figure untouched per the exemption.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage answering 403 to scripted fetches while the article body reads through the text path, as recorded 2026-11-29), the beta train advanced with v3.0.0-beta.4 (2026-12-11, a runtime fix refusing oversized records on the Cloudflare binding) on npm's next dist-tag with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2, and open issues and PRs at 2 by the repository API as of 2026-12-16, the star figure untouched per the exemption.
+- 2026-12-17 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2, tags at v2.3.1) with no main push past 2026-12-11, and open issues and PRs moving from 2 to 3 by the repository API as of 2026-12-17, the star figure untouched per the exemption.
 
 ## See also
 

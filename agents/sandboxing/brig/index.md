@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-16
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -104,6 +104,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-12 - Volatile refresh: the channel-main 0.7.5 line opened with a prerelease build published 2026-12-11 while v0.7.4 stays the newest tagged release, main's post-v0.7.4 batch recorded (two Control Room batch fixes on 2026-12-10) with the repository pushed 2026-12-11, and the v0.7.1 through v0.7.4 releases joined the Status chain, which the 2026-12-08 and 2026-12-10 bullets had recorded in Changes only.
 - 2026-12-15 - Volatile refresh: the channel-main 0.7.5 prerelease line continued with builds published 2026-12-14 and 2026-12-15 while v0.7.4 stays the newest tagged release, main's movement past the 2026-12-10 Control Room fixes test-only (three Control Room and broker test pins on 2026-12-14), with the repository pushed 2026-12-15.
 - 2026-12-16 - Volatile refresh: v0.7.5 (2026-12-15, the newest tagged release: the two 2026-12-10 Control Room fixes shipping, the enterprise module's host key described as off instead of revoked, and secret refusing the cloud flags beside --from-command) with channel-main opening the 0.7.6 line the same day after the stable cut, and the repository pushed 2026-12-15.
+- 2026-12-17 - Rotation re-verification: every cited URL re-fetched and alive (repository, the release records, the brig.sh docs pages, the enterprise license, and the launch-thread record), the releases list re-read holding v0.7.5 the newest tagged release with the channel-main 0.7.6 snapshots after it, and no default-branch commit past the 2026-12-15 push with the repository pushed 2026-12-17 (branch activity).
 
 ## See also
 

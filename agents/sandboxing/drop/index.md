@@ -1,7 +1,7 @@
 ---
 title: Drop
 created: 2026-09-29
-updated: 2026-12-12
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Engineers on Linux who want OS-enforced isolation around coding agents and third-party programs without containers or virtual machines.
@@ -45,6 +45,7 @@ The train ran on through 2026-12-09, still unreleased past v0.3.2: the saved_rul
 The train turned to the firewall's end-to-end suite on 2026-12-02 and 2026-12-03, still unreleased past v0.3.2: an echo server for networking tests, a common base class for the firewall end-to-end tests, tests for the default-action-allow and deny rules, UDP coverage with an allow-rule test, port filtering, firewall log entries parsed and checked in the tests, and a configurable upstream DNS for the tests.
 The train kept to the firewall's end-to-end suite from 2026-12-04 through 2026-12-07, ten commits still unreleased past v0.3.2: DNS lookup tests, a combined allowed-DNS-resolution and connection test, coverage for the firewall disabled, the log disabled, and an IP range in a rule, interactive-prompt and prompt DNS deny and allow tests, an always-allow and always-deny rule saving test, the firewall enable and log tests moved to firewall/test_core.py, a test that the sandbox cannot flush firewall rules with nft, and one repair holding the prompt fallback until terminal setup finishes.
 The train turned from tests to the firewall's user surface from 2026-12-08 through 2026-12-11, still unreleased past v0.3.2: the saved rules setting renamed to saved_rule_file with an auto default that creates preset rule files, the default saved_rule_file pointing at the environment rule file, an end-to-end test covering rule loading and precedence, and the first firewall documentation drafts (opening, config, the interactive prompt, and the rule format with its matching logic), with the repository pushed 2026-12-11.
+The train ran on through 2026-12-17, still unreleased past v0.3.2: firewall settings included in the generated TOML configs, the DROP_INPROGRESS_FIREWALL feature flag removed, the -c --config command-line argument removed, the firewall preset rule files documented alongside documentation fixes, and the PTY forwarder writing pending output when stopped, with the repository pushed 2026-12-17.
 **The repository sat for fourteen months before the launch found it its audience, so the traction is one good Hacker News day, not a community, and the maintainer list is one person.**
 
 ## Strengths
@@ -98,6 +99,7 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 - 2026-12-10 - Volatile refresh: the unreleased train advanced through 2026-12-09 (saved_rule_file renamed with an auto preset value and firewall preset rule files added), v0.3.2 still the newest release, with the repository pushed 2026-12-09.
 
 - 2026-12-12 - Volatile refresh: the unreleased firewall train turned from tests to the user surface through 2026-12-11 (saved_rule_file renamed with an auto default that creates preset rule files, the default saved_rule_file pointing at the environment rule file, a rule-loading and precedence end-to-end test, and the first firewall documentation drafts), v0.3.2 still the newest release, with the repository pushed 2026-12-11.
+- 2026-12-17 - Volatile refresh: the unreleased train ran on through 2026-12-17 (firewall settings in the generated TOML configs, the DROP_INPROGRESS_FIREWALL flag and the -c --config argument removed, the preset rule files documented, and a PTY forwarder pending-output fix), v0.3.2 still the newest release, with the repository pushed 2026-12-17.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -48,6 +48,7 @@ v1.0.14 followed on 2026-12-10 (published after that day's volatile reading) as 
 Main ran on past the release through 2026-12-11, unreleased past v1.0.14: the Go SDK gains a GKE pod snapshots extension, an agents-net-dra example arrives for zero-sidecar PEP egress with its docs-site publish, the cilium-egress example migrates to the Go sandbox-router, a warmpool fix keeps released Sandboxes unowned during orphan deletion, the release automation drops its GCP credentials, and the examples consolidate further (the analytics-tool example into jupyterlab, the gke-swap density benchmark out of examples, the gemini-cu-sandbox kind test through the Go router), with the repository pushed 2026-12-11.
 Main ran on through 2026-12-12, unreleased past v1.0.14: a PVC retention policy for Sandboxes (the #2213 feature), a KEP-426 proposal for a RollingUpdate strategy on SandboxWarmPool, a Suspend lifecycle-lock guard in the Go SDK, and example updates (a late-bind storage warm pool on python-runtime-sandbox v1.0.14 and a nono-sandbox walkthrough installing a current release), with the repository pushed 2026-12-12.
 Main ran on through 2026-12-15, still unreleased past v1.0.14: a scope-and-layering guide, gVisor installation supported on macOS hosts, a SandboxClaim metadata-conflict fix, the periodic CI job that builds every image without pushing, three example unit suites wired into make test-unit, the recall-memory example installing v1.0.14 and the execution-scoped token example running on the sandboxd release image, docs pointing Sandbox Router links at the Go router, the stale Substrate compatibility sketch removed from the multi-cluster-fleet example, and examples ownership documentation, with the repository pushed 2026-12-15.
+Main ran on through 2026-12-17, still unreleased past v1.0.14: -o wide printer columns added to the Agent Sandbox CRDs, sandboxd stops returning INTERNAL for bad cwd and watch paths and 500s for filesystem errors a retry cannot fix, and the docs and examples updated (the ClusterNetworkPolicy walkthrough run on v1.0.14, the OpenClaw fleet router on sandbox-router-go v1.0.14, the warmpool and conditions pages clarified), with the repository pushed 2026-12-17.
 
 ## Strengths
 
@@ -104,6 +105,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 
 - 2026-12-12 - Volatile refresh: main ran on through 2026-12-12 unreleased past v1.0.14 (a PVC retention policy for Sandboxes, the KEP-426 RollingUpdate proposal for SandboxWarmPool, a Suspend lifecycle-lock guard in the Go SDK), v1.0.14 still the newest release, with the repository pushed 2026-12-12.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and alive (repository, the v1.0.0 release record, the threat model, the Google announcement, the E2B docs, and the Modal sandbox guide), and the unreleased train recorded through 2026-12-15 (the scope-and-layering guide, macOS gVisor install support, the SandboxClaim metadata-conflict fix, the periodic no-push image-build CI job, example unit suites under make test-unit, and the example and docs updates) with v1.0.14 still the newest release, open issues and PRs at 252 (153 issues only by the search API), and the repository pushed 2026-12-15.
+- 2026-12-17 - Volatile refresh: main ran on through 2026-12-17 (wide printer columns on the Agent Sandbox CRDs, sandboxd error responses cleaned up for bad cwd and watch paths and retry-unfixable filesystem errors, and the docs and example updates), v1.0.14 still the newest release, open issues and PRs moving from 252 to 244 (153 issues only by the search API), with the repository pushed 2026-12-17.
 
 ## See also
 

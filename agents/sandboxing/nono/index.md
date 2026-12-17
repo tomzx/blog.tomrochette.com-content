@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-12-15
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -25,7 +25,7 @@ The README carried testimonials from staff and principal security engineers at D
 
 ## Status
 
-Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-14, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, 326 as of 2026-12-05, 332 as of 2026-12-10, 340 as of 2026-12-12, and 352 as of 2026-12-15.
+Fast-growing with no Hacker News help: 4,519 stars, 302 open issues and PRs, pushed 2026-12-16, created 2026-01-31; open issues and PRs at 317 as of 2026-11-25, 312 as of 2026-12-02, 317 again as of 2026-12-04, 326 as of 2026-12-05, 332 as of 2026-12-10, 340 as of 2026-12-12, 352 as of 2026-12-15, and 350 as of 2026-12-17 (280 issues only by the search API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nolabs-ai/nono&type=date&theme=dark&legend=top-left" />
@@ -44,6 +44,9 @@ Main carried only the release chores through 2026-12-03, so nothing sat unreleas
 The train ran on through 2026-12-11, unreleased past v0.83.0: platform errors explaining session stops and launch blocks and naming unavailable selectors, an assigned profile run directly with --profile @platform, and single-use workload enrolment covered by tests, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-12, and the repository pushed 2026-12-12.
 The train advanced on 2026-12-14 (provider network narrowing made explicit and OAuth capture enforced in the CLI and proxy), with the advisory index re-read at seventeen advisories and nothing new since 2026-12-04 as of 2026-12-15 (the API record's newest publication still 2026-12-04), open issues and PRs at 352 (278 issues only by the search API), and the repository pushed 2026-12-14.
 Main still ends at the 2026-12-03 release chores as of 2026-12-05, the later push being branch activity.
+
+v0.84.0 shipped 2026-12-16 12:47 UTC as the newest release, the stable cut of the post-v0.83.0 train recorded above (platform profile selection with `@platform/<selector>`, local registry packs in advisory policy layers, signed remote session stops, bracketed IPv6 loopback in open_urls gates, and the provider network narrowing with OAuth capture enforced) plus the supervisor line landing: host-side supervisor decision primitives, the NEP-0007 split supervisor's guest and host sides, the host-side credential proxy for host-supervised guests, and `unenroll --purge-local` for switching platforms, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-17, open issues and PRs moving from 352 to 350 (280 issues only by the search API), and the repository pushed 2026-12-16.
+
 **Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, and the advisory record rather than public debate, with the enterprise testimonials the README once carried gone as of 2026-12-05.**
 
 ## Strengths
@@ -97,6 +100,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 
 - 2026-12-12 - Volatile refresh: the unreleased train advanced through 2026-12-11 (platform errors explaining session stops and launch blocks and naming unavailable selectors, --profile @platform direct runs, single-use workload enrolment tests), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs at 340, and the repository pushed 2026-12-12.
 - 2026-12-15 - Volatile refresh: the unreleased train advanced on 2026-12-14 (provider network narrowing made explicit and OAuth capture enforced in the CLI and proxy), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04 (the API record's newest publication still 2026-12-04), open issues and PRs moving from 340 to 352 (278 issues only by the search API), with the repository pushed 2026-12-14.
+- 2026-12-17 - Recorded the v0.84.0 release (published 2026-12-16 12:47 UTC, the stable cut of the post-v0.83.0 train plus the NEP-0007 split supervisor landing with its host-side decision primitives and credential proxy, and unenroll --purge-local), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs moving from 352 to 350 (280 issues only by the search API), with the repository pushed 2026-12-16.
 
 ## See also
 

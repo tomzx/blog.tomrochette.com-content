@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-15
+updated: 2026-12-17
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -38,6 +38,7 @@ The train cut six more prerelease builds through 2026-12-12 (two later on 2026-1
 The train ran on through 2026-12-14: the reference-time plan recorded in docs across three phases (the CPU profile's configuration pinned outside the time ABI, the time ABI's reference-time mode pinned behind an opt-in, and the reference-time capture and restore pinned), supervised runs running in the sandbox-lifecycle scenario with a supervisor gating a run on --json-status-fd, the host export's boot tokens rendered beside their parser, a GPT root expecting the nil disk GUID refused, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-14 07:34 UTC and the repository pushed 2026-12-14.
 
 The train ran on through 2026-12-15: the time ABI reached its reference-time mode end to end (microVMs running in the time ABI's reference-time mode with the guest's time ABI on the reference TSC page, the plan's phases 6 through 8 recorded, OpenVMM pinning reference-time verification and page invalidation, and the verification mapped in the OpenVMM roadmap doc), a guest kernel crash now ends the VM, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-15 06:52 UTC, still no stable release, and the repository pushed 2026-12-15.
+The train ran on through 2026-12-17: the reference-time plan's phase 9 recorded (a script restoring a microVM at another TSC rate with its validation recorded), the downtime machinery's removal pinned in OpenVMM and mapped in the roadmap doc, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-17 01:18 UTC, still no stable release, and the repository pushed 2026-12-17.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -97,6 +98,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-12 - Volatile refresh: the dev prerelease train cut six more builds (two on 2026-12-11 after the 05:25 UTC cut and four on 2026-12-12) while main added a busy exec refusal, a post-OOM cleanup-probe timeout bound, capture capacities taken before the store, a snapshot-view foreign-file fix, and the reference-time spike's WHP and KVM results, still with no stable release and the repository pushed 2026-12-12.
 - 2026-12-14 - Volatile refresh: the train ran on through 2026-12-14 (the reference-time plan's three phases recorded in docs with the CPU-profile configuration pinned outside the time ABI, the time ABI's reference-time mode and its capture and restore pinned behind opt-ins, supervised runs in the sandbox-lifecycle scenario gated on --json-status-fd, the host export's boot tokens rendered, the nil-GUID GPT root refused, and refreshed performance baselines) with the newest dev prerelease cut 2026-12-14 07:34 UTC, still no stable release, and the repository pushed 2026-12-14.
 - 2026-12-15 - Volatile refresh: the train ran on through 2026-12-15 (the time ABI's reference-time mode reached end to end on the reference TSC page with the plan's phases 6 through 8 recorded and OpenVMM pinning reference-time verification and page invalidation, a guest kernel crash ending the VM, and refreshed performance baselines) with the newest dev prerelease cut 2026-12-15 06:52 UTC, still no stable release, and the repository pushed 2026-12-15.
+- 2026-12-17 - Volatile refresh: the train ran on through 2026-12-17 (the reference-time plan's phase 9 recorded with a restore-at-another-TSC-rate script, the downtime machinery's removal pinned in OpenVMM and mapped in the roadmap doc, and refreshed baselines) with the newest dev prerelease cut 2026-12-17 01:18 UTC, still no stable release, and the repository pushed 2026-12-17.
 
 ## See also
 
