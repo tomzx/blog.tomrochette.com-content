@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -57,6 +57,7 @@ A follow-up question thread, "Viable open source Claude Design alternative?", dr
 
 The desktop app and the self-hosted stack are free and Apache-2.0, and the agent is your own coding CLI subscription or key, so the core loop costs nothing beyond that.
 The vendor sells model credits under OpenDesign Go, one subscription for the whole team with unlimited members, free invites, and shared credits and concurrency: Go at $10 a month (first month $8, or $84 a year) for up to $220 of Coding Plan credits and 10 shared concurrent tasks, Go Plus at $20 a month (first month $16, or $168 a year) for up to $310 (up to $290 Coding Plan plus $20 Top Models) and 20 tasks, Go Pro at $100 a month (first month $80, or $840 a year) for up to $780 and 30 tasks, and Go Max at $200 a month (first month $160, or $1,680 a year) for up to $1,410 and 50 tasks, as of 2026-12-02.
+Go Ultra joined above Go Max, first recorded 2026-12-17: $600 a month against a $1,000 regular monthly price during the Year-End Sale, or $400 a month billed yearly ($4,800 the first year), carrying up to $6,000 a month of Coding Plan credits beside $2,000 of included credits (an $8,000 total monthly pool), 100 shared concurrent tasks, and 365-day unlimited windows on the flagship models.
 A Free plan carries no recurring credits and its credits cannot fund API calls; BYOK works on every plan including Free.
 
 ## Price history
@@ -64,6 +65,7 @@ A Free plan carries no recurring credits and its credits cannot fund API calls; 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-12-02 | OpenDesign Go | Baseline: Free $0 (no recurring credits, none usable for API calls); Go $10/mo (first month $8, $84/yr; up to $220 Coding Plan credits, 10 shared concurrent tasks); Go Plus $20/mo (first month $16, $168/yr; up to $310, 20 tasks); Go Pro $100/mo (first month $80, $840/yr; up to $780, 30 tasks); Go Max $200/mo (first month $160, $1,680/yr; up to $1,410, 50 tasks); unlimited members on every tier. | [OpenDesign pricing](https://open-design.ai/pricing) |
+| 2026-12-17 | Go Ultra | New top tier above Go Max: $600/mo against a $1,000 regular monthly price, or $400/mo billed yearly ($4,800 first year); up to $6,000/mo Coding Plan credits beside $2,000/mo included credits ($8,000/mo total pool), 100 shared concurrent tasks, 365-day unlimited windows. | [OpenDesign pricing](https://open-design.ai/pricing) |
 
 ## Compared to
 
@@ -86,6 +88,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
+- 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (8 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them and the two open-design.ai pages answering 403 to scripted fetchers while the alternate fetcher reads them in full, so no dead source): the release train unchanged at open-design-v0.27.4 (December 9), the changelog at that tag standing, the od CLI re-read at 6.0.2, the repository pushed December 17, 2026 (Apache-2.0, not archived), and the pricing page re-read with the Go, Go Plus, Go Pro, and Go Max ladder and prices unchanged but a new Go Ultra tier above Go Max, recorded in Pricing and Price history, with the site's Year-End Sale running and its stats banner now reading 21 Coding Agents beside the README's inconsistent counts.
 
 ## See also
 

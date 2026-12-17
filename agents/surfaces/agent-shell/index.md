@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -77,6 +77,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (11 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): the package header re-read at version 1.0.5 above the recorded 0.99.7, the README roster re-read at 26 supported agents above the recorded 25, still no tagged release with MELPA still the versioned channel, and open issues re-read at 15; the repository pushed December 14, 2026 (GPL-3.0, not archived).
+- 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (GPL-3.0, not archived), still no tagged release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -94,6 +94,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
 - 2026-12-16 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
+- 2026-12-17 - Volatile re-verification on the pushed and released signals: the repository pushed December 17, 2026 (not archived), the weekly train shipped stable v1.33.0 (December 16, experimental controls over Zed's automatic npm package downloads and command runs, macOS Quick Look in the Project Panel, terminal output opening in an editor tab, more Mermaid diagrams in Markdown preview, and faster multibuffer editing, plus the agent terminal-output limit setting, the agents-sidebar thread import command, and safeguards on prompts imported via zed://agent), graduating the v1.33.0-pre tag above stable v1.32.0.
 
 ## See also
 
@@ -111,3 +112,4 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - https://zed.dev/docs/ai/mcp - MCP support for the Zed agent: Zed uses the Model Context Protocol to interact with context servers, Tools and Prompts supported, re-verified 2026-12-05
 - https://news.ycombinator.com/item?id=40902826 - the 2024 auto-download consent thread (Zed Editor automatically downloads binaries and NPM packages without consent, July 8, 2024, 239 points and 173 comments as of 2026-12-05, read through Algolia)
 - https://news.ycombinator.com/item?id=47002825 - the 2026 graphics-stack switch thread (Zed editor switching graphics lib from blade to wgpu, February 13, 2026, 317 points and 308 comments as of 2026-12-05, read through Algolia)
+- https://api.github.com/repos/zed-industries/zed/releases/tags/v1.33.0 - the December 16, 2026 release notes: the experimental npm download and command-run controls, macOS Quick Look in the Project Panel, terminal output in an editor tab, more Mermaid diagrams in preview, faster multibuffer editing, the agent terminal-output limit setting, the thread import command, and the prompt-import safeguards, read 2026-12-17

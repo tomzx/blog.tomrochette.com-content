@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -72,6 +72,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 9, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (9 answering 200, the api.github.com URL answering 403 to the batched fetch while the authenticated gh api reads it, so no dead source): the release list re-read at nine releases still headed by v0.3.3301 (December 1) and open issues re-read at 166; the repository pushed December 15, 2026 (MIT, not archived).
+- 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 
 ## See also
 

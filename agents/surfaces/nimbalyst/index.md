@@ -1,7 +1,7 @@
 ---
 title: Nimbalyst
 created: 2026-10-11
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source]
 readability: 3
@@ -90,6 +90,7 @@ Not for terminal-first developers, and not for teams that need an independently 
 - 2026-12-12 - Volatile re-verification on the pushed signal, recorded pre-release v0.86.0 (December 12, GPT-6.3 Astra in Codex and OpenAI sessions, the Codex effort picker using model-reported reasoning levels, Settings > Storage prompt-image and backup management with database compaction, and a Year in Review report) opening the v0.86 train above stable v0.85.2; the repository pushed December 12 (MIT, not archived).
 - 2026-12-13 - Volatile re-verification on the pushed and released signals, recorded pre-releases v0.86.1 (December 12, model-family picking in the picker or in actions and automations following the newest enabled version of that provider, board-update calls covering up to 500 sessions, Git starting in a separate process on Linux during shell change tracking, and Settings > Storage database and backup space breakdowns with previewed cleanup and separate retention) and v0.86.2 (December 13, manual child session reporting in Agent Features with automatic reporting still the default, Claude and Codex usage rings showing elapsed window time, Remove from workstream from the session right-click, and fixes for the New Worktree dialog's remote-branch refresh and the archive unsaved-work notice) above v0.86.0; the repository pushed December 13 (MIT, not archived).
 - 2026-12-15 - Volatile re-verification on the released signal, recorded pre-release v0.86.3 (December 14, the project-less-window start page, Claude sign-in without a terminal, the Review with <agent> background review action, all-projects mobile sync, model listing with spawn-by-model for agents, and the role-and-email first run dropped) and v0.86.4 (December 14, OpenAI-compatible endpoints as a chat provider with named endpoints in Settings) above v0.86.2; the repository pushed December 14 (MIT, not archived).
+- 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), the release train unchanged at stable v0.86.4 (December 14).
 
 ## See also
 

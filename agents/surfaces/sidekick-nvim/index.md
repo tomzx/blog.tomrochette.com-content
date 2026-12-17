@@ -1,7 +1,7 @@
 ---
 title: sidekick.nvim
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, neovim, agent-hosts]
 readability: 3
@@ -69,6 +69,7 @@ Not for anyone who wants structured agent output in the editor or a plugin on a 
 - 2026-12-05 - Created.
 - 2026-12-09 - Volatile re-verification on the pushed signal: the repository pushed December 8, 2026 (a Neovim URI API fix, its first commit since September 8), ending the three-month quiet stretch, with the release train unchanged at v2.3.0 (March 20).
 - 2026-12-14 - Rotation re-verification on the pushed signal, every cited URL re-fetched live: the repository pushed December 13, 2026 (a Zaly support feature), one day after the December 8 commit that ended the three-month quiet stretch, with the release train unchanged at v2.3.0 (March 20) and the open-issue count unchanged at 61.
+- 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (5 answering 200, the api.github.com URL answering 403 to the batched fetch while the authenticated gh api reads it, so no dead source): the README re-read with the NES and terminal feature set standing, the release list still headed by v2.3.0 (March 20, 2026) above v2.2.0 and v2.1.0, open issues re-read at 60, the HN footprint re-read at 9 points and 1 comment, and the repository pushed December 13, 2026 (Apache-2.0, not archived).
 
 ## See also
 

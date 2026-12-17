@@ -1,7 +1,7 @@
 ---
 title: Codeg
 created: 2026-10-11
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, agentic-development-environments, open-source]
 readability: 3
@@ -95,6 +95,7 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 12, 2026 (Apache-2.0, not archived), the release train unchanged at v0.54.0 (December 11).
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (Apache-2.0, not archived), the release train unchanged at v0.54.0 (December 11).
 - 2026-12-16 - Volatile re-verification on the released signal, recorded v0.55.0 (December 15, the Files tab in chat conversations, the folder-indented sidebar and first-launch sections, extension-page state, ~ in the folder picker, clickable inline links, self-updating Windows servers, Token Usage pricing for more models, and adapter updates with Codex 2.15.0 defaulting to GPT-6.3 Astra, Claude Code 0.117.1, and Pi 0.0.36) as the new latest release; the repository pushed December 16 (Apache-2.0, not archived).
+- 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (6 answering 200, the api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): the README re-read with the twenty built-in agents standing, the release train unchanged at v0.55.0 (December 15), the docs site answering live, and the Hacker News search re-run still finding no dedicated story among the codegen substring matches; the repository pushed December 17, 2026 (Apache-2.0, not archived).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: puppyone
 created: 2026-10-27
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, open-source, agent-context]
 readability: 3
@@ -91,6 +91,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (Apache-2.0, not archived), the release train unchanged at v0.5.1 (November 28).
 - 2026-12-13 - Volatile re-verification on the pushed and released signals: the repository pushed December 13, 2026 (Apache-2.0, not archived), the desktop train unchanged at v0.5.1 (November 28) with a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded v0.6.0 (December 14, the signed and notarized macOS build beside the unsigned Windows x64 Rust GPUI bundle, promoted from internal v0.6.0-internal.78 with mirrored SHA-256 metadata, its notes naming the v0.5.1 promotion to main and the localized secure-credential-storage errors through two PR titles) as the new latest desktop release above v0.5.1; the repository pushed December 14 (Apache-2.0, not archived).
+- 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (Apache-2.0, not archived), the release train unchanged at v0.6.0 (December 14) with the host-v0.1 prerelease line unchanged since December 11.
 
 ## See also
 

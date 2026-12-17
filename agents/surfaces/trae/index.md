@@ -1,7 +1,7 @@
 ---
 title: Trae
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance, llm=glm-5.4]
 readability: 3
@@ -52,6 +52,7 @@ The July 2025 telemetry analysis thread kept it in the discussion, not always fa
 Free: limited usage with limited autocomplete, Auto mode only; the 5,000-autocompletions-a-month and 2-concurrent-cloud-tasks figures, absent from the 2026-12-07 and 2026-12-11 fetches, are back in the page's Compare Plans table on the 2026-12-16 re-fetch.
 Pro $20/month ($20 usage, unlimited autocomplete, 10 tasks), Pro+ $60/month ($60 usage, 15 tasks), Ultra $200/month ($200 usage, 20 tasks, model early access), as of 2026-10-11 (re-verified, unchanged).
 A September 2026 repricing roughly doubled every paid tier and dropped the $3 Lite tier; as of 2026-09-16 the ladder was Lite $3 ($5 usage), Pro $10 ($20 usage, 10 tasks), Pro+ $30, Ultra $100.
+Annual billing prices the same three paid tiers at $16.67, $50, and $166.67 a month (about $200, $600, and $2,000 a year), read 2026-12-17.
 
 ## Price history
 
@@ -87,6 +88,7 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier reads Auto mode only, limited usage, and limited autocomplete with its 5,000-completion and 2-cloud-task figures absent from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points); the Pricing line carries the figures with their last verified date.
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier still reads Auto mode only, limited usage, and limited autocomplete with the 5,000-completion and 2-cloud-task figures absent again from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 - 2026-12-16 - Rotation re-verification, all cited URLs re-fetched live: the pricing page's Compare Plans table is back, the 5,000-completion and 2-cloud-task figures visible again after two fetches without them, with the tier ladder and usage dollars unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
+- 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the Compare Plans table present and the free tier's 5,000-completion figure back in the page data (rendered without the comma this fetch) beside the unchanged $20/$60/$200 ladder, and annual billing exposed at $16.67, $50, and $166.67 a month for Pro, Pro+, and Ultra, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 
 ## See also
 

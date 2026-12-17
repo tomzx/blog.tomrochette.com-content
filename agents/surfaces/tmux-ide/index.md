@@ -1,7 +1,7 @@
 ---
 title: tmux-ide
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, terminal, agent-hosts, tmux]
 readability: 3
@@ -74,6 +74,7 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 
 - 2026-12-14 - Created.
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
+- 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
 
 ## See also
 

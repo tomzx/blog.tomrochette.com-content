@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -112,9 +112,10 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-09 - Volatile re-verification on the released signal, recorded 1.149.1 (December 8, a servicing point release whose body links the shared v1_149 update notes) as the current stable above 1.149.0; microsoft/vscode pushed December 9 (MIT, not archived).
 - 2026-12-10 - Volatile re-verification on the pushed and released signals, recorded 1.150.0 (December 9, experimental multi-root workspaces in one Agents window session, remote sessions with your own model routers and API keys, continue on web or mobile with a QR handoff into GitHub Mobile, debug session context attached to chat, sandbox profiles across remote agent hosts, and SHA-256 repository support) as the current stable above 1.149.1; microsoft/vscode pushed December 10 (MIT, not archived).
 - 2026-12-11 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 11, 2026 (MIT, not archived), the stable train unchanged at 1.150.0 (December 9).
-- 2026-12-16 - Volatile re-verification on the released signal, recorded 1.151.0 (December 15, GitHub Environments generally available for sharing a development machine and picking agent sessions up from another device or Copilot experience, Automations in preview managing recurring tasks remotely and surviving client disconnects, experimental Apple containers running Dev Containers in the Agents window without Docker on Apple silicon, experimental custom-agent handoffs inside Agent Host sessions, and a Markdown editor inserting tables, code blocks, and Mermaid diagrams with direct Mermaid flowchart editing) as the current stable above 1.150.0; microsoft/vscode pushed December 16 (MIT, not archived).
 - 2026-12-13 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 13, 2026 (MIT, not archived), the stable train unchanged at 1.150.0 (December 9).
 - 2026-12-15 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 15, 2026 (MIT, not archived), the stable train unchanged at 1.150.0 (December 9).
+- 2026-12-16 - Volatile re-verification on the released signal, recorded 1.151.0 (December 15, GitHub Environments generally available for sharing a development machine and picking agent sessions up from another device or Copilot experience, Automations in preview managing recurring tasks remotely and surviving client disconnects, experimental Apple containers running Dev Containers in the Agents window without Docker on Apple silicon, experimental custom-agent handoffs inside Agent Host sessions, and a Markdown editor inserting tables, code blocks, and Mermaid diagrams with direct Mermaid flowchart editing) as the current stable above 1.150.0; microsoft/vscode pushed December 16 (MIT, not archived).
+- 2026-12-17 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 17, 2026 (MIT, not archived), the stable train unchanged at 1.151.0 (December 15); the Changes entries returned to date order after the December 16 bullet was found sitting between the December 11 and December 13 entries.
 
 ## See also
 
