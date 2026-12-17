@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -99,6 +99,7 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-12-11 - Re-verification on the pushed signal: two more documentation commits since the last pass, seven clients added to the extension matrix (#3634, 2026-12-08) and Kiro added to the extension client matrix (#3642, 2026-12-10), with no specification text changed and 2026-07-28 still the newest release
 - 2026-12-15 - Re-verification on the pushed signal: two documentation commits since the last pass, Mattt Zmuda moved to Swift SDK emeritus (#3651, 2026-12-14) and code blocks with comments switched to jsonc (#3641, 2026-12-14), with no specification text changed and 2026-07-28 still the newest release; the 2026-12-15 pushed_at moved by a side-branch push
 - 2026-12-16 - Re-verification on the pushed signal: the 2026-12-16 pushed_at moved with zero default-branch commits behind it (a side-branch push, the newest default-branch commit still the 2026-12-14 emeritus move, #3651), with no specification text changed and 2026-07-28 still the newest release
+- 2026-12-17 - Rotation re-verification: every cited URL re-fetched live with no dead sources, and the specification revision re-confirmed at 2026-07-28 (the schema directory's newest dated folder unchanged, the next revision still in draft); the default branch carries docs-only commits since the last pass (Inspector docs brought up to 2.19.0 #3656 and the Swift MCP SDK promoted to Tier 1 #3658, both 2026-12-16, an affiliation update #3659, and schema-docs examples for ToolAnnotations, Prompt, and ResourceTemplate #3640, 2026-12-17), with no specification text changed and 2026-07-28 still the newest release
 
 ## See also
 

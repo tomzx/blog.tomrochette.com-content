@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-17
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
 # 40 most recent digest lines here (218 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-16 | protocols | the awesome-mcp-servers additions of 2026-12-15 resolve with two rejections on the servers-and-utility-layers ruling | andronaft/poolpro-mcp (0 stars, 0 forks, MIT, created 2026-12-04, a pool-chemistry dosing MCP server listing PR #23260) and sbanthia92/second-read (3 stars, 0 forks, MIT, created 2026-09-30, a local draft-review MCP server running on the maker's own Anthropic key, a 2-hit HN search, listing PR #23257); reopen on traction or independent coverage"

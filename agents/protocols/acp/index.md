@@ -1,7 +1,7 @@
 ---
 title: Agent Client Protocol (ACP)
 created: 2026-08-24
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, editor-integration]
 readability: 3
@@ -20,7 +20,7 @@ ACP is an open protocol that standardizes communication between code editors and
 Agents run as editor subprocesses speaking JSON-RPC over stdio, with message types for the coding UX that matters (session lifecycle, permission requests, diffs).
 The protocol reuses MCP's JSON representations where it can and keeps user-readable text in Markdown.
 **Zed originated it, JetBrains co-developed it after merging its own internal Junie protocol effort, and the repository now lives under the vendor-neutral `agentclientprotocol` organization, Apache-2.0.**
-The current stable protocol version is 1, with v2 now in Preview (moved from Draft on 2026-11-20, after 17 alpha releases of the v2 schema and a beta.1 schema tag), a migration guide already published, and official Kotlin, Java, Python, Rust, and TypeScript SDKs: both flagship SDKs crossed 1.0.0 in June 2026 and have kept moving, with the Rust crate at 5.9.0 and the TypeScript package at 2.15.0 (both published 2026-12-11, riding the same afternoon's schema train that added the unstable session/rewind method and quota-pool URLs), as of 2026-12-12; the Rust 5.0.0 major (2026-11-02) adopted schema 1.15, split its API into v1 and v2 surfaces, and dropped JSON-RPC batch support.
+The current stable protocol version is 1, with v2 now in Preview (moved from Draft on 2026-11-20, after 17 alpha releases of the v2 schema and a beta.1 schema tag), a migration guide already published, and official Kotlin, Java, Python, Rust, and TypeScript SDKs: both flagship SDKs crossed 1.0.0 in June 2026 and have kept moving, with the Rust crate at 5.9.0 and the TypeScript package at 2.15.0 (both published 2026-12-11, riding the same afternoon's schema train that added the unstable session/rewind method and quota-pool URLs), as of 2026-12-17 (registry re-reads, unchanged); the Rust 5.0.0 major (2026-11-02) adopted schema 1.15, split its API into v1 and v2 surfaces, and dropped JSON-RPC batch support.
 
 ## Status
 
@@ -33,7 +33,7 @@ The repository shows about 4.4k stars as of 2026-10-13, with roughly 2,400 commi
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=agentclientprotocol/agent-client-protocol&type=date&legend=top-left" />
 </picture>
 
-The official agents list re-counted at 56 entries (2026-12-11) and now includes Codex CLI (via the protocol project's adapter), the Claude agent (via Zed's SDK adapter), Gemini CLI, Cursor, OpenCode, Goose, Junie, Kiro CLI, Factory Droid, Cline, Kimi CLI, Qwen Code, OpenHands, Poolside, and GitHub Copilot in public preview since 2026-01-28.
+The official agents list re-counted at 58 entries (2026-12-17) and now includes Codex CLI (via the protocol project's adapter), the Claude agent (via Zed's SDK adapter), Gemini CLI, Cursor, OpenCode, Goose, Junie, Kiro CLI, Factory Droid, Cline, Kimi CLI, Qwen Code, OpenHands, Poolside, and GitHub Copilot in public preview since 2026-01-28.
 Clients include Zed, JetBrains IDEs (beta in the 25.3 release candidates, December 2025), Neovim and Emacs plugins, VS Code extensions, and Devin Desktop.
 In this index, [OpenCode](../../harnesses/opencode/index.md) ships `opencode acp`, and [JetBrains](../../surfaces/jetbrains/index.md), [Zed](../../surfaces/zed/index.md), [Junie](../../harnesses/junie/index.md), and [Windsurf's Devin Desktop](../../surfaces/windsurf/index.md) all host agents through it.
 Remote, cloud-hosted agents are explicitly still work in progress.
@@ -44,6 +44,8 @@ The SDK trains followed on 2026-12-10, after the last pass's registry reads: the
 The trains moved again the afternoon of 2026-12-11 (16:46 UTC, after that fetch): v1.25.0 with schema-v1.38.0 and schema-v2.0.0-beta.7, carrying the unstable session/rewind method with its session_rewound update (#3112) and a url field on quota pools (#3108), and both flagship SDKs followed the same afternoon, the Rust crate to 5.9.0 and the TypeScript package to 2.15.0 (both published 2026-12-11, fetched 2026-12-12).
 The default branch's docs work beside the release added Verre to the Desktop and web workspaces (#3094) and NetBeans with the BeanBot plugin to the clients (#3107), a session-rewind RFD with the v2 Client capability that serves it (#3109, #3110), and a token-usage RFD defining per-call and cumulative usage (#2485); the agents list holds at 56 with no agents-list commit since the 2026-12-11 recount.
 The default branch then carried dependency-bump commits only across 2026-12-14 and 12-15 (#3124 to #3128, jiff-core, the Rust toolchain, the install-action, and an eleven-package minor group), with no new tag past v1.25.0 with schema-v1.38.0 and schema-v2.0.0-beta.7, both flagship SDKs standing at their 2026-12-11 publishes (Rust 5.9.0, TypeScript 2.15.0), and the agents list holding at 56 (fetched 2026-12-15).
+
+The trains moved again on 2026-12-16 (13:44 UTC): v1.26.0 with schema-v1.39.0 and schema-v2.0.0-beta.8, stabilizing session options in the schema (#3133), making session rewind v2-only (#3138), adding unstable token_usage updates and cumulativeUsage (#3129), and updating the Java library page (#3136), with both flagship SDKs standing at their 2026-12-11 publishes (Rust 5.9.0, TypeScript 2.15.0, registry re-reads 2026-12-17); the client and library docs added Software Factory to the ACP client directory (#3118), aSup and Ducoro to the Desktop and web workspaces and Agent Canvas to the desktop workspaces (#3119 to #3121), AgentPark to the clients and agents (#3130), Kylon to the Teams and automation clients (#3131), buraq (C++) to the community libraries (#3115), and Plurnk to the agents and clients (#3137), with the agents list re-counted at 58 entries (2026-12-17).
 
 ## Strengths
 
@@ -113,6 +115,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the SDK trains followed the 2026-12-09 protocol train on 2026-12-10, after the last pass's registry reads (the Rust crate to 5.8.0 with the stable session titles and the MCP-over-ACP error codes, #553, and the TypeScript package to 2.14.0 on schema v1.37.0 and schema-v2.0.0-beta.6, #394), the default branch moved docs-only on 2026-12-10 and 12-11 (quota methods in the retry tables with the idempotency RFD updated #3095, stable session methods added to the v1 overview #3096, missing draft capabilities added to the v2 migration guide #3097, the code for an unresolved MCP server ID named #3099, session/fork described on its own draft page with the fork RFD brought up to date #3100 and #3103, and Teleharness added to the Desktop and Phones clients #3106), the agents list re-counted at 56 entries (2026-12-11), and no new tag past v1.24.0 with schema-v1.37.0 and schema-v2.0.0-beta.6; the What-it-is SDK figures and the crates, npm, and agents reference lines moved with the re-reads
 - 2026-12-12 - Re-verification on the release signal: the trains moved the afternoon of 2026-12-11, after the last pass's fetch (v1.25.0 with schema-v1.38.0 and schema-v2.0.0-beta.7: unstable session/rewind with its session_rewound update #3112 and a url on quota pools #3108), and both flagship SDKs followed the same afternoon (Rust 5.9.0, TypeScript 2.15.0, both published 2026-12-11); client docs added Verre and NetBeans with the BeanBot plugin (#3094, #3107) while the RFD queue gained session-rewind and token-usage drafts (#3109, #3110, #2485); the agents list holds at 56; the What-it-is SDK figures and the crates, npm, and agents reference lines moved with the registry reads
 - 2026-12-15 - Re-verification on the pushed signal: the default branch carried dependency-bump commits only on 2026-12-14 and 12-15 (#3124 to #3128), with no new tag past v1.25.0 with schema-v1.38.0 and schema-v2.0.0-beta.7 and both flagship SDKs standing at their 2026-12-11 publishes (Rust 5.9.0, TypeScript 2.15.0), the agents list holding at 56
+- 2026-12-17 - Re-verification on the pushed and release signals: the trains moved on 2026-12-16 (v1.26.0 with schema-v1.39.0 and schema-v2.0.0-beta.8, 13:44 UTC, stabilizing session options #3133, session rewind made v2-only #3138, unstable token_usage updates and cumulativeUsage #3129), both flagship SDKs standing at their 2026-12-11 publishes (Rust 5.9.0, TypeScript 2.15.0, registry re-reads unchanged), and the client and library docs added Software Factory #3118, aSup, Agent Canvas, and Ducoro #3119 to #3121, AgentPark #3130, Kylon #3131, buraq #3115, and Plurnk #3137, with the agents list re-counted at 58 entries (2026-12-17); the What-it-is as-of, the agents sentence, and the agents reference line moved with the re-reads
 
 ## See also
 
@@ -125,7 +128,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 ## References
 
 - https://agentclientprotocol.com - official introduction: stdio model, MCP type reuse, protocol version 1
-- https://agentclientprotocol.com/get-started/agents - the agent list (56 entries: Codex CLI, Claude Agent SDK, Gemini CLI, Cursor, OpenCode, Copilot CLI preview, OpenHands, Poolside; re-counted 2026-12-11, re-read 2026-12-12 with no agents-list commit since)
+- https://agentclientprotocol.com/get-started/agents - the agent list (58 entries: Codex CLI, Claude Agent SDK, Gemini CLI, Cursor, OpenCode, Copilot CLI preview, OpenHands, Poolside, AgentPark, Plurnk; re-counted 2026-12-17 through the docs source after the live page's client-side render)
 - https://agentclientprotocol.com/get-started/clients - the client list (Zed, JetBrains, Neovim, Emacs, VS Code, Devin Desktop; the former overview/clients address redirects here)
 - https://github.com/agentclientprotocol/agent-client-protocol - Apache-2.0 repository, SDKs, stars as of 2026-10-13
 - https://agentclientprotocol.com/announcements/sdk-1-0-releases - the Rust and TypeScript SDKs at 1.0.0 (June 2026), fetched via the site's markdown mirror
