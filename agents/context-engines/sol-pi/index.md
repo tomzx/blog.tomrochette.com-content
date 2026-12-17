@@ -1,7 +1,7 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
 readability: 3
@@ -22,8 +22,8 @@ The project page reports the efficiency results from the paper's auto-research b
 
 ## Status
 
-Young and active: 3,479 stars as of 2026-10-18, 305 forks and 97 open issues as of 2026-12-16, created 2026-09-02, main newest-committed 2026-11-20 with the repository's pushes since then reading as chart updates on a star-history branch (pushed 2026-12-16), MIT licensed, with work continuing toward a Pi v1 baseline.
-On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; nothing of v2 is released yet and the branch is experimental; re-checked 2026-12-11, the branch still carries the three commits past the announcement merged to main on 2026-11-20 (the Pi extension with Codex and Claude Code proxies, 2026-11-24, the review fixes for unfinished cheap turns, restarts, and keep-warm after key adoption, 2026-11-25, and the package merge, 2026-11-28), and no v2 release exists.
+Young and active: 3,479 stars as of 2026-10-18, 307 forks and 97 open issues as of 2026-12-17, created 2026-09-02, main newest-committed 2026-12-16 with the v2 merges and the repository's first release (pushed 2026-12-17), MIT licensed, with work continuing toward a Pi v1 baseline.
+On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; **on 2026-12-16 the branch and the separate v2-swarm work merged to main** (pull requests #138 and #136, hours after the 2026-12-16 read still found the branch three commits past the announcement), with the SoL-Pi Swarm import and the Voxt Fast build (rebranded, with license headers and third-party notices) landing in main, and the repository's first release object, voxt-fast-v0.3.0 (published 2026-12-16), shipping **Voxt Fast**, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm (its source at v2/swarm/examples/voxt-fast, the release notes saying the app is not notarized by Apple); the README News still lists v2 as in development on the branch (fetched 2026-12-17).
 On 2026-10-14 the repository gained an official SoL-Pi skill packaging a Claude Code and Codex hand-off, with a News section of visual examples; it hands the ideas to other agents' sessions rather than porting the mechanisms off Pi.
 **The attention record is thin for the star count: three small Hacker News posts in September 2026 (3, 2, and 2 points) plus a 1-point October Show HN for a third-party harness that applies the method, so the stars ride the NV Labs name and the awesome-list circuit rather than debate.**
 It extends unmodified Pi rather than forking it, which distinguishes it from the rejected third-Pi-derivative family in the harnesses category.
@@ -80,6 +80,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README's v2 news and four-mechanism table, the paper abstract, the NVIDIA project page, the Pi harness repository, and the HN search, the three SoL-Pi posts plus the 1-point Grist Show HN unchanged); corrected the v2 branch claim, since sol-pi-v2-exp has moved past the 2026-11-20 announcement merged to main with three later commits adding the Pi extension with Codex and Claude Code proxies (2026-11-24), review fixes (2026-11-25), and a package merge (2026-11-28), still with no v2 release; the 2026-12-05 pushed signal resolved as chart updates on a star-history branch with main newest-committed 2026-11-20; forks and open issues refreshed (306 and 97).
 - 2026-12-11 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README's v2 news and four-mechanism table, the paper abstract, the NVIDIA project page, the Pi harness repository, and the HN search, the three SoL-Pi posts plus the 1-point Grist Show HN unchanged); the compare re-read through the authenticated API with sol-pi-v2-exp still carrying the same three commits past the announcement and no v2 release; the 2026-12-11 pushed signal resolved as chart updates on the star-history branch with main newest-committed 2026-11-20; forks and open issues unchanged (306 and 97).
 - 2026-12-16 - The pushed signal resolved as chart updates on the star-history branch again (main newest-committed 2026-11-20 and sol-pi-v2-exp still three commits past the announcement, compare checked 2026-12-16); forks and open issues refreshed (305 and 97).
+- 2026-12-17 - Corrected the v2 branch claim (the sol-pi-v2-exp branch and the v2-swarm work merged to main on 2026-12-16, pull requests #138 and #136, hours after the same-day read still found the branch three commits past the announcement) and caught the repository's first release, voxt-fast-v0.3.0 (published 2026-12-16 16:53 UTC), shipping Voxt Fast, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm; main newest-committed 2026-12-16 and pushed refreshed to 2026-12-17; forks and open issues refreshed (307 and 97).
 
 ## See also
 
