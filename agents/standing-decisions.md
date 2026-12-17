@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-17 | evaluation-review | api.github.com 403s to the check_urls batch can persist through solo retries for the rest of a run when the shared unauthenticated hourly pool is spent, so the grounded facts re-verify through the authenticated API and the citations stand | the kiln, skillevaluator, and reviewbench rotation re-fetches (extends the 2026-12-13 line)
 - 2026-12-17 | surfaces | a Changes entry inserted out of date order is a defect repaired in place, with the repair noted on the next dated bullet | vscode-copilot's December 16 bullet sat between the December 11 and December 13 entries, returned to date order
 - 2026-12-17 | surfaces | a rewrite that changes the runtime can freeze the project's npm distribution, recorded beside the download history rather than replacing it | codenomad's @neuralnomads/codenomad dist-tag latest frozen at 1.3.0 while 2.0 ships from GitHub releases and the install scripts
 - 2026-12-17 | surfaces | a pricing figure a fetch dropped can return rendered differently, so the return is checked in the page data before being called absent | trae's 5,000-completions figure present as comma-less 5000 in the pricing page data after the comma'd grep read zero, beside the annual-billing prices newly exposed at $16.67/$50/$166.67 a month

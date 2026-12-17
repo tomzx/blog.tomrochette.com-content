@@ -1,7 +1,7 @@
 ---
 title: "τ²-bench"
 created: 2026-11-18
-updated: 2026-12-15
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, tool-agents, voice]
 readability: 3
@@ -23,7 +23,7 @@ A live leaderboard sits at taubench.com, and the design is the paper's (arXiv 25
 
 ## Status
 
-Active and adopted: 2,473 stars, MIT, created 2025-06-09, pushed 2026-12-14 at repository level on a side-branch push (the default branch's latest commits still the 2026-12-07 Atoms submission merges: the Atoms (smallest.ai) voice-v1 standard leaderboard submission, PR 810, and the atoms provider for smallest.ai's Atoms voice agent, PR 809, after 2026-12-04 with leaderboard tooling: a workflow reproducing a sample of a leaderboard submission, PR 814, a gated workflow uploading submission trajectories to S3, PR 815, and generic secret slots for the Reproduce Submission workflow, PR 823, after 2026-12-01 with community leaderboard submission merges: a Resia Fullplex submission, PR 816, a validated Apriel Voice submission, PR 812, verified Phonic multilingual trajectories, PR 811, a Hydra 1.1 custom voice submission, PR 786, a ServiceNow Apriel Live Realtime provider with evaluation support for the voice bench, and a provider for Smallest AI's Hydra speech-to-speech server, PR 761, after the 2026-11-21 voice-config resubmission and pipeline fix), as of 2026-12-15, on a release train that ran v0.2.0 (2025-10-06, the web leaderboard), v1.0.0 (2026-03-18, voice, banking_knowledge, self-named τ³), and v2.0.0 (2026-10-20, multilingual and voice).
+Active and adopted: 2,473 stars, MIT, created 2025-06-09, pushed 2026-12-16 at repository level (the default branch's latest commits 2026-12-15 and 12-16: a vite 7.3.8 bump closing GHSA-p4f5-76q4-ffq7, PR 892, and the Google gemini-live-1 voice-v2 and banking leaderboard submissions with their S3 trajectory links, PR 903, after the 2026-12-07 Atoms submission merges: the Atoms (smallest.ai) voice-v1 standard leaderboard submission, PR 810, and the atoms provider for smallest.ai's Atoms voice agent, PR 809, after 2026-12-04 with leaderboard tooling: a workflow reproducing a sample of a leaderboard submission, PR 814, a gated workflow uploading submission trajectories to S3, PR 815, and generic secret slots for the Reproduce Submission workflow, PR 823, after 2026-12-01 with community leaderboard submission merges: a Resia Fullplex submission, PR 816, a validated Apriel Voice submission, PR 812, verified Phonic multilingual trajectories, PR 811, a Hydra 1.1 custom voice submission, PR 786, a ServiceNow Apriel Live Realtime provider with evaluation support for the voice bench, and a provider for Smallest AI's Hydra speech-to-speech server, PR 761, after the 2026-11-21 voice-config resubmission and pipeline fix), as of 2026-12-17, on a release train that ran v0.2.0 (2025-10-06, the web leaderboard), v1.0.0 (2026-03-18, voice, banking_knowledge, self-named τ³), and v2.0.0 (2026-10-20, multilingual and voice).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sierra-research/tau2-bench&type=date&theme=dark&legend=top-left" />
