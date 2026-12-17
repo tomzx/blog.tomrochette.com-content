@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -95,6 +95,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the releases API and the v0.60.0 tag, the evaluate and roadmap docs, the docs home, the PyPI project page and its JSON version, the same-named arXiv paper, and the HN search) with no dead source and the claims re-read, all confirmed (the evaluate page's 70 percent coverage default and gate staging, v0.65.7 still the newest release on GitHub and PyPI at 2026-11-23, the naming-note disclaimers, and the single-digit self-submitted threads); pushed date refreshed to 2026-12-12 (a push landing off main, main's newest commit the 2026-12-07 HOL plugin scanner chore, #3055) and counts refreshed (632 forks, 124 open issues and pull requests, 97 issues by the search API); no material change.
 - 2026-12-13 - Volatile re-verification: recorded v0.65.8 (2026-12-13, GitHub and PyPI): Auto interviews and Seed generation on the runtime selected for interviews unless a separate backend is configured for that role, a failed interview start with a saved session surfacing the original provider error instead of a duplicate (#3118), and the release notes' known issue on Auto writing to the current checkout (Ralph can stop on a dirty-checkout error and the in-place setting can be lost before evaluation, #3081); pushed date refreshed to 2026-12-13 with main's newest commit the v0.65.8 release commit (#3166), and counts refreshed (631 forks, 148 open issues and pull requests, 98 issues by the search API).
 - 2026-12-15 - Volatile re-verification: pushed date refreshed to 2026-12-15 with main's newest commit the release-notes preservation fix on tag reruns (#3173) after the gh-release and setup-uv dependency bumps (#3169, #3170), and counts refreshed (630 forks, 148 open issues and pull requests, 98 issues by the search API); v0.65.8 (2026-12-13) still the newest release.
+- 2026-12-17 - Volatile re-verification: pushed date holding at 2026-12-16 with main's newest commit still the multi-criterion evaluation failure-reason fix (#3146), counts holding (630 forks, 142 open issues and pull requests, 98 issues by the search API), and v0.65.8 (2026-12-13) still the newest release; no material change.
 
 ## See also
 

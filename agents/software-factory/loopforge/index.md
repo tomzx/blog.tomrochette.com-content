@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-16
+updated: 2026-12-17
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 960 forks and 652 open issues and pull requests (266 issues by the search API) as of 2026-12-16, since creation on 2026-07-28, pushed 2026-12-16 (pushes landing off main; main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing, #1476), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
+Active and trending: 5,352 stars as of 2026-11-21, 974 forks and 666 open issues and pull requests (270 issues by the search API) as of 2026-12-17, since creation on 2026-07-28, pushed 2026-12-17 (main's newest commit the 2026-12-16 runner task-concurrency fix following each workspace's limit, #2158, ending the #1476 quiet stretch on main), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-12-13 - Volatile re-verification: counts refreshed (947 forks, 709 open issues and pull requests, 241 issues by the search API) and the pushed date moved to 2026-12-13, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); no release past v0.4.5 and no material change.
 - 2026-12-14 - Volatile re-verification: counts refreshed (954 forks, 745 open issues and pull requests, 252 issues by the search API) and the pushed date moved to 2026-12-14, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); no release past v0.4.5 and no material change.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched (repository, README, LICENSE, the deployment doc, the releases API, the product site, the explainx review, the HN search, and the varun1505 list) with no dead source and all claims confirmed, including the ten-CLI executor roster, the LOOP node kinds and designer, the `mode=direct` chat merge, and the deployment defaults (port 8090, first account administrator, the Docker socket root-equivalent with default sandboxes as sibling containers that do not mount it, privileged sandboxes off by default, and the SRI-verified updater); the Local wording updated (the README now marks LoopForge Local deprecated with a planned sunset, no new features or releases planned) and the FAQ line extended to Flowise; counts refreshed (959 forks, 646 open issues and pull requests, 264 issues by the search API) and the pushed date refreshed to 2026-12-15, a push landing off main with main's newest commit still the 2026-12-10 CodeBuddy cache-inclusive input pricing (#1476); v0.4.5 (2026-12-06) still the newest release.
+- 2026-12-17 - Volatile re-verification: counts refreshed (974 forks, 666 open issues and pull requests, 270 issues by the search API) and the pushed date moved to 2026-12-17 with main's newest commit now the 2026-12-16 runner task-concurrency fix following each workspace's limit (#2158), ending main's #1476 quiet stretch; v0.4.5 (2026-12-06) still the newest release.
 
 ## See also
 
