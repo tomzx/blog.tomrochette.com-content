@@ -1,7 +1,7 @@
 ---
 title: AgentGrid
 created: 2026-10-02
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, desktop, canvas, closed-source]
 readability: 3
@@ -82,6 +82,7 @@ Not for anyone who requires open source, an auditable supply chain, or pricing t
 - 2026-11-22 - Re-verified in rotation: all cited sources re-fetched and live (product site, docs, changelog, pricing, the Show HN thread); no factual drift, v2.9.64 (2026-11-16) still current on the closed distribution.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched live; the no-repository record stands unchanged.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched live; recorded v2.12.15 (2026-12-16) as the changelog's latest, up from v2.9.64 with persistent-effort Codex workers and experimental Multiplayer in the head notes, and the Pro and Team price rises, with a Price history row; the docs' eleven-harness list and the homepage's 1,000+ AI builders claim unchanged, and a sibling banner for AgentSmith (Product Hunt) on the homepage noted.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched live; the changelog rendered server-side this run and reads v2.12.16 (2026-12-16, relay-only guest sharing, canvases in database projects, basic OpenCode v2 turns, and credential masking in guest transcripts) past the recorded v2.12.15, and the pricing page rendered with Free $0 and Pro annual at $32.50/month billed $390 yearly (2 months free), the recorded tiers standing.
 
 ## See also
 

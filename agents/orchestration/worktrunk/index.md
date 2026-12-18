@@ -1,7 +1,7 @@
 ---
 title: Worktrunk
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, git-worktrees, cli, open-source]
 readability: 3
@@ -27,6 +27,7 @@ The leading worktree manager of the agent wave: about 9.2k stars, 328 forks, 55 
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, v0.83.0 still the latest release, and main's unreleased batch reads: a bare root's missing default-branch worktree reported without a panic, a failed directory change reported by the PowerShell wrapper (GitHub API).
 
 As of 2026-12-14 the release line stands at v0.85.1 (2026-12-13), per the GitHub releases feed.
+As of 2026-12-18 the default branch pushed 2026-12-18, v0.85.1 (2026-12-13) still the latest release, per the GitHub API.
 As of 2026-12-09 Worktrunk's release line stands at v0.84.0 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&theme=dark&legend=top-left" />
@@ -84,6 +85,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v0.83.0 still the latest release; main's unreleased batch recorded (a bare root's missing default-branch worktree reported without a panic, a failed directory change reported by the PowerShell wrapper).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.84.0 (2026-12-08).
 - 2026-12-14 - Recorded the v0.85.1 release (2026-12-13).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.85.1 still the latest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -26,6 +26,7 @@ Active: last push 2026-12-01, releases v0.9.15 through v0.9.71 (2026-11-30), a t
 As of 2026-12-14 the train stands at v0.9.80 (2026-12-14), the v0.9.7x line and v0.9.80 having run past the v0.9.71 recorded here, per the GitHub releases feed.
 As of 2026-12-16 the train stands at v0.9.81 (2026-12-15), per the GitHub releases feed.
 As of 2026-12-17 the train stands at v0.9.82 (2026-12-17), per the GitHub releases feed.
+As of 2026-12-18 the train stands at v0.9.83 (2026-12-17, Glean content import, meeting recordings read and titled through the public API, Jev 1.16 and 1.14 providers, and per-member billing overrides), the default branch pushed 2026-12-18, per the GitHub releases feed.
 v0.9.15 (October 8) added SSO administration and credential-sharing APIs, current frontier models, a Nebius Token Factory provider, and desktop background-executor chats bound to a device registry, and v0.9.16 (October 8) patched a sharp librsvg CVE and an MCP SDK OAuth issuer binding while adding GitHub MCP server library entries.
 v0.9.17 (October 10) added a workspace changelog of releases, workflow tests as a workspace resource, expanded Shopify operations, and a Checkr integration (GitHub releases).
 v0.9.18 (October 11) added library templates for HubSpot lead-enrichment and Pipedrive deal-follow-up agents, moved project membership to the workspace column, and shipped a performance pass (keyset table paging, non-blocking auth timestamp writes, concurrent Lucid page fetches) (GitHub releases).
@@ -119,6 +120,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-14 - Recorded the v0.9.80 release (2026-12-14).
 - 2026-12-16 - Recorded the v0.9.81 release (2026-12-15).
 - 2026-12-17 - Recorded the v0.9.82 release (2026-12-17).
+- 2026-12-18 - Recorded the v0.9.83 release (2026-12-17), the push date to 2026-12-18.
 
 ## See also
 

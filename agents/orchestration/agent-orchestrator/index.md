@@ -1,7 +1,7 @@
 ---
 title: Agent Orchestrator
 created: 2026-10-06
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, worktrees, multi-harness, desktop]
 readability: 3
@@ -24,6 +24,7 @@ The product is branded Orchestrator.inc, the name its docs site docs.orchestrato
 
 Active and shipping daily: 13,193 stars as of 2026-10-15 (1,788 forks, 821 open issues and pull requests, and 30 contributors as of 2026-10-11), created 2026-02-13 (GitHub API, as of 2026-10-15).
 As of 2026-12-13 v0.16.0 (2026-12-12, the minor cut aggregating 310 added, 89 changed, and 456 fixed pull requests, the full notes in the RELEASE_NOTES.md asset) is the latest release, per the GitHub releases feed.
+As of 2026-12-18 v0.16.1 (2026-12-17, the first stable cut on the v0.16 line, its body carrying no linked pull requests) is the latest release, the nightly train running on to the v0.16.2-nightly builds (2026-12-18) and the default branch pushed 2026-12-18, per the GitHub releases feed.
 Stable releases ride the nightly train, v0.15.6 (2026-11-24, remote-host artifacts listed and published from the desktop, review runs as an explicit state machine with a run supervisor, large attachments streamed to the daemon, and a Turkish locale) the latest stable after v0.15.5 (2026-11-23, a stable backport grouping desktop and mobile Sentry errors by code or normalized message) after v0.15.4 (2026-11-22, a stable hotfix preserving Sentry error messages and splitting issue groups) after v0.15.3 (2026-11-16, PR details, actions, comments, and activity in the session inspector, plus a title bar on every pane to drag and unsplit) after v0.15.2 (2026-11-15, a stable hotfix rotating the desktop and daemon DSNs) after v0.15.1 (2026-11-14) after v0.15.0 (2026-11-13) and v0.14.10 (2026-11-06), v0.14.9 (2026-11-04), v0.14.8 (2026-10-30), and v0.14.7 (2026-10-28), v0.14.6 (2026-10-24), v0.14.5 (2026-10-22), and v0.14.3 (2026-10-19, a full-screen editable artifact viewer and copyable workspace paths with open-in-terminal shortcuts), with a push on 2026-11-27 (GitHub API, as of 2026-11-25).
 As of 2026-11-29 the latest stable is v0.15.8 (2026-11-29, the stable cherry-pick of the RC-builds-report-telemetry-as-stable fix plus the 2026-11-28 stable hotfix carrying 71 fixes) after v0.15.7 (2026-11-28, event Date timestamps kept through the PostHog sanitizer), per the GitHub releases feed, with a push on 2026-11-29 (GitHub API).
 As of 2026-12-03 v0.15.9 (2026-12-02, the stable hotfix carrying 44 fixes from main on v0.15.8, after v0.15.9-rc.1 the same day) is the latest stable, with the nightly train running on to v0.15.10-nightly.202612022056 (2026-12-02), per the GitHub releases feed.
@@ -92,6 +93,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-09 - Handoff re-checks: the supervised-CLI count stands at 35-plus on the repository's own description (re-fetched 2026-12-09) while the awesome-agent-orchestrators listing reads 30-plus harnesses, so the count is kept and the What-it-is line's older 25-more phrasing aligned to the description; recorded v0.15.10 (2026-12-06, the stable telemetry, mobile, cloud, CLI, and onboarding picks carrying 57 pull requests) as the latest stable, published after the 2026-12-03 verification and carried only by the pushed signal; the matrix status cell moved with it.
 - 2026-12-13 - Volatile refresh: recorded v0.16.0 (2026-12-12, 310 added, 89 changed, and 456 fixed pull requests) as the latest release.
 - 2026-12-17 - Coordinator correction from the section-root pass: the README's supported-agents tile grid names 44 agents (fetched 2026-12-17, up from the 15 named at the 2026-12-09 read and 21 at 2026-12-16, Claude Code and Codex leading, Stakpak last) while the repository description still reads 35-plus, so the thesis, What-it-is, and harness-coverage lines moved to the grid count with the description count kept beside it.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.16.1 (2026-12-17) as the latest stable, the nightlies on to the v0.16.2 train, the default branch pushed 2026-12-18.
 
 ## See also
 

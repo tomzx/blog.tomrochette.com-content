@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-12
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -31,6 +31,7 @@ The company raised $18M across seed and Series A in October 2024, led by Insight
 Company claims include 65 percent of the Fortune 500 using the platform (the pricing page as of 2026-10-11, up from roughly half at the September baseline) and 10 million+ agents executed monthly; I could not independently verify either number.
 
 As of 2026-12-12 CrewAI's release line stands at 1.15.52 (2026-12-11, conversational agents and agent projects graduated out of experimental), per the GitHub releases feed.
+As of 2026-12-18 the default branch pushed 2026-12-18, 1.15.52 (2026-12-11) still the latest release on GitHub and PyPI, per the GitHub API.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />
@@ -99,6 +100,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.15.51 (2026-12-08).
 
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.15.52 (2026-12-11, conversational agents and agent projects out of experimental).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with Basic free (the 50 monthly executions) and Enterprise custom unchanged and the 65 percent Fortune 500 claim standing, the default branch pushed 2026-12-18, 1.15.52 still the latest release on GitHub and PyPI.
 ## See also
 
 - [AutoGen](../autogen/index.md) - the maintenance-mode framework CrewAI displaced in mindshare

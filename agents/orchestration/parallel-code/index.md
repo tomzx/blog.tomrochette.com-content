@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -28,6 +28,7 @@ Active and solo-led: 1,060 stars, 144 forks, 23 contributors, and 48 open issues
 As of 2026-12-05 v6.0.0 (2026-12-04, a monthly competitor scorecard in the market docs, task tiles ordered like the sidebar with one-line sidebar rows, Linux icons in standard sizes, and the app's icons migrated to a shared icon module) is the latest release, the first since v5.1.0 (2026-10-29), per the GitHub releases feed.
 
 As of 2026-12-09 Parallel Code's release line stands at v6.0.1 (2026-12-07), per the GitHub releases feed.
+As of 2026-12-18 the default branch pushed 2026-12-17, v6.0.1 (2026-12-07) still the latest release, per the GitHub API.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />
@@ -83,6 +84,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-05 - Volatile refresh: recorded v6.0.0 (2026-12-04) as the latest release after v5.1.0 (2026-10-29).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v6.0.1 (2026-12-07).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v6.0.1 (2026-12-07) still the latest release with main pushed 2026-12-12.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-17, v6.0.1 still the latest release.
 
 ## See also
 

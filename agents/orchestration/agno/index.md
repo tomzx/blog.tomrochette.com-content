@@ -1,7 +1,7 @@
 ---
 title: Agno
 created: 2026-09-29
-updated: 2026-12-15
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -35,6 +35,7 @@ v3.1.1 followed a day later with live progress and cancellation for knowledge pa
 The GA announcement claimed 1M+ new agents created weekly and 22k stars at the time (company claim).
 
 As of 2026-12-15 the release line stands at v3.3.4 (2026-12-14), per the GitHub releases feed.
+As of 2026-12-18 the default branch pushed 2026-12-18, v3.3.4 (2026-12-14) still the latest release on GitHub and PyPI, per the GitHub API.
   As of 2026-12-12 Agno's release line stands at v3.3.3 (2026-12-11, human-in-the-loop MCP elicitation that pauses a run when an MCP server requests input), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agno-agi/agno&type=date&theme=dark&legend=top-left" />
@@ -107,6 +108,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v3.3.3 (2026-12-11, human-in-the-loop MCP elicitation).
 - 2026-12-15 - Recorded the v3.3.4 release (2026-12-14).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with the Free, Pro $150 (the $30, $95, and $300 add-ons), and Enterprise tiers unchanged, the default branch pushed 2026-12-18, v3.3.4 still the latest release on GitHub and PyPI.
 ## See also
 
 - [CrewAI](../crewai/index.md) - the Python framework it is most often benchmarked against

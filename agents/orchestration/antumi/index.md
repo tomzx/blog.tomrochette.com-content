@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-15
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what a coding-agent CLI is, that provider quotas are contractual, and that a README in translation is the floor of what a project documents.
 ---
 
-Antumi (安图米) is an Apache-2.0 desktop workbench that stands in front of the coding-agent CLIs you already have: it brings tasks and bug reports in, hands them to an agent or a team, lets colleagues ask questions in team chat, and carries a conversation on when a provider quota runs out.
+Antumi (安图米) is an AGPL-3.0 desktop workbench that stands in front of the coding-agent CLIs you already have: it brings tasks and bug reports in, hands them to an agent or a team, lets colleagues ask questions in team chat, and carries a conversation on when a provider quota runs out.
 
 **Its bet is that the desktop app, not the CLI, should own the inbox, the sign-offs, and the account switch; the public record is twenty supported agents and 94 releases in ten weeks with no story on Hacker News, and its trust model and source automation documents are Chinese only.**
 
@@ -19,13 +19,14 @@ Antumi (安图米) is an Apache-2.0 desktop workbench that stands in front of th
 The English README lists four behaviors first: a new task or bug in a connected source goes to an agent you pick, which reports back or opens a fix and can write back to the issue; colleagues who mention the agent in Feishu, Lark, DingTalk, or Slack get an answer read from your code; `@` hands a piece of work to another agent; and when a quota runs out the app switches to another account and continues the same conversation, or waits for the reset.
 Bigger work goes to a team (a lead, developers, and a reviewer, each with its own agent and model, all in one worktree) or to a group chat of two to five members that changes no code.
 The README's icon row lists twenty agents, among them Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Kimi Code, DeepSeek Harness, and Antigravity.
-It ships as macOS, Windows, and Linux desktop installers with Android and HarmonyOS builds, as Apache-2.0 code from flyhero and 23 other contributors; the README is Simplified Chinese with an English translation, and the trust model and source automation documents it links are marked Chinese only.
+It ships as macOS, Windows, and Linux desktop installers with Android and HarmonyOS builds, as AGPL-3.0 code from flyhero and 23 other contributors; the README is Simplified Chinese with an English translation, and the trust model and source automation documents it links are marked Chinese only.
 
 ## Status
 
 Active on the default branch: pushed 2026-12-05, 33 open issues, 929 stars, and 130 forks as of 2026-12-05 (GitHub API).
 As of 2026-12-14 the release list head is a stable, v0.23.2 (2026-12-13), past the v0.22.5-beta line that stood at v0.22.5-beta.3 (2026-12-05) (GitHub releases feed).
   As of 2026-12-15 the default branch was pushed 2026-12-15 with v0.23.2 (2026-12-13) still the stable head (GitHub API).
+As of 2026-12-18 the default branch was pushed 2026-12-18 and the release list carries three trains: the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it, plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18) (GitHub releases feed).
 The release list counts 94 releases since the repository was created on 2025-09-25, and its head is a beta, v0.22.5-beta.3 (2026-12-05).
 The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings on desktop and Android, a Gemini API endpoint option, and GitLab merge requests.
 Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
@@ -52,10 +53,11 @@ As of 2026-12-11 the stable head is v0.23.1 (2026-12-10, CNB repositories creati
 - The head of the release line is a beta, on a train of 94 releases in ten weeks.
 - The trust model and source automation documents are Chinese only, so the English README is the floor of the English documentation.
 - Nobody outside the project has published a test, and the release notes credit outside contributors feature by feature but carry no usage record.
+- AGPL-3.0 asks a compliance decision from anyone embedding it in a hosted product, and the repository relicensed from the Apache-2.0 this note first recorded.
 
 ## Pricing
 
-Free and open source under Apache-2.0; I found no paid tier in the README, so pricing does not apply.
+Free and open source under AGPL-3.0; I found no paid tier in the README, so pricing does not apply.
 Costs are your provider accounts and their quotas.
 
 ## Compared to
@@ -77,6 +79,8 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the repository pushed 2026-12-11, the stable line at v0.23.1 as recorded above, the dated beta-head and release-count claims standing.
 - 2026-12-14 - Recorded the stable head v0.23.2 (2026-12-13) past the v0.22.5-beta line.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the stable head stays v0.23.2 (2026-12-13) with the default branch pushed 2026-12-15.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list carries three trains, the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18), the default branch pushed 2026-12-18.
+- 2026-12-18 - The repository relicensed from Apache-2.0 to AGPL-3.0 (the LICENSE file is the GNU AGPL v3 text and GitHub asserts AGPL-3.0), caught by the preflight license check; the definition, What it is, Pricing, Cautions, and license reference corrected.
 
 ## See also
 
@@ -90,7 +94,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 
 - https://api.github.com/repos/flyhero/antumi - repository metadata: created 2025-09-25, default branch main, Apache-2.0, pushed 2026-12-05, 929 stars, 130 forks, 33 open issues, as of 2026-12-05
 - https://raw.githubusercontent.com/flyhero/antumi/main/README.en.md - the English README: the four headline behaviors, the delegation, team, and group chat table, the twenty-agent icon row, and the Chinese-only document links
-- https://api.github.com/repos/flyhero/antumi/license - the Apache-2.0 terms
+- https://api.github.com/repos/flyhero/antumi/license - the AGPL-3.0 terms (the LICENSE file is the GNU AGPL v3 text; the repository relicensed from the Apache-2.0 the note recorded through 2026-12-15)
 - https://api.github.com/repos/flyhero/antumi/releases?per_page=100 - the release list, 94 releases with v0.22.5-beta.3 (2026-12-05) at the head
 - https://api.github.com/repos/flyhero/antumi/releases/latest - the release notes: WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings, the Gemini API endpoint, and GitLab merge requests
 - https://api.github.com/repos/flyhero/antumi/contributors?per_page=100 - 24 contributors, as of 2026-12-05

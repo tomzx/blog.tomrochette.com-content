@@ -1,7 +1,7 @@
 ---
 title: Scion
 created: 2026-10-06
-updated: 2026-12-10
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, containers, isolation, control-plane, google]
 readability: 3
@@ -25,6 +25,7 @@ It ships Gemini CLI and Claude Code harnesses by default, with Codex, OpenCode, 
 
 Active and early: 1,859 stars and 280 forks as of 2026-10-15, created 2026-03-10, with 32 contributors, nightly releases, v0.4.0 (2026-12-07) the newest stable after v0.3.0 (2026-11-11), the v0.4.0-preview line that had run through preview.3 (2026-11-20, after preview.2 on 2026-11-13) having graduated, and a push on 2026-11-27 (GitHub API, as of 2026-11-25). Main, pushed 2026-11-27, carries an unreleased batch: Agents waiting and Reviews cards in the profile inbox, an advisory template drift warning at agent creation, and home persistence and a first-login message for execution containers (GitHub API, as of 2026-11-25).
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new release on the line the note follows, and main's unreleased batch reads: hourly usage rollups, presence counters, and scoped usage APIs, hosted telemetry credential targets named (GitHub API).
+As of 2026-12-18 the default branch pushed 2026-12-18, v0.4.0 (2026-12-07) still the newest stable, with the nightly train publishing through nightly-20261218, per the GitHub API and releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&theme=dark&legend=top-left" />
@@ -80,6 +81,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v0.3.0 still the latest stable release; main's unreleased batch recorded (Agents waiting and Reviews inbox cards, an advisory template drift warning at agent creation, home persistence for execution containers).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new release on the line the note follows; main's unreleased batch recorded (hourly usage rollups, presence counters, and scoped usage APIs, hosted telemetry credential targets named).
 - 2026-12-10 - Volatile refresh: recorded v0.4.0 shipping stable (2026-12-07) past the preview line the note had followed.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.4.0 still the newest stable, the nightly train through nightly-20261218.
 
 ## See also
 

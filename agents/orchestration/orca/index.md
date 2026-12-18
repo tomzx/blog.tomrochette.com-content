@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -28,6 +28,7 @@ Fast and well-funded: about 92.8k stars (92,765) as of 2026-10-15, up from 85.2k
 As of 2026-12-15 the train stands at v1.4.310 (2026-12-14), per the GitHub releases feed.
 As of 2026-12-16 the train stands at v1.4.311 (2026-12-15), per the GitHub releases feed.
 As of 2026-12-17 the train stands at v1.4.312 (2026-12-16), per the GitHub releases feed.
+As of 2026-12-18 the train stands at v1.4.313 (2026-12-17, workspace files sent straight into Telegram, Feishu/Lark, and iMessage chats, account switching per terminal, and a faster, lighter Orca), the default branch pushed 2026-12-18, per the GitHub releases feed.
   As of 2026-12-14 the train stands at v1.4.309 (2026-12-13), per the GitHub releases feed.
 As of 2026-12-13 the train stands at v1.4.308 (2026-12-12, carrying v1.4.307 Linux system tray and MCP Apps in chat plus a cleaner phone chat), per the GitHub releases feed.
 As of 2026-12-01 the train stands at v1.4.284 (2026-11-30, mobile project setup and a unified status-bar pill) after v1.4.283 (2026-11-30, lower desktop memory and background work, a clearer pull request view, and Antigravity usage checking removed on the Antigravity team's guidance) and v1.4.282 (2026-11-29, native Windows on Arm and a new Activity inbox putting agent and bot updates in one place) after v1.4.281 (2026-11-28, better agy support with the picked agy account kept across restores, app rail polish, and phone improvements) and v1.4.280 (2026-11-27, renamed bot threads, answers in chat, and grabbable browser annotations, with Antigravity driven only through the agy CLI or Orca chat) after v1.4.279 (2026-11-27, a cleaner Git diff review side panel, Graph in Changes, a movable browser annotation palette), per the GitHub releases feed, with android-v0.0.72 following on the new-package mobile track on 2026-11-29.
@@ -124,6 +125,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-15 - Recorded the v1.4.310 release (2026-12-14).
 - 2026-12-16 - Recorded the v1.4.311 release (2026-12-15).
 - 2026-12-17 - Recorded the v1.4.312 release (2026-12-16).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v1.4.313 (2026-12-17, the chat-channel file sends and per-terminal account switching) on the train, the default branch pushed 2026-12-18.
 
 ## See also
 
