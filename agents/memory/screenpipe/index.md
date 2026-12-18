@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -27,7 +27,7 @@ The README has led with workflow discovery and off-platform automation since its
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-17 (app-v2.7.218 released 2026-12-17), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-18 (app-v2.7.220 released 2026-12-18), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -139,6 +139,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, the license, the pricing page, the release-tag citations, and the HN threads), with the README's workflow-discovery positioning re-read unchanged and the pricing page re-fetched at 200 with its figures not surfacing to a plain fetch this run (the ladder stands as of its 2026-12-07 read: Free $0, the $21 plan labeled Personal, Business $42 a seat a month, the 50 percent academic first-month discount); recorded the pending post-v2.7.213 batch (December 14-to-15: corporate domain recording limits enforced on Free and Personal with device_id always sent (#8205), paged screenshot work consumed with uploads overlapped (#8181), the Codex ACP adapter updated to 2.15.0 (#8211), the raw-ledger database-free cutover consolidated with the missing raw-capture streams SCR-1452 through SCR-1471 (#8210), and desktop cloud PII redaction moved to AWS Nitro (#8213), the app bumped to 2.7.214 unreleased); the push date refreshed to 2026-12-15.
 - 2026-12-16 - Volatile re-verification: no release after app-v2.7.213; the pending batch extended (December 15-to-16: personal app and website exclusions kept alongside organization rules #8218, false desktop recording status warnings fixed #8219, Codex found outside desktop PATH with recent chats recovered from local sessions #8220, and the app bumped to 2.7.215 and 2.7.216, unreleased); the push date refreshed to 2026-12-16.
 - 2026-12-17 - Recorded app-v2.7.218 (December 17): transient macOS updater relaunch failures retried #8196, fresh macOS screenshot streams preserved during recovery #8198 with paged screenshot work consumed and overlapped with uploads #8181, permitted UI events written to the raw capture ledger SCR-1464 #8201 beside the database-free cutover consolidation SCR-1452, SCR-1468, SCR-1470, and SCR-1471, the corporate domain recording limit enforced on Free and Personal with device_id always sent #8205, and the Codex ACP adapter updated to 2.15.0 #8211; the release objects jump from app-v2.7.213 straight to app-v2.7.218 (the recorded 2.7.215 and 2.7.216 bumps never became releases); no commit sits past the tag; the Status lead moved to app-v2.7.218; the push date refreshed to 2026-12-17.
+- 2026-12-18 - Recorded app-v2.7.220 (December 18, published after the December 17 pass read the train at app-v2.7.218, the lead moved): live transcripts restored in the floating overlay after slow startup #8235, Dia browser identified with its active tab probed via AppleScript #8240, the enterprise policy allowed to fully exit Screenpipe on Quit #8242, desktop onboarding prevented from reopening checkout after trial confirmation #8248, only confirmed privacy matches blocked across the URL and screenshot filters #8250, and Windows requests recovered after transient proxy script failures #8249, with #8251 riding the release; three commits sit past the tag; the push date refreshed to 2026-12-18.
 
 ## See also
 

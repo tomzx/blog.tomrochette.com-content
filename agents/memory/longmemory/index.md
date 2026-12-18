@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-13
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 ## Status
 
 **Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-10, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
+4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-17, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-09 - Volatile re-verification: no release after v2.0.1; recorded the pending December 7-to-8 default-branch batch (project conflicts bounded and managed, fixed context fields held within the token budget (#248), and npm trusted publishing prepared); the push date refreshed to 2026-12-08.
 - 2026-12-10 - Volatile re-verification: no GitHub release after v2.0.1, and the npm registry train moved past it again (2.1.2 published December 8, 2.1.3 December 10, after 2.1.0 on November 26); recorded the pending December 9-to-10 default-branch batch (incremental import plans, the store closed on SIGTERM and SIGINT, ranking diversification limited to the head of the ranking, `longmemory_recall` returning only the context's memories as ids and scores with the recall-k cap fixed (#247), `LONGMEMORY_PROJECT_ID` honored over HTTP MCP, and `LONGMEMORY_EMBEDDING_FALLBACK` respected); the frozen-at-2.1.0 npm claims in the definition and References corrected; the push date refreshed to 2026-12-10.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (the repository API and page, the raw README and LICENSE, the npm registry, the PyPI simple index, the Show HN thread); the frozen-train record reversed: the GitHub release object V2.1.3 (December 10) now follows the npm train, shipping the recorded pending pull requests (#224's lost-MCP-save, oversized-recall, and slow-write fixes on large stores, #244's dashboard filtered timeline fetch, #248's fixed context fields bounded within the token budget, and #247's `longmemory_recall` bounded when k is omitted), addressing five published security advisories, and crediting loka0001's first contribution, with seven commits since past the tag; the PyPI verification gap closed with `longmemory-sdk` 1.0.0 published December 10, so the README's install instruction is now backed by a live distribution; the definition, Status train claims, and young-and-quiet caution updated (extends the 2026-11-29 and 2026-12-10 frozen-train lines); the push date refreshed to 2026-12-12.
+- 2026-12-18 - Volatile re-verification: no release after V2.1.3 with npm in sync at 2.1.3; the pending batch extended to 10 commits past the tag (the December 13 `--type` filter for `memory list` and the December 17 keeper-branch merge #256 with its contributor-readme refresh); the push date refreshed to 2026-12-17.
 
 ## See also
 

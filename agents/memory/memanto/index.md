@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 ## Status
 
 **Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-16 (v0.3.4 of December 10 the latest release with PyPI in sync at 0.3.4), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-17).
+2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-17 (v0.3.4 of December 10 the latest release with PyPI in sync at 0.3.4), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
@@ -104,6 +104,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-11 - Recorded v0.3.4 (December 10, PyPI in sync at 0.3.4): the Kimi Code, Hermes Agents, and Pydantic AI integrations joined Memanto Cloud (kimicode-memanto 0.1.1 working out of the box with `memanto login` or `MEMANTO_API_KEY` and shipping the downloadable Kimi Code plugin bundle while keeping Moorcheh and on-prem for local setups, hermes-memanto 0.1.2 fixing plugin README packaging on install, and memanto-pydantic-ai v0.1.1), with the three integration packages relicensed under Apache-2.0; the push date refreshed to 2026-12-10.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, the TeleAI source, the chart endpoints) with one dead source handled: api.memanto.ai, cited as the v0.3.1 release's CLI default, answers 404, so the prose carries the dated reading with the release record standing; the README's connect count re-read at thirteen targets as of 2026-12-14 (the claim unchanged); no release after v0.3.4.
 - 2026-12-17 - Volatile re-verification: no release after v0.3.4; the December 16 default-branch addition is docs-only (an @origenstech prior-contributor credit); the push date refreshed to 2026-12-16.
+- 2026-12-18 - Volatile re-verification: no core release after v0.3.4 (PyPI in sync at 0.3.4); the integrations/vapi/v0.2.0 tag (December 17) joined the integration-tag train, memanto-vapi running on Memanto Cloud with a single API key (extraction on Cloud's server, no LLM key to manage) and shipping the caller-scope isolation fix from #2094 that memanto-vapi 0.1.0 on PyPI lacks; the push date refreshed to 2026-12-17.
 
 ## See also
 

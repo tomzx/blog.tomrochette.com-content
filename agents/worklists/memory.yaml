@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-18
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 59 most recent digest lines here (246 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | memory | a version bump recorded as pending that never becomes a release object is named when the train jumps over it (screenpipe's app-v2.7.218 following app-v2.7.213 with the recorded 2.7.215 and 2.7.216 bumps unreleased) | extends the 2026-12-05 pending-batch lines"

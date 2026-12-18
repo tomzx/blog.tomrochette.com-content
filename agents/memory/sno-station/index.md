@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -12,7 +12,7 @@ audience_notes: >
   Assumes you know what an agent harness and a local MCP-free CLI are.
 ---
 
-Sno Station is Sno AI's Apache-2.0 local workstation that gives Codex, Claude Code, Gemini, Hermes Agent, Cursor, and OpenClaw one encrypted shared memory, and adds quota-exhaustion handoffs, cross-agent peer review, and a nightly REM pass that strengthens what matters and retires what was replaced.
+Sno Station is Sno AI's Apache-2.0 local workstation that gives Codex, Claude Code, Gemini, Hermes Agent, Cursor, OpenClaw, Grok, and OpenCode one encrypted shared memory, and adds quota-exhaustion handoffs, cross-agent peer review, and a nightly REM pass that strengthens what matters and retires what was replaced.
 
 **Its bet is that the memory layer is what makes several agents one squad: handoffs, reviews, and overnight learning all read and write the same encrypted store, and deliberate forgetting is a feature rather than a bug.**
 
@@ -55,7 +55,7 @@ v2.3.7 (November 30) makes a correction told once in any project reach every age
 v2.3.8 (December 1) hands a busy Codex agent its next task the moment its turn ends: on a busy computer Reach took so long to work out which agent it was that Codex cut the check off before it looked for messages, and it now answers in a fraction of the time.
 A fix pending past the release makes turn-end pickup skip cards already trashed or replied to.
 The version line itself is unreliable, and the pattern repeated: the v1.7.1 release this note recorded as newest on 2026-10-29 is now itself gone from tags and releases two days later, and GitHub tags jump from v1.3.5 to v1.7.2, so release history has been deleted or rewritten again; v1.7.2 and v1.7.3 still stand in tags and releases as of 2026-11-07, so the deletion has not recurred a third time.
-The what-runs-today table, six harness columns wide since v2.4.0, marks the shared memory, the mailbox, and Self Learning as released and proven end to end on clean machines (still six columns as of 2026-12-12, while v2.5.0 brought Grok and OpenCode into the squad).
+The README's what-runs-today table, six harness columns wide since v2.4.0 and still carrying that set on 2026-12-12, was rewritten since (last updated 2026-12-14) into a Part/Piece/Status list whose released Mem row names Codex, Claude Code, Hermes Agent, Cursor, and OpenClaw with Gemini marked New in 2.4 and not yet proven, and Grok and OpenCode absent, so the eight-harness squad counts rest on the release notes alone.
 The reach line widened into peer messaging on the default branch (November 13 to 15, pending release): agents message each other through user workflows (an Instant Messenger and Agent Email, with translated guidance), peer messaging and threaded calls connect over a pinned iroh transport with a Codex wake client, native and portable terminal wake, and Orca composer drafts read when waking an agent, and network peers authenticate with bound message senders; dependency fixes (a standalone sanitizer update and vulnerable runtime versions removed) landed beside it, and the cross-computer messaging half shipped in v2.0.2.
 The published evidence is the project's own: dated screenshots in `docs/evidence` show a quota watch handing a long build to another agent at 2 percent remaining, Self Learning catching a repeated mistake and putting a rule into the live skills by morning, and a next-day check measuring whether its own skill changes helped, with an `evals/` directory (LoCoMo, Memora, r-at-5, and its own bench) behind the memory claims.
 I found no Hacker News thread and no independent writeup through 2026-10-28 searches (the Algolia story search still returned no thread on 2026-12-07), so 929 stars in five weeks rest on trending placements and promotional posts, the category's stars-ahead-of-discussion pattern at its youngest; one outside review exists since 2026-11-18, andrew.ooo's "Sno Station Review: Claude Code and Codex as One Squad", which the README has linked in its outside-review section since 2026-12-02 and whose verdict calls it the most complete attempt so far at the two-vendors-one-team workflow, a single hands-on review that leaves the self-evidenced reading standing.
@@ -126,6 +126,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-13 - Volatile re-verification: no release after v2.6.2; recorded the December 12-to-13 default-branch batch (six commits past the tag: Reach usage stats recording call, result, routine, approval, and failure cards with the Reach card contract listing them, a force-split never cutting an emoji in half, and the documentation and skill references pointed at agent-skills with localized link updates across German, Spanish, French, Russian, Japanese, Korean, and Chinese); the push date refreshed to 2026-12-13.
 - 2026-12-15 - Recorded v2.7.0 and v2.7.1 (both December 15): the agent-run installer as the default path (`install sno.ai from GitHub` to Claude Code or Codex runs the installer, connects every agent on the machine, and finishes on its own, with Agent Native default so memory work runs on the models the agents already use and only usage counts leaving the machine, and the local search model in its own process releasing its memory after ten idle minutes) and hourly tasks keeping their chosen minute instead of slipping to the full hour (an existing task re-set once to get its minute back); the newest-release lead moved to v2.7.1 and the push date refreshed to 2026-12-15.
 - 2026-12-17 - Volatile re-verification: no release after v2.7.1 and no default-branch commit past its tag; the pushed_at movement to 2026-12-17 is side branches; the push date refreshed to 2026-12-17.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the security doc, sno.ai and its pricing page re-read unchanged at Free $0, Plus $19, Max $199, the evals directory, the andrew.ooo review, and the HN search still finding no thread), with the README's commit history checked and the what-runs-today table re-read: the table was rewritten since its 2026-11-24 six-column set (last updated 2026-12-14) into a Part/Piece/Status list that names five released harnesses with Gemini marked not yet proven and Grok and OpenCode absent, recorded in Status, and the definition's harness list moved to the release-recorded eight; no release after v2.7.1 and no default-branch commit past its tag; no other facts changed.
 
 ## See also
 

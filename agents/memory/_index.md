@@ -13,6 +13,7 @@ Persistent memory for agents: the file conventions, the portable format, the cap
 - [agentmemory](agentmemory/index.md) - the Apache-2.0 keyless session-memory server shared by 20-plus coding agents: BM25 recall first, 54 MCP tools, on a pinned iii engine.
 - [Basic Memory](basic-memory/index.md) - the AGPL-3.0 MCP server that grows a knowledge graph from agent conversations in Obsidian-compatible markdown, with a per-workspace credit cloud ladder.
 - [Belief Context Graph](belief-context-graph/index.md) - BIGAI NLCO's MIT belief-graph memory layer: agent trajectories become confidence-scored, evidence-linked belief nodes with typed contradiction edges, local-first with a Codex wrapper.
+- [BrainAPI](brainapi/index.md) - Lumen Platforms' BSL-1.1 event-centric graph memory API: unstructured data becomes a knowledge graph whose answers return the derivation path, self-hostable with a hosted console and no published prices.
 - [Cabinet](cabinet/index.md) - the MIT self-hosted knowledge base where every artifact is a markdown file on disk and an onboarded agent team works it on a schedule, quiet since August.
 - [claude-mem](claude-mem/index.md) - the 101.1k-star plugin that captures coding-agent sessions, compresses them with your tokens, and reinjects the context.
 - [claude-obsidian](claude-obsidian/index.md) - the MIT Claude Code plugin that turns a source inbox into a self-organizing Obsidian-vault knowledge graph with per-claim provenance and transactional writes, 15.9k stars with no independent coverage yet.
@@ -89,3 +90,4 @@ Its members are compared on shared rows in the [Memory Feature Matrix](memory-fe
 - 2026-11-25 - Added Hippo Memory.
 - 2026-12-09 - Added MemoSync.
 - 2026-12-12 - Added claude-reflect.
+- 2026-12-18 - Added BrainAPI.

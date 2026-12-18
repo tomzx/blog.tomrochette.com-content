@@ -1,7 +1,7 @@
 ---
 title: Emulo
 created: 2026-10-11
-updated: 2026-12-12
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, session-mining, personalization, mcp, open-source]
 readability: 3
@@ -84,6 +84,7 @@ My disagreeable claim: the 0-for-9 August result is the most trustworthy artifac
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI, both placebo and fable pages, the proof runbook, the HN search), no facts changed (the repository still pushed 2026-10-12, PyPI still at 0.6.7, both result pages live, the HN search still surfacing only the Emulos products).
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI, both placebo and fable pages, the proof runbook, the HN search), no facts changed (the repository still pushed 2026-10-12, PyPI still at 0.6.7, no release after v0.6.7).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, PyPI still at 0.6.7, the placebo page with its free-for-the-first-three service unchanged, the fable page, the proof runbook, the HN search still surfacing only the Emulos products); no facts changed (the repository still pushed 2026-10-12, no release after v0.6.7).
 
 ## See also
 
