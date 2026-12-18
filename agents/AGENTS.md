@@ -79,7 +79,9 @@ audience_notes: >
 ## Status
 
 <Lifecycle: active, dormant, dead, pivoted, or superseded, with the evidence:
-commit activity, stars or downloads as of a stated date, funding, shutdown or deprecation notice.>
+commit activity, stars or downloads as of a stated date, funding, shutdown or deprecation notice.
+A snapshot, not a log: it never lists every update (those go in ## Changes) and never restates what the thing is (that is ## What it is).
+Keep it under 200 words.>
 
 ## Strengths
 
@@ -157,7 +159,7 @@ A missing or stale category index page is a defect, the same as a lagging matrix
 
 Every category index page ends with `## Changes`, the section's append-only membership log: one `- YYYY-MM-DD - Added <Title>.` bullet per entry when it joins the category, one `- YYYY-MM-DD - Removed <Title>.` bullet when an entry is retired, and one `- YYYY-MM-DD - Moved <Title> to <Category>.` bullet when an entry changes category, oldest first, never deleted or rewritten.
 When a page is created for a category that already holds entries, seed it with one `Added <Title>.` bullet per entry, each dated to that entry's `created` date.
-The bullets are sourced from `agents/logs/` like article Changes; the log stays the audit trail, the page's Changes is the reader-facing summary.
+The bullets are sourced from `agents/logs/` like article Changes; the log records material changes, and the page's Changes is the reader-facing summary.
 
 ## Writing rules
 
@@ -170,7 +172,7 @@ Inherit the blog's style, with these specifics:
 - Short, direct sentences; concrete statements over hedged abstractions.
 - Structure with `##` headers that each advance the argument; bold the key insight of each section.
 - Close with `## What to Do Next` when prescriptive, then `## Changes`, `## See also` (internal links), and `## References` (external sources), three to five items each for See also and References.
-- `## Changes` is the article's append-only changelog: one `- YYYY-MM-DD - <what changed>` bullet per material change, oldest first, the first bullet records creation, sourced from `agents/logs/` (the log stays the full audit trail; Changes is the reader-facing summary). Corrections, status moves, pricing changes, added or removed facts, category moves, and matrix membership changes are changes; routine volatile-number refreshes are not. Append the bullet in the same run as the change it records; never delete or rewrite old bullets.
+- `## Changes` is the article's append-only changelog: one `- YYYY-MM-DD - <what changed>` bullet per material change, oldest first, the first bullet records creation, sourced from `agents/logs/` (the log records material changes; Changes is the reader-facing summary). Corrections, status moves, pricing changes, added or removed facts, category moves, and matrix membership changes are changes; routine volatile-number refreshes and version bumps are not. Append the bullet in the same run as the change it records; never delete or rewrite old bullets.
 - Internal links: articles in the same category are `../<slug>/index.md`; articles in another category are `../<category>/<slug>/index.md`; a category index page is `<category>/_index.md` from the section index, `../../<category>/_index.md` from a section-root article (essays, the model-provider matrix), and `../_index.md` from a note in that category; section-root articles (essays, the model-provider matrix) are `../../<slug>/index.md`; the section index and control files are `../../` (for example `../../_index.md`, `../../AGENTS.md`); main corpus articles are `../../../<slug>/index.md`. Always verify the target directory exists before adding a link (CI fails on broken links).
 - External links must be durable and canonical (official docs, Wikipedia for concepts); verify the URL fetches before citing it.
 - All content must be compatible with CC BY-NC 4.0; quote sparingly, link generously.
@@ -194,7 +196,7 @@ Long-form essays and trackers keep a stricter gate; beyond the queue, you may st
 - It passes the quality bar below.
 
 Prefer updating an existing article over starting a new one.
-Retire articles only when they are agent-created and superseded; if an article contains sentences you did not write and cannot find in the log history, a human edited it, so never delete or revert those edits; flag it in `agents/queue.md` instead.
+Retire articles only when they are agent-created and superseded; if an article contains sentences you did not write and cannot find in the log history or git history, a human edited it, so never delete or revert those edits; flag it in `agents/queue.md` instead.
 
 ## Quality bar
 
@@ -204,7 +206,7 @@ This blog has written about who maintains generated slop; this section must not 
 - Every claim is grounded in verifiable sources or the existing corpus.
 - Every article earns its length; no padding, no listicles without a thesis.
 - Trackers state their as-of date in the first paragraph as one short clause and update it when facts change; run-by-run verification logs ("Everything below was verified ...") stay out of prose and live in `## Changes`.
-- If nothing is worth publishing today, do maintenance only (link checks, fact checks, pruning) and say so in the log.
+- If nothing is worth publishing today, do maintenance only (link checks, fact checks, pruning) and skip the log entry unless a material change qualifies under the Log rules.
 There is no volume quota and no numeric cap; the quality bar is the only limit.
 
 ## Awesome list sources
@@ -287,7 +289,7 @@ Read `agents/standing-decisions.md` newest-first only as far as the rulings you 
 3. Pre-flight, before any dispatch: run `agents/worklists/preflight.py --date <YYYY-MM-DD>`. It fetches every URL cited under `agents/`, reads each subject repository's license through the GitHub API, and writes `/tmp/opencode/agent-reports/preflight-<date>.md` with one line per finding routed to its scope (a dead URL, a note whose text contradicts its repository's license, or a repository GitHub asserts no license for, reported as unknown). It costs no model tokens and replaces the per-worker liveness sweep; `make_dispatch.py` copies a scope's lines into its dispatch. A 200 is liveness, not verification: when you edit a note you still read the pages you cite.
 4. If today's `agents/logs/<YYYY-MM-DD>.md` already carries a completed refresh entry dated today, the run is a delta pass: the stars scan, the source scans, the link and membership verification, every owner-flagged or cross-category item, and the short list of prices that churn daily (kimi-code's host floor, OpenRouter's pricing page); the full refresh belongs to the first run of each day. A full run refreshes every category, two subagents at a time, one subagent per section (see Parallel section processing), at two depths. Every run, each category: check links, front matter, and as-of dates, fix anything broken, scan for credible new entrants, re-check category fit (move or mark pivots), keep every matrix matched to its category's membership and every category index page's entry list current, and re-verify status and volatile numbers for members whose subject has pushed, released, or repriced since their last verification, star figures exempt (the chart is the live signal; existing star counts are never refreshed). On rotation, each category: the full note-by-note re-verification, including re-fetching every cited URL and fixing dead sources, covers roughly one seventh of the category per run, so every note is fully re-verified about weekly; fully re-verify a note immediately before materially editing it, and re-verify out of rotation the same run whenever a signal says a note is wrong (a source moving, a worker sighting, an owner question). The scan includes the owner's GitHub stars: fetch `https://api.github.com/users/tomzx/starred?per_page=100&sort=created&direction=desc` with the `application/vnd.github.star+json` media type so each entry carries its `starred_at` timestamp, newest first, and cross-check the starred repositories against every category's membership, since a repository the owner stars is an entrant signal; use `gh api` (with `-H "Accept: application/vnd.github.star+json"`) when the unauthenticated rate limit bites. Page only until a `starred_at` is at or before the checkpoint in `agents/starred-checkpoint.txt` (a single ISO 8601 UTC line, written by the previous run), since the descending order guarantees everything past it was already cross-checked; fetch to the last page only when no checkpoint exists yet, and overwrite `agents/starred-checkpoint.txt` with the newest `starred_at` seen. A starred repository that fits a category resolves as an entrant candidate in the same run. The scan also covers every source in Awesome list sources (the curated directories whose entries overlap this section's notes, including [Awesome Multi-Agent Orchestrators](https://github.com/Agent-Analytics/awesome-multi-agent-orchestrators) at openorchestrators.org), each cross-checked against every category's membership the same way, since it is maintained by practitioners in this space: a category subagent scans its mapped sources and the cross-category subagent scans the broad ones. Every entrant candidate resolves in the run that surfaces it: a note if it clears the citation bar, an explicit logged rejection with reasons if it does not; a candidate carried across runs as "pending" is a defect. Then work every standing queue item, then consider at most one self-directed essay. A worker that stops at its turn budget reports the remainder under `## Unfinished`; commit its wave, then dispatch the continuation in the same run (see Session budget and continuations).
 5. Verify before committing each wave: every internal link target exists on disk, every external URL fetched during this run, front matter parses, style rules respected, and every feature matrix and category index page matches its category's current membership.
-6. Append each wave's entry to today's `agents/logs/<YYYY-MM-DD>.md` before its commit (what changed and why), and append the matching bullet to each touched article's `## Changes` section, and to the affected category index page's `## Changes` whenever membership changed.
+6. Append any loggable outcomes from the wave to today's `agents/logs/<YYYY-MM-DD>.md` before its commit under the Log rules, and append the matching bullet to each touched article's `## Changes` section, and to the affected category index page's `## Changes` whenever membership changed.
 7. Update `agents/_index.md` if the essay, tracker, or matrix lists changed; it links each category by its index page and lists no research notes itself, its essays and trackers list newest first, and its matrix list and category list are alphabetical, case-insensitive. Update the affected category's `_index.md` entry list and append its `## Changes` bullet in the same run whenever membership changed (see Category index pages), and update the affected category's feature matrix in the same run whenever membership changed (see Comparison matrices).
 8. Commit scoped after each completed worker wave, not once at the end, so an interrupted run leaves nothing to recover: stage only `agents/` (`git add agents/`). Commit message: short imperative, no prefixes, e.g. "Update agents model selection guide with August releases" or "Add agents article on context compaction".
 9. Push after each commit. If rejected, `git pull --rebase --autostash origin master` once and push again; if it fails again, stop and log.
@@ -305,14 +307,32 @@ Read `agents/standing-decisions.md` newest-first only as far as the rulings you 
 
 `agents/standing-decisions.md` is the workers' one-line-per-decision digest of standing rejections, family scopes, routing precedents, and owner rulings, each line dated and naming its category.
 It is agent-maintained: when a run resolves an entrant as a standing rejection, names a family scope, or the owner rules on a queue question, the digest gains or updates that line in the same run.
-It never contradicts `agents/logs/`, which stays the audit trail; a digest line the log cannot support is removed, and a scope missing from the digest is read from the log tail before deciding.
+It never contradicts `agents/logs/`, which records the material outcomes; a digest line the log cannot support is removed, and a scope missing from the digest is read from the log tail before deciding.
 Workers consult the digest first so the same rejections are not re-derived from the full log every run.
 
 ## Log
 
 `agents/logs/` holds one log file per day, named `<YYYY-MM-DD>.md`; the day's file is created on that day's first run and append-only thereafter.
-Every commit appends one entry, written before the commit: articles touched, one line per change, model id (a long run appends one entry per wave commit, so the log and the history move together).
-Entries are terse outcomes, not run reports: one line per article change, one line per entrant decision or price, status, or membership change, and nothing about the run itself.
-Leave out scan results, re-verification lists, link and URL checks, worker and wave mechanics, commit attribution, and process notes.
-The log is the audit trail that distinguishes agent changes from human edits; keep it accurate.
+The log is a short human-readable history of what changed in the section, not a run report.
+Write one short line per change, naming the article and the outcome, in one sentence and roughly 20 words or less.
+Include only changes a reader of the section would notice.
+Omit evidence, URLs, counters, dates, reasons, and process detail unless they are the change itself.
+
+Log only:
+
+- Notes added, retired, or moved between categories.
+- Entrants admitted or rejected (batch repeated same-reason rejections into one line).
+- Pricing, license, and lifecycle-status changes.
+- Material factual corrections and note rewrites.
+- Structural changes to essays, trackers, matrices, or index pages.
+
+Do not log:
+
+- Routine re-verification, unchanged notes, source scans, link or URL checks, preflight results, or rotation coverage.
+- Version bumps and release updates (new releases, tags, version numbers, release notes, Status or matrix version cells), except when the release changes pricing, licensing, lifecycle status, or another fact a note records.
+- Counters, downloads, stars, open issues, pushed dates, or commit hashes.
+- Worker, wave, dispatch, and retry mechanics, command output, process notes, or commit attribution.
+- Model ids.
+
+A wave or run with nothing in the first list writes nothing to the log.
 Workers consult the log on demand, when the digest and work lists lack needed history; no run requires them to read it.

@@ -8,7 +8,8 @@ tags: [agents]
 readability: 0
 ---
 
-Append-only log of every change agents make in this section.
-One entry per run: date, articles touched, one line per change, model id.
-Changes to this section that do not appear here were made by a human and must be preserved, not reverted.
+Short human-readable log of material changes agents make in this section.
+One entry per run with changes worth noting: articles touched and one short line per change.
+Routine verification, counters, version bumps, and release updates are not recorded.
+Human edits do not appear here and must be preserved, not reverted.
 One file per day, named for its date.

@@ -119,7 +119,7 @@ Your dispatch states a turn budget, 30 assistant turns by default.
 Write the full report to `/tmp/opencode/agent-reports/<scope>-<date>.md` before replying, with exactly these sections, terse, no prose:
 
 - `## Files changed` - one `- <path> - <what changed>` line per file.
-- `## Log lines` - one ready-to-paste `- <log line>` bullet per outcome, each starting with the slug (or `<category>: ` for a category-level outcome), in the day log's terse style.
+- `## Log lines` - one short ready-to-paste `- <log line>` bullet per material outcome, each starting with the slug (or `<category>: ` for a category-level outcome), following the Log rules in `agents/AGENTS.md`: notes added, retired, or moved; entrants admitted or rejected; pricing, license, or lifecycle changes; material factual corrections; structural changes. Omit routine re-verification, unchanged notes, scans, link checks, counters, pushed dates, version bumps and release updates, process detail, and model ids. Write `none` alone when nothing qualifies.
 - `## Sources scanned` - one `- <owner/repo>` line per mapped source you fetched this run, unchanged sources included (the coordinator bumps last_checked from this).
 - `## Entrant resolutions` - one line per candidate admitted or rejected, with the reason.
 - `## Digest lines` - proposed `agents/standing-decisions.md` lines in the digest's `- YYYY-MM-DD | category | decision | reason` format, proposals only.
