@@ -1,7 +1,7 @@
 ---
 title: Instructor
 created: 2026-08-24
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, structured-outputs, pydantic, validation]
 readability: 3
@@ -25,7 +25,7 @@ It also streams partial objects, iterates lists, exposes hooks for logging and m
 ## Status
 
 **Active and mainstream.**
-The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and PyPI shows release 1.18.0 uploaded 2026-11-26, following 1.17.0 on September 9 and 1.16.0 on August 27, in a cadence of monthly-plus releases stretching back to 2023; the pushed date has moved to 2026-12-13 on branch activity, where the default branch's newest commit is still the 2026-11-26 documentation pass (search metadata and clarified Python guides, #3130) past the release (GitHub API, as of 2026-12-13).
+The repository shows about 14.0k stars and 1,672 commits as of 2026-10-15, and PyPI shows release 1.18.0 uploaded 2026-11-26, following 1.17.0 on September 9 and 1.16.0 on August 27, in a cadence of monthly-plus releases stretching back to 2023; the pushed date has moved to 2026-12-14 on branch activity, where the default branch's newest commit is still the 2026-11-26 documentation pass (search metadata and clarified Python guides, #3130) past the release (GitHub API, as of 2026-12-18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=567-labs/instructor&type=date&theme=dark&legend=top-left" />
@@ -97,6 +97,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 - 2026-12-12 - Volatile re-verification after the pushed-date move to 2026-12-12: branch activity with the default branch's newest commit still the 2026-11-26 documentation pass (#3130), 1.18.0 still the latest release, and the monthly download figure re-read at 10,357,846 (rising from 10,065,926 with no release in between, no trend read).
 
 - 2026-12-14 - Volatile re-verification after the pushed-date move to 2026-12-13: branch activity with the default branch's newest commit still the 2026-11-26 documentation pass (#3130), 1.18.0 still the latest release and PyPI version, and the monthly download figure re-read at 10,047,750 (easing from 10,357,846 with no release in between, no trend read).
+- 2026-12-18 - Drift pass at the rotation handoff (the slice was already re-verified 2026-12-14): the pushed date moved to 2026-12-14 on branch activity with the default branch's newest commit still the 2026-11-26 documentation pass (#3130), 1.18.0 still the latest release and PyPI version.
 
 ## See also
 
