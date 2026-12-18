@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-18
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 40 most recent digest lines here (201 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | spec-driven-development | a subject repository's org move re-points the star-history chart and reference links in the same run once GitHub's redirect confirms the new home, the move recorded in Changes and the history bullets left as written | spec-kitty's second move, spec-kitty/spec-kitty to open-kitty/spec-kitty, redirect confirmed 2026-12-17"

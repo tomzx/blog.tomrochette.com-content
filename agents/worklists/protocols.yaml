@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-18
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 40 most recent digest lines here (222 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | protocols | the awesome-mcp-servers addition of 2026-12-16 resolves with one rejection on the servers-and-utility-layers ruling | tomasztarlowski/mcpshield (0 stars, 0 forks, MIT, created 2026-12-16, an MCP tool-poisoning sanitizer and security auditor, listing PR #23303, the Hacker News name hits all unrelated same-named projects with the 2026-02-18 1-point Show HN predating the repository); reopen on traction or independent coverage"
