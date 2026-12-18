@@ -1,7 +1,7 @@
 ---
 title: fx
 created: 2026-08-29
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zig, vercel, embedding]
 readability: 3
@@ -94,6 +94,7 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 
 - 2026-12-10 - Recorded the v0.0.20 release (published December 9): `fx login google` signing in with the Google AI Ultra plan or a Gemini API key (`--api-key` or `GEMINI_API_KEY`), `/provider` offering Google sign-in beside AI Gateway, long sessions using three times less memory, and subagents auto-recovering on resume; the push date refreshed to 2026-12-10.
 - 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): v0.0.20 still the newest release with the push date refreshed to 2026-12-14, and the site's binary-size claim moved from 6.87 to 7.62 MiB (What it is updated), against the GitHub API and the site.
+- 2026-12-18 - Refreshed the push date to 2026-12-18 (GitHub API), with v0.0.20 (published December 9) still the newest release, against the GitHub API.
 
 ## See also
 

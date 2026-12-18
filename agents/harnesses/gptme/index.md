@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -87,6 +87,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-10 - Rotation re-verification: every cited reference live except the four GitHub API URLs, which answered the unauthenticated rate limit and were re-read through the authenticated API (repo metadata, releases, contributors, README); refreshed the open-issue count to 54 and the contributor counts (TimeToBuildBob 3,421 against the author's 1,992, order unchanged), repointed the Bob track-record claim from the alternatives page to the README that carries it, and stamped the releases annotation at the stable v0.39.0 (December 2).
 - 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live; the four GitHub API reads through the authenticated API): v0.39.0 still the newest stable with the Status dev-train mention swept to v0.39.1.dev20261204 (December 4) per the 2026-12-04 bullet, the push date refreshed to 2026-12-14, open issues and pull requests refreshed to 181 (from 54 as of 2026-12-10), the PyPI last-month figure to 20,591, and the contributor counts to TimeToBuildBob 3,560 against the author's 1,994, against the GitHub API and pypistats.org.
 - 2026-12-17 - Recorded the dev pre-release train reaching v0.39.1.dev20261215 (published December 15) through v0.39.1.dev20261204 (December 4) and v0.38.1.dev20261201 (December 1), with v0.39.0 still the newest stable; swept the Status dev-train mention from v0.39.1.dev20261204, against the GitHub releases API.
+- 2026-12-18 - Recorded the dev pre-release train reaching v0.39.1.dev20261217 (published December 17), with v0.39.0 still the newest stable, against the GitHub releases API.
 
 ## See also
 

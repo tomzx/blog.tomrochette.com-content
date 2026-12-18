@@ -1,7 +1,7 @@
 ---
 title: OneCLI
 created: 2026-08-30
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, security, sandboxing, teams]
 readability: 3
@@ -47,16 +47,17 @@ In its vault era it was adopted by NanoClaw, per the NanoClaw note in this secti
 
 - The coding-harness layer inside is deliberately thin; if you want a tunable local agent, this manages who may do what, not how well code gets written.
 - The platform is six months old and the API moved from vault to team harness inside that window, so integration code will churn.
-- 178 open issues and pull requests as of 2026-10-04.
+- 124 open issues and pull requests as of 2026-12-18.
 - The pricing model moved twice inside the product's first year: the seats-and-BYOC ladder (Team $149, Scale $499) that the 2026-11-14 re-verification still read was replaced by request-credit tiers with seats free on every plan, so any integration keyed to the old plan fields needs re-checking.
 
 ## Pricing
 
 Free at $0 with 5,000 request credits a month (requests stop at the limit, blocked requests free, seats free on every plan).
 Developer is $20/month with 50,000 credits, then $3 per 5,000.
-Pro is $90/month with 500,000 credits, then $2 per 5,000.
+Pro is $90/month with 250,000 credits, then $2 per 5,000.
 Enterprise is custom, with volume pricing, SSO, and a contract.
 Self-hosting from source remains free and open source (the Apache-2.0 core), per the pricing page's own-hosts section.
+The Pro plan's monthly credit allowance reads 250,000 as of 2026-12-18; it read 500,000 through the 2026-12-10 re-read, with the $90 plan price unchanged.
 All as of 2026-11-20, when the live pricing page replaced the earlier seats-and-BYOC ladder (Free $0 with $5 AI credits and 500 calls/month, Team $149 BYOC or $499 hosted, Scale $499/$1,999, extra seats $49/$199, recorded through the 2026-11-14 re-verification) with the request-credit ladder above; the BYOC and hosted-model surcharges no longer appear on the page.
 
 ## Price history
@@ -65,6 +66,7 @@ All as of 2026-11-20, when the live pricing page replaced the earlier seats-and-
 | ---- | ---- | ------ | ------ |
 | 2026-09-13 | All tiers | Baseline: Free $0 ($5 AI credits, 500 calls/mo, 3 seats), Team $149/mo BYOC or $499 with hosted models, Scale $499/$1,999, extra seats $49/$199 per user/mo, Enterprise custom. | [onecli.sh/pricing](https://onecli.sh/pricing) |
 | 2026-11-20 | All tiers | The pricing page replaced the seats-and-BYOC ladder with request-credit tiers: Free $0 (5,000 credits/month), Developer $20 (50,000, then $3 per 5,000), Pro $90 (500,000, then $2 per 5,000), Enterprise custom, with seats and blocked requests free on every plan and the BYOC and hosted-model surcharges gone. | [onecli.sh/pricing](https://onecli.sh/pricing) |
+| 2026-12-18 | Pro | Monthly credits 500,000 -> 250,000 at the unchanged $90 plan price, then $2 per 5,000; read on the live page after the 2026-12-10 re-read still showed 500,000. | [onecli.sh/pricing](https://onecli.sh/pricing) |
 
 ## Compared to
 
@@ -109,6 +111,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-12 - Recorded the v3.3.0 release (published December 11): the devices and machines surfaces, the vault Access page, and access requests removed (#675), against the GitHub releases API.
 - 2026-12-13 - Recorded the v3.3.1 release (published December 12): unclaimed sign-ins revoked, machine cursors scoped, the devices rollout finished, and dependencies updated (#678), against the GitHub releases API.
 - 2026-12-14 - Recorded the v3.4.0 release (published December 13): the recent sign-in check dropped, BETTER_AUTH_SECRETS refused, old databases upgraded through 3.1.0 and from before the migration history, sign-in with AUTH_SECRET alone, expiring GitHub user tokens refreshed, and better-auth upgraded to 1.7.30 clearing its four advisories, against the GitHub releases API.
+- 2026-12-18 - Rotation re-verification, re-fetching every cited reference (all live; the light chart variant answered 403 while the dark variant answered 200 the same minute, transient): v3.4.0 (published December 13) still the newest release with the repository pushed 2026-12-14 (GitHub API), the three HN threads still at 88, 161, and 110 points, open issues re-read 124 (as of 2026-12-18), and the pricing page's Pro plan now reading 250,000 monthly credits against the 500,000 recorded through 2026-12-10, the $90 price and the other tiers unchanged, with the matching Price history row appended and the releases reference annotation swept to v3.4.0, against the GitHub API and the live pricing page.
 
 ## See also
 
@@ -121,9 +124,9 @@ I think the prompt-based permission systems across every other harness in this s
 ## References
 
 - https://github.com/onecli/onecli - repository state, license, stars, and v2 pivot story as of 2026-10-11
-- https://github.com/onecli/onecli/releases - release cadence through v3.1.0 on December 4, 2026 (verified via the GitHub API, re-checked 2026-12-10)
+- https://github.com/onecli/onecli/releases - release cadence through v3.4.0 on December 13, 2026 (verified via the GitHub API, re-checked 2026-12-18)
 - https://onecli.sh - product positioning, gateway model, and free tier as of 2026-09-22
-- https://onecli.sh/pricing - the request-credit ladder (Free $0/5,000, Developer $20/50,000, Pro $90/500,000, Enterprise custom, seats and blocked requests free) as of 2026-11-20, replacing the seats-and-BYOC ladder recorded through 2026-11-14
+- https://onecli.sh/pricing - the request-credit ladder (Free $0/5,000, Developer $20/50,000, Pro $90/250,000, Enterprise custom, seats and blocked requests free) as of 2026-12-18 for Pro, replacing the seats-and-BYOC ladder recorded through 2026-11-14
 - https://onecli.sh/docs - architecture: sandbox, gateway, policy, self-hosting
 - https://www.ycombinator.com/companies/onecli - YC S26 batch, founders, and launch description
 - https://news.ycombinator.com/item?id=49363710 - 88-point Launch HN, August 19, 2026

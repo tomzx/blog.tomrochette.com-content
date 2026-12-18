@@ -1,7 +1,7 @@
 ---
 title: Mini-SWE-agent
 created: 2026-10-10
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, cli, coding-agent, research, swe-bench, minimalism, llm=glm-5.4]
 readability: 3
@@ -79,6 +79,7 @@ Not for daily driving, and not for anyone who needs subagents, MCP, or editor in
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): the default branch's last commit still 2026-09-03 with the repository-level push at 2026-12-08 on side branches, v2.4.6 still the newest release, the monthly PyPI figure refreshed to 15,390,232 (from 15,119,047), and the 100-line pitch, the over-74-percent and Ramp and Datacurve DeepSWE claims, the parent supersession notice, the 190-line v2 core, and the 7-point Show HN all re-confirmed.
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): the default branch's last commit still 2026-09-03 with the repository-level push at 2026-12-16 on side branches, v2.4.6 still the newest release, and the docs site re-read carrying the ProgramBench banner, against the GitHub API and the docs.
+- 2026-12-18 - Refreshed the repository-level push to 2026-12-18 on side branches (GitHub API), with the default branch's last commit still 2026-09-03 and v2.4.6 (published July 23) still the newest release, against the GitHub API.
 
 ## See also
 

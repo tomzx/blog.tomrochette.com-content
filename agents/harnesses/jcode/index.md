@@ -1,7 +1,7 @@
 ---
 title: jcode
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, yc, memory, multi-agent]
 readability: 3
@@ -136,6 +136,7 @@ Not for teams needing IDE integration, HTTP MCP, or independent benchmarking tod
 - 2026-12-15 - Rotation re-verification, re-fetching every cited reference (all live): v1.8.0 confirmed the newest release on the feed with the default branch pushed 2026-12-15, the pricing page re-read holding (4x credit, 1,000 builds per $10 of plan from the $20 tier, the $0.01 paid extra build, and the 7-day, 500-build trial), and the pricing reference annotation moved to the 2026-12-15 re-read, against the GitHub releases API and jcode.sh.
 
 - 2026-12-16 - Recorded the v1.9.0 release (published December 15): video attachments dropped into the terminal or passed with `jcode run --video` to ask about a recording on supported models with silent frame previews on ChatGPT and Codex sign-ins, spoken replies toggled on for the conversation with `/jarvis`, and live worker progress; swept the Status head from v1.8.0 to v1.9.0 and the Cautions release reference with it, against the GitHub releases API.
+- 2026-12-18 - Recorded the v1.10.0 release (published December 17): live API costs, clearer errors, and faster sessions, with the first prompt pasteable as soon as Jcode opens while the terminal is still detecting colors or reconnecting to the server, against the GitHub releases API.
 
 ## See also
 

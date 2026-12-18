@@ -1,7 +1,7 @@
 ---
 title: Juggler
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, gui, go]
 readability: 3
@@ -101,6 +101,7 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-12-16 - Recorded the v0.8.7 release (published December 16): GPT-6.2 and GPT-6.3 models available through Codex (ChatGPT plan), response speed (tokens per second) shown in the Usage card and transaction view, git-client and project-files-preview improvements including file deletion, and a new `/doctor` command checking your setup, against the GitHub releases API.
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the release head v0.8.7 (published December 16) re-read against the feed matching Status, the studio site re-read holding its free, open-source, vendor-neutral claims with Claude Code, Codex, Copilot, Gemini, and Ollama behind one interface, and the README re-read live, against the GitHub API and the site.
+- 2026-12-18 - Refreshed the push date to 2026-12-18 (the default branch's HEAD commit), with v0.8.7 (published December 16) still the newest release, against the GitHub API.
 
 ## See also
 
