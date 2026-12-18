@@ -1,7 +1,7 @@
 ---
 title: Shreya Shankar
 created: 2026-09-24
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, evals, data-systems, llm-practitioner, academic, llm=glm-5.4]
 readability: 3
@@ -18,7 +18,7 @@ Shreya Shankar is a UC Berkeley computer science researcher in the EPIC Data Lab
 
 A personal site and blog, a stack of open-source research systems, and a growing set of benchmarks, all built on her PhD work on LLM-powered data processing.
 The flagship is DocETL (github.com/ucbepic/docetl), a system for complex document processing with semantic operators and agentic query rewrites, which her homepage reports at 4.1k+ GitHub stars with real use by public defenders and climate scientists as of 2026-10-02.
-With Hamel Husain she co-teaches and co-writes the evals material, including the free Maven mini-book Beyond Naive RAG.
+With Hamel Husain she co-teaches and co-writes the evals material, including the free Maven mini-book Beyond Naive RAG, and the two published the O'Reilly book Evals for AI Engineers, which her homepage reports as out as of 2026-12-18.
 The newest instruments are Data Agent Bench (DAB), the first benchmark for data agents on realistic multi-database tasks, and Quail (announced 2026-09-24), her Full Stack Data Lab's query-aware inference engine for AI-SQL workloads, which the lab's blog reports at 1.84x the average speed of tuned vLLM baselines across its 29-query QUAIL-B benchmark and her homepage at over a billion tokens per minute on a single H100.
 
 ## Status
@@ -26,7 +26,7 @@ The newest instruments are Data Agent Bench (DAB), the first benchmark for data 
 Active and ascending, in a transition year.
 Her homepage announces the move to Carnegie Mellon's CSD (and, by courtesy, HCII) in 2027, where she is starting the Full Stack Data Lab.
 The award record is stacking up fast: Best of SIGMOD 2026, a CHI 2026 Best Paper (RAG Without the Lag), and a UIST 2025 Best Paper Honorable Mention, plus two more papers at VLDB 2026.
-DAB appeared at EMNLP in October 2026; the repo leaderboard now lists 67 dated entries, the newest dated 2026-12-06, and the repo sits at 207 stars as of 2026-11-14 and 80 forks as of 2026-12-14 (last push 2026-12-12).
+DAB appeared at EMNLP in October 2026; the repo leaderboard now lists 67 dated entries, the newest dated 2026-12-06, and the repo sits at 207 stars as of 2026-11-14 and 81 forks as of 2026-12-18 (last push 2026-12-16).
 The blog is slow, with the latest post on May 21, 2026, but she gave the Weaviate Podcast #135 on data agents in April 2026, covering DocETL, semantic operators, and why context management may be the new data management.
 
 ## Strengths
@@ -75,6 +75,7 @@ Not for someone hunting a daily news feed on coding-agent tools or quick prompt 
 - 2026-11-14 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-11-02 (was through 2026-09-26) and the repo refreshed to 207 stars and 73 forks with a 2026-11-07 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027 and DocETL 4.1k claims hold.
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-11-25 (was through 2026-11-02, 63 dated rows) and the repo reads 78 forks with a 2026-12-04 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027, DocETL 4.1k, and award claims hold.
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to entries dated through 2026-12-06 (was through 2026-11-25, 67 dated rows) and the repo reads 80 forks with a 2026-12-12 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027 and DocETL 4.1k claims hold.
+- 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: the DAB repo reads 81 forks with a 2026-12-16 last push and the leaderboard's newest dated entry is unchanged at 2026-12-06; the O'Reilly book Evals for AI Engineers, co-written with Hamel Husain, moved from forthcoming to out per her homepage (read this run), added to What it is; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027, DocETL 4.1k, and award claims hold.
 
 ## See also
 
@@ -91,7 +92,7 @@ Not for someone hunting a daily news feed on coding-agent tools or quick prompt 
 - https://www.sh-reya.com/blog/ai-engineering-flywheel/ - the data flywheel framework
 - https://www.sh-reya.com/blog/consumption-ai-scale/ - the signal-degradation and verification-erosion essay
 - https://www.docetl.org/ - the DocETL project site and its paper record
-- https://github.com/ucbepic/DataAgentBench - DAB repo, leaderboard entries dated through 2026-11-25 (63 dated rows), stars as of 2026-11-14, and forks and last push as of 2026-12-05
+- https://github.com/ucbepic/DataAgentBench - DAB repo, leaderboard entries dated through 2026-12-06, stars as of 2026-11-14, and forks and last push as of 2026-12-18
 - https://maven.com/p/945082/beyond-naive-rag-practical-advanced-methods - the free mini-book with Hamel Husain, and her positioning as an applied evals researcher
 - https://hn.algolia.com/api/v1/search?query=%22shreya%20shankar%22&hitsPerPage=8 - HN footprint: the Weaviate Podcast episode on data agents, her 2022 ML engineering essay, and Hamel naming her a frequent collaborator
 - https://fsdatalab.github.io/blog/introducing-quail/ - the Full Stack Data Lab post introducing Quail (2026-09-24), grounding the newest-instrument claim and its 1.84x QUAIL-B result

@@ -1,7 +1,7 @@
 ---
 title: Andrew Ng (The Batch, DeepLearning.AI)
 created: 2026-08-29
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, education, agents, agentic-ai, llm=glm-5.4]
 readability: 3
@@ -22,7 +22,7 @@ His [agentic AI course](https://learn.deeplearning.ai/courses/agentic-ai) and [A
 
 ## Status
 
-Active and highly influential as of 2026-12-05.
+Active and highly influential as of 2026-12-18.
 The Batch publishes weekly, with the latest issue (383, "Amazon's Open Model, A Cryptic Warning, Meta's Latest AI Gadget, Research on Agentic Memory") on [2026-12-11](https://www.deeplearning.ai/the-batch/issue-383), his letter arguing AI chatbots are terrible for learning and that an equal effort to make people smarter has to complement the work making AI smarter (he spoke at Fortune AI Brainstorm about it that week), after issue 382 (2026-12-04, "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics", his letter announcing the "Agent Harness Engineering" short course, which teaches the basics of building an agent harness in about an hour inside a Practice Build environment where a separate AI guide watches and suggests), issue 381 (2026-11-27, a Thanksgiving letter on the pressure to keep learning as AI raises the pace of work), issue 380 (2026-11-20, his letter on Jensen Huang resigning from Nvidia), issue 379 ([2026-11-13](https://www.deeplearning.ai/the-batch/issue-379), his letter urging engineers to build an agent harness and announcing the open-source OpenWorker Harness SDK), and issue 378 (2026-11-06, whose data point has LinkedIn crediting AI with helping create 2 million jobs), the Halloween special issue 377 (2026-10-30, weighing AI fears from rogue agent swarms to detector witch hunts against the engineering fixes), and issue 374 (2026-10-09, whose letter argues agents are about to drive transaction volumes and data-center build-outs across the economy, his paperreview.ai agent alone making 5,000 to 10,000 web-search calls a day, and tool calls rather than tokens often the bottleneck), and the AI Engineering Skills Map letter is dated 2026-08-14.
 DeepLearning.AI reports courses taught to millions of learners and positions itself as the canonical AI education path.
 
@@ -88,6 +88,7 @@ Not for a practitioner who wants deep technical detail, frontier-labs nuance, or
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: Batch recency refreshed to issue 382 (2026-12-04, the letter announcing the "Agent Harness Engineering" short course), after issue 381 (2026-11-27) and issue 380 (2026-11-20, the letter on Jensen Huang's resignation from Nvidia); issue URLs fetched this run.
 - 2026-12-05 - Coursera price source retried as the 2026-12-04 wave asked: a browser user-agent fetch and a rendered Chromium read both load the specialization page, and neither its markup nor its body text carries a price, so the $49 a month or $399 a year baseline keeps its 2026-06 as-of date; DeepLearning.AI's own Machine Learning Specialization page prices the course through its Pro membership ($30 a month billed monthly, $25 a month billed annually as of 2026-12-05), added to Pricing, Price history, and References.
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: Batch recency refreshed to issue 383 (2026-12-11, "Amazon's Open Model, A Cryptic Warning, Meta's Latest AI Gadget, Research on Agentic Memory", the letter on AI chatbots and learning), with issue 382 (2026-12-04) demoted behind it; issue URL fetched this run.
+- 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: no new issue since 383 (2026-12-11), so the recency anchor holds; the price figures keep their as-of dates.
 
 ## See also
 
