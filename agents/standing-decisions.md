@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-18 | automated-research | a preview branch's restoration reopens the removal reading: autosci-codex and autosci-opencode refs returned at heads predating the December 9 removal, so a removal reading is re-checked against the branches API at every rotation instead of carried forward | the autosci rotation
+- 2026-12-18 | automated-research | a matrix intro count lags its columns when extensions update only the Changes log: the 2026-12-05 five-column extensions left "Thirty-six loops" against 41 header columns, so the intro count is checked beside the cell pass at rotation | the automated-research-feature-matrix cell pass
 - 2026-12-18 | harnesses | a maker changing a plan's credit allowance while the plan price holds is a tier change recorded with a Price history row and the old read dated, not a silent prose edit | onecli's Pro plan reads 250,000 monthly credits as of 2026-12-18 against the 500,000 recorded through 2026-12-10, the $90 price unchanged
 - 2026-12-18 | harnesses | a site that answered 429 across runs and answers 200 again keeps its citation with the recovery named in the run's bullet and the reference annotation dated | omnigent.ai answered 200 on 2026-12-18 after its December 7-9 streak
 - 2026-12-18 | harnesses | a release published the same day the previous run recorded its predecessor is still recorded the next run, the run date being the recording boundary | claude-code's v2.1.352 and qwen-code's v0.30.6 published December 17, the day their notes recorded v2.1.351 and v0.30.5

@@ -1,7 +1,7 @@
 ---
 title: OpenScience
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-workbench, scientific-agents]
 readability: 3
@@ -12,7 +12,7 @@ audience_notes: >
 
 OpenScience is Synthetic Sciences' Apache-2.0 research agent with a workbench around it, a desktop app, browser workspace, and terminal command that reads the literature, writes and runs code, runs experiments, and writes up what it found with every step on the record.
 
-**It is the category's widest attempt to put the whole research loop behind one model-agnostic workspace, and its README draws the line that matters: review sources, assumptions, code, and outputs before relying on a scientific conclusion, because nothing inside the loop does that for you.**
+**It is the category's widest attempt to put the whole research loop behind one model-agnostic workspace, and its README draws the line that matters: review sources, assumptions, code and outputs before relying on a scientific conclusion, because nothing inside the loop does that for you.**
 
 ## What it is
 
@@ -33,6 +33,8 @@ A web search on 2026-12-05 returned trade write-ups from launch week (MarkTechPo
 The README carries its own limits: a skill describes a procedure and does not mean every tool or service it references is installed, and the ten NVIDIA BioNeMo adapters are experimental and need your own key.
 
 v2.0.156 then shipped the three-pull-request batch (#1198 to #1200) the v2.0.155 record read as its first commits past that release: published 10:25 UTC December 16 on the release commit, its notes carrying the Core lines (Customize and Skills simplified with Settings navigation preserved, #1199, and pages kept visible under the toolbar menu, #1198) and the App line (tool setup opening directly with phone controls aligned, #1200); two commits after it stay unreleased (the toolbar-dropdown page visibility follow-up #1201 and the desktop secret-scanner test false positive #1202), as of 2026-12-17.
+
+The 2026-12-18 pushed_at carries no default-branch commit (the newest stays the #1202 test fix at 13:39 UTC December 16): the events API reads it as the December 18 dependency-bot pull-request batch (the build(deps) bump pull requests opened from 04:13 UTC) beside a documentation pull request on Grok sign-in availability (11:35 UTC) and a fork; the open count restated at 11 issues and pull requests by the repository API (2 issues and 9 pull requests by the search API, against 1 issue and 1 pull request on December 17), and v2.0.156 stays the latest release, as of 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=synthetic-sciences/openscience&type=date&theme=dark&legend=top-left" />
@@ -89,6 +91,7 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 - 2026-12-15 - Volatile re-verification: the December 15 formula-rendering commit (#1194) recorded, the push date and the since-release commit count moved to 83, and the open counts restated (2 by the repository API, 1 issue and 1 pull request by the search API).
 - 2026-12-16 - Recorded the v2.0.155 release (published 08:27 UTC December 16), which shipped the 83 commits the December 5-15 refreshes read as unreleased, with the toolbar-menu fix (#1198) its first commit past the release, the open counts restated (3 by the repository API, 1 issue and 1 pull request by the search API), and the caution's release count moved to v2.0.155.
 - 2026-12-17 - Recorded the v2.0.156 release (published 10:25 UTC December 16, its notes shipping the #1198 to #1200 batch the v2.0.155 record read past that release) with the two commits after it unreleased (#1201, #1202), the open count re-read at 2 (1 issue and 1 pull request by the search API), and the caution's release count moved to v2.0.156.
+- 2026-12-18 - Rotation re-verification with the December 18 push recorded: every cited URL re-fetched and live, the site claims spot-checked (the 371 skills count, the Y Combinator badge, the Ace $20 balance, and the benchmark page's numbers), and the README caution's quote aligned to the page's exact comma; the pushed_at reading and the open counts restated per the Status paragraph.
 
 ## See also
 
@@ -106,6 +109,8 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 - https://api.github.com/repos/synthetic-sciences/openscience/commits?since=2026-12-15T00:00:00Z&per_page=30 - the release commit and the #1198 fix past it, newest 09:20 UTC December 16 (fetched 200 through the authenticated API, 2026-12-16)
 - https://api.github.com/repos/synthetic-sciences/openscience/releases/tags/v2.0.156 - the v2.0.156 notes (published 10:25 UTC December 16): the Core and App lines shipping the #1198 to #1200 batch (fetched 200 through the authenticated API, 2026-12-17)
 - https://api.github.com/repos/synthetic-sciences/openscience/commits?since=2026-12-16T08:30:00Z&per_page=10 - the v2.0.156 release commit and the two commits past it (#1201, #1202), newest 13:39 UTC December 16 (fetched 200 through the authenticated API, 2026-12-17)
+- https://api.github.com/repos/synthetic-sciences/openscience/events?per_page=30 - the 2026-12-18 pushed_at read as the dependency-bot pull-request batch (the build(deps) bumps opened from 04:13 UTC December 18) beside the Grok sign-in documentation pull request and a fork, with no default-branch event (fetched 200 through the authenticated API, 2026-12-18)
+- https://api.github.com/search/issues?q=repo:synthetic-sciences/openscience+type:issue+state:open - 2 open issues behind the December 18 count, with the pull-request query returning 9 (fetched 200 through the authenticated API, 2026-12-18)
 
 - https://api.github.com/repos/synthetic-sciences/openscience - repository: 4,474 stars, 559 forks, 11 open issues, created 2026-07-03, pushed 2026-12-06 (side branches, the default branch's newest commit 2026-12-03), 11 open issues and pull requests (2 issues, 9 pull requests, read 2026-12-07), Apache-2.0, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/synthetic-sciences/openscience/readme - the README: the three surfaces, tools, skills and connectors, compute approval, model options, and the review caution (fetched 200 through the authenticated API, 2026-12-05)
