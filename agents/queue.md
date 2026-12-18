@@ -243,4 +243,5 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: the arjan source's hosted-service held set reached four members (TestMu Embody, ESNC, Eased, Depot Sandboxes) on the zero-coverage, repository-absent band; keep holding as a set, or admit one as a thin-record note to calibrate the band?
 ? for tom: the people-and-publications dedicated-list check keeps sighting alternbits/awesome-ai-newsletters (413 stars, unmaintained since 2026-07-04): does credible require recent maintenance, or should a large but stale directory wire as this category's source? (q216)
 ? for tom: whiteboard's vendor now runs a hosted PR-review product (Devbot writes a PR's whiteboard on whiteboard.build, Team $20 per user per month after January 31, 2027) while the member note stays a surfaces profile of the desktop canvas; keep surfaces or route the hosted product to code-review?
+? for tom: the skills category's mapped source VoltAgent/awesome-agent-skills renamed to VoltAgent/claude-code-skills (GitHub redirects both names, content unchanged as of 2026-12-18); re-point the source line in the section's source list to the canonical name?
 
