@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-17, MIT, per the GitHub API as of 2026-12-17.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-18, MIT, per the GitHub API as of 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -36,6 +36,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
 **Robin Desktop v0.3.28 (2026-12-15, 155 commits past v0.3.27, published without release notes and grounded through the by-tag compare) ships the batches main carried since v0.3.27, ending at model selection for personal automations, the newest commit the compare names, per the compare endpoint and commit history.**
 **Main's 2026-12-16 work (unreleased past v0.3.28, the nightly train carrying it) moves authentication to per-run agent access tokens: the runtime mints the token, a person's access is decided by minting one, Robin calls models and managed tools as the run's owner with it, and trace routing groups are read with it; commands a person runs default to Play cards, and a person's threads stay theirs after they link GitHub, per the commit history.**
 **Main's 2026-12-16 to 2026-12-17 batch (unreleased past v0.3.28, the nightly train carrying it) moves Robin's Slack, GitHub, and Linear channels to a Channel Service selected per environment, pins shared agent memory per thread so other threads' edits keep the prompt cache while telling a pinned thread when that memory changed, records the run's route and experiment arm on the model usage log, stamps the commit each checkout turn started at on its trace, runs advisory CI on main hourly, and lets the coding agent sign in to LangSmith dev and PR previews, per the commit history.**
+**Main's 2026-12-18 batch (unreleased past v0.3.28, the nightly train carrying it) has Robin stand down when a human answers first in Slack, render interactive OpenUI views in Robin chat, start a CI watch when an author enables GitHub auto-merge, run team reviewers in shadow, put workspace-file edits in the Files panel, expand /migrate to import notes, scheduled tasks, and connectors, delete a skill's files along with it, and patch the Node.js images for CVE-2026-143945, per the commit history.**
 **Robin Desktop v0.3.23 (2026-12-03, 106 commits past v0.3.22) adds a one-approval migration from Claude Code and Codex with an offer to import a local setup, shows a run's estimated cost while it runs, exchanges an osw_session for LangSmith credentials, requires human review for agent prompt changes, retires Corridor, and fixes stacked-pull-request conflict checks against the stack base and stale merge-queue entries, per the compare endpoint and commit history.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
@@ -48,7 +49,7 @@ The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by
 
 ## Cautions
 
-- **Running it as-is requires LangSmith's Managed Deep Agents**, LangChain's own hosted harness runtime (beta as of 2026-11-07); the README's alternative is forking and adapting the code to your own runtime.
+- **Running it as-is requires LangSmith's Managed Deep Agents**, LangChain's own hosted harness runtime (beta; the docs page brands the same runtime Managed Agents as of 2026-12-18); the README's alternative is forking and adapting the code to your own runtime.
 - **One deployment is one trust boundary**: coding sandboxes normally use the GitHub App's installation-wide credentials, so repository-level isolation inside a deployment does not exist, and separate trust groups need separate deployments.
 - Closed to external issues and contributions, with breaking changes expected; the community relationship is fork-or-consume, not contribute.
 - Acceptance is prompt-driven validation plus backstops, with no deterministic final gate.
@@ -93,6 +94,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-15 - Recorded desktop-v0.3.28 (2026-12-15), published without release notes and grounded through the by-tag compare (155 commits past v0.3.27), releasing the 2026-12-11 through 2026-12-14 main batches the Status carried as unreleased (owner-approved skill attachments, the Gemini incident disable and FastMCP pin, Slack read batching, the duplicate-review-card and sandbox-listing fixes, persistent user files, managed-MCP reuse, channel streaming, and compaction before smaller-context routing) up to model selection for personal automations, the newest commit the compare names; the unreleased markers on those batches closed; pushed date refreshed to 2026-12-15 with main's newest commits the 2026-12-15 Robin and MDA fixes (expedited-card diff images after Slack processing, the sandbox GitHub API budget rule in the system prompt, thread-title token recovery, repo-list cache writes kept off the DB pool, runs without memory skipping /memories/, and PRs opened as the web sender on Slack channel threads).
 - 2026-12-16 - Volatile re-verification: main's 2026-12-16 additions recorded (per-run agent access tokens minted by the runtime so Robin calls models and managed tools as the run's owner, trace routing groups read with them, commands a person runs defaulting to Play cards, and a person's threads kept after they link GitHub; unreleased past v0.3.28, the nightly train carrying them); pushed date refreshed to 2026-12-16.
 - 2026-12-17 - Volatile re-verification: main's 2026-12-16 to 2026-12-17 additions recorded unreleased past v0.3.28 (Robin's Slack, GitHub, and Linear channels moved to a per-environment Channel Service, shared agent memory pinned per thread with pinned threads told when it changes, the run's route and experiment arm recorded on model usage logs, the commit each checkout turn started at recorded on its trace, advisory CI run hourly on main, and the coding agent signing in to LangSmith dev and PR previews); pushed date refreshed to 2026-12-17; desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag with the nightly train carrying main.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched (the Robin README and the installation guide on raw content, the launch post, the releases API and the by-tag endpoints, the HN thread, and the Managed Deep Agents overview) and the What-it-is, Status, Cautions, and Pricing claims re-read, all confirmed (the under-active-development and no-external-contributions lines, the one-origin architecture, the installation-wide credential trust model with the README's selected-workflows narrower scopes, the 111-point launch thread, and desktop-v0.3.28 still the newest stable desktop tag with the nightly train carrying main); the Managed Deep Agents docs page now brands the runtime Managed Agents, beta on LangSmith Cloud, BYOC, and self-hosted LangSmith v0.18 or later, recorded beside the README's name in Cautions; main's 2026-12-18 batch recorded unreleased past v0.3.28 (Robin standing down when a human answers first in Slack, interactive OpenUI views in Robin chat, a CI watch on author-enabled auto-merge, team reviewers running in shadow, workspace-file edits from the Files panel, /migrate importing notes, scheduled tasks, and connectors, skill deletion removing its files, and the Node.js image CVE patch); pushed date refreshed to 2026-12-18.
 
 ## See also
 
@@ -110,4 +112,4 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - https://api.github.com/repos/langchain-ai/open-swe/compare/desktop-v0.3.26...desktop-v0.3.27 - the by-tag compare grounding desktop-v0.3.27 (40 commits past v0.3.26), published without release notes like its two predecessors
 - https://api.github.com/repos/langchain-ai/open-swe/releases/tags/desktop-v0.3.23 - the stable desktop tag the releases list buries, published 2026-12-03 and read through the by-tag endpoint (106 commits after desktop-v0.3.22: a one-approval migration from Claude Code and Codex, a run's estimated cost shown while it runs, human review required for agent prompt changes, Corridor retired)
 - https://news.ycombinator.com/item?id=44838733 - the 111-point launch-day thread and its light discussion
-- https://docs.langchain.com/langsmith/python/managed-deep-agents-overview - the Managed Deep Agents runtime the README names as the deployment requirement, beta as of 2026-11-07
+- https://docs.langchain.com/langsmith/python/managed-deep-agents-overview - the Managed Deep Agents runtime the README names as the deployment requirement, read 2026-12-18 with the page branding it Managed Agents, beta on LangSmith Cloud, BYOC, and self-hosted LangSmith v0.18 or later
