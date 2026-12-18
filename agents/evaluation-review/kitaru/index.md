@@ -1,7 +1,7 @@
 ---
 title: Kitaru
 created: 2026-10-14
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, replay-evals, regression-testing]
 readability: 3
@@ -97,6 +97,7 @@ Not for prototypes (its own docs say it will feel like more machinery than you n
 - 2026-12-11 - Recorded the 2026-12-10 coordinated wave (PyPI 0.30.0 with Kitaru UI 0.9.0, experiment-run-linked insight reports, and `ignore_args` replay policies; TypeScript SDK 0.10.0; the adapters at 0.6.0) and refreshed the activity line to the 12-10 develop commits.
 
 - 2026-12-16 - Recorded the coordinated 0.31.0 wave (2026-12-15: PyPI 0.31.0 with per-workspace control-plane authorization and `kitaru worker start` no longer claiming `agent` tasks by default as its two breaking changes, TypeScript SDK 0.11.0 with the shared `withDeadline` helper, importer 0.6.1 and langgraph 0.5.1) and refreshed the activity line: the develop default branch moved to 2026-12-15 with the release preparation (PRs 1741 through 1743).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the develop default branch re-confirmed at its 2026-12-15 release-preparation commits with the repository-level 2026-12-18 push landing off develop, PyPI re-confirmed at 0.31.0 (2026-12-15) with TypeScript SDK 0.11.0 still the newest coordinated release, the July Show HN thread re-confirmed at 2 points with zero comments, the zenml.io pricing tab re-confirmed at the $39 Starter plan, the trailing-month PyPI download figure refreshed to roughly 10,600, and the skills repository's push date moved to 2026-12-17 in the references.
 
 ## See also
 
@@ -113,6 +114,6 @@ Not for prototypes (its own docs say it will feel like more machinery than you n
 - https://www.zenml.io/blog/introducing-the-new-kitaru - the 2026-08-18 relaunch: cohorts, evaluator calibration against expert verdicts, tool policies, the Stacks-to-Workers pivot, and the positioning against Langfuse, Braintrust, and LangSmith (moved from kitaru.ai in October 2026)
 - https://www.zenml.io/pricing - Open Source free, Kitaru Cloud $39/month with 3 agents, 2 seats, and 90-day retention, Enterprise custom (the Kitaru workspace tab; moved from kitaru.ai)
 - https://pypi.org/project/kitaru/ - package record: 0.27.3 (2026-10-30), 56 published versions, Python >=3.11 (verified through the PyPI JSON API, the HTML page is client-rendered)
-- https://pypistats.org/api/packages/kitaru/recent - roughly 9,900 downloads in the last month as of 2026-10-31
+- https://pypistats.org/api/packages/kitaru/recent - roughly 10,600 downloads in the last month as of 2026-12-18
 - https://news.ycombinator.com/item?id=48807786 - the July 2026 Show HN under the current positioning, 2 points, no comments, the thin-reception evidence (verified through the HN Algolia item API, with the 2026-03-25 and 2026-04-22 submissions at items 47520115 and 47863502)
-- https://github.com/zenml-io/kitaru-skills - companion agent-skills repository, 6 stars, last push 2026-11-19
+- https://github.com/zenml-io/kitaru-skills - companion agent-skills repository, 6 stars, last push 2026-12-17

@@ -1,7 +1,7 @@
 ---
 title: ResearchClawBench
 created: 2026-10-28
-updated: 2026-12-11
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4]
 readability: 3
@@ -21,7 +21,7 @@ Made by the InternScience organization, MIT licensed for code and dataset, mirro
 
 ## Status
 
-Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-01 (two commits that day announcing the paper's acceptance at AAAI 2027), with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-09-17.
+Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-18 (the NAIStein leaderboard-results announcement, after the 2026-12-01 commits announcing the paper's acceptance at AAAI 2027), with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&theme=dark&legend=top-left" />
@@ -29,8 +29,8 @@ Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&legend=top-left" />
 </picture>
 
-The paper's headline (as of v5): the strongest auto-research agent, Claude Code, averages 21.5 and the strongest ResearchHarness LLM, Claude-Opus-4.7, 20.7, so every published entry still sits well below the 50 line that means matching the paper, with InnoClaw 2.0's 34.89 average (second among agents as of 2026-09-17) the best posted since.
-**Adoption lives inside the AI-for-Science community, where seven-plus external teams hold leaderboard entries and the Hugging Face mirror carries an official-benchmark model leaderboard, while the broader developer footprint is absent: zero Hacker News stories and zero comments as of 2026-10-28.**
+The paper's headline (as of v5): the strongest auto-research agent, Claude Code, averages 21.5 and the strongest ResearchHarness LLM, Claude-Opus-4.7, 20.7, so every published entry still sits well below the 50 line that means matching the paper, with InnoClaw 2.0's 34.89 average (second among agents as of 2026-09-17) still the best posted, past jiutian-DeepInsight's 28.38 over 33 retained tasks (announced 2026-10-28) and NAIStein's 27.13 over all 40 tasks on Solar Mini 4.5 (announced 2026-12-18).
+**Adoption lives inside the AI-for-Science community, where seven-plus external teams hold leaderboard entries and the Hugging Face mirror carries an official-benchmark model leaderboard, while the broader developer footprint is absent: zero Hacker News stories and zero comments as of 2026-12-18.**
 
 ## Strengths
 
@@ -44,7 +44,7 @@ The paper's headline (as of v5): the strongest auto-research agent, Claude Code,
 - The judge is an unvalidated LLM: strict prompting and expert-built rubrics are the controls, but no study checks judge agreement against human reviewers, the exact check MLR-Bench ran and this benchmark has not.
 - Leaderboard entries arrive through the maintainers' own pipeline, and the public site is a client-rendered shell a fetcher cannot read, so scores are hard to audit from outside.
 - The community footprint is narrow beyond the AI-for-Science scene: no Hacker News presence at all as of 2026-10-28, and the built-in agent list skews toward the OpenClaw ecosystem the benchmark's name comes from.
-- Maintenance pace is uneven: the repository pushed nothing between 2026-10-28 and 2026-12-01, when its only commits announce the AAAI 2027 acceptance, and the last announced leaderboard refresh is 2026-09-17, so the site's live-update claim rests on unannounced rebuilds.
+- Maintenance pace is uneven: the repository pushed nothing between 2026-10-28 and 2026-12-01, and announced updates resumed in December (the 2026-12-01 AAAI acceptance, the 2026-12-18 NAIStein results), though the gap between an announcement and the leaderboard site's own rebuild remains unmeasured.
 - Running it is not free in practice: ResearchHarness batches need search, fetch, and PDF-tool credentials on top of agent and judge tokens.
 
 ## Pricing
@@ -72,6 +72,8 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (last push 2026-12-01), the paper re-confirmed at v5, and the HN search re-confirmed at zero hits.
 
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the paper re-confirmed at v5, the HN search re-confirmed at zero hits, and the 2026-12-18 push recorded: the README's news line adds NAIStein's community-submitted results for all 40 tasks (Solar Mini 4.5, average 27.13), below InnoClaw 2.0's 34.89, with the pace caution updated for the December announcements.
+
 ## See also
 
 - [MLR-Bench](../mlr-bench/index.md) - the validated-judge counterpart scoring the full research arc
@@ -81,11 +83,12 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 
 ## References
 
-- https://github.com/InternScience/ResearchClawBench - repository and README: task design, two-stage pipeline, rubric modes, agent presets, leaderboard news (as of 2026-10-28)
+- https://github.com/InternScience/ResearchClawBench - repository and README: task design, two-stage pipeline, rubric modes, agent presets, leaderboard news (as of 2026-10-28; the news lines re-read 2026-12-18)
+- https://nais-kr.github.io/NAIStein/ - the NAIStein project site, an autonomous multi-agent system for science whose community-submitted results the 2026-12-18 news line adds
 - https://arxiv.org/abs/2606.07591 - the paper (v5, 2026-07-03): 40 tasks, protocol, headline scores, failure-mode analysis
 - https://huggingface.co/datasets/InternScience/ResearchClawBench - the MIT dataset mirror: 57 rows, task schema, official-benchmark model leaderboard
 - https://internscience.github.io/ResearchClawBench-Home/ - the leaderboard site (a client-rendered shell to fetchers)
 - https://raw.githubusercontent.com/InternScience/ResearchClawBench/main/LICENSE - the MIT license
 - https://api.github.com/repos/InternScience/ResearchClawBench - stars, forks, license, created and pushed dates as of 2026-10-28
 - https://api.github.com/orgs/InternScience/repos - the InternScience organization, Shanghai AI Laboratory's AI for Science center (InternAgent, SGI-Bench)
-- https://hn.algolia.com/api/v1/search?query=ResearchClawBench - the zero-coverage check: no stories or comments as of 2026-10-28
+- https://hn.algolia.com/api/v1/search?query=ResearchClawBench - the zero-coverage check: no stories or comments as of 2026-12-18
