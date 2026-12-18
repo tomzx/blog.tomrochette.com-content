@@ -3,7 +3,7 @@ category: control-planes
 generated: 2026-12-18
 mapped_sources:
   - repo: agentrust-io/awesome-ai-governance
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 40 most recent digest lines here (243 older ones stay in agents/standing-decisions.md; grep it for control-planes or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | cross-category | the two OpenAI-Skydive-alternative desktop agents from the andyrewlee batch flag to assistant-runtimes above the band | opensky (saadkamal/opensky, 3,713 stars, created 2026-12-14, MIT, voice or text desktop control, HN 502 points 122 comments 2026-12-16) and freefall (walidboulanouar/freefall, 21,598 stars, created 2026-12-15, MIT, voice-plus-screen macOS agent, coverage one 1-point self-submitted story 2026-12-17); both assistant-runtimes kind beside the Cowork desktops"
