@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-18
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -49,6 +49,7 @@ The rc train extended to v0.1.1-rc.6 (tag object 2026-12-14 15:59 UTC) with stil
 The unreleased train ran on through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, the rtx path accounting for N1X identity and WSL GPU memory, vLLM's compiled FlashInfer and Triton kernels kept on the model volume, and docs telling users to deploy OpenClaw or Hermes from the release with onboarding), with the releases list re-read on 2026-12-16 still ending at v0.1.0, the six v0.1.1-rc tags still carrying no objects, open issues and PRs at 329 (225 issues only by the search API), and the repository pushed 2026-12-16.
 
 v0.1.1 shipped 2026-12-17 06:38 UTC as the newest stable release, resolving the six-rc train: staged from commit `eb327ae` with the agent and proxy images the ones CI checked at that commit, its publication recovered the same morning from a staged draft, carrying the breaking config change that replaces webSearch with REST rules on api integrations. Main then ran on past the stable (Fabric pinned at 0.8.0 across Agent Configs and its agent features adopted, qualified interactive tools shipped in the images, Debian shadow packages upgraded, and candidate images rescanned before final-release signing), open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
+The train ran on through 2026-12-18, unreleased past v0.1.1: release CI checking v1 candidates and final releases before tagging, onboarding offering Express on DGX Spark and DGX Station, suggesting the runtime image for a managed service, and selecting the agent image from the harness, portable network presets offered as named grants, deployment setup failures archived for support, the fabric provider naming the engine a plan or apply cannot connect to, the runtime keeping oversized recipe manifests in staging and reporting a full filesystem on state saves, and pinned Qwen model files reused on RTX Spark, with open issues and PRs moving from 315 to 304 (219 issues only by the search API) as of 2026-12-18, v0.1.1 still the newest release, and the repository pushed 2026-12-18.
 
 ## Strengths
 
@@ -110,6 +111,7 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 - 2026-12-15 - Volatile refresh: the v0.1.1-rc.6 tag (tag object 2026-12-14 15:59 UTC) joined the rc train with no release object, main ran on through 2026-12-15 (separate Cargo cache mounts, the placeholder-image refusal before credential prompts, onboarding placeholder-image digest reporting, and the Hermes Brave key and Tavily docs), open issues and PRs moving from 303 to 317 (215 issues only by the search API), with the repository pushed 2026-12-15.
 - 2026-12-16 - Volatile refresh: the unreleased train advanced through 2026-12-16 (a breaking CLI feature exporting an existing deployment as an OpenTofu project in HCL, N1X identity and WSL GPU memory accounted in the rtx path, and vLLM's compiled FlashInfer and Triton kernels kept on the model volume), the releases list re-read still ending at v0.1.0 with the six v0.1.1-rc tags carrying no objects, open issues and PRs moving from 317 to 329 (225 issues only by the search API), with the repository pushed 2026-12-16.
 - 2026-12-17 - Recorded the stable v0.1.1 release (published 2026-12-17 06:38 UTC, staged from commit eb327ae with the publication recovered that morning from a staged draft, carrying the breaking webSearch-to-REST-rules config change) resolving the six-rc train, with main's post-release batch (Fabric 0.8.0 pinned across Agent Configs and adopted, qualified interactive tools, Debian shadow upgrades, candidate images rescanned before signing) unreleased past it, open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
+- 2026-12-18 - Volatile refresh: the train ran on through 2026-12-18 (release CI checking v1 candidates and final releases before tagging, onboarding's Express offer for DGX Spark and DGX Station with managed-service runtime-image suggestions and harness agent-image selection, portable network presets as named grants, deployment-failure archiving for support, and the runtime fixes for oversized recipe manifests and full-filesystem state reports), v0.1.1 still the newest release, open issues and PRs moving from 315 to 304 (219 issues only by the search API), with the repository pushed 2026-12-18.
 
 ## See also
 

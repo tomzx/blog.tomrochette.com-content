@@ -1,7 +1,7 @@
 ---
 title: Sandstorm
 created: 2026-10-31
-updated: 2026-12-15
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, gvisor, firecracker, sandbox-lifecycle]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, by DeepLethe (whose own site, deeplethe.com, is a Chinese-language c
 
 ## Status
 
-Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18, 36 as of 2026-12-09, and 14 as of 2026-12-11 and 15 as of 2026-12-15 (5 issues only by the search API), pushed 2026-12-10 with the dev branch's quiet ended (the Afloat16 PR train merged into dev on 2026-12-09 and 12-10), with v0.6.0 (2026-11-01) still the newest release after the five-month v0.5.3 stall.
+Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18, 36 as of 2026-12-09, 14 as of 2026-12-11 and 15 as of 2026-12-15, and 14 as of 2026-12-18 (5 issues only by the search API), pushed 2026-12-16 (the Afloat16 PR train merged into dev on 2026-12-09 and 12-10, followed by one 2026-12-16 dev commit), with v0.6.0 (2026-11-01) still the newest release after the five-month v0.5.3 stall.
 v0.6.0 shipped hours after the release-preparation pass that fixed the packaging (the release binary had been built against glibc 2.38 and would not start on Ubuntu 22.04 or Debian 12, and the Docker image had quietly stopped building): gVisor becomes the default backend, so a node needs no KVM while Firecracker stays opt-in per node behind `--backend firecracker`, master, node, and web console collapse into the one binary, the control plane runs over mutual TLS in both directions with each sandbox's own token checked at the gateway, host groups add fleet placement, the design is recorded as ADRs, the console was rewritten in TypeScript and React, and the official E2B SDKs work against Sandstorm.
 The README now publishes three rounds of fleet measurements (2026-10-28 through 10-31) with methodology and raw result links, plus a self-run comparison chart against CubeSandbox, microsandbox, Kata, Docker, and bubblewrap.
 The post-v0.6.0 fix train continued through 2026-11-20 (gateway-activity retries after failed node reports, output isolation between concurrent runsc calls, snapshot-tag encoding in the Python SDK, admission enforcement for pinned placement, revoked-node rejection after long-poll wakes, detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state).
@@ -79,6 +79,7 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - 2026-12-09 - Volatile refresh: the repo-level push moved to 2026-12-09 on integration branches (feature-integrate-afloat16 and merge branches) while dev stays quiet since the 2026-12-03 PTY train, v0.6.0 remains the newest release, and open issues and PRs moved from 11 to 36 as of 2026-12-09.
 - 2026-12-11 - Volatile refresh: the dev-branch quiet ended with the Afloat16 PR train merged into dev on 2026-12-09 and 2026-12-10 (streamed commands finishing on stdin EOF, warm runtime evaluations bounded and recovered after timeouts, queued stream input drained, slow uploads backpressured, stop kept responsive while stream input blocks, and the console dialog isolation fixes), open issues and PRs moving from 36 to 14 by the repository API (5 issues only by the search API) as of 2026-12-11, v0.6.0 still the newest release, and the repository pushed 2026-12-10.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and alive (repository, README with the measurement rounds and self-run comparison chart still published, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories), open issues and PRs moving from 14 to 15 by the repository API (5 issues only by the search API), v0.6.0 still the newest release with no default-branch commit past the 2026-12-10 push.
+- 2026-12-18 - Volatile refresh: dev's fix train extended by one commit on 2026-12-16 (TCP port selection for template defaults in the images), still unreleased past v0.6.0, open issues and PRs moving from 15 to 14 by the repository API (5 issues only by the search API) as of 2026-12-18, and the repository pushed 2026-12-16.
 
 ## See also
 

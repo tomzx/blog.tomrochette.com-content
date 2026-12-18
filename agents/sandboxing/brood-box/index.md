@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-15
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -85,6 +85,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-09 - Volatile refresh: the 2026-12-09 repo-level push checked and still branch activity (a renovate toolhive-0.x bump branch), main stays quiet since the 2026-12-04 release commit, and v0.0.26 remains the newest release.
 - 2026-12-11 - Recorded v0.0.27 (2026-12-10, six days after v0.0.26: base image vulnerabilities fixed and Go dependencies updated, credited to a first-time outside contributor) as the newest release, with main's newest commit the commit it tags and the repository pushed 2026-12-10. Rotation re-verification: every cited URL re-fetched and alive (the repository and README with the experimental badge and the opt-in --review workspace modes, the release records now through v0.0.27, the ToolHive repository, the Algolia query still returning zero stories).
 - 2026-12-15 - Volatile refresh: the repository-level push moved to 2026-12-15 with no default-branch commit past the 2026-12-10 v0.0.27 release commit, so the push reads as branch activity, and v0.0.27 remains the newest release.
+- 2026-12-18 - Volatile refresh: the repository-level push moved to 2026-12-18 with no default-branch commit past the 2026-12-10 v0.0.27 release commit, so the push reads as branch activity, and v0.0.27 remains the newest release.
 
 ## See also
 

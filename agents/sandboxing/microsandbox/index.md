@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-18
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), pushed 2026-12-15, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), 192 as of 2026-12-18 (114 issues only by the search API), pushed 2026-12-18, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -46,6 +46,7 @@ The version on main then moved past the 0.8.5 bump to 0.9.0-rc.1, tagged on 2026
 v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9.0-rc.2 tag followed on 2026-12-08, gaining its own prerelease object the same day (a supervisor linux-jail-v1 bug, diagnostics, and docs fix), and v0.8.5 then shipped on 2026-12-11 as the newest full release, landing the train recorded above (snapshot restore setting DNS rebind protection in the SDK, non-root access to guest kvm in agentd, offline Sandboxfile checks in the CLI, live env and workdir modifications through the SDK, ICMP echo relay on Windows, and the explicit migration recovering legacy local plaintext secrets, with the default secret store made configurable in global config); main's post-v0.8.5 work stays unreleased: snapshot groups supported on remote contexts, TCP Nagle flattened onto NetworkSpec and NetworkConfig and disabled on relay sockets into the guest, host DNS refreshed on configuration changes, and the Rust dependency advisories cleared, with no v0.9.0-rc.3 tag as of 2026-12-12, main adding run and restore --stream, an active status command, and an SFTP home cwd to the unreleased batch, and the repository pushed 2026-12-12.
 The unreleased batch ran on through 2026-12-15: Sandboxfile supporting secret store references, digest-pinned image references resolved from the local cache, transient registry failures retried, the SDK's tokio signal handlers moved to an alternate signal stack, full filesystem metadata exposed in the Go SDK, empty bind sources and failed-chdir pty execs rejected, and a zero database connection pool size refused, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, and the repository pushed 2026-12-15.
 The unreleased batch ran on through 2026-12-17: sandbox-wide secret passthrough exposed in the SDK, host secret-store administration added to the Go SDK, TCP_NODELAY and 64 KiB frames enabled on the cloud agent WebSocket, and overflowing m/h durations rejected instead of wrapped, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 178 to 199 (114 issues only by the search API), and the repository pushed 2026-12-17.
+The unreleased batch ran on through 2026-12-18 with the version on main bumped to 0.8.6 (2026-12-18) and no v0.8.6 tag or release object cut behind it: a dangling-only image prune mode, msb load temp files cleaned up on interrupt, CLI metrics and logs panic fixes covering negative intervals, non-ASCII relative times, and overflowing values, agentd preserving filesystem bulk-write errors on trailing input, and the curve25519-dalek and serde_json RustSec advisories resolved, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, and the repository pushed 2026-12-18.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -66,13 +67,14 @@ The unreleased batch ran on through 2026-12-17: sandbox-wide secret passthrough 
 ## Pricing
 
 Free and open source under Apache-2.0, self-hosted; the costs are the local or fleet hardware you run it on.
-microsandbox cloud, the hosted backend running the same sandboxes through the same SDK and CLI with API-key billing, published prices as of 2026-11-25: Standard compute at $0.048 per vCPU-hour and $0.003 per GiB-hour, Shared-capacity compute at $0.007 and $0.000375, root disk at $0.0000625 per GiB-hour on both, persistent volumes at $0.15 per GiB-month and snapshots at $0.08 per GiB-month, on two plans, Builder at $20 per month including $20 of usage credit and Teams at $200 per month including $200 of usage credit.
+microsandbox cloud, the hosted backend running the same sandboxes through the same SDK and CLI with API-key billing, published prices as of 2026-11-25 and re-read unchanged on 2026-12-18: Shared compute at $0.007 per vCPU-hour and $0.000375 per GiB-hour, Performance compute (the tier recorded as Standard on 2026-11-25) at $0.048 and $0.003, root disk at $0.0000625 per GiB-hour on both, persistent volumes at $0.15 per GiB-month and snapshots at $0.08 per GiB-month, on two plans, Builder at $20 per month including $20 of usage credit and Teams at $200 per month including $200 of usage credit.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-11-25 | microsandbox cloud (Builder / Teams) | Cloud prices first published: Builder $20 per month including $20 of usage credit; Teams $200 per month including $200 of usage credit; Standard compute $0.048 per vCPU-hour and $0.003 per GiB-hour; Shared-capacity compute $0.007 and $0.000375; root disk $0.0000625 per GiB-hour; volumes $0.15 and snapshots $0.08 per GiB-month (no prices published as of 2026-10-17). | [microsandbox cloud pricing](https://docs.microsandbox.dev/cloud/pricing) |
+| 2026-12-18 | microsandbox cloud compute types | The pricing page's re-read labels the compute types Shared and Performance, the $0.048-per-vCPU-hour tier having been recorded as Standard on 2026-11-25, with every rate unchanged. | [microsandbox cloud pricing](https://docs.microsandbox.dev/cloud/pricing) |
 
 ## Compared to
 
@@ -117,6 +119,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-12 - Volatile refresh: main's unreleased batch grew (run and restore --stream, an active status command, an SFTP home cwd), the releases list and tag list re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag as of 2026-12-12, and the repository pushed 2026-12-12.
 - 2026-12-15 - Volatile refresh: the unreleased batch ran on through 2026-12-15 (Sandboxfile secret store references, digest-pinned image references from the local cache, registry retry, the SDK's alternate signal stack for tokio signal handlers, Go SDK full filesystem metadata, and the empty-bind-source, failed-chdir pty, and zero-pool-size rejections), the releases and tag lists re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 193 to 178 (106 issues only by the search API), and the repository pushed 2026-12-15.
 - 2026-12-17 - Volatile refresh: the unreleased batch ran on through 2026-12-17 (SDK-wide secret passthrough, Go SDK host secret-store administration, TCP_NODELAY and 64 KiB frames on the cloud agent WebSocket, and the overflowing-duration rejection), the releases and tag lists re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 178 to 199 (114 issues only by the search API), and the repository pushed 2026-12-17.
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the docs root, cloud overview, and pricing pages, the HN items, and the star-history charts), the cloud pricing page re-read with every rate unchanged under Shared and Performance compute-type labels (the $0.048 tier recorded as Standard on 2026-11-25), and the unreleased batch recorded through 2026-12-18 with the version on main bumped to 0.8.6 and no v0.8.6 tag or release object and no v0.9.0-rc.3 tag, v0.8.5 still the newest release, open issues and PRs moving from 199 to 192 (114 issues only by the search API, unchanged), with the repository pushed 2026-12-18.
 
 ## See also
 
