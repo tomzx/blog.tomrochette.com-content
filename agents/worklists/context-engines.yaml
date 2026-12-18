@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-18
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 43 most recent digest lines here (210 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | context-engines | an alias package read as lagging the renamed package re-syncs from the registry's publish-time map on each rotation, a re-sync recorded as back in step rather than carrying the lag as permanent | graft's @nanonets/graft back at 0.31.0 (published 2026-12-17 00:22 UTC, two minutes after @trailhq/trail-code), ending the 0.30.1-to-0.30.5 lag recorded 2026-11-24"

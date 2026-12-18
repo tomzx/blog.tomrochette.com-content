@@ -1,7 +1,7 @@
 ---
 title: qmd
 created: 2026-08-30
-updated: 2026-12-12
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, retrieval, local-search, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Tobias Lütke (Shopify CEO), who authored about three quarters of the co
 
 ## Status
 
-Young with unusual traction: 30,421 stars as of 2026-10-18, 2,024 forks and 315 open issues and PRs as of 2026-12-12, created 2025-12-08.
+Young with unusual traction: 30,421 stars as of 2026-10-18, 2,030 forks and 321 open issues and pull requests as of 2026-12-18, created 2025-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tobi/qmd&type=date&theme=dark&legend=top-left" />
@@ -32,7 +32,7 @@ Young with unusual traction: 30,421 stars as of 2026-10-18, 2,024 forks and 315 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tobi/qmd&type=date&legend=top-left" />
 </picture>
 
-Release v2.9.0 (published 2026-11-18, dated 2026-11-17 in the notes) shipped the whole train that had accumulated since v2.8.3: document processors, metadata filtering with a shared recursive filter AST across every search surface, metadata discovery, a collection-partitioned vector index, remote model support (the OpenAI embeddings processor and the System One rerank integration from the 2026-11-15 contributions wave, with collection processors keeping processor approval in the config digest), a llama.cpp update, and a hardening pass over concurrent indexing and the MCP lifecycle (bounded MCP shutdown with a five-second grace period, streamed MCP event responses, serialized trust-record and YAML-config mutations with atomic publication, crash-recoverable sidecar locks, CJK shadow-rebuild reconciliation, and rename markers that fail closed), including a security fix making MCP stdio and HTTP startup enforce project-local config trust before model selection, ignoring unapproved model URIs and remote embedding credential environment variable names; main's 2026-11-18 commits since the release are test-hardening fixes (daemon race fixtures, deterministic cross-process lock tests, a removed brittle Nix assertion), followed by the 2026-11-19 to 11-20 fix keeping pooled embedding input in a single evaluation batch (pull request #1129 merged 2026-11-20). Main then took the 2026-12-05 rerank feature (pull request #1169): external decision-model reranking endpoints configured as `http[s]://<endpoint>#<model>` URIs with keyless-by-default semantics, and new `rerankOptions.style` shapes, `batch` (up to 30 documents in one forward pass, the default for external endpoints), `choice` (one multiple-choice question keeping the first-stage candidate order), and `pair` (independent per-document scoring), with v2.9.0 still the latest release and main three commits above it (compare checked 2026-12-12).
+Release v2.9.0 (published 2026-11-18, dated 2026-11-17 in the notes) shipped the whole train that had accumulated since v2.8.3: document processors, metadata filtering with a shared recursive filter AST across every search surface, metadata discovery, a collection-partitioned vector index, remote model support (the OpenAI embeddings processor and the System One rerank integration from the 2026-11-15 contributions wave, with collection processors keeping processor approval in the config digest), a llama.cpp update, and a hardening pass over concurrent indexing and the MCP lifecycle (bounded MCP shutdown with a five-second grace period, streamed MCP event responses, serialized trust-record and YAML-config mutations with atomic publication, crash-recoverable sidecar locks, CJK shadow-rebuild reconciliation, and rename markers that fail closed), including a security fix making MCP stdio and HTTP startup enforce project-local config trust before model selection, ignoring unapproved model URIs and remote embedding credential environment variable names; main's 2026-11-18 commits since the release are test-hardening fixes (daemon race fixtures, deterministic cross-process lock tests, a removed brittle Nix assertion), followed by the 2026-11-19 to 11-20 fix keeping pooled embedding input in a single evaluation batch (pull request #1129 merged 2026-11-20). Main then took the 2026-12-05 rerank feature (pull request #1169): external decision-model reranking endpoints configured as `http[s]://<endpoint>#<model>` URIs with keyless-by-default semantics, and new `rerankOptions.style` shapes, `batch` (up to 30 documents in one forward pass, the default for external endpoints), `choice` (one multiple-choice question keeping the first-stage candidate order), and `pair` (independent per-document scoring), with v2.9.0 still the latest release and main three commits above it (compare checked 2026-12-12); main then took the 2026-12-17 fixes (pull request #1144 opening an initialized store without taking the write lock, the #1133 fix merged 2026-12-17, and the process-spawning logic updated for different runtimes), v2.9.0 still the latest release (commits feed and releases feed checked 2026-12-18).
 **The maintainer concentration is the story: one high-profile author shipping v1 through v2.8 in nine months, with community PRs around the edge.**
 
 ## Strengths
@@ -82,6 +82,7 @@ Not for code-symbol search (use grep-class tools), constrained machines, or team
 - 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and intact (the star-history chart answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved), the repository unchanged since the 2026-11-22 check (main at 8be0c42, 2026-11-20; v2.9.0 still the latest release); no figure moved.
 - 2026-12-08 - Recorded main's 2026-12-05 rerank feature (pull request #1169: external decision-model reranking endpoints via `http[s]://<endpoint>#<model>` URIs and the `batch`, `choice`, and `pair` rerank styles), main three commits above v2.9.0 with no new release; forks and open issues refreshed (2,014 and 303).
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and intact (the repository unchanged since the 2026-12-05 push, the README with its three search modes and the stdio-plus-HTTP MCP surface, the CHANGELOG with its Unreleased section still holding only the pooled-embedding fix, the rerank pull request, the repository API, and the author's HN thread); v2.9.0 still the latest release with main three commits above it (compare re-checked 2026-12-12); the changelog's (#1121) parenthetical resolved as the issue twin of pull request #1129, both fetched this run, so the note's pull-request attribution stands; refreshed the counts (2,024 forks and 315 open issues and PRs).
+- 2026-12-18 - Recorded main's unreleased 2026-12-17 fixes above v2.9.0 (pull request #1144 opening an initialized store without taking the write lock, the #1133 fix, merged 2026-12-17 18:28 UTC, and the process-spawning logic updated for different runtimes), v2.9.0 still the latest release (releases feed re-checked); forks and open issues and pull requests refreshed (2,030 and 321).
 
 ## See also
 
@@ -100,3 +101,5 @@ Not for code-symbol search (use grep-class tools), constrained machines, or team
 - https://api.github.com/repos/tobi/qmd/pulls/1169 - the rerank pull request merged 2026-12-05: external decision-model endpoints and the batch, choice, and pair styles (fetched 2026-12-08)
 - https://api.github.com/repos/tobi/qmd/pulls/1129 - the pooled-embedding pull request "Keep pooled embedding input in a single evaluation batch", merged 2026-11-20, fetched to resolve the changelog's (#1121) parenthetical as its issue twin (fetched 2026-12-12)
 - https://api.github.com/repos/tobi/qmd/compare/v2.9.0...main - main three commits above the v2.9.0 tag (re-checked 2026-12-12)
+- https://api.github.com/repos/tobi/qmd/pulls/1144 - the store fix opening an initialized store without taking the write lock, the #1133 fix, merged 2026-12-17 (fetched 2026-12-18)
+- https://api.github.com/repos/tobi/qmd/commits?since=2026-12-12T00:00:00Z - the 2026-12-17 fixes above v2.9.0 (fetched 2026-12-18)

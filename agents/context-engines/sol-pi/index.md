@@ -1,7 +1,7 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what a coding harness is and what context compaction costs.
 ---
 
-SoL-Pi is NVIDIA Research's MIT-licensed extension for the Pi coding harness that packages four context-efficiency mechanisms from scaled auto-research loops: Action Fusion, ObservationPack paged recall, an evidence-preserving reducer with verbatim-quote verification, and online context compaction.
+SoL-Pi is NVIDIA Research's MIT-licensed extension for the Pi coding harness that packages context-efficiency mechanisms from scaled auto-research loops: Action Fusion, ObservationPack paged recall, an evidence-preserving reducer with verbatim-quote verification, online context compaction, and, since the 2026-12-17 v2 release, Model Switch handing a session's execution steps to a cheaper model.
 
 **Its argument is that harness efficiency is a scaling problem: the mechanisms exist because the team ran auto-research loops long enough to watch token cost grow with loop length, and each one attacks a measured waste site rather than the context window in general.**
 
@@ -22,8 +22,8 @@ The project page reports the efficiency results from the paper's auto-research b
 
 ## Status
 
-Young and active: 3,479 stars as of 2026-10-18, 307 forks and 97 open issues as of 2026-12-17, created 2026-09-02, main newest-committed 2026-12-16 with the v2 merges and the repository's first release (pushed 2026-12-17), MIT licensed, with work continuing toward a Pi v1 baseline.
-On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; **on 2026-12-16 the branch and the separate v2-swarm work merged to main** (pull requests #138 and #136, hours after the 2026-12-16 read still found the branch three commits past the announcement), with the SoL-Pi Swarm import and the Voxt Fast build (rebranded, with license headers and third-party notices) landing in main, and the repository's first release object, voxt-fast-v0.3.0 (published 2026-12-16), shipping **Voxt Fast**, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm (its source at v2/swarm/examples/voxt-fast, the release notes saying the app is not notarized by Apple); the README News still lists v2 as in development on the branch (fetched 2026-12-17).
+Young and active: 3,479 stars as of 2026-10-18, 308 forks and 97 open issues and pull requests as of 2026-12-18, created 2026-09-02, main newest-committed 2026-12-17 with the v2 merges, the v2 release news, and the repository restructure (pushed 2026-12-18), MIT licensed.
+On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; **on 2026-12-16 the branch and the separate v2-swarm work merged to main** (pull requests #138 and #136, hours after the 2026-12-16 read still found the branch three commits past the announcement), with the SoL-Pi Swarm import and the Voxt Fast build (rebranded, with license headers and third-party notices) landing in main, and the repository's first release object, voxt-fast-v0.3.0 (published 2026-12-16), shipping **Voxt Fast**, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm (its source at v2/swarm/examples/voxt-fast, the release notes saying the app is not notarized by Apple); and the README News announced **SoL-Pi v2 released on 2026-12-17** (its project page live at nvlabs.github.io/SoL-Pi/v2, fetched 2026-12-18), with **Model Switch** joining the mechanism set (the execution steps of a session handed to a cheaper model, for Pi, Codex CLI, and Claude Code, at 26 percent lower API cost on EdgeBench within one point of the frontier model alone) and the v2 section carrying install commands from the restructured repository.
 On 2026-10-14 the repository gained an official SoL-Pi skill packaging a Claude Code and Codex hand-off, with a News section of visual examples; it hands the ideas to other agents' sessions rather than porting the mechanisms off Pi.
 **The attention record is thin for the star count: three small Hacker News posts in September 2026 (3, 2, and 2 points) plus a 1-point October Show HN for a third-party harness that applies the method, so the stars ride the NV Labs name and the awesome-list circuit rather than debate.**
 It extends unmodified Pi rather than forking it, which distinguishes it from the rejected third-Pi-derivative family in the harnesses category.
@@ -44,7 +44,7 @@ It extends unmodified Pi rather than forking it, which distinguishes it from the
 
 ## Cautions
 
-- Pi-only for now: every shipped mechanism is implemented against one harness, so teams elsewhere get ideas, not code; the v2 announcement names full Codex and Claude Code support, but that is unreleased branch work whose Codex and Claude Code proxies reached the branch on 2026-11-24.
+- Harness coverage widened but stays named: v2's Model Switch runs on Pi, Codex CLI, and Claude Code per the release news, while Action Fusion, ObservationPack, the reducer, and compaction remain implemented against Pi, so teams on other harnesses still get ideas, not code.
 - Young (created 2026-09-02) with 97 open issues already as of 2026-12-11, so the extension surface is still settling.
 - The efficiency claims come from the authors' own auto-research benchmarks, reproduced by nobody independent yet, and the HN footprint is three small posts plus one third-party adopter's Show HN.
 - Compaction and paging change what the model sees, so behavior differences are possible even when token counts improve.
@@ -81,6 +81,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-12-11 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README's v2 news and four-mechanism table, the paper abstract, the NVIDIA project page, the Pi harness repository, and the HN search, the three SoL-Pi posts plus the 1-point Grist Show HN unchanged); the compare re-read through the authenticated API with sol-pi-v2-exp still carrying the same three commits past the announcement and no v2 release; the 2026-12-11 pushed signal resolved as chart updates on the star-history branch with main newest-committed 2026-11-20; forks and open issues unchanged (306 and 97).
 - 2026-12-16 - The pushed signal resolved as chart updates on the star-history branch again (main newest-committed 2026-11-20 and sol-pi-v2-exp still three commits past the announcement, compare checked 2026-12-16); forks and open issues refreshed (305 and 97).
 - 2026-12-17 - Corrected the v2 branch claim (the sol-pi-v2-exp branch and the v2-swarm work merged to main on 2026-12-16, pull requests #138 and #136, hours after the same-day read still found the branch three commits past the announcement) and caught the repository's first release, voxt-fast-v0.3.0 (published 2026-12-16 16:53 UTC), shipping Voxt Fast, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm; main newest-committed 2026-12-16 and pushed refreshed to 2026-12-17; forks and open issues refreshed (307 and 97).
+- 2026-12-18 - Recorded the README News announcing SoL-Pi v2 released (2026-12-17, the v2 project page live: Agent Swarm's coordinator running up to 20 parallel workers and Model Switch handing a session's execution steps to a cheaper model for Pi, Codex CLI, and Claude Code, 26 percent lower API cost on EdgeBench), the definition's mechanism set moving from four to five, and the Pi-only caution rewritten for the released v2 coverage; recorded the 2026-12-17 docs-and-layout round (the README's v2 release news and section with paths and install commands, #141; the repository restructured with v2 under src/ and Voxt Fast under examples/ beside a new install.sh, #139; the Voxt Fast one-command install guidance), main newest-committed 2026-12-17 and the 2026-12-18 push reading as off-main activity; forks and open issues and pull requests refreshed (308 and 97).
 
 ## See also
 
@@ -94,6 +95,9 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 
 - https://github.com/NVlabs/SoL-Pi - repository, MIT license, stars, forks, push activity, and the four-mechanism structure as of 2026-12-11
 - https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README news carrying the 2026-11-20 SoL-Pi v2 announcement (v2 on the sol-pi-v2-exp branch, Codex and Claude Code support, Ultra) and the four-mechanism table (re-fetched 2026-12-11)
+- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README News announcing SoL-Pi v2 released on 2026-12-17 with the Model Switch and Agent Swarm figures (fetched 2026-12-18)
+- https://nvlabs.github.io/SoL-Pi/v2/ - the v2 project page: Agent Swarm and Model Switch for efficient long-horizon agents (fetched 2026-12-18)
+- https://api.github.com/repos/NVlabs/SoL-Pi/commits?since=2026-12-17T00:00:00Z - the 2026-12-17 README news and repository-restructure commits (#141, #139) (fetched 2026-12-18)
 - https://api.github.com/repos/NVlabs/SoL-Pi/compare/main...sol-pi-v2-exp - the v2 branch's three commits not on main (the 2026-11-24 Pi extension with Codex and Claude Code proxies, the 2026-11-25 review fixes, the 2026-11-28 package merge), with no v2 release (re-fetched 2026-12-11 through the authenticated API, the three commits unchanged)
 - https://arxiv.org/abs/2609.20519 - the paper grounding the four mechanisms and the auto-research benchmark claims (re-fetched 2026-12-05)
 - https://nvlabs.github.io/SoL-Pi/ - the NVIDIA project page with the reported efficiency results

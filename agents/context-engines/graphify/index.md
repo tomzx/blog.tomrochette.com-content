@@ -1,7 +1,7 @@
 ---
 title: Graphify
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, knowledge-graphs, code-intelligence, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by Graphify Labs, a YC Summer 2026 company of two people in London, Apache-
 
 ## Status
 
-Growing absurdly fast for its age: 126,981 stars as of 2026-10-16, latest release v0.9.130 on 2026-12-13, 3,534 commits in about eight months since 2026-04-03 (as of 2026-12-14), and 15,558 forks and 2,011 open issues and pull requests as of 2026-12-15 (415 contributors as of 2026-12-15, the contributors API's GitHub-user count, the convention this note keeps).
+Growing absurdly fast for its age: 126,981 stars as of 2026-10-16, latest release v0.9.130 on 2026-12-13, 3,534 commits in about eight months since 2026-04-03 (as of 2026-12-14), and 15,673 forks and 2,052 open issues and pull requests as of 2026-12-18 (415 contributors as of 2026-12-15, the contributors API's GitHub-user count, the convention this note keeps).
 Releases v0.9.110 and v0.9.111 (both 2026-11-15) fixed Python aliased-import call linking (`from mod import foo as bar; bar()` now links from method bodies and decorated definitions) and shipped a maintenance-and-security release raising the minimum Python to 3.11, pulling in patched optional and transitive dependencies after 3.10's October 2026 end of life.
 Release v0.9.112 (2026-11-17) shipped the Delphi/Pascal cluster (a form linked to the unit that implements it, calls resolved through global object variables, base classes resolved to their declarations, and units the grammar cannot parse recovered end to end) alongside Java overloaded methods keyed by arity and erased signature, Go bare-receiver resolution to its own package's type, Rust `crate::` imports resolving inside their own crate, C directory-qualified angle includes, a dedup fix keeping prefix-derived words apart from their base words, and an install fix where `graphify claude install` writes its section to the file Claude Code actually reads (an existing CLAUDE.md wins over AGENTS.md), with uninstall symmetric.
 Release v0.9.113 (2026-11-19) raised the packaging floor again: the minimum Python is now 3.11.5 with soupsieve pinned to 4.1.1, clearing the ReDoS advisories reachable through beautifulsoup4 in the optional `svg`/`all`/`pdf` extras (installs on Python 3.11.0 to 3.11.4 keep resolving to 0.9.112), and it kept underscore/case member twins apart in node ids across Ruby, Lua, Scala, and Elixir while a Rust fix reads a prelude trait's generic argument as a reference instead of a wrong `implements`/`inherits` edge.
@@ -141,6 +141,7 @@ Not for small repos where grep and packing are enough, or for buyers who need in
 - 2026-12-09 - Recorded release v0.9.129 (2026-12-09, published hours after the previous day's read: nineteen community pull requests of terse-command hardening (file-target matching by `source_file`, `callers --depth` descendant grouping with a cycle guard, `chain` finding a path that returns to a recursive FROM, `tests` failing closed on an ambiguous name) and extractor accuracy across Python, Java, Kotlin, TypeScript, and JavaScript, the resolver-changing fixes bumping the AST cache schema 65 to 66 so those inputs re-extract on the first build after upgrading) with the default branch `v8` even with the tag (compare checked 2026-12-09); forks, open issues, and the commit count refreshed (15,302, 1,900, and 3,509).
 - 2026-12-14 - Recorded release v0.9.130 (2026-12-13, seventeen community pull requests: the Java overload-arity, annotation-stub, and same-package scope fixes, Go embedded-method promotion, Python repeated call-sites and `pkg.__init__` re-export resolution, the C/C++ macro-body call walk, the SQL DO-block routine line, and the Markdown image and constructor-mention fixes, with the resolver-changing inputs re-extracting through the AST cache schema bump 66 to 67, plus the mutual-call, hyperedge-pruning, workspace-export, FK-DDL, and confidence integrity fixes) with main one commit above the tag and a VISION_VALUES.md document added (#6035, compare checked 2026-12-14); forks, open issues, and the commit count refreshed (15,515, 1,969, and 3,534).
 - 2026-12-15 - Full rotation re-verification: every cited URL re-fetched through the day's liveness batch with the api.github.com 403 lines (the release tags) re-read through the authenticated releases feed, v0.9.130 still newest with no push since 2026-12-13; the BENCHMARKS.md supermemory trade-off re-read unchanged with its 2026-07-05 last-updated stamp (fetched 2026-12-15); forks, open issues, and the contributor count refreshed (15,558, 2,011, and 415).
+- 2026-12-18 - Recorded main's unreleased 2026-12-16 to 12-17 round above v0.9.130 (the transitive filelock 4.2.4 to 4.6.1 security bump, CVE-2026-1443xx, and two VISION_VALUES wording pull requests, #6142 and #6157); no release since v0.9.130 (releases feed re-checked); forks and open issues and pull requests refreshed (15,673 and 2,052).
 
 ## See also
 
@@ -171,3 +172,4 @@ Not for small repos where grep and packing are enough, or for buyers who need in
 - https://www.ycombinator.com/companies/graphify-labs - the maker, batch, and self-reported adoption claims
 - https://github.com/zachsaw/graphify-csharp - the third-party C# port, 73 stars as of 2026-10-10
 - https://news.ycombinator.com/item?id=49667188 - the port's Show HN thread, 46 points and 21 comments, verified via the Algolia API
+- https://api.github.com/repos/Graphify-Labs/graphify/commits?since=2026-12-15T00:00:00Z - main's commits above v0.9.130 since the 2026-12-15 verification: the filelock security bump and the two VISION_VALUES wording pull requests (fetched 2026-12-18)
