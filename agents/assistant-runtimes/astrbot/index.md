@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,421 open issues and pull requests (763 of them issues) with the last push on 2026-12-17 as of 2026-12-17, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,351 open issues and pull requests (749 of them issues) with the last push on 2026-12-18 as of 2026-12-18, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-13 - Refreshed the open issue count and the last push date (v4.30.4 still the latest release).
 - 2026-12-16 - Recorded v4.30.5 (2026-12-16: the personal-WeChat QR digit-code fix and the tool-call metadata and thinking-signature fix, OneBot v11 reconnect, backup, and startup performance, plugin-card UI polish, and a custom group-chat image-relay prompt), with the open issue count and the last push date refreshed.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, and the openclaw-alternative repo description, the platform table with WhatsApp still coming soon, the Agent Sandbox, the referral-link provider table, the 1,329-plugin marketplace badge, and the zero-English-footprint record (top Algolia story hits still all astroturfing typo-matches) all intact, with the open issue count and the last push date refreshed.
+- 2026-12-18 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 
 ## See also
 

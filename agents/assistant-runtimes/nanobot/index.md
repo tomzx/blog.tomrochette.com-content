@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 661 open issues and pull requests (239 of them issues) with the last push on 2026-12-17 as of 2026-12-17.
+One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 656 open issues and pull requests (235 of them issues) with the last push on 2026-12-18 as of 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-16 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and README, the PyPI registry, the v0.5.0 release notes, the launch thread, both comparison repos), v0.5.1 (2026-12-14) confirmed still the latest release with the Alpha classification current on PyPI at twenty-one releases, the two-name maintainers table, the 15-plus chat-app claim, and the README's OpenClaw-positioning absence intact, with the open issue count and the last push date refreshed.
 
+- 2026-12-18 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 ## See also
 
 - [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins

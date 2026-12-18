@@ -1,7 +1,7 @@
 ---
 title: Opensky
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, assistant-runtimes, desktop-control, voice, computer-use, open-source]
 readability: 3
@@ -23,7 +23,7 @@ It was created 2026-12-14 by GitHub user saadkamal, with 31 contributors listed 
 
 ## Status
 
-New and explosive: 3,803 stars and 557 forks as of 2026-12-17, three days after creation on 2026-12-14, 113 open issues, pushed 2026-12-17, MIT.
+New and explosive: 3,803 stars and 557 forks as of 2026-12-17, three days after creation on 2026-12-14, 213 open issues and pull requests (92 of them issues), pushed 2026-12-18, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=saadkamal/opensky&type=date&theme=dark&legend=top-left" />
@@ -32,8 +32,8 @@ New and explosive: 3,803 stars and 557 forks as of 2026-12-17, three days after 
 </picture>
 
 The launch ran through a 514-point, 125-comment Hacker News thread (item 50920909, opened 2026-12-16 by alfanick rather than the maker), and an independent 2026-12-15 Tokenstrom comparison of the Skydive clones recommends Opensky for Windows and Linux while measuring every clone, Opensky included, still well behind Skydive's response times.
-v0.8.0 released 2026-12-16 with signed installers, after 0.7.0 drew Windows Smart App Control blocks that the 0.8.0 signing of the native module and DLLs addresses.
-**The evidence is launch-week velocity, not durability: one release publisher, one release train at v0.8.0, and a scrutiny record one launch thread and one third-party comparison deep.**
+v0.8.0 released 2026-12-16 with signed installers, after 0.7.0 drew Windows Smart App Control blocks that the 0.8.0 signing of the native module and DLLs addresses. v0.9.0 followed on 2026-12-17 (a new look and voice that works right away: talking to it immediately after install on Mac or Windows, no separate voice setup, and no model knowledge assumed) and v0.9.1 the same day (fewer interruptions: it keeps working while you use your mouse, Settings closes with a click, it asks only when it matters, and it updates itself from this version on).
+**The evidence is launch-week velocity, not durability: one release publisher, one release train at v0.9.1, and a scrutiny record one launch thread and one third-party comparison deep.**
 
 ## Strengths
 
@@ -43,7 +43,7 @@ v0.8.0 released 2026-12-16 with signed installers, after 0.7.0 drew Windows Smar
 
 ## Cautions
 
-- Four days old with every release published by one account beside 31 code contributors: 113 open issues already, and a v0.8.0-in-three-days release train that reads as pre-1.0 churn.
+- Four days old with every release published by one account beside 31 code contributors: 213 open issues already, and a v0.9.1-in-four-days release train that reads as pre-1.0 churn.
 - The desktop-control surface is this category's hardest trust problem: a misread click reaches your real apps, and SECURITY.md itself notes Stop cannot undo a click that already happened.
 - Cloud connections mean your screen and audio leave the machine (Gemini Live streams continuously while sharing is on), and the local alternative trades that away at 1 to 2 seconds per step per Tokenstrom's measurement.
 - The "best open-source alternative" framing is the maker's own; the independent comparison measures the whole clone field behind Skydive on latency.
@@ -67,6 +67,7 @@ Not for anyone who needs a supported or audited product, and not yet evidence of
 ## Changes
 
 - 2026-12-17 - Created from the cross-category handoff as the category's seventeenth member, the first Skydive-alternative to clear the category's floors (above the band on a 514-point launch thread plus an independent third-party comparison), recording the maker-framing and latency cautions beside them.
+- 2026-12-18 - Recorded v0.9.0 (2026-12-17, the new-look release with voice working right away after install and no separate voice setup) and v0.9.1 (2026-12-17, fewer interruptions and self-updating from this version on), with the open issue count and the last push date refreshed.
 
 ## See also
 

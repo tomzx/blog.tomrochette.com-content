@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 716 open issues and pull requests (366 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-17, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 742 open issues and pull requests (383 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-18 and later pushes landing off it, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 
 - 2026-12-16 - Refreshed the open issue count; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 - 2026-12-17 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
+- 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the PyPI registry with the stable channel still at 1.0.2, the octop-harness sub-repo, the HN thread via Algolia at 1 point, the Trendshift page, still a 403 wall to scripted fetches with the README's badge markup intact), the releases Reference line's stale v1.0.3b12 no-PyPI-upload clause corrected to the 2026-12-15 same-day record, and the open issue count and push state refreshed (the default branch still parked at 2026-12-11 with later pushes landing off it).
 
 ## See also
 
@@ -113,8 +114,8 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 
 - https://github.com/TencentCloud/Octop - repository, license, and adoption numbers as of 2026-10-10
 - https://raw.githubusercontent.com/TencentCloud/Octop/main/README.md - architecture, experts, channels, ACP, roadmap, install paths
-- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3b12 (2026-12-11, no PyPI upload yet) atop the v1.0.3 beta line after v1.0.3b11 (2026-12-09) and v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
+- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3b12 (2026-12-11, GitHub release and PyPI upload the same day) atop the v1.0.3 beta line after v1.0.3b11 (2026-12-09) and v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
 - https://pypi.org/pypi/octop/json - the PyPI stable channel at 1.0.2 since 2026-10-18, with the v1.0.3 betas uploaded as prereleases on their GitHub release days (b3 2026-11-04, b4 2026-11-06, b5 2026-11-11, b6 2026-11-15, b7 2026-11-18, b8 2026-11-27, b9 2026-12-03, b11 2026-12-09, b12 2026-12-11)
 - https://github.com/TencentCloud/octop-harness - the agent-runtime sub-repo and its 39-star footprint
 - https://hn.algolia.com/api/v1/items/49976872 - the single 1-point Hacker News thread (2026-10-06), the zero-scrutiny evidence
-- https://trendshift.io/repositories/95504 - the Trendshift trending badge the README carries
+- https://trendshift.io/repositories/95504 - the Trendshift trending badge the README carries <!-- preflight-allow: https://trendshift.io/repositories/95504 -->

@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Each agent group gets its own container, workspace, memory, and mounts; Slack pr
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-15 with 1,080 open issues and pull requests (341 of them issues) as of 2026-12-16, the last push on 2026-12-15.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-15 with 1,093 open issues and pull requests (345 of them issues) as of 2026-12-18, the last push on 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -93,6 +93,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 
 - 2026-12-16 - Refreshed the open issue count and the push dates; the default branch committed again on 2026-12-15 (v2026.11.0 still the latest release).
 
+- 2026-12-18 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-15 (v2026.11.0 still the latest release).
 ## See also
 
 - [OpenClaw](../openclaw/index.md) - the root it shrinks
