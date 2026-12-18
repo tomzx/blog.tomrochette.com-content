@@ -1,7 +1,7 @@
 ---
 title: Docling
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, document-parsing, rag]
 readability: 3
@@ -24,7 +24,7 @@ The repository was created 2024-07-09 as IBM's ds4sd/docling and now lives under
 
 ## Status
 
-Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,335 open issues, and a push on 2026-12-16 at the repository level with the default branch's latest commit the 2.159.1 version bump itself, dated 2026-12-16 (GitHub API, as of 2026-12-17).
+Very active and very large: 68,825 stars and 5,070 forks as of 2026-10-13, 1,345 open issues, and a push on 2026-12-18 at the repository level with the default branch's latest commit the zero-argument LaTeX macro-definition fix, #5757, dated 2026-12-18 (GitHub API, as of 2026-12-18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=docling-project/docling&type=date&theme=dark&legend=top-left" />
@@ -106,6 +106,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 - 2026-12-12 - Refreshed the repository activity (pushed 2026-12-12 with the default branch's latest commit a LaTeX typography fix, #5578, 1,256 open issues); PyPI 2.158.0 remains latest.
 - 2026-12-15 - Recorded PyPI 2.159.0 (2026-12-14, 251 releases; service models for the extraction APIs plus five LaTeX fixes, among them the ties-and-quotes markup typing already read on the default branch) and refreshed the repository activity (pushed 2026-12-15 with the default branch's latest commit a MediaWiki redirect-page rendering fix, #5956, 1,295 open issues); re-read the trailing-month downloads at 4,620,023 as of 2026-12-15, down about 1 percent against the 2026-12-11 reading; the rotation re-verification re-fetched every cited URL live (all up, the installation page still stating the PyTorch dependency and the managed page still carrying no published prices, with the pepy badge moved to 5M).
 - 2026-12-17 - Rotation re-verification re-fetched every cited URL live, all up with every grounded claim intact (the README still listing the LangChain, LlamaIndex, Crew AI, and Haystack integrations beside docling-serve and the MCP server, the installation page still stating the PyTorch dependency, the managed page still carrying no published prices, the arXiv page still grounding DocLayNet and TableFormer, the HF model card still carrying Apache-2.0 with Idefics3, siglip2, and the Granite 165M language model, the LF AI listing and api-server docs unchanged, the top HN story thread still 13 points from 2024-11-03, and the slim-install issues re-checked with #3997 open and #4100 and #3793 closed); recorded PyPI 2.159.1 (2026-12-16, 252 releases; a fix cut: table cell grid offsets aligned with cell geometry, a MediaWiki redirect page rendered as a link to its target, asciidoc listing and literal blocks opened on four or more delimiters, and MediaWiki unclosed quotes closed at line end), refreshed the repository activity (pushed 2026-12-16 with the default branch's latest commit the 2.159.1 version bump itself, 1,335 open issues), and re-read the trailing-month downloads at 4,724,627 as of 2026-12-17, up about 2 percent against the 2026-12-15 reading, with the pepy badge still at 5M.
+- 2026-12-18 - Refreshed the repository activity (pushed 2026-12-18 with the default branch's latest commit the zero-argument LaTeX macro-definition fix, #5757, 1,345 open issues); PyPI 2.159.1 remains latest across 252 releases.
 
 ## See also
 
@@ -116,12 +117,12 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 
 ## References
 
-- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-16 at the repository level with the default branch's latest commit the 2.159.1 version bump itself, 1,335 open issues, as of 2026-12-17
+- https://api.github.com/repos/docling-project/docling - 68,825 stars and 5,070 forks (as of 2026-10-13), MIT, created 2024-07-09, pushed 2026-12-18 at the repository level with the default branch's latest commit the zero-argument LaTeX macro-definition fix, #5757, 1,345 open issues, as of 2026-12-18
 - https://raw.githubusercontent.com/docling-project/docling/main/README.md - format list, DoclingDocument, exports, integrations, MCP server, docling-serve, LF AI & Data badge (re-fetched 2026-12-17, the integration list still naming LangChain, LlamaIndex, Crew AI, and Haystack)
 - https://arxiv.org/abs/2408.09869 - the technical report grounding the DocLayNet layout and TableFormer table models and the MIT, commodity-hardware claims
 - https://docling-project.github.io/docling/getting_started/installation/ - the PyTorch dependency and install extras; on 2026-11-24 the page no longer states the Python 3.9 cutoff, which PyPI release metadata grounds instead (2.69.0 requires >=3.9, 2.70.0 requires >=3.10)
 - https://pypi.org/pypi/docling/2.70.0/json - the 2.70.0 release metadata raising the floor to Python >=3.10 (2026-01-23), with the 2.69.0 metadata at >=3.9 (fetched 2026-11-24)
-- https://pypi.org/pypi/docling/json - version 2.159.1 (2026-12-16), 252 releases, Python >=3.10 with an upper bound below 4.0 (fetched 2026-12-17, latest; 2.159.0 published 2026-12-14, 2.158.0 published 2026-12-10, 2.157.0 published 2026-12-08, 2.156.0 published 2026-12-02, 2.155.0 published 2026-11-30, 2.154.0 on 2026-11-26, 2.153.0 published 2026-11-25, 2.152.0 on 2026-11-23, 2.151.1 and 2.151.0 on 2026-11-19, 2.150.1 on 2026-11-14)
+- https://pypi.org/pypi/docling/json - version 2.159.1 (2026-12-16), 252 releases, Python >=3.10 with an upper bound below 4.0 (fetched 2026-12-17, latest; re-fetched unchanged 2026-12-18; 2.159.0 published 2026-12-14, 2.158.0 published 2026-12-10, 2.157.0 published 2026-12-08, 2.156.0 published 2026-12-02, 2.155.0 published 2026-11-30, 2.154.0 on 2026-11-26, 2.153.0 published 2026-11-25, 2.152.0 on 2026-11-23, 2.151.1 and 2.151.0 on 2026-11-19, 2.150.1 on 2026-11-14)
 - https://pypistats.org/api/packages/docling/recent - 4,724,627 downloads in the last month as of 2026-12-17, up about 2 percent against the 4,620,023 reading of 2026-12-15 (that one down about 1 percent against the 4,688,336 reading of 2026-12-11, which was up about 3 percent against the 4,538,696 reading of 2026-12-08), roughly flat against the 4,542,696 reading of 2026-12-05, the 4,511,565 reading of 2026-12-03 in between, against the 4,293,005 reading of 2026-11-29 and the 4,320,276 reading of 2026-11-24, the 4,323,066 reading of 2026-11-22, and the 4,367,922 reading of 2026-11-21; the 2026-11-17 reading of 4,095,804 and the 2026-11-14 reading of 4,037,393 bracket the end of the frozen 2,909,751 window served unchanged 2026-10-07 through 2026-11-12 (429 on 2026-10-06, answered 2026-10-07)
 - https://github.com/docling-project/docling/releases/tag/v2.156.0 - the 2.156.0 release notes: the default VLM preset, the MLX MTP-heads decoding, the MinerU equation fix, and the serializer adaptation (fetched 2026-12-03 through the GitHub API)
 - https://github.com/docling-project/docling/releases/tag/v2.157.0 - the 2.157.0 release notes: form fields keyed with a trained classifier, the wikitext XML backend, elapsed-time formats in xlsx, the .docm, .dotx, and .dotm loads, the CSV `sep=` hint, and pages in flight bounded in the threaded pipeline (fetched 2026-12-08 through the GitHub API)
