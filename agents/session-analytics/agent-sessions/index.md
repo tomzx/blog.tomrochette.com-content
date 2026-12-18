@@ -1,7 +1,7 @@
 ---
 title: Agent Sessions
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, macos, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It ships as a signed, notarized app for macOS 14 or later, updated through Spark
 ## Status
 
 **Shipping in major versions: created 2025-09-19, at v8.0.2 on 2026-12-16, with main's newest commit on 2026-12-16.**
-964 stars (the dated baseline), 76 forks, 3 open issues, and 14 contributors, re-read 2026-12-17, pushed 2026-12-16, with v8.0.2 (published 20:17 UTC) pricing GPT-6.3 Astra usage in Session Runway at the published Standard, Fast, cache, and long-context rates, shipping the bump the previous pass recorded unreleased, after v8.0.1 (published 20:29 UTC) shipping the wave the pass before that recorded unreleased: Grok Build 2.x history browsing, the floating Quota Meter kept updating in the background, and updated cost estimates (Session Runway covering the observed Gemini 4 Hydrogen and Neon effort variants, and OpenCode estimates at the published promotional DeepSeek V4.1 Flash and Solar Mini 4 rates on the dates they apply).
+964 stars (the dated baseline), 76 forks, 2 open issues through the issues-only search (the repos endpoint's 4 counting two open pull requests), and 14 contributors, re-read 2026-12-18, pushed 2026-12-18, with v8.0.2 (published 20:17 UTC) pricing GPT-6.3 Astra usage in Session Runway at the published Standard, Fast, cache, and long-context rates, shipping the bump the previous pass recorded unreleased, after v8.0.1 (published 20:29 UTC) shipping the wave the pass before that recorded unreleased: Grok Build 2.x history browsing, the floating Quota Meter kept updating in the background, and updated cost estimates (Session Runway covering the observed Gemini 4 Hydrogen and Neon effort variants, and OpenCode estimates at the published promotional DeepSeek V4.1 Flash and Solar Mini 4 rates on the dates they apply).
 The README points at a STEWARDS.md that records a format-maintenance owner, a verification date, and tested versions for each source, and at a public Session-Bench page on the project site.
 
 <picture>
@@ -75,6 +75,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - 2026-12-12 - Recorded v8.0.1 (2026-12-11, published 20:29 UTC after the morning pass: Grok Build 2.x history browsing shipping the Grok Build read the previous pass recorded unreleased, Quota Meter background-refresh and layout fixes, and updated cost estimates, Session Runway covering the observed Gemini 4 Hydrogen and Neon effort variants and OpenCode estimates at the promotional DeepSeek V4.1 Flash and Solar Mini 4 rates); the README's Supported sources table still counts 16 active formats with no Grok Build row, the Grok Build history riding the existing Grok CLI row; forks and open issues unchanged at 76 and 7, the pushed date moved to 2026-12-11.
 - 2026-12-16 - Volatile re-verification: no release after v8.0.1 and no tag after it either, with the unreleased wave growing through 2026-12-15 (December agent-format changes covered in tests with the 12-15 format verification recorded, GPT-6.3 Astra usage priced, and an 8.0.2 version bump committed with its verified XCTest baseline recorded, the tag and GitHub release not yet published); open issues unchanged at 7, forks unchanged at 76, the pushed date moved to 2026-12-15.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; recorded v8.0.2 (2026-12-16, published 20:17 UTC: GPT-6.3 Astra usage priced in Session Runway at the published Standard, Fast, cache, and long-context rates), shipping the 8.0.2 bump the previous pass recorded unreleased and resolving its pending-release wording; the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row, the GPT-6.3 Astra pricing riding the release chain rather than a source row; the Show HN story unchanged at 2 points and no comments; open issues 7 to 3, forks unchanged at 76, the pushed date moved to 2026-12-16.
+- 2026-12-18 - Volatile re-verification: no release after v8.0.2 with the unreleased wave growing through 2026-12-18 (OpenCode Go quota tracking added and the rejected-Claude-OAuth request loop stopped with the OpenCode Go reset and meter behavior corrected); open issues 3 to 2 through the issues-only search (the repos endpoint's 4 counting two open pull requests), forks unchanged at 76, the pushed date moved to 2026-12-18.
 
 ## See also
 
@@ -91,7 +92,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - https://api.github.com/repos/jazzyalex/agent-sessions/releases/latest - v8.0.1, published 2026-12-11 (re-fetched 2026-12-12)
 - https://api.github.com/repos/jazzyalex/agent-sessions/releases/tags/v8.0.1 - the v8.0.1 note: Grok Build 2.x history, the Quota Meter refresh and layout fixes, and the updated cost estimates (fetched 2026-12-12)
 - https://api.github.com/repos/jazzyalex/agent-sessions/commits - main's newest commit dated 2026-12-11 (re-fetched 2026-12-12)
-- https://api.github.com/search/issues?q=repo:jazzyalex/agent-sessions+type:issue+state:open - 1 open issue
+- https://api.github.com/search/issues?q=repo:jazzyalex/agent-sessions+type:issue+state:open - 2 open issues as of 2026-12-18, read through the authenticated API
 - https://api.github.com/repos/jazzyalex/agent-sessions/contributors?per_page=100&anon=1 - 14 contributors
 - https://api.github.com/repos/jazzyalex/agent-sessions/contents/docs/PRIVACY.md - no telemetry, analytics, remote logging, or advertising identifiers
 - https://jazzyalex.github.io/agent-sessions/ - the project site the README and the Hacker News story link, with the Guides and Bench pages

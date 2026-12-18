@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-14
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -60,7 +60,7 @@ No paid tiers are published.
 
 - [agents-observe](../agents-observe/index.md): the live half of the same promise for Claude Code, via hooks and a dashboard; claude-devtools is retrospective with deeper reconstruction.
 - [AgentTrace](../agenttrace/index.md): the multi-harness TUI audit of cost, latency, and health; claude-devtools goes deeper on one harness.
-- [agentsview](../agentsview/index.md): the breadth play, indexing 60-plus formats for history and cost; the deep view feeds the archive.
+- [agentsview](../agentsview/index.md): the breadth play, indexing 75 listed session sources for history and cost; the deep view feeds the archive.
 
 ## Bottom line
 
@@ -79,6 +79,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live (the chart URL answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved); no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; forks and open issues unchanged at 318 and 57; the docs site still lists a $0 offer.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; forks and open issues unchanged at 318 and 57; the docs site's structured-data offer still $0.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; the docs site's structured-data offer still $0; forks 318 to 317, open issues 57 to 55.
+- 2026-12-18 - Rotation re-verification (owed from the 2026-12-17 sibling-count sweep): every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no release after v0.5.0, forks and open issues unchanged at 317 and 55); the Compared-to agentsview figure moved from 60-plus formats to the current 75 listed session sources.
 
 ## See also
 

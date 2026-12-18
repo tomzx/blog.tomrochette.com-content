@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-18
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 40 most recent digest lines here (223 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | session-analytics | traceroot-ai/traceroot admits above the 751-star zero-coverage band as the category's first production-tracing column, with its eval overlap recorded rather than hidden | 1,675 stars, 40-point Show HN 2025-08-01, YC-backed open-core (Apache-2.0 outside ee/, GitHub NOASSERTION carried as preflight-license unknown), detectors and dataset evals naming the langfuse/phoenix pattern the open coverage question governs"

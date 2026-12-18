@@ -1,7 +1,7 @@
 ---
 title: agentacct
 created: 2026-12-05
-updated: 2026-12-13
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, token-usage, coding-agents, open-source]
 readability: 3
@@ -62,7 +62,7 @@ Free and MIT licensed, with no paid tier; the project's homepage is the maker's 
 
 - [AgentMeasure](../agentmeasure/index.md): the records auditor that asks whether the session records behind a number are countable; agentacct builds receipts for your own tasks rather than auditing bills.
 - [CodeBurn](../codeburn/index.md): the spend analysis with task and branch attribution and spend guards; agentacct adds the claims-versus-checks ledger and estimates cost per receipt.
-- [agentsview](../agentsview/index.md): the indexer with a web UI across 60-plus formats; agentacct covers fewer clients and goes deeper on one task's evidence.
+- [agentsview](../agentsview/index.md): the indexer with a web UI across 75 listed session sources; agentacct covers fewer clients and goes deeper on one task's evidence.
 
 ## Bottom line
 
@@ -74,6 +74,7 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 752 stars, one over the zero-coverage band, with no Hacker News story; the early-alpha status, the config-writing onboard step, the Reported-versus-Verified split, and the nine-week quiet stretch recorded; eleven fetched sources.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, 36 open issues, 6 contributors, forks 80), and the empty Hacker News footprint unchanged.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, 36 open issues, 6 contributors, forks 80), and the empty Hacker News footprint unchanged.
+- 2026-12-18 - Rotation re-verification (owed from the 2026-12-17 sibling-count sweep): every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload, forks 80 to 81); open issues unchanged at 36 through the issues-only endpoint (the repos endpoint's 62 counting open pull requests); the Compared-to agentsview figure moved from 60-plus formats to the current 75 listed session sources.
 
 ## See also
 

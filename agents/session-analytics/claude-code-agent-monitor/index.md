@@ -1,7 +1,7 @@
 ---
 title: Claude Code Agent Monitor
 created: 2026-10-10
-updated: 2026-12-16
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by hoangsonww under MIT, listed under Session Monitors in the awesome-claud
 
 ## Status
 
-Young and active: 1,061 stars (the dated baseline), 286 forks, 51 open issues, created 2026-03-05, pushed 2026-12-11 off the default branch (whose newest commit stays the 2026-12-07 release merge), latest release v2.5.1 on 2026-12-07 (published at 16:45 UTC, after this note's morning pass: a false Interrupted status prevented for hookless Codex sessions, each subagent's tool events read once instead of probed per call, Helm base URL subpaths supported, and a jsdom Storage test fix, with four first-time contributors), which shipped the interrupted-session, subagent tool-event, and deployment subpath merges that pass recorded as unreleased, after v2.5.0 on 2026-11-21, which shipped the two pull requests that had been pending: a session-folder launcher that opens a session's working folder in a configured editor (VS Code, VS Code Insiders, Cursor, Windsurf, or VSCodium, configured in Settings → Editors), and a Windows fix making the local test gate pass, after v2.4.6 on 2026-11-12, which shipped the Cursor and Claude config fixes plus more: session ownership preserved across local and remote history scans, complete remote history retained during interrupted transfers, statistics refreshed after imports, dashboard reads and session probes moved off the main thread, Codex reasoning counted within output with estimate coverage shown, exact totals maintained for growing event histories, `CLAUDE_CONFIG_DIR` honored with synced Claude setups protected, and compact Cursor snapshots with session-provider filtering, after v2.4.5 on 2026-10-23 (a release-tooling version bump with no feature changes), v2.4.4 on 2026-10-22, v2.4.0 on 2026-10-20, and v2.3.0 on 2026-10-10, as of 2026-12-11.
+Young and active: 1,061 stars (the dated baseline), 289 forks, 55 open issues, created 2026-03-05, pushed 2026-12-18 off the default branch (whose newest commit stays the 2026-12-07 release merge), latest release v2.5.1 on 2026-12-07 (published at 16:45 UTC, after this note's morning pass: a false Interrupted status prevented for hookless Codex sessions, each subagent's tool events read once instead of probed per call, Helm base URL subpaths supported, and a jsdom Storage test fix, with four first-time contributors), which shipped the interrupted-session, subagent tool-event, and deployment subpath merges that pass recorded as unreleased, after v2.5.0 on 2026-11-21, which shipped the two pull requests that had been pending: a session-folder launcher that opens a session's working folder in a configured editor (VS Code, VS Code Insiders, Cursor, Windsurf, or VSCodium, configured in Settings → Editors), and a Windows fix making the local test gate pass, after v2.4.6 on 2026-11-12, which shipped the Cursor and Claude config fixes plus more: session ownership preserved across local and remote history scans, complete remote history retained during interrupted transfers, statistics refreshed after imports, dashboard reads and session probes moved off the main thread, Codex reasoning counted within output with estimate coverage shown, exact totals maintained for growing event histories, `CLAUDE_CONFIG_DIR` honored with synced Claude setups protected, and compact Cursor snapshots with session-provider filtering, after v2.4.5 on 2026-10-23 (a release-tooling version bump with no feature changes), v2.4.4 on 2026-10-22, v2.4.0 on 2026-10-20, and v2.3.0 on 2026-10-10, as of 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hoangsonww/Claude-Code-Agent-Monitor&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-11 - Volatile re-verification: no release after v2.5.1 and no default-branch commit after the 2026-12-07 release merge, the 2026-12-11 push landing off the default branch; forks 284 to 286, open issues unchanged at 51, the pushed date moved to 2026-12-11.
 
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except open issues 51 to 54 (pushed 2026-12-11 off the default branch, v2.5.1 still the latest release, forks 286); the Compared-to Token Monitor line moved to its current 56 named tools.
+- 2026-12-18 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-18 push landing off the default branch); forks 286 to 289, open issues 54 to 55 on the repos endpoint with the issues-only search reading 25 (the difference open pull requests).
 
 ## See also
 

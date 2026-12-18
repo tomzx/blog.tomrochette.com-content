@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The repository is a monorepo created by ryoppippi (the project moved from his pe
 ## Status
 
 **The most-installed tool in this category by an order of magnitude, and until today the only one this section had never profiled.**
-About 19k stars (19,001) as of 2026-11-01 and 977 forks, created 2025-05-29, pushed 2026-12-17 (GitHub API, stars keep their earlier fetch date).
+About 19k stars (19,001) as of 2026-11-01 and 979 forks, created 2025-05-29, pushed 2026-12-18 (GitHub API, stars keep their earlier fetch date).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ccusage/ccusage&type=date&theme=dark&legend=top-left" />
@@ -106,6 +106,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-14 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged, with the 2026-12-13 and 12-14 default-branch pushes again the routine pricing-snapshot (models.dev) and dependency updates; trailing-month downloads refreshed (1,043,837 to 914,488, window 2026-11-14 to 2026-12-13, claude-mem re-read at 782,164 so the multiplier moved from about 1.3 to about 1.2 times); forks 973 to 974, open issues 26 to 30, the pushed date moved to 2026-12-14.
 - 2026-12-15 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with the default branch's pushes moving beyond the routine pricing-snapshot and dependency updates: six substantive fixes landed unreleased on 2026-12-14 and 12-15 (Antigravity's Orca and T3 Code conversation directories discovered by default, tiered Gemini 4 Hydrogen ids estimated at the base rate, cache writes from zeroed compaction copies no longer counted, message-iteration splits whose sum overflows u64 refused, `~/.config/antigravity` read beside the XDG root, and non-numeric 8-char model suffixes preserved); trailing-month downloads refreshed (914,488 to 878,836, window 2026-11-15 to 2026-12-14, claude-mem re-read at 815,301 so the multiplier moved from about 1.2 to about 1.1 times); forks unchanged at 974, open issues 30 to 26, the pushed date moved to 2026-12-15.
 - 2026-12-17 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with the default branch back to the routine pricing-snapshot (models.dev and LiteLLM) and dependency updates through 2026-12-17; trailing-month downloads refreshed (878,836 to 849,428, window 2026-11-16 to 2026-12-15, claude-mem re-read at 840,103 so the multiplier moved from about 1.1 to about 1.0 times); forks 974 to 977, open issues 26 to 10, the pushed date moved to 2026-12-17.
+- 2026-12-18 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with a substantive fix landing unreleased on 2026-12-17 (Pi usage counting cache-warming, extension, tool, and summary rows, #2728) beside the routine pricing-snapshot (models.dev and LiteLLM) and dependency updates through 2026-12-18; trailing-month downloads refreshed (849,428 to 737,330, window 2026-11-18 to 2026-12-17, claude-mem re-read at 836,087 so the multiplier moved from about 1.0 to about 1.1 times); forks 977 to 979, open issues and pull requests 10 to 26 combined on the repos endpoint with the issues-only search reading 9 (the difference open pull requests), the pushed date moved to 2026-12-18.
 
 ## See also
 
