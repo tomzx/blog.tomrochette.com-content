@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -36,6 +36,7 @@ A third-party tracker records a further announced pivot toward a self-healing (A
 </picture>
 manifest@6.33.0 then released 2026-12-15 (21:26 UTC), its minor change offering the plan models listed on modelparams.dev through subscription connections with their context window and input types so a new plan model no longer waits for a Manifest release (retired, deprecated, and blocked models still excluded), beside patches carrying the Kimi K3.1 Pro and K3.1 Pro Highspeed support from the day's pushes, Ollama Cloud receiving reasoning_effort so thinking models can be told to reason less, and a Docker runtime move to distroless Node 24 with minimatch upgraded to 11.0.13, and the repo pushed 2026-12-16 on dependency bumps (the better-auth and security groups).
 The 12-16 daytime pushes then fixed a provider-modal crash on custom provider links (#3250), made self-hosted the default dev mode in the docs (#3246), made cloud deploys manual (#3249), and stopped Dependabot opening Nest and Changesets major bumps (#3251), and the 12-17 push added key tags that split spend by project, team, or user (#3257), with manifest@6.33.0 still the latest release and the repo pushed 2026-12-17 (as of 2026-12-17).
+manifest@6.34.0 then released 2026-12-17 15:23 UTC, the key-tags minor (keys carry tags with every request counting against its key's tags, limits able to target a tag, Overview and Requests grouping and filtering by tag, a page per tag, tagging from the dashboard, CLI, and MCP server, the dashboard now calling harnesses keys with the old /harnesses and /agents links redirecting, and new accounts starting with a key named default), arriving after that read, with the repo pushed 2026-12-17 (as of 2026-12-17).
 
 ## Strengths
 
@@ -81,6 +82,7 @@ Recommended for engineers running several agents against multiple providers who 
 
 - 2026-12-15 - Push refresh: the 12-15 default-branch pushes added Kimi K3.1 Pro support on the Kimi Coding Plan (#3211), patched Docker image vulnerabilities (#3233), standardized the open-source LLM gateway description across the repo (#3234), and fit the Docker README under Docker Hub's 25 KB limit, with manifest@6.32.0 (2026-12-10) still the latest release; the repo pushed 2026-12-15.- 2026-12-16 - Release refresh: manifest@6.33.0 released 2026-12-15 (21:26 UTC), offering the plan models listed on modelparams.dev through subscription connections with their context window and input types so a new plan model no longer waits for a Manifest release (retired, deprecated, and blocked models still excluded), beside the Kimi K3.1 Pro and K3.1 Pro Highspeed patches from the day's pushes, Ollama Cloud receiving reasoning_effort, and the distroless Node 24 Docker runtime move with minimatch 11.0.13, and the repo pushed 2026-12-16 on dependency bumps.
 - 2026-12-17 - Push refresh: the 12-16 daytime pushes fixed a provider-modal crash on custom provider links (#3250), made self-hosted the default dev mode in the docs (#3246), made cloud deploys manual (#3249), and stopped Dependabot opening Nest and Changesets major bumps (#3251), and the 12-17 push added key tags splitting spend by project, team, or user (#3257), with manifest@6.33.0 (2026-12-15) still the latest release; the repo pushed 2026-12-17.
+- 2026-12-18 - Release refresh: manifest@6.34.0 released 2026-12-17 15:23 UTC, the key-tags minor (keys carrying tags with every request counting against its key's tags, limits targeting a tag, Overview and Requests grouping and filtering by tag, a page per tag, tagging from the dashboard, CLI, and MCP server, the dashboard renamed to harnesses keys with old links redirecting, and new accounts starting with a key named default), arriving after the 12-17 push refresh had read manifest@6.33.0 still latest; the repo pushed 2026-12-17.
 
 ## See also
 

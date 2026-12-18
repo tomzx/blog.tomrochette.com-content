@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-18
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-17
+    last_checked: 2026-12-18
 # 40 most recent digest lines here (248 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-17 | model-access | a vendor page that resumes serving its catalog rows to plain fetch helpers records the resumption as a read, the earlier unreadable state kept dated | magnitude's magnitude.dev/models serving its percentage-of-frontier rows again on the 2026-12-17 plain fetch, extending the 2026-11-27 unreadable line"
