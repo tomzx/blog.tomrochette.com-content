@@ -1,7 +1,7 @@
 ---
 title: OpenChamber
 created: 2026-08-24
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, agentic-development-environments, opencode, open-source]
 readability: 3
@@ -104,6 +104,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), the release train unchanged at v2.10.0 (December 11).
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded v2.10.1 (December 14, waiting chat messages editable, sendable after the current reply, or deletable, the per-computer Agents can use this machine switch starting off for newly added computers, smooth reply and tool-row opening with the chat holding still while streaming, and large sidebar session lists updating without slowing) as the latest above v2.10.0; commits landing December 15 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed and released signals, recorded v2.10.2 (December 16, Leads standing teams with Overview oversight and batched routine reports, rewind-conversation-only, up to five quick replies, deny-permission notes, attachment and PNG message save options, heatmap, waterfall, and Gantt charts in replies, and machine-grouped sidebar filtering) as the latest above v2.10.1; commits landing December 17 (MIT, not archived).
+- 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at v2.10.2 (December 16).
 
 ## See also
 

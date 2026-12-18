@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -85,6 +85,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-14 - Volatile re-verification on the released signal, recorded 2.3.59 (December 14, zen-mode history button, async-work protection for session and skill and settings changes, Codex replies marked read when viewed, and Windows runtimes resolved to the registered app) and 2.3.58 (December 13, auto-scroll stopped at the top prompt, DeepSeek DSH 0.3.0-rc.1 compatibility restored, explicit chat and provider and persistence lifecycles, localized notices, and the default model badge removed) above 2.3.57 as the latest releases, the repository pushed December 14 (MIT, not archived).
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (10 answering 200, the five api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source), recorded 2.3.60 (December 14, a back button on the model config panel, Computer Use kept out of auxiliary DeepSeek sessions, readers following streaming replies to the end, and the weekly Windows and macOS verification stabilized) above 2.3.59 as the latest, the manifest re-read at version 2.3.60 with the minimum app version unchanged at 1.13.0; the repository pushed December 14 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the released signal, recorded 2.3.61 (December 16, plugin-api drafts reviewable before sending, plugins discovering session options and starting sessions, draft ownership preserved across layout changes, draft input preserved across interrupted navigation, and OpenCode project permissions preserved on cold start) above 2.3.60 as the latest, the manifest re-read at version 2.3.61 with the minimum app version unchanged at 1.13.0; the repository pushed December 16 (MIT, not archived).
+- 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at 2.3.61 (December 16) with the manifest still reading 2.3.61 and minimum app version 1.13.0.
 
 ## See also
 

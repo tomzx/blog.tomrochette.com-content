@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -95,6 +95,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
 - 2026-12-16 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
 - 2026-12-17 - Volatile re-verification on the pushed and released signals: the repository pushed December 17, 2026 (not archived), the weekly train shipped stable v1.33.0 (December 16, experimental controls over Zed's automatic npm package downloads and command runs, macOS Quick Look in the Project Panel, terminal output opening in an editor tab, more Mermaid diagrams in Markdown preview, and faster multibuffer editing, plus the agent terminal-output limit setting, the agents-sidebar thread import command, and safeguards on prompts imported via zed://agent), graduating the v1.33.0-pre tag above stable v1.32.0.
+- 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16) with the v1.34.0-pre tag (December 16) cut above it.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Horizon
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, agent-hosts, rust]
 readability: 3
@@ -77,6 +77,7 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (6 answering 200, the five api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): main still taking commits daily with the three newest commits all dated December 15, the release train unchanged at v0.2.7 (August 2), and open issues re-read at 13 by the search API; the repository pushed December 15, 2026 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
+- 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at v0.2.7 (August 2).
 
 ## See also
 

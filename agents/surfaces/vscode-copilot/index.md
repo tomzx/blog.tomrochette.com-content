@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -116,6 +116,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-15 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 15, 2026 (MIT, not archived), the stable train unchanged at 1.150.0 (December 9).
 - 2026-12-16 - Volatile re-verification on the released signal, recorded 1.151.0 (December 15, GitHub Environments generally available for sharing a development machine and picking agent sessions up from another device or Copilot experience, Automations in preview managing recurring tasks remotely and surviving client disconnects, experimental Apple containers running Dev Containers in the Agents window without Docker on Apple silicon, experimental custom-agent handoffs inside Agent Host sessions, and a Markdown editor inserting tables, code blocks, and Mermaid diagrams with direct Mermaid flowchart editing) as the current stable above 1.150.0; microsoft/vscode pushed December 16 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 17, 2026 (MIT, not archived), the stable train unchanged at 1.151.0 (December 15); the Changes entries returned to date order after the December 16 bullet was found sitting between the December 11 and December 13 entries.
+- 2026-12-18 - Rotation re-verification with every cited URL re-fetched live: the plans page re-read with the plan ladder, the base-plus-Flex credit presentation, the 1,500/7,000/20,000 totals, and the Copilot access option unchanged, and the release list re-read with 1.151.0 (December 15) still the current stable above 1.150.0; microsoft/vscode pushed December 18, 2026 (MIT, not archived).
 
 ## See also
 
@@ -128,7 +129,7 @@ Not for teams that want the editor itself to come with strong opinions.
 ## References
 
 - https://code.visualstudio.com/docs/agents/overview - the agent-centric docs, harness and session model (formerly /docs/copilot/overview, moved in the 2026 docs reorg)
-- https://docs.github.com/en/copilot/get-started/plans - plan prices and AI credit allotments, re-verified 2026-10-20 (credit totals 1,500/7,000/20,000 unchanged, now itemized as base plus flex allowances)
+- https://docs.github.com/en/copilot/get-started/plans - plan prices and AI credit allotments, re-verified 2026-10-20 (credit totals 1,500/7,000/20,000 unchanged, now itemized as base plus flex allowances), re-verified 2026-12-18 with the ladder, totals, and Copilot access option unchanged
 - https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github - the cloud agent and issue assignment (formerly /concepts/about-copilot-coding-agent, then /concepts/agents/cloud-agent/about-cloud-agent, moved)
 - https://github.blog/changelog/2026-09-03-reopening-copilot-business-and-enterprise-signups - the September 3, 2026 reopening announcement for self-serve Business and Enterprise sign-ups, and the prepaid-seat billing it introduced effective October 1, 2026
 - https://github.com/microsoft/vscode - MIT license and repository scale, as of 2026-10-16; re-fetched 2026-12-01 (pushed 2026-12-01, not archived)
@@ -137,7 +138,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - https://code.visualstudio.com/updates/v1_145 - the 1.145 release notes: remote-agent browser preview and remote canvases, mixed-harness nested sessions, cron schedules and custom agents for local automations, agent verbosity modes, attachments from anywhere with sandboxed read access, MCP app tools, managed MCP allowlist precedence, and the Local harness tool removals, fetched 2026-11-04
 - https://code.visualstudio.com/updates/v1_146 - the 1.146 release notes: the Local harness deprecation with February 2027 removal, Inbox mode, chat windows, Agents-window extension management, model comparison improvements with Fusion and agent-run evaluations, canvas improvements, virtual repository support, the Copilot CLI /code handoff, Skills over MCP (SEP-2640), granular permission prompts, and environment-variable masking, fetched 2026-11-13
 - https://code.visualstudio.com/updates/v1_147 - the 1.147 release notes: Send Later scheduling of local chat requests with saved drafts, browser use against your default browser, decision-model-based model routers, HTML previews and native visuals in agent responses, assisted-permission instructions, automation end dates, remote environments shared as GitHub Environments, and the enterprise allowedHarnesses list permitting Claude and Codex alongside managed settings, fetched 2026-11-19
-- https://api.github.com/repos/microsoft/vscode/releases - the release tags: 1.151.0 (December 15, 2026) as the current stable above 1.150.0 (December 9), 1.149.1 (December 8), 1.149.0 (December 2), and 1.148.0 (November 25), re-fetched 2026-12-16
+- https://api.github.com/repos/microsoft/vscode/releases - the release tags: 1.151.0 (December 15, 2026) as the current stable above 1.150.0 (December 9), 1.149.1 (December 8), 1.149.0 (December 2), and 1.148.0 (November 25), re-fetched 2026-12-16, re-fetched 2026-12-18 with 1.151.0 still current
 - https://code.visualstudio.com/updates/v1_148 - the 1.148 release notes: keeping agent work moving when you step away, with faster chat response starts, active agents keeping their hosts awake, and per-task Dev Containers, fetched 2026-11-29
 - https://code.visualstudio.com/updates/v1_149 - the December 2, 2026 release notes: opt-in GPU-accelerated rendering and WebAssembly syntax highlighting, the PDF preview, model routers without YAML, the Dev Container and review-base changes, and agentic secrets detection, fetched 2026-12-04
 - https://code.visualstudio.com/updates/v1_150 - the December 9, 2026 release notes: experimental multi-root workspaces, remote sessions with own model routers and API keys, continue on web or mobile with the QR handoff into GitHub Mobile, debug session context, sandbox profiles, and SHA-256 repository support, fetched 2026-12-10

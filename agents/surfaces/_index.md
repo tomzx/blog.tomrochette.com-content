@@ -41,7 +41,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Void](void/index.md) - the Apache-2.0 open-source Cursor alternative, demand proven, release-frozen since April 2025 with the repository's archive lifted in December 2026.
 - [VS Code + Copilot](vscode-copilot/index.md) - the neutral default, hosting Copilot, Claude Code, and Codex as swappable harnesses.
 - [Waku](waku/index.md) - the GPL-3.0 Rust-and-GPUI native desktop app driving nine agent CLIs from one local, keyboard-first timeline, no account or telemetry.
-- [Whiteboard](whiteboard/index.md) - the MIT desktop canvas where coding agents draw their work as diagrams, traces, and diffs for humans to review, YC W26, local-first beta with experimental SSH remote hosts.
+- [Whiteboard](whiteboard/index.md) - the MIT desktop canvas where coding agents draw their work as diagrams, traces, and diffs for humans to review, YC W26, local-first beta with experimental SSH remote hosts, now wrapped by a hosted PR-review product (Devbot writes a PR's whiteboard, Team $20 per user per month after January 31, 2027).
 - [Windsurf](windsurf/index.md) - the agentic IDE rescued by Cognition in 2025, fully absorbed into Devin Desktop, down to a redirect and Devin-hosted docs.
 - [Zed](zed/index.md) - the Rust performance editor where AI is optional and BYOK is unlimited.
 

@@ -1,7 +1,7 @@
 ---
 title: puppyone
 created: 2026-10-27
-updated: 2026-12-17
+updated: 2026-12-18
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, open-source, agent-context]
 readability: 3
@@ -28,7 +28,7 @@ The maker is puppyone Tech Pte Ltd, and desktop telemetry is two documented pseu
 
 **Active and very young, with zero independent coverage.**
 The repository was created 2026-06-29 and shows 1,331 stars and 124 forks as of 2026-10-27, with commits landing the same day.
-The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11), carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in), and v0.6.0 (December 14, a signed and notarized macOS build beside the Windows x64 Rust GPUI bundle kept unsigned, promoted from internal release v0.6.0-internal.78 with binaries mirrored at downloads.puppyone.ai and matching SHA-256 metadata, its What's Changed naming the v0.5.1 promotion to main and secure-credential-storage errors localized and failing before the browser opens, both through PR titles) above v0.5.1 (November 28) as the prior stable: a signed and notarized macOS build beside the first Windows bundle (unsigned) with binaries mirrored at downloads.puppyone.ai, whose What's Changed names the cross-platform Windows and Linux desktop architecture landing (PR #130 and #131) alongside the interrupted v0.4.4 upload recovery, written through PR titles, and a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
+The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0 (October 28), then v0.4.1 and v0.4.2 (both November 5), then v0.4.3 and v0.4.4 (both November 11), carrying build and mirror metadata, with v0.4.4's entry additionally naming its two changes through PR titles (a Whiteboard feature with native login networking, and proxy-aware sign-in), and v0.6.1 (December 17, the signed and notarized macOS build beside the unsigned Windows x64 Rust GPUI bundle, promoted from internal release v0.6.1-internal.82 with binaries mirrored at downloads.puppyone.ai, its What's Changed naming the CI verification of the Host and live suites with stabilized native checks, the personal Home opening and Screen binding to the selected machine, and mobile Agent sessions unified with account isolation and non-waking history, through PR titles) above v0.6.0 (December 14, a signed and notarized macOS build beside the Windows x64 Rust GPUI bundle kept unsigned, promoted from internal release v0.6.0-internal.78 with binaries mirrored at downloads.puppyone.ai and matching SHA-256 metadata, its What's Changed naming the v0.5.1 promotion to main and secure-credential-storage errors localized and failing before the browser opens, both through PR titles) above v0.5.1 (November 28) as the earlier stables: a signed and notarized macOS build beside the first Windows bundle (unsigned) with binaries mirrored at downloads.puppyone.ai, whose What's Changed names the cross-platform Windows and Linux desktop architecture landing (PR #130 and #131) alongside the interrupted v0.4.4 upload recovery, written through PR titles, and a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=puppyone-ai/puppyone&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ The desktop train reached the v0.4 line with signed and notarized builds: v0.4.0
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=puppyone-ai/puppyone&type=date&legend=top-left" />
 </picture>
 
-A Hacker News search returns no story about the project as of 2026-11-06, only substring matches, and no third-party review has appeared; the footprint is the repository and the vendor's own site.
+A Hacker News search returns no story about the project through 2026-12-18, only substring matches, and no third-party review has appeared; the footprint is the repository and the vendor's own site.
 The dual identity is the thing to watch, and the two sides are converging: the README now headlines "the (local & cloud) folder built for your agents" and documents self-hosting the cloud through a separate repository, the agent table widened (Hermes joining locally, ChatGPT Web, Grok Bot, Manus, Muse, and Viktor reachable cloud-only), and the docs still sell a governed context file system, with the Meirtz context-engineering list carrying it under that second label.
 
 ## Strengths
@@ -56,7 +56,7 @@ The dual identity is the thing to watch, and the two sides are converging: the R
 ## Pricing
 
 The desktop app is free and open source; the built-in agent runs on trial credit, then pay as you go, or on your own API key or local model at no charge.
-The cloud service is organized around Spaces: Free $0 (one editing member, one project online, 1 GB storage, five cloud agent hours a month), Team at $20 per paid seat from one seat (20 projects, 10 GB storage and 40 cloud agent hours per seat pooled within the Space, member roles and a Space bill), and Enterprise at $40 per paid seat from one seat (the Team allowance plus Team collaboration and project audit records), as of 2026-11-29; the per-project Developer ($19) and Team ($99) plans of the October ladder are gone.
+The cloud service is organized around Spaces: Free $0 (one editing member, one project online, 1 GB storage, five cloud agent hours a month), Team at $20 per paid seat from one seat (20 projects, 10 GB storage and 40 cloud agent hours per seat pooled within the Space, member roles and a Space bill), and Enterprise at $40 per paid seat from one seat (20 projects, 20 GB storage and 40 cloud agent hours per seat pooled within the Space, plus Team collaboration and project audit records), as of 2026-12-18, with Team and Enterprise able to add monthly packs ($5 per 100 cloud agent hours, $5 per 10 GB storage); the per-project Developer ($19) and Team ($99) plans of the October ladder are gone.
 
 ## Price history
 
@@ -64,6 +64,7 @@ The cloud service is organized around Spaces: Free $0 (one editing member, one p
 | ---- | ---- | ------ | ------ |
 | 2026-10-27 | Cloud plans | Baseline: Free $0, Developer $19/project/mo, Team $99/project/mo, Enterprise custom. | [puppyone pricing](https://www.puppyone.ai/pricing.md) |
 | 2026-11-29 | Cloud plans | Restructured around Spaces: Free $0 (1 editing member, 1 project, 1 GB, 5 cloud agent hours/mo), Team $20 per paid seat from 1 seat (20 projects, 10 GB, 40 pooled cloud agent hours per seat), Enterprise $40 per paid seat from 1 seat (adds Team collaboration and project audit records); the per-project Developer $19 and Team $99 plans retired. | [puppyone pricing](https://www.puppyone.ai/pricing.md) |
+| 2026-12-18 | Enterprise | Enterprise storage raised from 10 GB to 20 GB per seat (Team collaboration and project audit records already included) and monthly packs added to Team and Enterprise at $5 per 100 cloud agent hours or $5 per 10 GB storage; Free and Team unchanged. | [puppyone pricing](https://www.puppyone.ai/pricing.md) |
 
 ## Compared to
 
@@ -92,6 +93,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-12-13 - Volatile re-verification on the pushed and released signals: the repository pushed December 13, 2026 (Apache-2.0, not archived), the desktop train unchanged at v0.5.1 (November 28) with a host-v0.1 prerelease line opening above it (host-v0.1.0 on December 10 through host-v0.1.3 on December 11, each body the same one-liner naming the headless PuppyOne Host for cloud computers, pinned per build by sha256).
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded v0.6.0 (December 14, the signed and notarized macOS build beside the unsigned Windows x64 Rust GPUI bundle, promoted from internal v0.6.0-internal.78 with mirrored SHA-256 metadata, its notes naming the v0.5.1 promotion to main and the localized secure-credential-storage errors through two PR titles) as the new latest desktop release above v0.5.1; the repository pushed December 14 (Apache-2.0, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (Apache-2.0, not archived), the release train unchanged at v0.6.0 (December 14) with the host-v0.1 prerelease line unchanged since December 11.
+- 2026-12-18 - Rotation re-verification with every cited URL re-fetched live: recorded v0.6.1 (December 17, the signed and notarized macOS build beside the unsigned Windows x64 Rust GPUI bundle, promoted from internal v0.6.1-internal.82, its What's Changed naming the Host and live-suite CI verification with stabilized native checks, the personal Home with Screen bound to the selected machine, and unified mobile Agent sessions through PR titles) as the new latest desktop release above v0.6.0, published after that day's pass had fetched; the pricing re-read with Enterprise's storage raised to 20 GB and monthly packs added to Team and Enterprise, recorded in Pricing and a Price history row; the HN search re-run still finding only substring matches; the repository stands pushed December 17, 2026 (Apache-2.0, not archived).
 
 ## See also
 
@@ -102,10 +104,10 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 
 ## References
 
-- https://github.com/puppyone-ai/puppyone - repository, Apache-2.0, 1,331 stars and 124 forks as of 2026-10-27 (GitHub API); re-fetched 2026-12-01 (pushed 2026-11-30, not archived)
+- https://github.com/puppyone-ai/puppyone - repository, Apache-2.0, 1,331 stars and 124 forks as of 2026-10-27 (GitHub API); re-fetched 2026-12-01 (pushed 2026-11-30, not archived); re-fetched 2026-12-18 (pushed 2026-12-17, not archived)
 - https://raw.githubusercontent.com/puppyone-ai/puppyone/main/README.md - the desktop editor: formats, the agent connection table, Git tracking with redlines, the telemetry contract
 - https://www.puppyone.ai/ - the site's positioning and developer entry points (CLI, REST API, MCP, agent auth)
 - https://www.puppyone.ai/en/docs - the Context File System framing: connectors, access points, audit logs, distribution channels
-- https://www.puppyone.ai/pricing.md - the cloud plans, fetched 2026-10-27 (Free, Developer $19, Team $99, Enterprise custom), re-fetched 2026-11-04 and again 2026-11-06 (unchanged), and re-fetched 2026-11-29 restructured around Spaces (Free $0, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project plans retired)
-- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13; re-fetched 2026-11-29 with v0.5.1 (November 28, signed and notarized macOS beside the first unsigned Windows bundle, mirrored at downloads.puppyone.ai) above them, its What's Changed naming the cross-platform Windows and Linux desktop architecture (PR #130 and #131) and the v0.4.4 upload recovery, re-fetched 2026-12-15 with v0.6.0 (December 14) above it
-- https://hn.algolia.com/api/v1/search?query=puppyone&tags=story - the zero-coverage footprint evidence, fetched 2026-10-27, re-fetched 2026-11-06 (still only substring matches)
+- https://www.puppyone.ai/pricing.md - the cloud plans, fetched 2026-10-27 (Free, Developer $19, Team $99, Enterprise custom), re-fetched 2026-11-04 and again 2026-11-06 (unchanged), and re-fetched 2026-11-29 restructured around Spaces (Free $0, Team $20 per paid seat, Enterprise $40 per paid seat, the per-project plans retired), re-fetched 2026-12-18 with Enterprise's storage raised to 20 GB per seat and monthly packs added to Team and Enterprise ($5 per 100 cloud agent hours or $5 per 10 GB storage)
+- https://api.github.com/repos/puppyone-ai/puppyone/releases - the desktop v0.4 train (v0.4.0 October 28, v0.4.1 and v0.4.2 November 5, v0.4.3 and v0.4.4 November 11, 2026), signed and notarized builds whose notes carry build and mirror metadata only, fetched 2026-11-13; re-fetched 2026-11-29 with v0.5.1 (November 28, signed and notarized macOS beside the first unsigned Windows bundle, mirrored at downloads.puppyone.ai) above them, its What's Changed naming the cross-platform Windows and Linux desktop architecture (PR #130 and #131) and the v0.4.4 upload recovery, re-fetched 2026-12-15 with v0.6.0 (December 14) above it, re-fetched 2026-12-18 with v0.6.1 (December 17) above v0.6.0
+- https://hn.algolia.com/api/v1/search?query=puppyone&tags=story - the zero-coverage footprint evidence, fetched 2026-10-27, re-fetched 2026-11-06 (still only substring matches), re-fetched again 2026-12-18 (79 hits, still only substring matches)
