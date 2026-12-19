@@ -1,7 +1,7 @@
 ---
 title: CAMEL
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, research, role-playing]
 readability: 3
@@ -23,6 +23,8 @@ This is the fourth member of the 2023 conversational and role-play family this s
 ## Status
 
 Active and researched: 17,885 stars, a push on 2026-11-23 (default branch, GitHub API, as of 2026-11-25), and continuous PyPI releases with `camel-ai` at 0.2.90 as of 2026-10-15 (GitHub API, PyPI, as of 2026-11-17), on a repository created 2023-03-17.
+
+As of 2026-12-19 the default branch's latest commit is 2026-12-14 and `camel-ai` is still 0.2.90 on PyPI (GitHub API, PyPI).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=camel-ai/camel&type=date&theme=dark&legend=top-left" />

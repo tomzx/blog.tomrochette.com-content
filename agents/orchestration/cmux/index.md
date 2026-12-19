@@ -1,7 +1,7 @@
 ---
 title: cmux
 created: 2026-08-24
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, terminal, parallel-agents, macos]
 readability: 3
@@ -25,6 +25,8 @@ The LICENSE splits the tree: GPL-3.0-or-later for the project's material, with s
 
 **Active and remarkably fast.**
 About 28.2k stars and 2.5k forks as of 2026-10-15, created January 28, 2026, with pushes and the commit-hash `cmux-app-ffi` build tags still landing daily as of 2026-11-29, joined since 2026-11-16 by a new `cmux-rd` prerelease line (a GPL-3.0-or-later remote-desktop binary, v0.2.6 on 2026-11-17) (the stable semver line's newest tag is v0.65.2.2, 2026-10-27, GitHub API, as of 2026-11-29).
+
+As of 2026-12-19 the tags API reads v2.0.0, v1.38.1, v1.38.0, v1.37.0, v1.36.0, and v1.35.0 standing past the v0.65.2.2 semver head with none published as a release, bare tag cuts beside the daily `cmux-app-ffi` prerelease builds (newest 2026-12-19) (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=manaflow-ai/cmux&type=date&theme=dark&legend=top-left" />

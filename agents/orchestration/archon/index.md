@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -27,6 +27,8 @@ Active: created 2025-02-07, 23,687 stars as of 2026-10-15, pushed 2026-11-30 on 
 The v0.12.0 release notes name providers becoming separate installs for release binaries, SDLC-pack intake, build, and merge queues, runs that wait out usage and rate limits, and workflows that run without a database while keeping durable state.
 The README rebrand landed in this window: the pitch now opens "Archon is a factory builder" with the bundled SDLC pack named as the first factory and "build any factory" as the general claim, while the 363-of-524 self-measurement sentence stands unchanged (README re-fetched 2026-11-22), and development continues on the default branch without a release since v0.14.0, the pushes carrying pull-request merge-state reporting, worktree runs for local repositories with no remote, and native schedule log paths.
 Two releases then followed the quiet stretch: v0.15.0 (2026-11-25, runs belonging to items, a stage handing off to the next through a binding instead of pausing, an install with no server or webhooks running the whole loop, and the provider plugin protocol moving to 4) and v0.16.0 (2026-11-26, an item recording when it is done, a failure with an unknown outcome stopping its run instead of repeating it, a stage able to wait for a review on a pull request, and `returns.final` removed), per the GitHub releases feed as of 2026-11-27.
+
+As of 2026-12-19 the latest release is v0.20.2 (2026-12-19, a patch on the 0.20 line: `archon chat` exits 1 when its message fails, commands work from the home directory again, scheduled runs work on Windows, and a reply cut off at the output limit can no longer pass as a node's structured output) after v0.20.1 (2026-12-18, the first 0.20 release with working binaries: v0.20.0 was tagged but its release build failed, so it shipped none), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&theme=dark&legend=top-left" />

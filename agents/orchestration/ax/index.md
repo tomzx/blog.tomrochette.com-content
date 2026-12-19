@@ -1,7 +1,7 @@
 ---
 title: AX
 created: 2026-09-21
-updated: 2026-12-10
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, kubernetes, multi-agent, open-source, google]
 readability: 3
@@ -25,6 +25,8 @@ It runs on top of Agent Substrate (also Apache-2.0), a compute runtime built for
 Active and newly prominent: the repo was created 2026-03-30, but its public arrival was the launch HN thread, 666 points as of 2026-10-18 (664 on 2026-09-26, 662 on 2026-09-24, 657 on 2026-09-22, 414 on launch day 2026-09-20), and v0.3.0 shipped the same day.
 About 13.6k stars as of 2026-10-15 (13,647 per the GitHub API), up from 11,652 on 2026-09-26, about 8,000 on 2026-09-22, and 3,940 on 2026-09-21, with the README carrying an explicit warning that core concepts, protocols, and specifications will see major breaking changes before a stable release; a push on 2026-12-10 (repo-level, as of 2026-12-10) keeps the pre-stable churn live, and v0.4.0-rc.1 (2026-11-20, pinned to Agent Substrate v1.0.0) opened a release-candidate line toward a 0.4 stable (GitHub API, as of 2026-11-21).
 As of 2026-11-27 the default branch's latest commit is 2026-11-26, v0.3.1 still the latest release, and main's unreleased batch reads: AX_WORKSPACE set to the workspace path by the runner, the controller no longer reporting failures as Ready conditions (GitHub API).
+
+As of 2026-12-19 the 0.4 line went stable: v0.4.0 (2026-12-07) is the latest release, requiring Agent Substrate v1.0.0 and shipping a kubectl-applied server bundle with the CLI attached for linux and darwin, and the default branch's latest commit is 2026-12-18 (GitHub API and the v0.4.0 release notes).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=google/ax&type=date&theme=dark&legend=top-left" />

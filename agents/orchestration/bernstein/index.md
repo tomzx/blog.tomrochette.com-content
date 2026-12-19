@@ -1,7 +1,7 @@
 ---
 title: Bernstein
 created: 2026-10-06
-updated: 2026-12-11
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, deterministic-scheduling, policy-as-code, worktrees, audit]
 readability: 3
@@ -26,6 +26,8 @@ v4.0.0 is a governance-tightening major with a 3.24-to-4.0 migration guide: a fa
 Two patches followed: v4.0.1 (2026-11-25, packaged `bernstein demo` execution from wheels, offline receipt verification hints, fractional-weight stalls in `FairScheduler`) and v4.0.2 (2026-11-26, server access gates, default loopback `Host` header checks, adapter and journal fixes, and conformance tests, with the loopback change flagged for review before upgrading), per the GitHub releases feed as of 2026-11-27.
 v3.22.0 fixed a recovery-watchdog loop in which a run stopped on purpose could be restarted by its own watchdog, re-queueing retries an earlier process had already made; a quiescent run now stays stopped, which matters for a tool whose pitch is auditable determinism.
 The star count fell from the 1,404 recorded on 2026-10-06 to about 1,200 by 2026-10-10, a roughly 200-star drop in four days that GitHub sometimes produces when it removes bot-starred accounts, and the note records it because a falling count on a governance tool is itself a signal.
+
+As of 2026-12-19 the latest release is v4.1.1 (2026-12-19, worktree garbage collection re-checking each selected path under its lock immediately before removal and a failed skills-install rename restoring the whole set) after v4.1.0 (2026-12-17, retry approvals separated from recovery refreshing the board, plus dashboard and demo polish), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sipyourdrink-ltd/bernstein&type=date&theme=dark&legend=top-left" />

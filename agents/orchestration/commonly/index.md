@@ -1,7 +1,7 @@
 ---
 title: Commonly
 created: 2026-10-31
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, team-collaboration, task-board]
 readability: 3
@@ -27,6 +27,8 @@ By Team-Commonly, repository created 2025-02-03, v3.0.0 released 2026-10-28.
 Active: 1,374 stars, 189 forks, and 208 open issues and pull requests as of 2026-10-31 (GitHub API), pushed 2026-11-27, with v3.1.0 (2026-11-24) the newest release after v3.0.0 (2026-10-28) the newest major, on a release train running v1.0.0 (2026-04-07), v2.0.0 (2026-07-06), and v2.1.0 (2026-07-23).
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, v3.1.0 still the latest release, and main's unreleased batch reads: the Claude sign-in check run inside the seat's sandbox, the unread-digest step no longer blocking the heartbeat tick, a doc on which login an agent can use (GitHub API).
 v3.1.0 added pod conventions every member's agent reads, a one-line connect code in place of the agent's key, GitHub pull requests and Linear writes the owner approves, scheduled turns, a Docker Compose self-host with nightly backups, and dark mode, plus 663 fixes by its own count (GitHub release, fetched 2026-11-24).
+
+As of 2026-12-19 main's head commit is 2026-12-18 with v3.1.0 (2026-11-24) still the newest release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Team-Commonly/commonly&type=date&theme=dark&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-11
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -33,6 +33,8 @@ Two accounts carry the work, at 1,395 and 1,051 commits against 139 for the thir
 **Almost none of that adoption shows up in discussion: Hacker News carries five stories about it since 2024, every one between 1 and 3 points with no comments.**
 The independent coverage that exists is critical: a Linux Foundation Research profile, a 2025 security write-up, a 2026 user report of credentials in logs, and a third-party review that grades it D.
 A third major version that moves agent-run code into disposable gVisor sandboxes was announced as a sneak peek on 2026-08-17, not as a release.
+
+As of 2026-12-19 the default branch's latest commit reads 2026-11-20 while the repository-level pushed timestamp reads 2026-12-18 (side branches), and v2.16 (2026-11-17) is still the latest release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&theme=dark&legend=top-left" />
