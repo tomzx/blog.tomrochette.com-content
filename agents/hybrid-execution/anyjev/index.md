@@ -1,7 +1,7 @@
 ---
 title: AnyJev
 created: 2026-10-07
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, decision-models, training-free]
 readability: 3
@@ -23,7 +23,7 @@ The same team publishes Tacit, a self-distilled 1.7B-to-9B model line on Hugging
 
 ## Status
 
-Active and freshly credible: created 2026-09-21, 1,271 stars as of 2026-10-15, release v0.3.0 published 2026-10-07, pushed 2026-10-21, unchanged on the 2026-12-10 re-fetch, as of 2026-12-10.
+Active and freshly credible: created 2026-09-21, 1,271 stars as of 2026-10-15, release v0.3.0 published 2026-10-07, pushed 2026-10-21, unchanged on the 2026-12-19 re-fetch, as of 2026-12-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nokia-applied-research/AnyJev&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ Not for single-digit-millisecond budgets, where the trained single-pass models k
 - 2026-12-04 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-04 regeneration (364 configurations) crowd-shifted the family's unchanged scores again (lm6q thirty-sixth to forty-third, Tacitus forty-eighth to fifty-fourth, L0 sixty-fifth to seventy-first); fetched and re-cited.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and holding: the repository unchanged (pushed 2026-10-21, v0.3.0 still the newest release), the arXiv report, the Tacit collection, mesa-anyjev (still zero stars), and the third-party local-jev-bench suite unchanged, and the Decision Index's 2026-12-06 regeneration (366 configurations, generated 14:10 UTC, fetched 2026-12-10) held the family's three rows at rank and score (lm6q forty-third at 67.57, Tacitus fifty-fourth at 66.47, L0 seventy-first at 63.65) while two new family rows entered below them (AJev lora1 132nd at 55.29, AJev lora7 172nd at 48.91, attributed by the shared ajev engine prefix and naming), the family's first board growth since the 0.4.1 rebuild.
 - 2026-12-13 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-12 regeneration (384 configurations, generated 11:17 UTC) crowd-shifted the family's five unchanged-score rows (lm6q forty-third to forty-sixth, Tacitus fifty-fourth to fifty-seventh, L0 seventy-first to seventy-sixth, lora1 132nd to 143rd, lora7 172nd to 184th, each against the note's 2026-12-06 read) with no row entering or leaving the family; fetched and re-cited.
+- 2026-12-19 - Rotation re-verification, every cited URL re-fetched and holding: the repository unchanged (pushed 2026-10-21, v0.3.0 still the newest release), the arXiv report, the Tacit collection, mesa-anyjev (still zero stars, pushed 2026-11-08), and the third-party local-jev-bench suite unchanged, and the Decision Index re-read unchanged (still the 2026-12-12 regeneration, 384 configurations, the family's five rows at forty-sixth, fifty-seventh, seventy-sixth, 143rd, and 184th at unchanged scores); fetched and re-cited.
 
 ## See also
 
