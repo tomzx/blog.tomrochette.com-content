@@ -1,7 +1,7 @@
 ---
 title: "Assistant Runtimes Feature Matrix"
 created: 2026-08-27
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, assistant-runtimes, personal-assistants]
 readability: 3
@@ -32,7 +32,7 @@ Each column links to the full research note; every cell below traces to a source
 | Edge and mobile | ✓ Android app | ✗ server and desktop only | ✗ desktop only | ~ $5 VPS, serverless idle on Modal, Daytona | ✗ server and Cloud only | ~ server deploys (Render) | ✗ Docker host only | ✗ desktop clients, mobile in closed beta | ~ responsive web and PWA | companion apps | ✗ desktop only (macOS, Windows, Linux) | ✗ desktop only | ✗ macOS and Windows desktop only | ✓ Android APK, $10 RISC-V boards | ✗ server only | ~ beta Tauri desktop | ~ Raspberry Pi |
 | Credentials | your keys | your keys, providers set in the panel | your keys or cloud credits | per-provider keys or Nous Portal | your keys | your keys on host | ✓ OneCLI Agent Vault (default) or Iron Proxy | your keys, per-expert providers | your keys | your keys on host | your keys, or your ChatGPT subscription | your keys BYO | your keys | your keys in workspace | your keys, local by default | your keys, or none offline | your keys in workspace |
 | Security record | clean so far | silent-drop adapter bug fixed 2026-06, thin English-language scrutiny | GAIA claim corrected, astroturf flag | edited plagiarism-claim issue, 57.5k open issues | clean so far, zero English-language scrutiny | clean so far, category-skepticism thread | clean so far | clean so far, zero English-language scrutiny | clean so far, license controversy | provider saga, 514-point vuln report, Trail of Bits audit completed (23 confirmed vulnerabilities, all fixed) | clean so far, a four-day record | HN boundary questions unresolved | open beta, macOS builds signed and notarized while Windows builds are unsigned, thin independent footprint | pre-1.0 banner, scam-token notice, picoclaw.io cert renewed after its 2026-09-10 expiry | clean so far | telemetry auto-accept default | clean so far, thin coverage |
-| Status | active, v1.21.0 | active, v4.30.5 stable, 1,351 open issues and PRs as of 2026-12-18 | active, v1.0.10 | active, v1.0.7, 57.5k open issues | active, v4.12.3 stable as of 2026-12-18 | active, v0.5.1 | active, v2026.11.0 stable, 1.1k open issues | active, v1.0.3b12 in the v1.0.3 beta line, 742 open issues as of 2026-12-18 | active, v0.14.2 | active, v2026.12.15 stable as of 2026-12-18, 10.6k open issues | active, v0.9.1 | active, v0.18.81 | active, v0.3.1, open beta | active on side branches, main quiet since 2026-08-19, 36 open issues as of 2026-12-15, pre-1.0 | active, v1.0.1, main last committed 2026-12-14 | active, v2.3.1 stable, post-rewrite churn | active, v0.9.1, 1.3k open issues |
+| Status | active, v1.21.0 | active, v4.30.5 stable, 1,351 open issues and PRs as of 2026-12-18 | active, v1.0.11 | active, v1.0.7, 57.5k open issues | active, v4.12.3 stable as of 2026-12-18 | active, v0.5.1 | active, v2026.11.0 stable, 1.1k open issues | active, v1.0.3b12 in the v1.0.3 beta line, 742 open issues as of 2026-12-18 | active, v0.14.3 | active, v2026.12.16 stable as of 2026-12-19, 10.5k open issues | active, v0.9.2 | active, v0.18.81 | active, v0.3.1, open beta | active on side branches, main quiet since 2026-08-19, 36 open issues as of 2026-12-19, pre-1.0 | active, v1.0.1, main last committed 2026-12-14 | active, v2.3.1 stable, post-rewrite churn | active, v0.9.1, 1.3k open issues |
 
 ## Reading the matrix
 
@@ -44,7 +44,7 @@ QwenPaw is the only column with a real offline path through its own trained smal
 
 **The desktop split is the new category line: OpenWork, Eigent, and OpenWorker do not do chat channels at all, which is why their cells go tilde there, and choosing between them and the messaging runtimes is really choosing between an assistant that lives in your chats and one that lives on your desktop.**
 
-**The status row's issue counts are inversely proportional to age, not quality: the root carries 10.6k open issues at scale, and the pre-1.0 PicoClaw carries 36, so read the column against its birthday.**
+**The status row's issue counts are inversely proportional to age, not quality: the root carries 10.5k open issues at scale, and the pre-1.0 PicoClaw carries 36, so read the column against its birthday.**
 
 **Hermes is the column that breaks the -claw pattern: it competes on the learning loop rather than the trust ladder, and its about 253k stars against a 57.5k-issue backlog is the trade in one row pair.**
 
@@ -122,6 +122,7 @@ QwenPaw is the only column with a real offline path through its own trained smal
 - 2026-12-16 - Volatile pass: moved cells (AstrBot to v4.30.5 stable with 1,402 open issues and PRs, LangBot to v4.12.3 stable, OpenClaw to v2026.12.12 stable as of 2026-12-15 with 10.7k open issues, OpenWork to v0.18.81), each cell matching its note's Status chain.
 - 2026-12-17 - OpenSky column added (the 2026-12-17 admission), matrix at seventeen columns, with the intro roster and ladder prose extended for it; volatile pass moved AstrBot to 1,421 open issues and PRs, Octop to 716 as of 2026-12-17, and OpenClaw to v2026.12.14 stable with 10.6k as of 2026-12-17.
 - 2026-12-18 - Volatile pass: moved cells (Hermes to v1.0.7 with 57.5k open issues and its security-record count matched, OpenSky to v0.9.1, Open WebUI to v0.14.2, OpenClaw to v2026.12.15 stable as of 2026-12-18, AstrBot to 1,351 open issues and PRs, Octop to 742 as of 2026-12-18, ZeroClaw to 1.3k open issues, LangBot's as-of to 2026-12-18) and matching prose counts, with the stars row left at its 2026-10-14 counts.
+- 2026-12-19 - Volatile pass: moved cells (Eigent to v1.0.11, Open WebUI to v0.14.3, OpenSky to v0.9.2, OpenClaw to v2026.12.16 stable as of 2026-12-19 with 10.5k open issues, PicoClaw's issue-count as-of to 2026-12-19) and matching prose counts, with the stars row left at its 2026-10-14 counts.
 
 ## See also
 

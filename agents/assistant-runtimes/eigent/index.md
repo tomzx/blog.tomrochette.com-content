@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 271 open issues and pull requests (179 of them issues) with the last push on 2026-12-18 as of 2026-12-18, v1.0.10 (2026-12-10) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 264 open issues and pull requests (179 of them issues) with the last push on 2026-12-19 as of 2026-12-19, v1.0.11 (2026-12-18) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -35,6 +35,7 @@ Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025
 v1.0.8 rebuilt the app's navigation around a slim left rail with Home, pinned Spaces, Settings, and the account, made Home the list of every Space and its Sessions with search across everything, and made the new conversation timeline the default, the agent's work presented as a readable task log, alongside a batch of community-reported bug fixes.
 v1.0.9 followed on 2026-11-30 as a system performance upgrade with no feature notes.
 v1.0.10 followed on 2026-12-10 as a dependability release: the Windows installer dropping from about 1.09 GB to about 500 MB by shipping the bundled Python runtime once instead of twice, first launches of a new version preparing that runtime in the background so the window keeps responding and sign-in works straight away, and update checks running while the app stays open.
+v1.0.11 followed on 2026-12-18 as the terminal release: the new `eigent` command starting, following, and steering Tasks from a shell (`eigent status`, `eigent tasks`, `eigent follow`, `eigent answer`, `eigent approve`, `eigent deny`, `eigent stop`), with a Task started there following the permissions chosen in Desktop, beside Codex models picked from a list, several ChatGPT accounts switched between, attached files shown inline in the chat input, and a single title bar on Windows.
 **The smallest community of the Cowork trio, and the launch thread matters: the "ranked top 1 on GAIA benchmark" claim referred to the predecessor project OWL, the founder acknowledged it, and 1-karma accounts posted praise.**
 
 ## Strengths
@@ -104,6 +105,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread, both Claude Cowork pages), v1.0.10 (2026-12-10) confirmed still the latest release, the README's local-model line still naming vLLM, Ollama, and LM Studio without SGLang, and the pricing page source still carrying Plus $19.99, Pro $99.99, the annual options marked 2 months free, and Teams coming soon.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the pricing page, the about page, the launch thread, both Claude Cowork pages), v1.0.10 (2026-12-10) confirmed still the latest release, the README's local-model line unchanged (vLLM, Ollama, LM Studio, no SGLang), the pricing page's Plus $19.99 and Pro $99.99 monthly tiers and its annual options ($199.90, $999.90, marked 2 months free) re-read unchanged, with the open issue count and the last push date refreshed.
 - 2026-12-18 - Refreshed the open issue count and the last push date (v1.0.10 still the latest release).
+- 2026-12-19 - Recorded v1.0.11 (2026-12-18: the `eigent` command line starting, following, and steering Tasks from a shell, a Task started there following the permissions chosen in Desktop, with Codex models picked from a list, several ChatGPT accounts switched between, attached files inline in the chat input, and a single Windows title bar), with the open issue count and the last push date refreshed.
 
 ## See also
 
