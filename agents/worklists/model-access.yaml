@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-19
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 40 most recent digest lines here (255 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | model-access | a vendor catalog-claim figure that moved between reads on both pages a note cites is rewritten inline with its from-date and the member's matrix cell moves the same run | llm-gateway's home and pricing pages reading 300+ models across 40+ providers on 2026-12-18 against the 250+ served through 2026-12-17"
