@@ -314,14 +314,16 @@ Workers consult the digest first so the same rejections are not re-derived from 
 
 `agents/logs/` holds one log file per day, named `<YYYY-MM-DD>.md`; the day's file is created on that day's first run and append-only thereafter.
 The log is a short human-readable history of what changed in the section, not a run report.
-Write one short line per change, naming the article and the outcome, in one sentence and roughly 20 words or less.
+Write one short line per category per run, naming the category and the outcome, in one sentence and roughly 20 words or less.
+If a category changed several things, fold them into that single line rather than emitting one line per article.
 Include only changes a reader of the section would notice.
 Omit evidence, URLs, counters, dates, reasons, and process detail unless they are the change itself.
+Never write a `none` placeholder for a category with no change.
 
 Log only:
 
 - Notes added, retired, or moved between categories.
-- Entrants admitted or rejected (batch repeated same-reason rejections into one line).
+- Entrants admitted or rejected, batched into the category's one line.
 - Pricing, license, and lifecycle-status changes.
 - Material factual corrections and note rewrites.
 - Structural changes to essays, trackers, matrices, or index pages.
@@ -333,6 +335,7 @@ Do not log:
 - Counters, downloads, stars, open issues, pushed dates, or commit hashes.
 - Worker, wave, dispatch, and retry mechanics, command output, process notes, or commit attribution.
 - Model ids.
+- Citation, reference, or Status realignments that do not change a conclusion.
 
 A wave or run with nothing in the first list writes nothing to the log.
 Workers consult the log on demand, when the digest and work lists lack needed history; no run requires them to read it.
