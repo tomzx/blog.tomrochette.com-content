@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifec
 ## Status
 
 **Large and active, with adoption that outruns its discussion footprint.**
-29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-18, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-18).
+29,558 stars, 2,607 forks, and 572 open issues and pull requests as of 2026-10-20 (GitHub API; 387 as of 2026-12-07), created 2026-02-25, pushed 2026-12-19, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rohitg00/agentmemory&type=date&theme=dark&legend=top-left" />
@@ -113,6 +113,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-16 - Volatile re-verification: no release after v0.9.36; the pending batch extended to 30 commits past the tag (December 15-to-16, the recall-evaluation merges continuing: multi-hop evidence grouped by source with complete sentences packed for short-answer readers #1983, compact bridge retrieval keeping linked evidence together under small token budgets #1984, workspace crash recovery re-acknowledging jobs after state-worker crashes with Windows rollback and typed recovery fixtures #1985, and idle workspace scans skipped while paired benchmarks check multi-hop search and pipelined cited recall #1986, with the paired local reader study across three token budgets documented in the benchmarks); the push date refreshed to 2026-12-16.
 - 2026-12-17 - Recorded v0.9.37 (December 16, npm in sync at 0.9.37): small-context retrieval improved and acknowledged workspace writes recovered after a process crash (the December 15-to-16 crash-recovery work), grounded in the release's own runs (175 of 200 HotpotQA and 978 of 1,531 LoCoMo questions at the 400-token budget, up from 118 and 881 in v0.9.36, first at all three cutoffs); the pending post-release batch recorded (7 commits: recovered-XML validation after filtering, recovered-summary validation with the session field reader, and the search-viewer polish merge #1992); the Status lead moved to v0.9.37; the push date refreshed to 2026-12-17.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the repository API, the raw README, the license and releases endpoints, the npm registry in sync at 0.9.37, the trailing-month downloads, the HN footprint search, and the Agent Memory Leaderboard page, which answers 200 again after the December 5 outage and still lists no agentmemory among the published leaders, the only match its own @AgentMemoryL handle); the README's claim-level re-read moved the installable skills count from 17 to 18 (What it is and the recorded lists), and v0.9.37's pending batch extended to 14 commits (December 17-to-18: the website revamp v2 #1993 with the click-to-play demo and refreshed social previews #1995); trailing-month npm downloads refreshed to 87,549 (2026-11-19 to 2026-12-18); the push date refreshed to 2026-12-18.
+- 2026-12-19 - Volatile re-verification: no release after v0.9.37; the pending batch extended from 14 to 57 commits past the tag (December 18-to-19: the Windows start and stop no longer reading every PowerShell module #2000, release publishing kept manual with only tested files from a clean release tag and the latest tag moved when npm already has the version, and the website's Markdown home page rechecked by clients instead of asking npm on every request); the push date refreshed to 2026-12-19.
 
 ## See also
 

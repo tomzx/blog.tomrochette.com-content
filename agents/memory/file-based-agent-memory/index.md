@@ -1,7 +1,7 @@
 ---
 title: File-based agent memory
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, context-engineering]
 readability: 3
@@ -76,6 +76,7 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-11-25 - Out-of-rotation re-verification on the Jules turndown: every cited URL re-fetched live (the liao.gg essay behind its standing wall to curl and fetched via the fetch tool), no dead sources; Jules, still on the agents.md adopter list, is now dated in the adopter sentence, since Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" after the November 11, 2026 cutoff for finishing sessions, and the notice was added to References.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page); no subject repository and no movement signals, and the Jules wind-down record stands on its 2026-11-25 reading.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page), all reachable; no subject repository and no facts changed, and the Jules wind-down record stands.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (agents.md still reporting over 60k open-source projects on the fetched text, the Claude Code and Cursor memory docs and the best-practices page unchanged, the liao.gg essay answering 200 to the browser-UA fetch this run, both Hacker News threads reachable, and the Jules changelog standing on its 2026-11-25 reading); no subject repository and no facts changed.
 
 ## See also
 

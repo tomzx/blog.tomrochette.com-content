@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-18 (the default branch moved November 30 to December 18 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-18).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-19 (the default branch moved November 30 to December 19 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -110,6 +110,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository API, README, docs, the license and releases endpoints re-read through authenticated gh api where the anonymous fetch answered 403), no facts changed (the repository still pushed 2026-12-10, no release after v1.8.0, the license still Apache-2.0).
 - 2026-12-16 - Volatile re-verification: no release after v1.8.0; the pending batch extended to 70 commits past the tag (December 11-to-16 highlights: portable memory export, verify, and import #655, the memory root made private to its owner #652 and the system database private on POSIX #670, deleted owners redacted from the input log #640, named providers shared across chat tasks with embeddings and rerank routed through them #674, #678, and #690, provider capability declarations with native presets and optional LiteLLM routes #713 and #730, half-applied schema migrations detected and reported #693 and #711, interrupted memory-root imports detected #708, search selecting one agent memory kind and filtering skills by one array-intersection predicate #709 and #689, and cascade deprecation propagation batched by survivor #697 and #701); the push date refreshed to 2026-12-16.
 - 2026-12-18 - Volatile re-verification: no product release after v1.8.0 (the docs-media-v1 object of December 18 is a media-assets release, not a product cut); the pending batch extended to 74 commits past the tag (the December 16 additions continuing: the CLI using UTF-8 for redirected output #748, language detection guarded against script mixups #751, startup blocked after an interrupted import #714, and the input log defined as validated requests #682); the push date refreshed to 2026-12-18.
+- 2026-12-19 - Volatile re-verification: no product release after v1.8.0; the pending batch extended to 79 commits past the tag (December 18: obsolete use-cases, data, and legacy docs pruned #772, the terminal everos demo and TUI removed as a breaking CLI refactor #771, everos-mcp consolidated into plugins/mcp #770, and the bilingual README layout refreshed #660); the push date refreshed to 2026-12-19.
 
 ## See also
 

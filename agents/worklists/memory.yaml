@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-19
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 61 most recent digest lines here (251 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | memory | the TeleAI source's 2026-12-18 additions resolve with one admission and four rejections | BrainAPI (Lumen-Labs/brainapi2, 561 stars as of 2026-12-18) clears the floor and the closed-hosted-only family as the BSL-1.1 event-centric graph memory API with docs V2 and a self-host path, its 2-point 0-comment Show HN recorded as the critical signal; Mnemonic Proxy (87 stars), Memory OS AI (7 stars), Strata Sample (0 stars, a sample artifact), and emirhannavdar's AgentMemory (0 stars, distinct from member agentmemory) reject below the 294-star floor on the thin-record tail"

@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -127,6 +127,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-15 - Recorded v2.7.0 and v2.7.1 (both December 15): the agent-run installer as the default path (`install sno.ai from GitHub` to Claude Code or Codex runs the installer, connects every agent on the machine, and finishes on its own, with Agent Native default so memory work runs on the models the agents already use and only usage counts leaving the machine, and the local search model in its own process releasing its memory after ten idle minutes) and hourly tasks keeping their chosen minute instead of slipping to the full hour (an existing task re-set once to get its minute back); the newest-release lead moved to v2.7.1 and the push date refreshed to 2026-12-15.
 - 2026-12-17 - Volatile re-verification: no release after v2.7.1 and no default-branch commit past its tag; the pushed_at movement to 2026-12-17 is side branches; the push date refreshed to 2026-12-17.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the security doc, sno.ai and its pricing page re-read unchanged at Free $0, Plus $19, Max $199, the evals directory, the andrew.ooo review, and the HN search still finding no thread), with the README's commit history checked and the what-runs-today table re-read: the table was rewritten since its 2026-11-24 six-column set (last updated 2026-12-14) into a Part/Piece/Status list that names five released harnesses with Gemini marked not yet proven and Grok and OpenCode absent, recorded in Status, and the definition's harness list moved to the release-recorded eight; no release after v2.7.1 and no default-branch commit past its tag; no other facts changed.
+- 2026-12-19 - Volatile re-verification: no release after v2.7.1 and no default-branch commit past its tag; the pushed_at movement to 2026-12-19 is side branches; the push date refreshed to 2026-12-19.
 
 ## See also
 

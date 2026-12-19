@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-18, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-18).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-19, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -144,6 +144,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-16 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 32 commits past the tag (December 15-to-16: the open-source MCP tool set slimmed with rm replacing forget, mv and a Compile CLI added (#9399, breaking), the gateway isolating breaker and seal caches per tenant with auth and overrides tightened (#9385), ovpack's internal all-account dump and restore prepared (#9348), a SQLite account store with a performance comparison (#9416), and HTTP store providers (#9325)); the push date refreshed to 2026-12-16.
 - 2026-12-17 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 49 commits past the tag (December 16-to-17: ovpack dropping the default full-dump size and count limits #9489, image URI rewrites reusing markdown_safe_viking_uri #9492, and service modules grouped by feature #9501); the push date refreshed to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 69 commits past the tag (December 17-to-18: the unified metadata backend completed with the File to SQLite migration #9515, the Search, Content, Resources, and Sessions I/O paths optimized #9471, the compile flow's ensure_directory_index API removed #9557, the OpenClaw plugin icon bundled #9538, and the docs restructure #9323 among them); the push date refreshed to 2026-12-18.
+- 2026-12-19 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 73 commits past the tag (December 18: the MiniMax Code host adapter added to the agent-hook plugins #8980, rule compilation unified under the compile API #9514, and Understanding resource attribution bound to the account context #9569); the push date refreshed to 2026-12-19.
 
 ## See also
 

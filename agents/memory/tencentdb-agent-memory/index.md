@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -97,6 +97,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-16 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 fixes (its newest commit, the December 11 wiki import-results validation #2108, sits inside the recorded movement) and the pushed_at movement to 2026-12-16 sits outside it again (the homepage stats.json refresher's scheduled side-branch commits); no facts changed; the push date refreshed to 2026-12-16.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the raw LICENSE, the npm registry citation, and the HN footprint scan); no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 fixes and the pushed_at movement to 2026-12-17 sits outside it again; the push date refreshed to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 movement and the pushed_at movement to 2026-12-18 sits outside it again; no facts changed.
+- 2026-12-19 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 movement (its newest commit stays the December 11 wiki import-results validation #2108) and the pushed_at movement to 2026-12-19 sits outside it again; no facts changed.
 
 ## See also
 
