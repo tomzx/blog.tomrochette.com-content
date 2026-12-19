@@ -1,7 +1,7 @@
 ---
 title: AGENTS.md
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, protocols, conventions, context-files]
 readability: 3
@@ -87,6 +87,7 @@ The disagreeable part: I suspect most AGENTS.md prose is wasted tokens, and the 
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster (the roster date moved to 2026-12-09 in Status) and the turndown dates standing (read-only since November 11), the reference repository stays pushed 2026-09-10, the support request stays closed, and the changelog still records 2.1.277 and 2.1.281, the 2.1.277 entry now carrying an amended tail pointing at "Project instructions" in /config (the References quote updated)
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster (the roster date moved to 2026-12-12 in Status), the reference repository stays pushed 2026-09-10, the support request stays closed as completed, the built-in agents-md mod directory is unchanged (.claude-plugin, README, hooks, tests), and the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.346 (2026-12-12 read)
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-16), and the official site, the Claude Code changelog and built-in mod directory, the support request, the ETH Zurich study, the Vercel evals, the AAIF donation page, and the Jules turndown notice all answered live
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster and OpenAI's repository still listed at 88 nested files (all re-read 2026-12-19), the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-19), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.353 (2026-12-19 read), and the support request, the built-in mod directory, the ETH Zurich study, the Vercel evals, the AAIF donation page, the announcement quote, and the Jules turndown notice all answered live
 
 ## See also
 

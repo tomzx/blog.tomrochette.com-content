@@ -1,7 +1,7 @@
 ---
 title: "Protocols Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, comparison, llm=glm-5.4, protocols, interoperability]
 readability: 3
@@ -50,7 +50,7 @@ AG-UI is the anomaly that proves the rule: none of this index's harnesses or sur
 A2UI is the newest layer to fill in: launched in December 2025, it passed 16,600 stars in ten months, is carried by Google's own Opal, Gemini Notebook, and Gemini Enterprise plus Alation, ByteDance's Lynx renderer, Atlassian's Jira, and Bloomberg per Google's own 1.0 launch post, and its spec was promoted to v1.0 current on 2026-11-06 with the implementation train moving past it.
 WebMCP sits at the browser edge: 4,621 stars, Chrome and Edge origin trials, and Shopify and Cloudflare turning it default-on across much of commerce in August 2026, with ChatGPT Desktop consuming, Brave committed to default-on Leo AI support, WebKit formally opposed, and Mozilla neutral.
 ANP sits below even A2A: 1.4k stars after two years and Hacker News stories at 2 and 1 points are the footprint of a protocol whose network effect has not started.
-Personal Agent Protocol enters at the same end of the curve with the largest named roster in the section: 102 listed design partners as of 2026-11-25, the 2026-11-13 roster expansion less Instinct's listing (three personal agents with Manus among them, and 99 companies after the former technology-providers tier folded into the companies list), with 77 repository stars in its first month (as of 2026-11-07); its 1.0 was published and frozen on 2026-11-14, and Sierra's release post claims Shopify auto-publishing a Poppy file for every merchant and Muse checking Poppy first, a vendor-announced deployment record whose independent scan evidence still predates the wave (one placeholder file among 44 partner domains, 2026-10-27).
+Personal Agent Protocol enters at the same end of the curve with the largest named roster in the section: 121 listed design partners as of 2026-12-19, eighteen public partners added on 2026-12-18 with one missed-partner follow-up the same day (from the 102 listed as of 2026-11-25, itself the 2026-11-13 roster expansion less Instinct's listing; three personal agents with Manus among them, and 118 companies after the former technology-providers tier folded into the companies list), with 77 repository stars in its first month (as of 2026-11-07); its 1.0 was published and frozen on 2026-11-14, and Sierra's release post claims Shopify auto-publishing a Poppy file for every merchant and Muse checking Poppy first, a vendor-announced deployment record whose independent scan evidence still predates the wave (one placeholder file among 44 partner domains, 2026-10-27).
 
 **The consolidations the notes record happened in opposite corners, and neither touched the other's territory.**
 IBM's Agent Communication Protocol (the other ACP, the source of the name collision) merged into A2A in August 2025 under LF AI and Data.
@@ -132,6 +132,7 @@ The mature protocols get attacked for their risks, the young ones for their reas
 - 2026-11-29 - The UHP adoption prose corrected from "zero stories naming the protocol itself" to the two small Hacker News stories the note's 2026-11-27 rotation had already recorded (a 5-point spec-site link and the steward-posted Qoder adoption claim at 2 points), and it gained the independent Go implementation (uhp-go, 4 stars as of 2026-11-29, a self-reported `full` conformance run, no listing); the AG-UI prose figure refreshed to about 37.7M combined downloads in the month ending 2026-11-28 from the note's rotation; no cells changed and no membership change.
 - 2026-12-08 - The PIC Standard maturity cell moved to v0.10.0 (2026-12-06, secure defaults) after the v0.9.2 impact-binding security fix; no membership change
 - 2026-12-14 - The MCP Spec-license cell corrected from plain MIT to the transition terms the note has recorded since 2026-12-01 (Apache-2.0 for new code and specification contributions, CC-BY-4.0 for documentation, MIT for unconsented contributions), and the WebMCP Spec-license cell corrected from "W3C CG terms" to the W3C Software and Document License (2023) the note records; no membership change
+- 2026-12-19 - The Personal Agent Protocol roster prose updated from 102 listed design partners (as of 2026-11-25) to 121 listed as of 2026-12-19, eighteen public design partners added on 2026-12-18 (#229) with one missed-partner follow-up the same day; no membership change
 
 ## See also
 

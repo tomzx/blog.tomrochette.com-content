@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-19
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 40 most recent digest lines here (226 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | cross-category | the 2026-12-17 andyrewlee and AMO additions resolve with three thin-record rejections | vibeboss 48, kira 22, thencee 66 stars as of 2026-12-18, all pushed same-day (surfaces and personal-assistant kinds, vibeboss listed by both sources), thencee holding one 2-point maker Show HN, zero independent coverage; reopen on the band or coverage"
