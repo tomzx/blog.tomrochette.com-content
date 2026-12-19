@@ -1,7 +1,7 @@
 ---
 title: Verbatim Citation Gate
 created: 2026-10-10
-updated: 2026-12-15
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, citations, hallucination, guardrails, rag]
 readability: 3
@@ -84,6 +84,7 @@ Not for paraphrase-tolerant citation systems, and not as a battle-tested depende
 - 2026-12-05 - Recorded the v0.3.4 release (2026-12-05: the fail-closed judge fixes of PRs 19 and 20, the quantity-preserving citation match of PR 18, and the revision-verdict fail-closed fix of PR 22) with 0.3.4 on PyPI the same day, and refreshed the activity line: pushed moved to 2026-12-05.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record at 0.3.4, and the zero-thread HN search), recorded the unreleased 2026-12-07 runnable LangChain example for audit_citation (PR 23, an outside contribution closing issue 11, with its README and docs lines and a test), and refreshed the activity line: pushed moved to 2026-12-07; v0.3.4 still the newest release.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record now at 0.3.5, and the zero-thread HN search re-confirmed), recorded the v0.3.5 release (2026-12-12: the gate reads any Mapping as a document store, not only a dict, PR 24, an outside contribution credited in the changelog), and refreshed the activity line: pushed moved to 2026-12-12.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record still at 0.3.5, and the zero-thread HN search), nothing moved since the 2026-12-14 verification (pushed still 2026-12-14, v0.3.5 still the newest release).
 
 ## See also
 

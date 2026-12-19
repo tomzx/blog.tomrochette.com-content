@@ -1,7 +1,7 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
@@ -47,7 +47,7 @@ The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99
 - The benchmarks are the vendor's own runs: per-task evidence is unusually open, but no third party has reproduced the 100% AndroidWorld claim, and the compared columns differ in models, judges, and OS versions.
 - FSL-1.1-ALv2 is fair-source, not open source: you cannot offer the product as a service until each version converts to Apache-2.0 two years after release.
 - Memory and self-improvement add a second moving part to trust: a lesson validated by runs can still encode a wrong verdict until your feedback catches it.
-- One maintainer, an early-stage README, and a 3,616-download month are thin adoption signals for the claims being made.
+- One maintainer, an early-stage README, and a 6,229-download month (trailing month ending 2026-12-19) are thin adoption signals for the claims being made.
 - v0.3.14 moved the recording and retry settings: the dashboard's recording section became a Video setting on each test and suite (`use.video`, always, on-failure, or never, beside `use.retries`), and a test file's `meta` block is refused at parse with the line to write, so a suite carrying `meta.retries` or `meta.timeout` stops there until those lines move to `use.retries` and `use.timeout.test`.
 
 ## Pricing
@@ -83,6 +83,7 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - 2026-12-07 - Recorded the v0.3.14 release (2026-12-05: the recording config rewritten, the dashboard's recording section replaced by a Video setting set through `use.video` and `use.retries` and a test file's `meta` block refused at parse, plus the v3 control core retrying a suite as a whole), added the migration caution, and refreshed the activity line; npm tracks 0.3.14.
 - 2026-12-09 - Recorded the v0.3.15 release (2026-12-07, PR 48's suite-retry work read through its commits), refreshed the activity line to the 2026-12-08 page-code-rule, mask, and value-comparison fixes, and npm now tracks 0.3.15.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the repository, the npm registry still at 0.3.15, the npm download endpoint, the docs hub and CI guide, both benchmark pages, the license, and the launch thread), and the default branch's 12-10 and 12-11 commits recorded as web and ctrl fixes and refactors with no release; v0.3.15 still the newest release.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the v0.3.14 release notes, the vostride site, docs, CI guide, both benchmark pages, the license, the npm registry, and the launch thread still 50 points), v0.3.15 still the newest release with npm at 0.3.15, and the trailing-month download figure refreshed from 3,616 to 6,229 (window 2026-11-19 to 2026-12-19).
 
 ## See also
 
@@ -102,5 +103,5 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - https://vostride.com/benchmark/app-control-bench - the AppControlBench runs, judge model, and comparison caveats
 - https://raw.githubusercontent.com/vostride/agent-qa/HEAD/LICENSE.md - FSL-1.1-ALv2 and the Apache-2.0 future-license grant (LICENSE.md re-read 2026-12-01: FSL-1.1-ALv2, Copyright 2026 Pranshu Chittora, which GitHub reports as NOASSERTION) <!-- preflight-license: unknown -->
 - https://registry.npmjs.org/agent-qa/latest - npm 0.3.15 (2026-12-07), Node 24 engine, SLSA provenance attestations
-- https://api.npmjs.org/downloads/point/2026-09-27:2026-10-27/agent-qa - the trailing-month download figure
+- https://api.npmjs.org/downloads/point/2026-11-19:2026-12-19/agent-qa - the trailing-month download figure (6,229 as of 2026-12-19)
 - https://news.ycombinator.com/item?id=48191312 - the 50-point launch thread with the why-not-codex-and-playwright challenge

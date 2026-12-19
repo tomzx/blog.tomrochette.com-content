@@ -1,7 +1,7 @@
 ---
 title: deepeval
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, llm-as-judge, testing, open-source]
 readability: 3
@@ -95,6 +95,7 @@ Not for teams that cannot tolerate LLM-judge variance, or that need score parity
 - 2026-12-03 - Recorded the Python 4.3.7 release (published to PyPI 2026-12-01) and refreshed the activity line: pushed moved to 2026-12-02 with the default branch's latest commit the 2026-12-02 community-contact chore.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live, PyPI re-confirmed at 4.3.7 (2026-12-01), the monthly download figure refreshed from about 3.3 million to about 3.4 million, and the activity line refreshed: pushed moved to 2026-12-04 with the default branch's docs deploy trigger and a batch of outside fix pull requests.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (repository, docs, the Confident AI pricing page, the TypeScript beta post, the pypistats and PyPI endpoints, and the launch thread), PyPI re-confirmed at 4.3.7, the monthly download figure refreshed to about 3.5 million, and the activity line refreshed: pushed moved to 2026-12-12 with the agent-judge merges (the tool-calling judge, PR 4022, and AgentJudgeClassifier, PR 4038) and the 12-12 pull of the agent-judge docs pages.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (repository, docs, the Confident AI pricing page, the TypeScript beta post, pypistats, PyPI, and the launch thread), PyPI re-confirmed at 4.3.7 (2026-12-01), and the activity line re-confirmed current through the 2026-12-15 realtime test-runs merge; the pypistats endpoint answered without its recent payload this run, so the download figure keeps its 2026-12-12 reading.
 
 ## See also
 

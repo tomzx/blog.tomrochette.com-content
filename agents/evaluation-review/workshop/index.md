@@ -1,7 +1,7 @@
 ---
 title: Workshop
 created: 2026-08-30
-updated: 2026-12-11
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Raindrop, an agent-observability startup; Workshop is the free local tie
 
 ## Status
 
-Young with a strong launch, then a quiet fall that October ended: 1,111 stars, 70 forks, and 9 open issues as of 2026-10-13, created 2026-05-01, with no release between v0.1.21 (2026-08-22) and v0.1.23 (2026-10-26, dependency updates plus the Swift SDK guidance an outside pull request had proposed), the repository's first maintainer shipping in two months, then v0.1.24 (2026-11-05, third-party dependency updates and security patches: the Express body-parser fix, CI action pinning, and the Socket vulnerability patch); the 2026-10-20 push had been an outside pull request the maintainer closed unmerged the same day, and two more outside pull requests opened 2026-10-22 (a daemon-reuse feature and a dependency bump) that still sit unmerged.
+Young with a strong launch, then a quiet fall that October ended: 1,111 stars, 70 forks, and 9 open issues as of 2026-10-13, created 2026-05-01, with no release between v0.1.21 (2026-08-22) and v0.1.23 (2026-10-26, dependency updates plus the Swift SDK guidance an outside pull request had proposed), the repository's first maintainer shipping in two months, then v0.1.24 (2026-11-05, third-party dependency updates and security patches: the Express body-parser fix, CI action pinning, and the Socket vulnerability patch); the 2026-10-20 push had been an outside pull request the maintainer closed unmerged the same day, and two more outside pull requests opened 2026-10-22 (a daemon-reuse feature and a dependency bump) that still sit unmerged, and the repository-level 2026-12-17 push a side-branch move with the default branch still at 2026-11-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=raindrop-ai/workshop&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (v0.1.24, last push 2026-11-05), no dated volatile figure to refresh.
 
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (v0.1.24 still the newest release, the repository last pushed 2026-11-05, the 2026-12-05 pricing read stands).
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the raindrop.ai pages, the pricing home, the Series A post, and the launch thread still 9 points), v0.1.24 still the newest release, and the repository-level 2026-12-17 push read as a side-branch move with the default branch still 2026-11-05.
 
 ## See also
 
