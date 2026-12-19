@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [agents]
 readability: 0
@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-19 | cross-category | source-change detection keys on default-branch commit history scoped to the mapped files, not pushed_at, which moves on unmerged suggestion branches and auto-generated data | andyrewlee's pushed_at moved 2026-12-18 on unmerged add-* branches while its mapped README stayed at 2026-12-17, and awesome-claude-code moved on hourly ticker automation while its curated README stayed put
 - 2026-12-18 | automated-research | a preview branch's restoration reopens the removal reading: autosci-codex and autosci-opencode refs returned at heads predating the December 9 removal, so a removal reading is re-checked against the branches API at every rotation instead of carried forward | the autosci rotation
 - 2026-12-18 | automated-research | a matrix intro count lags its columns when extensions update only the Changes log: the 2026-12-05 five-column extensions left "Thirty-six loops" against 41 header columns, so the intro count is checked beside the cell pass at rotation | the automated-research-feature-matrix cell pass
 - 2026-12-18 | harnesses | a maker changing a plan's credit allowance while the plan price holds is a tier change recorded with a Price history row and the old read dated, not a silent prose edit | onecli's Pro plan reads 250,000 monthly credits as of 2026-12-18 against the 500,000 recorded through 2026-12-10, the $90 price unchanged
