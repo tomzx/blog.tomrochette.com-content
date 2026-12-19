@@ -1,7 +1,7 @@
 ---
 title: InternAgent
 created: 2026-10-29
-updated: 2026-12-11
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, multi-agent, scientific-discovery, open-source]
 readability: 3
@@ -76,6 +76,7 @@ Not for anyone needing independently verified wet-lab or reasoning-benchmark cla
 - 2026-12-03 - Rotation re-verification: all twelve references re-fetched and live, no drift; the main repository stays quiet since July 29, MLEvolve stays at its November 16 push, the MLE-Bench leaderboard rows and MLEvolve's 65.3 percent README claim re-read unchanged, and the Hacker News searches still return no story about the project.
 
 - 2026-12-11 - Rotation re-verification: every existing reference re-fetched and live, with the MLEvolve commit listing added; recorded MLEvolve's December 3 commit (search robustness, code generation, and model support across 27 files), the subsystem's first substantive work since the November maintenance, with the main repository still quiet since July 29 and the license still the unclaimed Apache text.
+- 2026-12-19 - Rotation re-verification: every existing reference re-fetched and live, with the main repository still quiet since July 29, MLEvolve still ending at its December 3 commit, the MLE-Bench leaderboard rows and closed-submissions notice re-read unchanged, and the story searches for InternAgent and MLEvolve still returning no thread about the project; a liveness pass.
 
 ## See also
 

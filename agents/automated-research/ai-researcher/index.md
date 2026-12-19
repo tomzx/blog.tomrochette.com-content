@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -12,19 +12,20 @@ audience_notes: >
 
 AI-Researcher is HKU Data Intelligence Lab's fully autonomous research system that takes a research idea through literature review, algorithm implementation, and publication-ready manuscript writing, and its NeurIPS 2025 paper shipped with Scientist-Bench, the team's own benchmark for scoring such systems.
 
-**It is the idea-to-paper sub-family's largest community and its least reusable artifact: 5,802 GitHub stars against a repository with no license file, research-dormant since October 2025 with one maintenance merge in November 2026, with the project's momentum moved into a commercial product the repository only links.**
+**It is the idea-to-paper sub-family's largest community, and it spent thirteen months as its least reusable artifact: 5,802 GitHub stars against a repository with no license file and one maintenance merge from October 2025 to November 2026, until a December 18-19, 2026 wave added the MIT license file, a CI baseline, fixes, and the v0.2.5 release.**
 
 ## What it is
 
-A Python system (github.com/HKUDS/AI-Researcher, open-sourced May 11, 2025) by Jiabin Tang, Lianghao Xia, Zhonghang Li, and advisor Chao Huang of HKU, with the paper (arXiv 2505.18705) accepted as a Spotlight paper at NeurIPS 2025.
+A Python system (github.com/HKUDS/AI-Researcher, MIT since 2026-12-18, open-sourced May 11, 2025) by Jiabin Tang, Lianghao Xia, Zhonghang Li, and advisor Chao Huang of HKU, with the paper (arXiv 2505.18705) accepted as a Spotlight paper at NeurIPS 2025.
 Input arrives at two levels: a detailed idea description the system develops as specified, or a brief research direction it expands itself.
 The paper describes orchestration of the complete pipeline from literature review and hypothesis generation to algorithm implementation and publication-ready manuscript preparation, evaluated on Scientist-Bench, a benchmark of state-of-the-art papers across AI domains with guided-innovation and open-ended tracks.
 The GitHub description points to novix.science/chat as the production-ready version.
 
 ## Status
 
-Research-dormant as an open repository, carrying the sub-family's biggest audience: 5,802 stars and 725 forks, created 2025-03-11, as of 2026-10-11, with the last push on 2026-11-23.
+Reopened after thirteen dormant months: 5,802 stars and 725 forks as of 2026-10-11, created 2025-03-11, last pushed 2026-12-19, as of 2026-12-19.
 That push is the first commit on main since October 16, 2025, and it is maintenance rather than research: a collaborator who maintains the project's Docker image merged a pull request that restores the agent and benchmark imports, makes the writing templates work on Windows, fixes terminal output and the Docker defaults, and removes hardcoded credentials from the source, the examples, and the README, where an OpenAI key sat in plain text.
+Development resumed in earnest on December 18-19, 2026: pull request #104 added the MIT license file, a CI baseline, and repository hygiene, #105 fixed agent handoffs, command timeouts, and WebUI run state, and the repository's first GitHub release, v0.2.5, published on December 19 with TCP server flags unified, a search quality-gate, and completion guards.
 A responsible-disclosure report of that key had been open since March 14, 2026, and the November 23 cleanup says revocation remains tracked in that still-open report, as of 2026-11-24.
 No relevant Hacker News threads surfaced in this run's search; the footprint is GitHub-native, with a Trendshift badge and Slack and Discord communities.
 
@@ -43,14 +44,14 @@ No relevant Hacker News threads surfaced in this run's search; the footprint is 
 
 ## Cautions
 
-- There is no license file in the repository: the code can be read but not legally reused, which matters for the sub-family's most-starred repository.
-- Research-dormant since 2025-10-16, with one maintenance merge on November 23, 2026, so its integrations are more than a year stale, and an exposed API key stayed in the repository for eight months after a responsible-disclosure report, with revocation unconfirmed.
+- The license file only arrived on December 18, 2026: thirteen months of the sub-family's most-starred repository were legally unreuseable, and anything forked from the pre-license history carries that exposure.
+- Development only resumed on December 18, 2026 after thirteen months (one maintenance merge in between), so the reopened codebase has days of track record, and an exposed API key stayed in the repository for eight months after a responsible-disclosure report, with revocation unconfirmed.
 - Scientist-Bench is the team's own benchmark, self-run and self-scored; no independent evaluation surfaced in this run's searches.
-- The commercial Novix product is where development went, so the open repository functions as the paper's artifact rather than a maintained tool.
+- The commercial Novix product took the momentum while the repository sat dormant; whether the December 2026 reopening changes that is too fresh to call.
 
 ## Pricing
 
-Free to run as code, with no license permitting reuse; there is no published paid tier, so pricing does not apply beyond your own API keys.
+Free and MIT as of 2026-12-19 (the license file arrived December 18, 2026); there is no published paid tier, so pricing does not apply beyond your own API keys.
 The Novix product's prices are not published in the sources fetched this run.
 
 ## Compared to
@@ -61,8 +62,8 @@ The Novix product's prices are not published in the sources fetched this run.
 
 ## Bottom line
 
-**Recommended reading for Scientist-Bench and as a case study in what a big star count without a license is worth: admiration without reuse.**
-Not for anyone needing a runnable, maintained system: the repository is research-dormant for over a year and legally closed.
+**Recommended reading for Scientist-Bench and as a case study in what a big star count without a license is worth: thirteen months of admiration without reuse, ended by a MIT file on December 18, 2026.**
+Not yet for anyone needing a proven maintained system: the reopening has days, not months, of track record, so judge the next release, not the announcement.
 
 ## Changes
 
@@ -74,6 +75,7 @@ Not for anyone needing a runnable, maintained system: the repository is research
 - 2026-12-05 - Rotation re-verification: all eight references re-fetched and live, with main quiet since the November 23 maintenance merge, the root listing still without a license file, and the disclosure report still open; the production-version pointer read in the repository description, and the README reference line corrected to say so.
 
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with main quiet since the November 23 maintenance merge and the README's two-level input and core-capability sections unchanged.
+- 2026-12-19 - Volatile re-verification turned a material reopening: recorded the December 18-19 wave (pull request #104's MIT license file, CI baseline, and repository hygiene, #105's agent-handoff, command-timeout, and WebUI run-state fixes, and the v0.2.5 release published December 19, the repository's first), retired the no-license caution, and moved the status from research-dormant to reopened; every cited URL re-fetched.
 
 ## See also
 
@@ -84,7 +86,9 @@ Not for anyone needing a runnable, maintained system: the repository is research
 
 ## References
 
-- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars, NeurIPS 2025 description, last push 2025-10-16, no license detected (as of 2026-10-11); the root listing still carries no license file (re-read 2026-12-01 and 2026-12-05) <!-- preflight-license: unknown -->
+- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars as of 2026-10-11, NeurIPS 2025 description; no license file through the 2026-12-05 re-read, MIT detected from the 2026-12-19 re-read (the LICENSE file added by pull request #104 on December 18, 2026), resolving the unknown-license marker
+- https://github.com/HKUDS/AI-Researcher/pull/104 - the December 18, 2026 merge that added the CI baseline, the MIT license, and repository hygiene, reopening development (fetched 200 via the API, 2026-12-19)
+- https://github.com/HKUDS/AI-Researcher/releases - the release list holding the single entry v0.2.5, published December 19, 2026 (fetched 200 via the API, 2026-12-19)
 - https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, the NeurIPS Spotlight news, and the communities; the production-version pointer sits in the repository description, not the README, at the 2026-12-05 re-read (fetched 200, 2026-10-11 and 2026-12-05)
 - https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-10-11 and 2026-12-05)
 - https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-10-11 and 2026-12-05)
