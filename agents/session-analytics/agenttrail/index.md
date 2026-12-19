@@ -1,7 +1,7 @@
 ---
 title: Agenttrail
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
@@ -76,6 +76,7 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 - 2026-12-05 - Created from the cross-category walk's routing of the 1shiharat/awesome-agent-clients list, admitted at 1,096 stars above the zero-coverage band with no Hacker News story; the two-hour log window, the plan-file dependency, the absent GitHub release, and the README's own unverified list recorded; ten fetched sources.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, 5 open issues, one contributor); forks 83 to 84, and the empty Hacker News footprint unchanged.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, one contributor, forks unchanged at 84, open issues unchanged at 5) and the empty Hacker News footprint unchanged.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, forks unchanged at 84), open issues unchanged at 5 through the issues-only search (the repos endpoint's 9 counting four open pull requests per the count ruling), and the empty Hacker News footprint unchanged.
 
 ## See also
 

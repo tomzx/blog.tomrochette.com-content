@@ -1,7 +1,7 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source]
 readability: 3
@@ -17,7 +17,7 @@ Agent Analytics is an agent-readable web analytics platform: one tracker script 
 ## What it is
 
 The open-source server accepts a single `tracker.js` tag that captures page views, paths, referrers, UTM sources, sessions, device and browser, country, and first-touch attribution, with optional custom events, consent mode, click tracking, errors, performance, vitals, SPA tracking, and opt-in session replay.
-Analytics are exposed to agents rather than humans: an operating skill and an autoresearch skill, an MCP server, an official CLI, and an HTTP API, backed by an OpenAPI 3.1 spec and LLM-readable `llms.txt` and `llms-full.txt` exports.
+Analytics are exposed to agents rather than humans: an operating skill and an autoresearch skill, an MCP server, an official CLI, and an HTTP API, documented through LLM-readable `llms.txt` and `llms-full.txt` exports.
 The self-hosted server runs on Cloudflare Workers plus D1, on Docker or Kubernetes with SQLite, or as a plain Node process you point the CLI at.
 Documented integrations cover Claude Code, Claude Desktop and Cowork, Codex, ChatGPT (through the hosted MCP server in OpenAI developer mode, with local plugin testing only and no public plugins-directory listing yet), Cursor, OpenClaw, Paperclip, Hermes, Instinct, and OpenWork.
 Made by Agent Analytics, the same maintainer behind the Awesome Multi-Agent Orchestrators directory.
@@ -90,6 +90,7 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-12-01 - Handoff re-verification: one commit since the 2026-11-22 pass (the README linking the Agent Analytics skills repository, 2026-11-28, PR 7), the CLI at 0.5.44 (published 2026-11-24), every cited URL re-fetched and live.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no commit after the 2026-11-28 README skills-repository link, the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link), the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live except the OpenAPI spec, which now answers 410 on docs.agentanalytics.sh with no replacement at the docs root, the site, or the CLI repository, so the spec citation was removed from the References and the What-it-is prose now names the LLM-readable docs exports only; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link), the npm CLI still 0.5.44 (modified 2026-11-24), the docs and site pricing shell unchanged, and the Hacker News footprint still zero hits.
 
 ## See also
 
@@ -104,7 +105,6 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - https://github.com/Agent-Analytics/agent-analytics - the open-source server repository, its activity, and the missing license file
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/README.md - the capability list, self-host routes, and CLI usage
 - https://docs.agentanalytics.sh/ - the docs home, the product-system model, and the list of access surfaces and integrations
-- https://docs.agentanalytics.sh/openapi.yaml - the OpenAPI 3.1 spec and the agent-session and API-key auth model
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics-cli/main/README.md - the CLI command surface for analytics, funnels, and experiments
 - https://api.github.com/repos/Agent-Analytics/agent-analytics - stars, creation and last-push dates, and the license (re-fetched 2026-12-13: pushed 2026-11-28, license field MIT)
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/LICENSE - the MIT license text on the default branch (re-fetched 2026-12-13)

@@ -1,7 +1,7 @@
 ---
 title: CodeBurn
 created: 2026-10-05
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by AgentSeal (the repository moved from the AgentSeal org to getagentseal, 
 
 ## Status
 
-Young and fast: 11,377 stars (the dated baseline), 940 forks, 83 open issues and PRs, created 2026-04-13, pushed 2026-12-18 (GitHub API, read through the authenticated API).
+Young and fast: 11,377 stars (the dated baseline), 936 forks, 83 open issues and PRs, created 2026-04-13, pushed 2026-12-19 (GitHub API, read through the authenticated API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getagentseal/codeburn&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; recorded desktop-v0.9.29 and its windows, mac, and bare tags (2026-12-14, published after the morning pass), shipping the wave the previous pass recorded unreleased whole (the price-setting fix reaching speed and thinking ids with the estimated mark following the billed tier, the OpenCode and Kilo Code session-total fixes, the menubar generation and Disconnect privacy fixes, and the Codex direct effort value with one adoption retry) beside new items (the Desktop yield computation in its own process, the new logo and brand-tile icons, `serve` giving a lifetime request the scan's room, Codex effort on oversized turn contexts, doctor retention advice, and the Claude Desktop usage ledger counted once across Desktop folders); npm moved to 0.9.29; trailing-month downloads refreshed (41,448 to 42,929, window 2026-11-15 to 2026-12-14); the repository description's 37-tool drift re-verified still standing against the README's 42; forks 938 to 940, open issues and PRs 59 to 65, the pushed date moved to 2026-12-15.
 - 2026-12-17 - Volatile re-verification: the 2026-12-17 push landing outside the default branch, with no default-branch commit after 2026-12-15 and no release after the v0.9.29 set (read from the per_page=100 releases feed); npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (42,929 to 44,491, window 2026-11-16 to 2026-12-15); forks 940 to 939, open issues and PRs 65 to 79 with the jump landing beside no default-branch commit and the issues-only endpoint reading 55, the difference open pull requests; the pushed date moved to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-14, the 2026-12-18 push landing outside the default branch; npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (44,491 to 42,861, window 2026-11-18 to 2026-12-17); forks 939 to 940, open issues and pull requests 79 to 83 combined with the issues-only endpoint unchanged at 55, the pushed date moved to 2026-12-18.
+- 2026-12-19 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-14, the 2026-12-19 push landing outside the default branch; npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (42,861 to 44,579, window 2026-11-18 to 2026-12-17); forks 940 to 936, open issues and PRs unchanged at 83, the pushed date moved to 2026-12-19.
 
 ## See also
 

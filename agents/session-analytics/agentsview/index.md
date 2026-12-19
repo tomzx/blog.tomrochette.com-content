@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Kenn Software LLC; install via curl script, Homebrew cask, desktop build
 
 ## Status
 
-Young and active: 6,094 stars (the dated baseline), 650 forks, 160 open issues and PRs re-read 2026-12-18, created 2026-02-19.
+Young and active: 6,094 stars (the dated baseline), 652 forks, 167 open issues and PRs re-read 2026-12-19, created 2026-02-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/agentsview&type=date&theme=dark&legend=top-left" />
@@ -115,6 +115,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-16 - Repaired the 2026-12-15 rotation bullet's missed release and recorded v0.52.0 (2026-12-14, published 22:35 UTC, missed by that pass reading the pushed signal alone: the daemon running hosted raw capture and upload behind `[raw_sync] upload = true` with stall detection, shipping the hosted raw capture the 12-10 and 12-11 passes recorded unreleased, Granite 30M replacing Nomic as search-by-meaning's built-in model, the 12-13 and 12-14 search-performance wave, branch and model filtering across Sessions, Activity, and Usage, Claude fork provenance with a Forked From link, cross-machine Codex materialize extended to restoring from retained and directory originals, Friction Log retry links, T3 Code thread links and delegated children, Recall extraction configured from Settings, `export sessions --fields`, a default hub under `[remote]`, raw sync for Pi, Oh My Pi, OMO, StepCode, and Prime Agent, and the get_session_overview working status, compaction filters, and search_content query alias); the unreleased wave after it growing through 2026-12-16 (Grok CLI 2.x agent-host session imports beside the legacy Grok row, the usage-cache-backed hourly usage endpoint, Recall history search scoped to the current project, friction error groups exposed over HTTP and MCP, malformed quoted searches refused with 400, hooks pinned to the chosen binary, and the ClickHouse prepared-usage push fix); the README's Supported Agents table re-counted at 75 rows, unchanged with the Grok CLI 2.x import riding the existing Grok row; forks unchanged at 657, open issues and PRs 165 to 174, the pushed date moved to 2026-12-16.
 - 2026-12-17 - Volatile re-verification: no release after v0.52.0 with the unreleased wave growing through 2026-12-17 (the 12-16 commits: automated reviews excluded from hybrid history by default, Codex rollouts followed past compression at discovery, Copilot CLI subagent transcripts and usage separated, MCP recent reads listable by file with shared activity fields, by-machine usage exports split into one cell per session, partial remote imports reported as synced, deleted Grok sessions skipped in changed-path sync, dependency management moved to Bun; and the 12-17 commits: fx 0.0.15's v2 log format imported beside the v1 one, older messages loaded when scrolling up at the top of a long session, and SQLite search snippets bounded around the match); forks 657 to 649, open issues and PRs 174 to 159, the pushed date moved to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v0.52.0 with the unreleased wave growing through 2026-12-18 (search indexing the text inside prompt screenshots, local image storage capped, T3 Code prompt screenshots shown as images, the Branch panel removed from Activity breakdowns, and Codex Desktop offered only when installed on a Mac, beside a kit-ui digest bump); the README's Supported Agents table re-counted at 75 rows, unchanged; forks 649 to 650, open issues and PRs 159 to 160, the pushed date moved to 2026-12-18.
+- 2026-12-19 - Volatile re-verification: no release after v0.52.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-19 (the MCP recent read reporting finished parentless subagents as ended, #4126, an int64 duration overflow guard in ParseRetryAfter, #4101, identity tests over reporting-root consensus and Git remote sanitization, #4129, and kenn-io dependency and kit-ui digest bumps); forks 650 to 652, open issues and PRs 160 to 167, the pushed date moved to 2026-12-19.
 
 ## See also
 

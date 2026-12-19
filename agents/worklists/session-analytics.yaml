@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-19
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 40 most recent digest lines here (229 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | session-analytics | a release that ships to a package registry without a GitHub release tag is caught by the rotation's registry re-read, not by the releases feed and PyPI alone | agent-causality's OpenCode plugin shipped 0.1.9 to npm on 2026-11-30 with no plugin tag in the per_page=100 releases feed, and the 12-07, 12-08, 12-10, and 12-16 passes read the feed and PyPI but not the npm registry (extends the 2026-12-13 npm-without-GitHub-release ruling to the registry-side catch)"

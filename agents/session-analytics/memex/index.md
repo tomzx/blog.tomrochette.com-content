@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by an independent developer, MIT-licensed, with no cloud service in the def
 
 ## Status
 
-Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 6 open issues, pushed 2026-12-17, re-read 2026-12-17.
+Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 6 open issues, pushed 2026-12-19, re-read 2026-12-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-12 - Recorded v0.38.0 and v0.39.0 (both 2026-12-12, released without notes and described by their commits: join filters pushed down into the session catalog in `memex sql` queries, and federated SQL querying multiple Memex indexes over SSH); open issues 6 to 5, forks unchanged at 44, the pushed date moved to 2026-12-12.
 - 2026-12-15 - Volatile re-verification: no release after v0.39.0 with two unreleased default-branch fixes landing 2026-12-14 (tool_result image blocks replaced with a placeholder instead of indexing base64, #311, and release-specific bottle checksums kept out of the Homebrew patch context, #313); forks 44 to 45, open issues 5 to 6, the pushed date moved to 2026-12-14.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; recorded v0.40.0 (2026-12-17, published 02:08 UTC, released without notes and described by its commits: the two fixes the 12-15 pass recorded unreleased shipped beside the human-prompt/task/injected-context distinction #314, segment compaction with concurrent appends preserved #316, and Antigravity ACP session discovery with profile paths and resume configured #315); the README support table re-counted at nineteen engines, goose still the nineteenth row, its remote-embeddings warning in place; the Compared-to line's agentsview figure swept from 60-plus formats to 75 supported-agent rows per the sibling-count ruling; the Show HN story unchanged at 2 points and one comment; open issues unchanged at 6, forks unchanged at 45, the pushed date moved to 2026-12-17.
+- 2026-12-19 - Volatile re-verification: no release after v0.40.0 (read from the per_page=100 releases feed) with four unreleased default-branch fixes landing 2026-12-19 (package-managed installations respected with update checks disableable, #324, the TUI home activity chart hideable while keeping the timeframe filter, #323, Claude Code transcript retention explained with a warning when indexing short-lived history, #322, and hardened index recovery beside six publication protocols checked with TLC, #321); open issues unchanged at 6, forks unchanged at 45, the pushed date moved to 2026-12-19.
 
 ## See also
 

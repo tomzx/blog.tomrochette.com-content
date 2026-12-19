@@ -1,7 +1,7 @@
 ---
 title: CodexMonitor
 created: 2026-10-23
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, codex, desktop]
 readability: 3
@@ -74,6 +74,7 @@ Its dormancy is the data point: vendor surfaces absorb third-party command cente
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased, the near-twin HN thread and beta disclaimer unchanged); forks refreshed 418 to 421 and open issues 95 to 94.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased, the near-twin HN thread and beta disclaimer unchanged) and now stretching to nearly nine months, with the thesis and caution moved with it; forks 421 to 415 and open issues 94 to 93.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased); forks and open issues unchanged at 415 and 93.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased) and open issues unchanged at 93 on the repos endpoint.
 
 ## See also
 

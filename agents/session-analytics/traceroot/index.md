@@ -1,7 +1,7 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Deployment is traceroot Cloud or a self-hosted instance through docker-compose, 
 
 ## Status
 
-Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 515 forks, and 530 open issues beside 605 open pull requests as of 2026-12-18, with the repos endpoint's 1,135 being the sum of the two, pushed 2026-12-18, latest release v1.3.17 on 2026-12-15 after v1.3.16 on 2026-12-12 and v1.3.15 on 2026-12-08.
+Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 523 forks, and 548 open issues beside 643 open pull requests as of 2026-12-19, with the repos endpoint's 1,191 being the sum of the two, pushed 2026-12-19, latest release v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&theme=dark&legend=top-left" />
@@ -46,7 +46,7 @@ The Show HN of 2025-08-01 reached 40 points and 5 comments, and the launch came 
 - The detector and dataset-eval overlap with langfuse and phoenix is direct: those established evaluation tools already pair tracing with evals, so traceroot's margin rests on the signals agent that proposes fixes, an autonomy step the others do not take.
 - The launch thread's skeptics named the two open questions: tight coupling to OpenAI at launch (BYOM was requested) and whether Claude Code pointed at Datadog or New Relic through MCP already covers the debugging loop.
 - Open-core with a real boundary: the `ee/` directories carry an Enterprise License GitHub cannot assert (NOASSERTION), and the cloud Free tier's 15-day retention and 50,000-event lifetime cap steer production use to the paid plans.
-- The issue tracker is heavy: 530 open issues beside 605 open pull requests, so bug reports and feature asks outrun the small team shipping them.
+- The issue tracker is heavy: 548 open issues beside 643 open pull requests, so bug reports and feature asks outrun the small team shipping them.
 
 ## Pricing
 
@@ -74,6 +74,7 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 
 - 2026-12-17 - Created from the evaluation-review flag-routing of the anhermon/awesome-agent-observability addition, admitted above the 751-star zero-coverage band on its 40-point Show HN, its YC-backed open-core release line, and the eval overlap flagged under the category's open coverage question; eight fetched sources.
 - 2026-12-18 - Volatile re-verification: no release after v1.3.17 (read from the per_page=100 releases feed), with redaction fixes landing unreleased on 2026-12-18 (Compose usernames preserved and database link passwords masked, Authorization headers matched in linear time, encoded delimiters covered in tests) beside read-only key creation and credential-redaction coverage merges; forks 507 to 515, open issues 511 to 530 beside open pull requests 588 to 605 (the repos endpoint's 1,135 the sum of the two), the pushed date moved to 2026-12-18.
+- 2026-12-19 - Recorded v1.3.18 (2026-12-19, published 01:17 UTC after the morning pass: projects creating read-only API keys, a read key calling reads and taking 403 on every write, credentials in a newly stored trace rewritten to [REDACTED] before the row is written, and a Loop's signals able to run the same root cause analysis as a detector's with new Loops starting on Manual); forks 515 to 523, open issues 530 to 548 beside open pull requests 605 to 643 (the repos endpoint's 1,191 the sum of the two), the pushed date moved to 2026-12-19.
 
 ## See also
 
