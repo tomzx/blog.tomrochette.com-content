@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by the Astro Technology Company team under Fred Schott, acquired by Cloudfl
 
 ## Status
 
-Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, then 4 open issues and PRs by the repository API (1 issue only by the search API) as of 2026-12-09 and 0 by both APIs as of 2026-12-11, created 2026-02-07, 1,154 commits as of 2026-12-11.
+Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, then 4 open issues and PRs by the repository API (1 issue only by the search API) as of 2026-12-09 and 0 by both APIs as of 2026-12-11, then 2 by the repository API as of 2026-12-16 and 3 by both APIs as of 2026-12-19, created 2026-02-07, 1,154 commits as of 2026-12-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=withastro/flue&type=date&theme=dark&legend=top-left" />
@@ -36,6 +36,7 @@ Flue 2.0 (2026-07-31) is the first stable release after a ground-up hooks rewrit
 A 3.0 beta line opened on main: v3.0.0-beta.1 tagged 2026-12-08, v3.0.0-beta.2 on 2026-12-09, v3.0.0-beta.3 on 2026-12-10, and v3.0.0-beta.4 on 2026-12-11, npm's `next` dist-tag carrying 3.0.0-beta.4 while `latest` holds at 2.3.1, and no 3.0.0 release object published as of 2026-12-16, so the GitHub releases latest still holds at @flue/cli@2.2.2.
 The beta.4 cut carries a runtime fix refusing oversized records on the Cloudflare binding with base validation beside it.
 The beta train carries a migration note that reply.data values are no longer arrays, runtime fixes for the unknown-provider hint under `flue run`, terminating tools' data parts in reply.data, and Gemini tool-call thought signatures on the Cloudflare binding, and development moved fully into the public repository with releases published from GitHub Actions under npm trusted publishing; beta.3 passes the Agents SDK's Pi tracing through to PiHarness on the Cloudflare binding, with CI forwarding main pushes and release tags to the Waffle factory behind a full check bar a release must pass.
+Main added two commits after the beta.4 cut: the docs stating where state setters and data writers work (2026-12-17), and the Cloudflare adapter moved to agents 0.37 and Pi 1.10.0 (2026-12-18), with the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2) and the repository pushed 2026-12-18.
 **The single-author concentration is stark, about 98 percent of commits, and the API was rebuilt within six months of going public.**
 
 ## Strengths
@@ -89,6 +90,7 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-12-11 - Volatile refresh: the beta train advanced with v3.0.0-beta.3 (2026-12-10, the Agents SDK's Pi tracing passed through to PiHarness on the Cloudflare binding) tagged and on npm's next dist-tag with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2, CI forwarding main pushes and release tags to the Waffle factory behind a pre-publish check bar, and open issues and PRs moving from 4 (1 by the search API) to 0 by both APIs as of 2026-12-11, the star figure untouched per the exemption.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage answering 403 to scripted fetches while the article body reads through the text path, as recorded 2026-11-29), the beta train advanced with v3.0.0-beta.4 (2026-12-11, a runtime fix refusing oversized records on the Cloudflare binding) on npm's next dist-tag with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2, and open issues and PRs at 2 by the repository API as of 2026-12-16, the star figure untouched per the exemption.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2, tags at v2.3.1) with no main push past 2026-12-11, and open issues and PRs moving from 2 to 3 by the repository API as of 2026-12-17, the star figure untouched per the exemption.
+- 2026-12-19 - Volatile refresh: main's two commits since the beta.4 cut (the docs on where state setters and data writers work, the Cloudflare adapter moved to agents 0.37 and Pi 1.10.0) with the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2), open issues and PRs holding at 3 by both APIs as of 2026-12-19, with the repository pushed 2026-12-18, the star figure untouched per the exemption.
 
 ## See also
 

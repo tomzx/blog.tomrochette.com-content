@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-19
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -23,7 +23,7 @@ This is a research artifact with a release train of daily `v0.1.0-dev` prereleas
 
 ## Status
 
-Young, institutional, and quiet in public: 400 stars, pushed 2026-12-18, created 2026-08-27.
+Young, institutional, and quiet in public: 400 stars, pushed 2026-12-19, created 2026-08-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&theme=dark&legend=top-left" />
@@ -40,6 +40,7 @@ The train ran on through 2026-12-14: the reference-time plan recorded in docs ac
 The train ran on through 2026-12-15: the time ABI reached its reference-time mode end to end (microVMs running in the time ABI's reference-time mode with the guest's time ABI on the reference TSC page, the plan's phases 6 through 8 recorded, OpenVMM pinning reference-time verification and page invalidation, and the verification mapped in the OpenVMM roadmap doc), a guest kernel crash now ends the VM, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-15 06:52 UTC, still no stable release, and the repository pushed 2026-12-15.
 The train ran on through 2026-12-17: the reference-time plan's phase 9 recorded (a script restoring a microVM at another TSC rate with its validation recorded), the downtime machinery's removal pinned in OpenVMM and mapped in the roadmap doc, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-17 01:18 UTC, still no stable release, and the repository pushed 2026-12-17.
 The train ran on through 2026-12-18: the OpenVMM pin rebased onto microVM v11.0, reorganized onto upstream main, with the reorganization's formats described in docs and the roadmap mapped onto it, the reference-time plan's stage 4 recorded, and device-io benchmark attempts given 90 seconds for their unmeasured work, with the newest dev prerelease cut 2026-12-18 06:52 UTC, still no stable release, and the repository pushed 2026-12-18.
+The train ran on through 2026-12-19: the time ABI's design dropping the snapshot's saved rates with the drop pinned in OpenVMM and mapped in the roadmap doc, the restore packet CLI fix pinned and mapped in the roadmap doc, a guest time daemon-loop test, the S04 item withdrawn from the OpenVMM upstream plan with S03 and S09 moved to its fixes wave, the perf gate allowing a regression exactly at its thresholds, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-19 06:07 UTC, still no stable release, and the repository pushed 2026-12-19.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -101,6 +102,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-15 - Volatile refresh: the train ran on through 2026-12-15 (the time ABI's reference-time mode reached end to end on the reference TSC page with the plan's phases 6 through 8 recorded and OpenVMM pinning reference-time verification and page invalidation, a guest kernel crash ending the VM, and refreshed performance baselines) with the newest dev prerelease cut 2026-12-15 06:52 UTC, still no stable release, and the repository pushed 2026-12-15.
 - 2026-12-17 - Volatile refresh: the train ran on through 2026-12-17 (the reference-time plan's phase 9 recorded with a restore-at-another-TSC-rate script, the downtime machinery's removal pinned in OpenVMM and mapped in the roadmap doc, and refreshed baselines) with the newest dev prerelease cut 2026-12-17 01:18 UTC, still no stable release, and the repository pushed 2026-12-17.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the design and non-goals documents, the benchmarks record, the HN item, and the star-history charts), the train recorded through 2026-12-18 with the OpenVMM pin rebased onto microVM v11.0 reorganized onto upstream main, the reference-time plan's stage 4 recorded, and the newest dev prerelease cut 2026-12-18 06:52 UTC, still no stable release, with the repository pushed 2026-12-18.
+- 2026-12-19 - Volatile refresh: the train ran on through 2026-12-19 (the time ABI's design dropping the snapshot's saved rates with the drop pinned in OpenVMM and mapped in the roadmap doc, the restore packet CLI fix pinned and mapped, a guest time daemon-loop test, the S04 item withdrawn from the OpenVMM upstream plan with S03 and S09 moved to its fixes wave, and refreshed baselines) with the newest dev prerelease cut 2026-12-19 06:07 UTC, still no stable release, and the repository pushed 2026-12-19.
 
 ## See also
 
