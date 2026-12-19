@@ -1,7 +1,7 @@
 ---
 title: LongHorizon-Harness
 created: 2026-10-13
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, harness, computer-use, long-horizon, meta-harness]
 readability: 3
@@ -79,6 +79,7 @@ Not for production daily driving while the cadence question stays open after the
 - 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): re-read every annotation against its page, repointing the per-round budgets and 25-round cap to the README's role table and the root-privilege disclosure to the website's gray reference rows (the Hugging Face page carries the abstract and comments, not the full text the old annotation claimed), refreshing the rolling-month PyPI read to 308 and the organization's public repositories to 57, and re-checking the HN record (the two other 1-point long-horizon matches are gantree and bytedance/deer-flow, not this project).
 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live except the four api.github.com references, re-read through the authenticated API): the Cautions commit train corrected for the December 1 commit the pushed-date already carried, with the commits API added as the train's reference, the release record re-read at v0.1.8 (published 2026-10-21) still the newest, and the pypistats rolling month re-read at 265 (the rolling-window swing continuing), against the GitHub API and pypistats.
+- 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the README role-table budgets, the arXiv v2 abstract figures, the website's root-privilege disclosure and DreamX footer, the organization's 57 public repositories, and the 1-point Hacker News record re-confirmed, and the rolling-month PyPI read at 249, against the GitHub API, pypistats, and the cited pages.
 
 ## See also
 
@@ -98,5 +99,5 @@ Not for production daily driving while the cadence question stays open after the
 - https://arxiv.org/abs/2608.01964 - the paper abstract: MEA formalization, headline benchmark numbers, and dates (v1 submitted August 3, 2026; v2 revised November 27, 2026)
 - https://huggingface.co/papers/2608.01964 - the paper's Hugging Face page: the abstract with its GitHub and website links, the Alibaba Group author affiliation, and the community comment record
 - https://api.github.com/orgs/AMAP-ML - the publishing organization: display name DreamX, 57 public repositories (as of 2026-12-09)
-- https://pypistats.org/api/packages/lh-harness/recent - the last-month downloads figure, read 265 on 2026-12-13 (308 as of 2026-12-09, 529 on 2026-11-20, 1,048 on 2026-10-30 and 2026-11-07)
+- https://pypistats.org/api/packages/lh-harness/recent - the last-month downloads figure, read 249 on 2026-12-19 (265 on 2026-12-13, 308 as of 2026-12-09, 529 on 2026-11-20, 1,048 on 2026-10-30 and 2026-11-07)
 - https://hn.algolia.com/api/v1/search?query=%22long-horizon%22%20harness&hitsPerPage=8 - the thin independent-discussion record: one 1-point story, no comment thread

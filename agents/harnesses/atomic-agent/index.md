@@ -1,7 +1,7 @@
 ---
 title: Atomic Agent
 created: 2026-10-10
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, local-first, llama-cpp, open-source]
 readability: 3
@@ -18,7 +18,7 @@ Atomic Agent is an MIT local-first agent (TUI, CLI, and a Tauri desktop shell) t
 
 A developer-preview Node.js/TypeScript agent installed by curl script with self-update and a documented uninstall flow, released under MIT (v0.6.7 on 2026-10-07, plus a first desktop-v0.0.1 Tauri build the same day).
 One inference produces a JSON array of tool calls (grammar-constrained on a local llama-server), independent reads run in parallel, risky actions ask first, and long jobs continue past 25-step checkpoints to a 1,000-step or 2-hour ceiling.
-The maker maintains a TurboQuant llama.cpp fork (claimed up to roughly 6.4x KV-cache compression and 30-50% throughput gains from speculative decoding) and a managed mode that downloads and runs the backend for you.
+The maker maintains a TurboQuant llama.cpp fork (claiming up to roughly 6.4x KV-cache compression versus F16; the README dropped the 30-50 percent throughput-gain-from-speculative-decoding figure it carried when this note was written, per the 2026-12-19 re-read) and a managed mode that downloads and runs the backend for you.
 Surfaces go beyond the terminal: an HTTP API whose `/v1/chat/completions` maps one request to one full macro-turn, a Tauri sidecar for embedding, Telegram and Discord bots with approval buttons, and Fusion mode where one model plans and a pool of throwaway workers executes via `fusion.delegate` (workers cannot delegate, reach you, schedule tasks, or write memory).
 It imports skills, memory, sessions, and (opt-in) keys from Claude Code, Codex, Pi, Oh My Pi, Hermes, and OpenClaw.
 
@@ -86,6 +86,7 @@ Not for anyone needing a stable API contract today (developer preview), and not 
 - 2026-12-09 - Recorded the v0.12.0 release (published December 8, with desktop-v0.0.14): engine installs that failed with a 404 fixed, Qwen 4 readiness, a version switcher for regenerated answers, new installs starting on a small local model, more hostile-repo and hostile-page guard bypasses closed, Ctrl+C during a reply asking first, and mid-turn model or provider switches applying from the next message; refreshed the push date to 2026-12-08, against the GitHub releases API.
 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live, the two api.github.com references re-read through the authenticated API): leveled the Status push claim to 2026-12-09 (the 2026-12-08 reading predating the day's final push), swept the releases reference annotation from its stale v0.8.0 head to the v0.12.0 train Status already carried, and re-ran the HN community-footprint search (27 hits, all other Atomic Agents projects, none this one), against the GitHub API and the Algolia API.
+- 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the release record re-read at v0.12.0 and desktop-v0.0.14 (published December 8) still the newest with the pushed date still 2026-12-18, the GAIA experiment figures (69.8 percent at 37/53, the 52.8 and 45.3 scaling rows), the site's Inception disclosure, and the no-HN-thread search re-confirmed, and the README's TurboQuant claims corrected for the dropped 30-50 percent throughput-gain figure, against the GitHub API and the cited pages.
 
 ## See also
 

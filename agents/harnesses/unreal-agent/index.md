@@ -1,7 +1,7 @@
 ---
 title: Unreal Agent
 created: 2026-09-25
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, harness, coding-agent, go, async, llm=glm-5.4]
 readability: 3
@@ -78,6 +78,7 @@ The plain summary is that its one claim, async tool calls cut harness token over
 - 2026-11-29 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog, company site, the cited HarnessTax study, and the launch thread (247 points as of 2026-11-29) re-confirmed unchanged, with the default branch quiet since 2026-10-06, v0.3.1 still the newest release, and the repository-level pushed date at 2026-11-01 on side branches.
 - 2026-12-08 - Refreshed the repository-level pushed date to 2026-12-07 (side branches; the default branch's last commit is still October 6, 2026), with v0.3.1 still the newest release.
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0), the company backing line, the cited HarnessTax study, and the launch thread (247 points as of 2026-12-12) all re-confirmed, with the default branch quiet since 2026-10-06, four releases over five tags with v0.3.1 still the newest, and the repository-level pushed date still 2026-12-07 on side branches, against the GitHub API.
+- 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, the cited HarnessTax study, and the launch thread (still 247 points) all re-confirmed, with the default branch quiet since 2026-10-06, four releases over five tags with v0.3.1 still the newest, and the repository-level pushed date still 2026-12-07 on side branches, against the GitHub API.
 
 ## See also
 

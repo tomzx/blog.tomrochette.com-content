@@ -1,7 +1,7 @@
 ---
 title: Command Code
 created: 2026-10-05
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, open-models, personalization, closed-source, llm=glm-5.4]
 readability: 3
@@ -20,12 +20,12 @@ An npm-distributed CLI (`command-code`) plus a desktop app for macOS, Linux, and
 The signature mechanism is taste-1: interaction signals distill into project-level skills and personal memory, stored as human-readable markdown under `.commandcode/taste/`, and shareable across a team with `npx taste push` and `pull`.
 The surface is complete for a young tool: `/skills`, `/commands`, `/mcp` servers, custom `/agents`, persistent `/memory`, plugins, session sharing, and ACP support so Zed-class editors can host it (`cmd acp`, shipped in v1.74.0).
 Model access is the actual pitch: a vendor roster spanning Anthropic, OpenAI, Google, xAI, DeepSeek, Qwen, Kimi, GLM, and MiniMax, sold through credit bundles with per-model allowances and deal multipliers, with free stealth-preview models on every plan.
-The company raised a $5 million seed led by Tom Preston-Werner, with Amjad Masad and Luca Maestri among the angels, and previously ran Langbase, which Tech Stackups reports processed about 1.2 billion agent runs per month.
+The company raised a $5 million seed led by Tom Preston-Werner, with Amjad Masad and Luca Maestri among the angels, per the Tech Stackups comparison, which is now that raise's only live source (the company's own home page no longer names it, 2026-12-19 re-read), and previously ran Langbase, which Tech Stackups reports processed about 1.2 billion agent runs per month.
 
 ## Status
 
 **Active and fast-growing in distribution, with an evidence base that is mostly the vendor's own.**
-The npm package's latest build is 1.96.1 (published December 8, 2026, after 1.96.0 on December 7, 1.95.0 on December 4, 1.94.0 on December 2, and 1.93.6 on November 30, taking 1.93.5 from November 27 through five more builds), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 270,602 downloads in the month of November 9 to December 9 (as of 2026-12-09, read through a dated-range query).
+The npm package's latest build is 1.100.1 (published December 19, 2026, after 1.100.0 and 1.99.1 on December 18, 1.99.0 and 1.98.1 on December 17, 1.98.0 and 1.97.0 on December 16, 1.96.3 on December 15, and 1.96.2 on December 14, taking 1.96.1 from December 8 through nine more builds), the site's changelog counter still reading 468 releases as of 2026-11-07 while npm kept publishing, and the package did 270,823 downloads in the month of November 19 to December 18 (as of 2026-12-19, read through a dated-range query).
 The `CommandCodeAI/command-code` repository has 4,132 stars as of 2026-10-15 (GitHub API) but hosts issues only: no source, no license, the client is closed.
 
 <picture>
@@ -34,7 +34,7 @@ The `CommandCodeAI/command-code` repository has 4,132 stars as of 2026-10-15 (Gi
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=CommandCodeAI/command-code&type=date&legend=top-left" />
 </picture>
 
-The first public release dates to about May 2026 (a 3-point Show HN on May 6), and the GOAT plan announcement drew 6 points in August; the site claims 100,000-plus developers and 40,000-plus paying customers, numbers I cannot verify from anywhere independent.
+The first public release dates to about May 2026 (a 3-point Show HN on May 6), and the GOAT plan announcement drew 6 points in August; the site's home page claimed 100,000-plus developers and 40,000-plus paying customers when this note was written and carried neither claim on the 2026-12-19 re-read, numbers I could never verify from anywhere independent.
 I treat the install count as the one solid signal and the discussion vacuum as a warning: a genuinely adopted tool usually leaves more community trace than this.
 
 ## Strengths
@@ -99,6 +99,8 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live): npm latest re-read at 1.96.1 (published December 8) still the newest build, the monthly window re-read at 282,622 (range-recalc drift, the as-of standing), every pricing figure and credit grant re-read unchanged, and the 1.79.2 changelog entries and the 48-hour launch-issue record re-read in raw HTML the text extractor drops, against the registry, the downloads API, the pricing, changelog, and comparison pages.
 
+- 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.100.1 (published December 19) after 1.96.2 through 1.100.0 on December 14-18, refreshed the monthly download window to 270,823 (November 19 to December 18, range query), re-read every pricing figure and credit grant unchanged, re-read the 1.79.2 changelog entries in the raw payload with the 468 counter still absent from it, and recorded the home page no longer carrying the $5 million seed line or the 100,000/40,000 adoption claims it named at creation (the seed facts now resting on the Tech Stackups comparison), against the registry, the downloads API, the pricing and changelog pages, and the Algolia API.
+
 ## See also
 
 - [Kimi Code](../kimi-code/index.md) - the open-source challenger-model harness it competes with on price
@@ -108,12 +110,12 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 
 ## References
 
-- https://commandcode.ai/ - product surface, taste-1 claims, company positioning, and the $5M seed line (fetched 2026-10-05)
-- https://commandcode.ai/pricing - plan ladder, credits, Provider API plan, and Teams pricing, as of 2026-10-30 (GOAT and Pro credit grants raised)
-- https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model (both re-read in the page's raw payload 2026-12-13, the counter not present in the payload so its dated reads stand)
-- https://registry.npmjs.org/command-code - latest build 1.96.1 published 2026-12-08, package created 2025-08-07 (verified via the registry API, most recently 2026-12-09)
-- https://api.npmjs.org/downloads/point/2026-11-09:2026-12-09/command-code - 270,602 downloads, window November 9 to December 9, as of 2026-12-09 (range query)
+- https://commandcode.ai/ - product surface, taste-1 claims, and company positioning; the $5M seed line and the 100,000/40,000 adoption claims it carried on 2026-10-05 are absent from the page and its raw payload on the 2026-12-19 re-read
+- https://commandcode.ai/pricing - plan ladder, credits, Provider API plan, and Teams pricing, as of 2026-10-30 (GOAT and Pro credit grants raised; re-read 2026-12-19, figures unchanged)
+- https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model (re-read in the page's raw payload 2026-12-13 and 2026-12-19, the counter not present in the payload so its dated reads stand)
+- https://registry.npmjs.org/command-code - latest build 1.100.1 published 2026-12-19, package created 2025-08-07 (verified via the registry API, most recently 2026-12-19)
+- https://api.npmjs.org/downloads/point/2026-11-19:2026-12-18/command-code - 270,823 downloads, window November 19 to December 18, as of 2026-12-19 (range query; the cited November 9 to December 9 window re-read 282,622 the same day, range-recalc drift on the 2026-12-09 figure)
 - https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source and no LICENSE file (re-checked 2026-12-01), as of 2026-10-13 (verified via the GitHub API) <!-- preflight-license: unknown -->
-- https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (fetched 2026-10-05)
+- https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (re-read 2026-12-19 with the Preston-Werner seed figures, the 25-issues 48-hour record, and the Langbase history standing; now the seed line's only live source)
 - https://hn.algolia.com/api/v1/items/48031887 - the May 6, 2026 Show HN, 3 points (verified via the Algolia API)
 - https://hn.algolia.com/api/v1/items/49188656 - the August 5, 2026 GOAT-plan Show HN, 6 points
