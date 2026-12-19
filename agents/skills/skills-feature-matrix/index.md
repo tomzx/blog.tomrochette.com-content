@@ -1,7 +1,7 @@
 ---
 title: "Skills Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, skills, agent-extensions]
 readability: 3
@@ -55,7 +55,7 @@ The permissions row tells the story: SkillMD's published verdicts stopped advert
 The standard needs no registry at all, skills.sh won the distribution slot by wrapping git and symlinking into 78 harnesses, its leaderboard counts opt-out CLI telemetry rather than ratings, one company controls the ranking surface of a nominally open ecosystem, which is the cell I would watch, and skills.md is the counter-model where the artifact never arrives as a git checkout, it executes on the vendor's servers.
 
 **The Agent-Native column is the first pack in the matrix, and it reads differently from the nine infrastructure columns and from the two content columns that joined after it: it consumes the spec's portable core, adds no enforcement of its own, and its pull is toward Builder.io's own stack, the hosted Dispatch MCP endpoint and the hosted plans app its flagship skills default to.**
-The cell to watch is stewardship: the pack has grown to 26 skills (the 11-15 remix addition, after the 10-28 efficient-orchestrator addition with two helpers converted to explicit-only aliases) with an experimental factory family, the catalog ships an MIT LICENSE file and the framework's license signal healed on 2026-10-20 (root LICENSE file restored, package.json back to MIT, GitHub detection agreeing, catalog 4.6k and framework 7.1k stars, npm now 0.4.28 as of 2026-12-16), and there is still no independent coverage as of 2026-12-16, so the pack is one company's opinion on a multiple-releases-a-day cadence.
+The cell to watch is stewardship: the pack has grown to 30 skills (the 12-18 sync of the four an-mod skills, #136, after the 11-15 remix addition and the 10-28 efficient-orchestrator addition with two helpers converted to explicit-only aliases) with an experimental factory family, the catalog ships an MIT LICENSE file and the framework's license signal healed on 2026-10-20 (root LICENSE file restored, package.json back to MIT, GitHub detection agreeing, catalog 4.6k and framework 7.1k stars, npm now 0.4.31 as of 2026-12-19), and there is still no independent coverage as of 2026-12-16, so the pack is one company's opinion on a multiple-releases-a-day cadence.
 
 **Fourteen of the fifteen columns cost nothing outright, and the missing row is still versioning.**
 skills.md is the first paid column (Pro $12 per month with 1,500 credits bundled, repriced from $10 on 2026-10-17, plus per-run credits), Snyk's scanner is free on a Snyk account with the enterprise Evo fleet reporting paid, the spec has no version or dependency story, OpenCode has none, Anthropic versions only through its Skills API, and pinning is left to git discipline or third parties like Skilleton.
@@ -131,6 +131,7 @@ skills.md is the first paid column (Pro $12 per month with 1,500 credits bundled
 - 2026-12-16 - Volatile refresh: the SkillSpector Distribution cell moved to PyPI 2.14.0 (2026-12-15, the registry publishing the GitHub release the same evening) and its Runtimes cell's CodeRabbit pin moved to v2.13.7 (the vendor guide's 2026-12-15 move the cell had left behind), the Agent Plugins Frontmatter cell carries v1.1.0's thirteen-field manifest (published 2026-12-16), the skills-sh install-target cells and prose moved from 85 to 80 (the v1.11.0 agent table recounting at 72 rows naming 80), and the Agent-Native npm figure in prose moved to 0.4.28 (published 2026-12-15); no membership change.
 
 - 2026-12-18 - Volatile refresh: the skills.sh install-target cell and comparison prose moved from 80 to 78 (the CLI's agent table regrouped to 29 rows naming 78 `--agent` targets by the 12-17 universal-path move, its README headline now reading 74 more and agreeing with the table); no membership change.
+- 2026-12-19 - Volatile refresh: the reading prose's Agent-Native pack figure moved to 30 skills (the pack's 2026-12-18 push #136 syncing the four an-mod skills from the framework) and its npm figure to 0.4.31 as of 2026-12-19; no membership change.
 
 ## See also
 
