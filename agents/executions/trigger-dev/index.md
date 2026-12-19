@@ -1,7 +1,7 @@
 ---
 title: Trigger.dev
 created: 2026-10-10
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, scheduling, durable-execution, workflow-automation]
 readability: 3
@@ -20,12 +20,12 @@ Trigger.dev is an Apache-2.0 developer platform where you write agent and workfl
 You write tasks in a `trigger` folder of your codebase, deploy them with the CLI, and Trigger.dev runs them with no timeouts, automatic retries, queues, and per-run observability.
 Triggering comes from your backend code (`tasks.trigger()`), from other tasks (`triggerAndWait`), from batches of up to 1,000 runs, from durable cron schedules with IANA timezones, and, since 2026-10-26, from inbound webhooks in public beta.
 The agents story is code, not canvas: documented guides cover the Vercel AI SDK and the Claude Agent SDK, and chat agents stream to your frontend with human-in-the-loop tool approvals.
-It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.9 (December 16), whose preview sandboxes can be kept running and driven (define one with `sandboxes.define()`, start it with `sandboxes.create()`, then run shell commands, read and write files, and call typed commands on the same machine, with an idle sandbox suspending until the next call and command access behind a secret key or a `write:sandboxes` scope), and which stops the Vercel integration from setting or replacing `TRIGGER_SECRET_KEY`, a breaking change (connecting an app, rotating a key, or changing the Staging mapping now means setting a scoped API key in the matching Vercel environment and redeploying).
+It is built by API Hero Ltd (YC W23), deploys to Trigger.dev Cloud or self-hosted containers (a webapp plus a worker), and the current version is v4.9.10 (December 18), whose preview sandboxes can be kept running and driven (define one with `sandboxes.define()`, start it with `sandboxes.create()`, then run shell commands, read and write files, and call typed commands on the same machine, with an idle sandbox suspending until the next call and command access behind a secret key or a `write:sandboxes` scope), and which stops the Vercel integration from setting or replacing `TRIGGER_SECRET_KEY`, a breaking change (connecting an app, rotating a key, or changing the Staging mapping now means setting a scoped API key in the matching Vercel environment and redeploying).
 
 ## Status
 
 **Active and mature, on its fourth major version.**
-16,532 stars as of 2026-10-13 and 1,574 forks as of 2026-12-17, pushed 2026-12-16, with the repository created 2022-11-30.
+16,532 stars as of 2026-10-13 and 1,577 forks as of 2026-12-19, pushed 2026-12-18, with the repository created 2022-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=triggerdotdev/trigger.dev&type=date&theme=dark&legend=top-left" />
@@ -107,6 +107,7 @@ My disagreeable claim: calling Trigger.dev open source and self-hostable is only
 
 - 2026-12-16 - Recorded v4.9.8 (2026-12-15, published after the 2026-12-15 re-verification), moving the current-version claim from v4.9.7 (December 11): the CLI MCP server's tools now state whether they only read, can change or remove things, and reach outside the platform, `trigger build` bundles and indexes tasks like deploy without logging in so CI can check a branch builds without a deploy credential (with `--image` building the deploy image locally), `trigger deploy` reads only the environment variables available in builds and stops with the server's error instead of building without them, `envvars.create()`, `update()`, and `upload()` accept an availability of runs and builds, worker snapshots carry the runnerId of the runner an attempt started for, and webhook setup prompts point agents to `webhooks set-secret` and `generate-secret` so the signing secret never enters the agent's context; the counters refreshed (1,571 to 1,572 forks, pushed 2026-12-16).
 - 2026-12-17 - Recorded v4.9.9 (2026-12-16, published after the 2026-12-16 pass), moving the current-version claim from v4.9.7 (December 11), which the 2026-12-16 bullet had claimed moved to v4.9.8 while the What-it-is sentence stayed on v4.9.7 (the 2026-12-04 rivet-agents defect class, a Changes claim its prose did not carry): v4.9.9 opens the preview sandbox surface (`sandboxes.define()` and `sandboxes.create()`, shell commands, file reads and writes, typed commands, output streaming, idle suspension, the `write:sandboxes` scope) and breaks the Vercel integration's key handling (`TRIGGER_SECRET_KEY` no longer set or replaced), recorded in the cautions; the counters refreshed (1,572 to 1,574 forks, pushed 2026-12-16).
+- 2026-12-19 - Recorded v4.9.10 (2026-12-18), moving the current-version claim from v4.9.9 (December 16): a security fix whose tasks deployed with `node-26` now run Node.js 26.15.1, which fixes the critical Node.js `JSON.parse()` vulnerability; the counters refreshed (1,574 to 1,577 forks, pushed 2026-12-18).
 ## See also
 
 - [n8n](../n8n/index.md) - the visual-canvas execution platform
