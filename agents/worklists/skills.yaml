@@ -5,9 +5,9 @@ mapped_sources:
   - repo: VoltAgent/awesome-agent-skills
     last_checked: 2026-12-18
   - repo: ComposioHQ/awesome-claude-skills
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
   - repo: VoltAgent/awesome-claude-code-subagents
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 governing_questions:
   - id: q11
     summary: do the skills-scale records change the pack policy
