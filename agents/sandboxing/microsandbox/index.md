@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-19
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -25,7 +25,7 @@ The project carries a Y Combinator badge and has moved organizations more than o
 
 ## Status
 
-Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), 192 as of 2026-12-18 (114 issues only by the search API), pushed 2026-12-18, created 2024-10-03.
+Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), 192 as of 2026-12-18 (114 issues only by the search API), 201 as of 2026-12-19 (115 issues only by the search API), pushed 2026-12-19, created 2024-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -47,6 +47,7 @@ v0.9.0-rc.1 then gained a published prerelease object on 2026-12-07 and the v0.9
 The unreleased batch ran on through 2026-12-15: Sandboxfile supporting secret store references, digest-pinned image references resolved from the local cache, transient registry failures retried, the SDK's tokio signal handlers moved to an alternate signal stack, full filesystem metadata exposed in the Go SDK, empty bind sources and failed-chdir pty execs rejected, and a zero database connection pool size refused, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, and the repository pushed 2026-12-15.
 The unreleased batch ran on through 2026-12-17: sandbox-wide secret passthrough exposed in the SDK, host secret-store administration added to the Go SDK, TCP_NODELAY and 64 KiB frames enabled on the cloud agent WebSocket, and overflowing m/h durations rejected instead of wrapped, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 178 to 199 (114 issues only by the search API), and the repository pushed 2026-12-17.
 The unreleased batch ran on through 2026-12-18 with the version on main bumped to 0.8.6 (2026-12-18) and no v0.8.6 tag or release object cut behind it: a dangling-only image prune mode, msb load temp files cleaned up on interrupt, CLI metrics and logs panic fixes covering negative intervals, non-ASCII relative times, and overflowing values, agentd preserving filesystem bulk-write errors on trailing input, and the curve25519-dalek and serde_json RustSec advisories resolved, with the releases and tag lists re-read holding v0.8.5 as the newest release and no v0.9.0-rc.3 tag, and the repository pushed 2026-12-18.
+v0.8.6 then published on 2026-12-18 23:52 UTC, shipping that batch (snapshot groups on remote contexts, run and restore --stream with the active status command and the SFTP home cwd, the dangling-only image prune mode, the msb load temp-file cleanup on interrupt, the CLI metrics and logs panic fixes, the agentd bulk-write error preservation, the curve25519-dalek and serde_json RustSec resolutions, and the published libkrun 0.1.48), and v0.8.7 followed on 2026-12-19 07:31 UTC as the newest release: image prune taking flat rootfs artifacts and isolated cache directories, and the SDK's pooled exec connection released immediately on terminal exit, with the tag list still holding no v0.9.0-rc.3 as of 2026-12-19, open issues and PRs at 201 (115 issues only by the search API), and the repository pushed 2026-12-19.
 **Its Show HN of 2025-05-30 drew 402 points, the largest community thread of any member of this category, while a June 2026 resubmission drew 3 points, so the launch was a 2025 event and the current proof of life is the release train, not public debate.**
 
 ## Strengths
@@ -120,6 +121,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-15 - Volatile refresh: the unreleased batch ran on through 2026-12-15 (Sandboxfile secret store references, digest-pinned image references from the local cache, registry retry, the SDK's alternate signal stack for tokio signal handlers, Go SDK full filesystem metadata, and the empty-bind-source, failed-chdir pty, and zero-pool-size rejections), the releases and tag lists re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 193 to 178 (106 issues only by the search API), and the repository pushed 2026-12-15.
 - 2026-12-17 - Volatile refresh: the unreleased batch ran on through 2026-12-17 (SDK-wide secret passthrough, Go SDK host secret-store administration, TCP_NODELAY and 64 KiB frames on the cloud agent WebSocket, and the overflowing-duration rejection), the releases and tag lists re-read with v0.8.5 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 178 to 199 (114 issues only by the search API), and the repository pushed 2026-12-17.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the docs root, cloud overview, and pricing pages, the HN items, and the star-history charts), the cloud pricing page re-read with every rate unchanged under Shared and Performance compute-type labels (the $0.048 tier recorded as Standard on 2026-11-25), and the unreleased batch recorded through 2026-12-18 with the version on main bumped to 0.8.6 and no v0.8.6 tag or release object and no v0.9.0-rc.3 tag, v0.8.5 still the newest release, open issues and PRs moving from 199 to 192 (114 issues only by the search API, unchanged), with the repository pushed 2026-12-18.
+- 2026-12-19 - Recorded v0.8.6 (published 2026-12-18 23:52 UTC, the 0.8.5-post train) and v0.8.7 (published 2026-12-19 07:31 UTC, flat-rootfs and isolated-cache pruning and the pooled exec connection freed on terminal exit) as the newest release, still no v0.9.0-rc.3 tag, open issues and PRs moving from 192 to 201 (115 issues only by the search API), with the repository pushed 2026-12-19.
 
 ## See also
 

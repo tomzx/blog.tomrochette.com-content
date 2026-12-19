@@ -1,7 +1,7 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2026-12-14
+updated: 2026-12-19
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
@@ -36,8 +36,8 @@ Star-heavy and development-light: 4.1k stars and about 36 contributors as of 202
 The Show HN launch on 2025-06-05 drew 82 points, the category's mid-sized launch.
 The release train stopped at v0.4.2 on 2025-08-19, and no release has followed in the nearly sixteen months since.
 2026 brought three commit days: one in February, one in June, and an August 11-12 burst of seven commits that shipped a path-traversal fix for the environment export path (issue #337); repository pushes since then were branch activity only through 2026-11-14, until 2026-12-03, when four documentation commits by Dagger's founder Solomon Hykes (the `shykes` account) landed on the default branch: an archive notice in the README and on the website, the website link dropped from the README, and an expired Discord invite replaced in the issue template.
-As of 2026-12-10 container-use.com and every documentation path under it answer 301 to https://dagger.io, the README's documentation link points at the repository's `docs/` directory, and the GitHub archived flag is still unset.
-**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-10, and container-use.com now redirects to dagger.io.**
+As of 2026-12-19 the GitHub archived flag reads set, settling the README's notice in GitHub's own metadata; container-use.com and every documentation path under it answered 301 to https://dagger.io as of 2026-12-10, and the README's documentation link points at the repository's `docs/` directory.
+**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-14 and reads set as of 2026-12-19, and container-use.com now redirects to dagger.io.**
 
 ## Strengths
 
@@ -82,6 +82,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-12-08 - Volatile refresh: main quiet since the last verification with the repository-level push moving to 2026-12-07 on branch activity, v0.4.2 still the newest release.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API and the release record still ending at v0.4.2 (2025-08-19), the README's Archived badge and no-longer-maintained notice, the five documentation pages with the agent-client coverage unchanged, the 82-point launch thread); container-use.com and its documentation paths still answer 301 to https://dagger.io and the GitHub archived flag is still unset as of 2026-12-10, with main quiet since 2026-12-07, so the archived reading stands.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread); container-use.com still answers 301 and the GitHub archived flag is still unset as of 2026-12-14, with no push past 2026-12-07, so the archived reading stands.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread), and the GitHub archived flag now reads set, with no push past 2026-12-07, so the archived reading stands confirmed.
 
 ## See also
 

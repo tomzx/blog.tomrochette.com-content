@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -83,6 +83,7 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 
 - 2026-12-12 - Volatile refresh: one maintainer fix on main (the Claude Code Monitor tool handled in the PreToolUse hook), v0.1.69 still the newest release, with the repository pushed 2026-12-12.
 - 2026-12-14 - Volatile refresh: v0.1.70 (2026-12-12 18:39 UTC, the Claude Code Monitor tool handled in the PreToolUse hook and the Go toolchain and lint-tool pinning in the Makefile) shipped as the newest release hours after that day's pass recorded v0.1.69 still newest, a docs commit updating the security disclosure email address landed on main 2026-12-14, open issues and PRs holding at 37 by the repository API, with the repository pushed 2026-12-14.
+- 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site with its introduction and mechanism pages intact, the API reads, the release record through v0.1.70, and the launch thread), v0.1.70 still the newest release, one Go dependency-bump commit on main 2026-12-15, with the repository pushed 2026-12-15.
 
 ## See also
 

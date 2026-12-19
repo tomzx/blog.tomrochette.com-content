@@ -246,3 +246,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: the skills category's mapped source VoltAgent/awesome-agent-skills renamed to VoltAgent/claude-code-skills (GitHub redirects both names, content unchanged as of 2026-12-18); re-point the source line in the section's source list to the canonical name?
 ? for tom: q22 evidence from this run: walkinglabs/awesome-harness-engineering is a live, maintained, sectioned list (115 linked repositories) whose sections span several of this section's categories rather than harnesses alone; if it gets wired, per-section routing of its entries may be the cleaner shape than a single-category mapping.
 
+? for tom: q2 (does E2B become a note of its own or stay comparison-only) looks settled: agents/sandboxing/e2b/index.md has existed as a member note with its matrix column since before this run; may the question be closed as answered by membership?
