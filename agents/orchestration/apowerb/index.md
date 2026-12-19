@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-15
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -27,6 +27,7 @@ It is an open core by declaration: the published package is a complete generic s
 
 Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository created 2026-07-29, default-branch push 2026-11-18 (three commits past the tag, a verify smoke-test skill and a self-hosted dots.ocr provider for the Read document node), PyPI at 0.2.98 (2026-11-17, the audio default swapped from the shut-down gemini-2.0-flash to gemini-3.6-flash) with 141 releases since July, three of them on 2026-10-20 alone (GitHub API and PyPI, as of 2026-12-01).
 
+As of 2026-12-19 the latest release is v0.2.101 (2026-12-17), with the default branch pushed 2026-12-17 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -43,6 +43,7 @@ The home page's own headline metric, that the typical user makes 84 percent more
 
 As of 2026-12-12 Cloudroom's release line stands at gui-v200 (2026-12-11, GPT 6.3 Astra working in Cloud threads on Apple Silicon Macs, Linux x64, and Windows x64), per the GitHub releases feed.
 As of 2026-12-11 the release line stands at gui-v198 (2026-12-10, cloud threads reconnecting right away and skills from the person's claude.ai syncing in), past gui-v195, per the GitHub releases feed.
+As of 2026-12-19 the gui line stands at gui-v210 (2026-12-19) past gui-v207 through gui-v209 (2026-12-17 to 2026-12-18), and the core line at core-v0.1.167 (2026-12-19) past core-v0.1.164 through core-v0.1.166, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -34,6 +34,7 @@ As of 2026-12-16 the newest desktop release is desktop-v2.0.18 (2026-12-16) afte
 As of 2026-12-17 the newest desktop release is desktop-v2.0.19 (2026-12-16) past desktop-v2.0.18 the same day, with the CLI line's v2.0.19 tag published as a prerelease, per the GitHub releases feed.
 
 As of 2026-12-09 Superset's release line stands at desktop-v2.0.16 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-19 the newest desktop release is desktop-v2.0.21 (2026-12-18) past desktop-v2.0.20 (2026-12-18), with the CLI line's v2.0.21 tag published as a prerelease, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&legend=top-left" />

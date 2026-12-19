@@ -1,7 +1,7 @@
 ---
 title: AG2
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, fork, autogen]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-12-07 the latest release is v1.4.1 (2026-12-06, Anthropic Files, Skil
 As of 2026-12-11 `ag2` on PyPI reads 1.4.1, tracking the v1.4.1 release (PyPI JSON API).
 v1.2.0 added OpenAI Decisions API support (an `OpenAIDecisionsConfig` with shared decision schemas on a `Question` marker), multi-replica A2A servers with cacheable agent cards and push-notification URL validation, Anthropic cache diagnostics, and a breaking change to toolkit composition (`left | right` now yields an independent collection whose tools no longer inherit either side's middleware).
 
+As of 2026-12-19 the latest release is v1.4.4 (2026-12-18) past v1.4.3 (2026-12-17), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ag2ai/ag2&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ag2ai/ag2&type=date&legend=top-left" />

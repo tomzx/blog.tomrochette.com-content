@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-11 v2.3.9 has shipped stable (2026-12-10, the release body dated D
 As of 2026-12-18 v2.3.9 (2026-12-10) is still the newest stable with the canary train riding to v2.3.10-canary.2 (2026-12-17) and the default branch pushed 2026-12-18, per the GitHub releases feed.
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new stable release on the train the note follows, and main's unreleased batch reads: a removed former main agent kept out of members, selected OTEL metrics dropped through OTEL_METRICS_DROP, accumulated token totals widened to bigint (GitHub API).
 
+As of 2026-12-19 v2.3.10 has shipped stable (2026-12-18) with the canary train riding to v2.3.11-canary.1 (2026-12-18) and the default branch pushed 2026-12-19, per the GitHub releases feed and the GitHub API.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&legend=top-left" />

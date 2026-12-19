@@ -1,7 +1,7 @@
 ---
 title: Clowder AI
 created: 2026-12-05
-updated: 2026-12-15
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source]
 readability: 3
@@ -33,6 +33,7 @@ The contributor list shows 633 commits from 43 accounts, the top two holding 64 
 The independent record is thin: Hacker News carries no story naming the repository, its one Clowder story being a 2-point post that links clowder.sh, an unrelated status board for Claude sessions, and the only third-party page I found is a catalog review on Software Mirrors that restates the README with a pros-and-cons list and no test.
 I found no hands-on write-up, no benchmark, and no hosted tier.
 
+As of 2026-12-19 the repository was last pushed 2026-12-17 (GitHub API) with v0.14.1 (2026-10-31) still the release line top.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zts212653/clowder-ai&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zts212653/clowder-ai&type=date&legend=top-left" />

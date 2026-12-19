@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -33,6 +33,7 @@ As of 2026-12-17 v0.16.1 (2026-12-16) is the latest release past v0.16.0 (2026-1
 As of 2026-12-15 the release line stands at v0.15.1 (2026-12-14), per the GitHub releases feed.
   As of 2026-12-12 Multica's release line stands at v0.15.0 (2026-12-11, desktop workspace pages loading as their routes render), per the GitHub releases feed.
 
+As of 2026-12-19 the release line stands at v0.17.0 (2026-12-18) past v0.16.1 (2026-12-16), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -36,6 +36,7 @@ Adoption reaches past GitHub: the npm package shows 22,840 downloads from 2026-1
 Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot commits are the author's, beside 184 from a second contributor, in a repository of 4,566 commits that the release bot fills with 2,165 of its own (GitHub API, as of 2026-11-29).
 Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
 
+As of 2026-12-19 the CLI line stands at cli-v27.6.1 (2026-12-19) and the web line at web-v18.5.1 (2026-12-19), the two trains having run past the cli-v27.3.0 and web-v18.3.0 pair recorded here, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />

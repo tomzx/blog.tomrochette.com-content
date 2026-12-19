@@ -1,7 +1,7 @@
 ---
 title: agtx
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal, worktree, blackboard]
 readability: 3
@@ -24,9 +24,10 @@ By Fynn Fluegge, repository created 2026-02-08, Apache-2.0 licensed.
 
 ## Status
 
-Active but slowing: 1,728 stars, 144 forks, and 28 open issues and pull requests as of 2026-11-01 (GitHub API), last push 2026-11-26 (no release since v1.0.6 on 2026-09-16).
+Active: 1,728 stars, 144 forks, and 28 open issues and pull requests as of 2026-11-01 (GitHub API), last push 2026-12-19.
 As of 2026-11-27 the default branch's latest commit is 2026-11-26, v1.0.6 still the latest release, and main's unreleased batch reads: the active task focused from the project sidebar, OpenCode's Working, Blocked, and Idle states reported through hooks (GitHub API).
 
+As of 2026-12-19 the release line stands at v1.0.7 (2026-12-19) past v1.0.6 (2026-09-16), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&legend=top-left" />

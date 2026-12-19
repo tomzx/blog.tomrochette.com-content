@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -23,7 +23,7 @@ Coding agents drive it rather than run under it: the engine serves an MCP endpoi
 ## Status
 
 **Active, nine and a half months old, with a star count near 20k and an independent record close to empty.**
-19,989 stars, 8,661 forks, and 596 open issues as of 2026-11-25 (GitHub API), with the repository created 2026-02-11 and its default branch, develop, pushed 2026-11-24.
+19,989 stars, 8,661 forks, and 596 open issues as of 2026-11-25 (GitHub API), with the repository created 2026-02-11 and its default branch, develop, pushed 2026-12-18.
 The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), v3.6.0 (2026-11-04), and server-v3.7.0 (2026-12-11, a Linux-only Sanitize build configuration pairing ASan and UBSan with an opt-in sanitizer CI job), with server-v3.6.0-prerelease, last re-cut 2026-12-04, beside prereleases of the VS Code extension and the Python, TypeScript, and MCP clients.
 GitHub's releases/latest endpoint keys a different package than the server, so the server train is the line this note follows.
 The Python client reached 1.6.0 on PyPI on 2026-11-05.

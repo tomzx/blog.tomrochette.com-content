@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -38,6 +38,7 @@ As of 2026-12-07 the latest release is v1.4.294 (2026-12-07, fixes and polish, t
 As of 2026-12-12 the latest release is v1.4.307 (2026-12-12, Orca at home on Linux with a system tray and unread badge, MCP Apps in chat, and site logins from the browser) after v1.4.304 (2026-12-10), per the GitHub releases feed.
 
 As of 2026-12-09 Orca's release line stands at v1.4.300 (2026-12-09), per the GitHub releases feed.
+As of 2026-12-19 the train stands at v1.4.314 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&legend=top-left" />

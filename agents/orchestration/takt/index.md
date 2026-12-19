@@ -1,7 +1,7 @@
 ---
 title: TAKT
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-11 the trailing month reads 38,084 downloads (npm downloads API, m
 The author holds 2,186 of 2,424 commits, about 90 percent (GitHub API, as of 2026-12-05).
 The independent record is one blog post (ZIDOOKA!, 2026-08-22) that walks the workflow model and closes on its maintenance cost; Hacker News carries no story naming the project, its only Takt hit being a 2015 Android library, and I found no benchmark or hands-on test.
 
+As of 2026-12-19 the tag line tops at v0.82.0 (tag commit 2026-12-18), past the v0.81.0 recorded 2026-12-16, still with no GitHub release cut (GitHub tags).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&legend=top-left" />

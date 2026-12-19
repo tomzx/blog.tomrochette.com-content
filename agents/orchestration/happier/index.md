@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -33,6 +33,7 @@ As of 2026-12-17 the v0.2.29 line has shipped ui-web-v0.2.29 and server-v0.2.29 
 As of 2026-12-05 the `@happier-dev/cli` npm package reads 61 versions since its first (0.1.0-preview.72.1, 2026-02-13), npm latest at 0.2.26 (published 2026-12-02, up from 0.2.21 on 2026-11-19) with the next tag at 0.2.27-preview.1, and October 2026 downloads answering 4,234 on re-read (3,624 on 2026-11-19; npm registry and downloads API).
 
 As of 2026-12-09 Happier's release line stands at ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07), per the GitHub releases feed.
+As of 2026-12-19 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.6, ui-desktop-v0.2.29-dev.5, server-v0.2.29-dev.7, and stack-v0.2.28-dev.5 (all 2026-12-18 or 2026-12-19), with no new stable tag past the v0.2.28 line, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />

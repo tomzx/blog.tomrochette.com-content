@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -32,6 +32,7 @@ Company claims include 65 percent of the Fortune 500 using the platform (the pri
 
 As of 2026-12-12 CrewAI's release line stands at 1.15.52 (2026-12-11, conversational agents and agent projects graduated out of experimental), per the GitHub releases feed.
 As of 2026-12-18 the default branch pushed 2026-12-18, 1.15.52 (2026-12-11) still the latest release on GitHub and PyPI, per the GitHub API.
+As of 2026-12-19 the latest release is 1.15.54 (2026-12-19) past 1.15.53 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />

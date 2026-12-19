@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-05 the train stands at v0.22.36 (2026-12-05, OMX Doctor warning wh
 As of 2026-12-10 the latest release is v0.22.60 (2026-12-10, newer delivery receipts preserved across monitor polls in the team monitor) after v0.22.55 (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
 
 As of 2026-12-09 oh-my-codex's release line stands at v0.22.55 (2026-12-09), per the GitHub releases feed.
+As of 2026-12-19 the train stands at v0.25.1 (2026-12-19), the v0.25 line having run past the v0.24.4 last recorded here, with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left" />

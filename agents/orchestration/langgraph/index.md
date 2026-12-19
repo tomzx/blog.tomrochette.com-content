@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-12-16 the CLI line has moved to cli==0.5.2 (2026-12-15), with 1.3.3 s
 As of 2026-12-17 the core line has moved to 1.3.4 (2026-12-16) past 1.3.3, with the checkpoint package at checkpoint==4.4.1 (2026-12-16) past checkpoint==4.4.0 (2026-12-14), per the GitHub releases feed.
 As of 2026-12-15 the package lines have moved past it, checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14), with 1.3.3 still the newest core release, per the GitHub releases feed.
   As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
+As of 2026-12-19 the core line has moved to 1.3.5 (2026-12-18) past 1.3.4, with the prebuilt package at prebuilt==1.2.0 (2026-12-18), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />

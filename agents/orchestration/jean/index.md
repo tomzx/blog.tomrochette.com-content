@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-17 the release line stands at v1.1.4 (2026-12-16), per the GitHub 
 As of 2026-12-15 the release line stands at v1.1.1 (2026-12-15), per the GitHub releases feed.
   As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
 
+As of 2026-12-19 the release line stands at v1.1.6 (2026-12-17) past v1.1.4 and v1.1.5 (both 2026-12-17), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&legend=top-left" />

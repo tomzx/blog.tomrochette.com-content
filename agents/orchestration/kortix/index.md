@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -49,6 +49,7 @@ The v0.14.0 release of 2026-10-16 replaced per-seat plans with one credits plan 
 The independent record is thin: Hacker News carries six stories naming it, none above 4 points (Suna's 2025-04-22 submission, a 2025-05-22 Show HN at 1 point, a company post of 2025-05-27 and a job ad of 2025-06-21 at 1 point each, a 2025-06-29 post at 4 points, and a 2-point "Kortix" story on 2026-07-08), the 2025-11-18 relaunch announcement is a company press release carried on Yahoo Finance, and the rest is directory listings.
 
 As of 2026-12-09 Kortix's release line stands at v0.18.2 (2026-12-07), per the GitHub releases feed.
+As of 2026-12-19 the train stands at v0.18.19 (2026-12-18) past v0.18.18 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -33,6 +33,7 @@ As of 2026-12-13 the release line stands at v0.21.2 (2026-12-13, an Archived tab
 
 As of 2026-12-09 Paseo's release line stands at v0.20.3 (2026-12-09), per the GitHub releases feed.
 As of 2026-12-12 the release line stands at v0.21.1 (2026-12-11, a fix for Desktop and the local CLI rejecting the daemon password on non-loopback addresses), per the GitHub releases feed.
+As of 2026-12-19 the release line stands at v0.22.0 (2026-12-19), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&legend=top-left" />

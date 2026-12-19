@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -32,6 +32,7 @@ No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the i
 
 As of 2026-12-10 Alook's release line stands at v0.1.90 (2026-12-10), per the GitHub releases feed.
 As of 2026-12-12 the line stands at v0.1.92 (2026-12-11, bug fixes: a stale page-host cron trigger cleared and R2 attachment downloads hardened), per the GitHub releases feed.
+As of 2026-12-19 the line stands at v0.1.104 (2026-12-18) past v0.1.102 and v0.1.103 (both 2026-12-18), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
