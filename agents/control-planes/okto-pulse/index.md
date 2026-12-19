@@ -1,7 +1,7 @@
 ---
 title: Okto Pulse
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, spec-driven-development, governance-gates, coding-agents, mcp, local-first]
 readability: 3
@@ -27,7 +27,7 @@ An embedded knowledge graph keeps decisions, constraints, bugs, and learnings qu
 
 ## Status
 
-Active and young: 52 stars (as of 2026-10-14), 2 forks, and 18 open issues and pull requests (9 issues and 9 pull requests by the search API) as of 2026-12-12, created 2026-04-22, last default-branch push 2026-11-17 (the 2026-12-11 repository push landing off main, after 2026-12-04), current PyPI version 0.4.2 (2026-10-28) with the v0.4.3 tag (2026-11-17) still not published to PyPI as of 2026-12-13, twenty-six days on.
+Active and young: 52 stars (as of 2026-10-14), 2 forks, and 18 open issues and pull requests (9 issues and 9 pull requests by the search API) as of 2026-12-12, created 2026-04-22, last default-branch push 2026-11-17 (the 2026-12-11 repository push landing off main, after 2026-12-04), current PyPI version 0.4.2 (2026-10-28) with the v0.4.3 tag (2026-11-17) still not published to PyPI as of 2026-12-19, thirty-two days on.
 **The star count halved in three days (110 on 2026-10-07 to 52 today) while the repository kept being pushed, the signature of a GitHub star purge rather than a user exodus, so treat every adoption number in this note as unstable.**
 
 <picture>
@@ -86,6 +86,7 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and live (the README with its platform table still reading 285 MCP tools and its own "In development: 0.4.3" line, the product page fetched in full through the alternate fetcher after plain-curl fetches of oktolabs.ai 403'd at the root, still advertising v0.4.2 with 17 named governance gates and 280+ MCP tools, the Neuron page unchanged at 0.3.1 with byte-range provenance and five MCP tools, the docs site serving, and the sibling at PyPI 0.3.2), PyPI verified still at 0.4.2 with the v0.4.3 tag pending five days on, and the counters refreshed (18 open issues, pushed 2026-11-17).
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and live (the product page serving and still advertising v0.4.2, the README, docs, and Neuron page serving, PyPI still at 0.4.2 with the v0.4.3 tag now twenty-two days on), all recorded facts unchanged (18 open issues, the 2026-11-17 default-branch push and the 2026-12-04 repository push), stars exempt.
 - 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and live (the product page still advertising v0.4.2, the README still reading 285 MCP tools and 17 named governance gates with its own In development: 0.4.3 line, the docs site serving, the Neuron page and the sibling's PyPI 0.3.2 unchanged), PyPI still at 0.4.2 with the v0.4.3 tag twenty-six days on, and the counters unchanged (18 open issues and pull requests, 9 of each kind), stars exempt.
+- 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and live (the README still reading 285 MCP tools and 17 named governance gates with its In development: 0.4.3 line, the docs site and the Neuron page serving, the sibling at PyPI 0.3.2), PyPI still at 0.4.2 with the v0.4.3 tag thirty-two days on, the product page serving a Cloudflare challenge to plain and browser fetchers so its figures carry from the 2026-12-13 full read, and the counters unchanged (18 open issues and pull requests, 9 of each kind), stars exempt.
 
 ## See also
 
@@ -100,7 +101,7 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - https://github.com/OktoLabsAI/okto-pulse - README: gates, MCP surface, architecture, licensing, local data layout <!-- preflight-license: unknown (the LICENSE file is Elastic License 2.0, GitHub asserts none) -->
 - https://api.github.com/repos/OktoLabsAI/okto-pulse - stars, forks, issues, push dates as of 2026-10-06
 - https://pypi.org/pypi/okto-pulse/json - current version 0.4.2 and Elastic-2.0 license metadata (re-checked 2026-10-30)
-- https://oktolabs.ai/platform/pulse/ - product site: workflow, gate and tool counts, value proposition (re-fetched 2026-10-30, advertising v0.4.2, 17 gates, 280+ MCP tools)
+- https://oktolabs.ai/platform/pulse/ - product site: workflow, gate and tool counts, value proposition (re-fetched 2026-10-30, advertising v0.4.2, 17 gates, 280+ MCP tools; serving a Cloudflare challenge to plain and browser fetchers as of 2026-12-19, figures carried from the 2026-12-13 full read)
 - https://oktolabs.ai/platform/neuron/ - the Neuron product page: Marginalia rename, 0.3.1, ELv2, byte-range provenance, five MCP tools
 - https://github.com/OktoLabsAI/okto-nexus - the sibling product's README: serve ports, tool counts, SQLite/WAL storage, dashboard, licensing (37 stars after the same purge, pushed 2026-10-10, as of 2026-10-11)
 - https://pypi.org/pypi/okto-nexus/json - okto-nexus 0.3.2 under Elastic License 2.0 plus the SaaS/Branding Addendum (re-checked 2026-10-30)

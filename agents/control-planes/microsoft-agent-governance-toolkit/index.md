@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -81,6 +81,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 - 2026-12-03 - No release past v4.1.0; the default branch pushed 2026-12-01 and 2026-12-03 with dependency bumps and an agent-os fix passing OpenAI Agents tool arguments to policy; the counters refreshed (192 open issues as of 2026-12-03).
 - 2026-12-07 - No release past v4.1.0 and the default branch unchanged since the 2026-12-03 agent-os fix (#4685); the repository pushed 2026-12-07 off main again, and the open counters read 196 issues and pull requests, 66 of them issues.
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and live (the README, the launch post, and the April 2026 critique re-read unchanged), no release since v4.1.0 with PyPI at 4.1.0, the default branch's newest commits landing a docs pass (#4718) after the 2026-12-10 secure MCP server DID discovery and verification feature (#4529) and the Agent Mesh nonce-ttl fix (#4713), and the counters refreshed (179 open issues and pull requests, 66 of them issues).
+- 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and live (the README, the launch post, and the April 2026 critique answering), no release since v4.1.0 with PyPI at 4.1.0, the default branch unchanged since the 2026-12-17 vite bump, and the counters unchanged (202 open issues and pull requests, 71 of them issues).
 
 ## See also
 

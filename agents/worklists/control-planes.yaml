@@ -3,7 +3,7 @@ category: control-planes
 generated: 2026-12-19
 mapped_sources:
   - repo: agentrust-io/awesome-ai-governance
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 40 most recent digest lines here (249 older ones stay in agents/standing-decisions.md; grep it for control-planes or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | control-planes | a combined open counter that reads nonzero while both the issues list and the search API return zero is a stale cached counter, carried by type rather than recorded as a figure | speakeasy-gram's repository counter read 6 on 2026-12-18 while the issues list and the search API both returned zero open items, the artifact of the 2026-12-09 queue close"
