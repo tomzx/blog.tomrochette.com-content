@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -114,6 +114,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-16 - Recorded the installer train reaching 4383.1 (published December 18, after the December 17 run 4368.1, 4370.1, 4371.1, and 4378.1), after 4356.1 (published December 15, after 4352.1 the same day, with the EAP line publishing 4327.4 and 4327.5), the release bodies still empty and the compare read across 4347.1...4356.1 (19 commits) showing the version-registry and update-info bumps for 4347.1 and 4352.1 beside content commits adding Windows and Linux 12 GB VRAM GPU support moving Inkling 2 Mini to 12 GB and a Qwen4 35B A3B model with Windows ZIP model-bundle extraction, against the GitHub releases API and the compare endpoint.
 - 2026-12-17 - Rotation re-verification, re-fetching every cited reference (all live): 4356.1 still the newest installer tag with the EAP line at 4327.5, against the GitHub API.
 - 2026-12-18 - Recorded the installer train reaching 4368.1, 4370.1, 4371.1, and 4378.1 (all published December 17) and 4383.1 (published December 18) past the recorded 4356.1, sixteen commits across the 4356.1...4383.1 compare, release bodies still empty, with no EAP tag above the installer tags in the feed's newest entries, against the GitHub releases API and the compare endpoint.
+- 2026-12-19 - Recorded the installer train reaching 4390.1 (published December 18) past the recorded 4383.1, five commits across the 4383.1...4390.1 compare, bodies still empty, with the 4327.8 and 4327.9 backports (published December 18) riding the old 4327 train, against the GitHub releases API and the compare endpoint.
 
 ## See also
 

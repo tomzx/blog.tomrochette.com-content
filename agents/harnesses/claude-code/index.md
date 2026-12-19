@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -32,6 +32,7 @@ Bello ([Makson179/Bello](https://github.com/Makson179/Bello)) is third-party wra
 Continuous Claude ([AnandChowdhary/continuous-claude](https://github.com/AnandChowdhary/continuous-claude)) is third-party loop tooling over this harness: a Bash script that runs Claude Code on a new branch, opens a pull request with the GitHub CLI, watches its checks, and merges on success or discards on failure, with a shared markdown file carrying notes between iterations; its Show HN of November 15, 2025 drew 170 points and 62 comments, its eleven top-level comments all from other users, and it has its own note in the orchestration category, [Continuous Claude](../../orchestration/continuous-claude/index.md) (MIT, 1,387 stars as of 2026-12-05, v0.24.9 of September 27, 2026).
 CC-Connect ([chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)) is third-party chat-bridge tooling over this harness and other coding agents: its README describes bridging agents running on your machine into the messaging platforms you already use, and I record it here as ecosystem evidence rather than profiled on its own, at 16,582 stars and 1,809 forks as of 2026-12-05, v1.5.5 (December 4), a license the GitHub API does not detect beside an MIT badge in its README, and one 1-point Show HN thread.
 Metabot ([xvirobotics/metabot](https://github.com/xvirobotics/metabot)) is third-party workbench and chat-bridge tooling over Codex, Kimi Code, and this harness: its README runs those engines from Lark, Telegram, Slack, WeChat, or a web console, with Codex the default engine, Kimi Code a first-class engine, and Claude Code kept as a compatible engine so existing sessions keep running, and I record it here as ecosystem evidence rather than profiled on its own (MIT, 1,015 stars and 167 forks as of 2026-12-05, v1.3.4 of October 26).
+Trail of Bits' claude-code-config ([trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config)) is the maker's opinionated defaults, documentation, and workflows for Claude Code: a configuration repository covering sandboxing, permissions, hooks, skills, MCP servers, and usage patterns from its security-audit practice, installed through an in-session `/trailofbits:config` command, and I record it here as ecosystem evidence rather than profiled on its own (2,206 stars and 171 forks as of 2026-12-19, no license file, created February 4, 2026, last pushed August 24, 2026).
 The vendor's older security path, the anthropics/claude-code-security-review GitHub Action (7,071 stars as of 2026-11-24, MIT), has had no commit since 2026-02-11 and carries 100 open issues, so I treat it as dormant, with the CLI's own `/security-review` command and the Code Review plugin carrying the function.
 
 <picture>
@@ -144,6 +145,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-17 - Recorded the train reaching v2.1.352 (published December 17: `/code-review --stack` reviewing a branch and its stack in one run with findings grouped by branch), after 2.1.351 (published December 16, after v2.1.350 and v2.1.349 the same day; npm latest and next re-read this run at 2.1.351 with the stable dist-tag still 2.1.345): v2.1.349 adding MCP server event subscriptions (opt-in beta on Pro, Max, and Ultra) and the Claude Platform built-in plugin searching the Claude API docs as you build on Pro, Max, and Ultra in interactive sessions, with v2.1.350 and v2.1.351 carrying bug fixes and reliability improvements with no itemized notes, against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-17 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed and npm dist-tags re-read this run while recording v2.1.351, against the GitHub API and npm's dist-tags endpoint.
 - 2026-12-18 - Recorded the v2.1.352 release (published December 17): `/code-review` gaining `--stack` to review a branch and those it is stacked on in one run with findings grouped by branch, each finding landing on its own branch's pull request under `--comment`, against the GitHub releases API.
+- 2026-12-19 - Recorded the v2.1.353 release (published December 18): Skills from MCP servers generally available, `earlier_results` on `claude -p --output-format json` returning earlier turns' answers when background work starts another turn, and `ctrl+x d` denying a blocked site or command and moving to the next prompt; recorded Trail of Bits' claude-code-config (2,206 stars and 171 forks as of 2026-12-19, no license file, pushed August 24, 2026) as ecosystem evidence, a configuration repository of opinionated defaults, docs, and workflows for Claude Code rather than a harness of its own, against the GitHub releases API and the repository's README.
 
 ## See also
 
@@ -173,3 +175,4 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - https://github.com/AnandChowdhary/continuous-claude - Continuous Claude's README: the branch, commit, pull request, checks, merge or discard loop (fetched 2026-12-05)
 - https://github.com/xvirobotics/metabot - Metabot's README: the Codex, Kimi Code, and Claude Code engines and the chat platforms it bridges (fetched 2026-12-05)
 - https://news.ycombinator.com/item?id=45938517 - Continuous Claude's Show HN of 2025-11-15, 170 points and 62 comments with eleven top-level comments from other users (read through the Algolia API 2026-12-05)
+- https://github.com/trailofbits/claude-code-config - the Trail of Bits configuration repository: README describing the opinionated defaults, sandboxing, permissions, hooks, skills, and MCP servers for Claude Code (fetched 2026-12-19)

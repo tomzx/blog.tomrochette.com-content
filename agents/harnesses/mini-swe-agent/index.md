@@ -1,7 +1,7 @@
 ---
 title: Mini-SWE-agent
 created: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, cli, coding-agent, research, swe-bench, minimalism, llm=glm-5.4]
 readability: 3
@@ -21,7 +21,7 @@ This is version 2, a rewrite documented in a migration guide from the v1 that fi
 
 ## Status
 
-Active and heavily used, mostly out of sight: 8,907 stars, its default branch last committed 2026-09-03 while the repository-level pushed date moves on side branches (2026-12-16 the latest), on a repository created 2025-06-28 (GitHub API, as of 2026-12-16), with v2.4.6 (2026-07-23) still the latest release (verified 2026-12-12).
+Active and heavily used, mostly out of sight: 8,907 stars, its default branch last committed 2026-09-03 while the repository-level pushed date moves on side branches (2026-12-18 the latest), on a repository created 2025-06-28 (GitHub API, as of 2026-12-19), with v3.1.0 (published December 18, 2026) the latest release, after v3.0.0 (published December 18, 2026) added optional context management with truncation and compaction as built-in options and v2.4.7 (published December 18, 2026) passed the SWE-bench image to swerex_docker and moved the text-action presets to text-based model classes, ending the long v2.4.6 (2026-07-23) stretch (verified 2026-12-12).
 PyPI counted 15,390,232 downloads in the last month as of 2026-12-12, which is batch-evaluation traffic, not desktop installs.
 The parent `SWE-agent` repository (20,663 stars as of 2026-10-28, last release v1.1.0 in May 2025, default branch last committed 2026-07-16, its own pushed date likewise riding side branches) carries a README notice saying most development effort has moved to mini-swe-agent and recommending it going forward, so the lineage has formally superseded its ancestor even though the maintenance-only label understates how quiet the default branch has gone since July.
 The project's news page also claims mini-swe-agent now powers Ramp's SWE-bench harness, which would make it the named harness behind a third-party company's benchmark offering, and that it beats Claude Code and Codex on DeepSWE per Datacurve's evaluation blog.
@@ -80,6 +80,7 @@ Not for daily driving, and not for anyone who needs subagents, MCP, or editor in
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): the default branch's last commit still 2026-09-03 with the repository-level push at 2026-12-16 on side branches, v2.4.6 still the newest release, and the docs site re-read carrying the ProgramBench banner, against the GitHub API and the docs.
 - 2026-12-18 - Refreshed the repository-level push to 2026-12-18 on side branches (GitHub API), with the default branch's last commit still 2026-09-03 and v2.4.6 (published July 23) still the newest release, against the GitHub API.
+- 2026-12-19 - Recorded the train leaving its July stretch: v2.4.7 (published December 18) passing the SWE-bench image to swerex_docker and moving the text-action presets to text-based model classes, v3.0.0 (published December 18) adding optional context management with truncation and compaction as built-in options, and v3.1.0 (published December 18) making compaction at 90% of the context window the default, against the GitHub releases API.
 
 ## See also
 

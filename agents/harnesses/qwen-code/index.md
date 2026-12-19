@@ -26,7 +26,7 @@ It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama 
 ## Status
 
 **Active and self-hosting in an unusual sense: the README states the project uses its own agent to file issues, submit PRs, review code, and run tests.**
-The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-18 (GitHub API, as of 2026-12-18).
+The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-19 (GitHub API, as of 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QwenLM/qwen-code&type=date&theme=dark&legend=top-left" />
