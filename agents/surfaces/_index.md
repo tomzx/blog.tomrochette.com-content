@@ -38,7 +38,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Trae](trae/index.md) - ByteDance's AI IDE, repriced in September 2026 to a $20/$60/$200 ladder, SOLO mode and cloud tasks included, telemetry questions attached.
 - [Vibeyard](vibeyard/index.md) - the MIT desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI, whose kanban cards spawn and close sessions and whose inspector tracks cost and context live.
 - [Visual Studio 2026](visual-studio-2026/index.md) - Microsoft's Windows IDE gone AI-native, Copilot agent mode with MCP, cloud agents, and a BYOK preview, Community free to $250/month Enterprise.
-- [Void](void/index.md) - the Apache-2.0 open-source Cursor alternative, demand proven, release-frozen since April 2025 with the repository's archive lifted in December 2026.
+- [Void](void/index.md) - Glass Devtools' MIT-licensed desktop workspace where coding agents work in parallel copy-on-write git worktrees; the Apache-2.0 editor the stars came from is preserved as the legacy line after the December 2026 pivot.
 - [VS Code + Copilot](vscode-copilot/index.md) - the neutral default, hosting Copilot, Claude Code, and Codex as swappable harnesses.
 - [Waku](waku/index.md) - the GPL-3.0 Rust-and-GPUI native desktop app driving nine agent CLIs from one local, keyboard-first timeline, no account or telemetry.
 - [Whiteboard](whiteboard/index.md) - the MIT desktop canvas where coding agents draw their work as diagrams, traces, and diffs for humans to review, YC W26, local-first beta with experimental SSH remote hosts, now wrapped by a hosted PR-review product (Devbot writes a PR's whiteboard, Team $20 per user per month after January 31, 2027).
@@ -85,3 +85,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-12-05 - Added Horizon.
 - 2026-12-14 - Added tmux-ide.
 - 2026-12-16 - Void's one-liner corrected after the rotation caught the repository un-archived (the release train still frozen at April 2025); no membership change.
+- 2026-12-19 - Void's one-liner rewritten for the repository's pivot from the legacy editor to the MIT-licensed agent-workspace desktop app; no membership change.
