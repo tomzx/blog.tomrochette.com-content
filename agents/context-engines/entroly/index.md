@@ -1,7 +1,7 @@
 ---
 title: Entroly
 created: 2026-10-12
-updated: 2026-12-16
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, receipts, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Two offline commands are the trust surface: `entroly verify-claims` runs twelve 
 
 ## Status
 
-Young, active, and barely discovered: 476 stars as of 2026-10-18, 75 forks, created 2026-03-07, pushed 2026-12-16 on main, PyPI and npm both at 1.0.93 across 110 releases (registries re-checked 2026-12-08, GitHub figures as of 2026-12-16).
+Young, active, and barely discovered: 476 stars as of 2026-10-18, 75 forks, created 2026-03-07, pushed 2026-12-19 on main, PyPI and npm both at 1.0.93 across 110 releases (registries re-checked 2026-12-08, GitHub figures as of 2026-12-19).
 October 2026 development around the 1.0.87 release added a session journal of what a session did, returned on resume, source-bound cross-agent review in the work CLI, opt-in paired Decisions choice trials, and a rustls advisory fix.
 Release 1.0.88 (2026-11-01) shipped the PAC-KV cache-aligned compression (provider page-grid quantization, an economic break-even gate, paged Merkle trees, attention-aware tail compression), the receipt-backed graph memory with hybrid retrieval that main had carried unreleased, and frontier codecs, alongside 62 customer-visible dogfood fixes, an activation report naming a degraded hook's cause, and the scaffold of an opt-in action gate.
 Releases 1.0.89 and 1.0.90 (both 2026-11-14) shipped the previously unreleased 2026-11-07, 11-09, and 11-13 batches (held-out cascade-policy risk tests, STAVE and EICV calibration fixes, Claude Code host fixes, clean-room onboarding fixes, nested rename evidence, signed export-proof and verify-proof bundles, opt-in proxy header forwarding, and the pricing-catalog hardening) plus new work in the same window: the proxy keeps file reads intact and selects once per question with a usage-ledger over-claim fix, the dollars view leads with conservative net saving and prices OpenAI and Gemini, and a dogfood research round added native source retention, a 25-turn proxy replay, and usage-ledger hardening.
@@ -41,6 +41,8 @@ Release 1.0.93 (2026-12-02) then shipped that publishing round and the 2026-12-0
 Main's commits above the tag (twelve, compare checked 2026-12-08) are the 1.0.93 Homebrew formula update with its published installer pins verified (#673), the 2026-12-03 accounting round: complete usage ledgers exported without row truncation (#674) and Gemini thinking tokens counted in billable output (#675), a docs commit separating source fixes from published artifacts, and the 2026-12-06 hosted-selection round: authenticated context selection served over HTTPS on Cloudflare Workers Free from the pinned 1.0.93 WASM engine, with bounded inputs, per-client throttling, source commitments, and content-free logs, deployed from main behind a smoke gate and rollback while the community-savings Worker stays unchanged (#677). Main's unreleased 2026-12-16 commit follows: reproducible source recovery results published across 340 files (#685), twenty-two commits above the 1.0.93 tag (compare checked 2026-12-16), with PyPI and npm both standing at 1.0.93 (releases feed checked 2026-12-16).
 
 Main's unreleased 2026-12-13 to 12-14 round follows, nine commits (twenty-one above the tag, compare checked 2026-12-14): a stateless zero-collection reasoning governor (#689), transient activation lifecycle notices with a current-state anchor (#686), the README's provider messaging focused on Anthropic, Google, and OpenAI (#691), the OpenClaw packaging fix shipping a local icon instead of an unsupported manifest URL (#688), the serde_json advisories cleared in both audited lockfiles (#687), and dependency bumps (#680, #683, #684); no release has published since 1.0.93 (releases feed checked 2026-12-14).
+
+Main's unreleased 2026-12-19 commit follows, twenty-three commits above the 1.0.93 tag at the compare re-check (was 22): credentials kept out of agent prompts, receipt indexes, and commits (#693), with PyPI and npm standing at 1.0.93 (releases feed checked 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=juyterman1000/entroly&type=date&theme=dark&legend=top-left" />
@@ -106,6 +108,7 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and intact (the repository with main twelve commits above the 1.0.93 tag at the compare re-check, the README with the SQuAD 80-to-72 regression row, the Wilson intervals, the 13-of-13 recovery badge, and the 66-of-66 restart proof, BENCHMARKS.md with the 24/24 versus 18/24 holdout, the WITNESS calibration document, PyPI and npm both at 1.0.93, the npm downloads range, the HN search still returning no product story, and the VS Code listing); refreshed the adoption figures (1,177 PyPI downloads in the trailing month, 1,713 npm downloads summed 2026-11-12 to 2026-12-12, two zero days).
 - 2026-12-14 - Recorded main's unreleased 2026-12-13 to 12-14 round (nine commits, twenty-one above the 1.0.93 tag, compare checked 2026-12-14: the stateless zero-collection reasoning governor #689, transient activation lifecycle notices with a current-state anchor #686, the README's provider messaging focused on Anthropic, Google, and OpenAI #691, the OpenClaw local-icon packaging fix #688, the serde_json advisory clear #687, and dependency bumps); no release published since 1.0.93 (releases feed checked 2026-12-14); download figures refreshed (1,167 PyPI downloads in the trailing month, 2,275 npm downloads summed 2026-11-14 to 2026-12-14, one zero day).
 - 2026-12-16 - Recorded main's unreleased 2026-12-16 commit (reproducible source recovery results published across 340 files, #685, twenty-two commits above the 1.0.93 tag, compare checked 2026-12-16); no release since 1.0.93 (releases feed checked 2026-12-16); pushed and the GitHub figures refreshed (2026-12-16).
+- 2026-12-19 - Recorded main's unreleased 2026-12-19 commit (credentials kept out of agent prompts, receipt indexes, and commits, #693), twenty-three commits above the 1.0.93 tag at the compare re-check (was 22); no release since 1.0.93 (releases feed re-checked); pushed refreshed to 2026-12-19.
 
 ## See also
 

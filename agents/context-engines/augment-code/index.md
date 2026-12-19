@@ -1,7 +1,7 @@
 ---
 title: Augment Code
 created: 2026-08-24
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, context-engines, coding-agents, enterprise-tools]
 readability: 3
@@ -29,7 +29,7 @@ Everything is closed-source SaaS with SOC 2 Type II, ISO 42001, zero data retent
 **Absorbed into Harness: on October 8, 2026 the company announced the sale of Cosmos, Auggie CLI, the Code Context Engine, and related technology to Harness, with the team moving over to continue them there.**
 Blog cadence ran multiple posts per month through September 11, 2026 (Cosmos launch, GPT-5.6 Sol as default in July, the Auggie harness rebuild, further PR-to-merge loop optimization, and a Software Factory buildout post), then went quiet until the October 8 acquisition announcement.
 The October 20, 2025 pricing change triggered a community revolt; the company's own Reddit response admitted 22.5% of users were consuming 20x what they paid, and the HN thread documents broken grandfathering promises.
-The pricing page was still selling the current plans, with no free tier, as of 2026-12-14 (the blog's newest post remains the October 8 acquisition announcement, re-checked 2026-12-14 via the blog index), and the intent-hq/intent repository stays active (pushed 2026-12-14) while its product surface moved outward: the Cosmos launch-post URL now redirects to the /product/cosmos page, and augmentcode.com/product/intent redirects to intentapp.dev.
+The pricing page was still selling the current plans, with no free tier, as of 2026-12-19 (the blog's newest post standing as recorded 2026-12-14, the blog index fetching client-rendered this run with no dates extractable), and the intent-hq/intent repository stays active (pushed 2026-12-19) while its product surface moved outward: the Cosmos launch-post URL now redirects to the /product/cosmos page, and augmentcode.com/product/intent redirects to intentapp.dev.
 I could not verify funding history from primary sources in this run (the company pages do not state it and Wikipedia has no article), which is itself a signal: the public record for this company is mostly its own marketing.
 
 ## Strengths
@@ -90,6 +90,7 @@ My disagreeable claim: if the Context Engine numbers are even half right, harnes
 - 2026-11-22 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page with both flat plans and the 40 percent service fee unchanged and no free tier, the docs, the Intent site, the blog index with the October 8 announcement still newest, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the product page, /product/intent to intentapp.dev), and the intent-hq repository active (pushed 2026-11-22, submodule maintenance); no claim changed.
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page with both flat plans and the 40 percent service fee unchanged and no free tier, the docs, the Intent site, the blog index with the October 8 announcement still newest, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the product page, /product/intent to intentapp.dev), and the intent-hq repository active (pushed 2026-12-09); no claim changed.
 - 2026-12-14 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page with both flat plans, the flat 40 percent service fee on LLM usage, and no free tier, the docs, the Intent site, the blog index with the October 8 announcement still newest, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the product page, /product/intent to intentapp.dev), and the intent-hq repository active (pushed 2026-12-14); no claim changed.
+- 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page re-read directly with the Standard $20 and Business $100 flat plans, the 40 percent service fee, and no free tier standing, the docs, the Intent site, the blog index, the acquisition post, and the October 2025 pricing-backlash thread), the intent-hq/intent repository line re-read through the authenticated API (pushed 2026-12-19); the blog index fetched client-rendered this run, so the newest-post claim holds as recorded 2026-12-14; no claim changed.
 
 ## See also
 

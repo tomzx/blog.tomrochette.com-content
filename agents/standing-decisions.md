@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-19 | context-engines | npm's range endpoint reads the running day (and the day before it) as zero downloads until aggregation, so a trailing-month window ending today records its trailing zero days as aggregation lag, as-is | headroom-ai, repomix, and @upstash/context7-mcp all read 12-18 and 12-19 as zero days in the same 2026-11-19 to 2026-12-19 window
+- 2026-12-19 | context-engines | a client-rendered blog index whose dates render client-side leaves the newest-post claim standing on its recorded date, named as such in the note | augment-code's blog index fetched 200 this run with no dates extractable, so the October 8 newest-post claim held as recorded 2026-12-14 rather than being rewritten unread
 - 2026-12-19 | task-management | the dedicated-list check found no credible task-management-specific list for the twenty-second consecutive run | the search returned a 4-star Awesome-AI-Todo tracker and generic agent lists with no task-management section
 - 2026-12-19 | task-management | q24 evidence refreshed: no independent adoption signal moved for TomzxCode/agentic (1 star, 4 open issues and pull requests, no releases, pushed 2026-12-19) | owner-site evidence only; the rejection stands, the owner-tools exception question stays open
 - 2026-12-19 | task-management | backlog-md's 266-commit Backlog 2.0 build-out shipped as v2.0.0 (2026-12-19) with the release notes' highlights leading and the long unreleased paragraph reframed as shipped, main two commits past the tag | extends the 2026-12-15 release-notes-lead line

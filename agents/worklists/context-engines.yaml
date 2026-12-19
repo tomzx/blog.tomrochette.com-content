@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-19
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-18
+    last_checked: 2026-12-19
 # 45 most recent digest lines here (214 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-18 | context-engines | a release announced in the repository's README news with no release object is recorded as a release naming the README as its source | sol-pi's SoL-Pi v2 announced released 2026-12-17 with only voxt-fast-v0.3.0 in the releases feed, Model Switch joining the mechanism set"

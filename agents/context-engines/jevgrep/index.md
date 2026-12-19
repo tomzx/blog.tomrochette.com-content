@@ -1,7 +1,7 @@
 ---
 title: Jevgrep
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, cli, open-source]
 readability: 3
@@ -35,7 +35,7 @@ The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-re
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dzhng/jevgrep&type=date&legend=top-left" />
 </picture>
 
-The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-12-14) across 20 releases, with 9,042 trailing-month downloads summed for 2026-11-14 to 2026-12-13 (no zero day in the window), down from 14,409 for the 2026-10-20 to 11-21 window as the launch spike decays; the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
+The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-12-19) across 20 releases, with 10,104 trailing-month downloads summed for 2026-11-18 to 2026-12-18 (one zero day in the window), against 14,409 for the 2026-10-20 to 11-21 window as the launch spike decays; the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
 Main's unreleased 2026-11-07 work is repo-side, not CLI-side: a find-state-machines skill installed with refactor-clean pointed at it and every vendored skill linked into `.claude/skills`, followed by the 2026-11-08 to 11-10 skill round (find-overengineering installed and refactor-clean pointed at it, refactor-clean renamed to refactor-change, and a refactor-codebase skill installed that runs the specialist hunts, with launch-video defaulting to 2D), still repo-side; on 2026-11-12 the first unreleased CLI-side work since v0.8.5 merged (file-category filters trimmed to flags and shebang-based TypeScript runtime detection), with npm unchanged at v0.8.5.
 Its Show HN (2026-09-28) drew 5 points and zero comments, so adoption is running on the author's reputation and the skill distribution rather than discussion.
 The earlier run that rejected this repository as a harness candidate recorded it three days into its life; the star count and a proper category fit resolved it as a note this run.
@@ -88,6 +88,7 @@ My disagreeable claim: every index in this category is a cache standing in front
 - 2026-11-24 - Reworded two rotted age phrases, the Status lead's not-yet-three-weeks-old claim (the repository appeared 2026-09-26) and the star-count caution, anchoring them to the 2026-11-24 check and the 2026-10-18 baseline; no other fact changed.
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; corrected the benchmark framing, the Sol-only result reading 28.63 percent in the relevance-threshold capture and the 0.5.0 combined-cost research putting the all-in Sol-plus-Jev cost 2 to 3 percent higher (labelled not a verified combined-cost improvement), replacing the roughly-29-percent headline; trailing-month npm downloads refreshed to 5,669 (2026-11-19 to 2026-12-08, no zero days), down from 14,409 a month prior as the launch spike decays; forks and open issues refreshed to 255 and 10, counts as of 2026-12-09.
 - 2026-12-14 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; the Show HN re-read at 5 points and zero comments; the combined-cost claim re-ground against the research JSON (known charges $5.77 to the $5.66 baseline, 2.0 percent higher known and 3.0 percent at the missing-usage ceiling) beside the relevance capture's 28.63 percent; trailing-month npm downloads refreshed to 9,042 (2026-11-14 to 2026-12-13, no zero days), against 14,409 for the 2026-10-20 to 11-21 window as the launch spike decays; forks and open issues refreshed to 256 and 10, counts as of 2026-12-14.
+- 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile), the api.github.com 403 lines re-read through the authenticated API (the repository endpoint, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; trailing-month npm downloads refreshed to 10,104 (2026-11-18 to 2026-12-18, one zero day); forks and open issues refreshed to 255 and 9, counts as of 2026-12-19.
 
 ## See also
 
