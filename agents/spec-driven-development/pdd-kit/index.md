@@ -1,7 +1,7 @@
 ---
 title: PDD Kit
 created: 2026-10-23
-updated: 2026-12-18
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, product-model, agent-skills, open-source, llm=glm-5.4]
 readability: 3
@@ -25,8 +25,8 @@ Made by Itai Gendler, who dogfoods it: the repository's own `product-model/` des
 
 ## Status
 
-Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-18 from side-branch pushes, as of 2026-12-18 (GitHub API), MIT, solo steward.
-The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 548 downloads last month (the 2026-11-17 to 2026-12-16 window, re-read 2026-12-18, up from 534 on 2026-12-17 and 619 on 2026-12-11, 633 on 2026-12-10, 657 on 2026-12-08, 957 on 2026-12-05, and 1,017 on 2026-12-04 before that), so adoption still rides the star count.
+Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-19 from side-branch pushes, as of 2026-12-19 (GitHub API), MIT, solo steward.
+The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 552 downloads last month (the 2026-11-18 to 2026-12-17 window, re-read 2026-12-19, up from 548 on 2026-12-18, 534 on 2026-12-17, and 619 on 2026-12-11, 633 on 2026-12-10, 657 on 2026-12-08, 957 on 2026-12-05, and 1,017 on 2026-12-04 before that), so adoption still rides the star count.
 It ships a complete docs site (pdd-kit.dev) with a reasoned blog, and the steward's SDD critique (2026-10-06) names OpenSpec, spec-kit, and Kiro directly, arguing their specs describe the change while the product stays scattered.
 It entered this category's scan as the Engineering4AI awesome list's Development Frameworks entry, listed there as BusinessLens until the 2026-10-21 rename to pdd-kit; a 2026-10-13 sweep had rejected the repository under its old name below the bar, and the rebrand, the shipped site, and continued daily development re-listed it.
 
@@ -88,6 +88,7 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - 2026-12-15 - Volatile refresh: pushed_at 2026-12-15 from side-branch pushes, the default branch still at the v0.40.0 release commit, no new release.
 - 2026-12-17 - Rotation re-verification of every cited source (all alive): refreshed the status date (pushed_at 2026-12-17 from side-branch pushes, the default branch still at the v0.40.0 release commit) and the npm figure (534 last month, window 2026-11-16 to 2026-12-15), the release train unchanged at v0.40.0.
 - 2026-12-18 - Volatile refresh: pushed_at 2026-12-18 from side-branch pushes, the default branch still at the v0.40.0 release commit, the npm figure re-read (548 last month, window 2026-11-17 to 2026-12-16), no new release.
+- 2026-12-19 - Volatile refresh: pushed_at 2026-12-19 from side-branch pushes, the default branch still at the v0.40.0 release commit, the npm figure re-read (552 last month, window 2026-11-18 to 2026-12-17), no new release.
 
 ## See also
 

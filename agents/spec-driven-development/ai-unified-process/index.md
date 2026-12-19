@@ -1,7 +1,7 @@
 ---
 title: AI Unified Process
 created: 2026-10-17
-updated: 2026-12-14
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, use-cases, methodology, rup, open-source, llm=glm-5.4]
 readability: 3
@@ -92,6 +92,7 @@ The disagreeable claim I will defend: spec-kit taught the industry to write spec
 - 2026-12-11 - Rotation re-verification of every cited source (all alive: the chart URLs live on solo retry, the README read through its raw file, the footprint check re-run with the same one-point aiup.dev collision and no thread of its own, and the release API re-read with per_page=100): recorded the thirteenth release wave (2026-12-10: aiup-core v3.29.0 listing aiup-shadleaf in the layer catalog and its combinations, and aiup-shadleaf v0.2.0 adding /shadleaf-ui, /shadleaf-ui-test, and /shadleaf-e2e-test for Shadleaf on Spring MVC and Thymeleaf), moved the plugin count to eight layer plugins, retired the Tessl-registry install path from What it is, and refreshed the status date.
 
 - 2026-12-14 - Recorded the fourteenth release wave (2026-12-12 to 13: aiup-core v3.30.0 shipping the spec-review round reduction as fewer review rounds and naming /coverage-check, v3.30.1 with the harness audit's leaner coverage auditor and request-kind triggers, aiup-blazor-dotnet v0.13.0 and v0.13.1 adding the /coverage-check audit with the uc-coverage agent and a role-enforcing implement through a port, and a six-plugin patch wave), the Werkstatt eval work and the claude-opus-5-5 default still unreleased on main.
+- 2026-12-19 - Rotation re-verification of every cited source (all alive, the release API's head still the 2026-12-13 patch wave at aiup-vaadin v3.7.4 with the repository still pushed 2026-12-13, the HN footprint unchanged); no facts changed.
 
 ## See also
 
@@ -107,5 +108,5 @@ The disagreeable claim I will defend: spec-kit taught the industry to write spec
 - https://unifiedprocess.ai/ - the methodology site: positioning, testimonials, pricing, the book, and Studio
 - https://martinelli.ch/spec-driven-development-with-ai-a-new-approach-and-a-journey-into-the-past/ - the steward's origin post grounding the RUP lineage and the requirements-as-source-of-truth thesis
 - https://korhan.org/blog/eine-einfache-fallverwaltung-nach-dem-ai-unified-process/ - the independent field report (2026-10-06), the critical source: coverage findings, the review-time warning, and the spec-gap admissions
-- https://api.github.com/repos/AI-Unified-Process/marketplace/releases - the plugin release waves through the 2026-12-10 aiup-shadleaf v0.2.0 release, fetched 2026-12-11 with per_page=100
+- https://api.github.com/repos/AI-Unified-Process/marketplace/releases - the plugin release waves through the 2026-12-13 patch-wave head at aiup-vaadin v3.7.4, re-read 2026-12-19
 - https://hn.algolia.com/api/v1/search?query=%22AI+Unified+Process%22&hitsPerPage=8 - the footprint check: one independent endorsement comment, no thread of its own, and the aiup.dev name collision

@@ -1,7 +1,7 @@
 ---
 title: cc-sdd
 created: 2026-10-06
-updated: 2026-12-12
+updated: 2026-12-19
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, agent-skills, multi-agent, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Made by Gota (gotalab), an agentic-AI engineer in Japan; the project is Kiro-ins
 ## Status
 
 Established and mid-scale, with adoption that bypassed Hacker News entirely.
-As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-12, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 76,283 npm downloads last month (the 2026-11-12 to 2026-12-11 window, re-read 2026-12-12), MIT.
+As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-19, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 78,727 npm downloads last month (the 2026-11-18 to 2026-12-17 window, re-read 2026-12-19), MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gotalab/cc-sdd&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - 2026-12-08 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22): the npm figure moved to 71,664 last month.
 - 2026-12-09 - Completed the rotation re-verification's skipped per-claim pass (every cited source re-fetched: the when-not-to-use list confirmed under its When you do not need cc-sdd heading, the 8-host and 17-skill claims confirmed in place, the deprecated Windsurf integration intact, and the Algolia search still returning no thread of its own) and refreshed the npm figure (72,571 last month).
 - 2026-12-12 - Rotation re-verification of every cited source (all alive, the dark-theme chart URL answering 200 image/svg+xml on solo retry after the batched 403, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, and the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 76,283 downloads last month (the 2026-11-12 to 2026-12-11 window).
+- 2026-12-19 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 78,727 downloads last month (the 2026-11-18 to 2026-12-17 window).
 
 ## See also
 
@@ -93,6 +94,6 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/README.md - the v3.0 skills-mode scope and install surface
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/docs/guides/why-cc-sdd.md - the spec-as-contract philosophy and the when-not-to-use list
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/docs/guides/skill-reference.md - the 17-skill surface and the /kiro-impl dispatch internals
-- https://api.npmjs.org/downloads/point/last-month/cc-sdd - 72,571 downloads last month (2026-11-08 to 2026-12-07 window), fetched 2026-12-09
+- https://api.npmjs.org/downloads/point/last-month/cc-sdd - 78,727 downloads last month (2026-11-18 to 2026-12-17 window), fetched 2026-12-19
 - https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html - the category-level critique, the critical source
 - https://hn.algolia.com/api/v1/search?query=cc-sdd&tags=story - the missing HN footprint, re-checked 2026-11-12 (the one story hit is an unrelated web-agent post)
