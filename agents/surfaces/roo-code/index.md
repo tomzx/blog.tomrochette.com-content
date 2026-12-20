@@ -1,7 +1,7 @@
 ---
 title: Roo Code
 created: 2026-08-26
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -81,6 +81,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - 2026-12-02 - Rotation re-verification, all eight cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, read in full through the web fetch path) stand; the marketplace listing is still 404, kept as the evidence of absence.
 - 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence.
 - 2026-12-14 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence, the open-work split ticked down to 545 issues and 479 pull requests, and roomote.dev's pitch now leads with the cloud coding agent you actually own, work verified and reviewed by a second model, and infrastructure you control.
+- 2026-12-20 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, and The New Stack write-up (curl 403, the wall standing) all stand, the open-work split re-read unchanged at 545 issues and 479 pull requests, the marketplace listing still 404 as the evidence of absence, and roomote.dev's pitch unchanged.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Void
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The desktop app is Electron, and the legacy editor, the Apache-2.0 VS Code fork 
 ## Status
 
 **Pivoted: the repository came back from dormancy in December 2026 carrying a new product, with the editor preserved as legacy.**
-As of 2026-12-19 the GitHub API reads the repository not archived, pushed December 19, with v0.2.40 the newest release and v0.2.36 through v0.2.39 published the same day, the first releases since v1.3.4 (2025-04-15) and numbered on a fresh line below it.
+As of 2026-12-20 the GitHub API reads the repository not archived, pushed December 20, with v0.2.49 the newest release, v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19 (the revival day's own tail, landing after that day's pass recorded v0.2.40 as newest) and v0.2.36 through v0.2.40 the revival day's first five, all bodies download links only, the first releases since v1.3.4 (2025-04-15) and numbered on a fresh line below it.
 The December 3, 2026 commit that introduced the MIT LICENSE file describes the app as renamed, with the Void logo, and the README directs legacy-editor readers to voideditor/void-legacy and the repository's legacy tag, so the old product is preserved rather than continued.
 The site pitches swarms and shared memory, and the issues and description fields sit empty, consistent with a restarted repository.
 A December 2025 Show HN appeared titled "after Void slowed down", which is the community recording the editor stall independently.
@@ -84,6 +84,7 @@ Not for anyone expecting the Apache-2.0 editor to resume; that line is legacy, a
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the archived flag, the June 2, 2026 last push, the v1.3.4 (2025-04-15) release freeze (the tag still marked prerelease, which is why the API exposes no latest release), the product page still offering the download, and both threads (948 points, 2 points) stand unchanged; the dark-theme chart URL's batched 403 cleared to 200 on a solo retry.
 - 2026-12-16 - Rotation re-verification caught the status change: the GitHub API reads the repository not archived on 2026-12-16 (the flag stood through the December 11 check), following the December 11 "update readme!" commit, the first push since June 2, 2026, with v1.3.4 (April 2025) still the newest tagged release and both threads unchanged (948 points, 2 points); Status, the definition line, and the archive caution rewritten from dead-as-maintained to dormant with the archive lifted, the index one-liner corrected, and the References lines appended.
 - 2026-12-19 - The pivot caught: the repository returned from dormancy as a different product, the December 3 commit renaming Dispatch to the Void logo with an MIT LICENSE file replacing the legacy editor's Apache-2.0, a fresh v0.2.x release train (v0.2.36 through v0.2.40 on December 19) below the frozen v1.3.4, and the README directing editor users to voideditor/void-legacy and the legacy tag; definition, thesis, What it is, Status, Strengths, Cautions, Pricing with a seeded Price history, Compared to, and Bottom line rewritten, and the index one-liner and matrix cells corrected.
+- 2026-12-20 - Volatile re-verification on the released signal: the train grew to v0.2.49, with v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19, all bodies download links only, catching the same-day trap where the December 19 rewrite recorded the train at v0.2.40; the repository pushed December 20, 2026 (MIT, not archived).
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for anyone expecting the Apache-2.0 editor to resume; that line is legacy, a
 - https://voideditor.com/pricing - the pivot's tiers (Individual Free, Team $20 per seat per month with the first seat free and a 7-day trial, Enterprise contact-sales), fetched 2026-12-19
 - https://api.github.com/repos/voideditor/void - the repository state: about 28.8k stars (as of 2026-10-16), MIT license field, pushed December 19, 2026, not archived, description and issues empty, read through the API 2026-12-19 (the HTML repo page URL this line once cited moved to the API read with the pivot)
 - https://raw.githubusercontent.com/voideditor/void/main/README.md - the pivot pitch: desktop app for agent chats in copy-on-write worktrees, the cow-worktree package table, and the legacy pointers, fetched 2026-12-19
-- https://api.github.com/repos/voideditor/void/releases - the release list: v0.2.40 (December 19, 2026) through v0.2.36 published the same day, the first releases since v1.3.4 (2025-04-15), read through the authenticated API 2026-12-19 (the releases HTML page URL this line once cited moved to the API read)
+- https://api.github.com/repos/voideditor/void/releases - the release list: v0.2.49 (December 20, 2026) the newest with v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19 and v0.2.36 through v0.2.40 the revival day's first five, all bodies download links only, the first releases since v1.3.4 (2025-04-15), read through the authenticated API 2026-12-19 (at v0.2.40 newest) and again 2026-12-20 (the releases HTML page URL this line once cited moved to the API read)
 - https://raw.githubusercontent.com/voideditor/void/main/LICENSE - the MIT license text, Copyright (c) 2026 Glass Devtools, Inc., introduced by the December 3, 2026 commit describing the app renamed with the Void logo, fetched 2026-12-19 (resolves the preflight's license finding: Apache-2.0 belonged to the legacy editor)
 - https://news.ycombinator.com/item?id=43927926 - the 948-point breakout thread, May 2025 (editor era)
 - https://news.ycombinator.com/item?id=46274927 - the "after Void slowed down" thread, December 2025 (editor era)
