@@ -1,7 +1,7 @@
 ---
 title: SIDJUA
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, pre-action-enforcement, budgets, self-hosted, stall-record]
 readability: 3
@@ -83,6 +83,7 @@ No dollar prices are published, so there is nothing to track yet.
 - 2026-12-03 - Full rotation re-verification: every cited URL re-fetched and live, all facts unchanged (2 forks, 4 open issues, main's newest commit 2026-04-20 with the repository-level push of 2026-04-21, v1.1.1 still the final release with v1.1.0 same-day before it, the maintainer still holding one public repository), and the freeze banner with the missed July reopen still on the site and docs; Status's stale mid-October dating moved to early December with the silence past seven months.
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and live (the freeze banner still naming the missed July reopen with v1.1.1 the public release, the docs site serving, the repository and its API live through the authenticated reads), all recorded facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release), stars exempt.
 - 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and live (the freeze banner still naming the missed July reopen with v1.1.1 the public release, the docs site serving, the repository and its API live through the authenticated reads), all recorded facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release), and Status's silence dating moved to almost eight months, stars exempt.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the freeze banner still naming the missed July reopen on the site and the docs, the repository and its API read through the authenticated API), all recorded facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release), stars exempt.
 
 ## See also
 

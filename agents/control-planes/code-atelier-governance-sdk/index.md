@@ -1,7 +1,7 @@
 ---
 title: Code Atelier Governance SDK
 created: 2026-09-27
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, audit-trail, postgres, human-in-the-loop]
 readability: 3
@@ -83,6 +83,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-12-05 - Full rotation re-verification: every cited URL re-fetched and live (the chart URL 200 on a solo retry), the governance and quickstart pages and the repository and PyPI unchanged (v0.7.3 with 11 releases, 0 open issues, dormant since 2026-07-23), the production-branch changelog still holding its unreleased halt-path notes and the four fail-closed default flips of v0.6.2, and one correction: the Strengths claim of a self-approval prevention design was wrong, since the README and the v0.5.0 changelog entry state the SDK does not gate on approver identity, so the claim moved to Cautions as a limit.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23), the overview and quickstart pages still carrying the Article 12 framing; no drift.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (the repository, the PyPI API, the docs and threat-model pages, and the HN search); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 on PyPI against the v0.7.2 tag, dormant since 2026-07-23, the HN search still returning nothing); no drift.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages, the repository, the PyPI API, and the production-branch changelog); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 on PyPI against the v0.7.2 tag, dormant since 2026-07-23); no drift.
 
 ## See also
 

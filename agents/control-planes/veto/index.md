@@ -1,7 +1,7 @@
 ---
 title: Veto
 created: 2026-09-27
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-authorization, policy-enforcement, tool-calls, human-in-the-loop, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is made by Plaw, Inc. (US), which lists Veto as an EU AI Pact signatory.
 
 Active product; the open-source repository woke up.
 The repository was created 2026-01-02 and sits at 14 stars and 2 forks as of 2026-11-05, with 2 open pull requests and no open issues as of 2026-12-10 (earlier reads took GitHub's open-item count for open issues), and after 113 days of silence (no push since 2026-06-18) it received five release-engineering commits on 2026-10-09: CI moved to Depot, npm trusted publishing enabled, a first receipt package staged with provenance, and a Neon Postgres receipt persistence example, and on 2026-10-14 the revival gained its first feature commit (runtime action SDK clients, PR 252), followed by a docs-only commit on 2026-10-30 (a Neon logo and README link, PR 260), still with no new tag (the latest published release remains `veto-sdk@2.9.3` on 2026-05-07).
-The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), still open and off the default branch, whose newest commit remains the 2026-10-30 one as of 2026-12-10.
+The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), still open and off the default branch; master's newest commit moved on 2026-12-19 to the merge of pull request 262 (Linux CI runners, Zod 4 supported alongside Zod 3, and release-branch refreshes preserved), after holding at the 2026-10-30 commit through 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PlawIO/veto&type=date&theme=dark&legend=top-left" />

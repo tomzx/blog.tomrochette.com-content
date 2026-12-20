@@ -1,7 +1,7 @@
 ---
 title: Agent Control
 created: 2026-10-05
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, runtime-governance, open-source, llm=glm-5.4]
 readability: 3
@@ -82,6 +82,7 @@ Not for local-first or latency-critical enforcement, and not for anyone who need
 - 2026-12-03 - No release past v8.17.0 with the default branch's newest commit still the v8.17.0 release commit of 2026-11-20 (the 2026-12-03 repository push landing off main); the counters refreshed (50 open issues as of 2026-12-03).
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched, all live (the launch post still redirecting to the Splunk Agent Observability page, the Cisco and Splunk acquisition pages 403 to this run's fetcher as documented, and The New Stack coverage 403 again after serving on 2026-11-29, its last full read); the train holding at v8.17.0 with agent-control-sdk verified at 8.17.0 on PyPI and npm at 3.6.0, correcting the Status line that still read 8.15.0; the counters refreshed by type (21 open issues and 30 open pull requests as of 2026-12-10) with the repo-level pushes running through 2026-12-10, all side branches.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched, all live or answering the documented bot walls (the launch post, the Cisco acquisition and Splunk product pages, and The New Stack coverage 403 to scripted fetches again, and the star-history chart the same way); the train holding at v8.17.1 with agent-control-sdk verified at 8.17.1 on PyPI and npm at 3.6.0, the default branch's newest commit still 2026-12-10; the counters refreshed by type (21 open issues and 33 open pull requests as of 2026-12-14); no drift beyond the counters.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched, all live or answering the documented bot walls (the launch post redirect, the Cisco acquisition and Splunk product pages, and The New Stack coverage 403 to scripted fetches as recorded); the train holding at v8.17.2 with agent-control-sdk verified at 8.17.2 on PyPI and npm at 3.6.0, the default branch's newest commit still the 2026-12-18 CI change protecting package publishing (#316); the README's insecure-defaults warning re-read unchanged; the counters refreshed by type and holding (21 open issues and 33 open pull requests as of 2026-12-20).
 
 ## See also
 
