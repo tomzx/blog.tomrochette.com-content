@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-20 | code-review | the zhuyansen/awesome-claude-code-review daily updates since 2026-11-29 removed w1ckedxt/cynical-sally and added nothing, so the scan carries over with no new candidates | evidence update for open q87
 - 2026-12-20 | executions | a docs URL that begins redirecting is re-grounded on the page it now lands on, with the redirect target named on the reference | rivet-agents' /agents/docs and /agents/docs/pi/ now answer at rivet.dev/ecosystem/pi-durable/, where the actor-per-agent SQLite sentence and the no-beta-note presentation carry unchanged
 - 2026-12-20 | protocols | pypistats.org serves an empty body to a User-Agent-less curl and valid JSON to a UA-bearing request, so pypistats re-reads carry a UA like the 2026-11-24 crates.io line before a failed read is a wall | the pic-standard rotation re-read answered nothing to plain curl and read 454 trailing-month downloads with a UA header, while check_urls' client read the same URL 200 without one
 - 2026-12-20 | software-factory | a bare source-commit component tag carries no notes to read, so the pass records the tag beside its source commit with no plan or pricing move readable | superplane's runner/v0.7.0 and cli/v1.2.0 (both 2026-12-18) are single-line tags naming the #10167 Grok Build commit

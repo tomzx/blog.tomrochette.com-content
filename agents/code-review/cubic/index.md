@@ -1,7 +1,7 @@
 ---
 title: cubic
 created: 2026-11-21
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -77,6 +77,7 @@ My disagreeable take: cubic is the first reviewer in this category acquired for 
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live and the claim-bearing pages re-read, prices unchanged (Team $40, Pro $99, Max $200 per developer per month, the 40,000 and 80,000 line allowances standing), the homepage's auto-approve and every-night-at-02:00 scheduled-scan wording carrying the nightly-scan claim, the Cohere announcement, BetaKit, and the critical secnews record standing, and the HN acquisition search still returning only the same two unrelated stories.
 
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; the pricing page re-read unchanged (Team $40, Pro $99, Max $200 monthly with the yearly discount) and the Algolia acquisition search still returning only the two unrelated stories; no factual drift.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Team $40, Pro $99, Max $200 per developer per month billed monthly, the 40,000 and 80,000 line allowances standing), the homepage's #1-benchmark, auto-approve, merge-confidence, and every-night-at-02:00 claims still displayed, the YC record still Spring 2025 with 6 employees and Active, and the HN acquisition search still returning only the two unrelated stories; no factual drift.
 
 ## See also
 
@@ -88,15 +89,15 @@ My disagreeable take: cubic is the first reviewer in this category acquired for 
 
 ## References
 
-- https://www.cubic.dev/ - the product surface: whole-codebase review, plain-English rules, auto-approve with merge confidence, nightly scans, CLI, desktop apps, the Cal.com testimonial, fetched 2026-11-21, re-fetched 2026-12-09 (the auto-approve and every-night-at-02:00 scheduled-scan wording carrying the nightly-scan claim)
-- https://www.cubic.dev/pricing - Team $40, Pro $99, Max $200 per developer per month billed monthly with minus-20-percent yearly rates, fetched 2026-11-21, re-fetched 2026-11-29 (unchanged; the free trial and no-credit-card wording now sits on the homepage rather than this page), re-fetched 2026-12-09 (all six prices and both line allowances standing)
-- https://www.cubic.dev/blog/cubic-joins-cohere - the founder's acquisition post: the product keeps running and stays fully supported, fetched 2026-11-21
-- https://www.cubic.dev/blog/cubic-is-the-best-ai-code-reviewer-on-martian-s-benchmark - the March 25, 2026 benchmark post: 65.7 percent F1 leading the Martian table ahead of Copilot, CodeRabbit, Qodo, and Bugbot, fetched 2026-11-21
-- https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic - the acquirer's announcement (November 13, 2026): the secure-coding vertical, the benchmark ranking claim, the on-premises and air-gapped deployment lineage, fetched 2026-11-21, re-fetched 2026-12-09 (unchanged)
-- https://betakit.com/cohere-buys-ai-code-review-startup-cubic-as-acquisition-spree-continues/ - the third-party deal record: terms undisclosed, London-based per YC, fourth 2026 acquisition (fetched through search full text 2026-11-21, when the site 403ed plain curl; fetched directly 2026-11-29, the wall lifted; re-fetched 2026-12-09, the terms-undisclosed and fourth-acquisition facts standing)
-- https://secnews.co.uk/2026/11/cohere-acquires-cubic-london-ai-code-review/ - the critical detail source: YC Spring 2025, team of six, the free starter tier and yearly-rate reading, SOC 2 and no-storage claims, and the announcement post's silence on pricing and data terms, fetched 2026-11-21, re-fetched 2026-12-09 (the starter-tier and SOC 2/no-storage details standing)
-- https://www.ycombinator.com/companies/cubic - YC Spring 2025, London, team size 6, founder Paul Sanglé-Ferrière, the merge-28-percent-faster claim and the launch demo pull request, fetched 2026-11-21, re-fetched 2026-12-09 (unchanged)
-- https://api.github.com/orgs/mrge-io - the org behind cubic.dev (website field cubic.dev), holding the cubic MCP wrapper, the Kiro plugin, and benchmark mirror repos, fetched 2026-11-21
-- https://api.github.com/repositories/350360184/pulls/20771 - the cal.com launch-demo pull request behind the YC post's see-it-in-action link, closed, created 2025-04-18, fetched 2026-11-21
-- https://codereview.withmartian.com - the Martian benchmark site (a client-rendered shell to fetchers, so its current board is grounded in the two vendors' March 2026 posts rather than quoted), fetched 2026-11-21
-- https://hn.algolia.com/api/v1/search?query=cubic%20cohere&tags=story - the acquisition search, the community-footprint signal: zero hits on 2026-11-21, two unrelated stories (a cubic-meter imaging post and an Ask HN on public posts) and no cubic or Cohere thread on 2026-11-29 or 2026-12-09 (the same two hits)
+- https://www.cubic.dev/ - the product surface: whole-codebase review, plain-English rules, auto-approve with merge confidence, nightly scans, CLI, desktop apps, the Cal.com testimonial, fetched 2026-11-21, re-fetched 2026-12-09 and 2026-12-20 (the #1-benchmark, auto-approve, merge-confidence, and every-night-at-02:00 claims still displayed)
+- https://www.cubic.dev/pricing - Team $40, Pro $99, Max $200 per developer per month billed monthly with minus-20-percent yearly rates, fetched 2026-11-21, re-fetched 2026-11-29 (unchanged; the free trial and no-credit-card wording now sits on the homepage rather than this page), re-fetched 2026-12-09 (all six prices and both line allowances standing); re-fetched 2026-12-20 (Team $40, Pro $99, Max $200 monthly and the 40,000 and 80,000 line allowances standing)
+- https://www.cubic.dev/blog/cubic-joins-cohere - the founder's acquisition post: the product keeps running and stays fully supported, fetched 2026-11-21, re-fetched 2026-12-20 (live)
+- https://www.cubic.dev/blog/cubic-is-the-best-ai-code-reviewer-on-martian-s-benchmark - the March 25, 2026 benchmark post: 65.7 percent F1 leading the Martian table ahead of Copilot, CodeRabbit, Qodo, and Bugbot, fetched 2026-11-21, re-fetched 2026-12-20 (live)
+- https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic - the acquirer's announcement (November 13, 2026): the secure-coding vertical, the benchmark ranking claim, the on-premises and air-gapped deployment lineage, fetched 2026-11-21, re-fetched 2026-12-09 (unchanged) and 2026-12-20 (live)
+- https://betakit.com/cohere-buys-ai-code-review-startup-cubic-as-acquisition-spree-continues/ - the third-party deal record: terms undisclosed, London-based per YC, fourth 2026 acquisition (fetched through search full text 2026-11-21, when the site 403ed plain curl; fetched directly 2026-11-29, the wall lifted; re-fetched 2026-12-09, the terms-undisclosed and fourth-acquisition facts standing; re-fetched 2026-12-20 (live))
+- https://secnews.co.uk/2026/11/cohere-acquires-cubic-london-ai-code-review/ - the critical detail source: YC Spring 2025, team of six, the free starter tier and yearly-rate reading, SOC 2 and no-storage claims, and the announcement post's silence on pricing and data terms, fetched 2026-11-21, re-fetched 2026-12-09 (the starter-tier and SOC 2/no-storage details standing); re-fetched 2026-12-20 (live)
+- https://www.ycombinator.com/companies/cubic - YC Spring 2025, London, team size 6, founder Paul Sanglé-Ferrière, the merge-28-percent-faster claim and the launch demo pull request, fetched 2026-11-21, re-fetched 2026-12-09 (unchanged) and 2026-12-20 (Spring 2025, 6 employees, Active standing)
+- https://api.github.com/orgs/mrge-io - the org behind cubic.dev (website field cubic.dev), holding the cubic MCP wrapper, the Kiro plugin, and benchmark mirror repos, fetched 2026-11-21; re-fetched 2026-12-20 (blog still cubic.dev)
+- https://api.github.com/repositories/350360184/pulls/20771 - the cal.com launch-demo pull request behind the YC post's see-it-in-action link, closed, created 2025-04-18, fetched 2026-11-21; re-fetched 2026-12-20 (unchanged)
+- https://codereview.withmartian.com - the Martian benchmark site (a client-rendered shell to fetchers, so its current board is grounded in the two vendors' March 2026 posts rather than quoted), fetched 2026-11-21; re-fetched 2026-12-20 (still 200)
+- https://hn.algolia.com/api/v1/search?query=cubic%20cohere&tags=story - the acquisition search, the community-footprint signal: zero hits on 2026-11-21, two unrelated stories (a cubic-meter imaging post and an Ask HN on public posts) and no cubic or Cohere thread on 2026-11-29, 2026-12-09, or 2026-12-20 (the same two hits)
