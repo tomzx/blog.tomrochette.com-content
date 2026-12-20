@@ -1,7 +1,7 @@
 ---
 title: Belief Context Graph
 created: 2026-10-16
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, belief, open-source]
 readability: 3
@@ -82,6 +82,7 @@ Not for production teams needing releases, support, or independently validated b
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, its raw LICENSE and README, both docs sites, the awesome-list source, the chart endpoints), no facts changed (the repository still pushed 2026-12-02 with the default branch quiet since 2026-10-15, zero commits since the 2026-12-03 check, and no tagged release).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (the repository, its raw LICENSE and README, both docs sites, the awesome-list source, the chart endpoints), no facts changed (the repository still pushed 2026-12-02 with the default branch quiet since 2026-10-15 and no tagged release).
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository, its raw LICENSE and README, both docs sites, the awesome-list source, the chart endpoints), no facts changed (the repository still pushed 2026-12-02 with the default branch quiet since 2026-10-15, its newest commit still October 15, and no tagged release).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -87,8 +87,8 @@ A file is a memory or knowledge file after OpenViking's processing, not an uploa
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
-| 2026-12-07 | Managed SaaS, Personal (Volcano Engine) | First published reading: 0.01 RMB an hour below 40,000 files, 0.003 RMB an hour per 10,000 files beyond, first 50 files of each database free (5 then 1.5 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/84313/2485124 |
-| 2026-12-07 | Managed SaaS, Enterprise (Volcano Engine) | First published reading: 0.05 RMB an hour below 200,000 files, 0.03 RMB an hour per 100,000 files beyond, no free allowance, billed from database creation (25 then 15 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/84313/2485124 |
+| 2026-12-07 | Managed SaaS, Personal (Volcano Engine) | First published reading: 0.01 RMB an hour below 40,000 files, 0.003 RMB an hour per 10,000 files beyond, first 50 files of each database free (5 then 1.5 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/vector-database-vikingdb/billing-instructions?lang=zh |
+| 2026-12-07 | Managed SaaS, Enterprise (Volcano Engine) | First published reading: 0.05 RMB an hour below 200,000 files, 0.03 RMB an hour per 100,000 files beyond, no free allowance, billed from database creation (25 then 15 AFP an hour through an AgentPlan subscription) | https://docs.volcengine.com/docs/vector-database-vikingdb/billing-instructions?lang=zh |
 
 ## Compared to
 
@@ -160,7 +160,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - https://github.com/volcengine/OpenViking/releases/tag/v0.5.2 - the v0.5.2 release notes: working memory defaulting off, the LangChain package split, privacy-tree MCP tools, and the Pi tool renames
 - https://raw.githubusercontent.com/volcengine/OpenViking/main/README.md - the viking:// filesystem model, context types, Studio, and deployment paths
 - https://docs.volcengine.com/docs/vector-database-vikingdb/product-introduction-2?lang=zh - the service documentation's product introduction the README links (the README still cites the former docs/84313/2374478 address, which 302-redirects here as of 2026-12-16; first read 2026-12-07, re-read at the new address 2026-12-16): the shared-kernel statement and the open-source versus OpenViking Context comparison table
-- https://docs.volcengine.com/docs/84313/2485124 - OpenViking Context billing: the Personal and Enterprise hourly prices, the 50-file Personal allowance, the AgentPlan AFP rates, and the file-count definition (read 2026-12-07)
+- https://docs.volcengine.com/docs/vector-database-vikingdb/billing-instructions?lang=zh - OpenViking Context billing: the Personal and Enterprise hourly prices, the 50-file Personal allowance, the AgentPlan AFP rates, and the file-count definition (first read 2026-12-07 at the former docs/84313/2485124 address, which 302-redirects here as of 2026-12-20; re-cited at the new address 2026-12-20)
 - https://docs.openviking.ai/ - the L0/L1/L2 context layers, agent integrations, CLI, and the documentation map (108 pages at the 2026-10-07 read; 323 sitemap locations as of 2026-12-05)
 - https://docs.openviking.ai/en/agent-integrations/01-overview - the agent-integration index: shared-flow hosts, framework plugins, and gateway-only clients, as of 2026-12-05
 - https://blog.openviking.ai/ - the active project blog, latest post 2026-12-02

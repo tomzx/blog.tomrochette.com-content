@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-20
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-19
+    last_checked: 2026-12-20
 # 63 most recent digest lines here (253 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-19 | memory | a Changes append anchored on the blank line before ## See also instead of the previous bullet's own text leaves a stray blank line inside the list, collapsed in the run that notices it | memoryfields, memvid, metaclaw, and zep carried the 2026-12-12 wave's stray line; the anchor-on-the-previous-bullet discipline prevents a repeat"

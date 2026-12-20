@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -98,6 +98,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-14 - Recorded v0.25.1 (December 13), the restructure release (130,741 lines of product source becoming 122,609) removing the migrate command and the OpenCode 1.x adapter package (OpenCode support stays through the CLI-shipped memory plugin), the Hermes plugin rebuilt on plur-memory, and the Python SDK on PyPI for the first time as plur-memory, with named-store checks on rating and pinning, project hooks no longer taken as a folder's standing answer, and the folders.yaml comment-loss caveat; the 2026-12-13 no-release-object state resolved; the push date refreshed to 2026-12-14.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, README, the engram spec, the benchmark page, plur-bench, npm, and the awesome-claude-code listing); no release after v0.25.1 with @plur-ai/core in sync at 0.25.1 and the default branch quiet since the release; the benchmark page re-read with the 97.6 percent recall headline unchanged and plur.ai/pricing still answering 404; the push date re-read at 2026-12-13.
 - 2026-12-18 - Volatile re-verification: no release after v0.25.1; the pushed_at movement to 2026-12-17 sits outside the default branch (no commit past the v0.25.1 tag); no facts changed.
+- 2026-12-20 - Volatile re-verification: no release after v0.25.1; the pushed_at movement to 2026-12-19 sits outside the default branch (its newest commit stays the December 13 merge of #2058); no facts changed.
 
 ## See also
 
