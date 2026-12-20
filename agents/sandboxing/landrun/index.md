@@ -1,7 +1,7 @@
 ---
 title: Landrun
 created: 2026-10-09
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, landlock, linux, open-source]
 readability: 3
@@ -57,7 +57,7 @@ The costs are the Linux 5.13+ kernel (6.7+ for TCP controls) and the flag discip
 
 ## Compared to
 
-- [Fence](../fence/index.md): the agent-wired wrapper layering sandbox-exec, bubblewrap, Landlock, and seccomp with one policy file, sixty-nine releases deep with the v0.1.68 cut of 2026-12-09 ending a three-month stall; choose Landrun for the pure kernel primitive, Fence for agent workflows.
+- [Fence](../fence/index.md): the agent-wired wrapper layering sandbox-exec, bubblewrap, Landlock, and seccomp with one policy file, its revival train at v0.1.70 (2026-12-12) after the three-month stall ended at v0.1.68 on 2026-12-09; choose Landrun for the pure kernel primitive, Fence for agent workflows.
 - [Drop](../drop/index.md): builds a full namespace environment around your distro with an optional gVisor step-up; Drop when you want your environment kept, Landrun when you want one command fenced.
 - [aigate](../aigate/index.md): the dormant reference wrapper that adds ACLs, namespaces, egress allowlists, and masking; aigate is the richer design, Landrun the one with the community and the packages.
 
@@ -82,11 +82,12 @@ Not as an agent boundary by itself: no egress policy, no audit trail, no profile
 
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, 0 open issues, and the Compared-to and See-also Fence entries updated for the parent's v0.1.68 revival of 2026-12-09.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, and 0 open issues, so the resumed-train reading stands.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, 0 open issues, and the Compared-to and See-also Fence entries updated for the parent's revival train reaching v0.1.70 (2026-12-12).
 
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
-- [Fence](../fence/index.md) - the multi-primitive wrapper above the same Landlock layer, revived with the v0.1.68 cut of 2026-12-09
+- [Fence](../fence/index.md) - the multi-primitive wrapper above the same Landlock layer, revived with the v0.1.70 cut of 2026-12-12
 - [Drop](../drop/index.md) - the namespace environment with the gVisor step-up
 - [aigate](../aigate/index.md) - the dormant richer-mechanism reference in the same slot
 - [OpenShell](../openshell/index.md) - the vendor runtime that turns Landlock-style policy into organizational YAML

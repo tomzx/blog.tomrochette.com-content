@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -24,7 +24,7 @@ Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort m
 
 ## Status
 
-Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, and 294 as of 2026-12-11 (206 issues only by the search API), 288 as of 2026-12-12 (201 issues only by the search API), and 317 as of 2026-12-15 (215 issues only by the search API), 315 as of 2026-12-17 (221 issues only by the search API), 296 as of 2026-12-19 (214 issues only by the search API), created 2026-03-15, pushed 2026-12-19.
+Large and fast for an alpha: 22,754 stars, 3,142 forks as of 2026-10-16, 318 open issues and PRs as of 2026-11-21, 299 as of 2026-11-25, 290 as of 2026-12-02, 324 as of 2026-12-04, 328 as of 2026-12-05, and 299 as of 2026-12-09, 300 as of 2026-12-10, and 294 as of 2026-12-11 (206 issues only by the search API), 288 as of 2026-12-12 (201 issues only by the search API), and 317 as of 2026-12-15 (215 issues only by the search API), 315 as of 2026-12-17 (221 issues only by the search API), 296 as of 2026-12-19 (214 issues only by the search API), created 2026-03-15, pushed 2026-12-20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVIDIA/NemoClaw&type=date&theme=dark&legend=top-left" />

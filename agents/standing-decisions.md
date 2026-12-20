@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-20 | sandboxing | a version-bump merge without a tag is release-train information, not a release, and the record names the missing tag and object | OpenSandbox's 1.3.2-rc.1 batch (version bump plus release notes) merged 2026-12-20 with no release-1.3.2 tag or release object when read the same morning (extends the 2026-11-14 tag-without-object line)
 - 2026-12-20 | task-management | ordewell's v0.17.9 shipped the 128-commit block the same day's earlier pass had recorded unreleased, and agentrq's v0.27.11 through v0.27.13 shipped the hook-dedup commit the 2026-12-19 pass had read as main's one unreleased commit | extends the 2026-12-13 and 2026-12-14 release-after-the-pass lines
 - 2026-12-20 | task-management | an unreleased count under the 250 truncation line grounds directly in the compare API's ahead_by (pad's 67 past v0.27.0 and its-a-plan's 8 past v2.0.0), with the dated commit list still naming the commits | extends the 2026-12-14 compare line
 - 2026-12-20 | task-management | the dedicated-list check found no credible task-management-specific list for the twenty-third consecutive run | the search returned the cross-category scanner's territory (awesome-ade, awesome-software-factories, kyrolabs/awesome-agents), a generic kanban meta-list, and thin board candidates

@@ -1,7 +1,7 @@
 ---
 title: CubePod
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, kubernetes, kata, microvm, e2b-compatible]
 readability: 3
@@ -68,6 +68,7 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 ## Changes
 
 - 2026-12-15 - Created.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); v0.8.4 (2026-12-10) still the newest release with no push since 2026-12-14, so the young-platform reading stands.
 
 ## See also
 
