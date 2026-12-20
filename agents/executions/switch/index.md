@@ -1,7 +1,7 @@
 ---
 title: Switch
 created: 2026-11-19
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, chat-bridge, self-hosted]
 readability: 3
@@ -25,7 +25,7 @@ It is built by SandboxAQ (the license copyright reads SB Technology, Inc. dba Sa
 ## Status
 
 **Active, institutionally backed, and the largest chat-bridge in this category by stars, with an independent footprint of one thread.**
-4,587 stars as of 2026-11-19 (the creation baseline), 441 forks and 580 open issues and pull requests as of 2026-12-19 (GitHub API), repository created 2026-07-16 and pushed 2026-12-19 (a push that landed off the default branch, whose head stays the 2026-12-18 Salesforce sf CLI commit #2871, applying the 2026-12-05 push-off-main record).
+4,587 stars as of 2026-11-19 (the creation baseline), 443 forks and 578 open issues and pull requests as of 2026-12-20 (GitHub API), repository created 2026-07-16 and pushed 2026-12-20 (pushes landing off the default branch on the 19th and 20th, whose head stays the 2026-12-18 Salesforce sf CLI commit #2871, applying the 2026-12-05 push-off-main record).
 The release train is dense for a project this age: on 2026-12-09 every stable line moved again, switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.3 stable (all published that day, the controller promoted from its dev train) above the 2026-12-08 sweep that had moved switch-core and switch-agent-controller 0.33.0 through 0.33.2 and Console 0.42.0 at once, with the controller train promoting 0.33.4 to stable on 2026-12-14 and the 0.33.4-dev build train continuing daily (0.33.4-dev.999.g4a4c7a0 the newest build, 2026-12-18) while the canary line moved to 0.43.0-canary.2 (2026-12-18) above canary.1. The core 0.33.2 cut scopes the Chats surface to your own agents, matching the private scoping of rooms and devices, and the controller release runs managed agents on your own Linux or macOS machines behind a signature-checked install.
 The README carries a #1 Product of the Day Product Hunt badge, and the vendor's case study names Mount Sinai West's physician-led MSW Lab as a design partner, in alpha and built around the Trust product line rather than Rooms.
 The community footprint on Hacker News is one self-submitted thread (2026-08-27, 1 point, zero comments) linking the repository, so the stars carry no visible independent discussion anywhere.
@@ -90,6 +90,7 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 - 2026-12-17 - Volatile refresh after the 2026-12-17 push: the dev train moved on, switch-agent-controller 0.33.4-dev.979.g2673359 (2026-12-16) the newest dev build above the 0.33.4-dev.976 to .978 builds of the same day, while every stable line held (switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.4 stable); the counters refreshed (557 to 572 open issues and pull requests, forks steady at 436, pushed 2026-12-17).
 - 2026-12-18 - Volatile refresh after the 2026-12-18 push: the dev train moved on, switch-agent-controller 0.33.4-dev.990.gc219c86 (2026-12-18) the newest dev build above the 0.33.4-dev.980 to .989 builds of 2026-12-17 and 12-18, and the canary line moved to 0.43.0-canary.1 (2026-12-18, its first 0.43.0 canary above the 0.42.0-canary.4 line), while every stable line held (switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.4 stable, re-read past the wall on a hundred-item window); the counters refreshed (436 to 439 forks, 572 to 575 open issues and pull requests, pushed 2026-12-18).
 - 2026-12-19 - Volatile refresh after the 2026-12-19 push: the push recorded off main, the default branch's head staying the 2026-12-18 Salesforce sf CLI commit (#2871, applying the 2026-12-05 push-off-main record); the dev train moved to switch-agent-controller 0.33.4-dev.999.g4a4c7a0 and the canary line to 0.43.0-canary.2 (both 2026-12-18), while every stable line held (switch-core 0.33.3, Switch Console 0.42.1, and switch-agent-controller 0.33.4 stable, re-read past the wall on a hundred-item window); the counters refreshed (439 to 441 forks, 575 to 580 open issues and pull requests).
+- 2026-12-20 - Volatile refresh after the 2026-12-20 push: the push again recorded off main, the default branch's head still the 2026-12-18 Salesforce sf CLI commit (#2871); every train re-confirmed unchanged (switch-agent-controller 0.33.4-dev.999.g4a4c7a0 still the newest dev build, 0.43.0-canary.2 the newest canary, controller 0.33.4 stable the newest stable cut in the releases feed); the counters refreshed (441 to 443 forks, 580 to 578 open issues and pull requests).
 
 ## See also
 

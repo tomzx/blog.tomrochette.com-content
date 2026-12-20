@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -23,7 +23,7 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 ## Status
 
 **Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 61,899 forks as of 2026-12-19 on GitHub, with 29,000+ commits.
+About 207.3k stars as of 2026-10-13 and 61,896 forks as of 2026-12-20 on GitHub, with 29,000+ commits.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
@@ -104,6 +104,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-12-17 - Volatile refresh after the 2026-12-17 release and push signals: n8n@3.6.6 (2026-12-17) publishing unflagged above n8n@3.6.5, n8n@3.7.2 (2026-12-17) the newest prerelease above n8n@3.7.1, n8n@2.50.15 (2026-12-17) the newest 2.50 cut above n8n@2.50.14, with n8n@1.123.110 (2026-12-16) still the newest 1.x cut and the pointer tags `v2`, `stable`, and `beta` re-tagged 2026-12-17 still topping the feed; the counters refreshed (61,877 to 61,883 forks).
 - 2026-12-18 - Volatile refresh after the 2026-12-18 release and push signals: n8n@3.6.7 and n8n@3.6.8 (both 2026-12-18) publishing unflagged above n8n@3.6.6, n8n@3.7.3 and n8n@3.7.4 the newest prereleases above n8n@3.7.2, n8n@2.50.16 and n8n@1.123.111 (both 2026-12-18) the newest 2.50 and 1.x cuts, with the pointer tags `v2`, `stable`, and `beta` re-tagged 2026-12-18 still topping the feed; the counters refreshed (61,877 to 61,891 forks, the Status prose carrying the stale 61,877 figure of 2026-12-16 the 2026-12-17 bullet's refresh never moved).
 - 2026-12-19 - Volatile refresh after the 2026-12-19 push: the release trains re-confirmed unchanged on a re-read of the releases feed (n8n@3.6.8 of 2026-12-18 still the newest 3.x cut, the pointer tags `v2`, `stable`, and `beta` still topping it); the counters refreshed (61,891 to 61,899 forks).
+- 2026-12-20 - Volatile refresh after the 2026-12-20 push: every train re-confirmed unchanged (n8n@3.6.8 still the newest unflagged cut, n8n@3.7.4 the newest prerelease, n8n@2.50.16 and n8n@1.123.111 the newest 2.50 and 1.x cuts, the pointer tags `v2`, `stable`, and `beta` still topping the feed); the counters refreshed (61,899 to 61,896 forks).
 
 ## See also
 

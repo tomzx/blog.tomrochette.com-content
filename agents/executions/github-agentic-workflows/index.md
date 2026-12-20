@@ -1,7 +1,7 @@
 ---
 title: GitHub Agentic Workflows
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, workflows]
 readability: 3
@@ -25,7 +25,7 @@ It is built by GitHub Next with Microsoft Research, MIT-licensed, in public prev
 ## Status
 
 **Active preview with real traction.**
-About 5.4k stars as of 2026-10-13, 22,055 commits and 677 forks as of 2026-12-19 in `github/gh-aw`.
+About 5.4k stars as of 2026-10-13, 22,105 commits and 678 forks as of 2026-12-20 in `github/gh-aw`.
 The February 2026 Hacker News launch thread drew 302 points and 141 comments.
 The trust story has kept moving: an August 2026 billing bug forced the retirement of releases 0.68.4 through 0.71.3, a critical security advisory published August 27 forced the pre-emptive retirement of releases 0.83.3 through 0.85.3 (patched in 0.85.4), a notice that still sits in the README while the billing one was cleared, and a high-severity advisory published September 23 added an HTTPS egress allowlist bypass via TLS SNI domain fronting, affecting releases through 0.89.17 and patched in 0.89.17.
 Four more critical advisories landed on 2026-10-14: the worst (CVSS 9.2) lets sandboxed agent code steal the workflow job token through the credential sidecar and exfiltrate it past the egress filter, and three more cover MCP flag injection, an ungated `mcp-inspect` command path, and argv injection into spawned `gh aw` subcommands, all patched in the v0.91.12 to v0.91.13 window with no README notice for this batch as of 2026-10-16.
@@ -142,6 +142,7 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - 2026-12-17 - Fully re-verified in rotation with every cited URL re-fetched (all answering 200): recorded the v1.4.14 prerelease (2026-12-16) topping the train with parallel compilation, idle work-queue dispatchers, work deadlines and queue protocol v6 (v5 ledgers converting on the next write), the `azure-foundry-iq` `knowledge-base-federated` server with its recompile note, and the experimental `azure-databricks` connector; the README advisory notice and use-at-your-own-risk line, the about page's AIC billing, the six-engine page, and the ten-sample Custom AI engines list all re-confirmed in content, with the remaining cited URLs (the launch thread, the two cited pull requests, the older release-tag and advisory records) re-fetched answering 200; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new; the counters refreshed (21,903 to 21,944 commits, 671 to 674 forks, pushed 2026-12-17).
 - 2026-12-18 - Volatile refresh after the 2026-12-18 push: recorded the v1.4.15 prerelease (2026-12-17) topping the train with its two breaking changes (OpenTelemetry exports following the GenAI semantic conventions by default, with the old export behind `OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_compat`, and work-queue ledgers on protocol v3 through v5 failing with `unsupported_protocol` until an operator archives and deletes them); the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release, and the counters refreshed (21,944 to 22,035 commits, 674 to 675 forks).
 - 2026-12-19 - Volatile refresh after the 2026-12-19 push: recorded the v1.5.0 prerelease (2026-12-18) topping the train, which adds browser enclaves, new experimental connectors, and pull request review artifacts and tightens version, branch-name, and artifact-upload checks with its breaking changes flagged in the notes; v1.4.8 (2026-12-05) still the newest stable-marked release, and the counters refreshed (22,035 to 22,055 commits, 675 to 677 forks).
+- 2026-12-20 - Volatile refresh after the 2026-12-20 push: the train re-confirmed unchanged (v1.5.0 (2026-12-18) still the newest prerelease above the v1.4.14 and v1.4.15 prereleases, with v1.4.8 (2026-12-05) still the newest stable-marked release); the counters refreshed (22,055 to 22,105 commits, 677 to 678 forks).
 
 ## See also
 
