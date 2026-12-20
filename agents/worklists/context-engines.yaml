@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-20
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-19
+    last_checked: 2026-12-20
 # 46 most recent digest lines here (216 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-19 | context-engines | npm's range endpoint reads the running day (and the day before it) as zero downloads until aggregation, so a trailing-month window ending today records its trailing zero days as aggregation lag, as-is | headroom-ai, repomix, and @upstash/context7-mcp all read 12-18 and 12-19 as zero days in the same 2026-11-19 to 2026-12-19 window"

@@ -1,7 +1,7 @@
 ---
 title: Semble
 created: 2026-08-30
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
 ## Status
 
 **Young, active, and unusually well received for a search tool.**
-6,212 stars as of 2026-10-17 and 301 forks as of 2026-12-18 since the repo appeared on 2026-04-06, pushed 2026-12-18, with v0.9.2, released 2026-12-15 (the vicinity index bumped to 0.5.0 and orjson replaced with pydantic, #351, and rg matches sorted so the grep baselines run deterministic, #350), main one commit above the tag (compare checked 2026-12-18), following v0.9.1, released 2026-12-12 (the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes, #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot, #338, and agent instructions and sub-agents matched to the installed MCP setup, #345), following v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
+6,212 stars as of 2026-10-17 and 301 forks as of 2026-12-18 since the repo appeared on 2026-04-06, pushed 2026-12-20, with v0.9.2, released 2026-12-15 (the vicinity index bumped to 0.5.0 and orjson replaced with pydantic, #351, and rg matches sorted so the grep baselines run deterministic, #350), main one commit above the tag, the extensionless-script indexing by its shebang (#353, recorded 2026-12-18; compare re-checked 2026-12-20), following v0.9.1, released 2026-12-12 (the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes, #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot, #338, and agent instructions and sub-agents matched to the installed MCP setup, #345), following v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
 </picture>
 
-139,752 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-18; the prior readings were 128,384 on 2026-12-15, 122,249 on 2026-12-12, 125,101 on 2026-12-08, 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
+137,571 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-20; the prior readings were 139,752 on 2026-12-18, 128,384 on 2026-12-15, 122,249 on 2026-12-12, 125,101 on 2026-12-08, 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
 The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up Show HN threads on April 26 and May 3 (7 and 8 points, no comments); a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
 
 ## Strengths
@@ -90,6 +90,8 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-12-12 - Recorded release v0.9.1 (2026-12-12: the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot #338, and agent instructions and sub-agents matched to the installed MCP setup #345), main even with the tag (compare checked 2026-12-12); pushed refreshed to 2026-12-12 and the trailing-month PyPI figure refreshed (122,249, was 125,101).
 - 2026-12-15 - Full rotation re-verification plus release recording: recorded release v0.9.2 (2026-12-15: the vicinity index bumped to 0.5.0 and orjson replaced with pydantic, #351, and rg matches sorted so the grep baselines run deterministic, #350), main even with the tag (compare checked 2026-12-15); every cited URL re-fetched through the day's liveness batch with its api.github.com 403 lines read through the authenticated commits feed, releases feed, and compare endpoint, the release-tag objects and pull bodies standing from their earlier reads; the trailing-month PyPI figure and the fork count refreshed (128,384 and 299, pushed 2026-12-15); no price change.
 - 2026-12-18 - Recorded main's unreleased 2026-12-18 commit above v0.9.2 (extensionless scripts indexed by their shebang, #353), v0.9.2 still the latest release (releases feed re-checked); the trailing-month PyPI figure and the fork count refreshed (139,752 and 301, pushed 2026-12-18); no price change.
+
+- 2026-12-20 - The pushed date refreshed (2026-12-20, the movement reading as non-default-branch activity) and the trailing-month PyPI figure refreshed (137,571 on 2026-12-20 beside the 139,752 read on 2026-12-18); no release since v0.9.2 and main still one commit above the tag (#353).
 
 ## See also
 

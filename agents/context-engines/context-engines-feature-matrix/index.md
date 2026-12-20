@@ -1,7 +1,7 @@
 ---
 title: "Context Engines Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-11
+updated: 2026-12-20
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, context-engines, code-retrieval, developer-tools]
 readability: 3
@@ -41,7 +41,7 @@ The review service that used to sit in this table, Greptile, moved to the Code r
 The Writes code row makes the split visible: Augment ships authoring agents, Sourcegraph's Agentic Batch Changes stays in the migration lane, Serena edits at the symbol level when the task asks, CodeAlive's review agent only comments on PRs, code-review-graph applies renames only after a preview, Vanna generates SQL and chart code but not application code, and the remaining 2026 columns refuse the code-writing job entirely.
 
 **I read the delivery row as the lock-in axis the marketing never names.**
-Sourcegraph speaks MCP (plus API and CLI surfaces) to any agent; Repomix hands a plain file to anything that reads; Semble installs itself into whatever agents it finds, MCP, AGENTS.md instructions, or a sub-agent; code-review-graph's installer is the widest surface here, one command writing MCP entries, hooks, skills, and rules text into up to sixteen detected platforms, with an uninstall documented to remove exactly what it wrote; Graft goes furthest in commitment, hooks, a statusline, and MCP config travelling inside the repo; Augment's Context Engine only drives Augment's own surfaces, so its documented token savings are purchasable only inside its own harness; Vanna stays on that pole too, its context reaching end users through the `<vanna-chat>` component and FastAPI routes you embed, with no MCP surface.
+Sourcegraph speaks MCP (plus API and CLI surfaces) to any agent; Repomix hands a plain file to anything that reads; Semble installs itself into whatever agents it finds, MCP, AGENTS.md instructions, or a sub-agent; code-review-graph's installer is the widest surface here, one command writing MCP entries, hooks, skills, and rules text into up to eighteen detected platforms, with an uninstall documented to remove exactly what it wrote; Graft goes furthest in commitment, hooks, a statusline, and MCP config travelling inside the repo; Augment's Context Engine only drives Augment's own surfaces, so its documented token savings are purchasable only inside its own harness; Vanna stays on that pole too, its context reaching end users through the `<vanna-chat>` component and FastAPI routes you embed, with no MCP surface.
 Context7 and Headroom sit at the opposite pole: both are outside services (hosted or local) that any agent can consume, Context7 through one MCP registration or skill and Headroom through one wrap command across sixteen agents, which makes them the cheapest columns to try and the easiest to drop.
 Entroly lands on that same pole one receipt deeper: one pip install and `entroly go` starts a proxy, an MCP server, and reversible host hooks, and `entroly activation status` reports whether the hook actually ran, though the savings exist only when requests take the Entroly route, as its own docs concede.
 LLMLingua goes further out still, a library with no service at all, so the integration work and the deletion risk both land on the caller.
@@ -130,6 +130,7 @@ LLMLingua's 20x and RAG-gain numbers are the only ones here that went through pe
 - 2026-12-05 - Updated the Context7 index-model cell for the 2026-12-02 docs change listing source-code search as turn-on-able again from the dashboard Tools tab (the 2026-11-19 turn-off reversed; the note recorded the reversal 2026-12-03 and the cell had lagged it); no membership change.
 - 2026-12-09 - Updated the Jevgrep efficiency cell for the benchmark correction (28.63 percent Sol-only with the all-in at rough parity per the 0.5.0 combined-cost research, replacing the roughly-29-percent reading the note carried); no membership change.
 - 2026-12-11 - Extended from twenty-one to twenty-two columns with Ripwire (Red Hat Emerging Technologies' zero-dependency call-graph repo-map CLI with an opt-in MCP server), inserted in sorted position between Repowise and rtk and traced to the new note; the intro, reading, efficiency, and choosing sections updated for the twenty-second job.
+- 2026-12-20 - Corrected the code-review-graph delivery cell's platform count from sixteen to eighteen (the README's installer list grew, per the 2026-12-20 rotation re-verification of the note); no membership change.
 
 ## See also
 
