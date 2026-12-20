@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -26,6 +26,7 @@ Around that core it layers a dashboard UI, DAG workflows with human-in-the-loop 
 Active and shipping fast: 885 stars as of 2026-10-15, created 2025-12-19, daily releases through v1.173.0 (2026-10-15, a day after v1.172.0 and two after v1.171.1), then a version-line reset: v2.0.0 landed 2026-10-16, v2.1.0 2026-10-17, v2.2.0 and v2.3.0 2026-10-18, and v2.4.0 through v2.4.2 on 2026-10-19, then v2.4.3 through v2.4.5 on 2026-10-20 and 2026-10-21, v2.5.0 on 2026-10-22, v2.5.1 and v2.5.2 on 2026-10-23, v2.5.3 on 2026-10-24, v2.5.4 on 2026-10-25, v2.6.0 on 2026-10-26, and v2.7.0 on 2026-10-27 with v2.7.1 and v2.7.2 on 2026-10-28 and v2.7.3 on 2026-10-29, then v2.7.4 and v2.7.5 on 2026-10-30, v2.7.6 on 2026-10-31, v2.7.7 on 2026-11-01, and v2.7.8 through v2.7.10 on 2026-11-02 through 2026-11-04, then v2.8.0 through v2.8.2 on 2026-11-05 and 2026-11-06, then v2.8.3 on 2026-11-07 and v2.9.0 on 2026-11-08, then v2.9.1 on 2026-11-09, v2.10.0 on 2026-11-10, v2.11.0 on 2026-11-11, v2.12.0 on 2026-11-12, and v2.13.0 on 2026-11-13 followed by v2.13.1 on 2026-11-14, v2.13.2 on 2026-11-15, v2.13.3 on 2026-11-16, and v2.13.4 on 2026-11-17, then v2.13.5 on 2026-11-18 and v2.14.0 on 2026-11-19, followed by v2.14.1 on 2026-11-20, v2.14.2 on 2026-11-21, v2.14.3 on 2026-11-22, v2.14.4 on 2026-11-23, v2.14.4 on 2026-11-23, and v2.14.5 on 2026-11-24, then v2.15.0 on 2026-11-25 (the alert task source and a tags filter on the tasks API, realtime row refresh and page presence over the existing socket, and agent-fs 0.18.38), a jump to a v2 major one day after the v1.173.0 tag, with the release bodies carrying install tags and no breaking-change notes (GitHub API, releases, npm 2.15.0, as of 2026-11-25).
 As of 2026-12-17 the train has moved past v2.19.5 (2026-12-16) to v2.19.6 (2026-12-17) (GitHub releases feed).
 As of 2026-12-18 the train has moved past v2.19.6 (2026-12-17) to v2.20.0 (2026-12-18, install tags only), the default branch pushed 2026-12-18, per the GitHub releases feed.
+As of 2026-12-20 the train stands at v2.21.1 (2026-12-20), the v2.20 and v2.21 lines having run past the v2.19.5 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 As of 2026-12-15 the train has moved past v2.19.3 (2026-12-14) to v2.19.4 (2026-12-15) (GitHub releases feed).
 As of 2026-12-16 the train has moved past v2.19.4 (2026-12-15) to v2.19.5 (2026-12-16) (GitHub releases feed).
   As of 2026-12-14 the train has moved past v2.19.2 (2026-12-13) to v2.19.3 (2026-12-14) (GitHub releases feed).
@@ -122,6 +123,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-16 - Recorded the v2.19.5 release (2026-12-16).
 - 2026-12-17 - Recorded the v2.19.6 release (2026-12-17).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v2.20.0 (2026-12-18, install tags only) on the train, the default branch pushed 2026-12-18.
+- 2026-12-20 - Volatile refresh: recorded the train at v2.21.1 (2026-12-20) past the v2.20.0 install-tag release recorded 2026-12-18.
 
 ## See also
 

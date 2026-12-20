@@ -1,7 +1,7 @@
 ---
 title: Buzz
 created: 2026-10-02
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, communication, nostr, self-hosted]
 readability: 3
@@ -27,6 +27,7 @@ Active and heavily starred: about 35,981 stars since 2026-03-06 as of 2026-10-15
 As of 2026-11-27 the default branch's latest commit is 2026-11-26, desktop v0.5.30 still the latest release, and main's unreleased batch reads: canvas set guarded with --expected, the iOS error for a channel that was not created, relay call-site stacks trimmed (GitHub API).
 
 As of 2026-12-19 the repository reads pushed 2026-12-19 with main's head commit 2026-12-18, and desktop-v0.5.30 (2026-11-14) is still the last release (GitHub API).
+As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), and desktop-v0.5.30 (2026-11-14) is still the last release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=block/buzz&type=date&theme=dark&legend=top-left" />
@@ -85,6 +86,7 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, desktop v0.5.30 still the latest release; main's unreleased batch recorded (canvas set guarded with --expected, the iOS error for a channel that was not created, relay call-site stacks trimmed).
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-12 (main 2026-12-11), desktop-v0.5.30 (2026-11-14) still the last release, no factual drift.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the repo API re-read through gh api); the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), desktop-v0.5.30 (2026-11-14) still the last release.
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

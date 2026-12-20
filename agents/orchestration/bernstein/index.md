@@ -1,7 +1,7 @@
 ---
 title: Bernstein
 created: 2026-10-06
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, deterministic-scheduling, policy-as-code, worktrees, audit]
 readability: 3
@@ -28,6 +28,7 @@ v3.22.0 fixed a recovery-watchdog loop in which a run stopped on purpose could b
 The star count fell from the 1,404 recorded on 2026-10-06 to about 1,200 by 2026-10-10, a roughly 200-star drop in four days that GitHub sometimes produces when it removes bot-starred accounts, and the note records it because a falling count on a governance tool is itself a signal.
 
 As of 2026-12-19 the latest release is v4.1.1 (2026-12-19, worktree garbage collection re-checking each selected path under its lock immediately before removal and a failed skills-install rename restoring the whole set) after v4.1.0 (2026-12-17, retry approvals separated from recovery refreshing the board, plus dashboard and demo polish), per the GitHub releases feed.
+As of 2026-12-20 the latest release is v4.1.2 (2026-12-19, an idempotency-key retry for self-created subtasks: a stable non-secret key sent on task self-create lets a timed-out or 503'd call be retried with the same body) past v4.1.1 (2026-12-19), with the repository pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sipyourdrink-ltd/bernstein&type=date&theme=dark&legend=top-left" />
@@ -84,6 +85,8 @@ Not for teams that want LLM-driven planning, a GUI-first experience, or a projec
 - 2026-12-03 - Volatile refresh: recorded v4.0.3 (2026-12-02, multi-tenant scope isolation and MCP URL containment patches) as the latest release.
 - 2026-12-07 - Volatile refresh: recorded Bernstein advancing to v4.0.4 (2026-12-05, a dependency patch keeping FastAPI installs inside the supported OpenTelemetry API range).
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); v4.0.4 (2026-12-05) still the latest release.
+- 2026-12-20 - Volatile refresh: recorded v4.1.2 (2026-12-19, the self-create idempotency-key retry) past v4.1.1.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); v4.1.2 (2026-12-19) recorded as the latest release past v4.1.1, the repository pushed 2026-12-20.
 
 ## See also
 

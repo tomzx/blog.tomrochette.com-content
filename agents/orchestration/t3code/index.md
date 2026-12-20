@@ -1,7 +1,7 @@
 ---
 title: T3 Code
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile-client, control-surface]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-11-27 the newest stable is v0.1.13 (2026-11-26, 401 changes from 52 c
 
 As of 2026-12-09 T3 Code's release line stands at v0.1.15 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-19 the newest stable is v0.1.17 (2026-12-19), with a v0.1.18-nightly line riding and the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with v0.1.17 (2026-12-19) still the newest stable and the v0.1.18-nightly line riding (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&legend=top-left" />

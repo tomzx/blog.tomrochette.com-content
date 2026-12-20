@@ -1,7 +1,7 @@
 ---
 title: CLI Agent Orchestrator
 created: 2026-10-28
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, aws, python, tmux]
 readability: 3
@@ -26,6 +26,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-27, v2.5.5 still 
 **No independent coverage exists: I found no HN thread, and the footprint is the vendor's own docs, course, and repository, the same launch-echo-only record that OpenHarness carried at admission.**
 
 As of 2026-12-14 CLI Agent Orchestrator's release line stands at GitHub v2.6.0 (2026-12-07) with PyPI re-read still at 2.5.5, per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with the GitHub v2.6.0 (2026-12-07) release still the newest and PyPI caught up at 2.6.0 (checked 2026-12-20), the two channels now level.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&legend=top-left" />

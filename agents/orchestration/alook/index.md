@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -33,6 +33,7 @@ No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the i
 As of 2026-12-10 Alook's release line stands at v0.1.90 (2026-12-10), per the GitHub releases feed.
 As of 2026-12-12 the line stands at v0.1.92 (2026-12-11, bug fixes: a stale page-host cron trigger cleared and R2 attachment downloads hardened), per the GitHub releases feed.
 As of 2026-12-19 the line stands at v0.1.104 (2026-12-18) past v0.1.102 and v0.1.103 (both 2026-12-18), per the GitHub releases feed.
+As of 2026-12-20 the line stands at v0.1.107 (2026-12-19), having run past the v0.1.104 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
@@ -98,6 +99,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v0.1.96 (2026-12-15) at the release head and the npm trailing month at 8,098 (to 2026-12-13), up from 4,463.
 - 2026-12-16 - Recorded the v0.1.98 release (2026-12-16).
 - 2026-12-17 - Recorded the v0.1.101 release (2026-12-17) past v0.1.99 and v0.1.100 (both 2026-12-16).
+- 2026-12-20 - Volatile refresh: recorded the v0.1.107 release (2026-12-19).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -50,6 +50,7 @@ The independent record is thin: Hacker News carries six stories naming it, none 
 
 As of 2026-12-09 Kortix's release line stands at v0.18.2 (2026-12-07), per the GitHub releases feed.
 As of 2026-12-19 the train stands at v0.18.19 (2026-12-18) past v0.18.18 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 the train stands at v0.18.21 (2026-12-20), having run past the v0.18.19 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&legend=top-left" />
@@ -127,6 +128,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-15 - Recorded the v0.18.15 release (2026-12-15).
 - 2026-12-16 - Recorded the v0.18.16 release (2026-12-16).
 - 2026-12-17 - Recorded the v0.18.17 release (2026-12-17).
+- 2026-12-20 - Volatile refresh: recorded the v0.18.21 release (2026-12-20).
 
 ## See also
 

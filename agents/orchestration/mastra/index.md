@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -34,6 +34,7 @@ Funding: $13M seed announced 2025-10-08 from 120+ investors including YC, Paul G
 On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple npm packages, with an incident report and fixes.
 
 As of 2026-12-19 the newest release is @mastra/core 1.91.0 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with `@mastra/core` 1.91.0 (2026-12-18) still the newest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&legend=top-left" />

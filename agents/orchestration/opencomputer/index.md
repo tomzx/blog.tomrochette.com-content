@@ -1,7 +1,7 @@
 ---
 title: OpenComputer
 created: 2026-11-27
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, slack, cloud-agents, open-source, devin-alternative]
 readability: 3
@@ -36,6 +36,7 @@ A prerelease line opened after the launch: opc-v0.1.0-rc.12 (2026-11-27) tags `o
 Main moved fast in the days after launch, with self-hosting commits landing 2026-11-27 (the Computer gateway under Miniflare on one VM, a host-install script).
 The footprint is one thread: a self-submitted 131-point Show HN on 2026-11-20 with 36 comments, mostly naming complaints and questions the founders answered, with no independent hands-on report inside it, plus two third-party write-ups, a competitor's roundup (Munder Difflin, 2026-11-21) and a vendor-blog analysis (MewCP, 2026-11-21).
 The LavX News write-up the 2026-11-26 scan recorded was not found this run.
+As of 2026-12-20 main pushed 2026-12-19 with v0.6.0.50 (2026-11-09) still the release head and the opc rc prerelease line beneath it (GitHub API).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -27,6 +27,7 @@ Active on the default branch: pushed 2026-12-05, 33 open issues, 929 stars, and 
 As of 2026-12-14 the release list head is a stable, v0.23.2 (2026-12-13), past the v0.22.5-beta line that stood at v0.22.5-beta.3 (2026-12-05) (GitHub releases feed).
   As of 2026-12-15 the default branch was pushed 2026-12-15 with v0.23.2 (2026-12-13) still the stable head (GitHub API).
 As of 2026-12-18 the default branch was pushed 2026-12-18 and the release list carries three trains: the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it, plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18) (GitHub releases feed).
+As of 2026-12-20 the semver line's stable head is v0.23.3 (2026-12-19), past the v0.23.2 stable the 2026-12-18 reading recorded beside the v0.23.3-beta.3 prerelease, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 The release list counts 94 releases since the repository was created on 2025-09-25, and its head is a beta, v0.22.5-beta.3 (2026-12-05).
 The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings on desktop and Android, a Gemini API endpoint option, and GitLab merge requests.
 Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
@@ -81,6 +82,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the stable head stays v0.23.2 (2026-12-13) with the default branch pushed 2026-12-15.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list carries three trains, the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18), the default branch pushed 2026-12-18.
 - 2026-12-18 - The repository relicensed from Apache-2.0 to AGPL-3.0 (the LICENSE file is the GNU AGPL v3 text and GitHub asserts AGPL-3.0), caught by the preflight license check; the definition, What it is, Pricing, Cautions, and license reference corrected.
+- 2026-12-20 - Volatile refresh: recorded v0.23.3 (2026-12-19) as the stable head, past the v0.23.2 stable the prerelease line had accompanied.
 
 ## See also
 

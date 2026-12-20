@@ -1,7 +1,7 @@
 ---
 title: Foremerge
 created: 2026-09-22
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, coordination, git-worktrees, open-source]
 readability: 3
@@ -87,7 +87,9 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo, README, site, releases, the substack essay, the HN thread); no drift, the default branch still pushed 2026-11-13.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-13 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
 
-- 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.- 2026-12-14 - Recorded the first 1.0 stable, v1.0.0 (2026-12-14).
+- 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
+- 2026-12-14 - Recorded the first 1.0 stable, v1.0.0 (2026-12-14).
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository pushed 2026-12-14 with v1.0.0 (2026-12-14) still the latest release, no factual drift; the two run-on Changes bullets above split onto their own lines.
 
 ## See also
 

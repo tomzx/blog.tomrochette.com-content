@@ -1,7 +1,7 @@
 ---
 title: tuios
 created: 2026-10-28
-updated: 2026-12-12
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, go, worktrees]
 readability: 3
@@ -24,6 +24,7 @@ Gaurav Gosain maintains it as a solo project with 5,500-plus commits.
 
 Active and fast: 6,175 stars on a repository created 2025-09-06, pushed 2026-11-27, with v0.13.3 (2026-11-16, a security and fix release closing four privately reported issues and the v0.13.2 focus-keys regression) the latest release after v0.13.2 (2026-11-15, agents-view polish for running many agents at once: wrapped and one-key-copyable code blocks in the thread, click-to-quick-look file paths, and an answer jumping to the next agent that needs you, with a live `tuios daemon upgrade`), after v0.13.1 (2026-11-15) after v0.12.1 (2026-10-31) and v0.12.0 (2026-10-30) and v0.11.1 (2026-10-26, three reported security advisories fixed plus worktree keys and a new theme) (GitHub API, releases, as of 2026-11-27). Main, pushed 2026-11-27, carries an unreleased batch: the sim daemon no longer reloading XDG paths, pane history read through its window, and scratch panes counted and named in tuios ls (GitHub API, as of 2026-11-27).
 As of 2026-11-27 v0.13.3 still the latest release per the GitHub releases feed, with the push date refreshed to 2026-11-27 and main's unreleased batch recorded (git marks, changes, and review in the Files view, named holds that every session of a daemon sees, a crew skill topic for the state a lead keeps).
+As of 2026-12-20 main pushed 2026-12-20 with v0.13.3 (2026-11-16) still the latest release (GitHub API).
 Install paths cover Homebrew, AUR, Nix (including nixpkgs), an install script, and Docker, and the docs site ships an in-browser WebAssembly tour.
 **The adoption-scrutiny gap is the caution: the only HN thread is 5 points from 2025-10-20, so 6.2k stars arrived without a public debate record, and the only third-party echo is a directory's Tool of the Week badge.**
 

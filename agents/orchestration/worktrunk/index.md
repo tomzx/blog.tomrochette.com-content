@@ -1,7 +1,7 @@
 ---
 title: Worktrunk
 created: 2026-08-30
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, git-worktrees, cli, open-source]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-27, v0.83.0 still
 
 As of 2026-12-14 the release line stands at v0.85.1 (2026-12-13), per the GitHub releases feed.
 As of 2026-12-18 the default branch pushed 2026-12-18, v0.85.1 (2026-12-13) still the latest release, per the GitHub API.
+As of 2026-12-20 main pushed 2026-12-20 with v0.85.1 (2026-12-13) still the latest release (GitHub API).
 As of 2026-12-09 Worktrunk's release line stands at v0.84.0 (2026-12-08), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&theme=dark&legend=top-left" />

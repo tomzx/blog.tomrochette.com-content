@@ -1,16 +1,16 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
 audience_notes: >
   Engineers who already run Claude Code, Codex CLI, or Cursor and are weighing a role-and-workflow layer that adds planning, parallel builders, and a review gate on top of the agents they have.
   Assumes you know what a harness hook is, that skills are markdown files a coding agent loads, and that a Stop hook can send an agent back to work.
 ---
 
-oh-my-agent (`oma`) is Eunkwang Shin's MIT team-of-roles harness for existing coding agents: 12 specialist roles, 21 workflow slash commands, and 32 skills written from one `.agents/` folder into 14 runtimes, with hooks that keep a workflow running until you say it is done.
+oh-my-agent (`oma`) is Eunkwang Shin's team-of-roles harness for existing coding agents: 12 specialist roles, 21 workflow slash commands, and 32 skills written from one `.agents/` folder into 14 runtimes, with hooks that keep a workflow running until you say it is done.
 
 **The control layer is the product: a Stop hook sends a persistent workflow back to work up to five times or for two hours, and the installer changes settings outside your project by default, so I would read its defaults page before running the one-line install.**
 
@@ -37,6 +37,7 @@ Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot
 Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
 
 As of 2026-12-19 the CLI line stands at cli-v27.6.1 (2026-12-19) and the web line at web-v18.5.1 (2026-12-19), the two trains having run past the cli-v27.3.0 and web-v18.3.0 pair recorded here, per the GitHub releases feed.
+As of 2026-12-20 the CLI line stands at cli-v27.7.1 (2026-12-20) after cli-v27.7.0 (2026-12-19), and the web line at web-v18.6.0 (2026-12-19), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
@@ -65,7 +66,7 @@ A French write-up that reads as a hands-on test of the Stop hook names the autho
 
 ## Pricing
 
-Free and open source under MIT.
+Free and open source under the MIT + NO CLAUDE License (MITNC-1.0): the standard MIT grant with Anthropic, PBC, its affiliates, and every system acting for them named as excluded parties, so no license, permission, or right of any kind is granted to them for training, evaluation, benchmarking, or any other use of the work, with the exclusion flowing down through sublicenses and a violation terminating the infringing party's rights.
 No paid tier; you pay the model usage of the runtime you drive, and the docs site links a GitHub Sponsors page.
 
 ## Compared to
@@ -93,6 +94,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-10 - Volatile refresh: recorded the CLI line advancing to cli-v27.1.5 (2026-12-10, hook manifests hashed over line-ending-normalized content), two majors past the prose the 2026-12-09 rotation left at cli-v25.5.0.
 - 2026-12-11 - Volatile refresh: recorded the CLI line at cli-v27.1.6 (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
 - 2026-12-17 - Recorded the CLI line at cli-v27.3.0 (2026-12-17) past cli-v27.2.0 and the web line at web-v18.3.0 (2026-12-17), two web majors past the v16 line last recorded.
+- 2026-12-20 - Recorded the license at the MIT + NO CLAUDE License (MITNC-1.0) the LICENSE file states (the MIT grant with Anthropic, PBC, and its affiliates as excluded parties, which GitHub cannot assert), the trains at cli-v27.7.1 (2026-12-20) and web-v18.6.0 (2026-12-19), and every cited URL re-fetched and live.
 
 ## See also
 
@@ -103,7 +105,8 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 
 ## References
 
-- https://api.github.com/repos/first-fluke/oh-my-agent - stars, forks, license, creation and push dates, as of 2026-11-29
+- https://api.github.com/repos/first-fluke/oh-my-agent - stars, forks, creation and push dates, as of 2026-11-29 <!-- preflight-license: unknown -->
+- https://api.github.com/repos/first-fluke/oh-my-agent/license - the LICENSE file's MIT + NO CLAUDE License (MITNC-1.0) text: the MIT grant with the Anthropic exclusion, flow-down, and termination terms, read 2026-12-20
 - https://github.com/first-fluke/oh-my-agent - the README: the roles, workflows, and skills counts, the 14 installer targets, the installer's default writes and attribution changes, the hook table, and the host-differences matrix
 - https://api.github.com/repos/first-fluke/oh-my-agent/contents/docs/SUPPORTED_AGENTS.md - the per-runtime skill paths, the hook-event matrix, and the subagent-spawning table
 - https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=30 - the cli and web release trains ending at cli-v25.0.8 (2026-12-01) and web-v16.0.1 (2026-11-29), as of 2026-12-01

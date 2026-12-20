@@ -1,7 +1,7 @@
 ---
 title: cmux
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, terminal, parallel-agents, macos]
 readability: 3
@@ -113,6 +113,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 - 2026-11-29 - Stated the license terms from the LICENSE file (GPL-3.0-or-later project material, BUSL-1.1 server directories requiring a commercial license from Manaflow for production use including self-hosting), resolving the preflight unknown-license finding.
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the bounds.dev review 200, the repo API behind the shared unauthenticated limit re-read through gh api); releases/latest still answers v0.65.2.2 (2026-10-27) as the semver head with the ffi tag train continuing past it (pushed 2026-12-12), no factual drift.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the `cmux-app-ffi` commit-hash prerelease builds continue daily (newest 2026-12-20) with the v2.0.0 and v1.38.x bare tags still standing unpublished past the v0.65.2.2 semver head (GitHub API).
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the orchestration layer this note belongs to

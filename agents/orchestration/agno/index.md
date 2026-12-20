@@ -1,7 +1,7 @@
 ---
 title: Agno
 created: 2026-09-29
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -38,6 +38,7 @@ As of 2026-12-15 the release line stands at v3.3.4 (2026-12-14), per the GitHub 
 As of 2026-12-18 the default branch pushed 2026-12-18, v3.3.4 (2026-12-14) still the latest release on GitHub and PyPI, per the GitHub API.
   As of 2026-12-12 Agno's release line stands at v3.3.3 (2026-12-11, human-in-the-loop MCP elicitation that pauses a run when an MCP server requests input), per the GitHub releases feed.
 As of 2026-12-19 the latest release is v3.3.5 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v3.3.5 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agno-agi/agno&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agno-agi/agno&type=date&legend=top-left" />

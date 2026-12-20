@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-15
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -27,6 +27,7 @@ By Enes Kirca as an indie project, repository created 2026-06-15, BUSL-1.1 licen
 Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-30 with no commit past v0.5.3 on main, releases through v0.5.3 (2026-11-23, a stable release that quotes selected text from an agent's conversation or terminal into its message box as a Markdown quote, opens a Claude subagent's transcript as a conversation that stays open while it works, and lists subagents under their session in the sidebar) after the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation) and v0.5.1 (2026-11-06), and a Trendshift listing on the README.
 The installer download badge reads 21.8k across all releases as of 2026-12-07, up from 21.1k on 2026-12-01, 20.1k on 2026-11-24, and 18.8k on 2026-11-15.
   As of 2026-12-15 the installer badge reads 22.6k and the default branch's last commit stands at 2026-12-10 with v0.5.3 (2026-11-23) still the release head (the repository-level pushed timestamp reads 2026-12-14).
+  As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />

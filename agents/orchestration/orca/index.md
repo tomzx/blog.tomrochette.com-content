@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -39,6 +39,7 @@ As of 2026-12-12 the latest release is v1.4.307 (2026-12-12, Orca at home on Lin
 
 As of 2026-12-09 Orca's release line stands at v1.4.300 (2026-12-09), per the GitHub releases feed.
 As of 2026-12-19 the train stands at v1.4.314 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 the train stands at v1.4.316 (2026-12-20), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&legend=top-left" />
@@ -127,6 +128,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-16 - Recorded the v1.4.311 release (2026-12-15).
 - 2026-12-17 - Recorded the v1.4.312 release (2026-12-16).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v1.4.313 (2026-12-17, the chat-channel file sends and per-terminal account switching) on the train, the default branch pushed 2026-12-18.
+- 2026-12-20 - Volatile refresh: recorded the v1.4.316 release (2026-12-20).
 
 ## See also
 

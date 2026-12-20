@@ -1,7 +1,7 @@
 ---
 title: Gas Town
 created: 2026-08-27
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, multi-agent, git-worktrees, open-source, tmux]
 readability: 3
@@ -26,6 +26,7 @@ Claude Code is the default runtime with Codex, Copilot, Gemini, and Cursor confi
 **Shut down: Yegge killed the project in September 2026 and admitted he never successfully built anything with it, so the category's most famous experiment is now a death record that stays because deaths are information.**
 Per [Latent Space's AINews roundup](https://www.latent.space/p/ainews-reality-checks-on-ai-news) (2026-09-17), citing Dan Luu's 2026-09-15 post on X, Yegge shut Gas Town down despite spending many thousands a month on coding agent subscriptions.
 As of 2026-10-11: 18,323 stars, 1,686 forks, 507 open issues, created 2025-12-16, latest release v1.2.1 on 2026-06-06.
+As of 2026-12-20 main pushed 2026-12-18 with v1.2.1 (2026-06-06) still the latest release (GitHub API).
 The repository is not entirely frozen: security-fix commits for a Go toolchain CVE and a git CVE landed on the default branch on 2026-11-12 (GitHub API), with the release line unmoved since v1.2.1, so the repo is a maintained archive rather than an abandoned one.
 
 <picture>

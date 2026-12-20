@@ -1,7 +1,7 @@
 ---
 title: Cezar
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktree, vps, review-gate]
 readability: 3
@@ -31,6 +31,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new releas
 The npm package shows 1,544 published versions since July 2026 (near-daily publishes) and 95,851 downloads in October 2026.
 
 As of 2026-12-19 the repository was pushed 2026-12-19 (GitHub API) with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable.
+As of 2026-12-20 main pushed 2026-12-20 with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-mercato/cezar&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=open-mercato/cezar&type=date&legend=top-left" />

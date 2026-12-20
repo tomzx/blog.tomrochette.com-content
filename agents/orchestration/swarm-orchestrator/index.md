@@ -1,7 +1,7 @@
 ---
 title: Swarm Orchestrator
 created: 2026-10-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, coding-agent, evidence, git-worktrees]
 readability: 3
@@ -83,6 +83,7 @@ Not for teams wanting a GUI or supervision of Claude Code and friends, and not f
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v15.0.0 still the latest published release; main's unreleased batch recorded (an overhaul branch and a release/17.0.0 branch merged into main with no published 17.0.0 release yet).
 - 2026-12-01 - Out-of-rotation re-verification on the preflight's dead-URL finding: docs/claims.md was deleted in the cut-down to the verifier (commit a37496b, landed with the overhaul merge), so Strengths and Cautions were rewritten against the v17 README and the claims reference replaced by the removing commit; the GitHub release line recorded at v17.1.1 (2026-11-27) with npm matching at 17.1.1 and 1,526 downloads in the trailing month to 2026-11-29.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the npm trailing month restated at 689 (to 2026-12-09) after 1,526 (to 2026-11-29), the release line still topping at v17.1.1.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the default branch's latest commit stays 2026-12-16 with v17.1.1 (2026-11-27) still the latest release (GitHub API).
 
 ## See also
 

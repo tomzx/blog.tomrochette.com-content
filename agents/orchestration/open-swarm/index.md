@@ -1,7 +1,7 @@
 ---
 title: Open Swarm
 created: 2026-09-27
-updated: 2026-12-13
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mission-control, human-in-the-loop, worktrees]
 readability: 3
@@ -38,6 +38,7 @@ The last open-source state documented below is the AGPL-3.0 experimental line, a
 </picture>
 
 **The signal across the note's whole life is a license story in three acts: a README MIT badge over an AGPL-3.0 file (September 2026), then a proprietary declaration with the source history replaced by a build shell (October 2026). The badge was the first piece of documentation not to trust, and the pivot was the second.**
+As of 2026-12-20 the repository reads pushed 2026-12-16 with main's head commit 2026-10-03 (side branches) with v1.8.1 (2026-11-24) still the newest stable and the v1.8.2-exp prerelease line riding (GitHub API), per the GitHub releases feed.
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -33,6 +33,7 @@ No project story on Hacker News exists: the name query returns only the Aaron Sw
 Independent coverage is otherwise absent: no review, benchmark, or hands-on write-up surfaced in this run, so the adoption record is the star count alone.
 
 As of 2026-12-19 the train stands at v0.0.188 (2026-12-18) past v0.0.187 (2026-12-17), per the GitHub releases feed.
+As of 2026-12-20 the train stands at v0.0.189 (2026-12-19), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&legend=top-left" />
@@ -84,6 +85,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 - 2026-12-14 - Created.
 - 2026-12-16 - Recorded the v0.0.185 release head (2026-12-15).
 - 2026-12-17 - Recorded the v0.0.186 release head (2026-12-16).
+- 2026-12-20 - Volatile refresh: recorded the v0.0.189 release head (2026-12-19).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Optio
 created: 2026-12-05
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
 readability: 3
@@ -33,6 +33,7 @@ I found no third-party test or write-up in this pass.
 
 As of 2026-12-12 the latest release is v0.27.0 (2026-12-11, the bundled PostgreSQL moving to 18 with an automatic upgrade, subagents made visible, and the CLI needing Node 22.12, with no migrations).
 As of 2026-12-19 the release line stands at v0.29.3 (2026-12-18) past v0.29.2 (2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with v0.29.3 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&legend=top-left" />

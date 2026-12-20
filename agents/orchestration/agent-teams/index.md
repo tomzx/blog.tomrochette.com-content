@@ -1,7 +1,7 @@
 ---
 title: Agent Teams
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, desktop, kanban, multi-cli, agpl]
 readability: 3
@@ -25,6 +25,7 @@ Active and young: 2,254 stars, a push on 2026-11-25, and release v2.18.7 on 2026
 As of 2026-11-27 that v2.19.0 tag carries a published release dated 2026-11-25 (GitHub releases API), so v2.19.0 is the latest release and v2.18.7 the one before it.
 
 As of 2026-12-19 the default branch's latest commit is 2026-12-16, the repository reads pushed 2026-12-19, and v2.19.0 (2026-11-25) is still the latest release (GitHub API).
+As of 2026-12-20 main pushed 2026-12-20 with v2.19.0 (2026-11-25) still the latest release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=777genius/agent-teams-ai&type=date&theme=dark&legend=top-left" />
@@ -77,6 +78,7 @@ Not for teams that need vendor accountability or a permissive license.
 - 2026-11-25 - Volatile refresh: recorded the v2.19.0 tag cut on main on 2026-11-24 (notification channels with safe custom webhooks and Telegram onboarding, an atomic handoff after a clarification answer) with no published release for it, v2.18.7 still the latest release, the push date refreshed to 2026-11-25.
 - 2026-11-27 - Recorded v2.19.0 as a published release (2026-11-25, the notification-channels batch logged on 2026-11-25 as an unreleased tag), making it the latest release ahead of v2.18.7; the matrix status cell moved with it.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (repo state through gh api: pushed 2026-12-10, not archived); the record stands unchanged, v2.19.0 still the latest release.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20, v2.19.0 (2026-11-25) still the latest release (GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -42,6 +42,7 @@ The npm package now publishes 0.14.0.
 As of 2026-12-03 the train has run on to v0.18.0 (2026-12-02, `claudeCode()` taking a typed `config` for any `settings.json` key such as `permissions` or `hooks`) after v0.16.0 and v0.16.1 (2026-12-01, a `fsevents` option on `seatbelt()` and `mktemp` working inside it) and v0.17.0 (2026-12-02, `extraArgs` on every agent provider), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.19.0 (2026-12-05, docker() and podman() taking runArgs for extra docker or podman run flags Sandcastle has no option for).
 As of 2026-12-17 the latest release is v0.20.0 (2026-12-17), published after this run's work-list snapshot carried v0.19.0, per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-18 with v0.20.0 (2026-12-17) still the latest release (GitHub API), per the GitHub releases feed.
 ## Strengths
 
 - Sandboxing is first-class, not bolted on: nine providers across native, container, and cloud classes, a documented custom-provider contract, and `noSandbox()` when you want the agent on the host.

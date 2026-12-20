@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -22,7 +22,7 @@ The agent has its own Linux workspace with a terminal, a built-in browser with a
 Its multi-agent model is delegation by spawning: the agent hands parts of a task to other agents, each with its own instructions and conversation, and the Linux Foundation's research report describes the design as agents summoning sub-agents recursively, each acting as a quasi-atomic primitive.
 Agent Profiles give a chat a repeatable role (developer, researcher, reviewer, writer), and the repository ships bundled profiles for a developer, a hacker, and a researcher.
 Projects isolate workspaces, instructions, memory, secrets, knowledge, and model presets, skills load on demand, and LiteLLM routes any provider, a ChatGPT account, or a local model.
-Outside tools and agents come in through MCP, a Plugin Hub of community plugins, and A2A, which the architecture page describes as communication for multi-agent orchestration.
+Outside tools and agents come in through MCP, a Plugin Hub of community plugins, and A2A, which the README describes as the way to connect other agents.
 The stack is Python 3.12 or later with Flask, Alpine.js, LiteLLM, and Socket.IO, and the license file is MIT text headed with the company's name, which is why GitHub reports NOASSERTION.
 
 ## Status
@@ -35,6 +35,7 @@ The independent coverage that exists is critical: a Linux Foundation Research pr
 A third major version that moves agent-run code into disposable gVisor sandboxes was announced as a sneak peek on 2026-08-17, not as a release.
 
 As of 2026-12-19 the default branch's latest commit reads 2026-11-20 while the repository-level pushed timestamp reads 2026-12-18 (side branches), and v2.16 (2026-11-17) is still the latest release (GitHub API).
+As of 2026-12-20 the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20, and v2.16 (2026-11-17) is still the latest release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&theme=dark&legend=top-left" />
@@ -86,6 +87,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-05 - Rotation re-verified: every cited URL live; the NVD keyword search re-read at thirteen CVE records, up from twelve on 2026-12-03, the addition (CVE-2026-143808, against versions up to 2.16) published 2026-12-03, a missing authentication flaw in the API middleware with a public exploit; the D grade (49.7 of 100) stands, the Hacker News search re-read at six stories naming the project and none above 3 points, and v2.16 (2026-11-17) still the latest release with the default branch pushed 2026-12-05.
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: every claim stands (the README's localhost-bound Docker command, MIT statement, and A0 CLI connector; the MIT LICENSE under an Agent Zero, s.r.o. header; the installation guide's reminder never to expose the instance without Web UI authentication; the Linux Foundation profile's no-commercial-plans remark; the 2025-06-27 CSRF write-up; issue 1474 opened 2026-04-08 and closed 2026-07-08); AGENTS.md's stack line now names a Python 3.13 agent execution runtime beside the 3.12+ framework, and the README's install paths lead with A0 Launcher v1.11 and A0 Install.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and v2.16 still the latest release.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations re-grounded through the authenticated API); the NVD keyword search still reads thirteen CVE records; the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20; the p/architecture/ citation removed (infinite redirect loop on re-fetch) and the A2A claim re-grounded on the README.
 
 ## See also
 
@@ -107,7 +109,6 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - https://api.github.com/repos/agent0ai/agent-zero/contributors?per_page=8 - the two-account commit split (3clyp50 1,395, frdel 1,051, linuztx 139).
 - https://api.github.com/repos/frdel/agent-zero - the original repository path, which resolves to agent0ai/agent-zero.
 - https://agent-zero.ai/ - the site's framework pitch, the A0T token description, and the Agent Zero, s.r.o. company line.
-- https://www.agent-zero.ai/p/architecture/ - the architecture overview, including A2A communication for multi-agent orchestration.
 - https://www.agent-zero.ai/p/linux-foundation-article/ - the Linux Foundation Research "Decentralization and AI" profile by Alan Majer: founder Jan Tomášek, agents summoning sub-agents recursively, the "genius engineer" and "foolish child" remark, and the no-commercial-plans statement.
 - https://www.linuxfoundation.org/research/decentralized-internet - the report's page at the Linux Foundation.
 - https://www.agent-zero.ai/p/articles/agent-zero-v2-16/ - the v2.16 release article of 2026-11-17 with its security and upgrade notes.

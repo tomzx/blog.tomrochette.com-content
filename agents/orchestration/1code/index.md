@@ -1,7 +1,7 @@
 ---
 title: 1Code
 created: 2026-10-06
-updated: 2026-12-12
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, desktop, worktrees, dormant]
 readability: 3
@@ -78,6 +78,7 @@ Not for adoption; if the idea appeals, evaluate Emdash or the maintained closed 
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live except 1code.dev, which answered 503 on the day (kept, an outage not a removal); the archive declaration stands (repo API, 2026-11-29).
 
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live except 1code.dev, 503 again on the day (kept per the server-trouble ruling); the archive declaration stands (repo API re-read through gh api, 2026-12-12).
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched live except 1code.dev, 503 again on the day (the same server-trouble condition recorded 2026-12-12, kept on purpose); the archive declaration stands (repo API re-read through gh api, 2026-12-20).
 ## See also
 
 - [Emdash](../emdash/index.md) - the maintained open client in the same genre

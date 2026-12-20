@@ -1,7 +1,7 @@
 ---
 title: Dify
 created: 2026-09-29
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -31,6 +31,7 @@ Its 2024 HN launch drew 185 points, and the community has kept growing since.
 The category context is the risk: Flowise's shutdown discussion argued that capable coding agents are eroding the rigid low-code workflow approach, and that argument applies to every member of the genre, Dify included.
 
 As of 2026-12-19 the default branch's latest commit is 2026-12-19 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
+As of 2026-12-20 main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langgenius/dify&type=date&theme=dark&legend=top-left" />
@@ -90,6 +91,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, 1.20.0 still the latest release; main's unreleased batch recorded (a Continue agent session switch on Chatflow Agent nodes, hosted AI credit usage attributed to evaluation runs).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, 1.20.0 still the latest release; main's unreleased batch recorded (batched and cached hosted moderation, zero-credit hosted models kept available when credits run out, a Coachmark tour component).
 - 2026-12-11 - Volatile refresh: recorded 1.21.0 (2026-12-11) as the latest release.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 
 ## See also
 

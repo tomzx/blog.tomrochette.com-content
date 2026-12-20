@@ -1,7 +1,7 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
@@ -37,6 +37,7 @@ Active and founder-dominated: 10,011 stars and 1,426 forks as of 2026-11-27, 230
 Two release lines run under one version number: the GitHub release list stops at v0.5.5 (2026-10-01), while the changelog carries 0.6.0 as unreleased with "the engine of 0.5.10" inside it, and from 0.6.0 releases ship as source code only (releases API and CHANGELOG.md, fetched 2026-11-27).
 The footprint reaches outside the repository: a 312-point Hacker News thread of 2026-08-22 that the founder joined as a commenter (145 comments on the page, 131 in the Algolia tree from 89 distinct authors, as of 2026-12-05), a #5 Product of the Day badge, and third-party write-ups on dev.to (2026-09-28) and Rank Agents (2026-11-20), none of them a measured benchmark.
 The Rank Agents review is a document review that states it did not install the app or run a task, and I found no independent hands-on benchmark either.
+As of 2026-12-20 main pushed 2026-12-19 with v0.5.5 (2026-10-01) still the latest release (GitHub API).
 
 ## Strengths
 

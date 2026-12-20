@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-12-11 the release line stands at v4.9.0 (2026-12-10, the release note
   As of 2026-12-15 the release line stands at v4.9.1 (2026-12-14), per the GitHub releases feed, with the default branch pushed 2026-12-15 and `praisonaiagents` 1.9.1 on PyPI (up from 1.8.9 as of 2026-12-07).
 As of 2026-12-17 the release line stands at v4.9.3 (2026-12-17) past v4.9.2 (2026-12-16), with `praisonaiagents` 1.9.4 on PyPI (up from 1.9.1 as of 2026-12-15), per the GitHub releases feed and the PyPI registry.
 As of 2026-12-19 the release line stands at v4.9.8 (2026-12-18) past v4.9.4 through v4.9.7 (2026-12-17 to 2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with v4.9.8 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-17
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -34,6 +34,7 @@ Active and growing fast: 9,601 stars in five months (as of 2026-10-15), last pus
 **The identity record moved: the repository transferred from pacifio's personal account into the tryatlas organization between the 2026-11-06 verification and this run, the old path a 301 redirect to tryatlas/atlas.**
 
 As of 2026-12-09 the release line stands at alpha-0.6.0 (2026-12-09, a readable chat permission card and arrow-key message recall, the compare link running from alpha-0.5.3), per the GitHub releases API.
+As of 2026-12-20 the repository reads pushed 2026-12-18 with main's head commit 2026-12-09 (side branches) with alpha-0.6.0 (2026-12-09) still the release head (GitHub API).
 The section-root pass sighted the alpha-0.6.0 name on 2026-11-24 while the release list's latest was alpha-0.5.3, and the release object now carries a 2026-12-09 created date against a commit cut the same day, the rolling-tag class the AgentBox tray-latest ruling covers: the tag name dates nothing here, and release reads compare publish dates.
 
 <picture>

@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -87,6 +87,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-03 - Volatile refresh: recorded v0.18.0 (2026-12-02, 14-day run-file retention on by default as the breaking change) as the latest release.
 - 2026-12-11 - Volatile refresh: recorded v0.19.0 (2026-12-10) as the latest release.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.19.0 as recorded above still the release head, the repository pushed 2026-12-11.
+- 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; v0.20.2 (2026-12-19) still the latest release, the dev default branch pushed 2026-12-19 (GitHub API).
 
 ## See also
 

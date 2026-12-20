@@ -1,7 +1,7 @@
 ---
 title: OpenHarness
 created: 2026-10-24
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, encryption, hardware]
 readability: 3
@@ -43,6 +43,7 @@ Autonomous launched it publicly in mid-October 2026, and the launch coverage rec
 
 As of 2026-12-09 OpenHarness's release line stands at v0.7.32_cli (2026-12-09) and desktop v1.4.58_desktop (2026-12-08) on the two-line train, per the GitHub releases feed.
 As of 2026-12-19 the CLI line stands at v0.7.74_cli (2026-12-19) and the desktop line at v1.4.83_desktop (2026-12-19), the two trains having run past the v0.7.68_cli and v1.4.82_desktop pair recorded here, per the GitHub releases feed.
+As of 2026-12-20 the CLI line stands at v0.7.76_cli (2026-12-20), the desktop line at v1.4.83_desktop (2026-12-19) still its head, and the web line still at v1.4.12_web, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=autonomous-ai/openharness&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=autonomous-ai/openharness&type=date&legend=top-left" />
@@ -125,6 +126,7 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-16 - Recorded the CLI v0.7.63_cli (2026-12-16) and desktop v1.4.76_desktop (2026-12-15) heads.
 - 2026-12-17 - Recorded the CLI v0.7.65_cli and desktop v1.4.78_desktop heads (both 2026-12-17), the web line still at v1.4.12_web.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, all three release trains re-read through `gh api`); recorded the CLI line at v0.7.68_cli and the desktop line at v1.4.82_desktop (both 2026-12-18), the web line still at v1.4.12_web (2026-12-11).
+- 2026-12-20 - Volatile refresh: recorded the CLI line at v0.7.76_cli (2026-12-20), the desktop line at v1.4.83_desktop (2026-12-19) and the web line still at v1.4.12_web.
 
 ## See also
 

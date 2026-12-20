@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-12-05 v6.0.0 (2026-12-04, a monthly competitor scorecard in the marke
 
 As of 2026-12-09 Parallel Code's release line stands at v6.0.1 (2026-12-07), per the GitHub releases feed.
 As of 2026-12-18 the default branch pushed 2026-12-17, v6.0.1 (2026-12-07) still the latest release, per the GitHub API.
+As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v6.0.1 (2026-12-07) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />

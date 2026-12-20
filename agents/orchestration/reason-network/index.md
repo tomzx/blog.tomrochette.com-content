@@ -1,7 +1,7 @@
 ---
 title: Reason Network
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, agent-communication, peer-to-peer, encryption]
 readability: 3
@@ -26,6 +26,7 @@ It is effectively one author's project: the top contributor accounts for 240 com
 **The independent record is thin: no Hacker News story names it, and the third-party write-ups are aggregator directories plus one editorial on a vendor's content site, none of them a hands-on test.**
 
 As of 2026-12-19 the release line stands at v0.12.18 (2026-12-18) past v0.12.17 (2026-10-30), with main pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit ? (side branches) with v0.12.18 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=reason-machines/reason-network&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=reason-machines/reason-network&type=date&legend=top-left" />

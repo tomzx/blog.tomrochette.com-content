@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -28,6 +28,7 @@ It is an open core by declaration: the published package is a complete generic s
 Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository created 2026-07-29, default-branch push 2026-11-18 (three commits past the tag, a verify smoke-test skill and a self-hosted dots.ocr provider for the Read document node), PyPI at 0.2.98 (2026-11-17, the audio default swapped from the shut-down gemini-2.0-flash to gemini-3.6-flash) with 141 releases since July, three of them on 2026-10-20 alone (GitHub API and PyPI, as of 2026-12-01).
 
 As of 2026-12-19 the latest release is v0.2.101 (2026-12-17), with the default branch pushed 2026-12-17 (GitHub API), per the GitHub releases feed.
+As of 2026-12-20 v0.2.101 (2026-12-17) is the latest tag and PyPI release past v0.2.100, with the repository pushed 2026-12-17 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&legend=top-left" />
@@ -90,6 +91,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded the release list at v0.2.100 (2026-12-03), one tag past the v0.2.99 the note carried.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.2.100 (2026-12-03) still the latest release per the GitHub API, no drift found beyond liveness.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; PyPI re-read at 0.2.100 (2026-12-03) over 143 releases, the default branch quiet since 2026-12-03 with the repository-level pushed timestamp moved to 2026-12-15 on side branches.
+- 2026-12-20 - Volatile refresh: recorded v0.2.101 (2026-12-17) as the release head past v0.2.100.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Raven
 created: 2026-10-06
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, dag-planning, host-agent, self-hosted, benchmarking]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-11 the repository was last pushed 2026-12-11 with v0.2.9 still the
 As of 2026-12-16 v0.2.10 (2026-12-15) is the latest release, per the GitHub releases feed.
 
 As of 2026-12-19 the repository was pushed 2026-12-19 while the default branch's last commit is 2026-12-17, with v0.2.10 (2026-12-15) still the release head (GitHub API).
+As of 2026-12-20 main pushed 2026-12-20 with v0.2.10 (2026-12-15) still the release head (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&legend=top-left" />

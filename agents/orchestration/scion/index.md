@@ -1,7 +1,7 @@
 ---
 title: Scion
 created: 2026-10-06
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, containers, isolation, control-plane, google]
 readability: 3
@@ -28,6 +28,7 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new releas
 As of 2026-12-18 the default branch pushed 2026-12-18, v0.4.0 (2026-12-07) still the newest stable, with the nightly train publishing through nightly-20261218, per the GitHub API and releases feed.
 
 As of 2026-12-19 a v0.5.0-preview line has opened with v0.5.0-preview.2 (2026-12-18) past v0.5.0-preview.1 (2026-12-11), the nightly train publishing through nightly-20261219, with v0.4.0 (2026-12-07) still the newest stable, per the GitHub releases feed.
+As of 2026-12-20 main pushed 2026-12-20 with v0.4.0 (2026-12-07) still the latest stable, the v0.5.0-preview line and the nightly train publishing through nightly-20261220 (2026-12-20), per the GitHub API and releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: Frink
 created: 2026-10-21
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, workflows, desktop, triggers]
 readability: 3
@@ -28,6 +28,7 @@ It is local-first: chats, Flows, and tasks live in SQLite on your machine, no ac
 
 Active and very young: 58 stars and 5 forks as of 2026-10-21, repository created 2026-09-26, default-branch pushes through 2026-11-20 (a tab bar switching between Chats, Flows, and Queue, paused Flow runs an agent can continue or cancel, streamed-text smooth scrolling, and fixes stopping skill copies leaking into Cursor's folder), and a release train still at 0.4.0 (October 16) after 0.3.0 (October 8) and 0.2.0 (October 6) (GitHub API and releases, as of 2026-11-21).
 As of 2026-12-14 the default branch's latest commit is 2026-12-04 and 0.4.0 still the latest release; the unreleased batch last read 2026-11-27 named Claude chats and terminal sessions messaging each other and hands-free voice conversations with any agent (GitHub API).
+As of 2026-12-20 main pushed 2026-12-19 with 0.4.0 (2026-10-16) still the latest release (GitHub API).
 **The product site went down: frink.dev and its pricing page serve Vercel's 402 "Payment required" with a DEPLOYMENT_DISABLED error as of 2026-11-21**, while the repository and its committed user docs stay live, so the desktop app's own page is dark while development continues on GitHub.
 
 <picture>
