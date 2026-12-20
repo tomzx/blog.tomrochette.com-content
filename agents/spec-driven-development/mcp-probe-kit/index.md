@@ -1,7 +1,7 @@
 ---
 title: MCP Probe Kit
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, mcp, workflow, open-source]
 readability: 3
@@ -24,7 +24,7 @@ State is local: delegated plans persist progress through `plan_heartbeat` and re
 ## Status
 
 Active and shipping, thinly adopted: 41 stars, 5 forks, created 2025-10-25, pushed 2026-11-15 with the default branch quiet since 2026-10-28 (a package.json keywords chore), as of 2026-12-16 (GitHub API), MIT, solo steward (mybolide).
-The npm package has 82 published versions in its first year, v4.1.1 (2026-10-13) the newest stable, and 1,721 downloads last month (the 2026-11-15 to 2026-12-14 window, re-read 2026-12-16).
+The npm package has 82 published versions in its first year, v4.1.1 (2026-10-13) the newest stable, and 1,855 downloads last month (the 2026-11-20 to 2026-12-19 window, re-read 2026-12-20).
 The v4 line (2026-08 through 10) shipped native MCP Apps, resumable plans, evidence convergence, parent-child specs, and a managed GitNexus sidecar.
 
 <picture>
@@ -72,6 +72,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - 2026-12-09 - Rotation re-verification of every cited source (all grounded, the 29-tool default and 39-tool compatibility surface confirmed in the README, still zero hits on the footprint check): the npm figure moved to 1,228 downloads last month, and the project site's 403 wall lifted with its v4 framing and workbench surfaces read again, everything else unchanged.
 - 2026-12-12 - Rotation re-verification of every cited source (all alive, the project site answering 200 again, the registry still pinning v4.1.1 latest across 82 versions, and the footprint check still zero hits): the npm figure moved to 1,235 downloads last month (the 2026-11-12 to 2026-12-11 window), everything else unchanged.
 - 2026-12-16 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, and the footprint check still zero hits): the npm figure moved to 1,721 downloads last month (the 2026-11-15 to 2026-12-14 window), everything else unchanged.
+- 2026-12-20 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the 29-tool default and 39-tool compatibility surface confirmed in the README, the project site read again with its v4 framing, five workbenches, and convergence gate intact, and the footprint check still zero hits): the npm figure moved to 1,855 downloads last month (the 2026-11-20 to 2026-12-19 window), everything else unchanged.
 
 ## See also
 
@@ -85,7 +86,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - https://github.com/mybolide/mcp-probe-kit - repository: counts, dates, license (41 stars as of 2026-11-01)
 - https://raw.githubusercontent.com/mybolide/mcp-probe-kit/main/README.md - the tool surface, convergence gate, plan persistence, history session, and MCP Apps
 - https://registry.npmjs.org/mcp-probe-kit - the npm package: v4.1.1 latest, 82 versions, MIT, first published 2025-10-25
-- https://api.npmjs.org/downloads/point/last-month/mcp-probe-kit - 1,721 downloads last month (2026-11-15 to 2026-12-14 window), fetched 2026-12-16
+- https://api.npmjs.org/downloads/point/last-month/mcp-probe-kit - 1,855 downloads last month (2026-11-20 to 2026-12-19 window), fetched 2026-12-20
 - https://api.github.com/repos/mybolide/mcp-probe-kit/releases - the release train through v4.1.1 (2026-10-13), re-fetched 2026-12-09
 - https://mcp-probe-kit.bytezonex.com/ - the project site: the v4 framing and the workbench surfaces (its 403 bot wall, first recorded 2026-11-12 and re-confirmed 2026-11-22, lifted by 2026-12-09 with the page read again, now rendering its content in Chinese with the five workbenches and the convergence gate confirmed)
 - https://hn.algolia.com/api/v1/search?query=mcp-probe-kit&hitsPerPage=5 - the footprint check: zero hits, the missing-coverage signal, re-run 2026-12-09

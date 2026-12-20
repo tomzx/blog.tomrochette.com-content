@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-20
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-19
+    last_checked: 2026-12-20
 # 40 most recent digest lines here (210 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-19 | orchestration | kwant rejects below the band on the spec-driven-development source's routing | alexsergivan/kwant, 723 stars as of 2026-12-19, AGPL-3.0, a self-hosted multi-agent team product with handoffs and approvals, under the 751 band and far below the rejected swarms 7.3k tier line; reopen on the band or independent coverage"
