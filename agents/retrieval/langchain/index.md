@@ -1,7 +1,7 @@
 ---
 title: LangChain
 created: 2026-08-24
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, agents, frameworks, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The commercial side is LangSmith: tracing, evaluation, deployment, sandboxes, an
 ## Status
 
 Active and dominant by footprint.
-The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,418 commits (as of 2026-12-17) and a repository-level push on 2026-12-18, the default branch's latest commit the langchain-classic Python 3.15 support work, #42518, dated 2026-12-18, while the releases list's newest tag rotates back to an integration package, langchain-openai==1.8.11 (published 2026-12-17), past the meta-package itself, langchain==1.7.0 (published 2026-12-15), and langchain-openai==1.8.10 and langchain-core==1.9.5 (both 2026-12-14), and PyPI serves the langchain meta-package at 1.7.0 (published 2026-12-15) and langchain-core at 1.9.5 (published 2026-12-14), after 1.6.0 and 1.9.4 (both 2026-12-10), 1.9.4 bumping the LangSmith and LangGraph SDK minimums, after 1.5.3 and 1.9.3 (both 2026-12-09), 1.9.3 raising `IncompleteStreamError` when a stream ends without a finish signal, keeping the cancel message when ending cancelled `agenerate` runs, and accepting a single message as model input, 1.9.2 (2026-12-07), which ends chat model runs when `ainvoke` is cancelled, 1.9.1 (2026-12-04), and 1.9.0 (2026-12-03), which gives every message a generated id by default (GitHub and PyPI, as of 2026-12-18).
+The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,418 commits (as of 2026-12-17) and a repository-level push on 2026-12-20, the default branch's latest commit the partner-package Python 3.15 support work, #42531, dated 2026-12-20, while the releases list's newest tag rotates to another integration package, langchain-fireworks==1.8.2 (published 2026-12-18), past langchain-openai==1.8.11 (published 2026-12-17), past the meta-package itself, langchain==1.7.0 (published 2026-12-15), and langchain-openai==1.8.10 and langchain-core==1.9.5 (both 2026-12-14), and PyPI serves the langchain meta-package at 1.7.0 (published 2026-12-15) and langchain-core at 1.9.5 (published 2026-12-14), after 1.6.0 and 1.9.4 (both 2026-12-10), 1.9.4 bumping the LangSmith and LangGraph SDK minimums, after 1.5.3 and 1.9.3 (both 2026-12-09), 1.9.3 raising `IncompleteStreamError` when a stream ends without a finish signal, keeping the cancel message when ending cancelled `agenerate` runs, and accepting a single message as model input, 1.9.2 (2026-12-07), which ends chat model runs when `ainvoke` is cancelled, 1.9.1 (2026-12-04), and 1.9.0 (2026-12-03), which gives every message a generated id by default (GitHub and PyPI, as of 2026-12-20).
 The next-day recovery supports the reading that the dip was GitHub's periodic removal of bulk-created accounts, not an adoption signal.
 
 <picture>

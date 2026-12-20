@@ -247,3 +247,4 @@ Standing work already under way (still open; keep updating and extending each in
 ? for tom: q22 evidence from this run: walkinglabs/awesome-harness-engineering is a live, maintained, sectioned list (115 linked repositories) whose sections span several of this section's categories rather than harnesses alone; if it gets wired, per-section routing of its entries may be the cleaner shape than a single-category mapping.
 
 ? for tom: q2 (does E2B become a note of its own or stay comparison-only) looks settled: agents/sandboxing/e2b/index.md has existed as a member note with its matrix column since before this run; may the question be closed as answered by membership?
+- ? for tom: Cursor's docs now brand the product Grok Build across cursor.com; should the surfaces Cursor note track the rebrand in place or rename?
