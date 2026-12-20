@@ -1,7 +1,7 @@
 ---
 title: "Mirror"
 created: 2026-10-21
-updated: 2026-12-13
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, cli, coding-agent, reflection, open-weights, byok]
 readability: 3
@@ -24,7 +24,7 @@ The code is Apache-2.0 at `reflection-oss/mirror`, and much of the product surfa
 
 ## Status
 
-Early beta and moving: `reflection-oss/mirror` was created on 2026-10-12, stood at 196 stars and 13 forks as of 2026-10-21, and was last pushed on 2026-12-03 (GitHub API, as of 2026-12-13).
+Early beta and moving: `reflection-oss/mirror` was created on 2026-10-12, stood at 196 stars and 13 forks as of 2026-10-21, and was last pushed on 2026-12-03 (GitHub API, as of 2026-12-20).
 The version line is still 0.1.x: one tagged release on GitHub (`mirror-agent-v0.1.8`, 2026-10-19) and the PyPI package `reflection-mirror` at 0.1.4 since 2026-12-03 (0.1.3 on 2026-11-24, 0.1.2 on 2026-11-17, 0.1.1 shipped 2026-10-22, 0.1.0 on 2026-10-16), with Reflection's own docs stating that commands and behavior may change between releases and that the extension API is in early beta.
 
 <picture>
@@ -55,7 +55,7 @@ The version line is still 0.1.x: one tagged release on GitHub (`mirror-agent-v0.
 ## Pricing
 
 The harness is free and open source under Apache-2.0.
-Usage is metered: the default path bills through Reflection's API, which publishes no price list on reflection.ai or in the developer docs as of 2026-10-21, while OpenRouter lists Beam 1.0 at $0.30/$1.00 per million tokens with cache reads at $0.04 as of 2026-12-03, back at the October 21 baseline after the November 21 dip.
+Usage is metered: the default path bills through Reflection's API, which publishes no price list on reflection.ai or in the developer docs as of 2026-10-21, while OpenRouter lists Beam 1.0 at $0.125/$0.40 per million tokens with cache reads at $0.015 as of 2026-12-20, down from the $0.30/$1.00 October 21 baseline that held through the 2026-12-13 read after the November 21 dip.
 The OpenAI, Anthropic, ChatGPT plan, and generic OpenAI-compatible paths bill through those vendors at their own rates, and a local or self-hosted endpoint costs only your hardware.
 Web search and page reading need a separate web-provider API key (You.com by default, with Tavily and Firecrawl selectable through `/web-provider`), priced by that provider rather than by Reflection.
 
@@ -68,6 +68,7 @@ Web search and page reading need a separate web-provider API key (You.com by def
 | 2026-11-08 | OpenRouter (Beam 1.0) | Prompt back to $0.30 and cache reads back to $0.04 per million tokens, matching the October 21 baseline; completion unchanged at $1.00. | [OpenRouter model list](https://openrouter.ai/api/v1/models) |
 | 2026-11-21 | OpenRouter (Beam 1.0) | Prompt $0.30 -> $0.25 per million tokens and cache reads $0.04 -> $0.05; completion unchanged at $1.00. | [OpenRouter model list](https://openrouter.ai/api/v1/models) |
 | 2026-12-03 | OpenRouter (Beam 1.0) | Prompt back to $0.30 and cache reads back to $0.04 per million tokens, matching the October 21 baseline again; completion unchanged at $1.00. | [OpenRouter model list](https://openrouter.ai/api/v1/models) |
+| 2026-12-20 | OpenRouter (Beam 1.0) | Prompt $0.30 -> $0.125 and completion $1.00 -> $0.40 per million tokens, cache reads $0.04 -> $0.015. | [OpenRouter model list](https://openrouter.ai/api/v1/models) |
 
 ## Compared to
 
@@ -95,6 +96,7 @@ Not for teams that need a mature, independently benchmarked agent, native Window
 - 2026-12-09 - Rotation re-verification, re-fetching every cited reference (all live): recorded the PyPI package reaching 0.1.4 (published December 3, missed by the 2026-12-03 verification), re-read the Beam 1.0 OpenRouter pricing unchanged ($0.30/$1.00 per million tokens, cache reads $0.04), and verified every docs-page annotation claim (the 32 KiB cap, the Jujutsu path, the Firecrawl key, the extension trust prompt) against its page.
 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live): the Status push claim leveled to 2026-12-03 (the GitHub API's last push, which the 2026-12-03 read predates), the PyPI train re-read at 0.1.4 (published December 3) still newest, and the OpenRouter Beam price re-read unchanged at $0.30/$1.00 with cache reads $0.04 (no Price history row), against the registry API, the GitHub API, and the OpenRouter model list.
+- 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the two star-history variants 403 in the batch and 200 on retry): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), the PyPI package still 0.1.4, and the OpenRouter Beam listing repriced to $0.125/$0.40 (cache reads $0.015) from the $0.30/$1.00 that held through the 2026-12-13 read, with the matching Price history row, against the GitHub API, PyPI, and the OpenRouter model list.
 
 ## See also
 

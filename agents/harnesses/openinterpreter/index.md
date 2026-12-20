@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -49,7 +49,7 @@ The README now opens by calling the project "a coding agent optimized for low-co
 ## Cautions
 
 - **The star count flatters the present: most of the 68k stars date to the 2023 hype cycle, and the current user base is whoever adopted a July 2026 fork, not the historical total.**
-- It is a downstream fork of Codex, pinned to upstream base commit 90b9cdaa in FORK_DELTA.md as of 2026-12-12, a base the fork moved up from a288a05d on a December sync that no release has carried, and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
+- It is a downstream fork of Codex, pinned to upstream base commit 6837a0f9 in FORK_DELTA.md as of 2026-12-20, a base the fork moved up from 90b9cdaa on a December sync that no release has carried (rust-v0.0.71, published December 7, still the newest), and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
 - The evidence for harness emulation is vendor-run: the relaunch post reports the project's own Terminal-Bench 2.1 measurement of DeepSeek V4 Flash, unverified independently.
 - The identity churn is three pivots deep (code interpreter, OS-mode natural language interface, Codex fork), so anything built on its platform story should expect another turn.
 - An installer that pipes `curl | sh` from the project's own domain, for a binary fork of a fast-moving upstream, is a supply-chain surface worth pinning.
@@ -94,6 +94,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): FORK_DELTA.md's pinned Codex base moved to 90b9cdaa (a288a05d at the 2026-12-08 reading), a sync no release has carried with rust-v0.0.71 (published December 7) still the newest, the open issue count re-read at 40 issues and pull requests (14 as of 2026-10-12), pushes still ending 2026-12-09, and the README's low-cost-models headline, Kimi K3 callout, ten-profile `/harness` list, the legacy PyPI line (0.4.3, 130 releases, last upload 2024-10-26), the 82 and 117-point threads, the 72-point November 2024 thread, the desktop FAQ's BYOK frame, and the no-pricing sitemap all re-confirmed.
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the repository facts re-read through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests), the FORK_DELTA.md and README re-read live, and the releases endpoint still answering with rust-v0.0.71, against the GitHub API.
+- 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the dark star-history variant 403 in the batch and 200 on retry): the repository facts re-read through the authenticated API (pushed 2026-12-14, rust-v0.0.71 still the newest release) and FORK_DELTA.md re-read with its pinned Codex base moved again to 6837a0f9 (90b9cdaa at the 2026-12-12 reading), still a sync no release has carried, against the GitHub API and the repository files.
 
 ## See also
 
