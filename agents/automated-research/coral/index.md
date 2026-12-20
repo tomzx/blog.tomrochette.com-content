@@ -1,7 +1,7 @@
 ---
 title: CORAL
 created: 2026-10-11
-updated: 2026-12-14
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, multi-agent, evolution, self-evolving, open-source]
 readability: 3
@@ -24,7 +24,7 @@ v0.6.0 added multi-island runs with migration between islands, April 2026 added 
 ## Status
 
 Active through early September on main: 1,063 stars, 133 forks, created 2026-03-16, with releases v0.7.19 through v0.7.21 landing between August 20 and September 6, 2026, as of 2026-10-11.
-Development resumed on the dev branch after the pause: pull requests #276 and #282 merged there on 2026-10-19, while main's newest commit and the release train still date to September 6, as of 2026-12-05.
+Development resumed on the dev branch after the pause: pull requests #276 and #282 merged there on 2026-10-19, while main's newest commit and the release train still date to September 6, as of 2026-12-20.
 No relevant Hacker News threads surfaced in this run's search; the footprint is GitHub-native plus the project's docs and blog site.
 
 <picture>
@@ -42,7 +42,7 @@ No relevant Hacker News threads surfaced in this run's search; the footprint is 
 
 ## Cautions
 
-- The release train has been paused since v0.7.21 (September 6, 2026), and main has not moved since; the October 19 merges landed on the dev branch, so the pause on releases is just under thirteen weeks as of 2026-12-05, worth watching.
+- The release train has been paused since v0.7.21 (September 6, 2026), and main has not moved since; the October 19 merges landed on the dev branch, so the pause on releases is just over fifteen weeks as of 2026-12-20, worth watching.
 - The state-of-the-art claims are the paper's own evaluations on its chosen tasks; no independent replication surfaced in this run's searches.
 - The loop's ceiling is your grader: rubric judges reintroduce LLM judgment wherever metrics stop, so the isolation guarantee protects the metric, not the rubric.
 - Running an agent organization multiplies cost: one worktree, one agent session, and one grader invocation per island, paid in your coding-agent subscriptions.
@@ -71,6 +71,7 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 - 2026-11-20 - Rotation re-verification: all references re-fetched and live, with v0.7.21 still the latest release, main still at September 6, and dev still at October 19; recorded the harness widening to seven runtimes (DeepSeek Harness from v0.7.20 and Pi joining) and the new Claude Code and Codex plugin marketplace.
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched, with v0.7.21 still the latest release, main still at September 6, and dev still at October 19, both merges re-read from their pull request records since the events feed now carries stars and forks only; the release pause read at just under thirteen weeks.
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause read at just over fourteen weeks.
+- 2026-12-20 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause re-read at just over fifteen weeks.
 
 ## See also
 

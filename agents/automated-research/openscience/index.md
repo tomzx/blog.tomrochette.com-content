@@ -1,7 +1,7 @@
 ---
 title: OpenScience
 created: 2026-12-05
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-workbench, scientific-agents]
 readability: 3
@@ -35,6 +35,8 @@ The README carries its own limits: a skill describes a procedure and does not me
 v2.0.156 then shipped the three-pull-request batch (#1198 to #1200) the v2.0.155 record read as its first commits past that release: published 10:25 UTC December 16 on the release commit, its notes carrying the Core lines (Customize and Skills simplified with Settings navigation preserved, #1199, and pages kept visible under the toolbar menu, #1198) and the App line (tool setup opening directly with phone controls aligned, #1200); two commits after it stay unreleased (the toolbar-dropdown page visibility follow-up #1201 and the desktop secret-scanner test false positive #1202), as of 2026-12-17.
 
 The 2026-12-18 pushed_at carries no default-branch commit (the newest stays the #1202 test fix at 13:39 UTC December 16): the events API reads it as the December 18 dependency-bot pull-request batch (the build(deps) bump pull requests opened from 04:13 UTC) beside a documentation pull request on Grok sign-in availability (11:35 UTC) and a fork; the open count restated at 11 issues and pull requests by the repository API (2 issues and 9 pull requests by the search API, against 1 issue and 1 pull request on December 17), and v2.0.156 stays the latest release, as of 2026-12-18.
+
+The December 20 commit makes the backend suite pass reliably, with the three app fixes it exposed (#1213), unreleased past v2.0.156; the open counts restated at 13 issues and pull requests by the repository API as of 2026-12-20 (2 issues and 11 pull requests by the search API, against 2 and 9 on December 18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=synthetic-sciences/openscience&type=date&theme=dark&legend=top-left" />
@@ -92,6 +94,7 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 - 2026-12-16 - Recorded the v2.0.155 release (published 08:27 UTC December 16), which shipped the 83 commits the December 5-15 refreshes read as unreleased, with the toolbar-menu fix (#1198) its first commit past the release, the open counts restated (3 by the repository API, 1 issue and 1 pull request by the search API), and the caution's release count moved to v2.0.155.
 - 2026-12-17 - Recorded the v2.0.156 release (published 10:25 UTC December 16, its notes shipping the #1198 to #1200 batch the v2.0.155 record read past that release) with the two commits after it unreleased (#1201, #1202), the open count re-read at 2 (1 issue and 1 pull request by the search API), and the caution's release count moved to v2.0.156.
 - 2026-12-18 - Rotation re-verification with the December 18 push recorded: every cited URL re-fetched and live, the site claims spot-checked (the 371 skills count, the Y Combinator badge, the Ace $20 balance, and the benchmark page's numbers), and the README caution's quote aligned to the page's exact comma; the pushed_at reading and the open counts restated per the Status paragraph.
+- 2026-12-20 - Volatile re-verification: recorded the December 20 commit (the backend suite made to pass reliably with the three app fixes it exposed, #1213) as unreleased past v2.0.156, the push date moved to December 20, and the open counts restated (13 by the repository API, 2 issues and 11 pull requests by the search API).
 
 ## See also
 

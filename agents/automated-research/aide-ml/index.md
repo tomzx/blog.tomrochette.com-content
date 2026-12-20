@@ -1,7 +1,7 @@
 ---
 title: AIDE ML
 created: 2026-10-11
-updated: 2026-12-12
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, machine-learning-engineering, tree-search, open-source]
 readability: 3
@@ -74,6 +74,7 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-12-07 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, the November 21 README cleanup (commit #102, 21:59 UTC) still the default-branch tip with no commit since, and the Hacker News launch thread still at one point and zero comments.
 
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the README's reference-build framing and MLE-Bench medal claim unchanged.
+- 2026-12-20 - Rotation re-verification: all six references re-fetched and live (the dark star-history chart's batch 403 answered 200 on a solo retry through its redirect), PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 
 ## See also
 

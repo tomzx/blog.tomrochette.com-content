@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-12-12
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -110,6 +110,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-07 - Re-cited the Parisi-Zamponi jamming proof on its arXiv paper (2606.03300, submitted June 2, 2026, the abstract naming Claude Sonnet 4.6 and Opus 4.7 and the authors' own verification), replacing the hypothesiswire transcript article after the preflight reported it dead on 2026-12-03 and 2026-12-07, and dropped the transcript and October 10 statements that only that article grounded.
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the light star-history chart's batch 403 answered 200 on a solo retry), no push since December 2, and the README's Palomar submission framing and project table unchanged.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, no push since December 2, and the README's project table and the vp-vnp and isp-hilbert-spaces disclosure cautions standing.
 
 ## See also
 

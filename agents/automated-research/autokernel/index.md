@@ -1,7 +1,7 @@
 ---
 title: AutoKernel
 created: 2026-10-23
-updated: 2026-12-07
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, gpu, kernel-optimization, autoresearch]
 readability: 3
@@ -79,6 +79,7 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-11-18 - Volatile re-verification: recorded the November 18 docs commit dropping the retired Forge enterprise link from the README, its URL now serving a generic contact page and the company site fronting a pay-as-you-go model API, with the pricing and vendor-caution lines moved and no tags or releases still true.
 - 2026-12-07 - Volatile re-verification: recorded the repository's archive (GitHub's archived flag true, updated_at 06:28 UTC) minutes after its two open development branches were deleted at 06:24 UTC, the activity behind the pushed signal, with no archive notice in the README and the November 18 docs change still the last commit on main; the Status lead moved from Active to Archived.
 - 2026-12-14 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded); the archived repository keeps its note with the archive date standing.
+- 2026-12-20 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded).
 
 ## See also
 
