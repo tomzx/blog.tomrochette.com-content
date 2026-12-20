@@ -1,7 +1,7 @@
 ---
 title: Operon
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, obsidian, markdown, local-first, gpl, multi-agent]
 readability: 3
@@ -16,7 +16,7 @@ Operon is a GPL-3.0 Obsidian plugin that turns a vault's scattered checkboxes an
 
 ## What it is
 
-An Obsidian plugin (TypeScript, 1,647 commits on main as of 2026-12-16) with a companion CLI (`@stratejya/operon-cli`, also GPL-3.0) and a 133-guide documentation site at [operon.cc](https://operon.cc).
+An Obsidian plugin (TypeScript, 1,647 commits on main as of 2026-12-16) with a companion CLI (`@stratejya/operon-cli`, also GPL-3.0) and a documentation site at [operon.cc](https://operon.cc) (the README's 133-guide line is gone as of 2026-12-20, the docs index now listing 155 doc entries).
 Tasks remain Markdown in two forms: inline checkbox lines carrying `{{key:: value}}` containers, and file tasks with frontmatter, unified by one index keyed on `operonId` so the same task moves through Table, Calendar, Kanban, filters, recurrence, reminders, and time tracking without duplication.
 Agent access runs through the Agent Runtime: `operon-cli` with typed requests or persistent JSONL sessions for scripts and agents, an in-process Developer API for other Obsidian plugins, and a Property Catalog that exposes the vault's own field names so an agent uses your conventions instead of guessing them.
 Every write goes through the Mutation Gateway's preview-to-apply: the runtime computes what a change would do, seals that plan, applies only that plan, and returns receipts with postflight verification; direct Markdown editing stays supported as the unversioned path.
@@ -25,7 +25,7 @@ The hasanyilmaz identity maintains it in ten interface languages.
 ## Status
 
 Active and shipping steadily.
-As of 2026-12-17: 255 stars (as of 2026-10-14), 34 forks, 19 open issues and pull requests, created 2026-05-19, pushed 2026-12-16, latest release 4.11.0 on 2026-12-16, 760 npm downloads over the trailing month to 2026-12-16 for `@stratejya/operon-cli`, GPL-3.0 on both plugin and CLI.
+As of 2026-12-20: 255 stars (as of 2026-10-14), 35 forks, 21 open issues and pull requests (14 issues by the search API), created 2026-05-19, pushed 2026-12-16, latest release 4.11.0 on 2026-12-16 with main level with the tag, 808 npm downloads over the trailing month to 2026-12-16 for `@stratejya/operon-cli`, GPL-3.0 on both plugin and CLI.
 4.9.0 (2026-11-26) added automation rules built in Settings under Tasks, where a scope and triggers choose the tasks and combined actions set dates, manage reminders, update dependencies, or change recurrence, run on demand or set to auto and active, with previews and a confirmation threshold; saved table, calendar, kanban, and filter presets open from the Command Palette beside running saved rules, a URI Finder copies a vault-specific command link for an external launcher, kanban columns and swimlanes group by all six auto property types, the Task Router files inline tasks under a keyword heading, and filters accept phrases such as next Tuesday.
 4.10.0 (2026-12-04) shipped the work main had carried since 4.9.0: a sidebar Mini Calendar with an Info bar of totals and colored dots for overdue, today's, and future tasks, a Compact mode showing one week and its open tasks, separate daily and weekly click actions, Saturday as a week start, Auto properties edited with matching pickers in the Task and Property Editors, date-time values with a space separator read as Obsidian 1.16 reads them, and the Task Editor freeze with Style Manager fixed.
 4.10.1 (2026-12-11) made the Status Dock remember where you move it and restore that position when Obsidian reopens, with the drag handle's Home key returning it to the default.
@@ -101,6 +101,7 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 - 2026-12-12 - Recorded 4.10.1 (2026-12-11: the Status Dock remembers its moved position across Obsidian restarts, the drag handle's Home key restoring the default) and refreshed counts (33 forks, 19 open issues and pull requests, pushed 2026-12-11, 738 npm downloads over the trailing month to 2026-12-11); 4.10.1 now the newest release, main level with it.
 - 2026-12-16 - Rotation re-verification with every cited URL re-fetched live (repository, API, README with the 133-guide line intact, the operon.cc runtime overview answering 403 in the batch and 200 on a solo fetch, npm, the CLI repository, releases, the Operon-and-Obsidian HN search still at zero hits) and recorded main's unreleased W049 block since 4.10.1 (File Task automation moves with planned-then-verified application, V8 index recovery after transient sync failures, Quick Switcher responsiveness during recovery, the Lightbox Live Preview checkbox fix, and normalized mobile reminder timestamps), with the 4.11.0 release branch merged 2026-12-16 and its tag not yet cut; refreshed counts (34 forks, 19 open issues and pull requests, pushed 2026-12-16, 753 npm downloads over the trailing month to 2026-12-15, 1,647 commits on main).
 - 2026-12-17 - Recorded 4.11.0 (2026-12-16: the W049 block shipped, led by the Move file to automation action with its over-five confirmation, the Notify snapshot fix where local time matched UTC, index recovery after a temporary sync delay, and the Lightbox Show Source checkbox conversion, with 5,331 of 5,331 regression tests passing) with the unreleased paragraph reframed as shipped and main level with the tag; refreshed counts (760 npm downloads over the trailing month to 2026-12-16); 4.11.0 now the newest release.
+- 2026-12-20 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases with 4.11.0 still the newest and main level with the tag, the CLI repository, npm, the operon.cc runtime overview answering 200 on a solo fetch after the documented batch 403): nothing moved with pushed still 2026-12-16, and the README's 133-guide line found gone, the count dropped from the note with the docs index now listing 155 doc entries, and counts refreshed (35 forks, 21 open issues and pull requests, 14 issues by the search API, 808 npm downloads over the trailing month to 2026-12-16).
 
 ## See also
 
