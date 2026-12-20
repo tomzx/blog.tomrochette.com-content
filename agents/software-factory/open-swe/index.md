@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-19, MIT, per the GitHub API as of 2026-12-19.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-20, MIT, per the GitHub API as of 2026-12-20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -38,6 +38,7 @@ Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 202
 **Main's 2026-12-16 to 2026-12-17 batch (unreleased past v0.3.28, the nightly train carrying it) moves Robin's Slack, GitHub, and Linear channels to a Channel Service selected per environment, pins shared agent memory per thread so other threads' edits keep the prompt cache while telling a pinned thread when that memory changed, records the run's route and experiment arm on the model usage log, stamps the commit each checkout turn started at on its trace, runs advisory CI on main hourly, and lets the coding agent sign in to LangSmith dev and PR previews, per the commit history.**
 **Main's 2026-12-18 batch (unreleased past v0.3.28, the nightly train carrying it) has Robin stand down when a human answers first in Slack, render interactive OpenUI views in Robin chat, start a CI watch when an author enables GitHub auto-merge, run team reviewers in shadow, put workspace-file edits in the Files panel, expand /migrate to import notes, scheduled tasks, and connectors, delete a skill's files along with it, and patch the Node.js images for CVE-2026-143945, per the commit history.**
 **Main's 2026-12-19 batch (unreleased past v0.3.28, the nightly train carrying it, the desktop version bumped to 0.3.29 on main) picks the Managed Deep Agent's model in the Deploy step, retires Robin's US prod preview and staging, preserves prompt cache prefixes across eval calls and compaction, and lets the default mix's code agent call `search_tools` while a script told to call a direct-only tool does so as its own tool call, per the commit history.**
+**Main's 2026-12-20 batch (unreleased past v0.3.28, the nightly train carrying it, desktop-v0.3.29 still nightly-only) reuses LangSmith sandbox clients across Robin calls to skip per-call TLS setup, lets agent setup pick the Slack app icon with `AGENT_ICON`, classifies MCP call failures instead of blaming credentials, and carries the routine dependency refresh (managed-deepagents, langsmith, langgraph, and langchain-fireworks, tar to 8.1.9, croniter 7 to 8), per the commit history.**
 **Robin Desktop v0.3.23 (2026-12-03, 106 commits past v0.3.22) adds a one-approval migration from Claude Code and Codex with an offer to import a local setup, shows a run's estimated cost while it runs, exchanges an osw_session for LangSmith credentials, requires human review for agent prompt changes, retires Corridor, and fixes stacked-pull-request conflict checks against the stack base and stale merge-queue entries, per the compare endpoint and commit history.**
 The HN footprint is one launch-day story at 111 points (2025-08-08, submitted by a LangChain member) with light discussion, about five top-level comments, so the star count runs far ahead of the debate.
 
@@ -97,6 +98,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-17 - Volatile re-verification: main's 2026-12-16 to 2026-12-17 additions recorded unreleased past v0.3.28 (Robin's Slack, GitHub, and Linear channels moved to a per-environment Channel Service, shared agent memory pinned per thread with pinned threads told when it changes, the run's route and experiment arm recorded on model usage logs, the commit each checkout turn started at recorded on its trace, advisory CI run hourly on main, and the coding agent signing in to LangSmith dev and PR previews); pushed date refreshed to 2026-12-17; desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag with the nightly train carrying main.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched (the Robin README and the installation guide on raw content, the launch post, the releases API and the by-tag endpoints, the HN thread, and the Managed Deep Agents overview) and the What-it-is, Status, Cautions, and Pricing claims re-read, all confirmed (the under-active-development and no-external-contributions lines, the one-origin architecture, the installation-wide credential trust model with the README's selected-workflows narrower scopes, the 111-point launch thread, and desktop-v0.3.28 still the newest stable desktop tag with the nightly train carrying main); the Managed Deep Agents docs page now brands the runtime Managed Agents, beta on LangSmith Cloud, BYOC, and self-hosted LangSmith v0.18 or later, recorded beside the README's name in Cautions; main's 2026-12-18 batch recorded unreleased past v0.3.28 (Robin standing down when a human answers first in Slack, interactive OpenUI views in Robin chat, a CI watch on author-enabled auto-merge, team reviewers running in shadow, workspace-file edits from the Files panel, /migrate importing notes, scheduled tasks, and connectors, skill deletion removing its files, and the Node.js image CVE patch); pushed date refreshed to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: main's 2026-12-19 batch recorded unreleased past v0.3.28 (the Managed Deep Agent's model picked in the Deploy step, Robin's US prod preview and staging retired, prompt cache prefixes preserved across eval calls and compaction, the default mix's code agent calling `search_tools`, and a script calling a direct-only tool doing so as its own tool call, with the desktop version bumped to 0.3.29 on main); pushed date refreshed to 2026-12-19 with desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag.
+- 2026-12-20 - Volatile re-verification: main's 2026-12-20 batch recorded unreleased past v0.3.28 (Robin reusing LangSmith sandbox clients to skip per-call TLS setup, agent setup picking the Slack app icon with `AGENT_ICON`, MCP call failures classified instead of blamed on credentials, and the managed-deepagents, langsmith, langgraph, langchain-fireworks, tar, and croniter dependency bumps, desktop-v0.3.29 still nightly-only); pushed date refreshed to 2026-12-20 with desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag.
 
 ## See also
 
