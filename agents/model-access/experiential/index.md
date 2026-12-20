@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -49,6 +49,7 @@ Since then PyPI advanced to 0.7.283 (2026-12-13, native 0.3.223) and 0.7.284 (20
 The 12-15 pushes advanced PyPI to 0.7.286 (2026-12-15, 295 releases, native 0.3.224) carrying inline PDF text read when no eligible provider accepts the full request, GPT-6.2 leading guidance kept in cacheable input, and the optional Tinker extra's orjson exception scoped to its expire date, with the gateway line still showing no release object past v0.7.269 and the repo pushed 2026-12-15 (as of 2026-12-15).
 exp-code-v0.1.17 then released 2026-12-16 16:38 UTC (web_fetch on Node alone with no Python dependency and a missing-command note), PyPI advanced to 0.7.287 (2026-12-16, 296 releases, native 0.3.225) after a gateway switch serving uncaptured traffic when a deferred capture registration is refused under checkpoint_failure=discard, and the project and npm READMEs label the exp-code desktop line beta, arriving after the 12-16 push refresh had read the feed unchanged, with the repo pushed 2026-12-17 (as of 2026-12-17).
 The 12-18 push then ran release bump 0.7.288 (native 0.3.225) carrying tool-schema validation done once per schema instead of twice and json.loads tool schemas admitted without a JsonValue walk (#1639, #1640), with PyPI advancing to 0.7.288 at 297 releases, exp-code-v0.1.17 still the newest release object, and the repo pushed 2026-12-18 (as of 2026-12-18).
+The 12-19 push then advanced PyPI to 0.7.291 at 300 releases (last upload 17:46 UTC) carrying the videos' refused-reservation answers as 402/429 instead of an unclassified 500 and the 0.7.291 release commit, and the 12-20 pushes then answered a batches-and-files host's typed-key refusal as written instead of a 500 (#1654) and relabeled the desktop line Exp Desktop at 0.2.0 (a new name, 19 languages, a home screen, steering, and clearer approvals), with PyPI latest 0.7.291, exp-code-v0.1.17 still the newest release object, and the repo pushed 2026-12-20 (as of 2026-12-20).
 
 ## Strengths
 
@@ -81,6 +82,7 @@ The 2026-12-05 render holds the four plan prices ($0, $20, $200, and $2,000 a mo
 The 2026-12-04 render moved nothing: the plan prices and the 2026-11-01 rate rows held, the one-key model count read 980, the bill example still stated 6,000 requests/min, 100M tokens/min, and 36B tokens a day, and the Max and Ultra cards and the HTML discount table read as on 2026-12-02, DeepSeek V4 Flash off both cards and its table row kept at 25% off on Free, 75% off on Max, and $0 on Ultra (the cells this read checked), so the cards and the table still disagree on that model.
 The 2026-12-15 read rebuilt the page again: the four plan prices held ($0/$20/$200/$2,000) while the credit grants halved to 1,000/10,000/100,000 credits a month (from 2,000/20,000/200,000) under a new value framing (Pro up to $300 of value a month, Max $3,000, Ultra $30,000, stated as 10x/100x/1000x Free's daily usage), the plan table's rate rows rose (Free 240 requests/min and 4M tokens/min global, Pro 1,000/min and 10M/min, Max 5,000/min and 25M/min, Ultra 10,000/min and 50M/min), and the bill example now states 5,000 requests/min and 25M tokens/min on Max, matching the table and ending the FAQ-vs-bill-example disagreement recorded since 2026-11-01.
 The Free core set is GPT-6 Luna, DeepSeek V4.1 Flash 1017, and Clef at 10 RPM and 250K TPM each with 1M tokens a day shared (Jev gone from the page), Pro and up add GPT-6.1 Terra to the included set, the one-key model count reads 1,232 (from 984), and the discount table, rendered in full this read, keeps its tracked rows (Claude Haiku 5.5 at 75% off on Max and $0 on Ultra, DeepSeek V4 Flash and V4.1 Flash at 75%/$0, Qwen3.8 27B at 25/50/75%/$0) while Kimi K3 reads 10/20/40% off (the 45% Ultra figure gone) and a band of Uncensored variants carries 25/50/50%.
+The 2026-12-20 re-read holds the plan prices, the credit grants (1,000/10,000/100,000 credits), the raised rate rows (Free 240 RPM and 4M TPM global, Pro 1,000/10M, Max 5,000/25M, Ultra 10,000/50M), the bill example matching the table, the Free core set, and the Kimi K3 10/20/40% discount rows, with the one-key model count at 1,240 (from 1,232) and the paid cards reading their usage as up to $300/$3,000/$30,000 of value a month at the 10x/100x/1,000x multiples of Free's daily usage, so no price history row.
 Enterprise: custom committed credits at the lowest rate, adding private networking, data residency, SSO, and security reviews.
 Routed tokens stay at provider cost with 0% markup on every plan, and self-hosting the gateway is free, as of 2026-10-07 for the markup claim and 2026-11-01 for the page read.
 

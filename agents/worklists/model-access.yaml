@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-20
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-19
+    last_checked: 2026-12-20
 # 40 most recent digest lines here (256 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-19 | cross-category | source-change detection keys on default-branch commit history scoped to the mapped files, not pushed_at, which moves on unmerged suggestion branches and auto-generated data | andyrewlee's pushed_at moved 2026-12-18 on unmerged add-* branches while its mapped README stayed at 2026-12-17, and awesome-claude-code moved on hourly ticker automation while its curated README stayed put"
