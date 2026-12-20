@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -13,7 +13,7 @@ audience_notes: >
 
 AstrBot is an AGPL-3.0 Python agent-chatbot platform, started by Soulter in 2022 and now under the AstrBotDevs org, that turns QQ, WeChat, WeCom, Lark, DingTalk, Telegram, Slack, Discord, LINE, and a dozen more IM platforms into agent surfaces with a 1,000-plus-plugin marketplace, MCP and skills support, an agent sandbox, and a WebUI.
 
-**AstrBot is the category's veteran: it predates the -claw wave by three years and won the Chinese IM ecosystem first, which is why it has OpenClaw-scale adoption (41.5k stars) with almost no Hacker News footprint, and why its repo description now markets it as an "openclaw alternative".**
+**AstrBot is the category's veteran: it predates the -claw wave by three years and won the Chinese IM ecosystem first, which is why it has OpenClaw-scale adoption (41.5k stars) with almost no Hacker News footprint, and why its repo description carried an "openclaw alternative" tagline from 2026-10 until the description dropped it by 2026-12-20.**
 
 ## What it is
 
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,351 open issues and pull requests (749 of them issues) with the last push on 2026-12-18 as of 2026-12-18, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,377 open issues and pull requests (760 of them issues) with the last push on 2026-12-20 as of 2026-12-20, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -99,11 +99,12 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-16 - Recorded v4.30.5 (2026-12-16: the personal-WeChat QR digit-code fix and the tool-call metadata and thinking-signature fix, OneBot v11 reconnect, backup, and startup performance, plugin-card UI polish, and a custom group-chat image-relay prompt), with the open issue count and the last push date refreshed.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, and the openclaw-alternative repo description, the platform table with WhatsApp still coming soon, the Agent Sandbox, the referral-link provider table, the 1,329-plugin marketplace badge, and the zero-English-footprint record (top Algolia story hits still all astroturfing typo-matches) all intact, with the open issue count and the last push date refreshed.
 - 2026-12-18 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, the 1,329-plugin badge and the zero-English-footprint record intact, and the openclaw-alternative repo-description claim corrected (the description dropped the tagline by 2026-12-20 and the README carries no openclaw mention either), with the open issue count and the last push date refreshed.
 
 ## See also
 
 - [QwenPaw](../qwenpaw/index.md) - the nearest rival on the channel matrix, with the offline-model counterbet
-- [OpenClaw](../openclaw/index.md) - the root runtime whose repo description now names AstrBot as an alternative
+- [OpenClaw](../openclaw/index.md) - the root runtime whose repo description named AstrBot as an alternative until the description dropped the tagline by 2026-12-20
 - [Nanobot](../nanobot/index.md) - the other lightweight Python path, minimalism against platform
 - [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins
 
@@ -112,7 +113,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - https://github.com/AstrBotDevs/AstrBot - repository, description, license, adoption numbers as of 2026-10-07 (via the API)
 - https://raw.githubusercontent.com/AstrBotDevs/AstrBot/HEAD/README.md - features, platform and provider tables, deployment paths, community surfaces
 - https://api.github.com/repos/AstrBotDevs/AstrBot - stars, forks, issues, license, and dates as of 2026-10-10
-- https://api.github.com/repos/AstrBotDevs/AstrBot/releases?per_page=3 - the newest releases re-read 2026-12-17, v4.30.5 (published 2026-12-16) the latest
+- https://api.github.com/repos/AstrBotDevs/AstrBot/releases?per_page=3 - the newest releases re-read 2026-12-20, v4.30.5 (published 2026-12-16) the latest
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.0 - the v4.30.0 release notes (the upgrade warning, the Python 3.12 floor, the MCP tool renaming, the sub-agent rebuild)
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.2 - the v4.30.2 release notes (the plugin, messaging-platform, session, and dashboard fixes)
 - https://astrbot.app/ - the product landing, a thin page whose body renders client-side (the "Agentic AI 助手" tagline and the docs, blog, roadmap, and plugin portals serve in the HTML)

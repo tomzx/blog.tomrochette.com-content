@@ -1,7 +1,7 @@
 ---
 title: ZeroClaw
 created: 2026-08-27
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, rust, open-source]
 readability: 3
@@ -23,7 +23,7 @@ An Android port ([ZeroClaw-Android](https://github.com/Natfii/ZeroClaw-Android),
 ## Status
 
 Active and large, but quietly so.
-32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-18 with 1,336 open issues and pull requests (771 of them issues) as of 2026-12-18, Apache-2.0/MIT dual licensed.
+32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2026-12-20 with 1,178 open issues and pull requests (723 of them issues) as of 2026-12-20, Apache-2.0/MIT dual licensed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&theme=dark&legend=top-left" />
@@ -92,6 +92,7 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs book introduction, the archived Android port at 306 stars, the HN thread), v0.9.1 (2026-12-13) confirmed still the latest release, the ownership motto, the provider and channel counts, and the four-opinion philosophy intact, the Android port confirmed still archived, and the README's config example still labeled a V3 config while naming schema version 4 current (the wording lag persists), with the push and open-issue figures refreshed.
 
 - 2026-12-18 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
+- 2026-12-20 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
 ## See also
 
 - [OpenClaw](../openclaw/index.md) - the root runtime

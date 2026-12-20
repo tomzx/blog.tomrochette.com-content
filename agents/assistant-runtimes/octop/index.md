@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 742 open issues and pull requests (383 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-18 and later pushes landing off it, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 748 open issues and pull requests (386 of them issues) with the default branch last committed on 2026-12-11 as of 2026-12-20 and later pushes landing off it, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -102,6 +102,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-16 - Refreshed the open issue count; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 - 2026-12-17 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the PyPI registry with the stable channel still at 1.0.2, the octop-harness sub-repo, the HN thread via Algolia at 1 point, the Trendshift page, still a 403 wall to scripted fetches with the README's badge markup intact), the releases Reference line's stale v1.0.3b12 no-PyPI-upload clause corrected to the 2026-12-15 same-day record, and the open issue count and push state refreshed (the default branch still parked at 2026-12-11 with later pushes landing off it).
+- 2026-12-20 - Refreshed the open issue count (the default branch still parked at 2026-12-11 with later pushes landing off it, v1.0.3b12 still the latest release).
 
 ## See also
 

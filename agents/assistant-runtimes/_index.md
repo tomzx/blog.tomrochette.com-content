@@ -15,6 +15,7 @@ Personal assistant runtimes outside the editor: the -claw family and its auditab
 - [Eigent](eigent/index.md) - the Apache-2.0 Cowork desktop with CAMEL-based multi-agent workforces and a corrected-benchmark history.
 - [Hermes](hermes/index.md) - Nous Research's self-improving agent with the learning loop, about 253k stars, paid tiers live, and the channels to match.
 - [LangBot](langbot/index.md) - the Apache-2.0 IM-platform veteran from 2022: production guardrails, multi-pipeline bot operations, and eleven chat platforms at 18.6k stars.
+- [LiveKit Agents](livekit-agents/index.md) - LiveKit's Apache-2.0 voice-first agent framework over WebRTC and SIP: semantic turn detection, dispatch, MCP tools, and telephony, with the turn-detection models under a separate LiveKit Model License.
 - [Nanobot](nanobot/index.md) - HKUDS' readable Python agent runtime with the WebUI and channels bundled, 49k stars at alpha.
 - [NanoClaw](nanoclaw/index.md) - the auditable containerized OpenClaw rewrite, one process you can read in an afternoon.
 - [Octop](octop/index.md) - Tencent Cloud's MIT multi-user self-hosted assistant: expert teams per household member, eight IM channels, ACP in both directions, 9.2k stars in three months.
@@ -49,3 +50,4 @@ Its members are compared on shared rows in the [Assistant Runtimes Feature Matri
 - 2026-10-07 - Added Octop.
 - 2026-10-30 - Added LangBot.
 - 2026-12-17 - Added Opensky.
+- 2026-12-20 - Added LiveKit Agents.
