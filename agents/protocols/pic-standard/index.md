@@ -1,7 +1,7 @@
 ---
 title: PIC Standard
 created: 2026-10-11
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, protocols, agent-security, verification, provenance, open-standard]
 readability: 3
@@ -27,9 +27,9 @@ The author positions it against identity and delegation work explicitly: PIC dec
 ## Status
 
 **Pre-1.0, actively hardened, with the thinnest adoption footprint of any protocol in this category.**
-69 stars (2026-10-13), 46 forks (re-read 2026-12-16), and 20 open issues and pull requests, created 2026-01-08, pushed 2026-12-14 at the repository level, that push carrying the default branch's newest commit #214 (the December refund-admission fixtures under the refund-sandbox example, 2026-12-10), with no default-branch commit since, as of 2026-12-16 (GitHub API).
+69 stars (2026-10-13), 46 forks (re-read 2026-12-20), and 20 open issues and pull requests, created 2026-01-08, pushed 2026-12-14 at the repository level, that push carrying the default branch's newest commit #214 (the December refund-admission fixtures under the refund-sandbox example, 2026-12-10), with no default-branch commit since, as of 2026-12-20 (GitHub API).
 The release train then moved twice in two days: v0.9.2 (2026-12-05) is a security fix for impact binding, where a proposal whose declared impact differs from the class an operator's `impact_by_tool` policy maps its tool to is rejected with PIC_VERIFIER_FAILED before evidence verification, with deployments on 0.3.2 through 0.9.1 told to upgrade (the release names advisory GHSA-r3h7-vqhp-cwwj, which resolves to no public advisory page as of 2026-12-08), and v0.10.0 (2026-12-06) flips secure defaults: an unmapped tool is denied with PIC_POLICY_VIOLATION unless `unmapped_tool_behavior` is set to passthrough, legacy-mode signature evidence is rejected unless `allow_legacy_signatures` is on, policies parse strictly, and the conformance corpus grows from 91 to 93 vectors; 0.10.x is the supported line with no backports to older versions, the protocol identifier stays PIC/1.0 with the Core, Evidence, and Attestation specifications still drafts, and the LangGraph and OpenClaw example demos do not run to their documented outcome (#208, a repair commit for both following on the default branch the same day, #211) (release notes, fetched 2026-12-08).
-PyPI shows v0.10.0 (uploaded 2026-12-06); pypistats reads 413 downloads in the trailing month as of 2026-12-13, down from the 697 recorded in October, a rolling-window swing (the corpus rule: read no trend into it) rather than a decline.
+PyPI shows v0.10.0 (uploaded 2026-12-06); pypistats reads 454 downloads in the trailing month as of 2026-12-20, down from the 697 recorded in October, a rolling-window swing (the corpus rule: read no trend into it) rather than a decline.
 The public thread count is one: a Show HN at 1 point (2026-01-13).
 Depth signals offset the reach signals: an independent public-material-only stress test of v0.8.3 by HERMETICUM B.C.E. S.r.l. is recorded with its findings adapted into attributed conformance vectors, external contributors landed conformance vectors and Windows CI, and the project publicly calls for co-maintainers.
 
@@ -89,6 +89,7 @@ My disagreeable claim: this is the protocol layer agent security actually needs,
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.10.0 (the spec-status table naming it the current Python reference implementation, PyPI unchanged at 0.10.0 uploaded 2026-12-06), pypistats' trailing-month figure re-read at 448 as of 2026-12-10, another rolling-window reading taken as no trend, the TypeScript verifier's evidence-mode parity still open (its newest commit 2026-11-06), the footprint still the single 1-point Show HN, and open issues refreshed to 20
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.10.0 (PyPI unchanged at 0.10.0 uploaded 2026-12-06), pypistats' trailing-month figure re-read at 413 as of 2026-12-13, another rolling-window reading taken as no trend, the footprint still the single 1-point Show HN, and the default branch moved to #214, publishing the December refund-admission fixtures under the refund-sandbox example (2026-12-10 20:23 UTC, after the last pass's read), unreleased past v0.10.0; forks and open issues re-read at 48 and 20
 - 2026-12-16 - Re-verification on the pushed signal: no default-branch commit since the 12-13 read's #214 (2026-12-10, carried by the 2026-12-14 09:48 UTC push), the release train still v0.10.0, and forks re-read to 46 with open issues at 20 as of 2026-12-16
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.10.0 (the spec-status table naming it the current Python reference implementation, PyPI unchanged at 0.10.0 uploaded 2026-12-06), pypistats' trailing-month figure re-read at 454 as of 2026-12-20, another rolling-window reading taken as no trend, the footprint still the single 1-point Show HN, the TypeScript verifier's evidence-mode parity still open (its newest commit 2026-11-06), and forks and open issues re-read at 46 and 20 with the default branch still quiet since #214 (2026-12-10), unreleased past v0.10.0; the repository reference line's stale forks and pushed figures moved with the re-read
 
 ## See also
 
@@ -99,14 +100,14 @@ My disagreeable claim: this is the protocol layer agent security actually needs,
 
 ## References
 
-- https://github.com/pic-standard/pic-standard - repository facts: 69 stars, 48 forks, Apache-2.0, created 2026-01-08, pushed 2026-10-13 (GitHub API, as of 2026-10-13)
+- https://github.com/pic-standard/pic-standard - repository facts: 69 stars (as of 2026-10-13), 46 forks, Apache-2.0, created 2026-01-08, pushed 2026-12-14 at the repository level with #214 (2026-12-10) the default branch's newest commit (GitHub API, re-read 2026-12-20)
 - https://raw.githubusercontent.com/pic-standard/pic-standard/main/README.md - the contract fields, the Slack payment example, evidence semantics, and the v0.9.0 milestone (fetched 2026-10-11)
 - https://raw.githubusercontent.com/pic-standard/pic-standard/main/docs/spec-status.md - the version table from RFC-0001 through v0.9.1, the wire-format stability record, and the spec-track statuses
 - https://github.com/pic-standard/pic-standard/releases/tag/v0.9.1 - the v0.9.1 release notes: the on_allow hook, live-argument binding, and the 84-to-91 conformance expansion (fetched 2026-10-16)
 - https://raw.githubusercontent.com/pic-standard/pic-standard/main/docs/independent-reviews/hermeticum-v0.8.3.md - the HERMETICUM stress-test provenance note: scope, non-certification statement, and attribution
 - https://github.com/pic-standard/pic-standard-ts - the TypeScript verifier: corpus coverage for canonicalization, core, and trust sanitization, evidence mode open (GitHub API, as of 2026-10-11)
-- https://pypi.org/pypi/pic-standard/json - version 0.10.0 uploaded 2026-12-06 (re-fetched 2026-12-10, unchanged)
-- https://pypistats.org/api/packages/pic-standard/recent - 413 downloads in the trailing month as of 2026-12-13 (the recorded October window read 697 in the month ending 2026-10-10; re-reads 2026-11-15, 11-22, 12-08, 12-10, and 12-13 moved the rolling window)
-- https://hn.algolia.com/api/v1/search?query=%22PIC%20Standard%22%20agent&tags=story - the footprint scan: one 1-point Show HN (2026-01-13)
+- https://pypi.org/pypi/pic-standard/json - version 0.10.0 uploaded 2026-12-06 (re-fetched 2026-12-20, unchanged)
+- https://pypistats.org/api/packages/pic-standard/recent - 454 downloads in the trailing month as of 2026-12-20 (the recorded October window read 697 in the month ending 2026-10-10; re-reads 2026-11-15, 11-22, 12-08, 12-10, 12-13, and 12-20 moved the rolling window)
+- https://hn.algolia.com/api/v1/search?query=%22PIC%20Standard%22%20agent&tags=story - the footprint scan: one 1-point Show HN (2026-01-13), re-fetched 2026-12-20, still the only hit
 - https://github.com/pic-standard/pic-standard/releases/tag/v0.10.0 - the v0.10.0 release notes (secure defaults, 0.10.x the supported line, known limitations), fetched 2026-12-08
 - https://github.com/pic-standard/pic-standard/releases/tag/v0.9.2 - the v0.9.2 release notes (the impact-binding security fix and the advisory it names), fetched 2026-12-08
