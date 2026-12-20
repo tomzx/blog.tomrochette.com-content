@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-20
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-19
+    last_checked: 2026-12-20
 # 40 most recent digest lines here (232 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-19 | session-analytics | the mapped source's benchmark addition routes out of the category on kind and the thin tail | OpenBMB/EC2-Bench (26 stars as of 2026-12-19, MIT, an edge-cloud agent benchmark with an arXiv paper) rejects as evaluation-review kind below 100 stars"

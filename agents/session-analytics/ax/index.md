@@ -1,7 +1,7 @@
 ---
 title: ax
 created: 2026-10-23
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, memory, local-first, cost-tracking]
 readability: 3
@@ -24,9 +24,9 @@ Made by Necmettin Karakaya (Necmttn) under AGPL-3.0, with a paid commercial lice
 
 ## Status
 
-Young and shipping in public: 121 stars (the dated baseline), 16 forks, 68 open issues, created 2026-05-08, pushed 2026-11-28 with no default-branch commit since 2026-10-07, v0.44.4 the latest version (the announced release list runs through v0.44.3 on 2026-09-14, and the changelog's generated section now also carries v0.44.4 dated 2026-10-02), as of 2026-12-10.
+Young and shipping in public: 121 stars (the dated baseline), 16 forks, 68 open issues, created 2026-05-08, pushed 2026-11-28 with no default-branch commit since 2026-10-07, v0.44.4 the latest version (the announced release list runs through v0.44.3 on 2026-09-14, and the changelog's generated section now also carries v0.44.4 dated 2026-10-02), as of 2026-12-20.
 The release history is unusually transparent for a 0.x project: v0.40.0 (2026-08-20) rebuilt storage from SurrealDB to embedded DuckDB at a claimed 21 times faster ingest, and v0.40.1 (2026-08-21) closed 19 of the 24 bugs a five-lane audit found in it, mixed-model session costs and silent duplicate-row drops included.
-An independent RepoGrade scan of the repository (its scan data from mid-2026) graded it C at 76/100, top 36% of 5,156 graded repositories as of 2026-11-08 (the percentile moved from the 38% an earlier fetch recorded as the grader re-ranked): documentation 96, project health 92, engineering 58, with no linter configuration found and thin test coverage, while median issue response ran 3 hours and the median PR merged in under an hour.
+An independent RepoGrade scan of the repository (its scan data from mid-2026) graded it C at 77/100, top 36% of 5,156 graded repositories as of 2026-12-20 (the score moved from 76 while the percentile held): documentation 96, project health 92, engineering 58, with no linter configuration found and thin test coverage, while median issue response ran 3 hours and the median PR merged in under an hour.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Necmttn/ax&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live (the RepoGrade report answering 402 to scripted fetchers with a browser user agent included, its last full read 2026-11-18, the citation standing per the whole-domain-block precedent); no release after v0.44.4, no default-branch commit after 2026-10-07, and the 2026-11-28 push still the latest; forks unchanged at 16 and open issues at 68.
 
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28 with no default-branch commit since 2026-10-07, v0.44.4 still the latest version, 68 open issues, forks 16); the Compared-to agentsview reference moved from roughly 60 local formats to the 75 listed session sources.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the RepoGrade report answering scripted fetchers again with its grade moved C 76/100 to 77/100 while the top 36% percentile and the documentation 96, health 92, and engineering 58 sub-scores held, and the docs hub's changelog and teams pages answering 200 but serving empty bodies to scripted fetchers, their claims standing on the 2026-11-18 full read); no release after v0.44.4 and no default-branch commit after 2026-10-07, forks unchanged at 16, open issues unchanged at 68.
 
 ## See also
 
@@ -100,4 +101,4 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - https://ax.necmttn.com/docs - the docs hub at v0.44.4, the guide set, and the MCP server's ten read-only queries (re-fetched 2026-11-18)
 - https://ax.necmttn.com/changelog - the release history from v0.1.0 (2026-05-09) through v0.44.3 (2026-09-14), the generated v0.44.4 entry (2026-10-02), the DuckDB rebuild in v0.40.0, and the 19-bug fix wave in v0.40.1 (re-fetched 2026-11-18)
 - https://ax.necmttn.com/teams - the $20 per seat founding-cohort team rollup, the redacted-aggregate privacy model, and the five-team cap (re-fetched 2026-11-18, one spot claimed and four open)
-- https://www.repo-grade.com/report/necmttn/ax - the independent C grade (76/100), the engineering hygiene findings, and the 3-hour median issue response (re-fetched 2026-11-18, top 36% and documentation 96; 402 to scripted fetchers on 2026-12-10)
+- https://www.repo-grade.com/report/necmttn/ax - the independent C grade (77/100), the engineering hygiene findings, and the 3-hour median issue response (re-fetched 2026-12-20, top 36% holding)

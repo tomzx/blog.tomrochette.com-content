@@ -1,7 +1,7 @@
 ---
 title: claude-replay
 created: 2026-10-07
-updated: 2026-12-16
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, replay, shareable-artifacts]
 readability: 3
@@ -32,7 +32,7 @@ Active but quiet since mid-September: created 2026-03-02, 844 stars (the dated b
 </picture>
 
 The project carries an explicit endorsement listing in the awesome-claude-code directory, which calls the output "fantastic".
-Its own traction numbers are modest and, after four windows of growth, took their first retreat: 7,963 npm downloads in the trailing month to 2026-12-15 (after 8,632 to 2026-12-08, 8,532 to 2026-12-04, and 8,102 to 2026-11-21) and no Hacker News thread of its own, so adoption evidence is the star curve and the directory listing, not download volume.
+Its own traction numbers are modest and, after four windows of growth and a first retreat, rebounded past the earlier peaks: 9,703 npm downloads in the trailing month to 2026-12-19 (after 7,963 to 2026-12-15, 8,632 to 2026-12-08, and 8,532 to 2026-12-04) and no Hacker News thread of its own, so adoption evidence is the star curve and the directory listing, not download volume.
 
 ## Strengths
 
@@ -77,6 +77,7 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 - 2026-12-11 - Volatile re-verification: the 2026-12-11 push landing off the default branch (its newest default-branch commit stays the 2026-10-31 actions bump, the release line at v0.11.0); forks unchanged at 69, the pushed date moved to 2026-12-11.
 
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; the default branch still quiet since the 2026-10-31 actions bump with the 2026-12-11 push the newest, the release line unchanged at v0.11.0 and npm latest still 0.11.0, and trailing-month downloads refreshed (8,632 to 7,963, window 2026-11-16 to 2026-12-15, the first retreat after four windows of growth); repository counts unchanged (forks 69); the awesome-claude-code listing still calls the output fantastic.
+- 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the repository page and API record, the es617.dev converter page, the npm range endpoint, and the awesome-claude-code endorsement listing still naming the output fantastic); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (7,963 to 9,703, window 2026-11-20 to 2026-12-19, rebounding past the earlier peaks); repository counts unchanged (forks 69).
 
 ## See also
 
@@ -92,4 +93,5 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 - https://es617.dev/claude-replay/ - the web conversion surface, themes, export options, redaction, and Docker mode (re-fetched 2026-12-09)
 - https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/claude-replay - trailing-month download volume for the adoption claim (8,632 to 2026-12-08, fetched 2026-12-09)
 - https://api.npmjs.org/downloads/point/2026-11-16:2026-12-15/claude-replay - trailing-month download volume for the adoption claim (7,963 to 2026-12-15, fetched 2026-12-16)
+- https://api.npmjs.org/downloads/point/2026-11-20:2026-12-19/claude-replay - trailing-month download volume for the adoption claim (9,703 to 2026-12-19, fetched 2026-12-20)
 - https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/README.md - the directory endorsement grounding the community-recognition claim (re-fetched 2026-12-09)

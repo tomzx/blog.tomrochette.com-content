@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
 
 ## Status
 
-Young: 3,971 stars (the dated baseline), 317 forks, 55 open issues, created 2026-02-07, pushed 2026-11-28, as of 2026-12-14.
+Young: 3,971 stars (the dated baseline), 317 forks, 54 open issues, created 2026-02-07, pushed 2026-12-19, as of 2026-12-20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&theme=dark&legend=top-left" />
@@ -33,9 +33,9 @@ Young: 3,971 stars (the dated baseline), 317 forks, 55 open issues, created 2026
 </picture>
 
 Its Show HN reached 69 points on 2026-02-13, two days after the 1,085-point "Claude Code is being dumbed down?" thread that motivated it.
-The release line has been quiet since v0.5.0 on 2026-05-13 while the default branch kept receiving commits, so read the commit log rather than the releases page for current state.
+The release line returned to v0.6.0 on 2026-12-19 (recorded below) after being quiet since v0.5.0 on 2026-05-13, so read the commit log rather than the releases page for current state.
 Two pull requests merged on 2026-11-28, the first default-branch commits since 2026-09-26: the parser treats the Agent tool as a subagent spawn (Claude Code 2.1.63 renamed Task, PR 238), and the `pnpm test:*` scripts point at existing files again (PR 247).
-**The deepest tool in the category for one harness, born from a specific grievance, and still pre-1.0 with a stalled release cadence.**
+**The deepest tool in the category for one harness, born from a specific grievance, still pre-1.0 with a release cadence measured in months (v0.6.0 the first release since 2026-05-13).**
 
 ## Strengths
 
@@ -80,6 +80,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; forks and open issues unchanged at 318 and 57; the docs site's structured-data offer still $0.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; the docs site's structured-data offer still $0; forks 318 to 317, open issues 57 to 55.
 - 2026-12-18 - Rotation re-verification (owed from the 2026-12-17 sibling-count sweep): every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no release after v0.5.0, forks and open issues unchanged at 317 and 55); the Compared-to agentsview figure moved from 60-plus formats to the current 75 listed session sources.
+- 2026-12-20 - Recorded v0.6.0 (2026-12-19, published 08:46 UTC after the morning pass: session reading gaining copied tool results and intermediate assistant messages straight from the transcript, AI response groups staying expanded when opening a session or following live output, subagent following extended to the newer `Agent` tool beside older `Task` calls, optional local retention for desktop session copies, RPM builds on Ubuntu 24.04, and the Docker config persistence fix); open issues 55 to 54, forks unchanged at 317, the pushed date moved to 2026-12-19.
 
 ## See also
 

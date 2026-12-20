@@ -38,7 +38,7 @@ Tools that turn what coding agents already record into searchable history, cost 
 - [NovaFabric](novafabric/index.md) - the Apache-2.0 run-capture CLI that wraps any command into a portable, secret-scanned Run Capsule for five-mode replay, structural diff, lineage, and signed evidence export.
 - [OrcaReplay](orcareplay/index.md) - the proxy-based run recorder that captures a coding agent below the harness (model traffic, shell exit codes, file writes, MCP calls), replays the run byte-for-byte offline, and forks it from a checkpoint onto another model, 1,248 stars.
 - [Token Monitor](token-monitor/index.md) - the live desktop usage widget across 56 named AI coding tools, with provider-limit tracking, retention archiving, and self-hosted multi-device sync.
-- [TokenTracker](tokentracker/index.md) - the local token usage, cost, and limit dashboard over the 52 tools its README detection table lists (the headline still reads 48) with native desktop apps, widgets, and a desktop pet, plus an opt-in hosted sync and leaderboard, 2,305 stars.
+- [TokenTracker](tokentracker/index.md) - the local token usage, cost, and limit dashboard over the 53 tools its README detection table lists (the headline reads 49) with native desktop apps, widgets, and a desktop pet, plus an opt-in hosted sync and leaderboard, 2,305 stars.
 - [Tokscale](tokscale/index.md) - the terminal CLI and TUI that reads 68 named agents' local usage stores into one token and cost report, with an opt-in public leaderboard.
 - [Traceroot](traceroot/index.md) - the open-core, YC-backed production tracing platform for AI agent runs, with LLM-judge detectors, clustered signals, and a background coding agent whose proposed fixes dataset evals verify, 1,675 stars.
 
