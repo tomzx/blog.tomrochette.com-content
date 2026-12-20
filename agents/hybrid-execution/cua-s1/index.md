@@ -1,7 +1,7 @@
 ---
 title: CUA-S1
 created: 2026-09-20
-updated: 2026-12-19
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, computer-use, system-one-models, open-weights]
 readability: 3
@@ -116,6 +116,7 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 - 2026-12-17 - Volatile re-verification after the pushed-date move to 2026-12-17 (no cua-s1 model release): the driver's line moved to v0.76.6 and v0.76.7 (both published 2026-12-17, the batch carrying the Linux launch_app window wait woken on a client-list change, #9692, and Windows cursor-glide wait pacing with a ceiling, #9699) with the v0.76.8-nightly.20261217 build joining, while the v0.76.4 and v0.76.5 release commits still carry no published release; the component's own path stayed uncommitted (zero commits touching libs/cua-s1 since 2026-12-15) and nothing named the S1 service past the 2026-12-11 S1-service body-read bound (#9424).
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-18 (no cua-s1 model release): the driver's v0.76.8 release commit landed unreleased (no GitHub release past cua-driver-rs-v0.76.7 at this read, the v0.76.4 and v0.76.5 release commits still unpublished), its batch carrying the first-run-window fix (#9732), the component's own path still uncommitted and nothing naming the S1 service past the same bound.
 - 2026-12-19 - Volatile re-verification after the pushed-date move to 2026-12-19 (no cua-s1 model release): the driver's v0.76.8 published (2026-12-18, closing the release-commit-only state the 2026-12-18 read recorded, the v0.76.4 and v0.76.5 release commits published with it) and the line moving to v0.77.0 (published 2026-12-18) with a v0.77.1 nightly (2026-12-19, the v0.77.1 release commit unpublished), cua-spaces v0.41.77 and v0.41.78, cua-sdk v0.31.28, and bench v0.4.38 and v0.4.39 publishing around it, and the component's own path carrying two commits past the 12-15 read (a 2026-12-17 vacuous-test removal, #9718, and a 2026-12-19 dependency remediation, #9759) with nothing naming the S1 service past the 2026-12-11 stalled body-read bound (#9424).
+- 2026-12-20 - Volatile re-verification after the pushed-date move to 2026-12-20 (no cua-s1 model release): the wave ran to cua-spaces v0.42.0 (2026-12-20), cua-spacesd v0.20.0 (2026-12-19), cua-sdk v0.32.0 (2026-12-20), bench v0.4.40 through v0.4.42 (2026-12-19 and 12-20), and the driver line moving from v0.77.x to v0.79.3 (published 2026-12-20, closing the v0.77.1 release-commit-only state the 2026-12-19 read recorded), all Spaces, daemon, SDK, driver, and bench releases; the component's own path carries no commit past the 2026-12-19 dependency remediation (#9759) and the commit search still names the S1 service newest at the 2026-12-11 stalled body-read bound (#9424).
 
 ## See also
 

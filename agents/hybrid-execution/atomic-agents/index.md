@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com reference lines answered 403 to the unauthenticated batch and read through the authenticated API), the repository still pushed 2026-11-22 with the default branch head still the #500 publication-plan commit, v2.16.2 (2026-11-17) still the latest release and the PyPI version, MIT asserted.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com reference lines read through the authenticated API this run), the repository still pushed 2026-11-22 with the default branch head still the #500 publication-plan commit of 2026-11-22, v2.16.2 (2026-11-17) still the latest release and the PyPI version, and the documentation site serving; nothing material moved.
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-17 (no release past v2.16.2, PyPI re-read at 2.16.2): a docs-and-plugin-fix batch on the default branch (quickstart paths, a README table-of-contents sync, the plugin skill's omittable system-prompt sections, and the searxng empty-metadata, weather invalid-coordinate, datetime fractional-seconds, and zero-capacity provider-error fixes), 31 commits past the release tag at this read.
+- 2026-12-20 - Volatile re-verification at the v2.16.3 release (published 2026-12-20, PyPI now at 2.16.3): the release ships the whole batch the 2026-12-18 read held unreleased (the reviewed publication plan, the quickstart paths, the README table-of-contents sync, the plugin skill's omittable system-prompt sections, and the searxng, weather, datetime, and zero-capacity fixes) plus the pdf-reader's layout-preserving text extraction and embedded citation link targets, the weather city disambiguation with a country filter, the history nested-schema resolution restricted to classes, YouTube timestamp preservation with closed metadata transports, bounded webpage streams, plugin skills looking up context providers through the agent API (#484), unfinished streaming turns discarded (#508), the Atomic Forge's Datacircle tool (#413), and forge-tool tests in CI (#517); two commits sit unreleased past the release commit (the YouTube transcript tool's share, Shorts, embed, live, and scheme-less links, #521, and the FastAPI memory example's three session bugs, #522).
 
 ## See also
 

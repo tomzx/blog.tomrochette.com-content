@@ -1,7 +1,7 @@
 ---
 title: tool-eval-bench
 created: 2026-10-08
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, tool-calling, benchmarking, structured-outputs, open-source]
 readability: 3
@@ -99,6 +99,8 @@ The disagreeable claim I will defend: this category spent September learning to 
 - 2026-12-15 - Volatile re-verification at the rotation handoff: one commit landed past the v3.3.0 release commit, the TC-25, TC-37, TC-41, and TC-42 graders accepting observed feels_like and dew_point readings (#391, 2026-12-14, unreleased at this read).
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live (the three api.github.com release URLs answered 403 inside the 17-URL liveness burst, the digest's burst-throttling pattern, with the release data re-read through the authenticated API instead): one more commit landed past the v3.3.0 release commit, the parallel-load annotation on the median turn latency and warnings (#393, 2026-12-16), joining the TC-25, TC-37, TC-41, and TC-42 grader fix (#391); the README re-read unchanged (69 standard scenarios plus the Hard Mode set, the backend list unchanged through vLLM, SGLang, LiteLLM, llama.cpp, Strata, TabbyAPI, NInfer, TensorFold, TandemLLM, Splash, and Flare), PyPI re-read at 3.3.0, forks re-read unchanged at 58, and the HN search re-run still finding no story and the same two comment mentions.
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-18 (no release past v3.3.0): four commits landed past the release commit, the TC-34, TC-57, TC-58, TC-107, and TC-108 grader false-positive fix (#397) and the dev-tooling, pyyaml, and uvicorn bumps (#394 to #396), six commits unreleased past v3.3.0 at this read.
+
+- 2026-12-20 - Volatile re-verification after the pushed-date move to 2026-12-19 (no release past v3.3.0): three more commits join the unreleased set past the v3.3.0 tag, the TC-34 warning-and-endorsement reporting hardening (#398, merged as #401), the matrix-isolation test fix (#400), and a matrix sweep subcommand with effort and max-tokens flags (#399, all 2026-12-19), nine commits unreleased past v3.3.0 at this read.
 
 ## See also
 

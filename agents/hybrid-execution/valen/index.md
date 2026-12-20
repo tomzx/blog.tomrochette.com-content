@@ -1,7 +1,7 @@
 ---
 title: Valen
 created: 2026-10-13
-updated: 2026-12-18
+updated: 2026-12-20
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, decision-model, open-weights, multimodal]
 readability: 3
@@ -101,6 +101,7 @@ Not for production routing without independent evaluation, or for anyone needing
 - 2026-12-13 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-12 regeneration (384 configurations, generated 11:17 UTC) crowd-shifted the family's five unchanged-score 1.5 rows (the 27B holding sixty-fifth, the 9B 137th to 138th, the 4B 177th to 178th, the 2B 245th to 246th, the 0.8B 299th to 300th) while Jev 1.14 crowd-shifted to ninety-sixth, the 27B's above-vendor standing intact; fetched and re-cited.
 - 2026-12-16 - Volatile re-verification after the pushed-date move to 2026-12-15: README commits adding the Valen-Decision-1.5 technical report links (arXiv 2612.19976, listed on Hugging Face Daily Papers, its changelog entry dated 2026-12-12), a Papers with Code leaderboard badge served from the paperswithcode.co domain (not the canonical paperswithcode.com), and an Open Skydive cross-link, with a 2026-12-12 prior-work credit on block-bidirectional attention carried in the same push; no release past v0.4.2, forks re-read at 91, and the Decision Index's 2026-12-12 regeneration re-read still serving with every Valen figure unchanged; fetched and re-cited.
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-18 (no release past v0.4.2): docs commits removing the obsolete logo prompts and archived previews and updating the naming to Valen-Decision-1.5.
+- 2026-12-20 - Volatile re-verification after the pushed-date move to 2026-12-19 (no release past v0.4.2): one commit, evaluate.py gaining support for published Hugging Face releases in its JevBench tooling (2026-12-19, unreleased).
 
 ## See also
 
