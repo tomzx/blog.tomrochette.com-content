@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-22
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -51,6 +51,8 @@ The unreleased train ran on through 2026-12-16 (a breaking CLI feature exporting
 v0.1.1 shipped 2026-12-17 06:38 UTC as the newest stable release, resolving the six-rc train: staged from commit `eb327ae` with the agent and proxy images the ones CI checked at that commit, its publication recovered the same morning from a staged draft, carrying the breaking config change that replaces webSearch with REST rules on api integrations. Main then ran on past the stable (Fabric pinned at 0.8.0 across Agent Configs and its agent features adopted, qualified interactive tools shipped in the images, Debian shadow packages upgraded, and candidate images rescanned before final-release signing), open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
 The train ran on through 2026-12-18, unreleased past v0.1.1: release CI checking v1 candidates and final releases before tagging, onboarding offering Express on DGX Spark and DGX Station, suggesting the runtime image for a managed service, and selecting the agent image from the harness, portable network presets offered as named grants, deployment setup failures archived for support, the fabric provider naming the engine a plan or apply cannot connect to, the runtime keeping oversized recipe manifests in staging and reporting a full filesystem on state saves, and pinned Qwen model files reused on RTX Spark, with open issues and PRs moving from 315 to 304 (219 issues only by the search API) as of 2026-12-18, v0.1.1 still the newest release, and the repository pushed 2026-12-18.
 The v0.1.2 rc train opened past the stable: v0.1.2-rc.1 through rc.3 cut between 2026-12-16 20:12 UTC and 2026-12-18 22:57 UTC, all with no release objects, and main carried onboarding that continues from onboard through plan, apply, and launch, the session report naming its harness and model with a per-session key, and telemetry sending schema 6.0 with values as read, with open issues and PRs at 296 (214 issues only by the search API) as of 2026-12-19, v0.1.1 still the newest release, and the repository pushed 2026-12-19.
+
+Main ran on through 2026-12-22: onboarding offering the Restricted and Balanced network tiers beside the existing presets, Docker managed gateways trusting private HTTPS destinations, the manual E2E workflow registration restored in CI, and the release notes naming the release that first attaches the one-command installer, with open issues and PRs moving from 296 to 315 (218 issues only by the search API) as of 2026-12-22, v0.1.1 still the newest release, and the repository pushed 2026-12-22.
 
 ## Strengths
 
@@ -114,6 +116,7 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 - 2026-12-17 - Recorded the stable v0.1.1 release (published 2026-12-17 06:38 UTC, staged from commit eb327ae with the publication recovered that morning from a staged draft, carrying the breaking webSearch-to-REST-rules config change) resolving the six-rc train, with main's post-release batch (Fabric 0.8.0 pinned across Agent Configs and adopted, qualified interactive tools, Debian shadow upgrades, candidate images rescanned before signing) unreleased past it, open issues and PRs moving from 329 to 315 (221 issues only by the search API), and the repository pushed 2026-12-17.
 - 2026-12-18 - Volatile refresh: the train ran on through 2026-12-18 (release CI checking v1 candidates and final releases before tagging, onboarding's Express offer for DGX Spark and DGX Station with managed-service runtime-image suggestions and harness agent-image selection, portable network presets as named grants, deployment-failure archiving for support, and the runtime fixes for oversized recipe manifests and full-filesystem state reports), v0.1.1 still the newest release, open issues and PRs moving from 315 to 304 (219 issues only by the search API), with the repository pushed 2026-12-18.
 - 2026-12-19 - Recorded the v0.1.2-rc.1 through rc.3 tag train (2026-12-16 through 2026-12-18) without release objects, main carrying onboarding that continues through plan, apply, and launch, the session report's harness and model names with a per-session key, and telemetry schema 6.0, v0.1.1 still the newest release, open issues and PRs moving from 304 to 296 (214 issues only by the search API), with the repository pushed 2026-12-19.
+- 2026-12-22 - Volatile refresh: main ran on through 2026-12-22 (onboarding offering the Restricted and Balanced network tiers, Docker managed gateways trusting private HTTPS destinations, the manual E2E workflow registration restored, and the release notes naming the one-command installer's first release), v0.1.1 still the newest release, open issues and PRs moving from 296 to 315 (218 issues only by the search API), with the repository pushed 2026-12-22.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: ArtifactFS
 created: 2026-08-30
-updated: 2026-12-16
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, workspace-provisioning, git, cloudflare, open-source]
 readability: 3
@@ -92,6 +92,7 @@ Not for small or medium repos, Windows or locked-down CI environments, or anyone
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page read in full with its last-updated stamp still 2026-11-19 and billing still starting 2026-11-19 at the unchanged rates with repository pricing still coming soon, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed, no new release objects, and the fork and open-issue counts refreshed (58 forks, 17 open issues, as of 2026-12-09, the star figure untouched per the exemption).
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and the fork and open-issue counts holding at 58 and 17 as of 2026-12-11, the star figure untouched per the exemption.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page, the 217-point thread, the README); the pricing change recorded (the page, updated 2026-12-10, now reads Artifacts as available on all plans with a Workers Free tier beside Workers Paid at unchanged paid rates and no billing-start sentence, recorded in Price history with the Status and Pricing prose updated to match), the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and open issues at 21 by the repository API as of 2026-12-16 (forks holding at 58, the star figure untouched per the exemption).
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page re-read with the Workers Free tier, the unchanged paid rates, and the repository-count tier still marked coming soon, matching the 2026-12-10 version the 2026-12-16 read recorded, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and forks at 59 with open issues holding at 21 as of 2026-12-22 (the star figure untouched per the exemption).
 
 ## See also
 

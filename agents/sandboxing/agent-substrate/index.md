@@ -1,7 +1,7 @@
 ---
 title: Agent Substrate
 created: 2026-11-14
-updated: 2026-12-19
+updated: 2026-12-22
 readability: 3
 audience_notes: >
   Platform engineers deciding how to run many concurrent, mostly idle agent sessions on Kubernetes with strong isolation.
@@ -51,6 +51,8 @@ The rc train resolved into the stable v1.1.0 release (published 2026-12-15 00:18
 The repository pushed 2026-12-16 with no default-branch commit past the 2026-12-15 batch, v1.1.0 still the newest release.
 Main ran on through 2026-12-18, still unreleased past v1.1.0: atelet retiring actor directories and superseded local snapshots to async trash and rearming the detach report when a Checkpoint retry finds the actor detached, ate-setup stopping before cluster changes when a build from source needs docker buildx and it is missing, the substrate Helm chart added and published with each release, the Envoy dataplane upgraded to v1.40.2 with its Ubuntu packages patched, atunnel reusing a persistent gRPC client connection to atelet for egress policies, CA trust bundles rotated through rename in the reload tests, scheduler allocations cut during resume bursts, and the helm-unittest tool dependency bumps, with the repository pushed 2026-12-18.
 Main ran on through 2026-12-19, still unreleased past v1.1.0: ReferencePolicy RPCs served and ListUsableExternalVolumes exposed, a minimal envtest replacement landing, the ateworker-gvisor checkpoint path avoiding the cgroup-move bottleneck, durdir gaining a multi-file /runscript mode for the boomer and glutton targets, benchmarking's orchestrator taking --out beside an optional --dest and printing each test's summary, post-merge CI split out of the PR workflow and badged in the README, and a pre-submission checklist added to CONTRIBUTING and AGENTS, with v1.1.0 still the newest release and the repository pushed 2026-12-19.
+
+Main ran on through 2026-12-22, still unreleased past v1.1.0: ate-setup accepting extra ingress router IDs, the EgressTC rule API gaining tcp.hostnames with DNS correlation for TCP names, a storage workload joining the benchmarking suite, and boomer supporting multi-task sweperf runs, with v1.1.0 still the newest release and the repository pushed 2026-12-22.
 
 ## Strengths
 
@@ -102,6 +104,7 @@ Not for workstation or single-agent use (Microsandbox's slot), not for teams who
 - 2026-12-16 - Volatile refresh: the repository pushed 2026-12-16 with no default-branch commit past the 2026-12-15 batch, v1.1.0 still the newest release.
 - 2026-12-18 - Volatile refresh: main ran on through 2026-12-18 (atelet's async trash for actor directories and superseded snapshots with the detach-report rearm, the buildx preflight stop in ate-setup, the substrate Helm chart published with each release, the Envoy v1.40.2 dataplane upgrade, atunnel's persistent egress-policy client, CA-trust-bundle rename rotation in the reload tests, and scheduler-allocation cuts during resume bursts), v1.1.0 still the newest release, with the repository pushed 2026-12-18.
 - 2026-12-19 - Volatile refresh: main ran on through 2026-12-19 (ReferencePolicy RPCs served with ListUsableExternalVolumes exposed, a minimal envtest replacement, the gVisor checkpoint cgroup-move fix, durdir's multi-file /runscript mode, the benchmarking orchestrator's --out flag and per-test summaries, and post-merge CI split into its own badged workflow), v1.1.0 still the newest release, with the repository pushed 2026-12-19.
+- 2026-12-22 - Volatile refresh: main ran on through 2026-12-22 (ate-setup accepting extra ingress router IDs, the EgressTC rule API gaining tcp.hostnames with DNS correlation for TCP names, a storage workload joining the benchmarking suite, and boomer supporting multi-task sweperf runs), v1.1.0 still the newest release, with the repository pushed 2026-12-22.
 
 ## See also
 

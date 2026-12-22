@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-22
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -45,6 +45,8 @@ v0.7.1 (2026-12-06, broker revocations that end with the boot they were issued f
 v0.7.5 became the newest tagged release on 2026-12-15: the two 2026-12-10 Control Room fixes shipping (a pending batch's path and content type checked before signing, and an unanswered batch resent instead of signed again), the enterprise module describing an off host key instead of a revoked one, and secret refusing the cloud flags beside --from-command, with channel-main opening the 0.7.6 line the same day (a build published 21:40 UTC, after the stable cut) and the repository pushed 2026-12-15.
 v0.7.5 still the newest tagged release while the channel-main 0.7.6 line added three prerelease builds (2026-12-19 22:39 UTC, then 07:11 and 09:36 UTC on 2026-12-20), and main ran on past the stable: a policy-relaxation machinery joined the hostlease (a run's relaxation journaled before it swaps in, applied only when an agent can end it, and reverted on scope changes, new enrollments, exit, and failed swaps, with renewals running only while a relaxation is in force and retry bounds on unknown reverts), profiles gained ulimits for the sandbox, wrap writes the gcp session token file for gcloud, and a remote secret-store adapter joined the broker with the remote id sized for the secret's journal, with the repository pushed 2026-12-20.
 The 0.7.6 line added three builds on 2026-12-18 (10:59, 11:40, and 23:59 UTC), carrying main's work through 2026-12-18: profiles shipping plugin installers for seven agents, a Brigfile target adding agent plugins, wrap installing a profile's agent plugins in the guest with the plugin lock made whole and installs bounded inside it, sh, exec, info, and logs reaching a target's session, doctor asking for vhost-vsock on qemu only, the broker serving gcloud's storage media paths without the route prefix, and the Linux runtime bundle pinned at rc26, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-19.
+
+The 0.7.6 line added three more builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC), carrying main's hostagent stop-and-remove semantics batch (the boot kept open on a managed stop or remove, a remove confirmed only when Exists reports the sandbox gone, a failed remove of a gone sandbox reported instead of left dangling, and a forged stop refused by its id), with v0.7.5 still the newest tagged release and the repository pushed 2026-12-22.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -110,6 +112,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-19 - Volatile refresh: the channel-main 0.7.6 line added three builds on 2026-12-18 carrying main's batch (agent-plugin installers shipped in profiles for seven agents, Brigfile targets adding agent plugins, wrap installing and locking a profile's plugins in the guest, sh/exec/info/logs reaching a target's session, doctor's qemu-only vhost-vsock check, the broker serving gcloud storage media paths, and the Linux runtime bundle at rc26), v0.7.5 still the newest tagged release, with the repository pushed 2026-12-19.
 
 - 2026-12-20 - Volatile refresh: main's policy-relaxation train (hostlease relaxation journaling and revert paths, sandbox-profile ulimits, the gcp session token file for gcloud, and the remote secret-store adapter) with three channel-main 0.7.6 prerelease builds beside it, v0.7.5 still the newest tagged release, repository pushed 2026-12-20.
+- 2026-12-22 - Volatile refresh: the channel-main 0.7.6 line added three builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC) carrying main's hostagent stop-and-remove semantics batch, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-22.
 
 ## See also
 

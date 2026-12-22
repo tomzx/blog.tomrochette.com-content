@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-22
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -46,6 +46,8 @@ The train advanced on 2026-12-14 (provider network narrowing made explicit and O
 Main still ends at the 2026-12-03 release chores as of 2026-12-05, the later push being branch activity.
 
 v0.84.0 shipped 2026-12-16 12:47 UTC as the newest release, the stable cut of the post-v0.83.0 train recorded above (platform profile selection with `@platform/<selector>`, local registry packs in advisory policy layers, signed remote session stops, bracketed IPv6 loopback in open_urls gates, and the provider network narrowing with OAuth capture enforced) plus the supervisor line landing: host-side supervisor decision primitives, the NEP-0007 split supervisor's guest and host sides, the host-side credential proxy for host-supervised guests, and `unenroll --purge-local` for switching platforms, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-17, open issues and PRs moving from 352 to 350 (280 issues only by the search API), and the repository pushed 2026-12-16.
+
+The train continued through 2026-12-21, unreleased past v0.84.0: the TLS stack migrated to AWS-LC with the direct rustls regression dropped, the routine-rust and routine-actions dependency groups bumped across their directories, jsonschema advanced to 0.66.1, and release-crate color output disabled in CI lookups, with the advisory index re-read at seventeen advisories, nothing new since 2026-12-04, as of 2026-12-22, open issues and PRs moving from 350 to 356 (287 issues only by the search API), and the repository pushed 2026-12-21.
 
 **Hacker News never embraced it: four submissions between 2026-02-01 and 2026-02-04 drew 4, 1, and 2 points, an August resubmission drew 3, and the stars grew without a front-page thread, so the evidence base is the repo, the docs, and the advisory record rather than public debate, with the enterprise testimonials the README once carried gone as of 2026-12-05.**
 
@@ -101,6 +103,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-12-12 - Volatile refresh: the unreleased train advanced through 2026-12-11 (platform errors explaining session stops and launch blocks and naming unavailable selectors, --profile @platform direct runs, single-use workload enrolment tests), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs at 340, and the repository pushed 2026-12-12.
 - 2026-12-15 - Volatile refresh: the unreleased train advanced on 2026-12-14 (provider network narrowing made explicit and OAuth capture enforced in the CLI and proxy), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04 (the API record's newest publication still 2026-12-04), open issues and PRs moving from 340 to 352 (278 issues only by the search API), with the repository pushed 2026-12-14.
 - 2026-12-17 - Recorded the v0.84.0 release (published 2026-12-16 12:47 UTC, the stable cut of the post-v0.83.0 train plus the NEP-0007 split supervisor landing with its host-side decision primitives and credential proxy, and unenroll --purge-local), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs moving from 352 to 350 (280 issues only by the search API), with the repository pushed 2026-12-16.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index re-read at seventeen with nothing new since 2026-12-04, the 4-point Show HN; the api.github.com URLs answered the unauthenticated rate limit and were re-read through the authenticated path); the unreleased train advanced through 2026-12-21 (TLS migrated to AWS-LC, the routine-rust and routine-actions group bumps), open issues and PRs moving from 350 to 356 (287 issues only by the search API), with the repository pushed 2026-12-21; v0.84.0 still the newest release.
 
 ## See also
 
