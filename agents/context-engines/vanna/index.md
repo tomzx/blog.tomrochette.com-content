@@ -1,7 +1,7 @@
 ---
 title: Vanna
 created: 2026-10-11
-updated: 2026-12-16
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, text-to-sql, rag]
 readability: 3
@@ -21,7 +21,7 @@ The context mechanism is Tool Memory: every successful interaction is saved, and
 
 ## Status
 
-Archived upstream, alive commercially: the repository banner reads "This repository was archived by the owner on Mar 29, 2026. It is now read-only", and the API reports archived true with 23,823 stars as of 2026-10-13, 2,551 forks and 288 open issues as of 2026-12-16, last pushed 2026-02-02.
+Archived upstream, alive commercially: the repository banner reads "This repository was archived by the owner on Mar 29, 2026. It is now read-only", and the API reports archived true with 23,823 stars as of 2026-10-13, 2,554 forks and 288 open issues as of 2026-12-16, last pushed 2026-02-02.
 The last PyPI release is 2.0.2 on 2026-02-02 (2.0.0 shipped 2025-11-20; 78 releases total), and issues and discussions are frozen, so bug reports route through the docs and support channels.
 The company side is active: vanna.ai, the docs portal, and a three-tier pricing page all fetched unchanged again on 2026-11-14, selling hosted admin features (access control, hosted vector memory, observability, audit logs) on top of the frozen core.
 The community footprint is dated but large: a 547-point launch thread on 2024-01-14 and 232 comments made it the reference text-to-SQL-RAG project, and nothing since.
@@ -82,6 +82,7 @@ The archive is the information: the framework that defined text-to-SQL RAG is no
 - 2026-11-29 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the docs portal still carrying Tool Memory, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread); the scmagazine CVE URL kept on the standing rebrand-and-bot-wall ruling; forks refreshed to 2,549 with issues at 288 as of 2026-11-29; no claim changed.
 - 2026-12-10 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the docs portal still carrying Tool Memory, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread); the scmagazine CVE URL fetched intact through the scworld redirect for the first time since the rebrand, the scripted-fetch 403 wall lifted, and its coverage confirmed by reading; forks refreshed to 2,554 with issues at 288 as of 2026-12-10; no claim changed.
 - 2026-12-16 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the docs portal still carrying Tool Memory, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread, the scmagazine coverage fetched intact through the scworld redirect for the second run since the wall lifted); forks refreshed to 2,551 with issues at 288 as of 2026-12-16; no claim changed.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and intact (the pricing page with Explorer $50, Team $500, and Enterprise custom unchanged, the docs portal, the README, PyPI at 2.0.2 across 78 releases, both HN items, the plans of record unchanged, and the scmagazine CVE page fetched intact through the scworld redirect for the third run since the wall lifted, with the two api.github.com lines read through the authenticated API and the star-history light chart answered 200 on retry); forks refreshed to 2,554 with issues at 288 as of 2026-12-22; no claim changed.
 
 ## See also
 
