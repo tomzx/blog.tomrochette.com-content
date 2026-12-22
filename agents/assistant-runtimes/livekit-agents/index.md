@@ -1,7 +1,7 @@
 ---
 title: LiveKit Agents
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, assistant-runtimes, voice-agents, python, apache-2, livekit]
 readability: 3
@@ -25,7 +25,7 @@ License: Apache-2.0 for the SDK, with the turn-detection models released separat
 ## Status
 
 Active and well-funded, with a fast release train.
-15,834 stars and 4,376 forks as of 2026-12-20 since creation on 2023-10-19, Apache-2.0, pushed 2026-12-20 with 1,277 open issues and pull requests.
+15,834 stars and 4,376 forks as of 2026-12-20 since creation on 2023-10-19, Apache-2.0, pushed 2026-12-22 with 1,302 open issues and pull requests as of 2026-12-22.
 The stable line moved v1.9.0 through v1.9.6 between 2026-11-25 and 2026-12-18 (roughly weekly), with a 2.0 beta line running beside it: 2.0.0b1 (2026-10-12), 2.0.0b2 (2026-11-18), and 2.0.0b3 (2026-12-19), and no 2.0 migration guide published as of 2026-12-20.
 The default turn detector since livekit-agents 1.8.12 is `inference.TurnDetector()`, a multimodal audio model (v1 hosted on LiveKit Inference, v1-mini local), covering 14 languages, with the older text-based model deprecated and slated for removal in 2.0.
 

@@ -1,7 +1,7 @@
 ---
 title: PicoClaw
 created: 2026-08-27
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, assistant-runtimes, personal-assistants, golang, edge, risc-v, open-source, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It reached 20k stars in 17 days from a February 2026 start.
 ## Status
 
 Active on side branches, pre-1.0, and explicit about both.
-30,020 stars and 4,449 forks as of 2026-10-14 since creation on 2026-02-04, 36 open issues and pull requests (26 of them issues) as of 2026-12-19, v0.3.1 still the latest release (2026-07-03) after the v0.2.x line through May, with main's last commit on 2026-08-19 while the repo-level pushed-at kept moving on side branches through 2026-11-26.
+30,020 stars and 4,449 forks as of 2026-10-14 since creation on 2026-02-04, 37 open issues and pull requests (25 of them issues) as of 2026-12-22, v0.3.1 still the latest release (2026-07-03) after the v0.2.x line through May, with main's last commit on 2026-08-19 while the repo-level pushed-at kept moving on side branches through 2026-11-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sipeed/picoclaw&type=date&theme=dark&legend=top-left" />
@@ -41,7 +41,7 @@ The naming ladder extended below it in earlier reads (SmolClaw microvm, FemtoCla
 - The footprint claim is real enough to change deployment thinking: 10-20MB RAM puts an assistant on hardware nothing else in the family can touch.
 - Hardware vendor stewardship means the software and the board ship as one story, including Android.
 - MCP support and a Web UI at this size is more surface than the memory number suggests.
-- 36 open issues and pull requests at 30k stars keeps the tracker among the category's tidiest (only PrivateGPT's hand-curated tracker sits lower).
+- 37 open issues and pull requests at 30k stars keeps the tracker among the category's tidiest (only PrivateGPT's hand-curated tracker sits lower).
 
 ## Cautions
 
@@ -86,6 +86,7 @@ My disagreeable claim: the size race is now the category's main axis of progress
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate valid through 2027-04-14, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) and the 10MB RAM and sub-1-second boot marketing figures intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, with refreshed issue counts.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live TLS handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain), the 10MB RAM and sub-1-second boot figures, the 16-plus-channels count, and the Kimi, MiniMax, Xiaomi MiMo, AWS Bedrock, and Azure provider table intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming-ladder sentence corrected (SmolClaw and FemtoClaw have left the README, the site, and the docs), with refreshed issue counts.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) and the 10MB RAM and sub-1-second boot figures intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, the naming ladder still absent, with the issue count refreshed (36 open issues and pull requests, 26 of them issues).
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (37 open issues and pull requests, 25 of them issues).
 
 ## See also
 
@@ -97,7 +98,7 @@ My disagreeable claim: the size race is now the category's main axis of progress
 ## References
 
 - https://github.com/sipeed/picoclaw - README: footprint, architectures, security banners, release news
-- https://api.github.com/repos/sipeed/picoclaw - stars, forks, issues as of 2026-12-19
+- https://api.github.com/repos/sipeed/picoclaw - stars, forks, issues as of 2026-12-22
 - https://picoclaw.io - official site (the only official domain per the scam notice); its TLS certificate expired 2026-09-10, was renewed by 2026-09-29 with validity through 2027-04-14, and the site serves normally
 - https://docs.picoclaw.io/ - official documentation
 - https://news.ycombinator.com/item?id=46955793 - the launch-era Show HN (11 points)
