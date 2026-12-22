@@ -1,7 +1,7 @@
 ---
 title: WebMCP
 created: 2026-10-06
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, browser, w3c, agent-tools]
 readability: 3
@@ -26,7 +26,7 @@ The repository's `LICENSE.md` licenses all Reports in it under the W3C Software 
 ## Status
 
 **Active and past the flag stage, with one browser shipping and one agent consuming.**
-The repository shows 4,621 stars (2026-10-13), 158 open issues, and the default branch's newest commits on 2026-12-18, the `Tool.execute()` move in index.bs (#420, +224/-227, `ModelContext#executeTool()` relocated to the Tool interface) and the explainer and README updates (#421), after the 2026-12-16 spec-text review follow-ups to the `ToolManager` restructure (#417, index.bs) and the explainer, README, and implementation-status updates (#418), after the 2026-12-14 `ToolManager` restructure moving tool registration to `window.toolManager` (#416, index.bs +530/-405), the Opera implementation-status addition (#412, 2026-12-10), and the 2026-12-08 spec-text commit throwing when schemas or object input arguments JSON-serialize to a non-Object string (#410) (as of 2026-12-19, GitHub API).
+The repository shows 4,621 stars (2026-10-13), 161 open issues, and the default branch's newest commits on 2026-12-18, the `Tool.execute()` move in index.bs (#420, +224/-227, `ModelContext#executeTool()` relocated to the Tool interface) and the explainer and README updates (#421), after the 2026-12-16 spec-text review follow-ups to the `ToolManager` restructure (#417, index.bs) and the explainer, README, and implementation-status updates (#418), after the 2026-12-14 `ToolManager` restructure moving tool registration to `window.toolManager` (#416, index.bs +530/-405), the Opera implementation-status addition (#412, 2026-12-10), and the 2026-12-08 spec-text commit throwing when schemas or object input arguments JSON-serialize to a non-Object string (#410) (as of 2026-12-22, GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 - 2026-12-15 - Re-verification on the pushed signal: the default branch gained the 2026-12-14 `ToolManager` commit (#416, index.bs +530/-405), moving tool registration from `document.modelContext` to a new `window.toolManager` (a `ToolManager` EventTarget whose `registerTool()` rejects a duplicate name, carrying `waitForToolsUntil()` and the `toolactivated` and `toolcancel` handlers) while `getTools()` and `executeTool()` stay on `document.modelContext`, so the report page stamp and the newest spec-text revision both moved to 2026-12-14; the API description, the What-it-is revision chain, the browser-events Strengths bullet, the Status push sentence, and the report reference line moved with the re-read; open issues 153 as of 2026-12-15
 - 2026-12-17 - Re-verification on the pushed signal: the default branch gained two commits since the recorded 2026-12-14 revision, spec-text review follow-ups to the `ToolManager` restructure (#417, index.bs, 2026-12-16) and the explainer, README, and implementation-status updates (#418, 2026-12-16, the Meta Ray-Ban entry's wording moved off the old `registerTool` name), so the report page stamp and the newest spec-text revision both moved to 2026-12-16; the demand-side table facts re-confirmed unchanged (Brave default-on from 1.102.2, ChatGPT Desktop supported, the Chrome and Edge origin trials); open issues 156 as of 2026-12-17; the What-it-is revision chain, the Status push sentence, and the report reference line moved with the re-reads
 - 2026-12-19 - Re-verification on the pushed signal: the default branch gained the `Tool.execute()` move (#420, index.bs +224/-227, `ModelContext#executeTool()` relocated to the Tool interface, 2026-12-18 18:31 UTC) and the explainer and README updates (#421), so the report page stamp and the newest spec-text revision both moved to 2026-12-18; open issues 158 as of 2026-12-19; the What-it-is revision chain, the Status push sentence, the report reference line, and the commit reference set moved with the re-reads
+- 2026-12-22 - Re-verification on the pushed signal: the 2026-12-21 pushed_at moved with zero default-branch commits behind it (a side-branch push), the report page stamp holding at 2026-12-18 with the newest spec-text revision unchanged; open issues refreshed to 161 as of 2026-12-22
 
 ## See also
 

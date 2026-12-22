@@ -1,7 +1,7 @@
 ---
 title: Agent Network Protocol (ANP)
 created: 2026-10-05
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, decentralized-identity, multi-agent]
 readability: 3
@@ -85,6 +85,7 @@ My disagreeable claim: if autonomous agents on the open web ever emerge, ANP's D
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived (re-read 2026-12-10), the footprint scan still finds the same three stories at 2, 1, and 1 points (2025-08 to 2026-01), the README still carries the digital-currency disclaimer and the ANP-05 v0.7 draft outside the 1.2 release, and the default branch moved for the first time since 2026-10-31 with a docs commit restoring the ANP-05 VC authorization section (2026-12-10, 09:28 UTC); forks 113 and open issues 25 re-read as of 2026-12-10
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the README still carries the digital-currency disclaimer and the ANP-05 v0.7 draft outside the 1.2 release, the footprint scan still finds the same three stories at 2, 1, and 1 points, the OSSA survey stands, the default branch stays quiet since the 2026-12-10 docs commit, and the companion anp repo still pushed 2026-11-13; forks 113 and open issues 25 re-read as of 2026-12-13
 - 2026-12-18 - Re-verification on the pushed signal: two docs commits moved the default branch on 2026-12-17 (initiator profile links added to the README and README.cn.md contact sections, 14:14 and 14:38 UTC, the pushed_at moving with them), its first default-branch commits since the 2026-12-10 docs commit; forks re-read to 114 as of 2026-12-18 with open issues holding at 25; the README reference line moved with the re-fetch
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the footprint scan still finds the same three stories at 2, 1, and 1 points, the default branch stays quiet since the two 2026-12-17 docs commits (forks 114 and open issues 25 re-read as of 2026-12-22), and the OSSA survey citation moved to its Wayback snapshot after the live page went behind a GitLab Pages access gate (401 through the redirect)
 
 ## See also
 
@@ -101,4 +102,4 @@ My disagreeable claim: if autonomous agents on the open web ever emerge, ANP's D
 - https://agent-network-protocol.com/specs/1.2/white-paper - the ANP 1.2 technical white paper
 - https://api.github.com/orgs/agent-network-protocol/repos - the companion implementations (anp 352 stars, open-did-server, mcp2anp, anp-open-sdk), fetched 2026-10-10
 - https://hn.algolia.com/api/v1/search?query=%22Agent%20Network%20Protocol%22&tags=story - the footprint scan: stories at 2, 1, and 1 points (2025-08 to 2026-01, re-fetched 2026-12-13, the same three stories)
-- https://openstandardagents.org/research/agent-communication-protocol-survey/ - the only third-party comparative coverage found, itself published by a competing project (2026-02-20)
+- https://web.archive.org/web/20260611001624/https://openstandardagents.org/research/agent-communication-protocol-survey/ - the only third-party comparative coverage found, itself published by a competing project (2026-02-20), read through the Wayback snapshot of 2026-06-11 after the live page went behind a GitLab Pages access gate (401 through the redirect) by the 2026-12-22 rotation (fetched 2026-12-22)

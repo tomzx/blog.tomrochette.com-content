@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -102,6 +102,7 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live with no dead sources, and the specification revision re-confirmed at 2026-07-28 (the schema directory's newest dated folder unchanged, the next revision still in draft); the default branch carries docs-only commits since the last pass (Inspector docs brought up to 2.19.0 #3656 and the Swift MCP SDK promoted to Tier 1 #3658, both 2026-12-16, an affiliation update #3659, and schema-docs examples for ToolAnnotations, Prompt, and ResourceTemplate #3640, 2026-12-17), with no specification text changed and 2026-07-28 still the newest release
 - 2026-12-18 - Re-verification on the pushed signal: one documentation commit since the last pass, the blog post announcing the official Swift SDK's Tier 1 promotion (#3663, 2026-12-17 21:03 UTC), with the 2026-12-18 pushed_at moved by a side-branch push, no specification text changed, the schema directory's newest dated folder still 2026-07-28, and 2026-07-28 still the newest release
 - 2026-12-19 - Re-verification on the pushed signal: three documentation commits since the last pass (Strands Agents, mcp-use Events, and fast-agent Skills added to the client matrix, #3664; the official SDKs added to the extension support matrix, #3668; and the Python SDK linked from the build-server and build-client tutorials, #3667, all 2026-12-19), with no specification text changed, the schema directory's newest dated folder still 2026-07-28 (read from the tutorial commit's paths), and 2026-07-28 still the newest release
+- 2026-12-22 - Re-verification on the pushed signal: the 2026-12-22 pushed_at carried by real default-branch commits this time, documentation and housekeeping since the last pass (Events support for Claude Code marked in the extension client matrix, #3669, 2026-12-21, and CONTRIBUTING.md and README.md reconciled with current project policy, #3661, 2026-12-22, beside the release-PR CI change #3679 and dependency bumps), with no specification text changed, the schema directory's newest dated folder still 2026-07-28 (GitHub contents API), and 2026-07-28 still the newest release
 
 ## See also
 

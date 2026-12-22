@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-22
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-20
+    last_checked: 2026-12-22
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-20
+    last_checked: 2026-12-22
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-20
+    last_checked: 2026-12-22
 # 40 most recent digest lines here (232 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-20 | cross-category | the people-and-publications dedicated-list search sighted EthicalML/awesome-agentic-engineering-resources (99 stars, pushed 2026-12-18) as a new awesome-list source candidate | the cross-category scanner sights its entries on the next broad-source pass; no wiring call requested"
