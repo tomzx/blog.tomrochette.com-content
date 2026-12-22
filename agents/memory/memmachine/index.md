@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The project was incubated inside MemVerge and is now described as community-driv
 ## Status
 
 **Active and mid-scale, with a corporate backer and no benchmark record.**
-3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-19, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-19).
+3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-22, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-22).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&theme=dark&legend=top-left" />
@@ -41,6 +41,8 @@ The default branch moved again (November 25 to 26, no release after v0.4.0): `me
 
 The default branch moved again (December 3 to 5, no release after v0.4.0): the numbered partitions series continues with `resolve_uuid` looking a live partition up by its UUID (#2029) and `unregister_uuid` deleting a partition by its UUID (#2036), MCP HTTP requests work across replicas (#2027), and the Postgres, Bedrock, Cohere, and sqlite-vec libraries move into named extras.
 The default branch moved again (December 1 to 3, no release after v0.4.0): a segment deletion and its partition purge kept from deadlocking on PostgreSQL (#1995), and the first commit of a numbered partitions series adds `list_partitions`, which lists a partition namespace's partitions by name.
+
+The default branch moved again (December 19 to 22, no release after v0.4.0): the episode count cache disabled by default (#2054), the SQLite store publishing vector index files atomically and durably (#1460), the Cohere and Bedrock rerankers' keys naming an environment variable the way api_key does (#2072), a Cohere rerank retried once when its idle connection drops, and Ollama installed from its release build on macOS CI runners (#2063).
 
 ## Strengths
 
@@ -91,13 +93,13 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-03 - Volatile re-verification: no release after v0.4.0; recorded the December 3 `list_partitions` commit, the first of a numbered partitions series, and gave the December 1 PostgreSQL deadlock fix its Status paragraph; the push date refreshed to 2026-12-03.
 - 2026-12-05 - Volatile re-verification: no release after v0.4.0; recorded the pending December 3-to-5 default-branch batch (`resolve_uuid` and `unregister_uuid` in the partitions series, MCP HTTP across replicas, and the database and model libraries moved into extras); the push date refreshed to 2026-12-05.
 - 2026-12-10 - Volatile re-verification: no release after v0.4.0; recorded the pending December 5-to-9 batch extension (`/api/v2/ready` reporting store outages and `/api/v2/live` replacing `/api/v2/health` (#2022), each project made a partition of the server's own namespace so a project is never live while its partition is partly created or partly deleted (#2003), and SQLite vector stores batching id lists past SQLite's variable limit (#1955)); the push date re-checked at 2026-12-09.
-
 - 2026-12-12 - Volatile re-verification: no release after v0.4.0; recorded the pending December 10-to-11 default-branch batch (committed benchmark datasets removed with their downloads documented instead, the two stale `init_memmachine_params` call sites unpacking all five values, a Cohere reranker sending a prompt through `additional_body_parameters` with query and document templates, and released Python packages requiring each other at their own version with a meta-package uploaded); the push date refreshed to 2026-12-12.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, the docs, PyPI, and the HN footprint scan); no release after v0.4.0 (PyPI in sync at 0.4.0) and no default-branch commit past the recorded December 10-to-11 batch, the pushed_at movement to 2026-12-15 sitting outside it; the README re-read carrying no benchmark claims; no facts changed; the push date refreshed to 2026-12-15.
 - 2026-12-16 - Volatile re-verification: no release after v0.4.0; recorded the default branch's December 15-to-16 commits past the recorded December 10-to-11 batch (a Cohere reranker sending a prompt through `additional_body_parameters` with query and document templates #2044, a cross-encoder reranker setting its prompt through `cross_encoder_kwargs` #2049, and stored project descriptions returned on idempotent creation #1943); the push date refreshed to 2026-12-16.
 - 2026-12-17 - Volatile re-verification: no release after v0.4.0; the pending batch extended with a filter value of the wrong type refused for its field and an invalid list filter answered 422 #2056; the push date refreshed to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 17-to-18: the Qdrant client pool size made configurable #1888 and the single Docker image installing every optional dependency except gpu); the push date refreshed to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 18: clients' health checks no longer retrying a 503 from /api/v2/ready with its body carried on the error #2043, and JSON metadata compared with a number or boolean only when it is one, identically on SQLite and PostgreSQL #1932); the push date refreshed to 2026-12-19.
+- 2026-12-22 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 21-to-22: the episode count cache disabled by default #2054, the SQLite store publishing vector index files atomically and durably #1460, the Cohere and Bedrock rerankers' keys naming an environment variable #2072, a Cohere rerank retried once when its connection drops, and Ollama installed from its release build on macOS CI runners #2063); the push date refreshed to 2026-12-22.
 
 ## See also
 

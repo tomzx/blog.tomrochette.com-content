@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-13, latest release v0.25.1 (December 13), Apache-2.0, as of 2026-12-15 (GitHub API).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-21 on side branches with the default branch quiet since the December 13 merge of #2058, latest release v0.25.1 (December 13), Apache-2.0, as of 2026-12-22 (GitHub API; stars and forks as of 2026-10-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -99,6 +99,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (the repository, README, the engram spec, the benchmark page, plur-bench, npm, and the awesome-claude-code listing); no release after v0.25.1 with @plur-ai/core in sync at 0.25.1 and the default branch quiet since the release; the benchmark page re-read with the 97.6 percent recall headline unchanged and plur.ai/pricing still answering 404; the push date re-read at 2026-12-13.
 - 2026-12-18 - Volatile re-verification: no release after v0.25.1; the pushed_at movement to 2026-12-17 sits outside the default branch (no commit past the v0.25.1 tag); no facts changed.
 - 2026-12-20 - Volatile re-verification: no release after v0.25.1; the pushed_at movement to 2026-12-19 sits outside the default branch (its newest commit stays the December 13 merge of #2058); no facts changed.
+- 2026-12-22 - Volatile re-verification: no release after v0.25.1 and no commit past the tag (the pushed_at movement to 2026-12-21 sits outside the default branch, whose newest commit stays the December 13 merge of #2058); no facts changed.
 
 ## See also
 

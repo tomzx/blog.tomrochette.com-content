@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-19, and v1.6.17 (December 18) the latest stable release with PyPI in sync at 1.6.17 (re-verified 2026-12-19).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-21, and v1.6.17 (December 18) the latest stable release with PyPI in sync at 1.6.17 (re-verified 2026-12-22).
 
 v1.6.13 (December 13, PyPI in sync at 1.6.13 as of 2026-12-14) is the largest cut in the line's recent history, 23 features, 87 fixes, and 26 improvements in one release: code-graph labels and metadata for repositories (SDK-793), per-call max_routed_datasets with routing to the three best datasets (SDK-2089), two new enola API routes plus an enola serve keep-alive, and the pull-request run #5341 through #7157; the cognee-mcp 0.5.13 pin that read as its one pending commit on December 15 shipped inside v1.6.14 the next day.
 v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
@@ -51,6 +51,8 @@ v1.6.9 (November 18) is the connector line: a Slack connector rework that remove
 v1.6.11 (November 26) is the retrieval and connector release: a Granola connector in the SDK, BROAD retrieval moved off the async event loop with a 512 MB in-memory store, local embeddings defaulting to pplx-embed-v1-0.6b with re-embedding configurable, UTF-8, UTF-16, and UTF-32 handling with BOMs and PII scanning for XML and YAML files, and pipeline sharding and worker-process changes for heavy ingestion.
 The company is part of the Berkeley Xcelerator and claims 5M+ SDK runs per month (vendor figure).
 The community discussion footprint is thin for the star count: its two Show HN threads drew 9 and 6 points, so third-party scrutiny lags the repository's popularity.
+
+The default branch ran on after v1.6.17 (87 commits past the tag as of 2026-12-22, from four on December 19): the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module, with the migration sources reaching Letta's export and the forget-note wording narrowed.
 
 ## Strengths
 
@@ -131,6 +133,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-17 - Recorded v1.6.15 (December 16, PyPI in sync at 1.6.15): 0 features, 2 fixes, and 3 improvements, the hermes plugin's README opened with what the plugin does and its Features shortened SDK-2157, and repo paths and URLs reverted off on the local server as the other plugins do SDK-2152; no commit sits past the tag; the Status lead moved to v1.6.15; the push date refreshed to 2026-12-17.
 - 2026-12-18 - Recorded v1.6.16 (December 17, published after the December 17 pass read the train at v1.6.15, the lead moved from the stale v1.6.15; PyPI in sync at 1.6.16): MCP sign-in and account setup improved (#7211) beside 20 fixes led by the dlt staging migration cluster (shared staging left in place without failing, handed over without comparing its rows) and the README password note reverted (SDK-1802); two commits sit past the tag; the push date refreshed to 2026-12-18.
 - 2026-12-19 - Recorded v1.6.17 (December 18, published after the December 18 pass read the train at v1.6.16, the lead moved; PyPI in sync at 1.6.17): 3 features and 31 fixes, led by COGX 1.0 as the OMP runtime interchange payload (COG-7056) and the chunking default moved to 2048 with a DEFAULT_CHUNK_SIZE setting (SDK-2132); four commits sit past the tag; the push date refreshed to 2026-12-19.
+- 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
 
 ## See also
 

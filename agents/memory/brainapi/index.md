@@ -1,7 +1,7 @@
 ---
 title: BrainAPI
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, agent-memory, knowledge-graph, source-available]
 readability: 3
@@ -24,7 +24,7 @@ It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source pr
 ## Status
 
 **Real documentation surface and steady commits, with a thin public record.**
-561 stars on a repository created 2025-10-19 and pushed 2026-12-16, default branch main, license NOASSERTION by the GitHub detector (the BSL 1.1 text reads fine), as of 2026-12-18 (GitHub API).
+561 stars as of 2026-12-18 on a repository created 2025-10-19 and pushed 2026-12-20, default branch main, license NOASSERTION by the GitHub detector (the BSL 1.1 text reads fine), push date re-checked 2026-12-22 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Lumen-Labs/brainapi2&type=date&theme=dark&legend=top-left" />
@@ -33,6 +33,8 @@ It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source pr
 </picture>
 
 The public footprint is thin: the project's own Show HN ("BrainAPI's event-centric graph from any data with four-stage pipeline", June 2026) sat at 2 points with 0 comments as of 2026-12-18, and I found no independent writeup or benchmark coverage, so the 561 stars rest on the docs site and directory placement, the category's stars-ahead-of-discussion pattern at its most closed.
+
+The default branch moved on after the creation record (December 20, 62 commits past the v2.22.0 tag of November 25): a Cohere embeddings client (#227) with contract tests across every embedding client (#249), recall passage fallback grounded with numeric evidence guarded by slot (#203), and graph-consolidation logging replacing debug prints (#248).
 
 ## Strengths
 
@@ -65,6 +67,7 @@ Not for anyone who needs an open license in production before 2030, published be
 ## Changes
 
 - 2026-12-18 - Created from the TeleAI source's 2026-12-18 additions (BrainAPI added to the Closed-Source products section), with the thin 2-point Show HN footprint recorded as the critical signal and the BSL 1.1 terms read from the LICENSE file.
+- 2026-12-22 - Volatile re-verification: no release after v2.22.0; recorded the default branch's December 20 movement (62 commits now sit past the v2.22.0 tag of November 25): a Cohere embeddings client (#227) with contract tests across every embedding client (#249), recall passage fallback grounded with numeric evidence guarded by slot (#203), and graph-consolidation logging replacing debug prints (#248); the push date re-check refreshed to 2026-12-20.
 
 ## See also
 

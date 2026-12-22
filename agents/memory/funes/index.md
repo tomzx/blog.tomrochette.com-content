@@ -1,7 +1,7 @@
 ---
 title: Funes
 created: 2026-10-16
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, local-first, mcp, hugging-face]
 readability: 3
@@ -105,6 +105,7 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2026-12-15 - Volatile re-verification: no release after v1.15.0; the pending batch extended from two to 11 commits past the tag (the build dropping protoc, the English stop words pinned to NLTK's list, a text-index rebuild that leaves its stop words to lance with the note reworded before the rebuild, the multilingual stop words pinned to lance 13's list, and the review comments trimmed with their reasons moved inline); the push date refreshed to 2026-12-14.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository, releases, and contributors API endpoints, the raw README, RATIONALE, add.md, and SECURITY, the Hub dataset page and blog post, the integrations community file, and the HN searches), no release after v1.15.0; the pending batch extended to 24 commits past the tag (December 15-to-16: the CUDA train running the embedder and the reranker on NVIDIA GPUs with the GPU freed when the models release, a scored cuda bench, and the review cycle pinning stop words to NLTK's English list and lance 13's multilingual list around text-index rebuilds, lance bumped to 15.0.0, recall probing every partition of the vector index, and the AWS-runner CI fixes); the push date refreshed to 2026-12-16.
 - 2026-12-18 - Volatile re-verification: no release after v1.15.0 and no default-branch commit past the recorded December 15-to-16 batch (the pushed_at movement to 2026-12-18 sits outside the default branch); no facts changed.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, the contributors and releases endpoints, and the chart endpoints), no facts changed (no release after v1.15.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-22.
 
 ## See also
 
