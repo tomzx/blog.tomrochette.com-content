@@ -1,7 +1,7 @@
 ---
 title: "Machinist"
 created: 2026-09-05
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, go]
 readability: 3
@@ -22,7 +22,7 @@ The 2026-11-14 redesign replaced the vocabulary this note previously recorded fr
 
 ## Status
 
-Active and early: created 2026-07-16, 502 stars and 96 forks as of 2026-10-13, releases v0.1.0 through v0.6.0 (v0.4.0 from 2026-08-31, v0.5.0 on 2026-11-22, v0.6.0 on 2026-12-05, and a v0.6.1 nightly train from 2026-12-06 whose newest is dated 2026-12-16), and the README labeling it early-access software, per the GitHub API as of 2026-12-20.
+Active and early: created 2026-07-16, 502 stars and 96 forks as of 2026-10-13, releases v0.1.0 through v0.6.0 (v0.4.0 from 2026-08-31, v0.5.0 on 2026-11-22, v0.6.0 on 2026-12-05, and a v0.6.1 nightly train from 2026-12-06 whose newest is dated 2026-12-16), and the README labeling it early-access software, per the GitHub API as of 2026-12-22.
 **The 2026-11-14 redesign is the second step change and it kept moving: main, quiet since 2026-10-29 with the 2026-11-02 and 2026-11-09 pushes on side branches, took the tickets-runners-jobs merge (PR #585) on 2026-11-14, a setup-check fix (PR #589) on 2026-11-15, a PR-tracking merge (PR #614) on 2026-11-21, and then 394 commits past v0.4.0 by 2026-11-22 (true job figures in PR #644, the site split into Home, How it works, and Get started pages in PR #645), with no release past v0.4.0 at that reading; the README and docs now describe presets of steps, a four-harness roster (Claude Code, Codex, Antigravity, and Pi), headless runs that never stop to ask, a default-on `github.auto_merge` merge step with an opt-out, and Linear, tracker, webhook, and run-API intake, and machinist.sh caught up on 2026-11-22 after three weeks of serving the pre-redesign app description.**
 **v0.5.0 (2026-11-22, published after that day's reading) is the first release past v0.4.0 and it ships the redesign: task workflows, review gates, and shared artifacts, the run API, the coding and hello presets, jobs shown as pipelines that run again, a Setup page, and Antigravity as a harness, with v0.5.1 nightlies from 2026-11-24 and main at 523 commits past v0.4.0 by 2026-11-25; main after them (unreleased then, released in v0.6.0) adds an LLM merge-gate step for risk-based auto-merge and a default merge policy refined for reversibility, per the release notes and commit history.**
 **Main moved again on 2026-11-30 and 2026-12-01 (unreleased past v0.5.0 until v0.6.0, whose tagged README reads pipelines throughout as main does): presets were renamed to pipelines across the README, docs, examples, VISION.md, the factory configuration, the HTTP API, MCP, and the web UI (PR #784 through #786), with `factory/presets/` and the `preset` aliases still supported; the starter pipeline shrank to five single-agent steps, checkout, implement, publish, merge-gate, and merge (PR #787), beside a recipe gallery of cross-model review, spec-and-build, ship-and-deploy, staged deploy, and release cut; a `pipeline:<name>` label routes Linear issues and GitHub Issues to a named pipeline (PR #788); MCP `run_job` and `cancel_job` write audit-log entries; and empty inherited parent inputs no longer drop triggered or on_merge child jobs.**

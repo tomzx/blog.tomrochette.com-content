@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -86,6 +86,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-15 - Volatile re-verification: pushed date refreshed to 2026-12-15 with main's newest commit the 2026-12-14 version bump to 0.447.0-nightly.0 after PR #1151's internal-dependencies update merge, and the nightly train at v0.447.0-nightly.0 of 2026-12-14; no release past v0.254.0.
 - 2026-12-17 - Volatile re-verification: pushed date refreshed to 2026-12-17 with main's newest commit the 2026-12-16 version bump to 0.449.0-nightly.1 after PR #1155's sandbox-driver pin at tag v2.2, and the nightly train at v0.449.0-nightly.1 of 2026-12-16; no release past v0.254.0.
 - 2026-12-19 - Volatile re-verification: pushed date refreshed to 2026-12-18 with main's newest commit the 2026-12-18 version bump to 0.451.0-nightly.1 after PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, and the nightly train at v0.451.0-nightly.1 of 2026-12-18; no release past v0.254.0.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source and all claims confirmed, including the nightly-only train (v0.451.0-nightly.1 of 2026-12-18 still the newest nightly with main unchanged since its version bump, the 11 full releases still stopping at v0.254.0), the README's dark-software-factory positioning, and the two self-submitted 7 and 6 point threads; the releases Reference line's stale newest-nightly annotation moved to v0.451.0-nightly.1 as of 2026-12-22; no other material change.
 
 ## See also
 
@@ -99,6 +100,6 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - https://github.com/fabro-sh/fabro - repository, feature table, example workflow, install methods, and license
 - https://docs.fabro.sh/getting-started/why-fabro - the problem framing, the DOT-graph model, and the verification layers
 - https://news.ycombinator.com/item?id=47652404 - the author's launch thread, analogs, and positioning
-- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.447.0-nightly.0 the newest nightly as of 2026-12-15
+- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.451.0-nightly.1 (2026-12-18) the newest nightly as of 2026-12-22
 - https://hn.algolia.com/api/v1/search?query=fabro&tags=story - the thin independent-discussion footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note

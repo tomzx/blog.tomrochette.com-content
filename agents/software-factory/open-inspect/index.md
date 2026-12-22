@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 55 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-19 (main's newest commits the 2026-12-18 batch auto-merging queued prompts into one turn, #2834, and the 2026-12-19 semver bump, #2871), MIT, per the GitHub API as of 2026-12-19.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-21 (main's newest commits the 2026-12-21 dependency bumps only: hono 5.0.0 with the route path read through hono/route, #2852, fumadocs-mdx, and the weekly dependabot schedule, #2880, following the 2026-12-18 batch auto-merging queued prompts into one turn, #2834, and the 2026-12-19 semver bump, #2871), MIT, per the GitHub API as of 2026-12-21.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
