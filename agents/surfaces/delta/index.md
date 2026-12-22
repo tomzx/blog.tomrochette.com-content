@@ -1,7 +1,7 @@
 ---
 title: Delta
 created: 2026-10-04
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, agentic-development-environments, version-control, code-review, multiplayer, llm=glm-5.4]
 readability: 3
@@ -81,6 +81,8 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - 2026-12-07 - Rotation re-verification, all cited URLs re-fetched live: the product site, the pricing ladder (Personal $0, Pro $10 with $5 of tokens), the core-concepts and data-storage docs re-read (email-only deletion and the Delete Locally caveat intact, the docs navigation now listing Agent Blame, a Claude Code Plugin guide, and Claude Agent), and the beta thread (154 points) standing; recorded Introducing Agent Blame (December 3, jump from a line of code to the conversation that wrote it) and The Diff: November 2026 (December 4, threads on Claude Agent) as the blog's newest posts, both cited.
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the pricing ladder (Personal $0, Pro $10 with $5 of tokens) re-read unchanged on the pricing page, the core-concepts and data-storage docs, both DeltaDB deep-dives, and the beta thread (154 points) standing, and DeltaDB still with no public release; recorded Pull Requests: The Good Parts (December 8, Richard Feldman, the team's own review-and-merge flow with agent-resolved conflicts and automated checks before an in-thread merge) as the blog's newest post, cited, with the merge-gating caution extended to note the post describes practiced process, not a remote-enforced gate.
 - 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing ladder (Personal $0, Pro $10 with $5 of tokens) re-read unchanged, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, the blog index still ending at the December 8 Pull Requests: The Good Parts post, and the beta thread still reading 154 points; DeltaDB still has no public release.
+
+- 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests post, and the homepage still pitching the agents' code forge from the creators of Zed.
 
 ## See also
 

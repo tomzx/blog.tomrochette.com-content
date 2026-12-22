@@ -1,7 +1,7 @@
 ---
 title: Trae
 created: 2026-08-24
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance, llm=glm-5.4]
 readability: 3
@@ -89,6 +89,8 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the $20/$60/$200 ladder and the BytePlus enterprise path standing unchanged while the free tier still reads Auto mode only, limited usage, and limited autocomplete with the 5,000-completion and 2-cloud-task figures absent again from this fetch, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 - 2026-12-16 - Rotation re-verification, all cited URLs re-fetched live: the pricing page's Compare Plans table is back, the 5,000-completion and 2-cloud-task figures visible again after two fetches without them, with the tier ladder and usage dollars unchanged, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 - 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the Compare Plans table present and the free tier's 5,000-completion figure back in the page data (rendered without the comma this fetch) beside the unchanged $20/$60/$200 ladder, and annual billing exposed at $16.67, $50, and $166.67 a month for Pro, Pro+, and Ultra, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
+
+- 2026-12-22 - Rotation re-verification, cited URLs re-fetched live: the pricing page re-read with the monthly ladder unchanged (Free Auto-mode-only with limited usage and limited autocomplete, Pro $20 with 10 concurrent cloud tasks, Pro+ $60 with 15, Ultra $200 with 20 and model early access), and the dormant trae-agent record standing with no commit since February 5, 2026.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: cc-haha
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, source-available, claude-code]
 readability: 3
@@ -95,6 +95,8 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 12, 2026 (not archived), the release train unchanged at v0.9.5 (December 10).
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded v0.9.6 (December 14, notes written in Chinese: team-collaboration reliability, desktop session-load speed, and statistics accuracy with idle main sessions woken by background-task completion notices, forked sub-agent token double counting fixed, sub-agent results no longer silently truncated, and a Code Duo provider preset) as the latest above v0.9.5; the repository pushed December 14 (not archived).
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (not archived), the release train unchanged at v0.9.6 (December 14).
+
+- 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (not archived), the release train unchanged at v0.9.6 (December 14).
 
 ## See also
 

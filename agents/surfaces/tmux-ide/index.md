@@ -1,7 +1,7 @@
 ---
 title: tmux-ide
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, terminal, agent-hosts, tmux]
 readability: 3
@@ -26,7 +26,7 @@ The README draws the line explicitly: tmux-ide shows and connects the agents, it
 ## Status
 
 **tmux-ide is active and small, with an unusually fast release train: 586 stars as of 2026-12-14, two contributors, and the API's newest 100 releases spanning three months.**
-Created 2026-03-11, pushed 2026-12-09, three open issues and pull requests by the repository endpoint.
+Created 2026-03-11, pushed 2026-12-20, three open issues and pull requests by the repository endpoint.
 The releases API's newest 100 entries (checked 2026-12-14) run from v2.9.0-beta.11 (September 9, 2026) to v2.9.31 (December 7, 2026), and the version train reaches 2.9 from earlier majors, so the total is higher still.
 The npm channel moved 3,715 downloads in the month ending 2026-12-13, with the caveat that the curl installer is the README's first path, so npm undercounts adoption.
 On Hacker News the footprint is one thread: the self-submitted Show HN of 2026-03-18 read 88 points and 38 comments as of 2026-12-14, with 17 top-level comments, 38 in the tree, 28 distinct authors, 27 of them besides the submitter, and no top-level comment from the submitter.
@@ -75,6 +75,8 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 - 2026-12-14 - Created.
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
+
+- 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 20, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
 
 ## See also
 

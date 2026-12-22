@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -90,6 +90,8 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 - 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (8 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them and the two open-design.ai pages answering 403 to scripted fetchers while the alternate fetcher reads them in full, so no dead source): the release train unchanged at open-design-v0.27.4 (December 9), the changelog at that tag standing, the od CLI re-read at 6.0.2, the repository pushed December 17, 2026 (Apache-2.0, not archived), and the pricing page re-read with the Go, Go Plus, Go Pro, and Go Max ladder and prices unchanged but a new Go Ultra tier above Go Max, recorded in Pricing and Price history, with the site's Year-End Sale running and its stats banner now reading 21 Coding Agents beside the README's inconsistent counts.
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
+
+- 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 
 ## See also
 

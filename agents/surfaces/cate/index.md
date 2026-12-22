@@ -1,7 +1,7 @@
 ---
 title: Cate
 created: 2026-10-08
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, open-source, canvas]
 readability: 3
@@ -90,6 +90,8 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded pre-release v2.2.0-beta.6 (December 13, the terminal footer scrolling and a menu added to the needs-attention cards, written through two PR titles) above v2.2.0-beta.5, moving the chain's pushed clause to December 15 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the beta train unchanged at v2.2.0-beta.6 (December 13) above stable v2.1.3 (November 28).
 - 2026-12-18 - Rotation re-verification with every cited URL re-fetched live: the release list re-read unchanged with v2.2.0-beta.6 (December 13) the newest pre-release above stable v2.1.3 (November 28), the homepage still the client-rendered shell, and the launch thread standing; the repository pushed December 17, 2026 (MIT, not archived).
+
+- 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (MIT, not archived), the release train unchanged at pre-release v2.2.0-beta.6 (December 13) with stable v2.1.3 below.
 
 ## See also
 

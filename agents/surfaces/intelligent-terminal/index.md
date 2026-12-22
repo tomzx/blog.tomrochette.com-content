@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -24,7 +24,7 @@ It needs Windows 10 2004 (19041) or later and installs from the Microsoft Store,
 ## Status
 
 **Intelligent Terminal is active, Microsoft-backed, and still experimental: 2,313 stars and 189 forks as of 2026-12-05, nine releases in seven months, and a modest 29-point launch thread.**
-Created 2026-05-18, pushed 2026-12-15, and 166 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2026-05-18, pushed 2026-12-22, and 166 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
 Ten releases run from v0.1.0 (May 29, 2026) through v0.2.2572 (September 14) to v0.3.3491 (December 17), a patch bringing five usability improvements (copy that keeps scrolling while the drag holds at the Agent pane's top or bottom edge, the whole command readable in chat before choosing Run or Insert when a suggestion card overflows, a delegated task's full prompt previewed in chat before its tab opens, right-click menus on tabs in the collapsed sidebar, and first-run setup defaulting to restoring the window layout and content), one performance fix (the sidebar history refreshing once per tab switch instead of 41 times with 40 tabs open), four bug fixes (the crash when reordering vertical tabs, duplicate tabs from opening the same session twice in quick succession, Claude plugin notifications claiming Waiting for input when Claude needs no response, and the wta.exe dialog blocking a Windows restart), and missing Settings translations filled for 66 languages, above v0.3.3301 (December 1), a patch that makes agent warnings, errors, and status indicators more reliable and fixes tool calls, copying, and window restoration.
 On Hacker News the launch thread of 2026-06-02 read 29 points and 17 descendants, and submissions of a Phoronix report and a BleepingComputer hands-on read 2 and 1 point, all as of 2026-12-05.
 
@@ -74,6 +74,8 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (9 answering 200, the api.github.com URL answering 403 to the batched fetch while the authenticated gh api reads it, so no dead source): the release list re-read at nine releases still headed by v0.3.3301 (December 1) and open issues re-read at 166; the repository pushed December 15, 2026 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 - 2026-12-18 - Volatile re-verification on the released signal, recorded v0.3.3491 (December 17, the edge-drag copy scrolling in the Agent pane, whole-command review before Run or Insert, the delegated-task prompt preview, collapsed-sidebar right-click tab menus, the restore-layout default in first-run setup, the sidebar history refresh cut from 41 to 1 per tab switch at 40 tabs, the vertical-tab reorder crash, duplicate-tab, and Claude-plugin notification fixes, the wta.exe restart-block fix, and Settings translations for 66 languages) as the new latest release above v0.3.3301, published after that day's pass had fetched; the repository pushed December 18, 2026 (MIT, not archived).
+
+- 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
 
 ## See also
 
