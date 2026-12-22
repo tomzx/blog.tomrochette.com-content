@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -36,6 +36,8 @@ As of 2026-12-17 the newest desktop release is desktop-v2.0.19 (2026-12-16) past
 As of 2026-12-09 Superset's release line stands at desktop-v2.0.16 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-19 the newest desktop release is desktop-v2.0.21 (2026-12-18) past desktop-v2.0.20 (2026-12-18), with the CLI line's v2.0.21 tag published as a prerelease, per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with desktop-v2.0.21 (2026-12-18) still the newest desktop release and the CLI line's v2.0.21 tag published as a prerelease (GitHub API), per the GitHub releases feed.
+As of 2026-12-22 desktop-v2.0.22 (2026-12-21) is the newest desktop release past desktop-v2.0.21 (2026-12-18), with the CLI line's v2.0.22 tag published as a prerelease the same day, per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&legend=top-left" />
@@ -125,6 +127,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page's tiers re-read and unchanged (Free $0, Pro $20 at $16 per user a month billed yearly, Team $60 at $54 yearly, and Ultra $200), desktop-v2.0.16 (2026-12-08) still the latest release, the repository pushed 2026-12-14.
 - 2026-12-16 - Recorded the desktop-v2.0.18 release (2026-12-16) past desktop-v2.0.15, with the CLI line's v2.0.17 and v2.0.18 tags published as prereleases.
 - 2026-12-17 - Recorded the desktop-v2.0.19 release (2026-12-16) past desktop-v2.0.18, with the CLI line's v2.0.19 tag published as a prerelease.
+- 2026-12-22 - Volatile refresh: recorded desktop-v2.0.22 (2026-12-21) past desktop-v2.0.21 (2026-12-18).
 
 ## See also
 

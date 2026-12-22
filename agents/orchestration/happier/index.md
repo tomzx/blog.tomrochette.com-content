@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -35,6 +35,8 @@ As of 2026-12-05 the `@happier-dev/cli` npm package reads 61 versions since its 
 As of 2026-12-09 Happier's release line stands at ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07), per the GitHub releases feed.
 As of 2026-12-19 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.6, ui-desktop-v0.2.29-dev.5, server-v0.2.29-dev.7, and stack-v0.2.28-dev.5 (all 2026-12-18 or 2026-12-19), with no new stable tag past the v0.2.28 line, per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with the v0.2.29 line's dev builds still the newest cuts and ui-web-v0.2.29 (2026-12-17) the newest stable-tagged head (GitHub API).
+As of 2026-12-22 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.9, ui-desktop-v0.2.29-dev.7, server-v0.2.29-dev.9, and stack-v0.2.28-dev.8 (all 2026-12-21), with no new stable tag past ui-web-v0.2.29 (2026-12-17), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />
@@ -102,6 +104,7 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - 2026-12-09 - Plans re-read per the coordinator handoff after the v0.2.28 stable move: the Free, Lite, Plus, and Supporter Pack terms stand unchanged since 2026-12-05, and the page now announces Teams (arriving with Happier 0.3, the first three people free, then $10 a person a month, seats carrying Plus history), recorded in Pricing, a Price history row, and the matrix price cell; the stale no-paid-tier line under the table removed.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the plans page tiers re-read and unchanged (Free $0, Lite $2.99, Plus $6.99, the Supporter Pack from $3), the ui-web-v0.2.28 line (2026-12-07) still the release head, and the default branch pushed 2026-12-14.
 - 2026-12-17 - Recorded the v0.2.29 line (ui-web and server, both 2026-12-17) past the ui-web-v0.2.28 line, with stack-v0.2.28 (2026-12-17) and the stable pointers re-cut.
+- 2026-12-22 - Volatile refresh: recorded the v0.2.29 dev builds advancing to ui-web-v0.2.29-dev.9, ui-desktop-v0.2.29-dev.7, server-v0.2.29-dev.9, and stack-v0.2.28-dev.8 (all 2026-12-21).
 
 ## See also
 

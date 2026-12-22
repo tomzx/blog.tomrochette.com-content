@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -30,6 +30,8 @@ Main has not stopped for Classic: 464 commits past v1.2.13 (2026-11-19) through 
 
 As of 2026-12-10 Emdash's release line stands at v1.2.19 (2026-12-10, no release notes beyond the publish trailer), per the GitHub releases feed.
 As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit ? (side branches) with v1.2.19 (2026-12-10) still the newest stable and the canary line at v1.2.20-canary.113 (2026-12-20), per the GitHub API and releases feed.
+As of 2026-12-22 the newest stable is v1.2.22 (2026-12-21), the canary line riding, per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&legend=top-left" />
@@ -102,6 +104,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.2.17 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v1.2.19 (2026-12-10, no release notes beyond the publish trailer).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.19 (2026-12-10) still the release head with the default branch pushed 2026-12-13, no drift beyond liveness.
+- 2026-12-22 - Volatile refresh: recorded v1.2.22 (2026-12-21) as the newest stable.
 
 ## See also
 

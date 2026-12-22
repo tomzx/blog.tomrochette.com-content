@@ -1,7 +1,7 @@
 ---
 title: JetBrains Air
 created: 2026-09-12
-updated: 2026-12-12
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, jetbrains, agentic-development-environment]
 readability: 3
@@ -35,6 +35,7 @@ Re-fetched 2026-11-13, the standalone air.dev domain itself now redirects to www
 Milestones: Codex support January 19, Gemini CLI and Junie with the Agent Review chain March 5, public preview March 9, Linux June 2, Windows June 29, ACP agents and Java/Kotlin intelligence July 15.
 Cloud execution, called tech preview at launch, has since shipped as documented cloud tasks, automations, and the org web version, governed through JetBrains Central Console, though the marketing homepage still files cloud and automations under "what's coming" as of 2026-09-18, so org-only availability runs ahead of the public pitch.
 **The community footprint is thin: Algolia lists exactly three "JetBrains Air" stories (26 points with 1 comment, 6 points, and 3 points), the June submission links to a Google-ads-tagged air.dev URL, and the December 2025 story about JetBrains abandoning Fleet for Air drew 3 points and 1 comment, a signal in a market where peers launch to 100+ point threads.**
+Re-fetched 2026-12-22, the help-site changelog's weekly console entries now run through December 13, 2026, still carrying no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable desktop release.
 
 ## Strengths
 
@@ -85,6 +86,8 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live, no factual drift.
 
 - 2026-12-12 - Rotation re-verified: the five help pages and the launch post re-fetched live; the help-site changelog now runs weekly console entries through December 6, 2026 still carrying no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release, no factual drift.
+- 2026-12-22 - Rotation re-verified: every cited URL re-fetched live; the help-site changelog's weekly console entries now run through December 13, 2026 with no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release.
+
 ## See also
 
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the mid-2026 landscape piece whose incumbent-leader analysis is JetBrains Air

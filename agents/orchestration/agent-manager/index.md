@@ -1,7 +1,7 @@
 ---
 title: Agent Manager
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, tmux, tui, multi-cli, worktrees]
 readability: 3
@@ -30,6 +30,8 @@ As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 
 The README and the v0.50.0 release body list fourteen CLIs with status detection (Claude Code, OpenCode, Codex, Grok Build, Gemini CLI, Antigravity CLI, Pi, Command Code, Hermes Agent, Muse Code, Oh My Pi, Cursor CLI, Kiro CLI, and GitHub Copilot CLI), and the manager runs on macOS, Linux, Windows through psmux, and WSL2, with a Windows install script, a Scoop bucket, and prebuilt Windows binaries attached to the release (README and release body, as of 2026-11-25).
 
 **The repository moved from YoanWai's account to the wainmann account by 2026-11-07, the old path a 301 redirect, the same identity churn this section records wherever it appears.**
+
+As of 2026-12-22 the nightly tag train publishes through nightly-501c040b (2026-12-21), v0.50.0 (2026-11-24) still the latest release, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wainmann/agent-manager&type=date&theme=dark&legend=top-left" />
@@ -86,6 +88,7 @@ Not for teams that need cost tracking, per-task worktree defaults, or a GUI.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v0.50.0 still the latest release; main's unreleased batch recorded (session actions shown on the row at once, alt+Enter sending and keeping the text in the quick view, cached palette colors resolved once).
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched live (repo state through gh api); the push claim refreshed to 2026-12-10, v0.50.0 still the latest release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.50.0 still the latest release, the nightly tag train through nightly-16ee1c64 (2026-12-15).
+- 2026-12-22 - Volatile refresh: recorded the nightly train through nightly-501c040b (2026-12-21).
 
 ## See also
 

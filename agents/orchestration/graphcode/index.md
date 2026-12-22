@@ -1,7 +1,7 @@
 ---
 title: GraphCode
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, graph, loops]
 readability: 3
@@ -30,6 +30,8 @@ A beta prerelease line runs beside the stable tags (`0.1.85-beta1` on 2026-11-18
 As of 2026-12-03 v0.1.86 (2026-11-28, messages sent to a loop reaching its session whenever it is running, including stopped loops and finished loops on remote hosts) is the latest stable after 0.1.86-beta1 (2026-11-26), with 0.1.87-beta1 (2026-11-30) the newest prerelease, per the GitHub releases feed.
 As of 2026-12-11 the repository was last pushed 2026-12-09 with v0.1.86 still the latest stable (GitHub API).
 As of 2026-12-17 the prerelease line stands at 0.1.87-beta4 (2026-12-09) past beta3 the same day and beta2 (2026-12-08), prereleases published before the 2026-12-11 verification and missed by it, with v0.1.86 (2026-11-28) still the latest stable, per the GitHub releases feed.
+
+As of 2026-12-22 the stable line stands at v0.1.89 (2026-12-21) past v0.1.88 (2026-12-21), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=scgopi/GraphCode&type=date&theme=dark&legend=top-left" />
@@ -90,6 +92,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - 2026-12-03 - Volatile refresh: recorded v0.1.86 (2026-11-28, loop messages reaching running sessions) as the latest stable and 0.1.87-beta1 (2026-11-30) as the newest prerelease, a release the pushed-only signal carried.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the push date refreshed to 2026-12-09, v0.1.86 still the latest stable with 0.1.87-beta1 the newest prerelease.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched live; recorded 0.1.87-beta2, beta3, and beta4 (2026-12-08 and 2026-12-09) on the prerelease line, published before the 2026-12-11 verification and missed by it, v0.1.86 still the latest stable with the push date 2026-12-09 unchanged.
+- 2026-12-22 - Volatile refresh: recorded the stable line at v0.1.89 (2026-12-21).
 
 ## See also
 

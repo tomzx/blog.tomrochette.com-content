@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -38,6 +38,8 @@ As of 2026-12-10 the latest release is v0.22.60 (2026-12-10, newer delivery rece
 As of 2026-12-09 oh-my-codex's release line stands at v0.22.55 (2026-12-09), per the GitHub releases feed.
 As of 2026-12-19 the train stands at v0.25.1 (2026-12-19), the v0.25 line having run past the v0.24.4 last recorded here, with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 the train stands at v0.27.1 (2026-12-20), the v0.27 line having run past the v0.25.1 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
+As of 2026-12-22 the train stands at v0.27.6 (2026-12-22), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Yeachan-Heo/oh-my-codex&type=date&legend=top-left" />
@@ -112,6 +114,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-16 - Recorded the v0.22.72 release (2026-12-16).
 - 2026-12-17 - Recorded the train at v0.24.4 (2026-12-17), the v0.24 line having run past the v0.22.72 last recorded.
 - 2026-12-20 - Volatile refresh: recorded the train at v0.27.1 (2026-12-20), the v0.27 line having run past the v0.25.1 last recorded.
+- 2026-12-22 - Volatile refresh: recorded the train at v0.27.6 (2026-12-22).
 
 ## See also
 

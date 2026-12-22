@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -35,6 +35,8 @@ As of 2026-12-11 the latest release is v0.7.31 (2026-12-10, chats sharing a loca
 As of 2026-12-05 v0.7.29 (2026-12-05, a patch finishing what 0.7.28 left open, a first useful result in the conversation you are working in, a daemon that answers while a team works, and stalled work reaching an owner) after v0.7.28 (2026-12-04, telling you when work handed to a team from your conversation has no way back to you, and the CLI sending a request again) is the latest release, per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.7.30 (2026-12-06, a patch where a one-seat launch follows the conversation the seat is already in).
 v0.6.12 and v0.6.13 are community recovery-and-everyday-operation fix releases (121 of 0.6.12's 206 changes from 23 outside contributors, 15 of 0.6.13's 46 from 10), with restore bringing back what you left running. v0.6.10 is a community fix release: 38 of its 56 changes came from ten outside contributors, setup can now be told which agent harnesses you use, a resumed Claude seat whose session ID changed proves and restores, and upgrading requires a daemon restart that runs two no-op-data database migrations (release notes).
+
+As of 2026-12-22 the latest release is v0.8.2 (2026-12-22), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mvschwarz/openrig&type=date&theme=dark&legend=top-left" />
@@ -108,6 +110,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-12-13 - Volatile refresh: recorded v0.7.32 (2026-12-12, seat message and wake delivery fixes) as the latest release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); recorded v0.8.0 (2026-12-18, Studio) as the latest release, the default branch pushed 2026-12-18.
 - 2026-12-20 - Volatile refresh: recorded v0.8.1 (2026-12-20) as the latest release past v0.8.0.
+- 2026-12-22 - Volatile refresh: recorded v0.8.2 (2026-12-22).
 
 ## See also
 

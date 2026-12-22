@@ -1,7 +1,7 @@
 ---
 title: Yao
 created: 2026-10-06
-updated: 2026-12-12
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, agent-workspaces, self-hosted]
 readability: 3
@@ -77,6 +77,8 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.0 still the latest release; main's unreleased batch recorded (cloud worker loop panics contained and the worker recovered when the app database closes).
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06, v1.0.0 still the latest stable, no factual drift.
+- 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06 with v1.0.0 still the latest stable, no factual drift.
+
 ## See also
 
 - [DeepSeek Harness](../../harnesses/deepseek-harness/index.md) - the harness Yao integrates first-party

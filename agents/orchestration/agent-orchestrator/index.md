@@ -1,7 +1,7 @@
 ---
 title: Agent Orchestrator
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, worktrees, multi-harness, desktop]
 readability: 3
@@ -30,6 +30,8 @@ Stable releases ride the nightly train, v0.15.6 (2026-11-24, remote-host artifac
 As of 2026-11-29 the latest stable is v0.15.8 (2026-11-29, the stable cherry-pick of the RC-builds-report-telemetry-as-stable fix plus the 2026-11-28 stable hotfix carrying 71 fixes) after v0.15.7 (2026-11-28, event Date timestamps kept through the PostHog sanitizer), per the GitHub releases feed, with a push on 2026-11-29 (GitHub API).
 As of 2026-12-03 v0.15.9 (2026-12-02, the stable hotfix carrying 44 fixes from main on v0.15.8, after v0.15.9-rc.1 the same day) is the latest stable, with the nightly train running on to v0.15.10-nightly.202612022056 (2026-12-02), per the GitHub releases feed.
 As of 2026-12-09 v0.15.10 (2026-12-06, the stable picks for telemetry, mobile, cloud, CLI, and onboarding carrying 57 pull requests) is the latest stable, published three days after the note's 2026-12-03 verification and carried only by the pushed signal in the work list, with the nightly train running on to the v0.15.11-nightly builds (2026-12-07 through 2026-12-09), per the GitHub releases API.
+
+As of 2026-12-22 v0.16.2 (2026-12-19) is still the latest stable, the nightly train riding to v0.16.3-nightly.202612212145 (2026-12-21), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OrchestratorInc/agent-orchestrator&type=date&theme=dark&legend=top-left" />
@@ -96,6 +98,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-17 - Coordinator correction from the section-root pass: the README's supported-agents tile grid names 44 agents (fetched 2026-12-17, up from the 15 named at the 2026-12-09 read and 21 at 2026-12-16, Claude Code and Codex leading, Stakpak last) while the repository description still reads 35-plus, so the thesis, What-it-is, and harness-coverage lines moved to the grid count with the description count kept beside it.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.16.1 (2026-12-17) as the latest stable, the nightlies on to the v0.16.2 train, the default branch pushed 2026-12-18.
 - 2026-12-20 - Volatile refresh: recorded v0.16.2 (2026-12-19) as the latest stable release past v0.16.1.
+- 2026-12-22 - Volatile refresh: recorded the nightly train at v0.16.3-nightly.202612212145 (2026-12-21), v0.16.2 still the latest stable.
 
 ## See also
 

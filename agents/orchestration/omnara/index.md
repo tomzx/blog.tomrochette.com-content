@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -43,6 +43,8 @@ Neither line has tagged since, while main, pushed 2026-11-25, carries an unrelea
 
 As of 2026-12-19 both lines stand at v0.2.42, omnarad-v0.2.42 and cluster-v0.2.42 (both 2026-12-17), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 the repository reads pushed 2026-12-19 with main's head commit 2026-12-18 (side branches) with both lines still at omnarad-v0.2.42 and cluster-v0.2.42 (both 2026-12-17) (GitHub API), per the GitHub releases feed.
+As of 2026-12-22 both lines stand at v0.2.43, omnarad-v0.2.43 (2026-12-21) and cluster-v0.2.43 (2026-12-22), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omnara-ai/omnara&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omnara-ai/omnara&type=date&legend=top-left" />
@@ -122,6 +124,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-15 - Recorded the omnarad-v0.2.39 and cluster-v0.2.39 releases (both 2026-12-15).
 - 2026-12-16 - Recorded both lines at v0.2.40 (2026-12-15).
 - 2026-12-17 - Recorded both lines at v0.2.41 (2026-12-16).
+- 2026-12-22 - Volatile refresh: recorded both lines at v0.2.43, omnarad-v0.2.43 (2026-12-21) and cluster-v0.2.43 (2026-12-22).
 
 ## See also
 

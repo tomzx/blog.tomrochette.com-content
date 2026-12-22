@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -45,6 +45,8 @@ As of 2026-12-12 Cloudroom's release line stands at gui-v200 (2026-12-11, GPT 6.
 As of 2026-12-11 the release line stands at gui-v198 (2026-12-10, cloud threads reconnecting right away and skills from the person's claude.ai syncing in), past gui-v195, per the GitHub releases feed.
 As of 2026-12-19 the gui line stands at gui-v210 (2026-12-19) past gui-v207 through gui-v209 (2026-12-17 to 2026-12-18), and the core line at core-v0.1.167 (2026-12-19) past core-v0.1.164 through core-v0.1.166, per the GitHub releases feed.
 As of 2026-12-20 the gui line stands at gui-v213 (2026-12-20) past gui-v211 and gui-v212 (both 2026-12-19), the core line at core-v0.1.170 (2026-12-20) past core-v0.1.169 (2026-12-19), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
+As of 2026-12-22 the gui line stands at gui-v216 (2026-12-21) and core at core-v0.1.173 (2026-12-21), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
@@ -126,6 +128,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-15 - Recorded the gui-v203 and core-v0.1.160 releases (both 2026-12-15).
 - 2026-12-17 - Recorded the gui-v206 and core-v0.1.163 releases (both 2026-12-17).
 - 2026-12-20 - Volatile refresh: recorded the gui-v213 and core-v0.1.170 releases (both 2026-12-20).
+- 2026-12-22 - Volatile refresh: recorded gui-v216 and core-v0.1.173 (both 2026-12-21).
 
 ## See also
 

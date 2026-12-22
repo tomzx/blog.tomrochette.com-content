@@ -1,7 +1,7 @@
 ---
 title: AutoGPT
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, workflows, source-available]
 readability: 3
@@ -29,6 +29,8 @@ The platform beta moved to v0.12.1 on 2026-11-26 (Continue with Google or Micros
 The platform beta moved to v0.12.2 on 2026-12-02 (Otto drives the desktop browser through a fixed action set, mobile chat actions and expert management, choosing where a chat runs from the composer, and a Local PC companion that installs with one command and needs no Python), per the GitHub releases feed as of 2026-12-03.
 The platform beta moved to v0.12.3 on 2026-12-09 (more model and block options, GLM 5.4, MiniMax M4, DeepSeek V4 Pro, Command A+, and MiniMax M3.1 Flash among them, with the AI Text Generator reading images and PDF files), per the GitHub releases feed as of 2026-12-10.
 The platform beta moved to v0.12.4 on 2026-12-16, per the GitHub releases feed as of 2026-12-17.
+
+As of 2026-12-22 the platform beta stands at v0.12.6 (2026-12-21) past v0.12.5 the same day, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Significant-Gravitas/AutoGPT&type=date&theme=dark&legend=top-left" />
@@ -99,6 +101,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - 2026-12-10 - Volatile refresh: recorded the platform beta advancing to v0.12.3 (2026-12-09, more model and block options with the AI Text Generator reading images and PDFs).
 - 2026-12-17 - Recorded the platform beta advancing to v0.12.4 (2026-12-16) past v0.12.3 (2026-12-09).
 - 2026-12-20 - Volatile re-verification: every cited URL re-fetched and live (repo API, README, LICENSE, releases, pricing, docs, blog post, both HN threads); the platform beta head stands at v0.12.4 (2026-12-16), the push readings restated (default branch 2026-12-18, repository timestamp 2026-12-20), and the hosted pricing re-read unchanged at $50 and $320 monthly with Team still coming soon (the Team and Max sections read through the Chromium session after the scripted fetch returned them unreadable).
+- 2026-12-22 - Volatile refresh: recorded the platform beta at v0.12.6 (2026-12-21).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -30,6 +30,8 @@ As of 2026-12-05 v6.0.0 (2026-12-04, a monthly competitor scorecard in the marke
 As of 2026-12-09 Parallel Code's release line stands at v6.0.1 (2026-12-07), per the GitHub releases feed.
 As of 2026-12-18 the default branch pushed 2026-12-17, v6.0.1 (2026-12-07) still the latest release, per the GitHub API.
 As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v6.0.1 (2026-12-07) still the latest release (GitHub API).
+As of 2026-12-22 v7.0.0 (2026-12-22, carrying the task to a cloud session and back, a project Library with project memory, overlap hints, coordinator follow-up, and scheduled runs) is the latest release, the first major past v6.0.1 (2026-12-07), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />
@@ -86,6 +88,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v6.0.1 (2026-12-07).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v6.0.1 (2026-12-07) still the latest release with main pushed 2026-12-12.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-17, v6.0.1 still the latest release.
+- 2026-12-22 - Volatile refresh: recorded the v7.0.0 major (2026-12-22, cloud session carry and project Library) past v6.0.1 (2026-12-07).
 
 ## See also
 

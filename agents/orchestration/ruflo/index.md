@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -35,6 +35,8 @@ As of 2026-12-10 the latest release is v3.85.5 (2026-12-10, the federation hands
 74,717 stars as of 2026-10-15, with the GitHub repository now canonical at ruvnet/ruflo (the old ruvnet/claude-flow path redirects, GitHub API).
 
 As of 2026-12-09 Ruflo's release line stands at v3.85.1 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-22 Ruflo's release line stands at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ruvnet/ruflo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ruvnet/ruflo&type=date&legend=top-left" />
@@ -106,7 +108,10 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v3.85.5 (2026-12-10, an opt-in quantum-resistant federation handshake) and repaired the Status prose the 2026-12-09 refresh left at v3.84.1.
 - 2026-12-11 - Volatile refresh: recorded the train at v3.85.6 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
 
-- 2026-12-12 - Volatile refresh: recorded the train at v3.87.0 (2026-12-11, memory with any embedding model and resumable downloads).- 2026-12-14 - Recorded the v3.88.0 release (2026-12-14).
+- 2026-12-12 - Volatile refresh: recorded the train at v3.87.0 (2026-12-11, memory with any embedding model and resumable downloads).
+- 2026-12-14 - Recorded the v3.88.0 release (2026-12-14).
+- 2026-12-22 - Volatile refresh: recorded the release line at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14).
+- 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the release line at v3.88.1 (2026-12-22), npm at 51,988 downloads in the week ending 2026-12-20 (60,190 at creation, 57,442 on 2026-11-24), no factual drift.
 
 ## See also
 
@@ -122,7 +127,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md - the meta-harness definition, the 100+ agents claim, the claude-flow badge URLs, and the in-repo proof badges
 - https://api.github.com/repos/ruvnet/ruflo/releases - v3.52.1 (2026-10-06), the daily cadence, and the claude-flow-named npm packages
 - https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/ruflo-explained.md - the fourteen-chapter guide and its Cognitum.One authorship
-- https://api.npmjs.org/downloads/point/last-week/ruflo - 60,190 downloads in the week ending 2026-10-04; re-fetched 2026-11-24 at 57,442 for the week ending 2026-11-22
+- https://api.npmjs.org/downloads/point/last-week/ruflo - 60,190 downloads in the week ending 2026-10-04; re-fetched 2026-11-24 at 57,442 for the week ending 2026-11-22; re-fetched 2026-12-22 at 51,988 for the week ending 2026-12-20
 - https://github.com/ruvnet/claude-flow - the 301 redirect to ruvnet/ruflo behind the inherited star count
 - https://cognitum.one/agentic-engineering - the company page the README banner promotes
 - https://hn.algolia.com/api/v1/search?query=ruflo&tags=story - the thin Hacker News footprint, both threads and their point counts

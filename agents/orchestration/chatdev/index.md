@@ -1,7 +1,7 @@
 ---
 title: ChatDev
 created: 2026-10-28
-updated: 2026-12-13
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, openbmb]
 readability: 3
@@ -64,6 +64,7 @@ Not for teams wanting a maintained software-company pipeline, because that produ
 - 2026-11-17 - Rotation re-verification (every cited URL re-fetched live: repository, arXiv, the DevAll user guide, PyPI at 0.1.0, the HN record still the 24-point 2023 Show HN and 2-point 2.0 thread, the critical review); no factual drift.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-06 with v2.2.0 (2026-03-23) still the latest release, no factual drift.
 - 2026-12-13 - Re-verified in rotation: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository quiet since 2026-11-06 with v2.2.0 (2026-03-23) still the latest release, no factual drift..
+- 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository quiet since 2026-11-06 with v2.2.0 still the newest tag, no factual drift.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-07 the latest release is v2.17.3 (2026-12-07, install-only release
 As of 2026-12-10 the train has moved twice more, to v2.18.0 (2026-12-09) and v2.18.1 (2026-12-10), both carrying install-only release notes (GitHub releases feed); the 2026-12-09 refresh recorded v2.18.0 only in its Changes bullet, and this line repairs the prose lag.
 
 As of 2026-12-09 Agent Swarm's release line stands at v2.18.0 (2026-12-09), per the GitHub releases feed.
+As of 2026-12-22 the release line stands at v2.22.0 (2026-12-22), per the GitHub releases feed.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&legend=top-left" />
@@ -124,6 +126,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-17 - Recorded the v2.19.6 release (2026-12-17).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v2.20.0 (2026-12-18, install tags only) on the train, the default branch pushed 2026-12-18.
 - 2026-12-20 - Volatile refresh: recorded the train at v2.21.1 (2026-12-20) past the v2.20.0 install-tag release recorded 2026-12-18.
+- 2026-12-22 - Volatile refresh: recorded the v2.22.0 release (2026-12-22).
 
 ## See also
 
