@@ -1,7 +1,7 @@
 ---
 title: Tree-sitter code chunking
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-retrieval, chunking, rag, llm=glm-5.3-flash]
 readability: 3
@@ -78,6 +78,8 @@ Continue's own guide, written by people who shipped this at scale, effectively a
 
 - 2026-12-16 - Rotation re-verification re-fetched every cited URL live (all seven answering 200) and re-checked the grounded claims in the fetched page text: tree-sitter's site still naming the 2017 GitHub Universe talk, Aider's repo map still carrying the graph-ranked design and its language docs still documenting the tree-sitter-language-pack and tags.scm files, LlamaIndex's node-parser reference still documenting CodeSplitter and the Chonkie-wrapping Chunker, Continue's custom code RAG guide still ranking truncation and fixed-length above AST with the most-exact-but-most-complex wording and the 16k-token voyage-code-3 note, the LangChain code-splitter reference still serving the text-splitters package reference with no AST chunker class and no Chonkie wording in its text, and the Chonkie launch thread at 151 points; all claims unchanged.
 
+- 2026-12-22 - Rotation re-verification re-fetched every cited URL live (all seven answering 200) and re-checked the grounded claims in the fetched page text: tree-sitter's site still naming the 2017 GitHub Universe talk, Aider's repo map still carrying the 1k-token default budget and its language docs still documenting the tree-sitter-language-pack and tags.scm files, LlamaIndex's node-parser reference still documenting CodeSplitter and the Chonkie-wrapping Chunker, Continue's custom code RAG guide still ranking truncation and fixed-length above the recursive AST strategy with the 16k-token voyage-code-3 note, the LangChain code-splitter reference now serving through a 308 redirect to reference.langchain.com with no AST chunker class in its text, and the Chonkie launch thread live; all claims unchanged.
+
 ## See also
 
 - [Semantic code search in coding tools](../semantic-code-search/index.md) - what these chunks feed, and whether indexes survive in tools
@@ -92,5 +94,5 @@ Continue's own guide, written by people who shipped this at scale, effectively a
 - https://aider.chat/docs/languages.html - tree-sitter-language-pack dependency, tags.scm files, and the per-language support matrix
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter parameters and the Chonkie-wrapping Chunker
 - https://docs.continue.dev/guides/custom-code-rag - the chunking strategy ranking (truncate, fixed-length, AST) and voyage-code-3 guidance
-- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - separator-based code splitting in langchain-text-splitters
+- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - separator-based code splitting in langchain-text-splitters (the URL now 308-redirects to reference.langchain.com/python/langchain-text-splitters, which lists RecursiveCharacterTextSplitter and no AST chunker class; fetched through the redirect 2026-12-22)
 - https://news.ycombinator.com/item?id=44225930 - Chonkie launch: AST code chunking as a commercial product, with benchmark claims

@@ -1,7 +1,7 @@
 ---
 title: Knowhere
 created: 2026-09-20
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, chunking, document-parsing, mcp, open-source]
 readability: 3
@@ -138,8 +138,8 @@ My disagreeable claim: the near-total absence of public discussion around a 3,60
 
 ## References
 
-- https://github.com/Ontos-AI/knowhere - repository, README (architecture, tracks, news timeline), 3,721 stars (as of 2026-10-13), pushed 2026-12-20 with the default branch's latest commit dated 2026-12-20 (the API database-pool performance merge, #676), 55 open issues (GitHub API, as of 2026-12-20)
-- https://github.com/Ontos-AI/knowhere/releases - release cadence, v1.2.100 on 2026-12-18 the latest (the list fetched 2026-12-19 through the GitHub API, with v1.2.99, v1.2.98, and v1.2.97 of 2026-12-18 and v1.2.96 of 2026-12-17 ahead of v1.2.95, v1.2.94, v1.2.93, and v1.2.92 of 2026-12-17, v1.2.91 of 2026-12-16, and v1.2.90, v1.2.89, and v1.2.88 of 2026-12-16 ahead of v1.2.87 and v1.2.86 of 2026-12-14, v1.2.85 of 2026-12-13, v1.2.84 of 2026-12-11, v1.2.83 and v1.2.82 of 2026-12-10, v1.2.81 of 2026-12-10, v1.2.80 of 2026-12-09, v1.2.79 of 2026-12-08, and v1.2.78 of 2026-12-04 ahead of v1.2.77 of 2026-12-04, v1.2.76 of 2026-12-03, v1.2.75 of 2026-12-02, v1.2.74 and v1.2.73 of 2026-11-29, v1.2.72 and v1.2.71 of 2026-11-27, v1.2.70 of 2026-11-26, and the earlier runs behind it)
+- https://github.com/Ontos-AI/knowhere - repository, README (architecture, tracks, news timeline), 3,721 stars (as of 2026-10-13), pushed 2026-12-22 with the default branch's latest commit dated 2026-12-21 (the page-memory documents finish fix merge, #681), 57 open issues (GitHub API, as of 2026-12-22, up from 55 on 2026-12-20)
+- https://github.com/Ontos-AI/knowhere/releases - release cadence, v1.2.104 on 2026-12-21 the latest (the list fetched 2026-12-22 through the GitHub API, with v1.2.103 of 2026-12-20 and v1.2.102 and v1.2.101 of 2026-12-19 ahead of v1.2.100 of 2026-12-18, with v1.2.99, v1.2.98, and v1.2.97 of 2026-12-18 and v1.2.96 of 2026-12-17 ahead of v1.2.95, v1.2.94, v1.2.93, and v1.2.92 of 2026-12-17, v1.2.91 of 2026-12-16, and v1.2.90, v1.2.89, and v1.2.88 of 2026-12-16 ahead of v1.2.87 and v1.2.86 of 2026-12-14, v1.2.85 of 2026-12-13, v1.2.84 of 2026-12-11, v1.2.83 and v1.2.82 of 2026-12-10, v1.2.81 of 2026-12-10, v1.2.80 of 2026-12-09, v1.2.79 of 2026-12-08, and v1.2.78 of 2026-12-04 ahead of v1.2.77 of 2026-12-04, v1.2.76 of 2026-12-03, v1.2.75 of 2026-12-02, v1.2.74 and v1.2.73 of 2026-11-29, v1.2.72 and v1.2.71 of 2026-11-27, v1.2.70 of 2026-11-26, and the earlier runs behind it)
 - https://knowhereto.ai - hosted product surface, the 14-day free trial still advertised (re-verified 2026-12-18 in the raw HTML's list item and FAQ), and the self-reported comparison table (re-verified 2026-12-01)
 - https://docs.knowhereto.ai/ - product docs: SDKs, CLI, retrieval query surface (page up 2026-12-01; content re-verified 2026-12-01, re-fetched 2026-12-18)
 - https://docs.knowhereto.ai/pricing - per-page pricing, billable-page counting, prepaid credit packages expiring after 365 days, refund policy, rate-limit tiers (re-verified unchanged 2026-12-18)

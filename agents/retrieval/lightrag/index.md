@@ -1,7 +1,7 @@
 ---
 title: LightRAG
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, retrieval, rag, knowledge-graph]
 readability: 3
@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-20 with the default branch's latest commit the langchain-community sunset-warning ignore merge, #5466, dated 2026-12-20, with 297 open issues (GitHub API, as of 2026-12-20, up from 249 on 2026-12-18 on the same repository-API series).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-22 with the default branch's latest commit the single-group embeddings skip merge, #5479, dated 2026-12-22, with 279 open issues (GitHub API, as of 2026-12-22, down from 297 on 2026-12-20 on the same repository-API series, that one up from 249 on 2026-12-18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -113,11 +113,11 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-20 with the default branch's latest commit dated 2026-12-20 (the langchain-community sunset-warning ignore merge, #5466), 297 open issues (GitHub API, as of 2026-12-20)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-22 with the default branch's latest commit dated 2026-12-22 (the single-group embeddings skip merge, #5479), 279 open issues (GitHub API, as of 2026-12-22, down from 297 on 2026-12-20)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-fetched 2026-12-17, the news timeline still ending at its [2026.07] Smart Heading entry and the dual-level, storage, chunking, and RAG-Anything claims all still stated; previously re-verified unchanged 2026-11-29)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
-- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23) still the latest stable across 99 releases (fetched 2026-12-10, re-fetched unchanged 2026-12-18 and 2026-12-17; 98 at the 2026-12-09 reading and 97 at the 2026-11-29 one, with the v1.5.9rc2 candidate tagged 2026-12-09 behind it), the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT
+- https://pypi.org/pypi/lightrag-hku/json - version 1.5.8 (2026-11-23) still the latest stable across 99 releases (fetched 2026-12-10, re-fetched unchanged 2026-12-18, 2026-12-17, and 2026-12-22; 98 at the 2026-12-09 reading and 97 at the 2026-11-29 one, with the v1.5.9rc2 candidate tagged 2026-12-09 behind it), the first stable since 1.5.7 (2026-09-02), after the 1.5.8rc1 (2026-11-15) and 1.5.8rc2 (2026-11-21) prereleases, MIT
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc2 - the v1.5.9rc2 release notes: `lightrag-mcp`, the MCP adapter installed as `lightrag-cli[mcp]` that serves ten read-only tools by default to MCP hosts without a shell, with the notes covering the changes since rc1 (fetched 2026-12-10 through the GitHub API)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.8 - the v1.5.8 release notes: configuration storage with embedding baselines, PostgreSQL defaults with the AGE and Redis storages deprecated, safer graph writes and document deletion, and the Python 3.11 requirement (fetched 2026-11-24)
 - https://api.github.com/repos/HKUDS/LightRAG/releases/tags/v1.5.9rc1 - the v1.5.9rc1 release notes: the `lightrag` CLI client for a running server, the `lightrag-cli` package, and embedding token limits counted with the embedding model's own tokenizer, with the candidate flagged for testing on a copy of production data (fetched 2026-12-08 through the GitHub API)

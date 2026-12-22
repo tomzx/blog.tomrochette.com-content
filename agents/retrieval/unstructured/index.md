@@ -1,7 +1,7 @@
 ---
 title: Unstructured
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, document-parsing, rag, mcp, llm=glm-5.4]
 readability: 3
@@ -24,8 +24,8 @@ The open-source docs are one of three product tabs on the documentation site, be
 
 ## Status
 
-Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-12-20 at the repository level with the default branch's latest commit a 0.27.40 release commit, #4961, dated 2026-12-20, after the text_as_html sanitization fix, #4948, and 502 open issues (GitHub API, as of 2026-12-20), with PyPI still at 0.27.39 released 2026-12-02 across 251 releases (re-fetched 2026-12-20, the 0.27.40 commit not yet published to PyPI or the releases list, the intraday-lag pattern), following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
-The 0.27.39 release notes carry fixes that include an off switch for the runtime spaCy model download, image alt text kept in HTML table cells, CSV and TSV filenames read only from the local filesystem, exported embedding vectors kept independent of source elements, hOCR character confidence parsing, bounded pandoc input copies, RGB colors kept when resizing images for Tesseract, email text parts with unknown charset labels, and detected language lists kept independent per element; the 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
+Active and still shipping: 15,563 stars and 1,349 forks as of 2026-10-13, pushed 2026-12-22 at the repository level with the default branch's latest commit the dynamic file-type enum registration fix, #4774, dated 2026-12-22, and 489 open issues (GitHub API, as of 2026-12-22, down from 502 on 2026-12-20), with PyPI now at 0.27.40 released 2026-12-20 across 252 releases (fetched 2026-12-22, the 0.27.40 commit of 2026-12-20 now published to PyPI and the releases list), following 0.27.39 (2026-12-02), 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30).
+The 0.27.40 release notes carry fixes that include skipping HTML comments in the v2 ontology parser (#4954) and aligning PDF link offsets with decoded text; the 0.27.39 release notes carry fixes that include an off switch for the runtime spaCy model download, image alt text kept in HTML table cells, CSV and TSV filenames read only from the local filesystem, exported embedding vectors kept independent of source elements, hOCR character confidence parsing, bounded pandoc input copies, RGB colors kept when resizing images for Tesseract, email text parts with unknown charset labels, and detected language lists kept independent per element; the 0.27.38 release notes list one enhancement, rendering the PDF once in hi_res instead of once per pipeline stage, and carry fixes for CSV and TSV inputs, chunk overlap, and Word tables dropping rows in `text_as_html`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Unstructured-IO/unstructured&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ The 0.27.39 release notes carry fixes that include an off switch for the runtime
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Unstructured-IO/unstructured&type=date&legend=top-left" />
 </picture>
 
-Adoption remains large: the pepy badge reads 3M downloads a month as of 2026-12-20 (3M on 2026-12-18, 3M on 2026-12-17, 2M on 2026-12-15, 3M on 2026-11-29, and about 2M on 2026-10-11), with pypistats at 2,451,874 for the last month as of 2026-12-20, slightly lower than the 2,519,048 reading of 2026-12-18 and recorded flat beside the steady badge.
+Adoption remains large: the pepy badge reads 3M downloads a month as of 2026-12-22 (3M on 2026-12-20, 3M on 2026-12-18, 3M on 2026-12-17, 2M on 2026-12-15, 3M on 2026-11-29, and about 2M on 2026-10-11), with pypistats at 2,439,521 for the last month as of 2026-12-22, slightly lower than the 2,451,874 reading of 2026-12-20 and recorded flat beside the steady badge.
 The displacement is the story: Docling, this category's current default, has 4.4x the stars (68.7k versus 15.6k) and roughly 1.8x the monthly downloads on pypistats (about 4.5M against 2.5M, both as of 2026-12-20), and the largest dedicated Hacker News thread for Unstructured is 141 points from July 2023, with nothing comparable since.
 
 ## Strengths
@@ -117,13 +117,13 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 
 ## References
 
-- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-12-20 at the repository level with the default branch's latest commit dated 2026-12-20 (a 0.27.40 release commit, #4961), 502 open issues (GitHub API, as of 2026-12-20; the unauthenticated fetch 403s, read through gh)
+- https://api.github.com/repos/Unstructured-IO/unstructured - 15,563 stars and 1,349 forks (as of 2026-10-13), Apache-2.0, created 2022-09-26, pushed 2026-12-22 at the repository level with the default branch's latest commit dated 2026-12-22 (the dynamic file-type enum registration fix, #4774), 489 open issues (GitHub API, as of 2026-12-22; the unauthenticated fetch 403s, read through gh)
 - https://raw.githubusercontent.com/Unstructured-IO/unstructured/main/README.md - library scope, the stay-free note steering readers to the Transform v2 API with its benchmark table, container and conda install paths (re-fetched 2026-12-18, the stay-free note, the Transform v2 steer, and the benchmark table unchanged)
 - https://docs.unstructured.io/open-source/introduction/overview - the vendor's own prototyping-grade framing of the library and the three-product docs split (re-fetched 2026-12-18, the prototyping framing unchanged)
-- https://pypi.org/pypi/unstructured/json - latest version 0.27.39 (2026-12-02), 251 releases, following 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.39 with 0.27.31 skipped (fetched 2026-12-03, re-fetched unchanged 2026-12-18)
-- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.39 published 2026-12-02 and its release notes (fetched 2026-12-03; still latest in the 2026-12-08 and 2026-12-18 passes)
-- https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-12-20; 3M on 2026-12-18, 3M on 2026-12-17, 2M on 2026-12-15, 3M on 2026-11-29, about 2M on 2026-10-11)
-- https://pypistats.org/api/packages/unstructured/recent - 2,451,874 downloads in the last month as of 2026-12-20, slightly lower than the 2,519,048 reading of 2026-12-18 (2,526,160 on 2026-12-17, 2,448,351 on 2026-12-15), recorded flat beside the steady badge at scale
+- https://pypi.org/pypi/unstructured/json - latest version 0.27.40 (2026-12-20), 252 releases, following 0.27.39 (2026-12-02), 0.27.38 (2026-11-24), 0.27.37 (2026-11-06) and 0.27.36 (2026-10-30), the release list grounding the train 0.27.28 (2026-10-16) through 0.27.40 with 0.27.31 skipped (fetched 2026-12-03, re-fetched 2026-12-18 and 2026-12-22)
+- https://api.github.com/repos/Unstructured-IO/unstructured/releases/latest - 0.27.40 published 2026-12-20, its release notes carrying the v2-ontology HTML-comment skip (#4954) and the PDF link-offset alignment (fetched 2026-12-22), after 0.27.39 published 2026-12-02 with its notes fetched 2026-12-03 (still latest through the 2026-12-08 and 2026-12-18 passes)
+- https://static.pepy.tech/badge/unstructured/month - 3M downloads a month (re-verified 2026-12-22; 3M on 2026-12-20, 3M on 2026-12-18, 3M on 2026-12-17, 2M on 2026-12-15, 3M on 2026-11-29, about 2M on 2026-10-11)
+- https://pypistats.org/api/packages/unstructured/recent - 2,439,521 downloads in the last month as of 2026-12-22, slightly lower than the 2,451,874 reading of 2026-12-20 (2,519,048 on 2026-12-18, 2,526,160 on 2026-12-17, 2,448,351 on 2026-12-15), recorded flat beside the steady badge at scale
 - https://unstructured.io/enterprise - the Pipelines platform pitch, carrying the Book A Demo and Get Started for Free entries (re-fetched 2026-12-18, both entries present)
 - https://unstructured.io/pricing - the published Personal, Team, and Business plans and the per-page rates behind the Pricing section and the Price history table (fetched 2026-11-29, re-fetched unchanged 2026-12-18, where Balanced and Best sit under New Strategies and Fast, Hi-Res, and VLM under Legacy Strategies)
 - https://transform.unstructured.io/ - the Transform MCP entry, serving a login gate (re-verified 2026-12-18, unauthenticated requests still gated; Keycloak login re-verified 2026-11-25)
