@@ -10,7 +10,7 @@ readability: 3
 
 Event-driven agent execution: lifecycle hooks, scheduled and repository-triggered cloud agents, and the canvases and code-first platforms where triggers start agent work.
 
-- [Aeon](aeon/index.md) - the MIT framework (renamed Diel Cloud with v0.2.0) that turns a GitHub repo plus Actions into an unattended cron agent driving ten harnesses.
+- [Aeon](aeon/index.md) - the MIT framework (renamed Diel Cloud with v0.2.0) that turns a GitHub repo plus Actions into an unattended cron agent driving eleven harnesses.
 - [agents-cron](agents-cron/index.md) - the AGPL-3.0 local scheduler that turns your crontab into isolated prompt-task sessions across Pi, Claude Code, and Codex.
 - [Airut](airut/index.md) - the self-hosted gateway that starts sandboxed Claude Code tasks from email and Slack and keeps sessions alive across replies.
 - [Centaur](centaur/index.md) - the Paradigm and Tempo platform where a Slack mention or API call starts an isolated Kubernetes sandbox session with credentials injected by a per-sandbox proxy.
