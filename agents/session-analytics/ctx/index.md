@@ -1,7 +1,7 @@
 ---
 title: "ctx"
 created: 2026-09-05
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, cli]
 readability: 3
@@ -99,6 +99,8 @@ Not for anyone needing audited cost reporting (agentsview's job) or provenance g
 - 2026-12-09 - Rotation depth: the about-40 supported-harnesses claim counted row by row on the supported-agents page, 41 named harness rows behind the header as of 2026-12-09 (Codex through MiMo Code, no non-agent rows), moving the docs sentence and the matrix Agents covered cell; no release after v2.7.0 and the pushed date unchanged at 2026-12-08.
 - 2026-12-14 - Recorded v2.7.1 (2026-12-13, published 14:41 UTC: default `ctx status` and lexical `ctx search` now query the running daemon over local IPC by default, reusing pointer-checked generation caches and cached status counters instead of reopening Tantivy per CLI invocation, silently falling back to the direct cold path whenever the daemon is disabled, unavailable, or stale, or serving filtered, verbose, semantic, or `--refresh wait` requests); nothing unreleased after it and the pushed date moved to 2026-12-13.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; no release after v2.7.1 (read from the per_page=100 releases feed) and the pushed date unchanged at 2026-12-13; the supported-agents page re-counted at 41 named harness rows behind the header, unchanged; the home page's 50x claim (917 against 45,734 tokens) re-verified still shown and ctx.rs/pro still redirecting to /blame/; forks 84 to 86.
+
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the star-history chart host answering 403 to the scripted fetcher (transient rate limiting, the chart embed unchanged for readers); no release after v2.7.1 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-13 wave, so the supported-agents count, the 50x home-page claim, and the ctx.rs/pro redirect stand on the 12-17 full read; forks 86 to 87, open issues 10 on the repos endpoint with the issues-only search reading 6 (the difference open pull requests).
 
 ## See also
 

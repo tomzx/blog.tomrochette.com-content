@@ -1,7 +1,7 @@
 ---
 title: git-ai
 created: 2026-10-11
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, provenance, git, open-source]
 readability: 3
@@ -83,6 +83,8 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 - 2026-12-14 - Volatile re-verification: no release after v1.7.7 and no default-branch commit after the 2026-12-07 notes-preserving fetch merge, the 2026-12-12 push landing off the default branch; forks 347 to 349, open issues 231 to 236, the pushed date moved to 2026-12-12.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; recorded v1.7.8 (2026-12-15, the same latest-channel build family with beta MSI and PKG installers and a changelog still being generated, after v1.7.7 on 2026-11-30 and a v1.7.8-next prerelease tag); the default branch returned to heavy activity on 2026-12-14 and 12-15 with a large unreleased wave (attribution preserved across pre-commit renames, fast-forward merges, sibling resets, and worktree update-ref with cross-worktree working logs recovered on demand, Copilot hooks preserved through migration with custom commands kept and invalid configurations refused, OpenCode-replayed Claude hook payloads ignored, and an offline metrics database compaction through the daemon with configurable retention and WAL reclaim), with a 1.7.9 version bump already on main; forks unchanged at 349, open issues 236 to 233, the pushed date moved to 2026-12-15.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, the README's agent standard table re-counted at the same fourteen named agents and the background-agent guides unchanged; no release after v1.7.8 and no default-branch commit after the 2026-12-15 wave the prior bullet carried; forks 349 to 350, open issues 233 to 232.
+
+- 2026-12-22 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-21 push landing off the default branch; forks unchanged at 350 and open issues unchanged at 232 on the repos endpoint.
 
 ## See also
 

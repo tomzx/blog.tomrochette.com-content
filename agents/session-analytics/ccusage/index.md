@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -109,6 +109,8 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-18 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with a substantive fix landing unreleased on 2026-12-17 (Pi usage counting cache-warming, extension, tool, and summary rows, #2728) beside the routine pricing-snapshot (models.dev and LiteLLM) and dependency updates through 2026-12-18; trailing-month downloads refreshed (849,428 to 737,330, window 2026-11-18 to 2026-12-17, claude-mem re-read at 836,087 so the multiplier moved from about 1.0 to about 1.1 times); forks 977 to 979, open issues and pull requests 10 to 26 combined on the repos endpoint with the issues-only search reading 9 (the difference open pull requests), the pushed date moved to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with the default branch's pushes through 2026-12-19 carrying only the routine pricing-snapshot (models.dev) and dependency updates; trailing-month downloads refreshed (737,330 to 755,680, window 2026-11-18 to 2026-12-17 as the rolling window reads this pass, claude-mem re-read at 878,753 so the multiplier moved from about 1.1 to about 1.2 times); forks 979 to 983, open issues and pull requests 26 to 23 combined on the repos endpoint with the issues-only search reading 9 beside 14 open pull requests, the pushed date moved to 2026-12-19.
 - 2026-12-20 - Volatile re-verification: no release after v20.1.3 and npm latest unchanged at 20.1.3, with the default branch's pushes through 2026-12-20 carrying only the routine pricing-snapshot (models.dev and LiteLLM) and dependency updates; trailing-month downloads refreshed (755,680 to 745,910, window 2026-11-20 to 2026-12-19, claude-mem re-read at 877,562 so the multiplier holds at about 1.2 times); forks 983 to 984, open issues and pull requests 23 combined on the repos endpoint unchanged, the pushed date moved to 2026-12-20.
+
+- 2026-12-22 - Recorded v20.1.4 (2026-12-20, published 16:31 UTC after the morning pass: antigravity discovering Orca and T3 Code conversation directories by default and reading ~/.config/antigravity beside the XDG root, tiered Gemini 4 Hydrogen ids estimated at the base rate, cache writes from zeroed compaction copies no longer counted, overflowing message-iteration splits refused, Agent SDK forkSession usage copies skipped, non-numeric 8-char model suffixes preserved, and pi counting cache-warming, extension, tool, and summary usage) with the default branch's pushes through 2026-12-22 carrying the routine pricing-snapshot and dependency updates beside one adapter performance fix landing unreleased (the combined daily report faster on large histories); npm latest moved to 20.1.4 with trailing-month downloads refreshed (745,910 to 745,905, window 2026-11-21 to 2026-12-20, claude-mem re-read at 892,136 so the multiplier holds at about 1.2 times); forks 984 to 987, open issues and pull requests 23 to 24 on the repos endpoint, the pushed date moved to 2026-12-22.
 
 ## See also
 

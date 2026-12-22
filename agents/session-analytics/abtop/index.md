@@ -1,7 +1,7 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
@@ -76,6 +76,8 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest of 19 crates, 25 open issues, 30 contributors counting anonymous ones), forks 350 to 353 and crates.io downloads refreshed 3,146 to 3,164, and the empty Hacker News footprint unchanged.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest of 19 crates, 30 contributors counting anonymous ones), forks 353 to 352, open issues 25 to 44 on the repos endpoint with the issues-only search reading 26 beside 18 open pull requests (the difference open pull requests per the count ruling), crates.io downloads refreshed 3,164 to 3,193, and the empty Hacker News footprint unchanged.
 
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 352 to 354, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 44 (18 open pull requests), crates.io downloads refreshed 3,193 to 624 in the rolling 90-day window (the September launch spike rolling out of the window rather than a real fall, the window now starting 2026-09-24), and the empty Hacker News footprint unchanged.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -90,7 +92,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - https://api.github.com/repos/graykode/abtop/license - the MIT text, Copyright (c) 2026 Tae Hwan Jung
 - https://api.github.com/repos/graykode/abtop/releases/latest - v0.5.5, published 2026-09-14
 - https://api.github.com/repos/graykode/abtop/commits - main's newest commit dated 2026-09-14
-- https://api.github.com/search/issues?q=repo:graykode/abtop+type:issue+state:open - 25 open issues
+- https://api.github.com/search/issues?q=repo:graykode/abtop+type:issue+state:open - 26 open issues as of 2026-12-22 (the repos endpoint's 44 including 18 open pull requests)
 - https://api.github.com/repos/graykode/abtop/contributors?per_page=100&anon=1 - 30 contributors
 - https://crates.io/api/v1/crates/abtop - 0.5.5 as the newest of 19 versions, created 2026-03-29, 3,164 downloads as of 2026-12-13
 - https://hn.algolia.com/api/v1/search?query=abtop&tags=story&hitsPerPage=4 - no story about the tool among the top hits

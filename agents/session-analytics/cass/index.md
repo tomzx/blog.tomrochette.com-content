@@ -1,7 +1,7 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
@@ -83,6 +83,8 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-17 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-17 (root human prompts distinguished from synthetic and child messages for OpenCode, chunked streaming with stable record IDs and provider transitions in the transcript importer, bounded canonical analytics replay, indexer writer-census reuse for incomplete-tail recovery, sqlite3 .recover imported inside one native transaction, doctor refusing foreign, empty, or irreversible journals before any restore, canonical stability verified across WAL churn and non-canonical writes, backfill memory and measurement bounds, and archive message parents proven before extracted fields publish); the README re-read at 4,456 lines; forks 160 to 161, open issues 42 to 29, the pushed date moved to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-18 (a copied OMP session kept off the original project's history, doctor checking every undo target before changing a sibling, and source reconciliation previewed without writing the archive); open issues 29 to 30 through the issues-only search, forks unchanged at 161, the pushed date moved to 2026-12-18.
 
+- 2026-12-22 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-22 (a single session's vectors refreshed without holding every vector in RAM, cass's own metadata kept out of a website export, masked text shown as stored, a truncated live session stored once, interrupted index runs recovered and a publish stopped between renames kept safe, renamed Pi and OMP session folders stored once, empty Pi and OMP sessions accepted, resumed Claude Code sessions indexed without a flag, and compressed Codex rollouts reconciled); open issues 30 to 26 through the issues-only search with the repos endpoint agreeing at 26, forks 161 to 163, the pushed date moved to 2026-12-22.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -98,7 +100,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/releases/latest - v0.11.0, published 2026-11-05, and its schema and redaction notes
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contents/Cargo.toml - the crate name coding-agent-search at version 0.11.0
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-15
-- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 30 open issues as of 2026-12-18 (42 as of 2026-12-16), read through the authenticated API
+- https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 26 open issues as of 2026-12-22 (30 as of 2026-12-18), read through the authenticated API
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contributors?per_page=100&anon=1 - 9 entries with anonymous authors counted, 2 without them, read 2026-12-08: the owner's 6,913 commits, Cass Agent 865, six unlinked identities at 100 together, and the actions bot at 23; re-verified 2026-12-15 unchanged at 9 entries
 - https://api.github.com/repos/Dicklesworthstone/homebrew-tap - the Homebrew tap the README's install line uses, pushed 2026-12-05
 - https://crates.io/api/v1/crates/coding-agent-search - 0.7.0 as the newest of 15 versions, last updated 2026-08-25, 589 downloads

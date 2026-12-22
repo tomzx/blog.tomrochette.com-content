@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -101,6 +101,8 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-19 - Recorded v1.5.60 through v1.5.62 (2026-12-18 17:02 UTC and 2026-12-19: v1.5.60 carries only a dependabot ignore bump, v1.5.61 adds the Command Code monthly credit window to the limits panel beside a pglite bump, and v1.5.62 splits the Windows CI with a cache-invalidation fix, carrying no user-facing change); npm latest moved to 1.5.62 with trailing-month downloads refreshed (26,166 to 26,833, window 2026-11-18 to 2026-12-17, against 755,680 for ccusage); forks 271 to 272, open issues 26 to 23 through the issues-only search, the pushed date moved to 2026-12-19.
 - 2026-12-20 - Volatile re-verification: no release after v1.5.62 and npm latest unchanged at 1.5.62, with default-branch pricing-rate commits landing unreleased through 2026-12-20 (Gemini Helium Standard, GLM-5.4 and GLM-5.3-FlashX, the Gemini4Helium alias, StepFun step-5, and Xiaomi MiMo V2.6 rates); the detection table re-counted at 53 rows with free-pi (`npx free-pi-cli`) the new row, the headline moved 48 to 49 and the GitHub description still 31, sweeping the definition, the Strengths line, the count Caution, and the Reference line beside the matrix and index cells; npm downloads refreshed to 27,835 for 2026-11-20 to 2026-12-19 against 745,910 for ccusage; the Status headline repaired from its twenty-six-releases v1.5.58 text to the thirty-releases v1.5.62 chain the 12-19 bullet already carried; forks unchanged at 272, open issues 23 to 25 through the issues-only search, the pushed date moved to 2026-12-20.
 
+- 2026-12-22 - Recorded v1.5.63 through v1.5.66 (all 2026-12-21: official Gemini Helium Standard, GLM-5.4, GLM-5.3-FlashX with the Gemini4Helium alias, and StepFun step-5 pricing rates in v1.5.63; the hourly-history and verified-D1 cloud work in v1.5.64; daily account usage and totals loaded together with fewer background retries when cloud access is unavailable in v1.5.65; and the shared Mac trend read with pending-total reconciliation in v1.5.66) with the unreleased wave growing through 2026-12-22 (badge processing paced through D1 resource pressure, interrupted badge refreshes recovered with report calls bounded, maintenance reads authenticated with scoped GitHub OIDC, the byte-identical v85 pricing build reconciled before release, official Claude Opus 5.5 Fast, Fable 5.1, Opus 5.6, Sonnet 5.6, and GPT-6.3 Astra Law rates, a multi-day import spike distinguished from sustained budget pressure, idle compaction bounded with reports preserved across daily peaks, and rejected lifetime builds released so queued days can be repaired); npm latest moved to 1.5.66 with trailing-month downloads refreshed (27,835 to 28,769, window 2026-11-22 to 2026-12-21, against 745,905 for ccusage); the detection table re-counted at 53 rows on main, unchanged with no README commit after free-pi; forks unchanged at 272, open issues 25 to 24 through the issues-only search (the repos endpoint reading 34, the difference ten open pull requests), the pushed date moved to 2026-12-22.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -121,7 +123,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/cloud-guide.md - the Cloud prices, trial, transition rules, and the self-hosting preview
 - https://www.tokentracker.cc - the product site (48-tool claim, FAQ on what is recorded), fetched 2026-11-29
 - https://www.tokentracker.cc/cloud - the Cloud purchase page, fetched 2026-11-29
-- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.59 (re-fetched 2026-12-18; the 1.5.57 the 12-17 bullet recorded swept here), package first published 2026-03-20, MIT
+- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.66 (re-fetched 2026-12-22; the 1.5.62 the 12-19 bullet recorded swept here), package first published 2026-03-20, MIT
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/tokentracker-cli - 18,800 downloads in the trailing month (one zero day), fetched 2026-11-29 via the dated-range endpoint
 - https://api.npmjs.org/downloads/range/2026-11-18:2026-12-17/tokentracker-cli - 26,166 downloads in the trailing month against 737,330 for ccusage, fetched 2026-12-18 via the dated-range endpoint
 - https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.59 (2026-12-18) and v1.5.58 (2026-12-17) above v1.5.57 (2026-12-15), v1.5.56, v1.5.55, v1.5.54, v1.5.53, and v1.5.52 (2026-12-14), v1.5.51, v1.5.50, and v1.5.49 (2026-12-13), v1.5.48, v1.5.47, and v1.5.46 (2026-12-12), v1.5.44 (2026-12-08), v1.5.43 (2026-12-07), v1.5.42 (2026-12-04), v1.5.41 and v1.5.40 (2026-12-03), v1.5.38 and v1.5.36 (2026-12-02), re-fetched 2026-12-18; the v1.5.45 tag answers 404, shipped to npm without a GitHub release

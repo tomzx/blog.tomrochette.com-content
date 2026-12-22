@@ -1,7 +1,7 @@
 ---
 title: CodeBurn
 created: 2026-10-05
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, open-source]
 readability: 3
@@ -97,6 +97,8 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 - 2026-12-18 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-14, the 2026-12-18 push landing outside the default branch; npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (44,491 to 42,861, window 2026-11-18 to 2026-12-17); forks 939 to 940, open issues and pull requests 79 to 83 combined with the issues-only endpoint unchanged at 55, the pushed date moved to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-14, the 2026-12-19 push landing outside the default branch; npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (42,861 to 44,579, window 2026-11-18 to 2026-12-17); forks 940 to 936, open issues and PRs unchanged at 83, the pushed date moved to 2026-12-19.
 
+- 2026-12-22 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) with two commits landing unreleased on 2026-12-22 (full Grok Build support covering desktop chats and command-line sessions, shown as one tool beside Cursor and Cursor Agent per the follow-up README commit, so the 42-integration claim stands with the new support riding existing rows); npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (44,579 to 41,666, window 2026-11-21 to 2026-12-20); forks 936 to 940, open issues and PRs 83 to 88, the pushed date moved to 2026-12-22.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -111,7 +113,7 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 - https://api.npmjs.org/downloads/range/2026-10-22:2026-11-21/codeburn - 36,573 trailing-month downloads, fetched 2026-11-21 via the dated-range endpoint per the npm-window ruling
 - https://raw.githubusercontent.com/roy-tong/AgentMeasure/main/campaigns/audit-report-2026-09.md - the external audit that filed the Codex dedup finding and documents the 53-rollout correction of its own first assertion (re-fetched 2026-11-21)
 - https://github.com/getagentseal/codeburn/pull/1264 - the merged token_count dedup fix (2026-09-16) behind the external-probe sentence (re-fetched 2026-11-21)
-- https://registry.npmjs.org/codeburn - npm latest 0.9.29 (published 2026-12-14, re-verified 2026-12-15)
+- https://registry.npmjs.org/codeburn - npm latest 0.9.29 (published 2026-12-14, re-verified 2026-12-22)
 - https://api.github.com/repos/getagentseal/codeburn/releases - the v0.9.29, windows-v0.9.29, mac-v0.9.29, and desktop-v0.9.29 tags of 2026-12-14, above the v0.9.28, windows-v0.9.28, mac-v0.9.28, and desktop-v0.9.28 tags of 2026-11-08, the v0.9.27 family of 2026-10-11, and v0.9.26 of 2026-10-10 (re-fetched 2026-12-15)
 - https://api.github.com/repos/getagentseal/codeburn/releases/tags/v0.9.28 - the v0.9.28 release notes: the quota forecast, guard loop-stops, new optimize findings, cache-hit column, costBasis exports, the Claude Code plugin, and the reverse-proxy flags (re-fetched 2026-11-21)
 - https://hn.algolia.com/api/v1/items/47759035 - the 112-point launch thread: the API-equivalent-cost fight, the Cursor Agent CLI gap, and the author's answers (re-fetched 2026-11-21)

@@ -1,7 +1,7 @@
 ---
 title: Agent Flow
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
@@ -78,6 +78,8 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 - 2026-12-16 - Volatile re-verification: no release after v0.9.6 and no default-branch commit after 2026-11-20, with the 2026-12-15 push landing without one and the repos endpoint's 19 open checked against the issues-only search endpoint's 6 per the count ruling, the difference being open pull requests, so the figure stands at 6; forks 226 to 227, the pushed date moved to 2026-12-15.
 - 2026-12-17 - Recorded v0.9.7 (2026-12-16, published 14:41 UTC after the morning pass, missed by the 12-16 pass reading the pushed signal alone: hook-only sessions get their own tab, #113 and #116, ending on SessionEnd and staying listed when the panel reopens, with the transcript found later taking the tab over, the standalone `npx agent-flow-app` build the same behavior, and the npm package now shipping its README); forks unchanged at 227, the issues-only count unchanged at 6, the pushed date moved to 2026-12-16.
 
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-16; forks 227 to 225, the issues-only count unchanged at 6.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -92,7 +94,7 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 - https://api.github.com/repos/patoles/agent-flow/license - the Apache License 2.0 text
 - https://api.github.com/repos/patoles/agent-flow/releases/latest - v0.9.6, published 2026-11-20, and the parallel-call fix
 - https://api.github.com/repos/patoles/agent-flow/commits - main's newest commit dated 2026-11-20
-- https://api.github.com/search/issues?q=repo:patoles/agent-flow+type:issue+state:open - 6 open issues as of 2026-12-13
+- https://api.github.com/search/issues?q=repo:patoles/agent-flow+type:issue+state:open - 6 open issues as of 2026-12-22
 - https://api.github.com/repos/patoles/agent-flow/contributors?per_page=100&anon=1 - 10 contributors
 - https://registry.npmjs.org/agent-flow-app - 0.9.6 as the latest of 13 versions, first published 2026-03-27, Apache-2.0
 - https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow - the VS Code extension by Simon P, 4,353 installs as of 2026-12-13

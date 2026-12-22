@@ -1,7 +1,7 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source]
 readability: 3
@@ -91,6 +91,8 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live; no commit after the 2026-11-28 README skills-repository link, the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link), the npm CLI still 0.5.44 (modified 2026-11-24), the docs, OpenAPI spec, and site pricing shell unchanged, and the Hacker News footprint still zero hits.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live except the OpenAPI spec, which now answers 410 on docs.agentanalytics.sh with no replacement at the docs root, the site, or the CLI repository, so the spec citation was removed from the References and the What-it-is prose now names the LLM-readable docs exports only; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link), the npm CLI still 0.5.44 (modified 2026-11-24), the docs and site pricing shell unchanged, and the Hacker News footprint still zero hits.
+
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 
 ## See also
 

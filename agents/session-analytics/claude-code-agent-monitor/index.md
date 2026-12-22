@@ -1,7 +1,7 @@
 ---
 title: Claude Code Agent Monitor
 created: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source]
 readability: 3
@@ -88,6 +88,8 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except open issues 51 to 54 (pushed 2026-12-11 off the default branch, v2.5.1 still the latest release, forks 286); the Compared-to Token Monitor line moved to its current 56 named tools.
 - 2026-12-18 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-18 push landing off the default branch); forks 286 to 289, open issues 54 to 55 on the repos endpoint with the issues-only search reading 25 (the difference open pull requests).
+
+- 2026-12-22 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-21 push landing off the default branch); forks 289 to 290, open issues 55 to 57 on the repos endpoint with the issues-only search reading 26 (the difference open pull requests), the pushed date moved to 2026-12-21.
 
 ## See also
 

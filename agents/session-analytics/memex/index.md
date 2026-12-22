@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -99,6 +99,8 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-19 - Volatile re-verification: no release after v0.40.0 (read from the per_page=100 releases feed) with four unreleased default-branch fixes landing 2026-12-19 (package-managed installations respected with update checks disableable, #324, the TUI home activity chart hideable while keeping the timeframe filter, #323, Claude Code transcript retention explained with a warning when indexing short-lived history, #322, and hardened index recovery beside six publication protocols checked with TLC, #321); open issues unchanged at 6, forks unchanged at 45, the pushed date moved to 2026-12-19.
 - 2026-12-20 - Recorded v0.41.0 (2026-12-19, published 15:51 UTC after the morning pass: the four unreleased fixes shipped beside OpenClaw SQLite session indexing and Kiro V2 and V3 transcript reads riding the existing OpenClaw and Kiro CLI support-table rows, and session directories configured for every local harness); the support table re-counted at nineteen engines, unchanged; open issues 6 to 3 on the repos endpoint (the issues-only search reading 2 beside one open pull request), forks unchanged at 45.
 
+- 2026-12-22 - Recorded v0.41.1 (2026-12-21, published 06:58 UTC after the morning pass, release notes empty, carrying the read-only SQLite fix for sidecarless WAL databases, #328); the default branch carried no commit after it; open issues 3 to 4 on the repos endpoint with the issues-only search reading 2 beside two open pull requests, forks unchanged at 45, the pushed date moved to 2026-12-21.
+
 ## See also
 
 - [agentsview](../agentsview/index.md) - the retrospective archive with the broadest engine coverage
@@ -109,7 +111,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 ## References
 
 - https://github.com/nicosuave/memex - repository, description, engine support table, surfaces (re-fetched 2026-12-09)
-- https://api.github.com/repos/nicosuave/memex - 259 stars (the dated baseline), 45 forks, 6 open issues, MIT license, counts re-read 2026-12-15
+- https://api.github.com/repos/nicosuave/memex - 259 stars (the dated baseline), 45 forks, 4 open issues and pull requests on the repos endpoint with the issues-only search reading 2, MIT license, counts re-read 2026-12-22
 - https://raw.githubusercontent.com/nicosuave/memex/main/README.md - features, engine matrix, install, MCP server, herdr plugin, and the remote-embeddings warning that transcript text and memory documents are sent to the configured API (re-fetched 2026-12-09)
 - https://github.com/nicosuave/memex/releases - v0.39.0 and v0.38.0 (2026-12-12, no notes), v0.37.0 (2026-12-03), v0.36.0 (2026-11-30), v0.35.0 (2026-11-29), v0.34.1 (2026-11-21, no notes), v0.34.0 (2026-11-10, no notes), v0.33.1 (2026-11-09, no notes), v0.33.0 (2026-11-06, no notes), v0.32.0 (2026-11-02, no notes), v0.31.1 (2026-10-24, no notes), v0.31.0 (2026-10-22, no notes), and the earlier line back to v0.25.0 (re-fetched 2026-12-12)
 - https://github.com/nicosuave/memex/compare/v0.37.0...v0.39.0 - the two commits behind the note-less releases: the session-catalog join-filter pushdown in Memex SQL (#308) and federated SQL querying multiple Memex indexes over SSH (#309) (fetched 2026-12-12)

@@ -1,7 +1,7 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
@@ -77,6 +77,8 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-19 - Recorded v1.3.18 (2026-12-19, published 01:17 UTC after the morning pass: projects creating read-only API keys, a read key calling reads and taking 403 on every write, credentials in a newly stored trace rewritten to [REDACTED] before the row is written, and a Loop's signals able to run the same root cause analysis as a detector's with new Loops starting on Manual); forks 515 to 523, open issues 530 to 548 beside open pull requests 605 to 643 (the repos endpoint's 1,191 the sum of the two), the pushed date moved to 2026-12-19.
 - 2026-12-20 - Volatile re-verification: no release after v1.3.18 with the Daytona migration wave landing unreleased on the default branch through 2026-12-20 (agent sandbox migration aligned with the merged GitHub isolation and cleanup serialization, sandbox deletions drained before shutdown, the dashboard setup command pinned to CLI 0.11.0, the SQL API tenant checked once per query, and the widget filter's number trim fixed); forks 523 to 528, open issues 548 to 554 beside open pull requests 643 to 648 (the repos endpoint's 1,202 the sum of the two), the pushed date moved to 2026-12-20.
 
+- 2026-12-22 - Volatile re-verification: no release after v1.3.18 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-22 (BYOK runs priced from the catalogue row's rates, the hidden Bedrock Base URL kept out of saves and tests, the semver range parsing hardened, and claude-sonnet-5-6 and claude-opus-5-6 pricing rows added); forks 528 to 542, open issues 554 to 578 beside open pull requests 648 to 699 (the repos endpoint's 1,277 the sum of the two), the pushed date moved to 2026-12-22.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category column this note adds
@@ -93,4 +95,4 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - https://traceroot.ai/docs/detectors/introduction - the detectors documentation: plain-English behavior definitions judged against finished traces
 - https://api.github.com/repos/traceroot-ai/traceroot/releases?per_page=100 - v1.3.17 (2026-12-15), v1.3.16 (2026-12-12), and v1.3.15 (2026-12-08)
 - https://hn.algolia.com/api/v1/items/44759406 - the 40-point Show HN of 2025-08-01, with the BYOM request and the MCP-skepticism comments cited as the critical source
-- https://api.github.com/search/issues?q=repo:traceroot-ai/traceroot+type:issue+state:open - 530 open issues as of 2026-12-18 (511 at creation), the repos endpoint's 1,135 including 605 open pull requests
+- https://api.github.com/search/issues?q=repo:traceroot-ai/traceroot+type:issue+state:open - 578 open issues as of 2026-12-22 (530 as of 2026-12-18), the repos endpoint's 1,277 including 699 open pull requests
