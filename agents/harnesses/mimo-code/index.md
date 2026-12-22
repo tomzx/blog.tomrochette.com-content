@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -105,6 +105,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 
 - 2026-12-11 - Partial rotation re-verification: the two api.github.com references answered the unauthenticated rate-limit 403 and were re-read through the authenticated API (default branch pushed 2026-12-10, v0.1.18 still the newest release), the thenewstack.io endurance-gap piece re-read through the alternate fetcher with its 200-step claim unchanged, and the remaining cited references re-fetched live in the category's 72-URL rotation sweep.
 - 2026-12-17 - Rotation re-verification, re-fetching every cited reference (the two api.github.com reads answered the unauthenticated rate-limit 403 and were re-read through the authenticated API, pushed 2026-12-16 with v0.1.18 still the newest release, and the thenewstack.io endurance-gap piece re-read through the alternate fetcher with its 200-step claim unchanged): the Token Plan tiers and pay-as-you-go prices re-read unchanged, against the GitHub API and the Xiaomi MiMo docs.
+- 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep, the thenewstack.io endurance-gap piece 403 to the plain fetcher and re-read through the alternate fetcher with its 200-step claim unchanged): pushed 2026-12-21 with v0.1.18 still the newest release, against the GitHub API.
 
 ## See also
 

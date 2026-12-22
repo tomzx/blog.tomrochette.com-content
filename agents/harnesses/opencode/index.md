@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-08-22
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, developer-tools]
 readability: 3
@@ -101,6 +101,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-13 - Noted the feed's newest entries beside the unchanged v2.5.1 stable: cli-rs-v0.1.0-preview.6 (published December 11) extending the `opencode-native` preview and a process-daemon-v0.6.1 component tag (not marked prerelease) the same day, against the GitHub releases API.
 - 2026-12-18 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v2.6.0, v2.6.1, and v2.6.3 releases (all published December 17) and v2.6.4 (published December 18), bringing the Status chain level from its v2.5.1 head: v2.6.0 replacing Electron with a native Rust desktop and web on Rune (up to 100x faster, as low as 40 MB CPU or 90 MB GPU, and 40 percent smaller installers), v2.6.1 fixing the web UI upgrade with the v2.5.1 tabs and settings restored, v2.6.3 bringing Home back to the Desktop sidebar and titlebar with sessions listed by day and Settings moved onto Home, and v2.6.4 returning the sessions sidebar as a consolidated tabs-or-sidebar flip; the side trains stay at cli-rs-v0.1.0-preview.6 and process-daemon-v0.6.1, and the default branch pushed 2026-12-18, against the GitHub releases API.
 - 2026-12-20 - Recorded the v2.6.5 (published December 19) and v2.6.6 (published December 20) releases: v2.6.5 making the five prompt send and newline actions rebindable in Settings with Mod+Enter to send and Enter for a newline and adding project sidebar actions, v2.6.6 bringing experimental GUI plugins to OpenCode Web and remote servers in Desktop isolated per server; the side trains stay at cli-rs-v0.1.0-preview.6 and process-daemon-v0.6.1, against the GitHub releases API.
+- 2026-12-22 - Noted the feed's newest entry beside the unchanged v2.6.6 stable: cli-rs-v0.1.0-preview.7 (published December 21) opening the `opencode-native` Rust terminal client as a preview download on the same bundled server, exercised on Linux x64 with the other platform files built the same way; the default branch pushed 2026-12-22, against the GitHub releases API.
 
 ## See also
 

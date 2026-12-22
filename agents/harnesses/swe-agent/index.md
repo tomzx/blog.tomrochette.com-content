@@ -1,7 +1,7 @@
 ---
 title: SWE-agent
 created: 2026-10-28
-updated: 2026-12-16
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, swebench, research, terminal, llm=glm-5.4]
 readability: 3
@@ -21,7 +21,7 @@ It is built and maintained by researchers from Princeton University and Stanford
 
 ## Status
 
-Maintenance-only by its own declaration, and still the category's most cited ancestor: 20,663 stars on a repository created April 2, 2024, with its default branch last committed July 16, 2026 (the repository-level pushed date moves on side branches, 2026-12-08 the latest, GitHub API, as of 2026-12-12).
+Maintenance-only by its own declaration, and still the category's most cited ancestor: 20,663 stars on a repository created April 2, 2024, with its default branch last committed July 16, 2026 (the repository-level pushed date moves on side branches, 2026-12-21 the latest, GitHub API, as of 2026-12-22).
 The newest tagged release is v1.1.0 (May 22, 2025, a training-trajectories drop), and no release has followed in seventeen months, while the docs site and README now carry a standing banner: most development effort moved to mini-swe-agent, which "has superseded SWE-agent", and "SWE-agent is now in maintenance-only mode".
 The April 2, 2024 launch thread drew 307 points and 143 comments on Hacker News, and the paper's 12.5 percent SWE-bench pass@1 was the open-source state of the art at publication.
 
@@ -73,6 +73,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 - 2026-12-12 - Rotation re-verification, re-fetching every cited reference (the repository API through the authenticated client, the rest all live): the default branch's last commit still July 16, 2026 with the repository-level pushed date at 2026-12-08 on side branches, v1.1.0 still the newest release, and the docs supersession banner, both arXiv records, and the 307-point launch thread all re-confirmed.
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the docs home still carrying the maintenance-only banner recommending mini-swe-agent, and the repository metadata re-read through the authenticated API (pushed 2026-12-14 on side branches, v1.1.0 still the newest release), against the GitHub API and the docs.
+- 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): the default branch still quiet since July 16, 2026 (commits API), the repository-level pushed date moved to 2026-12-21 on side branches, and v1.1.0 still the newest release, against the GitHub API and the docs.
 
 ## See also
 
