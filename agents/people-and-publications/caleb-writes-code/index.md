@@ -1,7 +1,7 @@
 ---
 title: Caleb Writes Code
 created: 2026-08-29
-updated: 2026-12-13
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, ai-news, model-releases, explainer, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ He is active on X as calebfoundry and on LinkedIn.
 Active and fast-growing as of 2026-12-13.
 The channel's about page fetched with a browser user-agent reads 130K subscribers, 141 videos, and 12,636,685 total views as of 2026-12-13 (joined 2025-03-16 confirmed).
 The third-party analytics page the note once read for subscribers now answers 403 to every fetcher (the link checker, a browser user-agent, and a second fetcher, all on 2026-12-02), so its figures are dropped and the channel's own page carries the counts.
-Uploads run about twice a week: sixteen uploads in the October 13 to December 9 window, the latest "AI is coming after RSA, ECC, PQC..?" (2026-12-09), after "Qwen4-35B explained in 12min.." (2026-12-05), "Riemann Hypothesis solved, but what is it..?" (2026-12-01), "Looped models have better reasoning..?" (2026-11-25), "P vs NP explained in 12min.." (2026-11-22, 90,944 views as of 2026-12-04), "Jensen leaves NVIDIA for good..?" (2026-11-17), "JEPA is hard.." (2026-11-13, 162,920 views as of 2026-12-04), "why Fable 5.2 is the next frontier.." (2026-11-11), "AI stocks are crashing.." (2026-11-07), and "Weight-Space Programming explained in 10min.." (2026-11-04), on top of the six October 13 to 30 uploads the last verification recorded.
+Uploads run about twice a week: nineteen uploads in the October 13 to December 18 window, the latest "Mistral 5 Nano/Flash explained.." (2026-12-18), after "Recursive Self-Improvement explained in 12min.." (2026-12-18), "vLLM explained in 14min.." (2026-12-15), "AI is coming after RSA, ECC, PQC..?" (2026-12-09), "Qwen4-35B explained in 12min.." (2026-12-05), "Riemann Hypothesis solved, but what is it..?" (2026-12-01), "Looped models have better reasoning..?" (2026-11-25), "P vs NP explained in 12min.." (2026-11-22, 90,944 views as of 2026-12-04), "Jensen leaves NVIDIA for good..?" (2026-11-17), "JEPA is hard.." (2026-11-13, 162,920 views as of 2026-12-04), "why Fable 5.2 is the next frontier.." (2026-11-11), "AI stocks are crashing.." (2026-11-07), and "Weight-Space Programming explained in 10min.." (2026-11-04), on top of the six October 13 to 30 uploads the last verification recorded.
 That scale was reached in under two years from the 2025-03-16 start.
 
 ## Strengths
@@ -38,7 +38,7 @@ That scale was reached in under two years from the 2025-03-16 start.
 
 ## Cautions
 
-- The channel is sponsor-dense: 13 of the last 15 upload descriptions carried a sponsor read or affiliate link as of 2026-12-13 (recounted from the feed, Micro Center read on the newest, with only the Kimi K3.1 Pro and MiMo V2.6 explainers clean), so treat the cuts-through-the-noise pitch as marketing and every sponsored segment as an ad first.
+- The channel is sponsor-dense: 14 of the last 15 upload descriptions carried a sponsor read or affiliate link as of 2026-12-22 (recounted from the feed, with only the Kimi K3.1 Pro explainer clean of the current feed window), so treat the cuts-through-the-noise pitch as marketing and every sponsored segment as an ad first.
 - Explainers compress to fit the format, so verify specifics against primary sources before acting on them.
 - I found no Hacker News threads and no substantive Reddit discussions of the channel, so there is no critical community filter on its claims.
 
@@ -83,6 +83,7 @@ Not for someone who wants tool-tested practice, reference-grade depth, or an ad-
 - 2026-12-02 - Rotation re-verification: three new uploads ("P vs NP explained in 12min..", 2026-11-22; "Looped models have better reasoning..?", 2026-11-25; and "Riemann Hypothesis solved, but what is it..?", 2026-12-01) lift the window to fourteen between October 13 and December 1; the channel's about page served 129K subscribers, 139 videos, and 12,328,562 views to a browser user-agent, so the subscriber count now reads from the channel itself; the sponsor ratio recounted at 13 of the last 15; the third-party analytics page answers 403 to every fetcher, so its reference and the caution built on it were removed, and the Pricing sponsor names were re-grounded on the current feed, with the Patreon mention dropped after the about page stopped listing one.
 - 2026-12-04 - Rotation re-verification, every cited URL re-fetched and live: no upload newer than "Riemann Hypothesis solved, but what is it..?" (2026-12-01), so the window holds at fourteen between October 13 and December 1; the channel's about page reads 130K subscribers, 139 videos, and 12,393,750 total views, and the sponsor ratio recounted at 13 of the last 15, with the Kimi K3.1 Pro and MiMo V2.6 explainers still the clean ones.
 - 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: two new uploads ("Qwen4-35B explained in 12min..", 2026-12-05, and "AI is coming after RSA, ECC, PQC..?", 2026-12-09) lift the window to sixteen between October 13 and December 9; the channel's about page reads 130K subscribers, 141 videos, and 12,636,685 total views; the sponsor ratio recounted at 13 of the last 15 from the feed, with the Kimi K3.1 Pro and MiMo V2.6 explainers still the clean ones.
+- 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live except the about page, which answered an empty body to a browser user-agent, so the channel counts keep their 2026-12-13 as-of read; three new uploads ("vLLM explained in 14min..", 2026-12-15; "Recursive Self-Improvement explained in 12min.." and "Mistral 5 Nano/Flash explained..", both 2026-12-18) lift the window to nineteen between October 13 and December 18; the sponsor ratio recounted at 14 of the last 15 from the feed, with only the Kimi K3.1 Pro explainer clean.
 
 ## See also
 
@@ -94,6 +95,6 @@ Not for someone who wants tool-tested practice, reference-grade depth, or an ad-
 ## References
 
 - https://www.youtube.com/@calebwritescode - the channel: identity, the "part editorial, part informational on AI" tagline, 130K subscribers, and 141 videos as of 2026-12-13 (rendered to a browser user-agent)
-- https://www.youtube.com/@calebwritescode/about - join date 2025-03-16, 130K subscribers, 12,636,685 total views, and 141 videos as of 2026-12-13 (rendered to a browser user-agent), plus the LinkedIn and X links
+- https://www.youtube.com/@calebwritescode/about - join date 2025-03-16, 130K subscribers, 12,636,685 total views, and 141 videos as of 2026-12-13 (rendered to a browser user-agent), plus the LinkedIn and X links; it answered an empty body to a browser user-agent on 2026-12-22, so the counts keep their 2026-12-13 as-of read
 - https://www.youtube.com/@calebwritescode/videos - the uploads tab, which returned only a JavaScript shell on 2026-10-04 but renders the newest uploads to a browser user-agent as of 2026-12-13; the RSS feed still grounds the cadence
-- https://www.youtube.com/feeds/videos.xml?channel_id=UCuU9jE4MHHEIyYMbDfUPSew - the RSS feed grounding cadence, topics, and the newest entry ("AI is coming after RSA, ECC, PQC..?", published 2026-12-09); it 404ed briefly on 2026-10-04 and serves as of 2026-12-13
+- https://www.youtube.com/feeds/videos.xml?channel_id=UCuU9jE4MHHEIyYMbDfUPSew - the RSS feed grounding cadence, topics, and the newest entry ("Mistral 5 Nano/Flash explained..", published 2026-12-18); it 404ed briefly on 2026-10-04 and serves as of 2026-12-22
