@@ -1,7 +1,7 @@
 ---
 title: MiniMax Coding Plan
 created: 2026-09-26
-updated: 2026-12-14
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, coding-subscription, minimax, pricing]
 readability: 3
@@ -84,6 +84,8 @@ I will claim something arguable: until the quota denominator and per-call billin
 - 2026-12-10 - Rotation re-verification with roster and tier moves: the M Plan now carries a fourth Scale tier (11.5x Go usage, weekly-window-only with no 5-hour limit, its monthly price unreadable this run) and M4, a new flagship released 2026-12-03, joined the roster beside M3.1 Flash, with M4, image, and video models counting only toward the weekly limit on Go, Explore, and Build; every cited source re-fetched live with the tier prices ($22/$55/$132), the ended October offer and its standing-promotions framing, the prorated one-way upgrades, the grandfathering terms, and the FAQ unchanged, the billing-bug issue still open (5 comments); What it is and Pricing rewritten and the matrix cells moved.
 
 - 2026-12-14 - Off-peak offer recorded: MiniMax language models consume 50% of subscription quota in MiniMax Code during daily off-peak hours (7:00 AM to 5:00 PM PST), automatic with the end date unannounced, covering M Plan and Token Plan subscription usage but excluding Credits, with DeepSeek V4.1 Flash at 50% off during DeepSeek's official off-peak hours across subscriptions and Credits; the M-Plan intro page re-read as markdown (the docs now serving .md variants) with the tier table carrying the same models and multipliers (Scale 11.5x Go, weekly-only) and no dollar prices, so the recorded prices stand at their last dated reads and Scale's monthly price stays unreadable; no price history row (quota mechanics, not dollar prices).
+
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (all 200), the M Plan intro reading the same roster (M4 beside M3.1 Flash, H3 video on Explore and Build, four tiers with Scale), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing, the usage rules holding the 5-hour and weekly windows with the M4, image, and video weekly-only carve-outs and Scale weekly-only, and the off-peak offer still live at 50% subscription-quota discount (7:00 AM to 5:00 PM PST daily, MiniMax Code only, end date unannounced); the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
 
 ## See also
 

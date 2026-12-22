@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -151,6 +151,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-16 - Push refresh: the default branch added a gateway switch (off by default) reusing exact reservation counts across prompt segments, with PyPI and the releases feed unchanged past 0.7.286 and exp-code-v0.1.16; the repo pushed 2026-12-16; stars stand at their 2026-10-07 verification.
 - 2026-12-17 - Release and push refresh: exp-code-v0.1.17 released 2026-12-16 16:38 UTC (web_fetch on Node alone with no Python dependency, a missing-command note), PyPI advanced to 0.7.287 (2026-12-16, 296 releases, native 0.3.225) beside a gateway switch serving uncaptured traffic when a deferred capture registration is refused under checkpoint_failure=discard, and the project and npm READMEs label the exp-code desktop line beta, arriving after the 12-16 push refresh had read the feed unchanged; the repo pushed 2026-12-17; stars stand at their 2026-10-07 verification.
 - 2026-12-18 - Release and push refresh: PyPI advanced to 0.7.288 (2026-12-18, 297 releases, native 0.3.225) through the day's release-bump commit carrying tool-schema validation done once per schema instead of twice and json.loads tool schemas admitted without a JsonValue walk, with exp-code-v0.1.17 (2026-12-16) still the newest release object and the gateway line still showing no release object past v0.7.269; the repo pushed 2026-12-18; stars stand at their 2026-10-07 verification.
+- 2026-12-22 - Push refresh: Exp Desktop 0.2.0 landed 2026-12-20 (a new name for the desktop line, 19 languages, a home screen, steering, and clearer approvals and settings search) with 0.2.1 following 2026-12-21 (review follow-ups and release prep) and the macOS bundle renamed so the menu bar and Dock read Exp Desktop, PyPI advanced to 0.7.292 (2026-12-21), and the 12-21 pushes named the limit behind a lane_saturated refusal on the failure and supported a host-provided identifier on direct Anthropic Messages attempts, with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-22; stars stand at their 2026-10-07 verification.
 
 ## See also
 

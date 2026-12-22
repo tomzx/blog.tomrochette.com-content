@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -105,6 +105,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-17 - Push refresh and rotation re-verification: the 12-16 evening and 12-17 default-branch pushes sent Anthropic tool results as tool messages (#13942), judged a studio sub-agent by its own rights alone and kept a sender's tool rights for the work they set up, answered a sender whose turn starts as a reply ends, explained which agent lacks the rights of a trigger, stopped the add-on resource heading rendering vertically, paced the table replay-burst retries, and turned the RTX 5090 int8, glue, and NInfer GDN switches on, with v5.2.0 still the latest release; every cited URL re-fetched live (the site still serving neither its gallery counter nor its contributor count, both standing at their 2026-11-12 reads, and the light-scheme star-history chart embed answering one transient 403 while its dark twin served 200); the repo pushed 2026-12-17; stars stand at their 2026-10-10 verification.
 - 2026-12-18 - Push refresh and rotation re-verification: the 12-17 default-branch pushes grouped the llama.cpp speed switches into speed rows, added OAuth and PKCE for personal MCP connectors (#13962), named sharing groups for paired instances (#13915), a get-pr-checks GitHub tool, and a web_fetch refusal reason, and the 12-18 pushes let delegated add-on runs follow the agent's tools, put the speed switches in quick-setup rows with 2- and 4-stream concurrency choices, saved the finished prompt while the server idles, kept a busy add-on from reading as an invalid request, and documented the MCP connector OAuth routes in swagger, with v5.2.0 still the latest release; every cited URL re-fetched live with the site still serving neither its gallery counter nor its contributor count (both standing at their 2026-11-12 reads); the repo pushed 2026-12-18; stars stand at their 2026-10-10 verification.
 - 2026-12-19 - Release refresh: v5.3.0 released 2026-12-18 23:37 UTC (the patched llama.cpp backend with faster prompts, drafting by default, and multi-stream MTP, agent jobs handed from messaging apps with approval loops, redesigned Workers pages with live tok/s, GPU, and power readings, disk limits and reclaim, OAuth for personal MCP connectors, and POST /v1/images/edits), the latest release past v5.2.0; the 12-18 evening and 12-19 pushes added the llama.cpp ban_scripts and logit_bias_file model options and addon turn-ownership fixes; the repo pushed 2026-12-19; stars stand at their 2026-10-10 verification.
+- 2026-12-22 - Push refresh: the 12-22 pushes showed PDF files in the add-on artifact viewer, drew wide dialogs when an add-on asks for one, released a viewed PDF page's decoded data, gave the distributed test model the GenerateImage context argument, and left room for the prompt cache and checkpoints before loading the llama.cpp table into RAM, with v5.3.0 (2026-12-18) still the latest release; the repo pushed 2026-12-22; stars stand at their 2026-10-10 verification.
 
 ## See also
 

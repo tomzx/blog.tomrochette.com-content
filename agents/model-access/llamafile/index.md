@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -82,6 +82,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 
 - 2026-12-15 - Push refresh: the default branch took one commit (transcribefile synced to transcribe.cpp v0.6.0 with Metal re-enabled, #1109, 2026-12-14), with 0.10.7 still the latest release and the repo pushed 2026-12-15 per the API; stars stand at their 2026-10-07 verification.- 2026-12-16 - Push refresh: the default branch took one commit moving the build to cosmocc 5.1.0 (#1111, 2026-12-15), with 0.10.7 still the latest release and the repo pushed 2026-12-16 per the API; stars stand at their 2026-10-07 verification.
 - 2026-12-17 - Push refresh: the default branch added ARM SME BF16 support (#1106, 2026-12-16), with 0.10.7 still the latest release and the repo pushed 2026-12-16 per the API; stars stand at their 2026-10-07 verification.
+- 2026-12-22 - Push refresh: the default branch took two commits 2026-12-21 (agentfile's agent.cpp moved to upstream main with its patches trimmed, #1114, and concurrent image request tests on the server, #1113), with 0.10.7 still the latest release and the repo pushed 2026-12-21 per the API; stars stand at their 2026-10-07 verification.
 
 ## See also
 

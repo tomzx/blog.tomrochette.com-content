@@ -1,7 +1,7 @@
 ---
 title: NanoGPT
 created: 2026-09-26
-updated: 2026-12-14
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, model-gateway, open-weights, privacy]
 readability: 3
@@ -75,6 +75,8 @@ I will claim something arguable: at $12 with open weights included, this beats a
 - 2026-12-10 - Rotation re-verification: every cited source re-fetched live with the $12/60M-input-tokens-per-week Pro tier, the PAYG minimums, the September 2025 $8 Wayback capture, and the three service-named HN stories unchanged; the blog's newest post moved from December 1 to December 5, 2026 (a Monero top-up guide); every price stands.
 
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the $12/month subscription and pay-as-you-go unchanged from the 2026-11-15 read, and the blog index rendering navigation only with no new posts readable; no price change, so no price history row.
+
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the $12/month subscription with the 60M-input-tokens-per-week allowance and the PAYG minimums unchanged, the blog's newest post still December 5, 2026 (the Monero top-up guide), and the three service-named HN stories and the Karpathy name collision unchanged; no price change, so no price history row.
 
 ## See also
 
