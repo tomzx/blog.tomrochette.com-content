@@ -1,7 +1,7 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
 readability: 3
@@ -26,7 +26,7 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 28 open issues and pull requests (10 issues and 18 pull requests by the search API) as of 2026-12-19, created 2026-02-13, with the default branch's latest commit on 2026-12-18 (the v2.4.1 release commit, #1053, after the js-deps group bump of 9 updates, #1051, and the actions/setup-node bump, #1050, after the 2026-12-07 js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.4.1 (2026-12-18) the latest tagged release, a security patch closing two advisories reported through private vulnerability reporting (agent-scoped API keys reading and modifying other agents through parent CRUD and sibling routes, GHSA-5xmx-rh59-cjq7, the completed follow-up to GHSA-m853-89x5-hc89, and an operator workspace confinement bypass through whitespace-padded paths in checkWorkspaceOverride, GHSA-3fgx-q96r-xjp2), every version up to and including 2.4.0 affected, after v2.4.0 (2026-12-05, a security and maintenance release fixing seven advisories, with docker-compose binding to 127.0.0.1 by default).
+Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 28 open issues and pull requests (10 issues and 18 pull requests by the search API) as of 2026-12-19, created 2026-02-13, with the default branch's latest commit on 2026-12-18 (the js-deps group bump of 9 updates, #1051, and the actions/setup-node bump, #1050, landing minutes after the v2.4.1 release commit #1053, after the 2026-12-07 js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v2.4.1 (2026-12-18) the latest tagged release, a security patch closing two advisories reported through private vulnerability reporting (agent-scoped API keys reading and modifying other agents through parent CRUD and sibling routes, GHSA-5xmx-rh59-cjq7, the completed follow-up to GHSA-m853-89x5-hc89, and an operator workspace confinement bypass through whitespace-padded paths in checkWorkspaceOverride, GHSA-3fgx-q96r-xjp2), every version up to and including 2.4.0 affected, after v2.4.0 (2026-12-05, a security and maintenance release fixing seven advisories, with docker-compose binding to 127.0.0.1 by default).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />

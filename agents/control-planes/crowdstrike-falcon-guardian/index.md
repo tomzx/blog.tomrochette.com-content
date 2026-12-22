@@ -1,7 +1,7 @@
 ---
 title: CrowdStrike Falcon Guardian
 created: 2026-10-04
-updated: 2026-12-16
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, governance, security]
 readability: 3
@@ -26,7 +26,7 @@ There is no public repo, no version number, and no public price; distribution is
 New and vendor-controlled: announced at Fal.Con 2026 (September 2026), expanded at Fal.Con Europe 2026-11-03 with the AI gateway, agent-level hooks, and the kill switch live per the vendor's announcement blog.
 The vendor kept building the layer after Europe: a dedicated Falcon AI Gateway explainer (2026-11-13) and an announced Fiddler acquisition (2026-11-03) meant to deliver Falcon Observe for AI agent observability, both vendor-supplied.
 The 99 percent prompt-attack efficacy and sub-100-millisecond latency claims that carried the launch page no longer appear on it as of 2026-11-07 (the page was reworked around the Europe announcements); no independent test of any efficacy figure has appeared.
-The product page carries a named customer (Cogentrix) and attributes detection to SafeMind, CrowdStrike's family of frontier AI security models, all vendor-supplied; TaxSlayer, on the page at the 2026-11-21 read and gone by 2026-12-05, is back on it as of 2026-12-11 (the customer-story logo asset again on the page), while the NVIDIA build attribution and the 99-percent and sub-100-millisecond claims stay absent.
+The product page carries a named customer (Cogentrix) and attributes detection to SafeMind, CrowdStrike's family of frontier AI security models, all vendor-supplied; TaxSlayer, on the page at the 2026-11-21 read, gone by 2026-12-05, back as of 2026-12-11, is gone again as of 2026-12-22 (the customer-story logo asset flickering across reads), while the NVIDIA build attribution and the 99-percent and sub-100-millisecond claims stay absent.
 Community response started skeptical: the r/crowdstrike thread of 2026-09-02 (24 upvotes and 3 comments as of 2026-12-05) has its top comment asking what happens to agents that do not run on the endpoint and reading the product as sensor related, which is the objection this category's endpoint-anchored entrants always face.
 Two replies read the layering instead (AIDR plus the new AI gateway under a single Guardian SKU, and telemetry CrowdStrike already collects).
 The page answers 403 to every fetcher, so the thread was read through a search result on 2026-12-05, as it was at creation.
@@ -77,6 +77,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - 2026-12-07 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to a browser user agent and its .json endpoint, its content carried from the 2026-12-05 search-result read, and the docs path still a client-rendered shell), the September 1 launch date, the Fal.Con Europe announcements, the gateway explainer's routed-traffic limit, and the Fiddler post re-grounded, and the product page unchanged since 2026-12-05 (Cogentrix and SafeMind present, TaxSlayer, the NVIDIA attribution, and the efficacy claims still absent); no drift.
 - 2026-12-11 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog, the AIDR page, the Europe announcements, the gateway explainer, and the Fiddler post re-grounded, and the product page re-read with drift: the TaxSlayer customer-story logo is back on it (gone 2026-12-05) while the NVIDIA attribution and the 99-percent and sub-100-millisecond claims stay absent.
 - 2026-12-16 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog, the AIDR page, the Europe announcements, the gateway explainer, and the Fiddler post re-grounded, and the product page unchanged since 2026-12-11 (Cogentrix, SafeMind, and the TaxSlayer customer-story logo present, the NVIDIA attribution and the 99-percent and sub-100-millisecond claims still absent); no drift.
+- 2026-12-22 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog and the Europe announcement re-grounded on re-reads, and the product page re-read with drift: the TaxSlayer customer-story logo is gone again as of 2026-12-22 while Cogentrix and SafeMind remain and the NVIDIA attribution and the 99-percent and sub-100-millisecond claims stay absent.
 
 ## See also
 

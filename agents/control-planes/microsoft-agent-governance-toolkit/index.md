@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It is published under the Microsoft organization, but the team states an intent 
 
 ## Status
 
-Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 202 open issues and pull requests (71 issues and 131 pull requests by the search API) as of 2026-12-18 and the default branch's latest commit on 2026-12-17 (the vite development-dependency bump, #4760, beside the 2026-12-16 SQL-validator test covering newline-separated EXEC xp_cmdshell and sp_* denials, #4524, after the 2026-12-15 dependency chores bumping fastapi, uvicorn, ModelContextProtocol from 2.4.0 to 2.4.1, and @octokit/webhooks, #4755, #4753, #4743, and #4742, after the 2026-12-14 commits the agent-sre fix not reporting a skipped string rollback as rolled_back, #4606, a non-blocking Windows test job, #3896, and stable per-control anchors in the compliance docs, #3895, after the 2026-12-12 docs pass aligning community and support references with GitHub Discussions, #4718, after the 2026-12-10 secure MCP server DID discovery and verification feature, #4529, the Agent Mesh message-signer fix rejecting a sub-second nonce ttl, #4713, and the agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
+Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 202 open issues and pull requests (71 issues and 131 pull requests by the search API) as of 2026-12-22 and the default branch's latest commit on 2026-12-20 (the dotnet fix screening the embedded IPv4 in NAT64 translations in WebhookApprover, #4618, after the vite development-dependency bump, #4760, beside the 2026-12-16 SQL-validator test covering newline-separated EXEC xp_cmdshell and sp_* denials, #4524, after the 2026-12-15 dependency chores bumping fastapi, uvicorn, ModelContextProtocol from 2.4.0 to 2.4.1, and @octokit/webhooks, #4755, #4753, #4743, and #4742, after the 2026-12-14 commits the agent-sre fix not reporting a skipped string rollback as rolled_back, #4606, a non-blocking Windows test job, #3896, and stable per-control anchors in the compliance docs, #3895, after the 2026-12-12 docs pass aligning community and support references with GitHub Discussions, #4718, after the 2026-12-10 secure MCP server DID discovery and verification feature, #4529, the Agent Mesh message-signer fix rejecting a sub-second nonce ttl, #4713, and the agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&theme=dark&legend=top-left" />
