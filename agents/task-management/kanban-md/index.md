@@ -1,7 +1,7 @@
 ---
 title: kanban-md
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, markdown, multi-agent, open-source]
 readability: 3
@@ -81,6 +81,8 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 - 2026-12-10 - Rotation re-verification with every cited URL re-fetched live (repository page, README, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments): nothing changed, with v0.40.0 still the newest tag, the last push still 2026-12-04, and the fork count back at 35.
 - 2026-12-13 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the config schema still at version 13, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments): nothing changed, with v0.40.0 still the newest tag, the last push still 2026-12-04, and the fork count still 35.
 - 2026-12-18 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the config schema still at version 13 and the two bundled skills still listed, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments, the dark-chart URL answering the documented 403 transient inside the batch with its light variant and fallback at 200): nothing changed, with v0.40.0 still the newest tag, the last push still 2026-12-04, and the fork count corrected to 34 with open issues down to 9.
+
+- 2026-12-22 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, the kanban-based-development SKILL.md, the HN search, the chart): nothing material changed with pushed still 2026-12-04, and counts refreshed (10 open issues and pull requests); v0.40.0 (2026-12-04) still the newest release.
 
 ## See also
 

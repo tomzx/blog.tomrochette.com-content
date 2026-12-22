@@ -1,7 +1,7 @@
 ---
 title: Kanzo
 created: 2026-11-08
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, mcp, rust, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Emanuele Micheletti (the emanuele-em identity) maintains it, with GitHub-signed 
 ## Status
 
 Active and six weeks old at record speed.
-As of 2026-12-20: 1,105 stars (fetched 2026-11-08), 147 forks, 4 open issues (7 open issues and pull requests by the repository API), created 2026-10-25, pushed 2026-12-17 on main, and v0.4.3 (2026-11-29) the newest of a release train that began with v0.2.1 on 2026-10-27.
+As of 2026-12-20: 1,105 stars (fetched 2026-11-08), 147 forks, 4 open issues (8 open issues and pull requests by the repository API), created 2026-10-25, pushed_at 2026-12-21 with main's newest commit still 2026-12-17, and v0.4.3 (2026-11-29) the newest of a release train that began with v0.2.1 on 2026-10-27.
 v0.3.0 (2026-11-01) added the live board sharing, a native Windows build, and the Human handoff, where an agent marks a task Human over MCP and leaves it alone; v0.4.0 (2026-11-06) added waits-on dependencies (`next_task` skips a card until its blockers are `done`, a card in `review` still blocks), multi-select and a list view on the board, and a Chinese UI; v0.4.1 (2026-11-07) lets agents switch to a new Kanzo version at their next call without reconnecting and restarts the board on update within seconds.
 v0.4.2 (2026-11-11) was the first community-contribution release: three outside contributors fixed the Windows updater always failing, agent tools going silent after an update when a call had been cancelled or the client never sent `initialize` (MCP 2026-07-28 clients), `kanzo export` quietly writing its own old board on a computer joined to another board, and the board shrinking under a browser extension's empty element.
 v0.4.3 (2026-11-29) shipped the community work main had carried since v0.4.2: task priorities P0 to P3 set on the board and over MCP, desktop notifications when an agent escalates a task, an `update_task` call that changes a task's status and leaves its handoff comment in one go or hands the task back with `escalated: true`, agent-side moves of a task to another project, a joined computer showing both boards in its sidebar and its own board still working while the shared one is off, `GET /api/events` reporting board changes as they happen, a `hosts` setting in `config.toml` for reverse proxies such as `tailscale serve` or Caddy, light, dark, and system board themes, a project picked from the board's own menu, a sandboxed-frame build, and a Homebrew install that leaves updating to `brew upgrade kanzo`, plus the fix for the x64 Linux release crashing with an illegal instruction on CPUs without AVX2.
@@ -86,6 +86,7 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (README, API, releases, CHANGELOG, mcp.rs, crates.io, the HN search still at zero story hits): main's 37 commits past v0.4.3 unchanged with the 2026-12-14 push landing off main (main's newest commit still 2026-12-11) and counts refreshed (146 forks, 5 open issues and 9 open issues and pull requests, crates.io at 351 total downloads); v0.4.3 still the newest release.
 - 2026-12-17 - Raised the unreleased count past v0.4.3 to 41 commits (a community pull request documenting the board's read behavior and a crates.io dependency-bump wave merged on 2026-12-16, with main active again) and refreshed counts (147 forks, 7 open issues and 11 open issues and pull requests, pushed 2026-12-16 on main, crates.io at 355 total downloads); v0.4.3 still the newest release.
 - 2026-12-20 - Rotation re-verification with every cited URL re-fetched live (README with the 5.0 MB line intact and the community Kanzo for VS Code extension newly linked, API, releases, CHANGELOG with 0.4.3 still at the head, the ten-tool MCP surface intact in src/mcp.rs, crates.io, FUNDING.yml, the HN search still at zero story hits): raised the unreleased count past v0.4.3 to 47 commits (the 2026-12-17 wave: the community VS Code extension linked in the READMEs, bare URLs at line ends and before full stops rendered as links, and a project-thread merge) and refreshed counts (4 open issues and 7 open issues and pull requests, pushed 2026-12-17 on main, crates.io at 361 total downloads); v0.4.3 still the newest release.
+- 2026-12-22 - Refreshed counts (4 open issues, 8 open issues and pull requests by the repository API) with pushed_at reading 2026-12-21 off main, main's newest commit still 2026-12-17 and the 47-commit unreleased count unchanged; v0.4.3 still the newest release.
 
 ## See also
 

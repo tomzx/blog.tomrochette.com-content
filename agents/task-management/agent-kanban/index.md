@@ -1,7 +1,7 @@
 ---
 title: Agent Kanban
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, multi-agent, source-available, cloudflare]
 readability: 3
@@ -84,6 +84,8 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 - 2026-12-11 - Rotation re-verification with every cited URL answering 200 (repository API, releases and tags lists, README, LICENSE, the task-lifecycle doc, the HN search and thread); nothing material changed, pushed still 2026-11-13 with v1.13.4 still the newest GitHub Release and v1.15.1 the newest tag, counts unchanged (42 forks, 14 open issues), and the release and tag gaps restated at seven months and nearly four months.
 - 2026-12-14 - Rotation re-verification with every cited URL answering 200 (repository API, releases and tags lists, README, LICENSE, the task-lifecycle doc, the HN search); nothing material changed, pushed still 2026-11-13 with v1.13.4 still the newest GitHub Release and v1.15.1 the newest tag (main still 79 commits past it), counts unchanged (42 forks, 14 open issues), and the release and tag gaps restated at nearly seven months and nearly four months.
 - 2026-12-18 - Rotation re-verification with every cited URL answering 200 (repository API, releases and tags lists, README, LICENSE, the task-lifecycle doc, the HN search and thread); nothing material changed, pushed still 2026-11-13 with v1.13.4 still the newest GitHub Release and v1.15.1 the newest tag, counts unchanged (42 forks, 14 open issues).
+
+- 2026-12-22 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, tags, the LICENSE and the task-lifecycle doc, the HN search and the Show HN thread, the chart): nothing material changed with pushed still 2026-11-13, and counts refreshed (14 open issues and pull requests); v1.13.4 still the newest release.
 
 ## See also
 

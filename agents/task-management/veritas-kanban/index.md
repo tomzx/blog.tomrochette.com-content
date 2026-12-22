@@ -1,7 +1,7 @@
 ---
 title: Veritas Kanban
 created: 2026-10-11
-updated: 2026-12-20
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, governance, local-first, open-source]
 readability: 3
@@ -24,10 +24,10 @@ Around the board: subtasks, bidirectional depends_on and blocks dependencies wit
 ## Status
 
 **Active, six versions deep in one year, single-maintainer.**
-840 stars as of 2026-10-14 (GitHub API), 97 forks, and 45 open issues and pull requests (35 issues by the search API, the maintainer's filed backlog climbing again) with main active again on 2026-12-20 after the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-10, 2026-12-14, and 2026-12-16 pushes had landed off main (main's newest commit now dated 2026-12-20, the v7 wave), as of 2026-12-20, created 2026-01-26.
+840 stars as of 2026-10-14 (GitHub API), 97 forks, and 29 open issues and pull requests (28 issues by the search API, the maintainer's filed backlog pruned back down) with main active again on 2026-12-20 and on 2026-12-22 after the 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-10, 2026-12-14, and 2026-12-16 pushes had landed off main (main's newest commits now dated 2026-12-20 and 12-22, the v7 wave joined by PR #2197's store-profile metadata fix), as of 2026-12-22, created 2026-01-26.
 The main branch went quiet after the v6.2.1 release commit while side branches carried the work (2026-10-21), then resumed landing on 2026-10-23 with fixes for MCP tools using non-canonical task priorities, unparseable GitHub config JSON output, unbounded API body consumption, and desktop shutdown escalation.
 The newest tagged release is v6.4.0 (2026-12-12), which limits bulk actions to the tasks the current filters show, checks a SQLite import before replacing data, and flags when token costs are unknown, with the REST API still at v1 and no schema change from v6.3.1; v6.3.1 (2026-12-12) preserved task review history across storage backends and made interrupted restores recoverable, both landing after a v6.3.0 (2026-10-25) that added optional ChatGPT identity sign-in (a verified OpenAI identity linked to an existing user over a PKCE flow) and an opt-in OrcaRouter profile for Codex CLI, and completed the repository audit backlog; the dependency model landed in v3.3.0, team rosters in v5.2, and the run-scoped tool control plane in v6, all inside the project's first year.
-Main carries the v6.4.0 release merge and its verified-downloads-and-Homebrew readback, then thirteen commits dated 2026-12-20 of v7 work: board chat kept open across mobile and wide layouts with sidebar delivery exercised, task edits saved before an assigned review is accepted, starter navigation respecting a disabled Back, board loading and retry states kept in the task workspace, inline chat filters, and panel insets and settings fields aligned across workspace pages.
+Main carries the v6.4.0 release merge and its verified-downloads-and-Homebrew readback, then thirteen commits dated 2026-12-20 of v7 work: board chat kept open across mobile and wide layouts with sidebar delivery exercised, task edits saved before an assigned review is accepted, starter navigation respecting a disabled Back, board loading and retry states kept in the task workspace, inline chat filters, and panel insets and settings fields aligned across workspace pages, joined on 2026-12-22 by the merge of PR #2197 fixing store profile metadata behind the download path.
 A Hacker News search returns no story about it (re-checked 2026-12-13), so adoption evidence is the repository curve plus the docs' own governance records.
 
 <picture>
@@ -88,6 +88,7 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - 2026-12-15 - Recorded the 2026-12-14 push landing off main (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback) with counts unchanged (98 forks, 16 open issues and pull requests, 6 issues by the search API); v6.4.0 still the newest release.
 - 2026-12-17 - Refreshed counts (97 forks, 29 open issues and pull requests, 18 issues by the search API, the backlog climbing again) with the 2026-12-16 push confirmed landing off main (main's newest commit still the 2026-12-12 v6.4.0 release merge and readback); v6.4.0 still the newest release.
 - 2026-12-20 - Recorded main active again with thirteen commits of v7 work dated 2026-12-20 (board chat kept open across mobile and wide layouts, task edits saved before an assigned review is accepted, starter navigation respecting a disabled Back, board loading and retry states, inline chat filters, and workspace-page spacing aligned) and refreshed counts (45 open issues and pull requests, 35 issues by the search API, the backlog climbing again); v6.4.0 still the newest tagged release.
+- 2026-12-22 - Recorded main active again with the 2026-12-22 merge of PR #2197 fixing store profile metadata joining the v7 wave on main, and refreshed counts (29 open issues and pull requests, 28 issues by the search API, the maintainer's filed backlog pruned back down); v6.4.0 still the newest tagged release.
 
 ## See also
 
