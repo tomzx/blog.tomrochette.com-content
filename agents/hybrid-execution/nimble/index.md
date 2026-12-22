@@ -1,7 +1,7 @@
 ---
 title: Nimble
 created: 2026-09-21
-updated: 2026-12-19
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, data-curation, model-evaluation]
 readability: 3
@@ -96,6 +96,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 - 2026-12-07 - Volatile re-verification after the pushed_at move to 2026-12-07: one default-branch commit since the 2026-11-09 additions, a README spelling fix of Greg Durrett's name, with no release, weight, or pricing change.
 - 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: the repository still pushed 2026-12-07 with no commit past the README spelling fix, no release, and the licence still absent (the unknown-licence marker stands); JevBench's v1.8.30 artifact re-reads every Bespoke official composite rank unchanged (open-weights v4-max #38 at 73.76, 9B v3 #83 at 70.04, the original 9B #127 at 44.51, API v4-max #12 at 74.82) with the API v4 row crowd-shifted #35 to #36 (269 ranked open weights, 56 ranked API offerings), and the Decision Index's 2026-12-12 regeneration (384 configurations) crowd-shifts the family's rows at unchanged scores (v4.1 Max twenty-sixth at 70.03, v3 171st, v2 227th); fetched and re-cited.
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: the pushed date moved to 2026-12-18 on branch activity with the default branch still at the 2026-12-07 README spelling fix, no release, and the licence still absent (the unknown-licence marker stands); the weight counts refreshed (the v1 2,448 downloads and 256 likes, v3 230 and 16, as of 2026-12-19, window drift), the JevBench re-read moved to the v1.8.33 artifact (a same-draw addendum on v1.8.32) holding every Bespoke official composite rank unchanged (v4-max #38 open and #12 API at 74.82, 9B v3 #83 at 70.04, the original 9B #127 at 44.51, API v4 #36), and the Decision Index re-read unchanged (still the 2026-12-12 regeneration, 384 configurations, v4.1 Max twenty-sixth at 70.03); fetched and re-cited.
+- 2026-12-22 - Volatile re-verification after the pushed-date move to 2026-12-22 (no release, no weight or licence change): one default-branch commit past the 2026-12-07 README spelling fix, a PyTorch requirement bump raising Pillow to 13.0.0 (#31, 2026-12-21).
 
 ## See also
 

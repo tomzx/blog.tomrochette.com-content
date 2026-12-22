@@ -1,7 +1,7 @@
 ---
 title: SemIf
 created: 2026-09-21
-updated: 2026-12-14
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, open-source, webgpu]
 readability: 3
@@ -94,6 +94,8 @@ I run the browser demo before I believe any latency claim in this category, and 
 
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (357 to 358), and nothing else changed.
 
+- 2026-12-22 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (358 to 359), and nothing else changed.
+
 ## See also
 
 - [Jev](../jev/index.md) - the closed service whose interface pattern SemIf reproduces and whose trademark forced the rename
@@ -104,7 +106,7 @@ I run the browser demo before I believe any latency claim in this category, and 
 
 ## References
 
-- https://github.com/TheoLeeCJ/SemIf-OpenJev - repository: MIT, about 4,800 stars, 358 forks, created 2026-09-16, last push 2026-09-23 (GitHub API, stars as of 2026-10-15, forks as of 2026-12-14; the /SemIf and /openjev URLs redirect here, re-verified 2026-10-17 and re-fetched 2026-12-14 unchanged)
+- https://github.com/TheoLeeCJ/SemIf-OpenJev - repository: MIT, about 4,800 stars, 359 forks, created 2026-09-16, last push 2026-09-23 (GitHub API, stars as of 2026-10-15, forks as of 2026-12-22; the /SemIf and /openjev URLs redirect here, re-verified 2026-10-17 and re-fetched 2026-12-22 unchanged)
 - https://raw.githubusercontent.com/TheoLeeCJ/SemIf/master/README.md - the rename notice, speed tables, browser model ladder, MLX backend, and the 2026-09-22 PR log (fetched 200, 2026-10-17; re-fetched 2026-12-14)
 - https://openjev.com/ - the project site: WebGPU demo, quality table, and the independence notice (fetched 200, 2026-10-17; re-fetched 2026-12-14)
 - https://news.ycombinator.com/item?id=49752041 - the OpenJev thread (722 points as of 2026-09-26, 2026-09-18): the trademark debate, the hype and failure criticisms (fetched via the Algolia items API, 2026-10-17; re-fetched 2026-12-14)
