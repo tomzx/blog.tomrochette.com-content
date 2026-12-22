@@ -1,7 +1,7 @@
 ---
 title: data-to-paper
 created: 2026-10-15
-updated: 2026-12-05
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-agent, traceability, open-source]
 readability: 3
@@ -70,6 +70,7 @@ Not for novelty-seeking discovery runs, which the authors themselves score as th
 - 2026-11-20 - Rotation re-verification: all references re-fetched and current (PyPI still at v1.1.22 with thirteen releases, the Show HN thread still at 139 points), and the NEJM AI DOI's recorded 403 wall lifted, the endpoint returning 200 with the citation metadata.
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch and a solo browser request, and keeps its citation with the wall recorded.
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch, a solo re-fetch, and the alternate text client erroring, the citation kept with the wall recorded.
+- 2026-12-22 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch with the solo text-client re-attempt erroring, the citation kept with the wall recorded.
 
 ## See also
 
