@@ -1,7 +1,7 @@
 ---
 title: Jevals
 created: 2026-10-06
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, guardrails, jev, decision-models, python, llm=glm-5.4]
 readability: 3
@@ -33,7 +33,7 @@ It comes from OpenLayer (the openlayer-ai organization), is alpha, MIT, Python 3
 </picture>
 
 The self-run bench (September 2026, v0.1.4) measures one request per trace: $0.03 per 1,000 samples on Jev versus $2.60 for Ragas on gpt-4.1-mini, p50 244ms and p95 371ms.
-The independent checks cut both ways: LangChain's experiment found 92x to 913x lower score variance than GPT and Claude judges at $0.00035 per call, while JevBench's independent run puts Jev at small-model accuracy with calibration that varies by task; the JevBench board itself moved to benchmarkheaven.com after the note's first pass, where Jev 1.13.0 and 1.14.0 appeared as unranked references (capabilities 77.1 and 75.0, read 2026-11-25) beside 269 ranked open-weights systems in the header, a count the v1.8.25 artifact confirmed (324 ranked rows, 269 open weights and 55 API, out of 376 roster rows, read 2026-12-05); the board has since restructured, and at v1.8.39 (2026-12-17) it measures 413 systems and Composite-ranks 394 of them, open-weight models and hosted APIs ranked together on the unified Epoch 1 scale, with TypeSafe's listed Jev now 1.16.0 as a ranked row, one the FAQ names among six systems (beside Starlord-27B-v2.4, Strands Decider v2 31B, Torchcast Decision 31B v1.0, Starlord-27B-v2.2-preview, and MetaDecision-31B-Rain) tied within the 3.5-point comparison margin at the top of the Capability ranking, and the v1.8.39 artifact's addendum recording a new pool epoch (e2, results measured only on it converted to the Epoch 1 scale through reference models).
+The independent checks cut both ways: LangChain's experiment found 92x to 913x lower score variance than GPT and Claude judges at $0.00035 per call, while JevBench's independent run puts Jev at small-model accuracy with calibration that varies by task; the JevBench board itself moved to benchmarkheaven.com after the note's first pass, where Jev 1.13.0 and 1.14.0 appeared as unranked references (capabilities 77.1 and 75.0, read 2026-11-25) beside 269 ranked open-weights systems in the header, a count the v1.8.25 artifact confirmed (324 ranked rows, 269 open weights and 55 API, out of 376 roster rows, read 2026-12-05); the board has since restructured, and at v1.8.39 (2026-12-17) it measures 413 systems and Composite-ranks 394 of them, open-weight models and hosted APIs ranked together on the unified Epoch 1 scale, with TypeSafe's listed Jev now 1.16.0 as a ranked row, one the FAQ names among six systems (beside Starlord-27B-v2.4, Strands Decider v2 31B, Torchcast Decision 31B v1.0, Starlord-27B-v2.2-preview, and MetaDecision-31B-Rain) tied within the 3.5-point comparison margin at the top of the Capability ranking, and the v1.8.39 artifact's addendum recording a new pool epoch (e2, results measured only on it converted to the Epoch 1 scale through reference models), and the board has since moved to v1.8.40 (read 2026-12-22, its addendum recording no new keys and no method change with the e2 pool continuing), where the FAQ's tie statement names three systems: Jev 1.16.0 (TypeSafe AI), Starlord-27B-v2.2-preview, and MetaDecision-31B-Rain, all still within the 3.5-point comparison margin.
 Red Hat's AI Safety team bench is the sharpest outside check: its October 2026 comparison found decision models like Jev do not reliably outperform an LLM-as-a-judge, a pre-trained predictive model, or open source decision models on speed or accuracy.
 
 ## Strengths
@@ -91,6 +91,8 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live except the Red Hat article, which answered 403 to the batch fetcher and served its full text through the web fetcher (conclusion unchanged: decision models do not reliably outperform an LLM judge, pre-trained predictive models, or open source decision models), PyPI re-confirmed at 0.1.4, and the JevBench board re-read at v1.8.39 (2026-12-17): 413 measured systems, 394 Composite-ranked with open weights and hosted APIs ranked together on the Epoch 1 scale, and TypeSafe's listed Jev now 1.16.0 as a ranked row the FAQ ties within the 3.5-point margin at the top of Capability, retiring the unranked-reference reading and the header-versus-FAQ count discrepancy.
 
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the Red Hat article, which answered 403 to the batch fetcher and served its full text through the web fetcher (conclusion unchanged), PyPI re-confirmed at 0.1.4 (published 2026-09-20), the default branch re-confirmed unchanged (latest commit 2026-12-14, PR 18, the repository-level 2026-12-21 push landing off main), and the JevBench board re-read at v1.8.40 (no new keys, no method change, the e2 pool continuing), where the FAQ's tie statement names three systems, Jev 1.16.0, Starlord-27B-v2.2-preview, and MetaDecision-31B-Rain, all still within the 3.5-point Capability margin.
+
 ## See also
 
 - [deepeval](../deepeval/index.md) - the LLM-judge CI framework Jevals counter-positions against
@@ -105,8 +107,9 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 - https://pypi.org/pypi/jevals/json - PyPI 0.1.4 (published 2026-09-20), MIT, alpha classifier
 - https://hn.algolia.com/api/v1/items/49780849 - the 47-point Show HN thread (2026-09-20) and the author's answers on backends
 - https://www.langchain.com/blog/jev-agent-evals-langsmith - the independent LangChain experiment: 92x to 913x lower variance, $0.00035/call, 100% binary oracle match across 500 repetitions
-- https://benchmarkheaven.com/jev-models - the canonical JevBench board since the jevbench.xyz domain went dark: at the v1.8.39 read (2026-12-18) 413 measured systems, 394 Composite-ranked on the Epoch 1 scale, and Jev 1.16.0 a ranked row tied within the 3.5-point Capability margin (Jev 1.13.0 and 1.14.0 were unranked references at the 2026-11-25 read)
+- https://benchmarkheaven.com/jev-models - the canonical JevBench board since the jevbench.xyz domain went dark: at the v1.8.39 read (2026-12-18) 413 measured systems, 394 Composite-ranked on the Epoch 1 scale, and Jev 1.16.0 a ranked row tied within the 3.5-point Capability margin (Jev 1.13.0 and 1.14.0 were unranked references at the 2026-11-25 read); at the 2026-12-22 read the FAQ's tie statement names three systems, Jev 1.16.0, Starlord-27B-v2.2-preview, and MetaDecision-31B-Rain
 - https://benchmarkheaven.com/api/jevbench/v1.8.25 - the v1.8.25-era artifact: 376 roster rows, 324 ranked (269 open weights and 55 API), fetched 2026-12-05
 - https://benchmarkheaven.com/api/jevbench/v1.8.39 - the current artifact: the new-pool-epoch (e2) addendum and its frozen cost basis, fetched 2026-12-18
+- https://benchmarkheaven.com/api/jevbench/v1.8.40 - the v1.8.40 artifact: no new keys and no method change over v1.8.39, the e2 pool continuing, fetched 2026-12-22
 - https://github.com/fstandhartinger/jevbench - the JevBench repository: methodology, versioned releases, and the canonical-board pointer
 - https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails - the critical Red Hat AI Safety bench: decision models do not reliably outperform LLM-as-a-judge or predictive baselines

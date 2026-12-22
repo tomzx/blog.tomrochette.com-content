@@ -1,7 +1,7 @@
 ---
 title: SWE-bench
 created: 2026-11-18
-updated: 2026-12-14
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents]
 readability: 3
@@ -67,6 +67,7 @@ Not as a frontier-capability separator (Verified has stopped separating them), a
 - 2026-11-27 - Rotation re-verification: every cited URL re-fetched and live, the release heads unchanged (no GitHub releases); the GitHub releases API URL answers the shared unauthenticated limit with 403 and was read through the authenticated API instead.
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and live (the SWE-bench Lite page included, serving the Lite leaderboard), and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the leaderboards and family pages serve).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; swebench.com still serves the five leaderboards and the sb-cli submission path).
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the 466, 343, and 278-point threads re-confirmed on the footprint scan, which now also surfaces a 350-point critical-issues thread and a 275-point Real-SWE thread).
 
 ## See also
 

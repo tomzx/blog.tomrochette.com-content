@@ -1,7 +1,7 @@
 ---
 title: HermesGate
 created: 2026-10-16
-updated: 2026-12-18
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, ci, quality-gate, deterministic]
 readability: 3
@@ -80,6 +80,7 @@ Not as a trusted dependency today: with three stars and no independent validatio
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, PyPI still 0.1.7 with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog still not listing HermesGate, the Hacker News search still returning no threads on the name, and the repository unchanged (repository-level push 2026-11-26, the default branch's latest commit still the 2026-11-13 dependabot bump).
 - 2026-12-13 - Recorded the default branch's first non-dependabot commit since 2026-09-29 (2026-12-13, PR 64, the release build toolchain pinned and verified: hash-checked wheels, the isolated PyPI publisher preserved, artifact verification documented) and refreshed the activity line: pushed moved to 2026-12-13; v0.1.7 still the newest release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, the default branch's latest commit still the 2026-12-14 review-capacity merge (PR 65) with the repository-level 2026-12-17 push landing off main, PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, and the vendor catalog still not listing HermesGate.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, the default branch re-confirmed at the 2026-12-14 review-capacity merge (PR 65) with the repository-level 2026-12-17 push landing off main, PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, and the vendor catalog still not listing HermesGate.
 
 ## See also
 

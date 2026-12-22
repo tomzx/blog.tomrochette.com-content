@@ -1,7 +1,7 @@
 ---
 title: SlopCodeBench
 created: 2026-11-22
-updated: 2026-12-14
+updated: 2026-12-22
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, iterative-development, code-quality]
 readability: 3
@@ -74,6 +74,7 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - 2026-12-01 - Rotation re-verification (the first full rotation): every cited URL re-fetched and live, the paper's numbers (36 problems, 196 checkpoints, 15 agents, 14.8%, 77%, 75.5%, 2.3x, 2.0x, 473 repositories) re-confirmed against the arXiv abstract, the leaderboard site's v1.0 label with 22 models re-confirmed, both Hacker News threads (405 and 309 points) re-confirmed, and v0.3 still the newest release; the problems sibling's repository-level push date moved to 2026-11-24 on a side branch, its default branch quiet since 2026-10-07.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the paper's figures and the leaderboard site's v1.0 label (36 problems, 196 checkpoints, 22 models) re-confirmed, both Hacker News threads re-confirmed at 405 and 309 points, the Harbor registration still at version 4.0.0, and the repository unchanged (pushed 2026-11-19, v0.3 still the newest release).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's repository-level date re-confirmed at 2026-11-24 with its default branch quiet, and both HN threads re-confirmed at 405 and 309 points.
+- 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the two repository API URLs, which answered 403 to the batch fetcher and were re-read through the authenticated API (the 2026-12-17 ruling), the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's default branch re-confirmed quiet since 2026-10-07, the Harbor registration still at version 4.0.0, and both HN threads re-confirmed at 405 and 309 points.
 
 ## See also
 
