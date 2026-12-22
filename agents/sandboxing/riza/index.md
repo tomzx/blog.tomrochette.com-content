@@ -1,0 +1,85 @@
+---
+title: Riza
+created: 2026-12-22
+updated: 2026-12-22
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, wasm, code-execution]
+readability: 3
+audience_notes: >
+  Engineers who need to execute LLM-generated Python or JavaScript safely and are
+  weighing a WASM-isolate API against microVM sandboxes; assumes familiarity with
+  WebAssembly isolation and its trade-offs.
+---
+
+Riza is a code-execution API that runs untrusted Python, JavaScript, TypeScript, Ruby, and PHP inside per-execution WebAssembly isolates, built by the sqlc authors' company.
+
+## What it is
+
+A proprietary Code Interpreter API from Riza (Kyle and Andrew per the Show HN, whose plugin-system work on sqlc led to it): each execution gets a fresh WASM sandbox whose modules are not shared across executions, with no filesystem or network access by default, explicitly passed environment variables and argv, /mnt/req as the writable scratch path, HTTP-only networking when enabled, and resource limits (128 MiB memory, a 30-second default execution).
+Custom runtimes add packages; a remote MCP server executes code from MCP clients; self-hosting ships as a license-keyed Docker image (rizaio/code-interpreter) rather than open source.
+SDKs for Python, TypeScript, and Go are Apache-2.0, generated with Stainless.
+
+## Status
+
+Shutting down: the docs carried the banner "The Code Interpreter API is shutting down on October 1st, 2025" when I read them on 2026-12-22.
+The contradiction is visible in the same read: the pricing page and homepage stayed live, the changelog stops at self-hosted v0.6.0 (2026-08-04), and the SDK repositories have been quiet since August 2025.
+SOC 2 Type 1 arrived in December 2024; the WASM boundary itself has no external audit.
+
+## Strengths
+
+- Sub-10 ms execution start with no sandbox cold start, the fastest path to a code result in the category's hosted tier.
+- WASM isolates give strong defaults (no shared modules, no network or filesystem) at low cost per execution.
+- The POSIX-shell-shaped API (stdin, files, env per request) maps cleanly onto tool-use payloads.
+
+## Cautions
+
+- The hosted product is announced as shut down, so new builds should treat the live pricing page as stale; the self-hosted image requires a vendor license key, not an open-source fallback.
+- WASM ceilings are tight: 128 MiB memory, no alternative interpreter versions, HTTP-only networking.
+- The community footprint is thin: a 24-point Show HN with 5 comments (2024-04-25) and an 11-point repost (2024-04-30), the liveliest moment a friendly E2B co-founder thread.
+
+## Pricing
+
+Last published tiers, as of 2026-12-22 on a page still live while its hosted product carries the shutdown banner: Hobby free forever (100,000 requests per month, 30-second limit, 3 custom runtimes), Pro $250/month (1,000,000 requests included, 15-minute limit, 50 runtimes, Slack support), Enterprise custom with self-hosting.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-22 | Hobby | Baseline reading: free, 100k requests per month | https://riza.io/pricing |
+| 2026-12-22 | Pro | Baseline reading: $250/month, 1M requests included | https://riza.io/pricing |
+
+## Compared to
+
+E2B is the microVM-hosted alternative with an open-source runtime and a live service; pick it when you need real OS environments, arbitrary packages, or more than 128 MiB.
+Pyodide or another browser-side WASM runtime covers the same isolation idea without a vendor, at the cost of building the execution API yourself.
+Microsandbox keeps execution on your own hardware with libkrun microVMs when the fleet must stay local.
+
+## Bottom line
+
+Recommended as a study in WASM-isolate design, and for self-hosting customers already holding license keys.
+Not for new hosted integrations: the shutdown banner says the hosted path is closing, and the pricing page has not caught up.
+
+## Changes
+
+- 2026-12-22 - Created.
+
+## See also
+
+- [E2B](../e2b/index.md) - the hosted microVM code-execution alternative in the same category.
+- [CubeSandbox](../cubesandbox/index.md) - self-hosted E2B-compatible execution when the hosted path closed.
+- [Microsandbox](../microsandbox/index.md) - local-first microVM execution without a vendor.
+- [Container Use](../container-use/index.md) - the other lifecycle cautionary column, archived after its train stopped.
+
+## References
+
+- https://riza.io/ - homepage: product claims, Hyperscout testimonial, scale language.
+- https://riza.io/pricing - tiers, limits table, SOC 2 and limitations FAQ, self-hosting mention.
+- https://riza.io/changelog - the changelog ending at self-hosted v0.6.0 (2026-08-04) and the remote MCP server.
+- https://docs.riza.io - docs root carrying the shutdown banner naming 2025-10-01.
+- https://docs.riza.io/interpreters/security.md - the WASM isolation guarantees.
+- https://docs.riza.io/getting-started/client-libraries.md - the Stainless-generated Python, Node.js, and Go SDKs.
+- https://docs.riza.io/self-hosting/quickstart.md - the rizaio/code-interpreter image and its license key requirement.
+- https://news.ycombinator.com/item?id=40159630 - the 24-point Show HN of 2024-04-25: founders, sqlc backstory, E2B thread.
+- https://news.ycombinator.com/item?id=40212741 - the 11-point repost of 2024-04-30.
+- https://api.github.com/orgs/riza-io/repos - the riza-io organization: SDK and dependency-fork repos only, no runtime repo.
+- https://api.github.com/repos/riza-io/riza-api-python - the Python SDK: Apache-2.0, quiet since 2025-08-27.

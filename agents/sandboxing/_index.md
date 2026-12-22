@@ -26,6 +26,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Fence](fence/index.md) - Tusk's container-free CLI wrapping any command or agent in sandbox-exec or bubblewrap, Landlock, and seccomp, one fence.json, deny-by-default network.
 - [FinShield](finshield/index.md) - Finogeeks' proprietary drop-in sandbox for existing agent CLIs across Windows, macOS, and Linux, OS-native enforcement with request-content inspection and a free Personal Edition.
 - [Flue](flue/index.md) - the Astro team's agent framework whose contribution is a three-tier sandbox taxonomy and durable execution.
+- [Freestyle](freestyle/index.md) - the hosted full-Linux-VM cloud for coding agents, memory-inclusive cloning and hibernation on its own bare metal, the category's strongest launch-day HN signal.
 - [Greywall](greywall/index.md) - the Fence fork that adds proxy-swapped credentials and an allow-by-default watch mode with a live dashboard, quiet since August 2026.
 - [Landrun](landrun/index.md) - the Landlock-only kernel CLI wrapper with the category's largest wrapper-class footprint and Ubuntu and Debian packages, v0.2.0 (November 2026) shipping the ABI 10 UDP restrictions as a breaking default.
 - [mantrap](mantrap/index.md) - the fail-closed Linux bubblewrap wrapper that refuses to run when enforcement is unavailable, MIT and pip-installable, young at 17 stars.
@@ -36,6 +37,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [OpenSandbox](opensandbox/index.md) - the Apache-2.0 general sandbox platform (SDKs, CLI, MCP, K8s runtimes) that grew on GitHub trend charts, not Hacker News.
 - [OpenShell](openshell/index.md) - NVIDIA's container-and-MicroVM runtime, donated to the CNCF as a Sandbox project, where declarative policy and inference-proxy keys make the boundary credible.
 - [Overalls](overalls/index.md) - Geoffrey Huntley's self-hosted platform of persistent Firecracker microVM dev machines, the renamed Weaving Loom, a research preview whose second announced launch date (12 November 2026) has passed without a release.
+- [Riza](riza/index.md) - the WASM-isolate code-execution API from the sqlc authors, its hosted surface carrying a 2025 shutdown banner while the pricing page stayed live.
 - [Sandstorm](sandstorm/index.md) - DeepLethe's fleet-scale sandbox lifecycle manager, pausing idle gVisor containers and Firecracker microVMs to disk and restoring them on demand, v0.6.0 (November 2026) making gVisor the default backend.
 - [Yolobox](yolobox/index.md) - the container wrapper that gives coding agents full sudo inside while the home directory stays unmounted, accidents fenced and attackers out of scope by its own docs.
 
@@ -71,3 +73,5 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-12-15 - Added CubePod.
 - 2026-12-20 - Added FinShield.
 - 2026-12-20 - Added mantrap.
+- 2026-12-22 - Added Freestyle.
+- 2026-12-22 - Added Riza.
