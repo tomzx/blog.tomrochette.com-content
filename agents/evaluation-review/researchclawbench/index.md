@@ -1,7 +1,7 @@
 ---
 title: ResearchClawBench
 created: 2026-10-28
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4]
 readability: 3
@@ -21,7 +21,7 @@ Made by the InternScience organization, MIT licensed for code and dataset, mirro
 
 ## Status
 
-Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-18 (the NAIStein leaderboard-results announcement, after the 2026-12-01 commits announcing the paper's acceptance at AAAI 2027), with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-12-18.
+Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-22 (the README's NAIStein link updated to the official NST website, after the 2026-12-18 NAIStein leaderboard-results announcement and the 2026-12-01 commits announcing the paper's acceptance at AAAI 2027), with the paper at v5 (2026-07-03) and the newest leaderboard news dated 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,8 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the paper re-confirmed at v5, the HN search re-confirmed at zero hits, and the 2026-12-18 push recorded: the README's news line adds NAIStein's community-submitted results for all 40 tasks (Solar Mini 4.5, average 27.13), below InnoClaw 2.0's 34.89, with the pace caution updated for the December announcements.
 
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the 2026-12-22 push recorded (the README's NAIStein link updated to the official NST website), and the NAIStein reference moved to that official NST site (fetched this run) with the earlier project page kept as a dated live citation.
+
 ## See also
 
 - [MLR-Bench](../mlr-bench/index.md) - the validated-judge counterpart scoring the full research arc
@@ -84,7 +86,8 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 ## References
 
 - https://github.com/InternScience/ResearchClawBench - repository and README: task design, two-stage pipeline, rubric modes, agent presets, leaderboard news (as of 2026-10-28; the news lines re-read 2026-12-18)
-- https://nais-kr.github.io/NAIStein/ - the NAIStein project site, an autonomous multi-agent system for science whose community-submitted results the 2026-12-18 news line adds
+- https://www.nst.re.kr/nais/contents.do?key=398 - NAIStein's official site at the National Science AI Research Center, the autonomous multi-agent system for science whose community-submitted results the 2026-12-18 news line adds (the README's link moved here on 2026-12-22)
+- https://nais-kr.github.io/NAIStein/ - the earlier NAIStein project page the note cited until the README's 2026-12-22 link update; still live as of 2026-12-23
 - https://arxiv.org/abs/2606.07591 - the paper (v5, 2026-07-03): 40 tasks, protocol, headline scores, failure-mode analysis
 - https://huggingface.co/datasets/InternScience/ResearchClawBench - the MIT dataset mirror: 57 rows, task schema, official-benchmark model leaderboard
 - https://internscience.github.io/ResearchClawBench-Home/ - the leaderboard site (a client-rendered shell to fetchers)
