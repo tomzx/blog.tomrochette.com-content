@@ -1,7 +1,7 @@
 ---
 title: Claudian
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, obsidian, agent-hosts]
 readability: 3
@@ -88,6 +88,8 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at 2.3.61 (December 16) with the manifest still reading 2.3.61 and minimum app version 1.13.0.
 
 - 2026-12-22 - Volatile re-verification on the pushed and released signals, recorded 2.3.63 (December 22, chat profiles with per-session effort, permission mode, and service tier, agents starting sessions with a profile, gated plugin-API profiles and session search, widget comparisons and calculators, zen drag-to-new-chat and alignment fixes, the fresh-install Claude model lineup, Bun standardization) and 2.3.62 (December 20, named foldable tab groups with tab-state marks and color-blind friendly colors, the open-note lookup prompt, DeepSeek timed Computer Use approvals, Antigravity and Codex session fixes, vite 8.4.4) above 2.3.61 as the latest, the manifest re-read at version 2.3.63 with the minimum app version unchanged at 1.13.0; the repository pushed December 22, 2026 (MIT, not archived).
+
+- 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at 2.3.63 (December 22).
 
 ## See also
 

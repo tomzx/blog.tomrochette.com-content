@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -76,6 +76,8 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-18 - Volatile re-verification on the released signal, recorded v0.3.3491 (December 17, the edge-drag copy scrolling in the Agent pane, whole-command review before Run or Insert, the delegated-task prompt preview, collapsed-sidebar right-click tab menus, the restore-layout default in first-run setup, the sidebar history refresh cut from 41 to 1 per tab switch at 40 tabs, the vertical-tab reorder crash, duplicate-tab, and Claude-plugin notification fixes, the wta.exe restart-block fix, and Settings translations for 66 languages) as the new latest release above v0.3.3301, published after that day's pass had fetched; the repository pushed December 18, 2026 (MIT, not archived).
 
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
+
+- 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
 
 ## See also
 

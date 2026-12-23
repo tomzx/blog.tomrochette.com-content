@@ -1,7 +1,7 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
@@ -92,6 +92,8 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
+
+- 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (Apache-2.0, not archived), the release train unchanged at 0.27.4 (December 9).
 
 ## See also
 

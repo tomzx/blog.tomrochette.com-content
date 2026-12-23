@@ -1,7 +1,7 @@
 ---
 title: VS Code + Copilot
 created: 2026-08-23
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, microsoft, github]
 readability: 3
@@ -120,6 +120,8 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-19 - Volatile re-verification on the pushed and released signals: recorded 1.151.1 (December 19) as the current stable above 1.151.0; microsoft/vscode pushed December 19, 2026 (MIT, not archived).
 
 - 2026-12-22 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 22, 2026 (MIT, not archived), the stable train unchanged at 1.151.1 (December 19).
+
+- 2026-12-23 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 23, 2026 (MIT, not archived), the stable train unchanged at 1.151.1 (December 19).
 
 ## See also
 

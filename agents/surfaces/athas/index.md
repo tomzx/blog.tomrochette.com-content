@@ -1,7 +1,7 @@
 ---
 title: Athas
 created: 2026-12-04
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
 readability: 3
@@ -92,6 +92,8 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - 2026-12-14 - Volatile re-verification on the released signal, recorded v0.21.2 (December 13, PR review with a Source Control diff viewer offering split and unified views, margin change bars, and expandable runs of unchanged lines) as the new latest release above v0.21.1, the repository pushed December 13 (AGPL-3.0, not archived).
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (13 answering 200, the six api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source), recorded v0.21.3 (December 14, the in-app update action with the notes in the What's New tab, background screenshot preparation, and the command-palette AI switch) as the new latest stable above v0.21.2; the release count re-read at 97 with 48 stable and open issues at 8, the home page counters re-read at 87 integrations and 40,749 downloads, and the pricing, docs, telemetry, agent-context, and enterprise pages and the 17-point Hacker News thread all standing; the repository pushed December 14 (AGPL-3.0, not archived).
 - 2026-12-20 - Rotation re-verification with every cited URL re-fetched live (all 200 this run, the api.github.com URLs answering the batched fetch directly): the release train unchanged at v0.21.3 (December 14) the newest stable, the repository pushed December 15 (AGPL-3.0, not archived), open issues re-read at 14 (up from 8 on December 15), the home page counters re-read at 87 integrations and 42,445 downloads (up from 40,749 on December 15), and the pricing page re-read with the Free, Pro $20, and Team Pro $40 ladder unchanged; the docs, telemetry, agent-context, enterprise pages, the HN thread, and the directory page all standing.
+
+- 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (AGPL-3.0, not archived), the release train unchanged at v0.21.3 (December 14).
 
 ## See also
 
