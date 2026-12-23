@@ -1,7 +1,7 @@
 ---
 title: Evo
 created: 2026-10-28
-updated: 2026-12-16
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, tree-search, gates, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Experiments run in local worktrees or on SSH hosts, Modal, E2B, Daytona, AWS, or
 
 ## Status
 
-Young and shipping: 1,487 stars, 115 forks, 38 open issues and pull requests, created 2026-04-05, last pushed 2026-11-17 (the Daytona SDK pinned below 1.0 so that execution backend keeps working, issue 114, the main branch's first commit since October 5), v0.8.0 the latest tag and PyPI release with the fix unreleased there, as of 2026-11-18.
+Young and shipping: 1,487 stars, 115 forks, 37 open issues and pull requests by the repository API as of 2026-12-23 (17 issues and 20 pull requests by the search API, against 38 on November 18), created 2026-04-05, last pushed 2026-11-17 (the Daytona SDK pinned below 1.0 so that execution backend keeps working, issue 114, the main branch's first commit since October 5), v0.8.0 the latest tag and PyPI release with the fix unreleased there, as of 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=evo-hq/evo&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,8 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-11-18 - Volatile re-verification: recorded the November 17 Daytona SDK cap fix (issue 114), the main branch's first commit since October 5, with v0.8.0 still the latest tag and PyPI release and the fix unreleased there.
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
+
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts restated (37 by the repository API, 17 issues and 20 pull requests by the search API, against 38 on November 18).
 
 ## See also
 

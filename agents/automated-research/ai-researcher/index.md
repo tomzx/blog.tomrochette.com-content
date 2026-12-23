@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -23,10 +23,10 @@ The GitHub description points to novix.science/chat as the production-ready vers
 
 ## Status
 
-Reopened after thirteen dormant months: 5,802 stars and 725 forks as of 2026-10-11, created 2025-03-11, last pushed 2026-12-22, as of 2026-12-22.
+Reopened after thirteen dormant months: 5,802 stars and 725 forks as of 2026-10-11, created 2025-03-11, last pushed 2026-12-23, as of 2026-12-23.
 The November 23 merge was the first commit on main since October 16, 2025, and it is maintenance rather than research: a collaborator who maintains the project's Docker image merged a pull request that restores the agent and benchmark imports, makes the writing templates work on Windows, fixes terminal output and the Docker defaults, and removes hardcoded credentials from the source, the examples, and the README, where an OpenAI key sat in plain text.
 Development resumed in earnest on December 18-19, 2026: pull request #104 added the MIT license file, a CI baseline, and repository hygiene, #105 fixed agent handoffs, command timeouts, and WebUI run state, and the repository's first GitHub release, v0.2.5, published on December 19 with TCP server flags unified, a search quality-gate, and completion guards.
-The reopening continues: #107 (December 21) modernizes dependencies and adds multi-provider LLM routing, #108 keeps the README News concise at release granularity, and #109 (December 22) adds multi-provider web and academic search fallback.
+The reopening continues: #107 (December 21) modernizes dependencies and adds multi-provider LLM routing, #108 keeps the README News concise at release granularity, and #109 (December 22) adds multi-provider web and academic search fallback, and #113 (December 23) adds native research execution and hardens the Docker lifecycle.
 A responsible-disclosure report of that key had been open since March 14, 2026, and the November 23 cleanup says revocation remains tracked in that still-open report, as of 2026-11-24.
 No relevant Hacker News threads surfaced in this run's search; the footprint is GitHub-native, with a Trendshift badge and Slack and Discord communities.
 
@@ -78,6 +78,8 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with main quiet since the November 23 maintenance merge and the README's two-level input and core-capability sections unchanged.
 - 2026-12-19 - Volatile re-verification turned a material reopening: recorded the December 18-19 wave (pull request #104's MIT license file, CI baseline, and repository hygiene, #105's agent-handoff, command-timeout, and WebUI run-state fixes, and the v0.2.5 release published December 19, the repository's first), retired the no-license caution, and moved the status from research-dormant to reopened; every cited URL re-fetched.
 - 2026-12-22 - Volatile re-verification: recorded the December 21-22 continuation (#107's dependency modernization and multi-provider LLM routing, #108's README News trimming, and #109's multi-provider web and academic search fallback), and the push date moved to December 22.
+
+- 2026-12-23 - Volatile re-verification: recorded #113's native research execution and Docker-lifecycle hardening (December 23) beside the recorded December 21-22 continuation, and moved the push date to December 23.
 
 ## See also
 

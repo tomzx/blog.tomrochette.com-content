@@ -1,7 +1,7 @@
 ---
 title: K-Dense BYOK
 created: 2026-12-05
-updated: 2026-12-16
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, research-workbench, provenance-log]
 readability: 3
@@ -26,7 +26,7 @@ The same vendor sells K-Dense Web, Faraday, and K-Dense Enterprise beside this f
 
 ## Status
 
-Active but quiet for seven weeks: 1,500 stars and 200 forks as of 2026-12-05, created 2026-03-19, last pushed 2026-10-16 with a dependency upgrade after an October 4 batch that added a verifier agent and research references and delegation in the composer, 18 open issues and pull requests by the repository API (14 issues and 4 pull requests by the search API, as of 2026-12-07), and a release train of 78 releases from v0.1.0 (March 20, 2026) to v0.15.0 (October 1), the latest, with notes generated from the release configuration.
+Active but quiet for nine weeks: 1,500 stars and 200 forks as of 2026-12-05, created 2026-03-19, last pushed 2026-10-16 with a dependency upgrade after an October 4 batch that added a verifier agent and research references and delegation in the composer, 19 open issues and pull requests by the repository API (14 issues and 5 pull requests by the search API, against 18 on 2026-12-07, as of 2026-12-23), and a release train of 78 releases from v0.1.0 (March 20, 2026) to v0.15.0 (October 1), the latest, with notes generated from the release configuration.
 The README labels the app beta, and one author holds nearly all the commits: timothykassis at 456 among six contributors.
 The footprint is the maker's own: zero Hacker News stories on three Algolia searches (the two-point stories under the vendor's name link its blog posts, not the repository), and a web search on 2026-12-05 returned Timothy Kassis's LinkedIn and X posts and one directory page.
 The paper (arXiv 2610.00074, submitted 2026-09-04, by Brueckner, Patel, He, and Kassis) and both benchmark readings come from the vendor's own team.
@@ -74,6 +74,8 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the October 16 dependency upgrade, and the open count restated as 18 issues and pull requests by the repository API (14 issues and 4 pull requests), and the provenance doc added as the source of the current, stale, and unverified file states.
 - 2026-12-16 - Rotation re-verification: status unchanged (the repository still quiet since the October 16 dependency upgrade, v0.15.0 still the latest release); every cited URL re-fetched, all live.
+
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts restated (19 by the repository API, 14 issues and 5 pull requests by the search API, against 18 on 2026-12-07).
 
 ## See also
 

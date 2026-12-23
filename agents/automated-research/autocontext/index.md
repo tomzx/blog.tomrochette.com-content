@@ -1,7 +1,7 @@
 ---
 title: AutoContext
 created: 2026-10-14
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, context-bundles, eval-gated-promotion, open-source]
 readability: 3
@@ -23,7 +23,7 @@ The `train` surface closes the loop's second leg: it distills verifier-scored tr
 
 ## Status
 
-Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, 2026-12-02, 2026-12-09, and 2026-12-16 pushed_at movements are side-branch work per the 2026-11-07 ruling, the newest dependabot branch create-and-delete churn beside pull-request and issue-comment events), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-12-18.
+Active and early: 1,309 stars, 115 forks, five contributors, created 2026-02-11, last push 2026-11-07 on the main branch, quiet since (the 2026-11-18, 2026-11-25, 2026-12-02, 2026-12-09, 2026-12-16, and 2026-12-23 pushed_at movements are side-branch work per the 2026-11-07 ruling, the newest pull-request and issue-comment events again with no commit behind them), with the November 3-7 milestone-numbered CPU wave running through milestone 20 (milestone 15's measured CPU outcomes, verified CPU checkpoint editing with a weight-reproduction contract and reproduction reports, and adaptive CPU search under Linux resource acceptance; then milestone 18's generated CPU joint controls and measured campaign, milestone 19's budget-limited CPU search landscapes with regression coverage balanced across six CI shards, and milestone 20's CPU search robustness campaign), following the October 23-26 security and dependency wave (patched Zod 4 collection validation, body-parser compressed-body handling, fast-uri, a protected OOM supervisor for the Docker release blocker, and the Pi extension consuming the published Zod-safe runtime), as of 2026-12-23.
 Jay Scambler wrote 2,231 of the repository's 2,303 commits, and Grey Haven markets itself as an applied AI venture studio.
 The train is live: 35 PyPI releases through 0.18.0 (2026-09-16) and 47 npm versions through 0.19.1 (2026-10-26), with the docs site's changelog last updated 2026-08-26.
 
@@ -78,6 +78,8 @@ Not for anyone expecting independently verified performance claims, and not as a
 - 2026-12-11 - Volatile re-verification: the 2026-12-09 pushed_at movement read through the events API as dependabot branch create-and-delete churn beside one pull-request event pair, no default-branch commit since November 7, side-branch work per the standing rule; status otherwise unchanged.
 - 2026-12-16 - Volatile re-verification: the 2026-12-16 pushed_at read through the events API as pull-request and issue-comment events with no commit behind them (main's commit list since November 8 still empty), side-branch work per the standing rule; status otherwise unchanged.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, with main still quiet since the November 7 merge and the pushed_at movements through 2026-12-16 all side-branch work, PyPI still at 0.18.0 with the README's 0.19.1 pin still unresolvable, npm still at 0.19.1 with 47 versions, the commit split re-read at 2,231 of 2,303, and the lone Hacker News story still at two points with zero comments.
+
+- 2026-12-23 - Volatile re-verification: the 2026-12-23 pushed_at read through the events API as pull-request and issue-comment events with no commit behind them, main still quiet since the November 7 merge; no other drift.
 
 ## See also
 
