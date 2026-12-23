@@ -1,7 +1,7 @@
 ---
 title: Valen
 created: 2026-10-13
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, decision-model, open-weights, multimodal]
 readability: 3
@@ -102,6 +102,7 @@ Not for production routing without independent evaluation, or for anyone needing
 - 2026-12-16 - Volatile re-verification after the pushed-date move to 2026-12-15: README commits adding the Valen-Decision-1.5 technical report links (arXiv 2612.19976, listed on Hugging Face Daily Papers, its changelog entry dated 2026-12-12), a Papers with Code leaderboard badge served from the paperswithcode.co domain (not the canonical paperswithcode.com), and an Open Skydive cross-link, with a 2026-12-12 prior-work credit on block-bidirectional attention carried in the same push; no release past v0.4.2, forks re-read at 91, and the Decision Index's 2026-12-12 regeneration re-read still serving with every Valen figure unchanged; fetched and re-cited.
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-18 (no release past v0.4.2): docs commits removing the obsolete logo prompts and archived previews and updating the naming to Valen-Decision-1.5.
 - 2026-12-20 - Volatile re-verification after the pushed-date move to 2026-12-19 (no release past v0.4.2): one commit, evaluate.py gaining support for published Hugging Face releases in its JevBench tooling (2026-12-19, unreleased).
+- 2026-12-23 - Volatile re-verification after the pushed-date move to 2026-12-23 (no release past v0.4.2): the vLLM serving compatibility fix supporting vLLM v0.35.0+ alongside v0.33.0 with classify requests kept on Valen routes and both vLLM runners exercised (#55, merged 2026-12-23, unreleased), past the 2026-12-20 docs commit adding Papers with Code badges for the v1.5 checkpoints.
 
 ## See also
 
@@ -113,7 +114,7 @@ Not for production routing without independent evaluation, or for anyone needing
 
 ## References
 
-- https://github.com/Valen-Team/Valen - repository (moved from Liuziyu77/Valen in early November 2026), Apache-2.0 license, stars, push activity, and the training-and-eval structure as of 2026-11-15 (pushed 2026-12-15 on README commits adding the technical-report links, badge, and cross-link; GitHub API re-fetched 2026-12-02, 2026-12-12, and 2026-12-16)
+- https://github.com/Valen-Team/Valen - repository (moved from Liuziyu77/Valen in early November 2026), Apache-2.0 license, stars, push activity, and the training-and-eval structure as of 2026-11-15 (pushed 2026-12-15 on README commits adding the technical-report links, badge, and cross-link; GitHub API re-fetched 2026-12-02, 2026-12-12, and 2026-12-16; re-fetched 2026-12-23 with the pushed date at 2026-12-23 on the vLLM v0.35.0 compatibility merge)
 - https://github.com/Valen-Team/Valen/releases - the v0.3.0 release notes (2026-10-28): the CHANGELOG and release process, the SDK publications, and the pinned gguf-runtime-v0.1.0 packaging (re-fetched 2026-11-05), the v0.4.0 release notes (2026-11-10): the Valen-Decision-1.5 generation in five sizes with per-size ONNX and GGUF repositories (re-fetched 2026-11-11), the v0.4.1 release notes (2026-11-14): the per-size GGUF files replaced with F32/Q8_0-plus-vision and MANIFEST.json manifests, the gguf-runtime patch, the ONNX cuda-fp16 and web-portable variants, and the fine-tune inheritance fix (#49) (fetched 2026-11-15), and the v0.4.2 release notes (2026-11-15): merge_checkpoint.py exporting LoRA fine-tunes of 1.5 models with the grounding head and package-version manifest (fetched 2026-11-15)
 - https://valen-team.github.io/news/valen-decision-1.5/ - the Valen-Decision-1.5 release post (2026-11-09): the five sizes, the bbox question type, the block-structured attention note, and the quoted Decision Index vision-track readings for the 27B (fetched 2026-11-14)
 - https://arxiv.org/abs/2612.19976 - the Valen-Decision-1.5 Technical Report (fetched 2026-12-16): the family's first arXiv paper, its README changelog entry dated 2026-12-12, linked beside the Hugging Face Daily Papers listing and a Papers with Code badge served from paperswithcode.co
