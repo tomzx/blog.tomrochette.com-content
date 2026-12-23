@@ -1,7 +1,7 @@
 ---
 title: Addy Osmani
 created: 2026-09-02
-updated: 2026-12-16
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, enterprise, agentic-engineering, engineering-leadership]
 readability: 3
@@ -24,9 +24,10 @@ He packages that argument into artifacts teams can adopt: his site now leads wit
 
 ## Status
 
-Active and high-reach as of 2026-12-16, and newly a frontier-lab insider: after leaving Google in 2026, he joined Anthropic as a Member of Technical Staff on the Claude Code team, per his own site.
+Active and high-reach as of 2026-12-23, and newly a frontier-lab insider: after leaving Google in 2026, he joined Anthropic as a Member of Technical Staff on the Claude Code team, per his own site.
 "21 Lessons From 14 Years at Google" (2026-01-03) reached 1,678 points on Hacker News, "Agent Skills" 376 points, and "The next two years of software engineering" (2026-01-11) 328 points.
-His most recent essay is "Agentic Verification" (2026-10-14, on his Substack), which moves the same argument from review into verification: the bottleneck has shifted from writing code to knowing it is correct, agents make the checks that used to be expensive (tests, benchmarks, specs, end-to-end runs) cheap enough to build into the loop, and a person still owns the ship decision, now reviewing evidence rather than diffs.
+His most recent essay is "Testing for coding agents" (2026-12-20, on his Substack), which carries the verification argument into the delegation decision itself: the most effective way to improve agent performance is to give agents a way to check their work, because without an automated validation loop they stall on code that merely looks correct, and the more validation you can run, the more work you can hand over at once.
+Before it came "Agentic Verification" (2026-10-14, on his Substack), which moves the same argument from review into verification: the bottleneck has shifted from writing code to knowing it is correct, agents make the checks that used to be expensive (tests, benchmarks, specs, end-to-end runs) cheap enough to build into the loop, and a person still owns the ship decision, now reviewing evidence rather than diffs.
 On 2026-10-15 he co-authored Anthropic's engineering post "How the Claude Code team does code review" (claude.dev, with Morgan Westlee Lunt and Qing Wang), which runs the same argument inside his employer's own process: most reading moved to agents, human approval scaled by a risk tier the change sets, and past incidents recycled as a daily eval set for the reviewer.
 Before it came "The Code Nobody Reads" (2026-09-28), which revises his own two-year-old advice to review every line: he argues line-by-line reading is going away for most code, and that the trust reading used to provide must come from independent checks around an untrusted author.
 Before that came "Brownfield Agentic Engineering" (2026-09-14), on running agents in codebases older than the team, still his latest on the personal blog.
@@ -84,6 +85,7 @@ Not for readers wanting frontier research depth or a terminal-level tool feed.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and all live, and no claim moved; the Substack archive still leads with "Agentic Verification" (2026-10-14), the personal blog still leads with "Brownfield Agentic Engineering" (2026-09-14), the site still states Member of Technical Staff at Anthropic working on Claude Code, and the agent-skills repository stays active (pushed 2026-11-18).
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched and all live, and no claim moved; the Substack archive still leads with "Agentic Verification" (2026-10-14), the personal blog still leads with "Brownfield Agentic Engineering", the site still states Member of Technical Staff at Anthropic working on Claude Code, and the agent-skills repository stays active (pushed 2026-12-03).
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and all live, and no claim moved; the Substack archive still leads with "Agentic Verification" (2026-10-14), the personal blog still leads with "Brownfield Agentic Engineering" (2026-09-14), the site still states Member of Technical Staff at Anthropic working on Claude Code, and the agent-skills repository's newest push remains 2026-12-03.
+- 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: his newest essay is "Testing for coding agents" (2026-12-20, on his Substack), which argues agents improve most when given automated validation to self-correct, with "Agentic Verification" (2026-10-14) now the piece before it; the agent-skills repository stays active (pushed 2026-12-22), the site still states Member of Technical Staff at Anthropic working on Claude Code, and the personal blog still leads with "Brownfield Agentic Engineering" (2026-09-14) (new essay URL, site, blog index, and repository fetched this run).
 
 ## See also
 
@@ -98,6 +100,7 @@ Not for readers wanting frontier research depth or a terminal-level tool feed.
 - https://addyo.substack.com/archive - the Substack archive grounding his newest essays, including "The Code Nobody Reads" (2026-09-28)
 - https://addyo.substack.com/p/the-code-nobody-reads - the essay revising his review-every-line advice into a trust-shifted account of review
 - https://addyo.substack.com/p/agentic-verification - the essay carrying that shift into agent-run verification loops (2026-10-14)
+- https://addyo.substack.com/p/testing-for-coding-agents - the 2026-12-20 essay carrying the verification argument into delegation: agents self-correct only when given automated checks to run
 - https://addyosmani.com/bio/ - role history: Chrome developer experience, Gemini developer experience, Director at Google Cloud AI
 - https://addyosmani.com/blog/agent-skills/ - the "Agent Skills" essay and its verification-discipline thesis
 - https://addyosmani.com/blog/next-two-years/ - his 2026 view of where software engineering is headed

@@ -1,7 +1,7 @@
 ---
 title: Peter Steinberger
 created: 2026-09-24
-updated: 2026-12-14
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, openclaw, developer-tools, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ The audience is builders: his Claude Code Anonymous meetups spread to at least s
 
 Active, but the venue shifted in 2026.
 The blog published more than thirty posts between June and December 2025, then one in 2026, the February 14 OpenAI announcement, which drew a 1,449-point Hacker News thread (1,131 comments as of 2026-09-24, 1,088 as of 2026-12-05 as dead comments fall out), and in 2026 the site moved to the steipete.md domain, with steipete.me now redirecting every page.
-He had 53.8k GitHub followers as of 2026-12-05, a TED 2026 talk on OpenClaw, and a Pragmatic Engineer feature in his recognition list.
+He had 53.9k GitHub followers as of 2026-12-23, a TED 2026 talk on OpenClaw, and a Pragmatic Engineer feature in his recognition list.
 OpenClaw keeps shipping without his daily hand, and the section's note tracks its releases and its 2026 provider-restriction saga.
 
 ## Strengths
@@ -73,6 +73,7 @@ Not for neutral analysis or anyone allergic to hype; his incentives follow his p
 - 2026-11-14 - Rotation re-verification: the blog moved its domain to steipete.md (steipete.me now 307-redirects every page), so the definition, Status, Top 5, and References moved to the canonical domain; the 1,449-point announcement thread re-grounded through its direct Algolia item after the loose steipete story query stopped surfacing it; followers refreshed to 53.6k and CodexBar confirmed active (pushed 2026-11-14), all fetched this run.
 - 2026-12-05 - Rotation re-verification, every cited URL re-fetched and live: the archive still shows one 2026 post (the February 14 OpenAI announcement) after 37 posts from June to December 2025, the announcement thread holds at 1,449 points with 1,088 comments, followers moved to 53.8k, CodexBar remains active (pushed 2026-12-05), and the six meetup cities and the "not what you sell" rule were re-read on the Claude Code Anonymous page.
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: the archive still shows one 2026 post (the February 14 OpenAI announcement), the announcement thread holds at 1,449 points with 1,088 comments, followers hold at 53.8k, and CodexBar remains active (pushed 2026-12-14).
+- 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: the archive still shows one 2026 post (the February 14 OpenAI announcement), the announcement thread holds at 1,449 points with 1,088 comments, followers moved to 53.9k, and CodexBar remains active (pushed 2026-12-23).
 
 ## See also
 
