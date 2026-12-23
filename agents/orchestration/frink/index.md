@@ -1,7 +1,7 @@
 ---
 title: Frink
 created: 2026-10-21
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, workflows, desktop, triggers]
 readability: 3
@@ -82,6 +82,7 @@ Not for headless or server-side automation, and not for anyone who needs a track
 - 2026-11-21 - Rotation re-verification with a site finding: frink.dev and its pricing page serve a Vercel DEPLOYMENT_DISABLED 402 while the repository stays active (pushes through 2026-11-20, 0.4.0 still the latest release), recorded in Status, Cautions, and Pricing with the dead-site wall on the two frink.dev references.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, 0.4.0 still the latest release; main's unreleased batch recorded (Claude chats and terminal sessions messaging each other, hands-free voice conversations with any agent).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; frink.dev and its pricing page still dark (Vercel 402 DEPLOYMENT_DISABLED), pushes through 2026-12-04, 0.4.0 still the latest release.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); frink.dev and its pricing page still dark (Vercel 402 DEPLOYMENT_DISABLED), pushes through 2026-12-22 on the default branch with the repository pushed 2026-12-23, and 0.4.0 still the latest release.
 
 ## See also
 
@@ -94,8 +95,8 @@ Not for headless or server-side automation, and not for anyone who needs a track
 ## References
 
 - https://github.com/benord-labs/frink - repository, feature table, supported agents, license, and install builds
-- https://frink.dev/ - product page, download surfaces, and the no-account positioning (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-13 re-fetch <!-- preflight-allow: https://frink.dev/ -->
-- https://frink.dev/pricing - free, every feature, no account, no card (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-13 re-fetch <!-- preflight-allow: https://frink.dev/pricing -->
+- https://frink.dev/ - product page, download surfaces, and the no-account positioning (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-23 re-fetch <!-- preflight-allow: https://frink.dev/ -->
+- https://frink.dev/pricing - free, every feature, no account, no card (as of 2026-10-21); Vercel 402 DEPLOYMENT_DISABLED on re-fetch 2026-11-21; still dark on the 2026-12-23 re-fetch <!-- preflight-allow: https://frink.dev/pricing -->
 - https://api.github.com/repos/benord-labs/frink - stars, forks, dates, license, and language (as of 2026-10-21)
 - https://api.github.com/repos/benord-labs/frink/releases - the 0.2.0, 0.3.0, and 0.4.0 release train
 - https://raw.githubusercontent.com/benord-labs/frink/main/user-docs/flows.md - flow anatomy, the one-trigger rule, and the Claude/OpenAI limitation

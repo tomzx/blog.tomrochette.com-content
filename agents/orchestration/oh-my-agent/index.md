@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -39,6 +39,7 @@ Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not pl
 As of 2026-12-19 the CLI line stands at cli-v27.6.1 (2026-12-19) and the web line at web-v18.5.1 (2026-12-19), the two trains having run past the cli-v27.3.0 and web-v18.3.0 pair recorded here, per the GitHub releases feed.
 As of 2026-12-20 the CLI line stands at cli-v27.7.1 (2026-12-20) after cli-v27.7.0 (2026-12-19), and the web line at web-v18.6.0 (2026-12-19), per the GitHub releases feed.
 As of 2026-12-22 the CLI line stands at cli-v27.10.5 (2026-12-22) and the web line at web-v18.9.4 (2026-12-22), both trains having run past the cli-v27.7.1 and web-v18.6.0 pair recorded here, per the GitHub releases feed.
+As of 2026-12-23 the CLI line stands at cli-v28.0.9 (2026-12-23), the v28 train having opened with cli-v28.0.6 through cli-v28.0.8 the same day past the cli-v27.10.5 recorded here, with the web line still at web-v18.9.4 (2026-12-22), per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
@@ -98,6 +99,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-17 - Recorded the CLI line at cli-v27.3.0 (2026-12-17) past cli-v27.2.0 and the web line at web-v18.3.0 (2026-12-17), two web majors past the v16 line last recorded.
 - 2026-12-20 - Recorded the license at the MIT + NO CLAUDE License (MITNC-1.0) the LICENSE file states (the MIT grant with Anthropic, PBC, and its affiliates as excluded parties, which GitHub cannot assert), the trains at cli-v27.7.1 (2026-12-20) and web-v18.6.0 (2026-12-19), and every cited URL re-fetched and live.
 - 2026-12-22 - Volatile refresh: recorded the CLI line at cli-v27.10.5 and the web line at web-v18.9.4 (both 2026-12-22).
+- 2026-12-23 - Volatile refresh: recorded the CLI line at cli-v28.0.9 (2026-12-23), the web line unchanged at web-v18.9.4.
 
 ## See also
 

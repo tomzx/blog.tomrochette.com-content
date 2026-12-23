@@ -1,7 +1,7 @@
 ---
 title: termio
 created: 2026-11-01
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, tmux-alternative, ssh]
 readability: 3
@@ -28,6 +28,7 @@ By the termio-sh org, repository created 2026-05-23, MIT licensed, site at termi
 Active and fast: 751 stars, 63 forks, and 37 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-19 (main's newest commits, landing-page lint chores; repository-level pushes through 2026-11-23 on other branches), with 100-plus releases and v0.77.0 out on 2026-11-19 (every diff drawn with the @pierre/diffs renderer) after v0.76.0 on 2026-11-18 (Excalidraw drawing previews and a Settings rebuild around theme tiles) after v0.75.0 on 2026-11-16 (panes opening as cards) after v0.74.0 on 2026-11-15, which followed v0.72.0 on 2026-11-11 and v0.71.1 the same day, after v0.71.0 on 2026-11-02 and v0.70.0 and v0.70.1 the same day, after v0.69.0 (2026-10-31), which had matched the Homebrew cask the same day.
 As of 2026-12-13 the latest release is v0.85.0 (2026-12-12, the file editor no longer copying the terminal character spacing into its buffer), the fast train having run past the v0.84.0 last recorded here, per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-19 with v0.85.0 (2026-12-12) still the latest release (GitHub API).
+As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-19 (side branches) and v0.85.0 (2026-12-12) still the latest release (GitHub API).
 
 As of 2026-12-07 the latest release is v0.78.0 (2026-12-07, with a macOS download and changes led by landing-site lint and formatting under Oxlint and Oxfmt).
 As of 2026-12-12 the latest release is v0.84.0 (2026-12-11, interface polish: the light selected tab edge sharpened and the scroller gap closed), the fast train having run past the v0.78.0 last recorded here, per the GitHub releases feed.
@@ -82,6 +83,7 @@ Not for Windows or Linux desktop users, and not for anyone needing diff review s
 
 - 2026-12-12 - Volatile refresh: recorded the train at v0.84.0 (2026-12-11).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.85.0 (2026-12-12, the file editor keeping its own character spacing).
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-19 and v0.85.0 (2026-12-12) still the latest release.
 
 ## See also
 

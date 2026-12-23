@@ -1,7 +1,7 @@
 ---
 title: Squad
 created: 2026-09-29
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, copilot]
 readability: 3
@@ -29,6 +29,7 @@ The 1.0.0 wave caps the alpha period: the README no longer carries the alpha bad
 Traction is concentrated: npm recorded 11,413 downloads of `@bradygaster/squad-cli` in the month ending 2026-11-15 (npm downloads API, fetched 2026-11-16), down from 13,000 in the window ending 2026-10-26 and 14,360 in the window ending 2026-10-09, with 3,020 in the week ending 2026-11-15.
   As of 2026-12-15 the week ending 2026-12-13 reads 3,342 downloads (npm downloads API), the default branch pushed 2026-12-04 with v2.0.0 (2026-11-19) still the latest release.
   As of 2026-12-20 the repository reads pushed 2026-12-17 with main's head commit 2026-12-04 (side branches) with v2.0.0 (2026-11-19) still the latest release (GitHub API).
+  As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-23 and v2.0.0 (2026-11-19) still the latest release (GitHub API).
 Independent discussion is nearly absent: the largest HN thread I found has 2 points, so the footprint is GitHub plus npm alone, which is itself a signal.
 
 <picture>
@@ -80,6 +81,7 @@ Not for teams on other agent runtimes, or anyone who needs a stable, community-v
 - 2026-11-21 - Volatile refresh: recorded v2.0.0 going stable (2026-11-19, Fact Checker auto-scaffold, approve-once permission contract for Copilot CLI v1.0.54+).
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-07, repo-level, after the 2026-11-25 verification, not archived); the record stands unchanged, v2.0.0 still the latest release.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the npm week ending 2026-12-13 reads 3,342 downloads, v2.0.0 (2026-11-19) still the latest release with the default branch pushed 2026-12-04.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository and main both pushed 2026-12-23 with v2.0.0 (2026-11-19) still the latest release.
 
 ## See also
 

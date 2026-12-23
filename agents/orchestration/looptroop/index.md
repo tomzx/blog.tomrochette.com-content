@@ -1,7 +1,7 @@
 ---
 title: LoopTroop
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, planning, worktrees, opencode]
 readability: 3
@@ -34,6 +34,7 @@ Active and early: about 162 stars and 14 forks as of 2026-10-15, created 2026-03
 The documentation is unusually complete for an alpha, but the project's own status page calls it "early alpha software" with bugs still likely, and it lists two configured constraints: councils of 2 to 10 models, and one active ticket per project in the execution band.
 **A repo-scale orchestrator that can only run one ticket at a time per project is betting that depth beats throughput, which is the opposite of the parallel-session tools beside it.**
 As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v0.6.5 (2026-11-24) still the latest release (GitHub API).
+As of 2026-12-23 the repository reads pushed 2026-12-22 with main's head commit 2026-12-22 (side branches) with v0.6.5 (2026-11-24) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -81,6 +82,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with main pushed 2026-12-07.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with main pushed 2026-12-14.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with the default branch pushed 2026-12-13.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 (main's head commit 2026-12-22) with v0.6.5 (2026-11-24) still the latest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -35,6 +35,7 @@ As of 2026-12-12 the line stands at v0.1.92 (2026-12-11, bug fixes: a stale page
 As of 2026-12-19 the line stands at v0.1.104 (2026-12-18) past v0.1.102 and v0.1.103 (both 2026-12-18), per the GitHub releases feed.
 As of 2026-12-20 the line stands at v0.1.107 (2026-12-19), having run past the v0.1.104 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v0.1.110 (2026-12-21), per the GitHub releases feed.
+As of 2026-12-23 the line stands at v0.1.113 (2026-12-22) past v0.1.110 through v0.1.112, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
@@ -103,6 +104,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-17 - Recorded the v0.1.101 release (2026-12-17) past v0.1.99 and v0.1.100 (both 2026-12-16).
 - 2026-12-20 - Volatile refresh: recorded the v0.1.107 release (2026-12-19).
 - 2026-12-22 - Volatile refresh: recorded v0.1.110 (2026-12-21).
+- 2026-12-23 - Volatile refresh: recorded the line at v0.1.113 (2026-12-22).
 
 ## See also
 

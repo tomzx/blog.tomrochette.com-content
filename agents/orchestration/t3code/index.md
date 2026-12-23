@@ -1,7 +1,7 @@
 ---
 title: T3 Code
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile-client, control-surface]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-11-27 the newest stable is v0.1.13 (2026-11-26, 401 changes from 52 c
 As of 2026-12-09 T3 Code's release line stands at v0.1.15 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-19 the newest stable is v0.1.17 (2026-12-19), with a v0.1.18-nightly line riding and the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with v0.1.17 (2026-12-19) still the newest stable and the v0.1.18-nightly line riding (GitHub API), per the GitHub releases feed.
+As of 2026-12-23 main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newest stable and the v0.1.18-nightly line riding (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&legend=top-left" />
@@ -85,6 +86,7 @@ Not for teams needing audited remote access today, and not for anyone who wants 
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); recorded v0.1.13 (2026-11-26) as the newest stable after v0.1.12.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.1.15 (2026-12-08).
 - 2026-12-13 - Volatile refresh: recorded v0.1.16 (2026-12-12, thread groups and thread windows in beta) as the newest stable.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newest stable.
 
 ## See also
 

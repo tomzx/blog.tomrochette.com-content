@@ -1,7 +1,7 @@
 ---
 title: Vibe Kanban
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, git-worktrees, open-source]
 readability: 3
@@ -33,6 +33,7 @@ On 2026-09-19 the community committed a version bump to 0.1.45 and published a p
 **The stalemate ended 2026-11-15: the community published v0.1.46, the project's first post-shutdown stable release, from the timestamped tag v0.1.46.1794744340, bundling the ACP-registry agent installs, the model-reasoning-mode-permission controls over ACP, the restored Copilot sign-in, and the session-replay and IME fixes, with three first-time contributors in the batch, and npm now serves 0.1.46 as latest (GitHub releases, npm registry, as of 2026-11-16), while the tracker stands at 544 open issues and pull requests.**
 
 As of 2026-12-07 the latest release is v0.1.48 (2026-12-05, fixing three critical, one high, and one medium security issue in the local app, starting with an OAuth callback page XSS).
+As of 2026-12-23 the repository reads pushed 2026-12-05 with v0.1.48 (2026-12-05) still the latest release (GitHub API), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=BloopAI/vibe-kanban&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=BloopAI/vibe-kanban&type=date&legend=top-left" />
@@ -93,6 +94,7 @@ My disagreeable claim: bloop's failure is evidence that this orchestration layer
 - 2026-11-29 - Recorded v0.1.47 (2026-11-29, the community security release fixing local-API DNS rebinding GHSA-6x2m-grfc-8m6f and unsigned relayed requests GHSA-rrhv-24wq-6q5j) as the second post-shutdown release.
 - 2026-12-07 - Volatile refresh: recorded Vibe Kanban advancing to v0.1.48 (2026-12-05, three critical, one high, and one medium security fixes, starting with an OAuth callback page XSS).
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.1.48.1796459290 (2026-12-05) still the latest release with the default branch pushed 2026-12-05, no factual drift..
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-05 with v0.1.48 (2026-12-05) still the latest release, no factual drift.
 
 ## See also
 

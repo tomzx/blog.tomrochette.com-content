@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-09 Superset's release line stands at desktop-v2.0.16 (2026-12-08),
 As of 2026-12-19 the newest desktop release is desktop-v2.0.21 (2026-12-18) past desktop-v2.0.20 (2026-12-18), with the CLI line's v2.0.21 tag published as a prerelease, per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with desktop-v2.0.21 (2026-12-18) still the newest desktop release and the CLI line's v2.0.21 tag published as a prerelease (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 desktop-v2.0.22 (2026-12-21) is the newest desktop release past desktop-v2.0.21 (2026-12-18), with the CLI line's v2.0.22 tag published as a prerelease the same day, per the GitHub releases feed.
+As of 2026-12-23 the newest desktop release is desktop-v2.0.23 (2026-12-22), with cli-v2.0.23 riding the CLI line as a prerelease, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ParadevAI/Paradev&type=date&theme=dark&legend=top-left" />
@@ -128,6 +129,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-16 - Recorded the desktop-v2.0.18 release (2026-12-16) past desktop-v2.0.15, with the CLI line's v2.0.17 and v2.0.18 tags published as prereleases.
 - 2026-12-17 - Recorded the desktop-v2.0.19 release (2026-12-16) past desktop-v2.0.18, with the CLI line's v2.0.19 tag published as a prerelease.
 - 2026-12-22 - Volatile refresh: recorded desktop-v2.0.22 (2026-12-21) past desktop-v2.0.21 (2026-12-18).
+- 2026-12-23 - Volatile refresh: recorded the desktop line at desktop-v2.0.23 (2026-12-22), cli-v2.0.23 riding as a prerelease.
 
 ## See also
 

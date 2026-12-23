@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -40,6 +40,7 @@ As of 2026-12-09 Sim's release line stands at v0.9.76 (2026-12-09), per the GitH
 As of 2026-12-19 the train stands at v0.9.85 (2026-12-18) past v0.9.84 (2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-18 (side branches) with v0.9.85 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v0.9.88 (2026-12-22) after v0.9.87 (2026-12-21) and v0.9.86 (2026-12-20), per the GitHub releases feed.
+As of 2026-12-23 the train stands at v0.9.90 (2026-12-23) past v0.9.88 and v0.9.89, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&theme=dark&legend=top-left" />
@@ -126,6 +127,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-17 - Recorded the v0.9.82 release (2026-12-17).
 - 2026-12-18 - Recorded the v0.9.83 release (2026-12-17), the push date to 2026-12-18.
 - 2026-12-22 - Volatile refresh: recorded the train at v0.9.88 (2026-12-22).
+- 2026-12-23 - Volatile refresh: recorded the train at v0.9.90 (2026-12-23).
 
 ## See also
 

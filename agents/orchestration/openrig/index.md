@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-07 the latest release is v0.7.30 (2026-12-06, a patch where a one-
 v0.6.12 and v0.6.13 are community recovery-and-everyday-operation fix releases (121 of 0.6.12's 206 changes from 23 outside contributors, 15 of 0.6.13's 46 from 10), with restore bringing back what you left running. v0.6.10 is a community fix release: 38 of its 56 changes came from ten outside contributors, setup can now be told which agent harnesses you use, a resumed Claude seat whose session ID changed proves and restores, and upgrading requires a daemon restart that runs two no-op-data database migrations (release notes).
 
 As of 2026-12-22 the latest release is v0.8.2 (2026-12-22), per the GitHub releases feed.
+As of 2026-12-23 the latest release is v0.8.4 (2026-12-22) past v0.8.2 and v0.8.3, per the GitHub releases feed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mvschwarz/openrig&type=date&theme=dark&legend=top-left" />
@@ -111,6 +112,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); recorded v0.8.0 (2026-12-18, Studio) as the latest release, the default branch pushed 2026-12-18.
 - 2026-12-20 - Volatile refresh: recorded v0.8.1 (2026-12-20) as the latest release past v0.8.0.
 - 2026-12-22 - Volatile refresh: recorded v0.8.2 (2026-12-22).
+- 2026-12-23 - Volatile refresh: recorded the latest release at v0.8.4 (2026-12-22).
 
 ## See also
 

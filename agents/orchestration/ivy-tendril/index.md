@@ -1,7 +1,7 @@
 ---
 title: Ivy Tendril
 created: 2026-10-24
-updated: 2026-12-13
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, worktrees, source-available]
 readability: 3
@@ -39,6 +39,7 @@ The V2 README says it is "a WIP upgrade of Tendril" and that the repo "will be d
 </picture>
 
 The community footprint is the vendor plus silence: the exact-phrase HN search returns zero stories, the loose search returns only botanical and academic hits, and the only writing about Tendril outside its repository is the company's own 24-post blog, much of it a "Tendril versus" comparison wave.
+As of 2026-12-23 the main repository reads pushed 2026-12-21 with the default branch head still the 2026-11-23 Dependabot commit and v1.2.4 (2026-09-14) still the release head; the V2 monorepo reads pushed 2026-11-23 with its default branch still at the 2026-09-23 commit (GitHub API).
 
 ## Strengths
 
@@ -52,7 +53,7 @@ The community footprint is the vendor plus silence: the exact-phrase HN search r
 
 - The documentation layer is broken as of 2026-10-24: both tendril.ivy.app and docs.ivy.app, the docs hosts the README badges and the vendor homepage link, fail DNS, so the repository and ivy.app are the only working sources.
 - Zero independent coverage: no HN story, no third-party review or benchmark, so every performance and fit claim is a vendor claim.
-- The product is mid-rewrite: v1 is quiet since 2026-09-15 and the V2 monorepo is silent since 2026-09-23 and promised for deletion, so neither branch is a stability bet today.
+- The product is mid-rewrite: v1's release train stopped at v1.2.4 (2026-09-14) and its default branch sits at a 2026-11-23 Dependabot commit with the repository pushed 2026-12-21 on side branches, while the V2 monorepo's default branch is silent since 2026-09-23 (pushed 2026-11-23 on side branches) and promised for deletion, so neither branch is a stability bet today.
 - FSL-1.1-ALv2 is source-available, not open source: competing use is restricted until each version's two-year Apache-2.0 conversion, and GitHub detects the license as NOASSERTION.
 - The site sells engagements around the app (Boardroom Briefing, Move Faster Package, Full Implementation), an enterprise-services motion wrapped around a single-user free tier.
 
@@ -91,6 +92,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - 2026-12-01 - Rotation re-verified: every cited URL re-fetched live; recorded the $59 Pro tier gone from the pricing page (Free relabeled Open Source $0 forever with the full platform, Enterprise custom with onboarding and a dedicated engineering manager) with Price history rows, and the repository's push date at 2026-11-30 with development still at the 2026-11-23 Dependabot commit and V2 quiet since 2026-09-23.
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v1.2.4 (2026-09-14) with the development branch pushed 2026-11-30, and the pricing page still carries no $59 Pro tier, listing Free Open Source at $0 and an Enterprise plan with dedicated onboarding and support at no shown price.
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); ivy.app/pricing re-read with Free at $0 and Enterprise custom pricing unchanged and no Pro tier back, the repository pushed 2026-11-30, no factual drift..
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (main repository pushed 2026-12-21 with the default branch still at the 2026-11-23 Dependabot commit, V2 pushed 2026-11-23 with its branch still at 2026-09-23), v1.2.4 (2026-09-14) still the release head, and the quiet-since-September Cautions line corrected.
 
 ## See also
 

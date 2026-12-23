@@ -1,7 +1,7 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
@@ -38,6 +38,7 @@ Two release lines run under one version number: the GitHub release list stops at
 The footprint reaches outside the repository: a 312-point Hacker News thread of 2026-08-22 that the founder joined as a commenter (145 comments on the page, 131 in the Algolia tree from 89 distinct authors, as of 2026-12-05), a #5 Product of the Day badge, and third-party write-ups on dev.to (2026-09-28) and Rank Agents (2026-11-20), none of them a measured benchmark.
 The Rank Agents review is a document review that states it did not install the app or run a task, and I found no independent hands-on benchmark either.
 As of 2026-12-20 main pushed 2026-12-19 with v0.5.5 (2026-10-01) still the latest release (GitHub API).
+As of 2026-12-23 the repository reads pushed 2026-12-22 with main's head commit 2026-12-22 and v0.5.5 (2026-10-01) still the latest release; the privacy policy re-fetched and still effective 1 December 2026 (GitHub API, harnessmd.com/privacy).
 
 ## Strengths
 
@@ -90,6 +91,7 @@ Not for anyone who needs an installer without an account and required usage even
 - 2026-12-07 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the privacy policy still effective 1 December 2026, the release list still at v0.5.5 (2026-10-01) with 0.6.0 unreleased and releases source-only from it, and the Free, Pro, and Max tiers unchanged on the pricing page.
 - 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the privacy policy still effective 1 December 2026, the release list still at v0.5.5 (2026-10-01) with 0.6.0 unreleased, and the Free, Pro, Max, and Teams tiers unchanged on the pricing page.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the GitHub release list still headed by v0.5.5 (2026-10-01) with 0.6.0 unreleased, and main pushed 2026-12-14.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 with v0.5.5 (2026-10-01) still the latest release, and the privacy policy still reads effective 1 December 2026 on re-fetch.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -28,6 +28,7 @@ Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-
 The installer download badge reads 21.8k across all releases as of 2026-12-07, up from 21.1k on 2026-12-01, 20.1k on 2026-11-24, and 18.8k on 2026-11-15.
   As of 2026-12-15 the installer badge reads 22.6k and the default branch's last commit stands at 2026-12-10 with v0.5.3 (2026-11-23) still the release head (the repository-level pushed timestamp reads 2026-12-14).
   As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
+  As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />
@@ -86,6 +87,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-07 - Rotation depth re-read: the README carries no $2,000 a month cost statement, only the ten $200 Founding Sponsor spots (one taken), so the caution now cites that sponsor math; the zero-story Hacker News search, the site's macOS and Linux builds at v0.5.3, and the Server Edition and iOS companion docs stand; the installer badge reads 21.8k.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.5.3 (2026-11-23) still the latest release with main pushed 2026-12-13.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; the installer badge reads 22.6k (up from 21.8k on 2026-12-07), v0.5.3 (2026-11-23) still the release head, the default branch last committing 2026-12-10 against the repository-level pushed timestamp of 2026-12-14.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-16 and v0.5.3 (2026-11-23) still the release head.
 
 ## See also
 
