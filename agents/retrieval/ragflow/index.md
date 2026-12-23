@@ -23,7 +23,7 @@ Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in 
 
 ## Status
 
-Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-22 with the default branch's latest commit the deepdoc admin-mode CLI addition, #24048, and 1,207 open issues on the repository-API metric that read 1,235 on 2026-12-19, 1,227 on 2026-12-18, 1,296 on 2026-12-17, 1,250 on 2026-12-16, and 1,234 on 2026-12-15 against the issues-only search API's 1,347 on 2026-12-10 (GitHub API, as of 2026-12-22), with 4.2M Docker pulls (ragflow-stats badge, re-verified 2026-12-17, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29).
+Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2026-12-23 with the default branch's latest commit the XLSX sheet-name apostrophe fix, #23897, and 1,203 open issues on the repository-API metric that read 1,207 on 2026-12-22, 1,235 on 2026-12-19, 1,227 on 2026-12-18, 1,296 on 2026-12-17, 1,250 on 2026-12-16, and 1,234 on 2026-12-15 against the issues-only search API's 1,347 on 2026-12-10 (GitHub API, as of 2026-12-23), with 4.2M Docker pulls (ragflow-stats badge, re-verified 2026-12-23, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&theme=dark&legend=top-left" />
@@ -124,10 +124,10 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 
 ## References
 
-- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-22, 1,207 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-22)
+- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2026-12-23, 1,203 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2026-12-23)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (keyword claims re-verified present 2026-12-08)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues, with a v1.1.0 section added (re-verified 2026-12-08)
-- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, read 2026-12-08 in the batched repository state pass with its notes fetched through the GitHub API (a redesigned interface, four more models, 15 more providers, a single-process mode, 716 pull requests listed); before it v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, and 2026-11-29; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
+- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, read 2026-12-08 in the batched repository state pass with its notes fetched through the GitHub API (a redesigned interface, four more models, 15 more providers, a single-process mode, 716 pull requests listed); before it v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, 2026-11-29, and 2026-12-23; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
 - https://ragflow.io/ - the pricing section: Free $0, Starter $29 (from $59), Pro $129 (from $259), Enterprise custom with BYOC and on-premises deployment (re-verified unchanged 2026-12-08; the tiers read from the page's pricing section, the $59 and $259 originals marked line-through)
 - https://ragflow.io/docs/ - official docs root, HTTP 200 on 2026-10-16 and 2026-12-08 (server-rendered; the /docs/dev/ path meta-refreshes here)
 - https://zeropath.com/blog/ragflow-rce-unpatched-vulnerability - the April 2026 post-auth RCE disclosure (GHSA-vw46-rrp3-c99v, Shodan-exposed instances), the critical source (re-verified live and unchanged 2026-10-16)
@@ -136,5 +136,5 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - https://hn.algolia.com/api/v1/items/39896923 - the 230-point launch thread, 2024-04-01
 - https://hn.algolia.com/api/v1/search?query=ragflow&tags=story - the story-footprint scan behind the launch-thread claims
 - https://hn.algolia.com/api/v1/search?query=ragflow&tags=comment - the comment-footprint scans behind the 294-since-2025 and 2-in-2026 claims
-- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - 4.2M Docker pulls (re-verified 2026-12-17, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29 and the 3.9M recorded 2026-10-16)
+- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - 4.2M Docker pulls (re-verified 2026-12-23 and 2026-12-17, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29 and the 3.9M recorded 2026-10-16)
 - https://cloud.ragflow.io/ - the cloud app, HTTP 200 on 2026-10-16 and 2026-12-08 (a client-rendered JS shell; tiers read from the marketing page instead)

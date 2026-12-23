@@ -25,7 +25,7 @@ Made by Microsoft Research, first released July 2024, optional Azure OpenAI or l
 ## Status
 
 **Active by the commit clock, retired by its own README.**
-36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-12-21 at the repository level, a push off main with the default branch's latest commit still the accessibility fix, #2666, dated 2026-12-14, with 79 open issues (GitHub API, as of 2026-12-22, up from 77 on 2026-12-19).
+36,325 stars (as of 2026-10-13) and 3,858 forks, pushed 2026-12-21 at the repository level, a push off main with the default branch's latest commit still the accessibility fix, #2666, dated 2026-12-14, with 80 open issues (GitHub API, as of 2026-12-23, up from 79 on 2026-12-22 and 77 on 2026-12-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/graphrag&type=date&theme=dark&legend=top-left" />
@@ -102,7 +102,7 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 
 ## References
 
-- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-12-21 at the repository level, a push off main with the default branch's latest commit still dated 2026-12-14 (the accessibility fix, #2666), 79 open issues (GitHub API, as of 2026-12-22)
+- https://api.github.com/repos/microsoft/graphrag - 36,325 stars (as of 2026-10-13), 3,858 forks, MIT, created 2024-03-27, pushed 2026-12-21 at the repository level, a push off main with the default branch's latest commit still dated 2026-12-14 (the accessibility fix, #2666), 80 open issues (GitHub API, as of 2026-12-23, up from 79 on 2026-12-22)
 - https://api.github.com/repos/microsoft/graphrag/releases/latest - v3.3.0 published 2026-10-08, the SQLite performance-fix release (still latest, re-verified 2026-12-19 and 2026-12-22)
 - https://raw.githubusercontent.com/microsoft/graphrag/main/README.md - the maintenance-mode warning, the expensive-indexing warning, the init-between-versions rule (re-verified unchanged 2026-12-05)
 - https://arxiv.org/abs/2404.16130 - the method paper: From Local to Global, graph RAG as query-focused summarization (re-verified live 2026-12-05)

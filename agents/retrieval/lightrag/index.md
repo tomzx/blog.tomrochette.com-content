@@ -25,7 +25,7 @@ Made by HKUDS, the lab that also ships RAG-Anything, VideoRAG, and MiniRAG.
 ## Status
 
 **Actively maintained with a large, fast-moving community.**
-40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-22 with the default branch's latest commit the single-group embeddings skip merge, #5479, dated 2026-12-22, with 279 open issues (GitHub API, as of 2026-12-22, down from 297 on 2026-12-20 on the same repository-API series, that one up from 249 on 2026-12-18).
+40,119 stars and 5,705 forks as of 2026-10-13, pushed 2026-12-22 with the default branch's latest commit the single-group embeddings skip merge, #5479, dated 2026-12-22, with 317 open issues (GitHub API, as of 2026-12-23, up from 279 on 2026-12-22 and 297 on 2026-12-20 on the same repository-API series, that one up from 249 on 2026-12-18).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/LightRAG&type=date&theme=dark&legend=top-left" />
@@ -113,7 +113,7 @@ My disagreeable claim: LightRAG's star count measures the graph-RAG idea's appea
 
 ## References
 
-- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-22 with the default branch's latest commit dated 2026-12-22 (the single-group embeddings skip merge, #5479), 279 open issues (GitHub API, as of 2026-12-22, down from 297 on 2026-12-20)
+- https://api.github.com/repos/HKUDS/LightRAG - 40,119 stars, 5,705 forks, MIT, created 2024-10-02, pushed 2026-12-22 with the default branch's latest commit dated 2026-12-22 (the single-group embeddings skip merge, #5479), 317 open issues (GitHub API, as of 2026-12-23, up from 279 on 2026-12-22 and 297 on 2026-12-20)
 - https://raw.githubusercontent.com/HKUDS/LightRAG/main/README.md - dual-level retrieval, storage backends, chunking strategies, the RAG-Anything merge, the news timeline (re-fetched 2026-12-17, the news timeline still ending at its [2026.07] Smart Heading entry and the dual-level, storage, chunking, and RAG-Anything claims all still stated; previously re-verified unchanged 2026-11-29)
 - https://arxiv.org/abs/2410.05779 - the paper: LightRAG, simple and fast retrieval-augmented generation (v3, revised 2025-04-28; the page names no venue, re-verified live 2026-11-29)
 - https://aclanthology.org/2025.findings-emnlp.569/ - the venue record: Findings of the Association for Computational Linguistics: EMNLP 2025, pages 10762 to 10772 (fetched 2026-11-29)
