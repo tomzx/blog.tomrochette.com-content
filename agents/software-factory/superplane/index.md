@@ -1,7 +1,7 @@
 ---
 title: SuperPlane
 created: 2026-10-07
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, self-hosted]
 readability: 3
@@ -119,6 +119,7 @@ Not for local-first, single-repo loops, and not for anyone who needs a stable re
 - 2026-12-19 - Volatile re-verification: recorded runner/v0.7.1 (2026-12-18, restoring Codex subscription planning, #10174, its only change) as the newest component tag, its notes read for plan and pricing-tier moves per the component-tag ruling and none found, and main's unreleased Grok Build batch (workspace automation #10149, ephemeral-fleet task runs #10120, personal connections #10121, workspace owners #10166, model and variant selection #10167); counts refreshed (759 forks, 471 open issues and pull requests, 254 issues by the search API) and the pushed date refreshed to 2026-12-19.
 - 2026-12-20 - Volatile re-verification: recorded the bare source-commit component tags runner/v0.7.0 and cli/v1.2.0 (both 2026-12-18, no release notes, both naming the #10167 Grok Build model-and-variant commit, so no plan or pricing move readable per the component-tag ruling), cli/v1.2.0 the newest CLI tag past cli/v1.1.1; counts refreshed (760 forks, 477 open issues and pull requests, 254 issues by the search API) and the pushed date moved to 2026-12-20 with main's newest commit still the 2026-12-18 Grok Build batch and #10174 restore, the push landing off main.
 - 2026-12-22 - Recorded v1.2.0 (2026-12-21, 213 commits past v1.1.1, after v1.2.0-rc2 the same morning) as the third stable platform tag, shipping every batch the Status carried as unreleased (the Update-docs and rotation Codex assignments, the SDK actions, the conflict resolver, Cursor running the task owner's tasks, template-initialized workspaces, Open Code Review, the workspace onboarding APIs, and the full Grok Build batch) beside its own surface (self-hosted runner fleets as a plan feature across AWS, Azure, GCP, Docker, and the new Daytona provider, JavaScript SDK steps as Node ES modules with injected run credentials, a redesigned stage board, a visual factory editor, and CLI onboarding and security upgrades), with the component tags moving to runner/v0.8.1 and cli/v1.2.1 (both 2026-12-21); main's 65 commits past the tag recorded unreleased, newest the GitHub App setup-credential redaction from telemetry (#10241); the stable-train caution rewritten around the three-tag record; counts refreshed (763 forks, 444 open issues and pull requests, 252 issues by the search API) and the pushed date refreshed to 2026-12-22.
+- 2026-12-23 - Volatile re-verification: main's unreleased additions past v1.2.0 extended with the 2026-12-22 batch (Claude subscriptions made generally available, #10210, RoboRev used for factory pull-request reviews, #10244, abuse detected with accounts suspended globally, #10254, MCP tool annotations added, #10239, and MCP access refused on the user's denial, #10283); counts refreshed (764 forks, 479 open issues and pull requests, 274 issues by the search API) and the pushed date refreshed to 2026-12-23 with main's newest commit the hosted-usage alerting fix (#10306).
 
 ## See also
 
