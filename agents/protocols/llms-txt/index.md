@@ -1,7 +1,7 @@
 ---
 title: llms.txt
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, conventions, context-files, web]
 readability: 3
@@ -46,7 +46,7 @@ Search-engine adoption, the hope that pulled in the SEO crowd, never arrived.
 - **The search payoff the convention was often sold on does not exist: Google ignores the file, Mueller's server-logs point (AI crawlers do not request it) is the sharpest form of that criticism, and the one package maintainer who shipped one and wrote it up says agents rarely look for it unprompted and that he is thinking of removing his.**
 - Governance is author-driven (Answer.AI), with no foundation, working group, or implementer conformance process, so v2's blessing of divergent practice is consensus by declaration.
 - Adjacent conventions fragment the space: ai.txt permissions files, robots.txt AI directives, and commerce variants all compete for the same well-known-file slot.
-- V2's link relations are about four months old and v2.1's relative-link form about one month old as of 2026-12-18, so tooling support is still uneven and parsers are still catching up to the Base URL line.
+- V2's link relations are about five months old and v2.1's relative-link form about a month and a half old as of 2026-12-23, so tooling support is still uneven and parsers are still catching up to the Base URL line.
 
 ## Pricing
 
@@ -80,6 +80,7 @@ My disagreeable claim: llms.txt succeeded by failing at its original goal, becau
 - 2026-12-09 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec site moved to v2.1 (November 2026), relative URLs resolving against an optional Base URL line, H3 and deeper subheadings in the top section, an optional per-section summary paragraph, and the Optional section convention dropped from the specification and examples (definition, What-it-is, and cautions updated), the served reality refreshed (Anthropic's file now 1,107 lines), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments); ppc.land answered 403 whole-domain (root and article, browser user agent included) with the last full read 2026-11-22, the citation standing on the 2026-12-07 ruling
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live with no dead sources (ppc.land still whole-domain 403, the citation standing on the 2026-12-07 ruling); the spec site still serves v2.1 (re-fetched 2026-12-12), the served reality refreshed (Anthropic's file now 1,204 lines, OpenAI's fetched 200), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments, Backpack thread 31 points and 21 comments)
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live with no dead sources (ppc.land still whole-domain 403, the citation standing on the 2026-12-07 ruling); the spec site still serves v2.1 (re-fetched 2026-12-18), the served reality refreshed (Anthropic's file now 1,324 lines, OpenAI's fetched 200), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments, Backpack thread 31 points and 21 comments) with one new entry recorded, a 2026-12-04 audit of 100 Show HN apps reporting 36 percent carry an llms.txt file (13 points, no comments)
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live with no dead sources (ppc.land still whole-domain 403, the citation standing on the 2026-12-07 ruling); the spec site still serves v2.1 (re-fetched 2026-12-23), the served reality refreshed (Anthropic's file now 1,430 lines, OpenAI's fetched 200), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments, Backpack thread 31 points and 21 comments) with the newest entry still the 2026-12-04 Show HN audit
 
 ## See also
 
@@ -90,13 +91,13 @@ My disagreeable claim: llms.txt succeeded by failing at its original goal, becau
 
 ## References
 
-- https://llmstxt.org/ - the spec site: author (Jeremy Howard), published 2024-09-03, now titled The /llms.txt file, v2.1, with the v2.1 format and the v2 link relations (re-fetched 2026-12-18, v2.1)
-- https://llmstxt.org/changes.html - the changelog through v2.1 (November 2026): relative URLs resolving against an optional Base URL line, H3 and deeper subheadings in the top section, an optional per-section summary paragraph, and the Optional section convention dropped, with v2 (August 2026) behind it (re-fetched 2026-12-18)
-- https://docs.anthropic.com/llms.txt - Anthropic's served llms.txt, 1,324 lines as of 2026-12-18, 301 redirect to platform.claude.com/llms.txt, fetched 200 after redirect
-- https://developers.openai.com/llms.txt - OpenAI's served llms.txt, fetched 200 (re-fetched 2026-12-18)
-- https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt - Chrome's Lighthouse agentic-browsing audit for an llms.txt file (page updated 2026-05-05), the docs-side signal added this run (re-fetched 2026-12-18)
-- https://www.searchenginejournal.com/google-says-llms-txt-is-purely-speculative-for-now/577576/ - Google's John Mueller calling the file purely speculative (June 2, 2026) and favoring WebMCP (re-fetched 2026-12-18)
-- https://ppc.land/llms-txt-adoption-stalls-as-major-ai-platforms-ignore-proposed-standard/ - the adoption-stalls record: major AI platforms not requesting the file (last read in full 2026-11-22; whole-domain 403 to scripted and browser user agent fetches re-confirmed 2026-12-18, citation standing on the 2026-12-07 ruling)
-- https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did - Backpack for Laravel's maintainer on shipping an llms.txt that agents rarely look for (2026-10-20), the first-party skeptical entry (removal under consideration, the checklist's skip line), re-fetched 2026-12-18
-- https://news.ycombinator.com/item?id=50574772 - the piece's Hacker News thread: 31 points, 21 comments (2026-11-20), including a newsletter operator whose agent submissions never follow the file's rules (re-confirmed 2026-12-18)
-- https://hn.algolia.com/api/v1/search?query=%22llms.txt%22&tags=story - the footprint scan: launch thread 206 points and 175 comments (2024-09-03), directory thread 106 points and 52 comments (2024-12-23), generator tools since, and the newest entry an audit of 100 Show HN apps reporting 36 percent carry an llms.txt file (13 points, no comments, 2026-12-04) (re-fetched 2026-12-18)
+- https://llmstxt.org/ - the spec site: author (Jeremy Howard), published 2024-09-03, now titled The /llms.txt file, v2.1, with the v2.1 format and the v2 link relations (re-fetched 2026-12-23, v2.1)
+- https://llmstxt.org/changes.html - the changelog through v2.1 (November 2026): relative URLs resolving against an optional Base URL line, H3 and deeper subheadings in the top section, an optional per-section summary paragraph, and the Optional section convention dropped, with v2 (August 2026) behind it (re-fetched 2026-12-23)
+- https://docs.anthropic.com/llms.txt - Anthropic's served llms.txt, 1,430 lines as of 2026-12-23, 301 redirect to platform.claude.com/llms.txt, fetched 200 after redirect
+- https://developers.openai.com/llms.txt - OpenAI's served llms.txt, fetched 200 (re-fetched 2026-12-23)
+- https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt - Chrome's Lighthouse agentic-browsing audit for an llms.txt file (page updated 2026-05-05), the docs-side signal added this run (re-fetched 2026-12-23)
+- https://www.searchenginejournal.com/google-says-llms-txt-is-purely-speculative-for-now/577576/ - Google's John Mueller calling the file purely speculative (June 2, 2026) and favoring WebMCP (re-fetched 2026-12-23)
+- https://ppc.land/llms-txt-adoption-stalls-as-major-ai-platforms-ignore-proposed-standard/ - the adoption-stalls record: major AI platforms not requesting the file (last read in full 2026-11-22; whole-domain 403 to scripted and browser user agent fetches re-confirmed 2026-12-23, citation standing on the 2026-12-07 ruling)
+- https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did - Backpack for Laravel's maintainer on shipping an llms.txt that agents rarely look for (2026-10-20), the first-party skeptical entry (removal under consideration, the checklist's skip line), re-fetched 2026-12-23
+- https://news.ycombinator.com/item?id=50574772 - the piece's Hacker News thread: 31 points, 21 comments (2026-11-20), including a newsletter operator whose agent submissions never follow the file's rules (re-confirmed 2026-12-23)
+- https://hn.algolia.com/api/v1/search?query=%22llms.txt%22&tags=story - the footprint scan: launch thread 206 points and 175 comments (2024-09-03), directory thread 106 points and 52 comments (2024-12-23), generator tools since, and the newest entry an audit of 100 Show HN apps reporting 36 percent carry an llms.txt file (13 points, no comments, 2026-12-04) (re-fetched 2026-12-23)

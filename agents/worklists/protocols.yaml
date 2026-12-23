@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-23
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
 # 40 most recent digest lines here (233 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-22 | protocols | the OSSA survey page (openstandardagents.org research, anp's only third-party comparative coverage) went behind a GitLab Pages access gate by the 2026-12-22 rotation, answering 401 through the redirect | the note re-cites the Wayback snapshot of 2026-06-11, the survey's under-1-percent production-use conclusion unchanged, so a later 401 on this URL is the gate, not a dead source"

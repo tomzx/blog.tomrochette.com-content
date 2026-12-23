@@ -1,7 +1,7 @@
 ---
 title: Agent2Agent Protocol (A2A)
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, multi-agent]
 readability: 3
@@ -38,7 +38,7 @@ The repository shows 26,138 stars as of 2026-10-13, and the launch coalition of 
 Support concentrates in enterprise suites (Gemini Enterprise, Agentforce, watsonx Orchestrate, SAP Joule, Azure AI Foundry).
 On 2026-10-01 the project shipped an official A2A CLI (Apache-2.0, 154 stars as of 2026-10-10), a single command surface for discovering, messaging, and streaming from A2A agents, with a companion agent skill that teaches harnesses to drive it.
 On 2026-12-09 the docs added an A2A Extensions List page (#2556), a governed registry of extensions and custom protocol bindings in four categories (Official and Experimental under `a2aproject` governance, Example, and Independent listed for discoverability only), each entry carrying a type (Data-only, Profile, Method, or State Machine), an A2A target (v0.3, v1.0, or v1.1 draft), and an observed-artifacts readiness label.
-The docs then added Locus to the A2A integrations list and fixed moved links (both 2026-12-11, #2583 and #2601), with the spec still at v1.0.1 and no new release tag.
+The docs then added Locus to the A2A integrations list and fixed moved links (both 2026-12-11, #2583 and #2601) and a partner PR guide with a how-to-join line (2026-12-15, #2450), with no default-branch commits since (as of 2026-12-23), the spec still at v1.0.1 as the newest published release, and the tags carrying a v1.1.0-rc cut on 2026-10-29 on the dev 1.1 branch with no GitHub release object behind it.
 No coding harness in this index speaks it natively; the closest touchpoint is [Gemini CLI](../../harnesses/gemini-cli/index.md), where community setups attach remote A2A agents, and the CLI-plus-skill pair is now the official bridge for the rest.
 
 ## Strengths
@@ -50,7 +50,7 @@ No coding harness in this index speaks it natively; the closest touchpoint is [G
 
 ## Cautions
 
-- **The usage gap with MCP is the signal**: pypistats records about 15.1M monthly a2a-sdk downloads versus about 391M for the MCP SDK as of 2026-12-19 (the mid-June 2026 report an ecosystem developer shared read 10.9M versus 257M).
+- **The usage gap with MCP is the signal**: pypistats records about 15.2M monthly a2a-sdk downloads versus about 404M for the MCP SDK as of 2026-12-23 (the mid-June 2026 report an ecosystem developer shared read 10.9M versus 257M).
 - Critics argue MCP already covers the ground by treating agents as tools, and a June 2026 Ask HN thread (45 comments as of 2026-10-17) found thin startup usage plus concrete complaints about identity assumptions and gRPC friction.
 - v1.0 broke wire compatibility with v0.3, so early adopters are mid-migration.
 - Prompt injection across agent boundaries remains unsolved at the protocol level.
@@ -95,6 +95,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live with no dead sources, the a2a-cli release list re-read still ending at v0.5.0 (2026-11-19), the spec still at v1.0.1 with no new release tag, and the pypistats trailing-month figure re-read at 14,330,873 as of 2026-12-14 (from 14,523,367 as of 2026-12-01); the pypistats and a2a-cli reference lines moved with the re-reads
 - 2026-12-16 - Re-verification on the pushed signal: the default branch carries one docs-only commit since the 2026-12-14 rotation (the docs gaining a partner PR guide and how-to-join line, #2450, 2026-12-15), the spec stays at v1.0.1 (still the newest release tag), the official CLI's release list re-read still ending at v0.5.0 (2026-11-19), and the a2a-sdk trailing-month figure moved to 14,857,464 as of 2026-12-16 (from 14,330,873 as of 2026-12-14); the pypistats and a2a-cli reference lines moved with the re-reads
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live with no dead sources (the light-theme chart URL answered 403 inside the check batch and 200 on its solo retry, the 2026-12-08 chart ruling), the spec stays at v1.0.1 (still the newest release tag) with the repository pushed 2026-12-16 and no default-branch commits since the 2026-12-16 pass, the official CLI's release train still ends at v0.5.0 (2026-11-19, pushed 2026-12-11), and both pypistats trailing-month figures moved, a2a-sdk to 15,073,908 and the MCP SDK to 390,582,797 as of 2026-12-19 (from 14,857,464 and the 235,193,557 that held from 2026-10-07 through the 2026-11-12 re-read); the Cautions ratio and the pypistats and a2a-cli reference lines moved with the re-reads
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live with no dead sources, the spec stays at v1.0.1 (still the newest published release) with no default-branch commits since the 2026-12-16 pass, the official CLI's release train still ends at v0.5.0 (2026-11-19), the tags carrying a v1.1.0-rc cut on 2026-10-29 on the dev 1.1 branch with no GitHub release object behind it, and both pypistats trailing-month figures moved again (a2a-sdk to 15,213,650 and the MCP SDK to 403,502,380 as of 2026-12-23); the Cautions ratio, the docs-state sentence, and the pypistats, releases, and a2a-cli reference lines moved with the re-reads
 
 ## See also
 
@@ -111,12 +112,12 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 - https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/ - AAIF acceptance (2026-08-27), Growth Stage, 150+ organizations
 - https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/ - launch announcement (2025-04-09), 50+ partners
 - https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation/ - Linux Foundation donation (2025-06-23), founding members
-- https://github.com/a2aproject/A2A/releases - v1.0.0 (2026-03-12) and v1.0.1 (2026-05-28) release notes
+- https://github.com/a2aproject/A2A/releases - v1.0.0 (2026-03-12) and v1.0.1 (2026-05-28) release notes, v1.0.1 still the newest release at the 2026-12-23 re-read (the v1.1.0-rc tag of 2026-10-29 carries no release object)
 - https://a2a-protocol.org/latest/blog/2026/10/01/introducing-a2a-cli/ - the A2A CLI announcement: one command surface, streaming, JSON output, the harness-facing agent skill
-- https://github.com/a2aproject/a2a-cli - the CLI repository, 154 stars as of 2026-10-10, Apache-2.0, latest release v0.5.0 (2026-11-19, still newest at the 2026-12-19 release-list re-read)
+- https://github.com/a2aproject/a2a-cli - the CLI repository, 154 stars as of 2026-10-10, Apache-2.0, latest release v0.5.0 (2026-11-19, still newest at the 2026-12-23 release-list re-read)
 - https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/ - IBM ACP merge and TSC composition
 - https://blog.fka.dev/blog/2025-04-15-why-googles-a2a-protocol-doesnt-make-sense/ - the MCP-redundancy critique
 - https://news.ycombinator.com/item?id=48582679 - Ask HN usage thread: thin startup adoption, the download-ratio report
-- https://pypistats.org/api/packages/a2a-sdk/recent - 15,073,908 downloads in the trailing month as of 2026-12-19 (14,857,464 on the 2026-12-16 read, 14,330,873 on the 2026-12-14 read, 14,523,367 on the 2026-12-01 read, the first move off the 11,359,775 reading that held from 2026-10-07 through the 2026-11-12 re-read)
-- https://pypistats.org/api/packages/mcp/recent - 390,582,797 downloads in the trailing month as of 2026-12-19 (the 235,193,557 reading of 2026-10-07 held through the 2026-11-12 re-read)
+- https://pypistats.org/api/packages/a2a-sdk/recent - 15,213,650 downloads in the trailing month as of 2026-12-23 (15,073,908 on the 2026-12-19 read, 14,857,464 on the 2026-12-16 read, 14,330,873 on the 2026-12-14 read, 14,523,367 on the 2026-12-01 read, the first move off the 11,359,775 reading that held from 2026-10-07 through the 2026-11-12 re-read)
+- https://pypistats.org/api/packages/mcp/recent - 403,502,380 downloads in the trailing month as of 2026-12-23 (390,582,797 on the 2026-12-19 read, the 235,193,557 reading of 2026-10-07 held through the 2026-11-12 re-read)
 - https://raw.githubusercontent.com/a2aproject/A2A/main/docs/topics/extensions-list.md - the Extensions List page added 2026-12-09 (#2556): the four governance categories, entry types, A2A targets, and readiness labels (fetched 2026-12-09)
