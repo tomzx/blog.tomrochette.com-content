@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -91,6 +91,7 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage answering 403 to scripted fetches while the article body reads through the text path, as recorded 2026-11-29), the beta train advanced with v3.0.0-beta.4 (2026-12-11, a runtime fix refusing oversized records on the Cloudflare binding) on npm's next dist-tag with latest holding at 2.3.1 and the GitHub releases latest still @flue/cli@2.2.2, and open issues and PRs at 2 by the repository API as of 2026-12-16, the star figure untouched per the exemption.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2, tags at v2.3.1) with no main push past 2026-12-11, and open issues and PRs moving from 2 to 3 by the repository API as of 2026-12-17, the star figure untouched per the exemption.
 - 2026-12-19 - Volatile refresh: main's two commits since the beta.4 cut (the docs on where state setters and data writers work, the Cloudflare adapter moved to agents 0.37 and Pi 1.10.0) with the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2), open issues and PRs holding at 3 by both APIs as of 2026-12-19, with the repository pushed 2026-12-18, the star figure untouched per the exemption.
+- 2026-12-23 - Volatile refresh: main's one commit since the 2026-12-19 read a docs change on 2026-12-21 (the MCP docs showing how to change MCP results and call MCP tools from code), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2), with the repository pushed 2026-12-21.
 
 ## See also
 

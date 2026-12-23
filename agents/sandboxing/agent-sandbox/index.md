@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -51,6 +51,7 @@ Main ran on through 2026-12-15, still unreleased past v1.0.14: a scope-and-layer
 Main ran on through 2026-12-17, still unreleased past v1.0.14: -o wide printer columns added to the Agent Sandbox CRDs, sandboxd stops returning INTERNAL for bad cwd and watch paths and 500s for filesystem errors a retry cannot fix, and the docs and examples updated (the ClusterNetworkPolicy walkthrough run on v1.0.14, the OpenClaw fleet router on sandbox-router-go v1.0.14, the warmpool and conditions pages clarified), with the repository pushed 2026-12-17.
 v1.0.15 followed on 2026-12-17 19:58 UTC (published after that day's volatile read) as the release that lands the train above: the PVC retention policy for `Sandbox` and `SandboxTemplate` (the #2213 feature), namespace-scoped controller deployments via `--namespace` and the Helm `controller.watchNamespace`, -o wide printer columns across all CRDs, GKE Pod Snapshots extensions in the Go and TypeScript SDKs, the sandboxd, SandboxClaim, and Go SDK managed-Client error-handling work, and credential-free release tooling.
 Main ran on past the release through 2026-12-19, unreleased past v1.0.15: a Python SDK fix tracking claims until deleted rather than disconnected, the TypeScript SDK's enableTracing no longer throwing and matching the Go and Python trace context, the docs site resolving included README links from the file's own directory, the Helm install docs no longer creating the release namespace twice with the README linking Helm and OLM under Installation, and the CI job publishing and promoting the OCI Helm chart on stable releases, open issues and PRs moving from 244 to 238 (146 issues only by the search API) as of 2026-12-19, with the repository pushed 2026-12-19.
+Main ran on past that through 2026-12-23, unreleased past v1.0.15: a controller fix keeping retained PVCs safe across controller downgrades, the PR template gaining an AI usage disclosure, the release tooling gaining Helm CRD guidance, and the vscode-sandbox example opened in a browser through a router path, open issues and PRs moving from 238 to 241 (140 issues only by the search API) as of 2026-12-23, with the repository pushed 2026-12-23.
 
 ## Strengths
 
@@ -109,6 +110,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and alive (repository, the v1.0.0 release record, the threat model, the Google announcement, the E2B docs, and the Modal sandbox guide), and the unreleased train recorded through 2026-12-15 (the scope-and-layering guide, macOS gVisor install support, the SandboxClaim metadata-conflict fix, the periodic no-push image-build CI job, example unit suites under make test-unit, and the example and docs updates) with v1.0.14 still the newest release, open issues and PRs at 252 (153 issues only by the search API), and the repository pushed 2026-12-15.
 - 2026-12-17 - Volatile refresh: main ran on through 2026-12-17 (wide printer columns on the Agent Sandbox CRDs, sandboxd error responses cleaned up for bad cwd and watch paths and retry-unfixable filesystem errors, and the docs and example updates), v1.0.14 still the newest release, open issues and PRs moving from 252 to 244 (153 issues only by the search API), with the repository pushed 2026-12-17.
 - 2026-12-19 - Recorded v1.0.15 (2026-12-17 19:58 UTC, published after that day's volatile read still naming v1.0.14 newest: the PVC retention policy for Sandbox and SandboxTemplate, namespace-scoped controller deployments, -o wide printer columns, GKE Pod Snapshots SDK extensions, the sandboxd, SandboxClaim, and managed-Client error-handling work, and credential-free release tooling) landing the train recorded above, and main's post-release batch through 2026-12-19 (the Python SDK claim-tracking fix, the TypeScript enableTracing fix matching Go and Python trace context, the docs-site README link resolution, the Helm and OLM installation docs, and the OCI Helm chart publish-and-promote CI), open issues and PRs moving from 244 to 238 (146 issues only by the search API), with the repository pushed 2026-12-19.
+- 2026-12-23 - Volatile refresh: main ran on through 2026-12-23 unreleased past v1.0.15 (the retained-PVC fix safe across controller downgrades, the PR template's AI usage disclosure, Helm CRD guidance in the release tooling, and the vscode-sandbox router-path docs), open issues and PRs moving from 238 to 241 (140 issues only by the search API), with the repository pushed 2026-12-23.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: E2B
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-23
 readability: 3
 audience_notes: >
   Engineers choosing where agent code execution runs, comparing the hosted sandbox API against the self-hosted platforms.
@@ -115,6 +115,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-12-17 - Volatile refresh: main added two dependency commits past the 2026-12-14 release train (the python-sdk's packaging dependency replaced with a built-in envd Version, the connectrpc v0.14.0 and protobuf-py v0.7.0 upgrades), with the repository pushed 2026-12-16, and the pricing page re-read holding every recorded figure (Hobby 10 concurrent with the $100 credit, Pro $150 at 100 expandable to 1,100, Pro+ 600 and Pro++ 1,100 with the $500 and $1,000 add-ons, the Enterprise floor at $2,000 with 500 included, the SSO $300 and extra-concurrency $500 add-ons, and both usage rates), the caption present and the estimator's per-step object again absent from the fetched text so the $3,000-at-1,000 step keeps its 2026-12-12 as-of, so no Price history row.
 
 - 2026-12-20 - Volatile refresh: no release after the 2026-12-14 cuts with PyPI holding at 2.68.0, and the pricing page re-read with every recorded figure standing in both the caption and the embedded estimator, so no Price history row.
+- 2026-12-23 - Volatile refresh: main's one commit since the 2026-12-20 read a devin-ai-integration bot fix on 2026-12-22 (the python-sdk globbing template files with the dockerignore matcher and dropping the wcmatch dependency), e2b@2.68.0 still the newest release, with the repository pushed 2026-12-22.
 
 ## See also
 

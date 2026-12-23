@@ -1,7 +1,7 @@
 ---
 title: aigate
 created: 2026-08-30
-updated: 2026-12-19
+updated: 2026-12-23
 readability: 3
 audience_notes: >
   Engineers who wrap coding agents in OS-level restriction and want to know what a small sandbox tool actually enforces.
@@ -88,6 +88,7 @@ Not for anyone needing a security boundary they did not audit themselves; use [O
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with the push staying 2026-12-01 and two open issues unchanged.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no push past 2026-12-01 and two open issues unchanged, so the resumed-train reading stands.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no push past 2026-12-01 and two open issues unchanged, so the reading stands.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no default-branch commit past 2026-12-01, the repository-level push date moving to 2026-12-23 with no default-branch commit behind it, and open issues moving from 2 to 3 by the repository API, so the quiet-train reading stands.
 
 ## See also
 

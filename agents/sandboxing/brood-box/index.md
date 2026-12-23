@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -89,6 +89,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-18 - Volatile refresh: the repository-level push moved to 2026-12-18 with no default-branch commit past the 2026-12-10 v0.0.27 release commit, so the push reads as branch activity, and v0.0.27 remains the newest release.
 
 - 2026-12-20 - Volatile refresh: v0.0.28 (2026-12-19, the dependency-bump cut with x/crypto at v0.62.0, ToolHive at v0.81.0, and toolhive-core at v0.0.67), repository pushed 2026-12-19.
+- 2026-12-23 - Volatile refresh: main's one commit since the v0.0.28 read a renovate dependency bump on 2026-12-22 (toolhive-core to v0.0.68), v0.0.28 still the newest release, with the repository pushed 2026-12-23.
 
 ## See also
 

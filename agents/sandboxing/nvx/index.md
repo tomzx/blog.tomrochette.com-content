@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-23
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -42,6 +42,7 @@ The train ran on through 2026-12-17: the reference-time plan's phase 9 recorded 
 The train ran on through 2026-12-18: the OpenVMM pin rebased onto microVM v11.0, reorganized onto upstream main, with the reorganization's formats described in docs and the roadmap mapped onto it, the reference-time plan's stage 4 recorded, and device-io benchmark attempts given 90 seconds for their unmeasured work, with the newest dev prerelease cut 2026-12-18 06:52 UTC, still no stable release, and the repository pushed 2026-12-18.
 The train ran on through 2026-12-19: the time ABI's design dropping the snapshot's saved rates with the drop pinned in OpenVMM and mapped in the roadmap doc, the restore packet CLI fix pinned and mapped in the roadmap doc, a guest time daemon-loop test, the S04 item withdrawn from the OpenVMM upstream plan with S03 and S09 moved to its fixes wave, the perf gate allowing a regression exactly at its thresholds, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-19 06:07 UTC, still no stable release, and the repository pushed 2026-12-19.
 The train ran on through 2026-12-20: the OpenVMM pin rebased onto microVM v12.0, reorganized onto upstream main, with the roadmap mapped onto the reorganization, restore following the v12.0 option and capture phases, a restore path refused when it is not valid Unicode, and docs recording how --restore splits a bracketed path and that Windows snapshot generation held at microVM v12.0, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-20 04:57 UTC, still no stable release, and the repository pushed 2026-12-20.
+The train ran on through 2026-12-23: virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test extended to a partially persisted history, third-party notices updated for serde 1.0.230, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
 Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
 **The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
@@ -106,6 +107,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-19 - Volatile refresh: the train ran on through 2026-12-19 (the time ABI's design dropping the snapshot's saved rates with the drop pinned in OpenVMM and mapped in the roadmap doc, the restore packet CLI fix pinned and mapped, a guest time daemon-loop test, the S04 item withdrawn from the OpenVMM upstream plan with S03 and S09 moved to its fixes wave, and refreshed baselines) with the newest dev prerelease cut 2026-12-19 06:07 UTC, still no stable release, and the repository pushed 2026-12-19.
 
 - 2026-12-20 - Volatile refresh: the OpenVMM pin rebased onto microVM v12.0 with the restore, Unicode-refusal, and documentation changes beside it and the performance baselines refreshed, the newest dev prerelease cut 2026-12-20 04:57 UTC, still no stable release, repository pushed 2026-12-20.
+- 2026-12-23 - Volatile refresh: the train ran on through 2026-12-23 (virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test covering a partially persisted history, serde 1.0.230 third-party notices, and refreshed baselines) with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
 
 ## See also
 
