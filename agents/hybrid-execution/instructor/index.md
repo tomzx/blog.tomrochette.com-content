@@ -109,7 +109,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 
 ## References
 
-- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-12-12 with pushed_at 2026-12-12 on branch activity and the default branch's newest commit still the 2026-11-26 documentation pass past the v1.18.0 release)
+- https://github.com/567-labs/instructor - repo: stars, license, retry and streaming features, PydanticAI positioning (as of 2026-10-15; re-fetched 2026-12-12 with pushed_at 2026-12-12 on branch activity and the default branch's newest commit still the 2026-11-26 documentation pass past the v1.18.0 release; re-fetched 2026-12-23 with pushed_at 2026-12-22 on branch activity and the default-branch head unchanged, still the 2026-11-26 documentation pass (#3130) past the v1.18.0 release)
 - https://github.com/567-labs/instructor/releases/tag/v1.18.0 - the 1.18.0 release record (2026-11-26): the cache, retry, provider-module, and test changes listed in Status (fetched 2026-11-29; re-fetched 2026-12-05)
 - https://python.useinstructor.com/ - official docs: from_provider interface, reasking, hooks, provider list (fetched 200, 2026-10-15; re-fetched 2026-12-05, the from_provider interface and the reasking pages serving, with the PydanticAI steering statement re-read the same day in the README, which steers agent use cases to PydanticAI)
 - https://pypi.org/project/instructor/ - release cadence (1.18.0 uploaded 2026-11-26, the latest as of 2026-12-05, after 1.17.0 on 2026-09-09 and 1.16.0 on 2026-08-27)
