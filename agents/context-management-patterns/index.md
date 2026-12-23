@@ -1,7 +1,7 @@
 ---
 title: "Context Management Patterns"
 created: 2026-08-24
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, context-management, coding-agents, context-engineering, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -139,6 +139,7 @@ A pattern claim that no longer matches the docs gets deleted, not hedged.
 - 2026-12-13 - Link check: all eleven cited pages fetched 200, with no fact move this pass, and the intro as-of left at 2026-12-09 since no fact moved.
 - 2026-12-17 - Link liveness pass: all eleven cited pages fetched 200, with no content re-read and no fact move, so the intro's as-of date holds at 2026-12-09.
 - 2026-12-18 - Rotation re-verification of all eleven cited pages: every one fetched 200, the five Claude Code pages re-read on restamped renders (context-window, model-config, and memory stamped 2026-12-17, how-claude-code-works stamped 2026-12-15, best-practices stamped 2026-12-11), with two page moves carried into the compaction sentence: the survival table's file row now reads up to five of the session's most recently modified files (the read-or-edited phrasing gone), and the invoked-skill caps moved behind the skills page's skill-content-lifecycle anchor, where the first 5,000 tokens per re-attached skill and the 25,000 combined budget stand (stamped 2026-12-16) filled from the most recently invoked skills; the skills page joined the references, and every other claim re-checked unchanged (the Compact Instructions section, the summary-contents sentence, the thrashing error, the gateway window correction, the skill-description rebuild since v2.1.304, idle compaction, /autocompact, the 200-line and 25KB auto memory load with the /memory toggle and autoMemoryEnabled setting, OpenCode's /new and Manual compaction route with 15,000 recent tokens kept, Codex's /compact, /status, and /side, and the Anthropic context-rot and structured note-taking claims), so the intro's as-of date moves to this run.
+- 2026-12-23 - Link liveness pass: all eleven cited pages fetched 200, with no content re-read and no fact move, so the intro's as-of date holds at 2026-12-18.
 
 ## See also
 
