@@ -1,7 +1,7 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Deployment is traceroot Cloud or a self-hosted instance through docker-compose, 
 
 ## Status
 
-Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 528 forks, and 554 open issues beside 648 open pull requests as of 2026-12-20, with the repos endpoint's 1,202 being the sum of the two, pushed 2026-12-20, latest release v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
+Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 546 forks, and 599 open issues beside 730 open pull requests as of 2026-12-23, with the repos endpoint's 1,329 being the sum of the two, pushed 2026-12-23, latest release v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&theme=dark&legend=top-left" />
@@ -46,7 +46,7 @@ The Show HN of 2025-08-01 reached 40 points and 5 comments, and the launch came 
 - The detector and dataset-eval overlap with langfuse and phoenix is direct: those established evaluation tools already pair tracing with evals, so traceroot's margin rests on the signals agent that proposes fixes, an autonomy step the others do not take.
 - The launch thread's skeptics named the two open questions: tight coupling to OpenAI at launch (BYOM was requested) and whether Claude Code pointed at Datadog or New Relic through MCP already covers the debugging loop.
 - Open-core with a real boundary: the `ee/` directories carry an Enterprise License GitHub cannot assert (NOASSERTION), and the cloud Free tier's 15-day retention and 50,000-event lifetime cap steer production use to the paid plans.
-- The issue tracker is heavy: 548 open issues beside 643 open pull requests, so bug reports and feature asks outrun the small team shipping them.
+- The issue tracker is heavy: 599 open issues beside 730 open pull requests as of 2026-12-23, so bug reports and feature asks outrun the small team shipping them.
 
 ## Pricing
 
@@ -78,6 +78,7 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-20 - Volatile re-verification: no release after v1.3.18 with the Daytona migration wave landing unreleased on the default branch through 2026-12-20 (agent sandbox migration aligned with the merged GitHub isolation and cleanup serialization, sandbox deletions drained before shutdown, the dashboard setup command pinned to CLI 0.11.0, the SQL API tenant checked once per query, and the widget filter's number trim fixed); forks 523 to 528, open issues 548 to 554 beside open pull requests 643 to 648 (the repos endpoint's 1,202 the sum of the two), the pushed date moved to 2026-12-20.
 
 - 2026-12-22 - Volatile re-verification: no release after v1.3.18 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-22 (BYOK runs priced from the catalogue row's rates, the hidden Bedrock Base URL kept out of saves and tests, the semver range parsing hardened, and claude-sonnet-5-6 and claude-opus-5-6 pricing rows added); forks 528 to 542, open issues 554 to 578 beside open pull requests 648 to 699 (the repos endpoint's 1,277 the sum of the two), the pushed date moved to 2026-12-22.
+- 2026-12-23 - Volatile re-verification: no release after v1.3.18 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-22, the 2026-12-23 push landing outside the default branch; forks 542 to 546, open issues 578 to 599 beside open pull requests 699 to 730 (the repos endpoint's 1,329 the sum of the two), the pushed date moved to 2026-12-23.
 
 ## See also
 

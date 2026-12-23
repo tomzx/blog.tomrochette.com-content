@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by an independent developer, MIT-licensed, with no cloud service in the def
 
 ## Status
 
-Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 3 open issues on the repos endpoint (the issues-only search reading 2 beside one open pull request), pushed 2026-12-19, re-read 2026-12-20.
+Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 4 open issues on the repos endpoint (the issues-only search reading 2 beside two open pull requests), pushed 2026-12-23, re-read 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-20 - Recorded v0.41.0 (2026-12-19, published 15:51 UTC after the morning pass: the four unreleased fixes shipped beside OpenClaw SQLite session indexing and Kiro V2 and V3 transcript reads riding the existing OpenClaw and Kiro CLI support-table rows, and session directories configured for every local harness); the support table re-counted at nineteen engines, unchanged; open issues 6 to 3 on the repos endpoint (the issues-only search reading 2 beside one open pull request), forks unchanged at 45.
 
 - 2026-12-22 - Recorded v0.41.1 (2026-12-21, published 06:58 UTC after the morning pass, release notes empty, carrying the read-only SQLite fix for sidecarless WAL databases, #328); the default branch carried no commit after it; open issues 3 to 4 on the repos endpoint with the issues-only search reading 2 beside two open pull requests, forks unchanged at 45, the pushed date moved to 2026-12-21.
+- 2026-12-23 - Volatile re-verification: no release after v0.41.1 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-23 (stored records compressed with zstd and deleted ones reclaimed, #331, compressed indexes prepared for remote reads and mixed versions, #332, remote search over a shared index self-hosted or on Cloudflare or Modal, #334, excluded sessions kept out of sync, #336, depot search in fewer rounds keeping what was read, #337, the Modal depot run on a release-fitting image, #335, a depot hosted in a container or over S3 storage, #338, and test models and Mac build output kept out of checkouts, #339), the object-storage direction the Caution names as announced now landing unreleased; open issues unchanged at 4 on the repos endpoint (2 beside two open pull requests on the issues-only search), forks unchanged at 45, the pushed date moved to 2026-12-23.
 
 ## See also
 

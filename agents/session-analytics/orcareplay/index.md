@@ -1,7 +1,7 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is built by the team behind OrcaRouter, a multi-model API gateway, which `orc
 ## Status
 
 **Early by its own label, with a v0 walking skeleton exercised by 1,393 tests, a trace-format conformance check, and a plugin-neutrality check on Node 20 and 22.**
-1,248 stars, 181 forks, and 3 open issues, created 2026-08-29, pushed 2026-10-01 (its default branch's last commit), with no GitHub release and the npm package `orcareplay` at 0.5.0 (first published 2026-09-01, last modified 2026-10-01), as of 2026-12-18 (the fork count read 192 at the 2026-12-11 reading).
+1,248 stars, 175 forks, and 3 open issues on the repos endpoint (the issues-only search reading 1 beside the open pull requests), created 2026-08-29, pushed 2026-10-01 (its default branch's last commit), with no GitHub release and the npm package `orcareplay` at 0.5.0 (first published 2026-09-01, last modified 2026-10-01), as of 2026-12-23 (the fork count read 181 at the 2026-12-18 reading and 192 at the 2026-12-11 reading).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ It is built by the team behind OrcaRouter, a multi-model API gateway, which `orc
 
 The star count read 340 on 2026-11-24 and 1,248 on 2026-11-29 with no commit and no npm publish in between, so the wave is distribution rather than a release; GitHub's stargazers endpoint returned 404 for this repository on 2026-11-29 and again on 2026-12-01, with and without the star+json media type, so I could not date the wave.
 The default branch still sits at its 2026-10-01 commit as of 2026-12-11, and the two open pull requests are a badge addition (2026-10-09) and a docs change (2026-08-29), so nothing newer waits in review.
-The npm package pulled 1,265 downloads in the trailing month (2026-11-18 to 2026-12-17).
+The npm package pulled 1,063 downloads in the trailing month (2026-11-24 to 2026-12-23, the 2026-11-18 to 12-17 window having read 1,265).
 It is listed in the hesreallyhim/awesome-claude-code list, has zero Hacker News stories on its name (the eight hits for OrcaRouter are unrelated model posts or a 3-point router post), and I found no independent review, only the makers' launch post and a social reel.
 **A two-month-dormant repository whose adoption tripled in five days without a commit: the mechanism is the most complete in this arrangement and the maintenance is the open question.**
 
@@ -81,6 +81,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - 2026-12-08 - Rotation depth: the README's 1,393-test line, its status table (the quickstart recording, six MCP tools, typed-in replay approximate), the best-effort redaction and heap-dump wording, the OrcaRouter.ai export signature, the spec's Draft status at schema 0.1.0 under CC BY 4.0, the gateway site's 200-plus models, the awesome-claude-code entry, and the zero-story Hacker News search re-read as stated.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, the stargazers endpoint now answering 401 (the star wave stays undated, the chart the live signal); the default branch still at 2026-10-01 with the same two old pull requests open; forks 191 to 192, open issues unchanged at 3.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the stargazers endpoint still answering 401; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (888 to 1,265, window 2026-11-18 to 2026-12-17); forks 192 to 181 with the count shrinking as forked copies are deleted, open issues unchanged at 3.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200), the stargazers endpoint still answering 404 so the star wave stays undated; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,265 to 1,063, window 2026-11-24 to 2026-12-23); forks 181 to 175 with the count shrinking as forked copies are deleted, open issues unchanged at 3 on the repos endpoint (the issues-only search reading 1, the difference the open pull requests).
 
 ## See also
 

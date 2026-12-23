@@ -1,7 +1,7 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
@@ -24,8 +24,8 @@ Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with an in-repository
 
 ## Status
 
-Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 2 open issues, created 2026-08-15, pushed 2026-12-15, newest release v0.3.2 (2026-11-30: the PyPI guide gains runnable CLI and SDK examples, an illustrated Explorer tour, and OpenCode, LangGraph, PostgreSQL, and OpenRouter instructions, and the Python package metadata now declares AGPL-3.0-only, matching the npm plugin) after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-12-16.
-The registries confirm the thinness: PyPI served 0.3.1 at the 2026-11-18 reading and serves 0.3.2 as of 2026-12-07, and the OpenCode plugin 0.1.8 at the 2026-11-18 reading with 0.1.9 shipped to npm on 2026-11-30 without a GitHub release tag, with 20 PyPI downloads in the week to 2026-12-18 (down from the 151 the week to 2026-11-18 recorded) and 389 npm downloads in the month to 2026-12-18, down from 773 in the month to 2026-11-18 (both prior spikes land on release days).
+Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 2 open issues, created 2026-08-15, pushed 2026-12-15, newest release v0.3.2 (2026-11-30: the PyPI guide gains runnable CLI and SDK examples, an illustrated Explorer tour, and OpenCode, LangGraph, PostgreSQL, and OpenRouter instructions, and the Python package metadata now declares AGPL-3.0-only, matching the npm plugin) after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-12-23.
+The registries confirm the thinness: PyPI served 0.3.1 at the 2026-11-18 reading and serves 0.3.2 as of 2026-12-07, and the OpenCode plugin 0.1.8 at the 2026-11-18 reading with 0.1.9 shipped to npm on 2026-11-30 without a GitHub release tag, with 45 PyPI downloads in the week to 2026-12-23 (after the 20 the week to 2026-12-18 and the 151 the week to 2026-11-18) and 395 npm downloads in the month to 2026-12-23 after 389 to 12-18 and 773 to 11-18 (the spikes land on release days).
 The v0.3.0 release tightened the capture contract (capture_tool now requires a provenance recorder when field sources are declared, and unattributed tool retries are rejected) and rebuilt the Explorer's failure story: the failure column shows the failure's visible declared ancestors, hidden stretches render as marked gaps, and selecting a node lights only its causal ancestors.
 The v0.3.1 and plugin-v0.1.8 releases (2026-11-16) are presentation-only: the Explorer is restyled as a night desk with a Daylight switch, the README now leads with a walkthrough of the explorer replaying the documented July 2025 Replit incident as 22 events, and the plugin release republishes that README with its runtime unchanged.
 
@@ -84,6 +84,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.3.2 and no push after 2026-11-30; forks 2 to 3, open issues unchanged at 2.
 - 2026-12-16 - Volatile re-verification: a paper-PDF update landing 2026-12-15 on the project site (agentic_causality_paper.pdf replaced, no README, release, or registry change); forks 3 to 2, the pushed date moved to 2026-12-15.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after 2026-11-30, the 2026-12-15 push still the paper-PDF site update; recorded the OpenCode plugin shipping 0.1.9 to npm on 2026-11-30 without a GitHub release tag, caught by the rotation's registry re-read; downloads refreshed (PyPI week 151 to 20, npm month 773 to 389); forks and open issues unchanged at 2 and 2.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 checked across the rotation slice, all answering 200); no release after v0.3.2 and no default-branch commit after 2026-11-30, the pushed date unchanged at 2026-12-15; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 20 to 45, npm month 389 to 395, window 2026-11-24 to 2026-12-23); forks and open issues unchanged at 2 and 2.
 
 ## See also
 

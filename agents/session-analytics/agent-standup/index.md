@@ -1,7 +1,7 @@
 ---
 title: Agent Standup
 created: 2026-12-01
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, coding-agents, visualization, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The maker signs the MIT copyright line as Arthur and publishes under the DoubleG
 ## Status
 
 **Young and shipping daily: created 2026-10-10, at v1.55.1 on 2026-12-16, six days after v1.55.0.**
-454 stars (the dated baseline), 86 forks, and 3 open issues re-read 2026-12-16, pushed 2026-12-16, with the npm package first published 2026-10-10 and last at 1.55.1 on 2026-12-16, as of 2026-12-16.
+454 stars (the dated baseline), 86 forks, and 1 open issue through the issues-only search beside open pull requests (the repos endpoint's 3 the sum), re-read 2026-12-23, pushed 2026-12-16, with the npm package first published 2026-10-10 and last at 1.55.1 on 2026-12-16, as of 2026-12-23.
 v1.54.0 (2026-12-02) adds a second opinion from another model: `agent-standup ask "QUESTION"` or the plugin's `/agent-standup:second-opinion` skill lets the agent ask Antigravity, Codex, Mistral Vibe, Claude with another model, any model `llm` reaches, or a command of its own, read-only with a time limit, a price cap where the tool has one, and at most ten asks per session, with the reviewer joining the call as a sub-agent named after its tool or model.
 v1.54.1 (2026-12-06) keeps `status`, `report`, `credits --here`, and the status line finding a Claude Code session after it moves into a subfolder of the folder it was launched in, gives a command run through `xargs` its own step after options that take a value, so `ls | xargs -J % rm %` reads as a delete rather than a search, and stops a redrawn Claude Sheet drawing empty rows and columns after its last cells are cleared.
 v1.55.0 (2026-12-10, published 13:21 UTC) shipped that wave: the call's lead panel gains a Second opinion card listing the reviewers your computer has (Antigravity, Codex, Mistral Vibe, Claude, `llm`) for one or several picks with a ready sentence to copy into your Claude Code session, `agent-standup ask --with codex,agy` (up to four, or the card's picks) asks each reviewer the same question separately and in parallel with none seeing the others' answers, each joining the call as its own sub-agent and each counting toward the per-session ask limit, the `second-opinion` skill reporting where the reviewers agree and differ, and Claude Code is told when the installed plugin is too old.
@@ -86,6 +86,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live; no release after v1.55.0 and npm latest unchanged at 1.55.0, with the unreleased wave being the Second opinion card's robustness fixes of 2026-12-10 (a saved reviewer choice naming a removed reviewer still asks the others, the card limiting its one-reviewer state to plugins older than 1.55, second opinions working with a Claude Code plugin pinned to 1.54 with the notice shown in VS Code, and a hand-edited reviewer file never overwritten) and a 2026-12-11 website guide to Claude Duet and Claude Code in the site's twelve languages; forks and open issues unchanged at 86 and 2, the pushed date moved to 2026-12-11.
 - 2026-12-16 - Recorded v1.55.1 (2026-12-16, published 04:20 UTC: a resumed Mistral Vibe session showing up again as the newest one on the board and in the call even when more than 40 newer Vibe sessions exist, commands wrapped in `nice` or `timeout` options showing what they really do, a mistyped option stopping with exit 2 instead of being ignored and an `ask` option missing its value saying so instead of taking the next option, and `ask --with llm --conversation llm-<id>` continuing that conversation, shipping the unreleased wave the 2026-12-12 rotation recorded beside the pull requests merged 2026-12-13 and 12-14); open issues 2 to 3, forks unchanged at 86, the pushed date moved to 2026-12-16, npm newest 1.55.1.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (no release after v1.55.1, npm latest 1.55.1, the default branch's newest commits the v1.55.1 landing on 2026-12-16, forks and open issues unchanged at 86 and 3).
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200); repository state unchanged (no release after v1.55.1, npm latest 1.55.1, the default branch's newest commit the v1.55.1 landing on 2026-12-16, forks unchanged at 86); open issues 3 to 1 through the issues-only search (the repos endpoint reading 3, the difference open pull requests).
 
 ## See also
 
