@@ -3,11 +3,11 @@ category: skills
 generated: 2026-12-23
 mapped_sources:
   - repo: VoltAgent/awesome-agent-skills
-    last_checked: 2026-12-20
+    last_checked: 2026-12-23
   - repo: ComposioHQ/awesome-claude-skills
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
   - repo: VoltAgent/awesome-claude-code-subagents
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
 governing_questions:
   - id: q11
     summary: do the skills-scale records change the pack policy
