@@ -1,7 +1,7 @@
 ---
 title: QwenPaw
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Apache-2.0, by the AgentScope team; Alibaba involvement is visible in the deploy
 
 ## Status
 
-Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,328 open issues and PRs (821 of them issues) with the last push on 2026-12-22 as of 2026-12-22.
+Rapid and churny: 35,651 stars and 3,181 forks as of 2026-10-14, created 2026-02-24, 1,335 open issues and PRs (824 of them issues) with the last push on 2026-12-23 as of 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentscope-ai/QwenPaw&type=date&theme=dark&legend=top-left" />
@@ -94,6 +94,8 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 
 - 2026-12-18 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI project page and registry, the AgentScope parent repo), v2.3.1 (2026-12-15) confirmed the newest stable on PyPI and the newest release on GitHub with no newer upload, and the channel matrix, the five security layers, and the QwenPaw-Flash lineup (2B, 4B, 9B, 27B, 35B-A3B) intact in the README, with the open issue count and last push date refreshed.
+- 2026-12-23 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
+
 ## See also
 
 - [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins

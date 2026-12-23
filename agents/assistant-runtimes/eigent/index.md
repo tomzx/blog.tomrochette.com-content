@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 260 open issues and pull requests (179 of them issues) with the last push on 2026-12-22 as of 2026-12-22, v1.0.11 (2026-12-18) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 274 open issues and pull requests (180 of them issues) with the last push on 2026-12-23 as of 2026-12-23, v1.0.12 (2026-12-22) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -107,6 +107,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-18 - Refreshed the open issue count and the last push date (v1.0.10 still the latest release).
 - 2026-12-19 - Recorded v1.0.11 (2026-12-18: the `eigent` command line starting, following, and steering Tasks from a shell, a Task started there following the permissions chosen in Desktop, with Codex models picked from a list, several ChatGPT accounts switched between, attached files inline in the chat input, and a single Windows title bar), with the open issue count and the last push date refreshed.
 - 2026-12-20 - Refreshed the open issue count and the last push date (v1.0.11 still the latest release).
+- 2026-12-23 - Recorded v1.0.12 (2026-12-22: the Get started checklist on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts), with the open issue count and the last push date refreshed.
 
 ## See also
 

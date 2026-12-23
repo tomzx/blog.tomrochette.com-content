@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 309 open issues and pull requests (291 of them issues) with the last push on 2026-12-22 as of 2026-12-22.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 325 open issues and pull requests (296 of them issues) with the last push on 2026-12-23 as of 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,8 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-17 - Refreshed the open issue count and the last push date (v1.21.0 still the latest release).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, and the Pro overview's free-tier line (Pro simply removes those daily limits) intact; the pricing page served the tiers to scripted fetches again (Basic $50/mo, Pro $99/mo, Enterprise custom in the markup), so the 2026-12-16 client-rendered wall has lifted and the tiers stand re-read unchanged, with the open issue count and the last push date refreshed.
 
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (both API endpoints through the authenticated API after anonymous 403s, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, the Pro overview's free-tier line (Every Magic feature has a generous free tier, and Pro simply removes those daily limits) intact, and the pricing page serving the tiers to scripted fetches again (Basic $50/mo, Pro $99/mo, Enterprise custom in the markup), with the open issue count and the last push date refreshed.
+
 ## See also
 
 - [Open WebUI](../open-webui/index.md) - the feature-maximal self-hosted rival this note's abstraction contrasts with
@@ -107,10 +109,10 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 
 ## References
 
-- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-19
+- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-23
 - https://github.com/Mintplex-Labs/anything-llm - repository and positioning
 - https://api.github.com/repos/Mintplex-Labs/anything-llm/releases?per_page=4 - v1.21.0 released 2026-12-11 (custom roles and permissions), following v1.20.0 (2026-11-17, browser-extension sidebar chat), v1.19.0 (2026-10-26, built-in LLM for Docker via Lemonade and llama.cpp), and v1.18.0 (2026-10-13)
 - https://docs.anythingllm.com/ - features, agents, MCP compatibility, Docker self-hosting, Community Hub
 - https://docs.anythingllm.com/pro/overview - the Pro tier scope and the free-tier commitment
-- https://anythingllm.com/pricing - hosted tiers re-read in page source 2026-12-19 (Basic $50/mo, Pro $99/mo, Enterprise custom); it served a client-rendered shell to scripted fetches on 2026-12-16 with the tiers back in the markup by 2026-12-19
+- https://anythingllm.com/pricing - hosted tiers re-read in page source 2026-12-23 (Basic $50/mo, Pro $99/mo, Enterprise custom); it served a client-rendered shell to scripted fetches on 2026-12-16 with the tiers back in the markup since 2026-12-19
 - https://news.ycombinator.com/item?id=41457633 - the Show HN thread (368 points), including the citation and sandbox critiques, fetched via the Algolia items API

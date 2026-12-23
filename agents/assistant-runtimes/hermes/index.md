@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-22 pushed that day with 58,269 open issues and pull requests (22,288 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-23 pushed that day with 58,313 open issues and pull requests (22,406 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -125,6 +125,8 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-17 - Recorded v1.0.5 and v1.0.6 (both published 2026-12-16: v1.0.5 the patch rollup of 358 pull requests since v1.0.4 for the CLI, the desktop apps, the Microsoft Store app, Docker, and Hermes Cloud, v1.0.6 the Hermes Cloud fix keeping mobile push notifications connected after a Team Gateway restart leaves them disconnected), with the open issue count and the last push date refreshed.
 - 2026-12-18 - Recorded v1.0.7 (2026-12-18, the patch rollup of 148 pull requests since v1.0.6 shipped stable to every channel, with the full curated notes for this window deferred to v1.1.0), with the open issue count and the last push date refreshed.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (repo, releases, and tags APIs, the official site with the Portal tiers Free $0, Plus $20, Super $100, Ultra $200 confirmed unchanged, both HN threads via Algolia, the plagiarism-edit issue, the gadget SDK, both fold READMEs and the Reformed Agent LICENSE), recorded v1.0.8 (published 2026-12-20 08:07 UTC with notes dated 2026-12-19, the patch rollup of 416 pull requests since v1.0.7 for the CLI, the desktop apps, the Microsoft Store app, Docker, and Hermes Cloud, curated notes again deferred to v1.1.0), with the open issue count and the last push date refreshed.
+
+- 2026-12-23 - Refreshed the open issue count and the last push date (v1.0.8 still the latest release).
 
 ## See also
 

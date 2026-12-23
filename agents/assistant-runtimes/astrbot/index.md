@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,374 open issues and pull requests (758 of them issues) with the last push on 2026-12-22 as of 2026-12-22, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,369 open issues and pull requests (756 of them issues) with the last push on 2026-12-23 as of 2026-12-23, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,8 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-18 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, the 1,329-plugin badge and the zero-English-footprint record intact, and the openclaw-alternative repo-description claim corrected (the description dropped the tagline by 2026-12-20 and the README carries no openclaw mention either), with the open issue count and the last push date refreshed.
 
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after anonymous 403s, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release with the v4.30.0, v4.30.2, and v4.30.3 stable tags confirmed on the same read, the 1,329-plugin badge and the zero-English-footprint record (only astroturfing typo-matches) intact, and the description still carrying no openclaw mention with the README neither, with the open issue count and the last push date refreshed.
+
 ## See also
 
 - [QwenPaw](../qwenpaw/index.md) - the nearest rival on the channel matrix, with the offline-model counterbet
@@ -113,7 +115,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - https://github.com/AstrBotDevs/AstrBot - repository, description, license, adoption numbers as of 2026-10-07 (via the API)
 - https://raw.githubusercontent.com/AstrBotDevs/AstrBot/HEAD/README.md - features, platform and provider tables, deployment paths, community surfaces
 - https://api.github.com/repos/AstrBotDevs/AstrBot - stars, forks, issues, license, and dates as of 2026-10-10
-- https://api.github.com/repos/AstrBotDevs/AstrBot/releases?per_page=3 - the newest releases re-read 2026-12-20, v4.30.5 (published 2026-12-16) the latest
+- https://api.github.com/repos/AstrBotDevs/AstrBot/releases?per_page=3 - the newest releases re-read 2026-12-23, v4.30.5 (published 2026-12-16) the latest
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.0 - the v4.30.0 release notes (the upgrade warning, the Python 3.12 floor, the MCP tool renaming, the sub-agent rebuild)
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.2 - the v4.30.2 release notes (the plugin, messaging-platform, session, and dashboard fixes)
 - https://astrbot.app/ - the product landing, a thin page whose body renders client-side (the "Agentic AI 助手" tagline and the docs, blog, roadmap, and plugin portals serve in the HTML)
@@ -121,4 +123,4 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - https://github.com/AstrBotDevs/AstrBot/issues/8131 - the QQ official adapter's silent drop of non-@ group messages, fixed by PR 8838 in June 2026, the critical source (via the API)
 - https://hn.algolia.com/api/v1/search?query=AstrBot&tags=story&hitsPerPage=10 - the HN footprint search returning only astroturfing typo-matches, the zero-footprint evidence
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.3 - the v4.30.3 release notes (the model-configuration regrouping, the per-model Gemini thinking effort, the `max_output_tokens` switch, the upgrade guides)
-- https://api.soulter.top/astrbot/plugin-num - the README marketplace badge's data source (1,329 plugins as of 2026-12-17)
+- https://api.soulter.top/astrbot/plugin-num - the README marketplace badge's data source (1,329 plugins as of 2026-12-23)

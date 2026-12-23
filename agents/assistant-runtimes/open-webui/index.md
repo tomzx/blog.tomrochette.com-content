@@ -1,7 +1,7 @@
 ---
 title: Open WebUI
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, rag, licensing]
 readability: 3
@@ -25,7 +25,7 @@ The ecosystem now includes a native desktop app, an Open Terminal sandboxed exec
 
 ## Status
 
-Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 228 open issues and pull requests (195 of them issues) with the default branch last committed on 2026-12-19 as of 2026-12-22, v0.14.3 (2026-12-18) the latest release.
+Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 249 open issues and pull requests (197 of them issues) with the default branch last committed on 2026-12-19 as of 2026-12-23, v0.14.3 (2026-12-18) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-webui/open-webui&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,8 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the LICENSE file with the fifty-user window and the LICENSE_HISTORY pointer confirmed, the README with the a-home-for-AI framing intact, the license FAQ page, the license thread at 73 points, and the Algolia story search with the 101-point competitor story confirmed), recorded v0.14.1 (2026-12-17, saved artifacts and shared canvases) and v0.14.2 (2026-12-18, folders connected to machines, the default branch committed again with the releases), and refreshed the open issue count and the last push date.
 - 2026-12-19 - Recorded v0.14.3 (2026-12-18: chat controls moving to the + menu when the machine and working-directory labels do not fit beside the message box, faster large canvas edits, and screen-reader announcements), with the open issue count and the last commit date refreshed.
 
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after anonymous 403s, the LICENSE file with the branding conditions confirmed in the text, the license docs page, the README, the license thread at 73 points, and the Algolia story search), v0.14.3 (2026-12-18) confirmed still the latest release with nothing newer on the list, the branding clause, the 50-user threshold, the CLA, and the non-OSI admission unchanged, and the default branch still parked at 2026-12-19 with later pushes landing off it, with the open issue count refreshed.
+
 ## See also
 
 - [Assistant Runtimes Feature Matrix](../assistant-runtimes-feature-matrix/index.md) - the category comparison this note joins
@@ -112,8 +114,8 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 
 - https://github.com/open-webui/open-webui - README: features, ecosystem, install paths, license section
 - https://raw.githubusercontent.com/open-webui/open-webui/HEAD/LICENSE - the Open WebUI License text, read 2026-12-01: BSD-3 redistribution clauses plus the branding condition (50-user rolling 30-day window, written permission, or enterprise license), the LICENSE_HISTORY pointer, and the CLA term, reported by GitHub as NOASSERTION <!-- preflight-license: unknown -->
-- https://api.github.com/repos/open-webui/open-webui - stars, forks, issues, and dates as of 2026-10-10
-- https://api.github.com/repos/open-webui/open-webui/releases?per_page=6 - v0.14.2 (2026-12-18, folders connected to machines) and v0.14.1 (2026-12-17, saved artifacts and shared canvases) above v0.14.0 (2026-12-07, sharing with teams, programmable automations, personal project memories, and programmatic tool calling), back to v0.13.1 (2026-11-08), with v0.13.2 also landing 2026-11-08
+- https://api.github.com/repos/open-webui/open-webui - stars, forks, issues, and dates as of 2026-12-23
+- https://api.github.com/repos/open-webui/open-webui/releases?per_page=6 - the releases list re-read 2026-12-23: v0.14.3 (2026-12-18, chat controls, faster large canvas edits, screen-reader announcements) above v0.14.2 (2026-12-18, folders connected to machines) and v0.14.1 (2026-12-17, saved artifacts and shared canvases), back to v0.14.0 (2026-12-07, sharing with teams) and v0.13.5 (2026-11-25)
 - https://docs.openwebui.com/license/ - the branding clause, the 50-user threshold, the CLA, the fork-from-v0.6.5 path, and the non-OSI admission
 - https://news.ycombinator.com/item?id=43901575 - the BSD-3 to Open WebUI License thread (73 points, 59 comments), the critical source
 - https://hn.algolia.com/api/v1/search?query=%22Open+WebUI%22&tags=story&hitsPerPage=8 - the thread landscape, including the 101-point "OSS Alternative to Open WebUI" competitor story
