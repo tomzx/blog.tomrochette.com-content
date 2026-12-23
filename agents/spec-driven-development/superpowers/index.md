@@ -1,7 +1,7 @@
 ---
 title: Superpowers
 created: 2026-10-09
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, methodology, agent-skills, worktrees, open-source, llm=glm-5.4]
 readability: 3
@@ -92,6 +92,7 @@ The disagreeable claim I will defend: 297k stars for a mandatory methodology is 
 - 2026-12-12 - Recorded the v7.1.0 release (2026-12-12: brainstorming's shorter path for small work, fewer obvious questions with designs approvable in the first reply, one-message fixes skipping the design doc and plan, and branch and worktree guards), the work the 12-11 read found on side branches.
 - 2026-12-16 - Volatile refresh: pushed_at 2026-12-15 from a side-branch push with main last committing 2026-12-12 at v7.1.0, no new release.
 - 2026-12-18 - Rotation re-verification of every cited source (all alive: the README's 16-harness install table unchanged, the release notes standing at v7.1.0, the launch thread's 435 points re-read through the Algolia items API with the Firebase descendants count at 231, and the plugin-stats tracker serving) and volatile refresh: pushed_at 2026-12-18 from a side-branch push with the default branch still at the v7.1.0 release commit, no new release.
+- 2026-12-23 - Rotation re-verification of every cited source (all alive: the README's install table unchanged, the release notes standing at v7.1.0, the launch thread re-read at 435 points with the Firebase descendants count again 231, and the plugin-stats tracker serving); the repository state is unchanged from the 12-18 read, pushed_at 2026-12-18 with the default branch at the v7.1.0 release commit, no new release.
 
 ## See also
 

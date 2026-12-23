@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-23 | spec-driven-development | the spec-kitty PyPI downloads read failing (429 then a 404 for the package name on pypistats) leaves the figure at its 2026-12-20 read | the distribution's recorded move to GitHub Releases makes the PyPI figure a shrinking remainder; retry on the next volatile pass before retiring the clause
 - 2026-12-23 | model-access | a vendor's dated-suffix model rename (DeepSeek 1017 to 1214) landing across two members' catalogs the same week is recorded as reads beside each note's prior dated read, the standing limits carried | opencode-go's DeepSeek V4.1 Flash row and synthetic's syn:large:text target both renamed to the 1214 suffix at unchanged $100/$200
 - 2026-12-23 | model-access | a plan page's new variant family is a composition read with a catalog price history row, the docs privacy table lagging the product table by exactly the new rows | opencode-go's three Fast rows at a shared $20/$80 limit, the product table reading 33 against the docs privacy table's 30, GLM-5.2 absent from both
 - 2026-12-23 | model-access | a free model turning paid and joining the product table while a third-party tracker still lists it free is recorded with both readings dated | opencode-go's Muse Ember 1.1 reading $60/$240 paid on the product page against codingplan.org's free-fallback listing

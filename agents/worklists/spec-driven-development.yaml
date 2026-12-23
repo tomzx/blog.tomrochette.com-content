@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-23
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-20
+    last_checked: 2026-12-23
 # 40 most recent digest lines here (213 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-20 | cross-category | the people-and-publications dedicated-list search sighted EthicalML/awesome-agentic-engineering-resources (99 stars, pushed 2026-12-18) as a new awesome-list source candidate | the cross-category scanner sights its entries on the next broad-source pass; no wiring call requested"
