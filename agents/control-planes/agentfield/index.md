@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -95,6 +95,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live except the Medium writeup's standing 403 wall (citation stands, last read through a search excerpt); the train holding at v0.1.147 stable with the candidate line at rc.8 and PyPI verified in step at 0.1.147; the counters listed by type for the first time (38 open issues and 17 open pull requests as of 2026-12-10, against the 63 combined figure the earlier reads wrote as issues); no drift beyond the counters.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the GitHub API endpoints and the Medium write-up 403 to scripted fetches again); the tag line holding at v0.1.148-rc.10 with PyPI verified at 0.1.147 as of 2026-12-15, the push counter at 2026-12-11, and the counters unchanged (59 open issues and pull requests, 38 of them issues); no drift.
 - 2026-12-17 - Volatile refresh: the candidate line ran on from rc.10 to rc.32 (2026-12-17) with no new stable past v0.1.147 and PyPI verified in step; the counters refreshed (62 open issues and pull requests, 38 of them issues); the release-history line still reading PyPI at 0.1.146 corrected to the 2026-11-27 stable tag.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the api.github.com endpoints 403 to the unauthenticated check and read through `gh`, the Medium writeup's standing 403), with PyPI verified in step at 0.1.147, the candidate line holding at v0.1.148-rc.35, the pricing.md one-tier statement and the policy docs re-read unchanged, the HN search still returning no relevant thread on the name (17 hits, all unrelated projects sharing the words), and the counters and push date holding (70 open issues and pull requests as of 2026-12-19, pushed 2026-12-21); no drift.
 
 ## See also
 

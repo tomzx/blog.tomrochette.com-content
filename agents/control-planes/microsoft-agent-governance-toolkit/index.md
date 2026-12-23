@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It is published under the Microsoft organization, but the team states an intent 
 
 ## Status
 
-Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 202 open issues and pull requests (71 issues and 131 pull requests by the search API) as of 2026-12-22 and the default branch's latest commit on 2026-12-20 (the dotnet fix screening the embedded IPv4 in NAT64 translations in WebhookApprover, #4618, after the vite development-dependency bump, #4760, beside the 2026-12-16 SQL-validator test covering newline-separated EXEC xp_cmdshell and sp_* denials, #4524, after the 2026-12-15 dependency chores bumping fastapi, uvicorn, ModelContextProtocol from 2.4.0 to 2.4.1, and @octokit/webhooks, #4755, #4753, #4743, and #4742, after the 2026-12-14 commits the agent-sre fix not reporting a skipped string rollback as rolled_back, #4606, a non-blocking Windows test job, #3896, and stable per-control anchors in the compliance docs, #3895, after the 2026-12-12 docs pass aligning community and support references with GitHub Discussions, #4718, after the 2026-12-10 secure MCP server DID discovery and verification feature, #4529, the Agent Mesh message-signer fix rejecting a sub-second nonce ttl, #4713, and the agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
+Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 210 open issues and pull requests (74 issues and 136 pull requests by the search API) as of 2026-12-23 and the default branch's latest commit on 2026-12-23 (the hono dependency bumps, #4781 and #4780, after the dotnet fix screening the embedded IPv4 in NAT64 translations in WebhookApprover, #4618, after the vite development-dependency bump, #4760, beside the 2026-12-16 SQL-validator test covering newline-separated EXEC xp_cmdshell and sp_* denials, #4524, after the 2026-12-15 dependency chores bumping fastapi, uvicorn, ModelContextProtocol from 2.4.0 to 2.4.1, and @octokit/webhooks, #4755, #4753, #4743, and #4742, after the 2026-12-14 commits the agent-sre fix not reporting a skipped string rollback as rolled_back, #4606, a non-blocking Windows test job, #3896, and stable per-control anchors in the compliance docs, #3895, after the 2026-12-12 docs pass aligning community and support references with GitHub Discussions, #4718, after the 2026-12-10 secure MCP server DID discovery and verification feature, #4529, the Agent Mesh message-signer fix rejecting a sub-second nonce ttl, #4713, and the agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&theme=dark&legend=top-left" />
@@ -82,6 +82,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 - 2026-12-07 - No release past v4.1.0 and the default branch unchanged since the 2026-12-03 agent-os fix (#4685); the repository pushed 2026-12-07 off main again, and the open counters read 196 issues and pull requests, 66 of them issues.
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and live (the README, the launch post, and the April 2026 critique re-read unchanged), no release since v4.1.0 with PyPI at 4.1.0, the default branch's newest commits landing a docs pass (#4718) after the 2026-12-10 secure MCP server DID discovery and verification feature (#4529) and the Agent Mesh nonce-ttl fix (#4713), and the counters refreshed (179 open issues and pull requests, 66 of them issues).
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and live (the README, the launch post, and the April 2026 critique answering), no release since v4.1.0 with PyPI at 4.1.0, the default branch unchanged since the 2026-12-17 vite bump, and the counters unchanged (202 open issues and pull requests, 71 of them issues).
+- 2026-12-23 - Volatile refresh: the default branch moved to the 2026-12-23 hono dependency bumps (#4781 and #4780); the counters refreshed by type (74 open issues, 136 open pull requests as of 2026-12-23).
 
 ## See also
 
