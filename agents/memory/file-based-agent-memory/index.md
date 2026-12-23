@@ -77,6 +77,7 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page); no subject repository and no movement signals, and the Jules wind-down record stands on its 2026-11-25 reading.
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (agents.md, the Claude Code and Cursor memory docs, the Jules changelog, the liao.gg essay behind its standing wall, both Hacker News threads, and the best-practices page), all reachable; no subject repository and no facts changed, and the Jules wind-down record stands.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (agents.md still reporting over 60k open-source projects on the fetched text, the Claude Code and Cursor memory docs and the best-practices page unchanged, the liao.gg essay answering 200 to the browser-UA fetch this run, both Hacker News threads reachable, and the Jules changelog standing on its 2026-11-25 reading); no subject repository and no facts changed.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, both Hacker News threads, the Jules changelog, and the liao.gg essay answering 200 again), no facts changed; no subject repository.
 
 ## See also
 

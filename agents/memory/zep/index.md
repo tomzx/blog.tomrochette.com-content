@@ -1,7 +1,7 @@
 ---
 title: Zep
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, knowledge-graphs]
 readability: 3
@@ -94,6 +94,7 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper, the chart endpoints), no facts changed (the repository still pushed 2026-12-04 with no push movement since the 2026-12-05 check, and zep-ingest-v0.4.1 (2026-11-17) still the newest release object).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the zep repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read unchanged on the fetched text: monthly $125/$375 behind the Save-17-percent annual toggle with the 10,000/50,000/200,000 credit quotas and the 350-byte episode unit standing); the stray blank line the 2026-12-12 append left inside Changes collapsed.
+- 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the zep repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
 
 ## See also
 
