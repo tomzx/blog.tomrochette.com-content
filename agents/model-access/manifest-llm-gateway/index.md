@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -38,6 +38,8 @@ manifest@6.33.0 then released 2026-12-15 (21:26 UTC), its minor change offering 
 The 12-16 daytime pushes then fixed a provider-modal crash on custom provider links (#3250), made self-hosted the default dev mode in the docs (#3246), made cloud deploys manual (#3249), and stopped Dependabot opening Nest and Changesets major bumps (#3251), and the 12-17 push added key tags that split spend by project, team, or user (#3257), with manifest@6.33.0 still the latest release and the repo pushed 2026-12-17 (as of 2026-12-17).
 manifest@6.34.0 then released 2026-12-17 15:23 UTC, the key-tags minor (keys carry tags with every request counting against its key's tags, limits able to target a tag, Overview and Requests grouping and filtering by tag, a page per tag, tagging from the dashboard, CLI, and MCP server, the dashboard now calling harnesses keys with the old /harnesses and /agents links redirecting, and new accounts starting with a key named default), arriving after that read, with the repo pushed 2026-12-17 (as of 2026-12-17).
 manifest@6.34.1 then released 2026-12-18 16:35 UTC (a new provider connection enabled only on the key it was connected for plus the Playground instead of on every key, with enableForAllAgents: true on POST /api/v1/routing/:agentName/providers or all_agents: true on the manifest_provider_connect MCP tool restoring the old cross-key behavior), and the 12-19 default-branch push merged the polydactyl-tornado branch (#3267), with manifest@6.34.1 the latest release and the repo pushed 2026-12-19 (as of 2026-12-19).
+
+manifest@6.34.2 then released 2026-12-22 15:05 UTC (assistant tool-call turns to Amazon Bedrock Runtime GPT cross-Region profiles sending `content: null` instead of an empty string so GPT-6.1 Terra stops answering with an empty completion, and a Connect-a-platform pass giving the gateway URL and API key named copy buttons with an Agent instructions card copying a fuller text an AI agent can act on), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-23).
 
 ## Strengths
 
@@ -85,6 +87,8 @@ Recommended for engineers running several agents against multiple providers who 
 - 2026-12-17 - Push refresh: the 12-16 daytime pushes fixed a provider-modal crash on custom provider links (#3250), made self-hosted the default dev mode in the docs (#3246), made cloud deploys manual (#3249), and stopped Dependabot opening Nest and Changesets major bumps (#3251), and the 12-17 push added key tags splitting spend by project, team, or user (#3257), with manifest@6.33.0 (2026-12-15) still the latest release; the repo pushed 2026-12-17.
 - 2026-12-18 - Release refresh: manifest@6.34.0 released 2026-12-17 15:23 UTC, the key-tags minor (keys carrying tags with every request counting against its key's tags, limits targeting a tag, Overview and Requests grouping and filtering by tag, a page per tag, tagging from the dashboard, CLI, and MCP server, the dashboard renamed to harnesses keys with old links redirecting, and new accounts starting with a key named default), arriving after the 12-17 push refresh had read manifest@6.33.0 still latest; the repo pushed 2026-12-17.
 - 2026-12-22 - Release refresh: manifest@6.34.1 released 2026-12-18 (a new provider connection enabled only on the key it connected for plus the Playground instead of every key, enableForAllAgents restoring the old behavior), arriving after the 12-18 read had recorded manifest@6.34.0; the default-branch listing shows one 2026-12-19 merge while the repo pushed 2026-12-22 per the API.
+
+- 2026-12-23 - Release refresh: manifest@6.34.2 released 2026-12-22 15:05 UTC (Bedrock Runtime GPT profiles receiving `content: null` on assistant tool-call turns, and named copy buttons plus an Agent instructions card on the Connect-a-platform screen), so manifest@6.34.2 is the latest release (as of 2026-12-23).
 
 ## See also
 
