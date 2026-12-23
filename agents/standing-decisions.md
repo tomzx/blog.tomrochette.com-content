@@ -12,6 +12,7 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-23 | code-review | the vendor-run kodustech/awesome-ai-code-review list stays unwired and no credible dedicated code-review list has appeared | pushed_at still 2026-06-28 at 55 stars on 2026-12-23, and the awesome-qualified GitHub name search still puts only sub-3-star lists first (ianwieds/awesome-ai-code-review 2, furudo-erika/awesome-ai-code-review-tools 2, indoor47/awesome-ai-code-review 0, ishandutta2007/Awesome-AI-Code-Review 0); evidence update for open q21
 - 2026-12-23 | skills | the Claude Code changelog's 2.1.353 entry promotes skills from MCP servers to general availability after the 2.1.347 cloud-provider beta broadening, recorded in the anthropic-agent-skills note with 2.1.354's skill-command model-field fixes | extends the 2026-12-04 changelog line
 - 2026-12-23 | task-management | q24 evidence refreshed: no independent adoption signal moved for TomzxCode/agentic (1 star, 4 open issues and pull requests, no releases, pushed 2026-12-23) | owner-site evidence only; the rejection stands, the owner-tools exception question stays open
 - 2026-12-23 | task-management | the dedicated-list check found no credible task-management-specific list for the twenty-fifth consecutive run | the repository search returned no task-management-specific awesome list
