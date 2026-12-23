@@ -1,7 +1,7 @@
 ---
 title: agents-cron
 created: 2026-11-08
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, executions, cron, scheduling, self-hosted, local-first]
 readability: 3
@@ -25,11 +25,11 @@ It is a single-maintainer TypeScript project by fookhsu, first published on npm 
 ## Status
 
 **Active and shipping on a weekly release train, with a small but measurable install footprint.**
-3 stars as of 2026-11-08 (GitHub API), 0 forks and 3 open issues as of 2026-12-19, created 2026-09-10 and pushed 2026-11-16, with the default branch's head dated the same day.
-The npm package counts 1,345 downloads from 2026-11-19 to 2026-12-19 (dated-range query, down from 1,704 on the 2026-11-16 to 12-16 window, a steep slide in the tool's only adoption signal), and Pi's official package registry page reports 1,695/mo and 243/wk as of 2026-12-19, at version 0.18.2 published 2026-11-16, still the newest cut thirty-three days on.
+3 stars as of 2026-11-08 (GitHub API), 0 forks and 3 open issues as of 2026-12-23 (unchanged), created 2026-09-10 and pushed 2026-11-16, with the default branch's head dated the same day.
+The npm package counts 1,171 downloads from 2026-11-23 to 2026-12-23 (dated-range query, down from 1,345 on the 2026-11-19 to 12-19 window, a steep slide in the tool's only adoption signal), and Pi's official package registry page reports 1.2K downloads per month (the page's own rounded display) as of 2026-12-23, at version 0.18.2 published 2026-11-16, still the newest cut thirty-seven days on.
 The store has been migrated twice in a month of releases (`.pi/scheduler/` to `.agents/cron/` at 0.7.0, project files to the global registry at 0.9.0), both migrations are documented and automatic.
 The release train moved three cuts on 2026-11-08 alone (0.16.2, 0.17.0, 0.18.0): 0.17.0 rewrote the CLI's output as a machine-readable contract aimed at agents, and 0.18.0 unified one vocabulary (intervals, timestamps, task and run lines) across every surface; two more cuts landed 2026-11-16, 0.18.1 polishing the CLI and dashboard run detail, and 0.18.2 adding first-class Feishu (signature-secured) and Telegram notification channels beside webhook, email, and desktop, plus an `agents-cron feedback` command that reports bugs and ideas to the author's inbox (diagnostics only, prompts opt-in per report).
-The independent footprint is zero: no Hacker News thread as of 2026-12-19 searches (one incidental match in an unrelated Show HN), no blog write-ups, and the third-party listings that exist (omppackages, which marks it untested on omp) are directory automation, not coverage.
+The independent footprint is zero: no Hacker News thread as of 2026-12-23 searches (one incidental match in an unrelated Show HN), no blog write-ups, and the third-party listings that exist (omppackages, which marks it untested on omp) are directory automation, not coverage.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fookhsu/agents-cron&type=date&theme=dark&legend=top-left" />
@@ -47,7 +47,7 @@ The independent footprint is zero: no Hacker News thread as of 2026-12-19 search
 
 ## Cautions
 
-- **One maintainer, three stars, and no independent coverage as of 2026-12-19**; the npm install count is the only adoption evidence, and the repo-centric signals read near-zero.
+- **One maintainer, three stars, and no independent coverage as of 2026-12-23**; the npm install count is the only adoption evidence, and the repo-centric signals read near-zero.
 - AGPL-3.0 is fine for a CLI you run but a real consideration for anyone embedding the scheduler core in a hosted product.
 - Local-first means you own the crontab, Node >= 22.19.0, and the minimal-PATH footgun (cron strips PATH, so the docs make `AGENTS_CRON_PI_BIN` and friends a required ritual), with no managed service to fall back on.
 - Imported or agent-created tasks run prompts with your credentials; import defaults to disabled and deletion asks for confirmation, but the review burden stays yours.
@@ -81,6 +81,7 @@ My disagreeable claim: the borrow-the-runtime pattern here (spawn the CLI you al
 
 - 2026-12-16 - Fully re-verified in rotation with every cited URL re-fetched: the release train unchanged at 0.18.2 (2026-11-16, still the newest cut a month on, the default branch's head the same day's Feishu and Telegram commit), npm trailing-month downloads refreshed (1,672 on the 2026-11-12 to 12-12 window to 1,704 on the 2026-11-16 to 12-16 window, dated-range queries, with the two recorded fixed windows re-reading unchanged at 3,235 and 2,943), the Pi page refreshed (2,841/mo and 296/wk to 1,695/mo and 243/wk), the counters re-verified unchanged (0 forks, 3 open issues, pushed 2026-11-16), the README's design rules, storage layout, adapter layer, notification channels, and AGPL-3.0 license re-confirmed, and the coverage footprint re-confirmed still empty (omp still marks it untested).
 - 2026-12-19 - Fully re-verified in rotation with every cited URL re-fetched: the release train unchanged at 0.18.2 (2026-11-16, still the newest cut thirty-three days on, the default branch's head the same day's Feishu and Telegram commit), npm trailing-month downloads refreshed (1,704 on the 2026-11-16 to 12-16 window to 1,345 on the 2026-11-19 to 12-19 window, dated-range queries), the Pi page unchanged (0.18.2, 1,695/mo and 243/wk), the counters re-verified unchanged (0 forks, 3 open issues, pushed 2026-11-16), the README's design rules, storage layout, adapter layer, notification channels, and AGPL-3.0 license re-confirmed, and the coverage footprint re-confirmed still empty (omp still marks it untested).
+- 2026-12-23 - Fully re-verified in rotation with every cited URL re-fetched: the release train unchanged at 0.18.2 (2026-11-16, still the newest cut thirty-seven days on, the default branch's head the same day's Feishu and Telegram commit), npm trailing-month downloads refreshed (1,345 on the 2026-11-19 to 12-19 window to 1,171 on the 2026-11-23 to 12-23 window, dated-range queries, with the three newest fixed windows re-reading above their recorded figures from npm's late reporting at 1,804, 1,786, and 1,401), the Pi page refreshed (1,695/mo and 243/wk to the page's rounded 1.2K/month), the counters re-verified unchanged (0 forks, 3 open issues, pushed 2026-11-16), the README's design rules (the time-is-not-ours lead), storage layout, adapter layer, notification channels, and AGPL-3.0 license re-confirmed, and the coverage footprint re-confirmed still empty (omp still marks it untested).
 ## See also
 
 - [Aeon](../aeon/index.md) - the Actions-hosted cron cousin, repo-as-deployment instead of local crontab
@@ -91,18 +92,19 @@ My disagreeable claim: the borrow-the-runtime pattern here (spawn the CLI you al
 
 ## References
 
-- https://api.github.com/repos/fookhsu/agents-cron - counters (3 stars, 0 forks, 3 open issues, created 2026-09-10, pushed 2026-11-16), TypeScript, AGPL-3.0, as of 2026-12-19
-- https://raw.githubusercontent.com/fookhsu/agents-cron/main/README.md - the design rules, adapter layer, cron setup, storage layout, the five notification channel types, the setup-notify wizard, the feedback command, and the rename history (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
-- https://raw.githubusercontent.com/fookhsu/agents-cron/main/LICENSE - the AGPL-3.0 license text (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
-- https://api.github.com/repos/fookhsu/agents-cron/commits?per_page=3 - default-branch activity, head at the 2026-11-16 first-class Feishu and Telegram commit above the 0.18.2 release commit (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
-- https://api.github.com/repos/fookhsu/agents-cron/tags?per_page=5 - the tag train, v0.18.2 down to v0.16.2 on the five-item page (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
-- https://registry.npmjs.org/agents-cron - the package record: latest 0.18.2, created 2026-10-18, last modified 2026-11-16 (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
+- https://api.github.com/repos/fookhsu/agents-cron - counters (3 stars, 0 forks, 3 open issues, created 2026-09-10, pushed 2026-11-16), TypeScript, AGPL-3.0, as of 2026-12-23
+- https://raw.githubusercontent.com/fookhsu/agents-cron/main/README.md - the design rules, adapter layer, cron setup, storage layout, the five notification channel types, the setup-notify wizard, the feedback command, and the rename history (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://raw.githubusercontent.com/fookhsu/agents-cron/main/LICENSE - the AGPL-3.0 license text (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://api.github.com/repos/fookhsu/agents-cron/commits?per_page=3 - default-branch activity, head at the 2026-11-16 first-class Feishu and Telegram commit above the 0.18.2 release commit (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://api.github.com/repos/fookhsu/agents-cron/tags?per_page=5 - the tag train, v0.18.2 down to v0.16.2 on the five-item page (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://registry.npmjs.org/agents-cron - the package record: latest 0.18.2, created 2026-10-18, last modified 2026-11-16 (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
 - https://api.npmjs.org/downloads/point/2026-11-02:2026-12-02/agents-cron - 3,159 downloads in the trailing month, dated-range query (fetched 2026-12-02, re-reading 3,235 on 2026-12-12 with npm's late reporting; the 2026-10-20 to 2026-11-20 range read 5,184 on 2026-11-20)
 - https://api.npmjs.org/downloads/point/2026-11-05:2026-12-05/agents-cron - 2,862 downloads in the trailing month, dated-range query (fetched 2026-12-05, re-reading 2,943 on 2026-12-12; the 2026-11-02 to 2026-12-02 range read 3,159 on 2026-12-02)
-- https://api.npmjs.org/downloads/point/2026-11-12:2026-12-12/agents-cron - 1,672 downloads in the trailing month, dated-range query (fetched 2026-12-12; the newest trailing-month window below supersedes it)
-- https://api.npmjs.org/downloads/point/2026-11-16:2026-12-16/agents-cron - 1,704 downloads in the trailing month, dated-range query (fetched 2026-12-16)
-- https://api.npmjs.org/downloads/point/2026-11-19:2026-12-19/agents-cron - 1,345 downloads in the trailing month, dated-range query (fetched 2026-12-19)
-- https://pi.dev/packages/agents-cron - Pi's official package page: version 0.18.2, 1,695/mo and 243/wk downloads as of 2026-12-19, extension and skill types, the rename note
-- https://omppackages.com/packages/agents-cron - third-party directory listing, marked untested on omp (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, and 2026-12-16)
-- https://hn.algolia.com/api/v1/search?query=%22agents-cron%22&tags=story - the coverage search finding no dedicated thread as of 2026-12-16 (re-fetched 2026-12-12 and 2026-12-16)
-- https://raw.githubusercontent.com/Intrect-io/OpenSwarm/main/README.md - the optional daemon layer read for the design-rule contrast: the daemon as an optional orchestration layer, cron profiles, events as the fast path with cron reconciling what a daemon outage missed (fetched 2026-12-05, re-fetched 2026-12-12)
+- https://api.npmjs.org/downloads/point/2026-11-12:2026-12-12/agents-cron - 1,672 downloads in the trailing month, dated-range query (fetched 2026-12-12, re-reading 1,804 on 2026-12-23 with npm's late reporting; the newest trailing-month window below supersedes it)
+- https://api.npmjs.org/downloads/point/2026-11-16:2026-12-16/agents-cron - 1,704 downloads in the trailing month, dated-range query (fetched 2026-12-16, re-reading 1,786 on 2026-12-23 with npm's late reporting)
+- https://api.npmjs.org/downloads/point/2026-11-19:2026-12-19/agents-cron - 1,345 downloads in the trailing month, dated-range query (fetched 2026-12-19, re-reading 1,401 on 2026-12-23 with npm's late reporting)
+- https://api.npmjs.org/downloads/point/2026-11-23:2026-12-23/agents-cron - 1,171 downloads in the trailing month, dated-range query (fetched 2026-12-23)
+- https://pi.dev/packages/agents-cron - Pi's official package page: version 0.18.2, the page's rounded 1.2K downloads per month as of 2026-12-23 (1,695/mo and 243/wk on the 2026-12-19 read), extension and skill types, the rename note
+- https://omppackages.com/packages/agents-cron - third-party directory listing, marked untested on omp (re-fetched 2026-12-02, 2026-12-05, 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://hn.algolia.com/api/v1/search?query=%22agents-cron%22&tags=story - the coverage search finding no dedicated thread as of 2026-12-16 (re-fetched 2026-12-12, 2026-12-16, and 2026-12-23)
+- https://raw.githubusercontent.com/Intrect-io/OpenSwarm/main/README.md - the optional daemon layer read for the design-rule contrast: the daemon as an optional orchestration layer, cron profiles, events as the fast path with cron reconciling what a daemon outage missed (fetched 2026-12-05, re-fetched 2026-12-12 and 2026-12-23)
