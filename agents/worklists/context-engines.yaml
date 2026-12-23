@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-23
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-22
+    last_checked: 2026-12-23
 # 47 most recent digest lines here (219 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-22 | context-engines | a benchmark claim citing a percent the cited page does not itself state (derivable only from its totals) is re-grounded on rotation to the page's own stated figures | augment-code's 41-percent internal-eval claim re-grounded to $3.90 vs $6.49 per passing task (61 vs 62 passes) after the full-page read found no 41 percent on it, extending the 2026-12-09 jevgrep exact-figure ruling"
