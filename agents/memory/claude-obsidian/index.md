@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 ## Status
 
 **Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-20 on side branches (v3.1.1 released 2026-12-17 from the default branch, quiet since), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-22).
+15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-23 on side branches (v3.1.1 released 2026-12-17 from the default branch, quiet since), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-23).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,8 @@ Everything stays local: no cloud database, no telemetry, and web research or any
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&legend=top-left" />
 </picture>
 
-Latest release v3.1.0 (December 3) makes the vault harder to break and safer to share with AI: saves survive crashes and synced folders (WSL2, SMB, iCloud) with stale locks cleaned up safely and long-running vaults prunable instead of slowing down, note text is kept out of the model's instructions, hidden control characters are stripped, private network addresses are blocked for capture, and the ingest and lint workers can no longer run shell commands.
+The newest published release is v3.1.1 (2026-12-17), a patch release for one lint performance fix: lint no longer slows quadratically on one very long line of repeated list or quote markers (parsing is now linear with results unchanged), privately reported with a reproducer and a suggested fix by Siwen Jin, Jiahao Zeng, Yanwei Sun, and Zifeng Kang of BUPT.
+v3.1.0 (December 3) makes the vault harder to break and safer to share with AI: saves survive crashes and synced folders (WSL2, SMB, iCloud) with stale locks cleaned up safely and long-running vaults prunable instead of slowing down, note text is kept out of the model's instructions, hidden control characters are stripped, private network addresses are blocked for capture, and the ingest and lint workers can no longer run shell commands.
 It also brings Google Antigravity and ZCode into the setup script, has Gemini CLI share `~/.agents/skills/` with Codex, teaches BM25 search Arabic with links resolving across composed and decomposed Unicode file names (the search index rebuilds once on upgrade, schema 2 to 3), fixes Python 3.9 imports, and runs CI on Linux, macOS, and Windows; every fix prepared for 3.0.2 is included, so there is no 3.0.2.
 v3.0.1 (2026-10-21) restored the plugin name `claude-obsidian` after the same-day v3.0.0 had renamed it `agricidaniel-obsidian`, with the marketplace rename map migrating installs back; v2.2.0 shipped 2026-09-10.
 The README's own badges celebrate a GitHub-trending-repository-of-the-day placement, and the install surface links a paid marketing community, so the distribution story is trending pages and social channels.
@@ -87,6 +88,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository and releases API endpoints, the raw README, CHANGELOG, and install guide, and the HN name search), no facts changed (the repository still pushed 2026-12-13 on side branches with the default branch quiet since the December 3 release, v3.1.0 still the newest tag); the push-date re-check refreshed to 2026-12-16.
 - 2026-12-18 - Recorded v3.1.1 (December 17, published after the December 16 rotation read named v3.1.0 the newest tag): a patch release for one lint performance fix, lint no longer slowing quadratically on one very long line of repeated list or quote markers (parsing now linear with results unchanged), privately reported with a reproducer and a suggested fix by Siwen Jin, Jiahao Zeng, Yanwei Sun, and Zifeng Kang of BUPT; no commit sits past the tag; the default-branch-dormancy sentence in Status reworded and the push date refreshed to 2026-12-17.
 - 2026-12-22 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-20 sits outside the default branch, quiet since the December 17 release); no facts changed.
+- 2026-12-23 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-23 sits outside the default branch, quiet since the December 17 release); the Status lead moved from the stale v3.1.0 to v3.1.1 with the release paragraph landed beside it (the 2026-12-18 record had left the lead and the paragraph unlanded); the push date refreshed to 2026-12-23.
 
 ## See also
 

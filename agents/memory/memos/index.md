@@ -1,7 +1,7 @@
 ---
 title: MemOS
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -102,6 +102,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2026-12-18 - Volatile re-verification: no release after v2.0.36; the default branch moved past the v2.0.36 release commit for the first time since November 9 with three CI commits (inactivity warnings after 358 idle days and stale conversations closed seven days later #2736, no memory behavior change); the push date refreshed to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after v2.0.36; the default-branch batch grew from three CI commits to 19 past the tag (December 18-to-19: viewer plugin support for DSH 0.2.2 and 0.3.0 RCs with ChatGPT sign-in and model selection #2632 and #2617, and macos-26 runners for the local plugin ARM64 prebuilds #2746); the push date refreshed to 2026-12-19.
 - 2026-12-22 - Volatile re-verification: no release after v2.0.36; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-22 sits outside the default branch; no facts changed.
+- 2026-12-23 - Volatile re-verification: no release after v2.0.36; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-23 sits outside the default branch; no facts changed.
 
 ## See also
 
