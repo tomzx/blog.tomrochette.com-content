@@ -1,7 +1,7 @@
 ---
 title: Copilot CLI
 created: 2026-10-05
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, github, microsoft, terminal]
 readability: 3
@@ -125,6 +125,7 @@ Not for teams with open-client mandates, and not for untrusted repositories unti
 - 2026-12-17 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed re-read this run while recording the 1.0.128 promotion and the 1.0.129 burst, the npm dist-tags endpoint answering Unauthorized again, and the dated npm downloads window figure left standing per the range-recalc ruling, against the GitHub API.
 - 2026-12-18 - Recorded the 1.0.129 prerelease burst continuing: v1.0.129-3 and v1.0.129-4 (both published December 17) and v1.0.129-5 (published December 18) past the recorded -0 through -2, the 1.0.128 stable unmoved (npm dist-tags not re-read after the endpoint's December Unauthorized streak, per the standing ruling), against the GitHub releases API.
 - 2026-12-19 - Recorded the 1.0.129 stable (published December 18) promoting the 1.0.129-0 through 1.0.129-5 burst and adding saved folder access for future sessions through `/add-dir <dir> --save` with `/list-dirs` viewing and `/remove-dir` revoking, and swept the Status head from its 1.0.128 lag to the promote-then-burst form, against the GitHub releases API.
+- 2026-12-23 - Recorded the 1.0.130-1 through 1.0.130-6 prerelease burst (published December 21-23) past the unchanged 1.0.129 stable, npm latest unverified this run as registry.npmjs.org answered Unauthorized again, against the GitHub releases API.
 
 ## See also
 

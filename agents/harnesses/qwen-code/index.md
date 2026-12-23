@@ -1,7 +1,7 @@
 ---
 title: Qwen Code
 created: 2026-08-24
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, alibaba]
 readability: 3
@@ -26,7 +26,7 @@ It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama 
 ## Status
 
 **Active and self-hosting in an unusual sense: the README states the project uses its own agent to file issues, submit PRs, review code, and run tests.**
-The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-20 (GitHub API, as of 2026-12-20).
+The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-23 (GitHub API, as of 2026-12-23).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QwenLM/qwen-code&type=date&theme=dark&legend=top-left" />
@@ -118,6 +118,7 @@ Not for workflows where model behavior provenance or data residency is tightly g
 - 2026-12-18 - Recorded the v0.30.6 stable (published December 17, the sdk-typescript-v0.1.57 tag published the same day): clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions while desktop hover keeps the preview, against the GitHub releases API.
 - 2026-12-20 - Recorded the v0.30.8 stable (published December 19, with desktop-v0.30.8 and sdk-typescript-v0.1.58 bundling CLI 0.30.8 on December 20 and no v0.30.7 on the feed): an official Spring Boot Starter for embedded Managed Agent staying inert until enabled, an opt-in Java-embedded definition preparation path, and managed-agent support for embedded external Runtime and Workspace execution, with the known issue that 0.30.8 shipped without its Managed runtime release assets so `qwen serve --managed` cannot download the agent-server jar (both mirrors 403/404, #21542, a fixed release promised); the default branch pushed 2026-12-20, against the GitHub releases API.
 - 2026-12-22 - Recorded the v0.30.9 stable (published December 20, past the v0.30.8 stable the same run date's bullet recorded) and the v0.31.0 stable with sdk-typescript-v0.1.60 bundling CLI 0.31.0 (published December 22): v0.30.9 running JavaScript workers with the bundled interpreter on AOT installs, keeping CLI relaunches on the compiled app, and reporting a missing interpreter instead of recursing, and v0.31.0 adding optional MySQL 8+ databases for `qwen serve --managed` through `--managed-db-url` and related flags or environment variables with embedded H2 still the default; swept the stable head from v0.30.8 and the pushed date to 2026-12-22, against the GitHub releases API.
+- 2026-12-23 - Refreshed the pushed date to 2026-12-23 (GitHub API), with v0.31.0 and sdk-typescript-v0.1.60 (both published December 22) still the newest stables on the feed.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -95,6 +95,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the repository facts re-read through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests), the FORK_DELTA.md and README re-read live, and the releases endpoint still answering with rust-v0.0.71, against the GitHub API.
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the dark star-history variant 403 in the batch and 200 on retry): the repository facts re-read through the authenticated API (pushed 2026-12-14, rust-v0.0.71 still the newest release) and FORK_DELTA.md re-read with its pinned Codex base moved again to 6837a0f9 (90b9cdaa at the 2026-12-12 reading), still a sync no release has carried, against the GitHub API and the repository files.
+- 2026-12-23 - The repository pushed 2026-12-22 (GitHub API, re-read through the authenticated API), with rust-v0.0.71 still the newest release on the feed.
 
 ## See also
 
@@ -105,7 +106,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 ## References
 
-- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests)
+- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests; re-read 2026-12-23: pushed 2026-12-22)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md - the Kimi K3 note, the `/harness` list, ACP and Codex SDK compatibility, and the portability story
 - https://www.openinterpreter.com/blog/open-interpreter - the 2026-07-13 relaunch post: Apache-2.0, built on Codex CLI, and the harness-emulation rationale (the page is JS-rendered, so I extracted its text through a proxy; the direct fetch returned 200 with only the title)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-12, the base commit re-read at 90b9cdaa (a288a05d at the 2026-12-08 reading)

@@ -1,7 +1,7 @@
 ---
 title: Ante
 created: 2026-08-30
-updated: 2026-12-18
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, single-binary, local-models]
 readability: 3
@@ -125,6 +125,7 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 
 - 2026-12-16 - Recorded the v0.4.9 and v0.4.10 releases (both published December 16, the default branch pushed 2026-12-16): v0.4.9 (notes dated December 15) built `find` and `grep` into the Bash tool with new sessions starting on each provider's everyday model instead of its flagship and most read-only Strict-mode searches no longer asking for approval, and v0.4.10 made Auto the default permission mode with permission rules checked against each command in a Bash script, `-L` support in the built-in `grep`, `-printf` in the built-in `find`, and sessions starting in Auto when no permission mode is set; the releases reference annotation swept to v0.4.10, against the GitHub releases API.
 - 2026-12-18 - Recorded the v0.4.11 release (published December 17, the default branch pushed 2026-12-17): Bash honoring a `timeout` argument, the built-in `grep` and `find` accepting more common options, and models with a 1M-token context compacting earlier, against the GitHub releases API.
+- 2026-12-23 - Rotation re-verification, re-fetching every cited reference (all live): the eval page re-read still leading with Terminal-Bench 4.1 and the 65.6 percent Gemini 4 Neon best, the docs site, README, BINARY-TERMS preview terms, and the 169-point launch thread (Algolia) re-read live, and the releases reference annotation swept from its stale v0.4.10 stamp to v0.4.11 (published December 17); the default branch pushed 2026-12-22 with no release past v0.4.11 on the feed, against the GitHub API, the eval page, and the Algolia API.
 
 ## See also
 
@@ -141,4 +142,4 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 - https://raw.githubusercontent.com/AntigmaLabs/ante/main/README.md - feature surface and provider list
 - https://raw.githubusercontent.com/AntigmaLabs/ante/main/BINARY-TERMS.md - the separate preview license for prebuilt binaries
 - https://news.ycombinator.com/item?id=49245437 - the August 10, 2026 launch thread, 169 points (verified via Algolia API)
-- https://github.com/AntigmaLabs/ante/releases - v0.4.10, published 2026-12-16 (verified via GitHub API 2026-12-16)
+- https://github.com/AntigmaLabs/ante/releases - v0.4.11, published 2026-12-17 (verified via the GitHub API, re-checked 2026-12-23)

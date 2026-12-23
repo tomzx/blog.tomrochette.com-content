@@ -1,7 +1,7 @@
 ---
 title: fx
 created: 2026-08-29
-updated: 2026-12-19
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zig, vercel, embedding]
 readability: 3
@@ -96,6 +96,7 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 - 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): v0.0.20 still the newest release with the push date refreshed to 2026-12-14, and the site's binary-size claim moved from 6.87 to 7.62 MiB (What it is updated), against the GitHub API and the site.
 - 2026-12-18 - Refreshed the push date to 2026-12-18 (GitHub API), with v0.0.20 (published December 9) still the newest release, against the GitHub API.
 - 2026-12-19 - Recorded the v0.0.21 release (published December 18): 85% less memory on macOS over 100 file reads, `/resume` reopening 30 times faster on Linux across 10,000 saved chats, unsent prompts made durable, and a Holiday Builder Bundle giving eligible teams a first month of Pro and Token Pass for $10, against the GitHub releases API.
+- 2026-12-23 - Refreshed the push date to 2026-12-23 (GitHub API), with v0.0.21 (published December 18) still the newest release.
 
 ## See also
 

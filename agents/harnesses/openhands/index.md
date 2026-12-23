@@ -1,7 +1,7 @@
 ---
 title: OpenHands
 created: 2026-08-27
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, agent-platforms]
 readability: 3
@@ -111,6 +111,7 @@ Not for someone who wants a zero-migration, opinionated coding workflow today, b
 - 2026-12-18 - Recorded the v1.55.0 release (published December 18): DigitalOcean agents with the session key driving DigitalOcean sessions (#18707) and canvas pairing another device by one-time link or QR code (#18711), against the GitHub releases API.
 - 2026-12-19 - Recorded the v1.56.0 and v1.57.0 releases (both published December 18): tag editing for Cloud conversations (#20622) with a per-run budget, and a Factories Overview page with run totals and merged-PR metrics (#20798), sweeping the Status head from its v1.54.0 lag to v1.57.0, against the GitHub releases API.
 - 2026-12-22 - Recorded the v1.58.0 release (published December 21): service account conversations followed up with All Hands Mode (OHE-3843) and factory table metric cards rendered; swept the Status head from v1.57.0 and the pushed date to 2026-12-22, against the GitHub releases API.
+- 2026-12-23 - Refreshed the pushed date to 2026-12-23 (GitHub API), with v1.58.0 still the newest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-12-20
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -25,7 +25,7 @@ It is made by the Nano Collective, a self-described home for privacy-first, loca
 ## Status
 
 **Active and healthy for its size, with a footprint that is easy to miss.**
-The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2026-12-20 (GitHub API, as of 2026-12-20).
+The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2026-12-23 (GitHub API, as of 2026-12-23).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&theme=dark&legend=top-left" />
@@ -90,6 +90,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): v1.32.0 (published 2026-11-04) still the newest release on the feed, the registry still latest at 1.32.0 under MIT, the docs pages still carrying the skills-daemon and ACP claims, and the HN footprint still the two 1-point threads beside the distinct Nanocode and Nanocodex projects; refreshed the push date to 2026-12-11, and corrected the sponsorship and sister-project reading against the collective's site (the Open Collective program replaced the named-sponsor listing, and the site's fetchable text no longer names Atlas Cloud, Nanotune, or Sentinel); the November 5 to December 4 npm window re-read 14,367 against the dated 13,784, range-recalc drift with the as-of date standing.
 - 2026-12-13 - Refreshed the push date to 2026-12-12 (GitHub API), with v1.32.0 still the newest release on the feed.
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live): the repository pushed 2026-12-20, v1.32.0 (published November 4) still the newest release on the feed and the registry still latest at 1.32.0, the license still NOASSERTION per the preflight annotation, and the docs pages re-read live, against the GitHub API and the npm registry.
+- 2026-12-23 - Refreshed the push date to 2026-12-23 (GitHub API), with v1.32.0 (published November 4) still the newest release on the feed and the registry still latest at 1.32.0.
 
 ## See also
 

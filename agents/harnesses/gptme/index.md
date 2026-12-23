@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-12-22
+updated: 2026-12-23
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -23,7 +23,7 @@ Providers are your choice: Anthropic, OpenAI, Google, Grok, DeepSeek, OpenRouter
 
 ## Status
 
-Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks, 186 open issues and pull requests as of 2026-12-15, and a push date of 2026-12-22 (GitHub API, as of 2026-12-22), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
+Active and steadily shipped: 4,448 stars as of 2026-10-13, 478 forks, 186 open issues and pull requests as of 2026-12-15, and a push date of 2026-12-23 (GitHub API, as of 2026-12-23), with weekly dev pre-releases and stable v0.37.0 (November 15, 2026), a 30-feature release that hardens the hooks seam (a pre-execution deny that can reject tool calls, enforced secret-path reads, and warnings before externally enforced session deadlines), adds local peer discovery that wakes conversations for peer messages, subagent work (cache-aware usage breakdowns, a retained-worktree GC path, a cross-restart writer lease, and a yield operation that checkpoints and ends an attempt as blocked_external), a TUI work-overview screen for child agents and monitors, and OSC 7501 lifecycle reporting, on top of stable v0.36.0 (November 2, 2026) adding an OpenCode Go DeepSeek provider, Windows Authenticode signing for the installer and sidecar, opt-in project verification discovery, a managed default move to claude-sonnet-5.5 over OpenRouter, and per-finding evidence fields with multi-pass consensus preservation on review findings, on top of stable v0.35.1 (October 15, 2026) on top of v0.35.0 the same day, a 61-feature release adding a memory guard that kills the agent's largest command when system memory runs low, queued prompts that steer the running turn, Ctrl+C tool stops in the TUI, and an IPython kernel-process split (v0.35.1); stable v0.34.0 (September 2026) added cross-harness memory and skills as slash commands.
 Bootstrap-funded by its author, with a managed cloud (gptme.ai, early access) that bills usage-based credits.
 PyPI downloads run about 20,600 per month as of 2026-12-14 (20,591 in the API's last-month window, down from the 22,906 read on 2026-12-05, the 21,498 read on 2026-11-22, and the 32,174 read on 2026-10-13), modest next to this category's mass-market members.
 **The governance curiosity is the contributor table: the top contributor is TimeToBuildBob, the project's own autonomous agent, at 3,560 contributions against the author's 1,994 as of 2026-12-14.**
@@ -89,6 +89,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-17 - Recorded the dev pre-release train reaching v0.39.1.dev20261215 (published December 15) through v0.39.1.dev20261204 (December 4) and v0.38.1.dev20261201 (December 1), with v0.39.0 still the newest stable; swept the Status dev-train mention from v0.39.1.dev20261204, against the GitHub releases API.
 - 2026-12-18 - Recorded the dev pre-release train reaching v0.39.1.dev20261217 (published December 17), with v0.39.0 still the newest stable, against the GitHub releases API.
 - 2026-12-22 - Recorded the dev pre-release train reaching v0.39.1.dev20261221 (published December 21), with v0.39.0 still the newest stable; swept the Status dev-train mention from v0.39.1.dev20261215, which the 2026-12-18 recording of dev20261217 had left behind, and refreshed the push date to 2026-12-22 (GitHub API), against the GitHub releases API.
+- 2026-12-23 - Refreshed the push date to 2026-12-23 (GitHub API), with v0.39.0 still the newest stable and the dev train at v0.39.1.dev20261221.
 
 ## See also
 
