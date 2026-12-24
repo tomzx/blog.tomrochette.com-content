@@ -20,6 +20,7 @@ Profiles of the people and websites steering this domain as it evolves, and the 
 - [Caleb Writes Code](caleb-writes-code/index.md) - the video explainer that turns model releases and agentic-engineering concepts into same-week, illustrated shorts.
 - [Chip Huyen](chip-huyen/index.md) - the systems-design author of the most-read O'Reilly AI book of 2025.
 - [Cole Medin](cole-medin/index.md) - the build-your-own-agent video educator who ships the Archon workflow engine in public and teaches agent construction around it.
+- [Conor Bronsdon](conor-bronsdn/index.md) - the Chain of Thought host whose interview-and-essay operation narrates AI-agent adoption decisions, costs, and failures through the people who made them.
 - [Dax Raad](dax-raad/index.md) - the SST and OpenCode creator at Anomaly, a terse harness author whose record lives in repos, HN defenses, and scattered X posts rather than publications.
 - [Dex Horthy](dex-horthy/index.md) - the HumanLayer founder whose 12-Factor Agents repo and weekly show codified owning your context window, now funneling into a paid coding-agent workspace.
 - [Geoffrey Huntley](geoffrey-huntley/index.md) - the Ralph-loop methodologist who reduces agentic coding to a bash while-loop plus prompt discipline and then forecasts what that does to the industry.
@@ -37,6 +38,7 @@ Profiles of the people and websites steering this domain as it evolves, and the 
 - [Navan Chauhan](navan-chauhan/index.md) - the StrongDM AI-team member whose factory essays and thread answers turn the no-human-review dark-factory practice into public build orders.
 - [Nir Diamant](nir-diamant/index.md) - the code-first tutorial author whose DiamantAI newsletter and companion repositories teach RAG and agent construction.
 - [Owain Lewis](owain-lewis/index.md) - the quiet software-factory builder channel where every video ships with a runnable repo.
+- [Paolo Perrone](paolo-perrone/index.md) - The AI Engineer, the twice-weekly explainer that walks engineers newly pushed onto AI projects from first concepts to production.
 - [Paul Gauthier](paul-gauthier/index.md) - the creator of aider, the pioneering open-source terminal pair programmer whose repo map and polyglot benchmark set the field's template.
 - [Peter Steinberger](peter-steinberger/index.md) - the OpenClaw creator and PSPDFKit founder now at OpenAI, shipping a torrent of agent tooling while his commentary moved from a 2025 blog hot streak to X.
 - [Ray Amjad](ray-amjad/index.md) - the Claude Code release deep-dive channel with a verification-first thesis and no sponsors.
@@ -46,6 +48,7 @@ Profiles of the people and websites steering this domain as it evolves, and the 
 - [Steve Yegge](steve-yegge/index.md) - the operative who predicted the agent era in essays and then built in it, Gas Town included until he shut it down in September 2026.
 - [The Pragmatic Engineer](the-pragmatic-engineer/index.md) - Gergely Orosz's org-and-data view of how engineering teams adopt agents.
 - [Thorsten Ball](thorsten-ball/index.md) - the Amp co-founder and Monkey books author, writing a weekly newsletter and screencasting his actual agent-driven workday.
+- [Turing Post](turing-post/index.md) - the team-run research publication that surveys the model-and-research layer weekly, with the history and paper trail attached.
 
 Its members are compared on shared rows in the [People and Publications Feature Matrix](people-and-publications-feature-matrix/index.md).
 
@@ -87,3 +90,6 @@ Its members are compared on shared rows in the [People and Publications Feature 
 - 2026-11-14 - Added Navan Chauhan.
 - 2026-12-24 - Added Sebastian Raschka.
 - 2026-12-24 - Added Nir Diamant.
+- 2026-12-24 - Added Conor Bronsdon.
+- 2026-12-24 - Added Paolo Perrone.
+- 2026-12-24 - Added Turing Post.
