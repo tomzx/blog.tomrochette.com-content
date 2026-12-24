@@ -35,10 +35,12 @@ Profiles of the people and websites steering this domain as it evolves, and the 
 - [Matt Pocock](matt-pocock/index.md) - the TypeScript educator turned AI-workflow teacher, whose AI Hero posts and skills repo turn agentic coding into an installable, exercise-driven curriculum.
 - [Nathan Lambert](nathan-lambert/index.md) - the inside-the-labs voice on models, post-training, and the open ecosystem.
 - [Navan Chauhan](navan-chauhan/index.md) - the StrongDM AI-team member whose factory essays and thread answers turn the no-human-review dark-factory practice into public build orders.
+- [Nir Diamant](nir-diamant/index.md) - the code-first tutorial author whose DiamantAI newsletter and companion repositories teach RAG and agent construction.
 - [Owain Lewis](owain-lewis/index.md) - the quiet software-factory builder channel where every video ships with a runnable repo.
 - [Paul Gauthier](paul-gauthier/index.md) - the creator of aider, the pioneering open-source terminal pair programmer whose repo map and polyglot benchmark set the field's template.
 - [Peter Steinberger](peter-steinberger/index.md) - the OpenClaw creator and PSPDFKit founder now at OpenAI, shipping a torrent of agent tooling while his commentary moved from a 2025 blog hot streak to X.
 - [Ray Amjad](ray-amjad/index.md) - the Claude Code release deep-dive channel with a verification-first thesis and no sponsors.
+- [Sebastian Raschka](sebastian-raschka/index.md) - the from-scratch LLM educator whose Ahead of AI deep dives explain the architectures and training behind the models agents use.
 - [Shreya Shankar](shreya-shankar/index.md) - the Berkeley data-systems researcher making agent reliability measurable through DocETL, semantic operators, and the DAB benchmark.
 - [Simon Willison](simon-willison/index.md) - the daily, hands-on chronicler of tools and agents.
 - [Steve Yegge](steve-yegge/index.md) - the operative who predicted the agent era in essays and then built in it, Gas Town included until he shut it down in September 2026.
@@ -83,3 +85,5 @@ Its members are compared on shared rows in the [People and Publications Feature 
 - 2026-10-07 - Added Lars Faye.
 - 2026-10-15 - Added Cole Medin.
 - 2026-11-14 - Added Navan Chauhan.
+- 2026-12-24 - Added Sebastian Raschka.
+- 2026-12-24 - Added Nir Diamant.
