@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-23
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-23
+    last_checked: 2026-12-24
 # 64 most recent digest lines here (257 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-22 | memory | a lead sentence can name a release \"recorded at the end of this chain\" while the chain never received the paragraph, so the volatile pass lands the missing paragraphs beside the new record (agentmemory's v0.9.38 paragraph and screenpipe's app-v2.7.218-to-v2.7.221 paragraphs were absent under existing Changes records; both landed this run) | repairs the sibling defect of the 2026-12-12 lead-lag line"

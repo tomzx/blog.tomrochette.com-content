@@ -3,7 +3,7 @@ category: control-planes
 generated: 2026-12-23
 mapped_sources:
   - repo: agentrust-io/awesome-ai-governance
-    last_checked: 2026-12-23
+    last_checked: 2026-12-24
 # 40 most recent digest lines here (256 older ones stay in agents/standing-decisions.md; grep it for control-planes or a member slug before deciding)
 digest_lines:
   - "- 2026-12-20 | cross-category | the people-and-publications dedicated-list search sighted EthicalML/awesome-agentic-engineering-resources (99 stars, pushed 2026-12-18) as a new awesome-list source candidate | the cross-category scanner sights its entries on the next broad-source pass; no wiring call requested"

@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-23
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-23
+    last_checked: 2026-12-24
 # 40 most recent digest lines here (262 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-22 | model-access | a recorded listing-versus-endpoints gap closing is recorded as a dated closure beside the kept from-date, the catalog count moving on the same read | openrouter's gpt-5.6-sol listing reading $5/$30 on 2026-12-22 against the $5.50/$33 of the 2026-12-08 and 12-10 reads, the models API at 488 entries with 19 ids ending in -pro"
