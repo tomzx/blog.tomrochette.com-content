@@ -40,6 +40,7 @@ SOURCES = {
     "sandboxing": ["arjan/awesome-agent-sandboxes"],
     "skills": ["VoltAgent/awesome-agent-skills", "ComposioHQ/awesome-claude-skills", "VoltAgent/awesome-claude-code-subagents"],
     "spec-driven-development": ["Engineering4AI/awesome-spec-driven-development"],
+    "people-and-publications": ["alternbits/awesome-ai-newsletters"],
 }
 
 # q#N is the Nth "? for tom:" bullet in agents/queue.md, in file order.
