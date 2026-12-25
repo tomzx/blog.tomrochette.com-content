@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -92,6 +92,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-12-18 - Volatile re-verification after the pushed-date move to 2026-12-17 (no release past v2.16.2, PyPI re-read at 2.16.2): a docs-and-plugin-fix batch on the default branch (quickstart paths, a README table-of-contents sync, the plugin skill's omittable system-prompt sections, and the searxng empty-metadata, weather invalid-coordinate, datetime fractional-seconds, and zero-capacity provider-error fixes), 31 commits past the release tag at this read.
 - 2026-12-20 - Volatile re-verification at the v2.16.3 release (published 2026-12-20, PyPI now at 2.16.3): the release ships the whole batch the 2026-12-18 read held unreleased (the reviewed publication plan, the quickstart paths, the README table-of-contents sync, the plugin skill's omittable system-prompt sections, and the searxng, weather, datetime, and zero-capacity fixes) plus the pdf-reader's layout-preserving text extraction and embedded citation link targets, the weather city disambiguation with a country filter, the history nested-schema resolution restricted to classes, YouTube timestamp preservation with closed metadata transports, bounded webpage streams, plugin skills looking up context providers through the agent API (#484), unfinished streaming turns discarded (#508), the Atomic Forge's Datacircle tool (#413), and forge-tool tests in CI (#517); two commits sit unreleased past the release commit (the YouTube transcript tool's share, Shorts, embed, live, and scheme-less links, #521, and the FastAPI memory example's three session bugs, #522).
 - 2026-12-23 - Volatile re-verification at the v2.17.0 release (published 2026-12-22, PyPI the same day, the documentation site re-read at 2.17.0): the release ships the whole unreleased set the 2026-12-20 read held (the YouTube link handling and the FastAPI memory fixes) plus the 2026-12-22 batch - AtomicDecision, a decision-model component joining the framework's surface (#544), the Instructor floor raised to 1.18 with strict OpenAI JSON_SCHEMA documented and the `model_api_parameters={"strict": False}` escape hatch (#542), reasoning turned off for gpt-5.6-terra so agents work again (#545), and async clients accepted in AgentConfig (#546) - with the release commit #547 the newest on the default branch.
+- 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no release past v2.17.0): four commits join the unreleased set past the v2.17.0 release commit #547, the inline object-schema field fix (#340), the datetime elapsed-time and missing-clock-time-offset fixes (#550, #531), and the wikipedia failed-query reporting (#538), four unreleased past the release commit at this read; fetched and re-cited.
 
 ## See also
 
