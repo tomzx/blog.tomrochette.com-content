@@ -1,7 +1,7 @@
 ---
 title: AntOmniEvo
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
 readability: 3
@@ -30,6 +30,7 @@ The December 9-11 batch follows: the version bumped 0.1.4 to 0.1.5 in a release 
 The December 12-13 batch lands on main through two pull requests: #41 (merged December 12 18:05 UTC) brings the seed-roots elimination at the MAP-Elites bootstrap beside the ctxopt train, whose rollout total concurrency is raised to 20 now that the ReadError storm is root-caused, and #42 (December 13 16:42 UTC) stops ignoring the config directory; the repository's 2026-12-14 pushed_at carries no default-branch commit behind it in the events API (read 2026-12-14).
 The December 15-16 batch lands on main through pull request #43 (merged December 16), the low-code context-engineering line: the ctxopt cost over-line raised to ¥120 with a 0.5 cost weight and the map enlarged to 6x2, shared GENERAL_ARTIFACT_CONSTRAINTS with a general-purpose tunable schema, and the ctxopt policy guidance and rollout handling refined on December 15; the default-branch count moved from 112 to 116, still without a tag or release.
 The December 21-22 batch lands on main through five pull requests: #44's long-prompt file race fix and #45's connection errors classified as retryable (December 21), #47's PI output spilled to temp files under an output budget with the NDJSON streamed into the parser beside the six coverage-gap tests, #48's spill-format cleanup, and #49's 0.1.5 to 0.1.6 release-chore bump (December 22), which again left no tag or GitHub release, as of 2026-12-22.
+The December 24 wave lands on main through pull requests #56 to #62 beside direct commits: the Claude Code output-spill fixes (invalid UTF-8 tolerated when streaming stdout lines, bounded output diagnostics retained on timeout, subprocess output bounded with trajectory parsing streamed), full subprocess command lines no longer logged, hardened type checks and silent exception handlers, and the visualizer's vulnerable dev dependencies patched in package-lock; the default-branch count moved to 157 as of 2026-12-25, still without a tag or GitHub release, and the open count re-read at 2 by the repository API (the search API refusing this repository's query with a 422 this run).
 The 2026-12-06 push pair, a commit pushed to main and restored to the November 17 head about a minute later, left no commit behind (events API, read 2026-12-07).
 Six contributors appear in the list, jacklv111 at 72 commits as of 2026-12-18 (59 at the December 5 read).
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
@@ -84,6 +85,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 - 2026-12-17 - Volatile re-verification: recorded the December 15-16 batch (pull request #43's low-code context-engineering merge: the ctxopt cost over-line at ¥120 with a 0.5 cost weight, the 6x2 map, shared GENERAL_ARTIFACT_CONSTRAINTS with a general-purpose tunable schema, and the policy-guidance and rollout-handling refinements), the commit count moved from 112 to 116 and the push date to December 16, still no tag or release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, with the push still at December 16, no tag or release, the open count re-read at one issue, the companion datasets repository re-read at 0 stars and pushed 2026-12-07, and the contributor list re-read at six contributors with jacklv111 at 72 commits (against 59 on December 5).
 - 2026-12-22 - Volatile re-verification: recorded the December 21-22 batch (pull requests #44 to #49: the long-prompt file race fix, retryable connection errors, the PI output spill to budgeted temp files with streamed NDJSON, the spill-format cleanup, and the 0.1.5 to 0.1.6 release-chore bump), still no tag or GitHub release.
+- 2026-12-25 - Volatile re-verification: recorded the December 24 wave (pull requests #56 to #62 and direct commits: the Claude Code output-spill and UTF-8 streaming fixes, bounded output diagnostics on timeout, subprocess command lines no longer logged, hardened type checks and silent exception handlers, and the visualizer's vulnerable dev dependencies patched), the default-branch count moved to 157, the open count re-read at 2 by the repository API (the search API refusing this repository's query with a 422), and the push date moved to December 24.
 
 ## See also
 

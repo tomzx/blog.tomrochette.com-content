@@ -1,7 +1,7 @@
 ---
 title: Sakana AI Scientist
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, sakana-ai, paper-generation, open-source]
 readability: 3
@@ -25,9 +25,10 @@ Versions 1 and 2 are open code on your own GPUs and API keys (OpenAI by default,
 
 Dormant no longer, still foundational as influence: v2 at 7,294 stars and v1 at 14,692 (both as of 2026-10-11) each landed their first commits since 2025-12-19 on December 9, 2026, the chktex shell-injection fix merged as v2 pull request #139 and backported to v1 as pull request #258.
 The lineage's write-up crossed the journal tier on March 26, 2026: Nature published the methodology paper covering the v1 vision and the v2 peer-review experiment, by the Sakana AI, UBC, and Oxford team.
-The family continued on October 11, 2026 with AI-Scientist-v3, The Agentic Scientist: Apache-2.0, the family's first standard license, it orchestrates coding agents through Docker-isolated phases from a task.md to a written paper, with 545 stars as of 2026-10-28, created 2026-10-11, last pushed 2026-12-10 (a final-evaluation BrokenPipeError test fix landing 21:43 UTC December 10, one commit past the December 9 wave the same day's reading recorded).
+The family continued on October 11, 2026 with AI-Scientist-v3, The Agentic Scientist: Apache-2.0, the family's first standard license, it orchestrates coding agents through Docker-isolated phases from a task.md to a written paper, with 545 stars as of 2026-10-28, created 2026-10-11, last pushed 2026-12-24 (a December 24 fix wave landing after the December 10 final-evaluation BrokenPipeError test fix that closed the December 9 wave).
 v3's November 16-20 wave, 61 commits with no release yet, added two agent skills (`setup-task` scaffolds a task from a problem, benchmark, or repository, and `run-campaign` launches and monitors one, for Claude Code, Codex, and other skill-aware agents), native runs of harness-evaluated GPU tasks for hosts where Docker cannot reach the GPUs or the task needs Triton or torch.compile, a replay check that rejects non-deterministic evaluators before investigation and resumes failed drafts, writing-style rules shared across the paper prompts, and a review-model swap of the retired o4-mini for gpt-5.6-terra, as of 2026-11-24.
 v3's December 9 wave, 26 commits with no release yet, hardened the same loop: host-trusted sandbox deliverables (declarations, promotion through AGENTIC_RESULTS_V1, and contract `evaluators.deliverables` in final-eval validation and manifests), sandbox hardening (cumulative byte budgets, streaming copy, internal path guards, overlap checks, and failure cleanup), secret redaction expanded to HTTP auth headers, cookies, and OAuth tokens with refreshed credentials preserved across stages, external-review workspace-alias fixes, and redacted failure diagnostics, with pull requests #14, #18, #19, #20, and #21 merged, as of 2026-12-10.
+v3's December 24 wave, seven commits with no release yet, pins bibtexparser below version 2 for scholarly compatibility, seeds a validated runtime baseline in agent-run investigation mode with the no-winner outcomes covered by tests, hardens the agent-run incumbent and manifest validation, and adds a scholarly build-time Docker smoke check.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SakanaAI/AI-Scientist-v3,SakanaAI/AI-Scientist-v2,SakanaAI/AI-Scientist&type=date&theme=dark&legend=top-left" />
@@ -81,6 +82,7 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - 2026-12-10 - Rotation re-verification: all ten references re-fetched and live; recorded the lineage waking on December 9, 2026: v1 and v2 each landed their first commits since 2025-12-19 (the chktex shell-injection fix, v2 pull request #139 and v1 pull request #258), and v3's December 9 wave added 26 unreleased commits (sandbox deliverable contracts and hardening, expanded secret redaction, external-review alias fixes, and five merged pull requests), with v3's push date moved to December 9.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; recorded v3's December 10 test commit landing 21:43 UTC, one commit past the December 9 wave the same day's reading had covered (push date moved to December 10), with v1 and v2 still ending at the December 9 chktex merges.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; v3 still ends at the December 10 test fix, v1 and v2 at the December 9 chktex merges, and the v3 README's loop description re-read unchanged.
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, with v1 and v2 still ending at the December 9 chktex merges; recorded v3's December 24 wave (seven commits, no release: the bibtexparser<2 pin for scholarly compatibility, the agent-run baseline seeding and no-winner tests, the incumbent and manifest validation hardening, and the scholarly build-time Docker smoke check), the push date moved to December 24.
 
 ## See also
 

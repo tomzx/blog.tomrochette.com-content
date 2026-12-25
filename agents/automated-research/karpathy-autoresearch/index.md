@@ -1,7 +1,7 @@
 ---
 title: Karpathy Autoresearch
 created: 2026-10-10
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, machine-learning, open-source]
 readability: 3
@@ -77,6 +77,7 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
+- 2026-12-25 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 
 ## See also
 
@@ -88,7 +89,7 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 
 ## References
 
-- https://github.com/karpathy/autoresearch - the repository: three-file design, keep-or-revert loop, nanochat base, the March 2026 framing, and the License MIT section (fetched 200, 2026-10-21); the root listing still carries no LICENSE file, so the README's one-word declaration is the whole grant (re-read 2026-12-01 and 2026-12-09) <!-- preflight-license: unknown -->
+- https://github.com/karpathy/autoresearch - the repository: three-file design, keep-or-revert loop, nanochat base, the March 2026 framing, and the License MIT section (fetched 200, 2026-10-21); the root listing still carries no LICENSE file, so the README's one-word declaration is the whole grant (re-read 2026-12-01, 2026-12-09, and 2026-12-25) <!-- preflight-license: unknown -->
 - https://api.github.com/repos/karpathy/autoresearch - stars, forks, created and pushed dates, and the null detected license for the as-of line (fetched 200, 2026-10-21)
 - https://raw.githubusercontent.com/karpathy/autoresearch/master/README.md - the README source, whose final License section declares MIT with no LICENSE file anywhere in the tree (fetched 200, 2026-10-21)
 - https://raw.githubusercontent.com/karpathy/autoresearch/master/program.md - the agent-facing loop definition: branch per run, results.tsv ledger, fixed five-minute budget (fetched 200, 2026-10-21)

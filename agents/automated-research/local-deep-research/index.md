@@ -1,7 +1,7 @@
 ---
 title: Local Deep Research
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, open-source, deep-research, local-first]
 readability: 3
@@ -38,6 +38,8 @@ The v2.1.0 release shipped that batch: published 14:10:36 UTC December 20 on tag
 The December 22 evening and December 23 morning batch adds six unreleased commits past v2.1.0 (newest 07:47 UTC December 23): the Playwright browser driver updated for Python installs, #11585, document counts computed for the displayed research page, #11584, parser workers limited to supported runtime settings, #11566, relevance-filter indexing fixed when models return explanations, #11462, package-install analyses verified with processing errors retried once, #11599, and Quick Summary tested through the visible research-mode controls, #11592), none of it released.
 The December 20 evening to December 22 batch adds seventy commits past the release (newest 07:09 UTC December 22): whole-library documents summarized from chunk citations, #8476, exact quotations highlighted in citation cards, #11370, Library downloads defaulting to text only, #11532, credentials redacted from GitHub API error logs, #8582, image OCR parsers isolated with the document loader registry lazy-loaded, #6545, the LangGraph tool list rebuilt each turn with exhausted fetches hidden, #11476, backup progress shown after sign-in with slow logins explained, #11503, scheduled document processing stopped between items during shutdown, #11531, and the puppeteer 26.3.0 test bump, #11575.
 
+The v2.1.1 release ended the December 23 stretch: published 18:20:43 UTC December 24, its notes headlining citation excerpt cards behind every numbered citation, unified file and image attachments in the New Research composer, and hybrid collection search combining exact keyword lookup with semantic retrieval, with PyPI serving 2.1.1 from 19:04:31 UTC the same evening; the December 25 batch follows unreleased past it (newest 08:07 UTC December 25: the IPv4-mapped-address private-IP check #11221, cloud providers dropped from the offline provider list #11555, the uncited-sources fallback reason logged #11437, citation numbers kept readable when focused or linked #11446, the OpenRouter smoke-test validation #11475, and the settings parity and direct-PDF failure hooks among a test-and-fix wave).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=LearningCircuit/local-deep-research&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=LearningCircuit/local-deep-research&type=date&legend=top-left" />
@@ -59,7 +61,7 @@ The project's headline benchmark is self-reported through community channels: ab
 
 - The headline numbers are self-reported community benchmarks, and the README itself flags small samples, LLM-grader noise, and SimpleQA contamination risk on newer base models.
 - No machine judge sits inside the loop: the output is prose with citations, so the human stays the verifier, exactly as with Deep Research.
-- 2,574 open issues and pull requests by the repository API as of 2026-12-22 (1,623 issues and 951 pull requests by the search API, against 1,633 and 902 on December 20) against a volunteer contributor base signals a project where support lags feature growth.
+- 2,556 open issues and pull requests by the repository API as of 2026-12-25 (1,612 issues and 945 pull requests by the search API, against 1,623 and 951 on December 22) against a volunteer contributor base signals a project where support lags feature growth.
 - Attaching premium engines or cloud models reintroduces the external calls the privacy story avoids, one API key at a time.
 
 ## Pricing
@@ -110,6 +112,7 @@ Not for anyone who needs machine-verified output or turnkey support: the loop en
 - 2026-12-22 - Volatile re-verification: recorded the v2.1.0 release (published 14:10:36 UTC December 20 on tag 399bf305, PyPI 14:11:34 the same minute, its notes headlining Auto Research, local dictation and read-aloud, the rich text Notes editor, and the LangGraph default strategy, with the SQLite 3.35.5 migration floor) and the December 20 evening to December 22 batch of seventy commits past it (whole-library document summarization #8476, exact-quotation citation cards #11370, text-only Library downloads by default #11532, GitHub API error-log credential redaction #8582, OCR parser isolation #6545, and the per-turn LangGraph tool-list rebuild #11476 among them), the push date moved to December 22, and the open count restated at 2,574 (1,623 issues and 951 pull requests by the search API).
 
 - 2026-12-23 - Volatile re-verification: recorded the December 22 evening and December 23 morning batch of six unreleased commits past v2.1.0 (the Playwright driver update #11585, the research-page document counting #11584, the parser-worker limits #11566, the relevance-filter indexing fix #11462, the package-install analysis verification with the one-time processing retry #11599, and the Quick Summary research-mode controls test #11592).
+- 2026-12-25 - Volatile re-verification: recorded the v2.1.1 release (published 18:20:43 UTC December 24, its notes headlining citation excerpt cards, unified file and image attachments, and hybrid collection search, PyPI serving 2.1.1 from 19:04:31) and the December 25 batch of unreleased commits past it (the IPv4-mapped-address private-IP check #11221, the offline provider list fix #11555, the uncited-sources fallback logging #11437, the focused-citation readability fix #11446, and the OpenRouter smoke-test validation #11475 among the test-and-fix wave), and the open count restated at 2,556 (1,612 issues and 945 pull requests by the search API).
 
 ## See also
 
