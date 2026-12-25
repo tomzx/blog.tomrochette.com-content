@@ -1,7 +1,7 @@
 ---
 title: Qodo
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -132,6 +132,7 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-12-17 - Volatile re-verification: pushed_at moved to December 16 on side branches with main's latest commit staying December 14; v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs, the 14-day free trial).
 - 2026-12-20 - Volatile re-verification: pushed_at and main's latest commit both moved to December 19 (dependency bumps in docs and docker, #5326 and #5319); v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs, the 19-PR-reviews estimate on the 2,000-credit pack).
 - 2026-12-22 - Volatile re-verification: pushed_at moved to December 22 on side branches with main's latest commit staying December 19; v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs, the about 19, 38, and 152 reviews estimate, the 14-day free trial).
+- 2026-12-25 - Volatile re-verification: pushed_at and main's latest commit both moved to December 23 (docs dependency bumps, #5242 and #5268); v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs, the 19-PR-reviews estimate on the 2,000-credit pack, the free trial).
 
 ## See also
 

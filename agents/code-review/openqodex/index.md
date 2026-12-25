@@ -1,7 +1,7 @@
 ---
 title: OpenQodex
 created: 2026-10-11
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -143,6 +143,7 @@ My disagreeable take: the completeness contract is the actual invention here, be
 - 2026-12-18 - Rotation re-verification plus volatile re-check: pushed_at and main's latest commit moved to December 18 (the #638 AEO-positioning docs merge) with openqodex@0.31.0 still the latest release at 39 releases and the registry holding 38 versions; npm reads 11,436 over the trailing month to December 16, up from 10,869, the read the matrix now carries; the README install line stays the unpinned `npx openqodex init` and the telemetry statement unchanged; the product page (the affirmative usage-data disclosure and the nothing-open-becomes-paid pledge) and the pricing page (the hosted terms: 200 free private pull requests a month, $99 a month unlimited billed from day one, $0.50 a credit, the testing-platform plans leading) re-read standing; the shadowclone README re-read with its last-on-every-measure framing standing; the 6-point eval thread and the HN search (no new OpenQodex story) unchanged; every cited URL re-fetched live.
 - 2026-12-22 - Volatile re-verification: pushed_at moved to December 20 on side branches with main's latest commit unchanged (the December 18 #638 docs merge), openqodex@0.31.0 still the latest release at 39 GitHub releases and 38 npm versions; npm reads 12,139 over the trailing month to December 20, up from 11,436, the read the matrix now carries.
 - 2026-12-23 - Volatile re-verification: recorded openqodex@0.31.1 (published December 23, the 39th npm version and GitHub's latest release at 40): the #638 docs pass reframing the package as an open-source alternative to CodeRabbit and Greptile (model choice, the Codex-routed ChatGPT subscription, pre-push review on any Git host) and #646's scanner, review, CLI, and code-graph fixes (trivy and Checkov whole-resource Kubernetes and CloudFormation findings landed on changed lines against the base manifest, duplicate Kubernetes host-access and privilege findings merged across scanners, Semgrep's timeout scaled by file count with finished-chunk findings kept, and checkout paths hidden with secrets redacted in scanner failure reasons); main's latest commit and pushed_at moved to December 23 (the #636 changeset-release merge shipping it); npm reads 12,784 over the trailing month to December 21, up from 12,139, the read the matrix now carries.
+- 2026-12-25 - Volatile re-verification: pushed_at unchanged at December 23 with main's latest commit the #648 docs merge crediting the contributors whose fixes shipped in 0.31.1 (after the #636 changeset-release merge); openqodex@0.31.1 still the latest release at 40 GitHub releases and 39 npm versions; npm reads 15,364 over the trailing month to December 24 (the API's last-month window, 2026-11-25 to 2026-12-24), up from 12,784, the read the matrix now carries.
 
 ## See also
 
