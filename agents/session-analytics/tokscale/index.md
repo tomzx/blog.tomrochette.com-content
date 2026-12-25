@@ -1,7 +1,7 @@
 ---
 title: Tokscale
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by junhoyeo, an independent developer, MIT-licensed.
 
 ## Status
 
-Young and fast: 5,656 stars, 488 forks, 73 open issues and pull requests on the repos endpoint with the issues-only search reading 59 beside 14 open pull requests, created 2025-12-01, pushed 2026-12-22, as of 2026-12-23 (the star figure keeps its earlier fetch date, everything else refreshed this run).
+Young and fast: 5,656 stars, 491 forks, 71 open issues and pull requests on the repos endpoint with the issues-only search reading 59 beside 12 open pull requests, created 2025-12-01, pushed 2026-12-24, as of 2026-12-25 (the star figure keeps its earlier fetch date, everything else refreshed this run).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=junhoyeo/tokscale&type=date&theme=dark&legend=top-left" />
@@ -40,7 +40,7 @@ Its Show HN reached 2 points and zero comments in December 2025, so the audience
 
 ## Strengths
 
-- The declared source table names 68 clients as of 2026-12-08 (65 released in v4.24.0 and Empryo, Devin Cloud, and Factory Cloud in v4.25.0), against agentsview's 75 listed session sources whose count includes deprecated, opt-in, and first-party rows, and each tokscale row names the exact path it reads, so the coverage claim is auditable rather than asserted.
+- The declared source table names 69 clients as of 2026-12-25 (65 released in v4.24.0, Empryo, Devin Cloud, and Factory Cloud in v4.25.0, and Sable the newest row on main, merged after v4.27.2), against agentsview's 75 listed session sources whose count includes deprecated, opt-in, and first-party rows, and each tokscale row names the exact path it reads, so the coverage claim is auditable rather than asserted.
 - Cost estimates name their source: LiteLLM's catalog with cache discounts, not a private pricing table.
 - The sync subcommands reach sources that cannot be read passively (the Antigravity language server, Trae and Warp account APIs) while keeping the pulled data in local caches.
 - Zero-install invocation plus a TUI and dashboard put it in the same minute-to-first-answer class as ccusage.
@@ -95,6 +95,7 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 
 - 2026-12-22 - Recorded v4.27.0 and v4.27.1 (both 2026-12-21: fuzzy `/` search in the Projects tab with each tab remembering its sort order, OpenRouter key spending limits and credit balance in `tokscale usage`, interrupted Cursor billing syncs resumed with coverage reported accurately, Codex Ollama subtotals in model JSON, CLAUDE_CONFIG_DIR usage credentials, expanded daily model rows, and the client-registry parity tests in v4.27.0; fx usage recovered when a native log or legacy snapshot carries null token counters, cached fx sessions reparsed on the next scan, in v4.27.1) with one fix landing unreleased on 2026-12-22 (native v2 log usage attributed to the paired model_call models); the source table re-counted at 68 named client rows on main, unchanged and all released; npm latest moved to 4.27.1 with trailing-month downloads refreshed (176,866 to 168,292, window 2026-11-22 to 2026-12-21); forks 480 to 483, open issues 89 to 66 on the repos endpoint with the issues-only search reading 58 (the difference eight open pull requests), the pushed date moved to 2026-12-22.
 - 2026-12-23 - Recorded v4.27.2 (2026-12-22, published 11:12 UTC after the morning pass: fx usage attributed to its model and provider with cost, fx tokens counted once where cached and reasoning tokens were double-counted with totals falling accordingly, forked fx sessions no longer repeating their source session's usage, and tokscale.ai keeping submitted days' counts while adding multi-day sessions' earlier days), shipping the native v2 log attribution fix the 12-22 bullet recorded unreleased (#1837); the source table re-counted at 68 named client rows on main, unchanged and all released; npm latest moved to 4.27.2 with trailing-month downloads refreshed (168,292 to 162,244, window 2026-11-23 to 2026-12-22); forks 483 to 488, open issues 66 to 73 on the repos endpoint with the issues-only search reading 59 beside 14 open pull requests, the pushed date unchanged at 2026-12-22.
+- 2026-12-25 - Volatile re-verification: no release after v4.27.2 with the unreleased wave growing through 2026-12-24 (Antigravity proofs accepted across snapshot cost rounding, TUI sort clicks aligned with the rendered columns in narrow tables, Wrapped 2026 moved into a full-width profile banner beside shareable cards on public profiles, a /capital page about AI lab funding, the home page middle redesigned, and Next.js upgraded to 16.5.3); the source table re-counted at 69 named client rows on main with Sable the newest row, merged after v4.27.2 and unreleased, moving the Strengths figure and the matrix and index counts the same run; npm latest unchanged at 4.27.2 with trailing-month downloads refreshed (162,244 to 167,930, window 2026-11-25 to 2026-12-24); forks 488 to 491, open issues and pull requests 73 to 71 on the repos endpoint with the issues-only search reading 59 beside 12 open pull requests, the pushed date moved to 2026-12-24.
 
 ## See also
 
@@ -110,10 +111,10 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 - https://raw.githubusercontent.com/junhoyeo/tokscale/main/README.md - the 64-client data-path table, LiteLLM pricing, sync subcommands, and the submit-to-leaderboard flow (re-fetched 2026-12-03, 66 table rows; 68 table rows on 2026-12-07; still 68 on 2026-12-16 and 12-18)
 - https://api.npmjs.org/downloads/point/2026-11-16:2026-12-15/tokscale - 157,805 trailing-month downloads against 822,442 for ccusage (fetched 2026-12-16)
 - https://api.npmjs.org/downloads/range/2026-11-22:2026-12-21/tokscale - 168,292 trailing-month downloads against 745,905 for ccusage (fetched 2026-12-22)
-- https://registry.npmjs.org/tokscale - npm latest 4.26.1 (re-fetched 2026-12-18)
+- https://registry.npmjs.org/tokscale - npm latest 4.27.2 (re-fetched 2026-12-25)
 - https://api.npmjs.org/downloads/range/2026-10-25:2026-11-24/tokscale - 126,764 trailing-month downloads (two zero days inside the window), fetched 2026-11-24 via the dated-range endpoint per the npm-window ruling
 - https://api.npmjs.org/downloads/range/2026-11-03:2026-12-02/tokscale - 117,527 trailing-month downloads (one zero day inside the window), fetched 2026-12-03 via the dated-range endpoint per the npm-window ruling
-- https://api.github.com/repos/junhoyeo/tokscale/releases - v4.26.1 (2026-12-16, Grok agent-host usage.json parsing with mirrored snapshots reconciled and provider-reported costs kept, Kiro SQLite recovery, Droid oversized-transcript handling, managed session-root discovery, and the pricing and Antigravity fixes), v4.26.0 (2026-12-14, the 52-week TUI Stats filter, Codex thread activity, Cursor Billing V2, and the Factory Cloud fixes), v4.25.0 (2026-12-08, Empryo ledger reading, opt-in Devin and Factory Cloud BYOK sync, `tokscale sessions --json`, and the input-cache hit-rate TUI switch), v4.24.0 (2026-12-02), v4.23.1 (2026-11-22), v4.23.0 (2026-11-15), v4.22.1 (2026-11-13), v4.22.0 (2026-11-11), v4.21.0 (2026-11-02), v4.20.1 (2026-10-23), v4.20.0 (2026-10-17), v4.19.1 (2026-10-15), v4.19.0 (2026-10-14) (re-fetched 2026-12-16)
+- https://api.github.com/repos/junhoyeo/tokscale/releases - v4.27.2 (2026-12-22, published 11:12 UTC after the morning pass, fx usage attributed to its model and provider with cost and double-counted tokens fixed) above v4.27.0 and v4.27.1 (both 2026-12-21) and v4.26.1 (2026-12-16, Grok agent-host usage.json parsing with mirrored snapshots reconciled and provider-reported costs kept, Kiro SQLite recovery, Droid oversized-transcript handling, managed session-root discovery, and the pricing and Antigravity fixes), v4.26.0 (2026-12-14, the 52-week TUI Stats filter, Codex thread activity, Cursor Billing V2, and the Factory Cloud fixes), v4.25.0 (2026-12-08, Empryo ledger reading, opt-in Devin and Factory Cloud BYOK sync, `tokscale sessions --json`, and the input-cache hit-rate TUI switch), v4.24.0 (2026-12-02), v4.23.1 (2026-11-22), v4.23.0 (2026-11-15), v4.22.1 (2026-11-13), v4.22.0 (2026-11-11), v4.21.0 (2026-11-02), v4.20.1 (2026-10-23), v4.20.0 (2026-10-17), v4.19.1 (2026-10-15), v4.19.0 (2026-10-14) (re-fetched 2026-12-16)
 - https://github.com/junhoyeo/tokscale/issues/1306 - the external audit's Pi fork double-count finding, closed completed via PR 1323 the same day (re-fetched 2026-11-01)
 - https://raw.githubusercontent.com/roy-tong/Verovo/main/campaigns/audit-report-2026-09.md - the audit behind the external-probe sentence (repointed to the Verovo path 2026-11-01 after the project renamed)
 - https://tokscale.ai - the hosted leaderboard and Wrapped pages

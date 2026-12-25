@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by Kenn Software LLC; install via curl script, Homebrew cask, desktop build
 
 ## Status
 
-Young and active: 6,094 stars (the dated baseline), 657 forks, 322 open issues and pull requests re-read 2026-12-23 (the issues-only search reading 234 beside 88 open pull requests), created 2026-02-19.
+Young and active: 6,094 stars (the dated baseline), 661 forks, 536 open issues and pull requests re-read 2026-12-25 (the issues-only search reading 447 beside 89 open pull requests), created 2026-02-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kenn-io/agentsview&type=date&theme=dark&legend=top-left" />
@@ -120,6 +120,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 
 - 2026-12-22 - Volatile re-verification: no release after v0.52.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-22 (OpenCode sync polling and parsing performance restored, untimed Gemini Apps replies kept out of first response times, exact phrases ranked first when relevance ties, backticks preserved in fenced-code exports, arrow keys scrolling focused panels, a refused Codex agent launch keeping its reason, the last failed call shown when friction timestamps tie, shell and tool output skipped in prompt shortcuts, MCP result cursors staying on their starting agent, full tool content kept in message and group copies, edit diffs matched to their line counts, and the docs noting DeepSeek Harness reasoning tokens count as output); forks 656 to 654, open issues and PRs 188 to 190, the pushed date moved to 2026-12-22.
 - 2026-12-23 - Recorded v0.53.0 (2026-12-22, published 22:39 UTC after the morning pass: the Copilot CLI subagent transcript and usage, the per-prompt skills timing with direct uses counted beside tool calls, the `--images` export serving image bytes by SHA256 with masking covering text only so image bytes come back unmasked, schema 10 per-session `export day --by-machine` cells, `--mark-start-folder`, `settle_after` embedding, and the Orca Antigravity chat discovery, shipping the unreleased wave the 12-16 through 12-22 passes recorded); the unreleased wave after it growing through 2026-12-23 (literal search inside JSON tool content, hosted Antigravity CLI raw capture, content-match file-operation filters, subagent usage in cache economics, subagents deleted and restored with their parent, most-recently-active-first ordering, whole-table scans stopped in sync, Claude sessions no longer marked abandoned on a local-command ending, forked sessions keeping a day's totals, later Reasonix turns, WorkBuddy cached tokens counted once, only typed prompts counted, a PostgreSQL replica-arrival check, notebook and patch edits in file history, ChatGPT voice and Python output kept in imports, resume naming deleted Claude transcripts, analytics matching output and active time to selected models, Markdown export copying only View's blocks, and Aider #### headings kept whole); open issues and pull requests 190 to 322 on the repos endpoint with the issues-only search reading 234 beside 88 open pull requests, the jump recorded with both endpoints named per the count ruling, forks 654 to 657, the pushed date moved to 2026-12-23.
+- 2026-12-25 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-25 (Aider sessions shown at the time they started, folder sync no longer rejecting sessions over message counts, blank filters that widen a command refused, a Codex fork's first token count skipped when it repeats one, and session reports dated by the viewer's local day); the README's Supported Agents table re-counted at 75 rows, unchanged; forks 657 to 661, open issues and pull requests 322 to 536 on the repos endpoint with the issues-only search reading 447 beside 89 open pull requests (the jump recorded with both endpoints named per the count ruling), the pushed date moved to 2026-12-25.
 
 ## See also
 

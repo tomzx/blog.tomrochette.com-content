@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by an independent developer, MIT-licensed, with no cloud service in the def
 
 ## Status
 
-Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 4 open issues on the repos endpoint (the issues-only search reading 2 beside two open pull requests), pushed 2026-12-23, re-read 2026-12-23.
+Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 3 open issues on the repos endpoint (the issues-only search reading 1 beside two open pull requests), pushed 2026-12-24, re-read 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&theme=dark&legend=top-left" />
@@ -51,7 +51,7 @@ Its Show HN on 2026-09-18 reached 2 points and a single comment, written by the 
 - Nineteen engines graded per capability means unevenness by construction: Cursor resume is CLI-only, Antigravity token counting is unsupported, and several engines have no resume at all.
 - Embeddings and token tracking are off by default, so the semantic-search headline requires opt-in setup, and since v0.26.0 that setup can point at a remote OpenAI-compatible API that receives transcript text, not only at local models.
 - The only community signal beyond 246 stars is an author-commented launch thread, so there is no independent verdict on reliability.
-- Experimental session transfers and the announced object-storage sync are the roadmap promises most likely to churn.
+- Session transfers stay experimental, and the object-storage sync the roadmap announced shipped in v0.42.0 (remote search over a shared index self-hosted or on Cloudflare or Modal, depots hosted in containers or over S3), so a depot's remote path is now a shipped surface: check what a depot sees before pointing one at it.
 - The browser-history sync in v0.36.0 reads ChatGPT and Claude.ai conversations out of a signed-in Chrome profile through a bundled extension, so the web conversations a browser holds join the local index once you turn it on; the setup asks which provider to sync.
 
 ## Pricing
@@ -101,6 +101,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 
 - 2026-12-22 - Recorded v0.41.1 (2026-12-21, published 06:58 UTC after the morning pass, release notes empty, carrying the read-only SQLite fix for sidecarless WAL databases, #328); the default branch carried no commit after it; open issues 3 to 4 on the repos endpoint with the issues-only search reading 2 beside two open pull requests, forks unchanged at 45, the pushed date moved to 2026-12-21.
 - 2026-12-23 - Volatile re-verification: no release after v0.41.1 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-23 (stored records compressed with zstd and deleted ones reclaimed, #331, compressed indexes prepared for remote reads and mixed versions, #332, remote search over a shared index self-hosted or on Cloudflare or Modal, #334, excluded sessions kept out of sync, #336, depot search in fewer rounds keeping what was read, #337, the Modal depot run on a release-fitting image, #335, a depot hosted in a container or over S3 storage, #338, and test models and Mac build output kept out of checkouts, #339), the object-storage direction the Caution names as announced now landing unreleased; open issues unchanged at 4 on the repos endpoint (2 beside two open pull requests on the issues-only search), forks unchanged at 45, the pushed date moved to 2026-12-23.
+- 2026-12-25 - Recorded v0.42.0 (2026-12-24, published 03:15 UTC after the morning pass, released without notes and described by its commits: the object-storage direction the Caution named as announced shipping whole, compressed indexes prepared for remote reads and mixed versions, remote search over a shared index self-hosted or on Cloudflare or Modal, depots hosted in containers or over S3, the Modal depot run on a release-fitting image, stored records compressed with zstd and deleted ones reclaimed, excluded sessions kept out of sync, and depot searches finished in fewer rounds keeping what was read, beside sandbox sync fixes and SSH search documented side by side with sync) and v0.43.0 (2026-12-24, published 23:40 UTC, again without notes: slow MCP search and hydration calls moved to background MCP tasks, the bundled-SQLite CVE fixed through rusqlite 0.44, rmcp 3.17, the README leading with sync and cross-machine search, directories without transcripts skipped instead of rescanned, and the build cache kept in memex-build linkable to an external drive); the support table re-counted at nineteen engines, unchanged, so no coverage cell moves; the Caution rewritten with the object-storage promise shipped and the remote-depot caveat named; open issues 4 to 3 on the repos endpoint (1 beside two open pull requests on the issues-only search), forks unchanged at 45, the pushed date moved to 2026-12-24.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: CodeBurn
 created: 2026-10-05
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Made by AgentSeal (the repository moved from the AgentSeal org to getagentseal, 
 
 ## Status
 
-Young and fast: 11,377 stars (the dated baseline), 942 forks, 61 open issues and pull requests on the repos endpoint with the issues-only search reading 40 beside 21 open pull requests, created 2026-04-13, pushed 2026-12-23 (GitHub API, read through the authenticated API).
+Young and fast: 11,377 stars (the dated baseline), 946 forks, 69 open issues and pull requests on the repos endpoint with the issues-only search reading 41 beside 28 open pull requests, created 2026-04-13, pushed 2026-12-25 (GitHub API, read through the authenticated API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getagentseal/codeburn&type=date&theme=dark&legend=top-left" />
@@ -99,6 +99,7 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 
 - 2026-12-22 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) with two commits landing unreleased on 2026-12-22 (full Grok Build support covering desktop chats and command-line sessions, shown as one tool beside Cursor and Cursor Agent per the follow-up README commit, so the 42-integration claim stands with the new support riding existing rows); npm latest unchanged at 0.9.29 with trailing-month downloads refreshed (44,579 to 41,666, window 2026-11-21 to 2026-12-20); forks 936 to 940, open issues and PRs 83 to 88, the pushed date moved to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and npm latest unchanged at 0.9.29 with the unreleased wave growing through 2026-12-23 (Claude Code usage counted from what its transcripts leave out #2117, Kimi Code models named and priced when a session does not name one #2116, Pi cache warming and custom session folders #2019, Antigravity reading Orca session folders on Windows #2110, OpenCode and KiloCode re-reading only changed sessions #1978, Pi and OMP copied fork history counted once #2017, a Claude message counted once across two sessions, the empty auto-compact copy dropped #2003, Copilot CLI calls counted once from their own usage record #2133, the Antigravity quota shown when only agy is running #2131, no plain HTTP to a TLS-answering Antigravity port #2130, a configurable 60-second paired-device answer window #1974, `totalOutputTokens` added to export records #2128, OpenCode code-mode MCP calls counted without listing its own tools, less memory between menu bar refreshes #2119, beside session-cache, Plan-forecast, and Windows fixes); trailing-month downloads refreshed (41,666 to 41,649, window 2026-11-23 to 2026-12-22); forks 940 to 942, open issues and pull requests 88 to 61 on the repos endpoint with the issues-only search reading 40 beside 21 open pull requests (the fall recorded with both endpoints named per the count ruling), the pushed date moved to 2026-12-23.
+- 2026-12-25 - Volatile re-verification: no release after the v0.9.29 set (read from the per_page=100 releases feed) and npm latest unchanged at 0.9.29 with the unreleased wave growing through 2026-12-24 (the Mac Capacity Dock card showing every Claude account with add and name actions and the tool's logo in light mode, the reset time shown under each ring from the 80 percent size up, a full limit shown on the ring with the time until it resets, the hydration lock left behind on exit removed, Claude background usage saved before a message left only as an empty draft, and each version's session data kept apart with unread data never reported as read); trailing-month downloads refreshed (41,649 to 42,540, window 2026-11-25 to 2026-12-24); forks 942 to 946, open issues and pull requests 61 to 69 on the repos endpoint with the issues-only search reading 41 beside 28 open pull requests, the pushed date moved to 2026-12-25.
 
 ## See also
 

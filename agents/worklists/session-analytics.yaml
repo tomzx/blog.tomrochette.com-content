@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-25
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-24
+    last_checked: 2026-12-25
 # 43 most recent digest lines here (242 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-23 | session-analytics | a coverage row that ships from pending release moves the released count through the note's every count, the matrix cells, and the index one-liner the same run | token-monitor's Raven and Augment Code rows shipped in v0.112.0, moving the released named-tool count 56 to 58 with the README headline reading 59-plus counting the aggregate, swept through the definition, the bold line, What it is, the Strengths line, the matrix Kind and Agents covered cells, the founding-question, live-observation, estimate, and breadth prose, and the category index one-liner"

@@ -1,7 +1,7 @@
 ---
 title: agents-observe
 created: 2026-09-16
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code]
 readability: 3
@@ -23,7 +23,7 @@ Made by simple10, an independent developer, under MIT.
 
 ## Status
 
-Young and active: 694 stars (the dated baseline), 88 forks, 11 open issues, created 2026-03-26, pushed 2026-09-04, latest release v0.9.12 on 2026-07-22, as of 2026-12-20.
+Young and active: 694 stars (the dated baseline), 89 forks, 11 open issues and pull requests on the repos endpoint with the issues-only search reading 6 beside five open pull requests, created 2026-03-26, pushed 2026-09-04, latest release v0.9.12 on 2026-07-22, as of 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=simple10/agents-observe&type=date&theme=dark&legend=top-left" />
@@ -79,6 +79,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 88, open issues unchanged at 11.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-04, v0.9.12 still the latest release, 11 open issues, forks 88); the Caution and Compared-to agentsview references moved from 60-plus to the 75 listed session sources the 2026-12-05 and 12-09 recounts produced.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 88, open issues unchanged at 11.
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks 88 to 89, and the 11 the repos endpoint reads re-split as the issues-only search's 6 beside five open pull requests per the count ruling.
 
 ## See also
 
