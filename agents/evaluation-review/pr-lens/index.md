@@ -1,7 +1,7 @@
 ---
 title: PR Lens
 created: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, code-review, visualization, pull-requests, llm=glm-5.4]
 readability: 3
@@ -83,6 +83,8 @@ Not for defect detection from the open-source core (it renders, not judges), and
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24).
 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24, the three Show HN threads unchanged), and recorded the vendor's 2026-11-17 six-run evaluation on Martian's Code Review Bench (best F2 0.660, first of 22 tools on the board's default view, runs and judge files public) as a vendor-run result on a third-party bench, with Martian's own leaderboard not listing PR Lens.
+
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com endpoints read through the authenticated API per the shared-pool ruling), all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24, the product site still leading with the vendor-run Martian bench claim, Martian's README still not listing PR Lens, and the three Show HN threads unchanged).
 
 ## See also
 

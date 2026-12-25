@@ -1,7 +1,7 @@
 ---
 title: "FrontierHarness Eval"
 created: 2026-09-05
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, benchmark, coding-agents]
 readability: 3
@@ -81,6 +81,8 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live (the site, its metadata still advertising 21 harnesses, 5 models, and 62 tasks, the repository and its README with the v1.1 table's spread figures re-confirmed at $0.937 to $1.63 and 50.6 to 61.9 percent, both arXiv studies, the launch article, the 82-point launch thread, and the publisher page), the repository unchanged since the 2026-11-20 merge and still unlicensed.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-11-20, no release, still no license file through the authenticated API) and the README's v1.1 full-results table still serving with its cost-per-pass column.
 - 2026-12-19 - Corrected the push reading: the repository-level 2026-12-18 move is a side-branch push with the default branch still at 2026-11-20, no release, and the license still absent.
+
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the site still advertising 21 harnesses, 5 models, and 62 tasks, the repository's default branch still at its 2026-11-20 merge with the v1.1 full-results table re-confirmed from $0.937 for Codex CLI to $1.63 for Antigravity CLI, both arXiv studies, the launch article, the 82-point launch thread, and the publisher page), the repository unchanged and still unlicensed.
 
 ## See also
 

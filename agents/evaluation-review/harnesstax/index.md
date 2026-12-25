@@ -1,7 +1,7 @@
 ---
 title: HarnessTax
 created: 2026-09-18
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, coding-agents]
 readability: 3
@@ -93,6 +93,8 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-12-09 - Refreshed the activity line: pushed moved to 2026-12-09 with the Cost Accountant rebrand of the accountant page (2026-12-08, a demo tab and Cursor CLI added to the harness figure) and the 0.1.4 demos and dashboard pictures (2026-12-09), and corrected the installability claim: the harnesstax PyPI package (0.1.4, uploaded 2026-12-09) and the HarnessTax/harnesstax repository (created 2026-12-08) are both live, so the accountant tool is installable, no longer announced-only; both added to References.
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the site with its accountant and traces pages, both GitHub repositories, the PyPI record still at 0.1.4, the Hugging Face dataset, the HN thread, and the SWE-bench Lite page), and nothing moved since the 2026-12-09 verification.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the study site with its accountant, traces, and terms pages, both GitHub repositories, the PyPI record still at 0.1.4, the Hugging Face dataset, the arXiv paper and both harness-variance studies, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
+
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the study site leading with Cost Accountant, the accountant page still selling the local no-network tool with its `uvx harnesstax` install, the trace viewer still showing 8,167 runs on 193 tasks over the 11,887-run dataset, the terms page's CC BY 4.0 split, both GitHub repositories, the PyPI record still 0.1.4 from 2026-12-09, the arXiv paper, the Hugging Face dataset, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
 
 ## See also
 

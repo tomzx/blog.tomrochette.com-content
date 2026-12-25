@@ -1,7 +1,7 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
@@ -25,7 +25,7 @@ Made by vostride, the project of founder Pranshu Chittora, licensed FSL-1.1-ALv2
 ## Status
 
 Young and moving fast: 896 stars, 23 forks, and 6 open issues and PRs as of 2026-10-27, repository created 2026-05-07, with v0.3.15 (2026-12-07, suite retries keeping every attempt: a test's result keeps each earlier attempt with its own video kept or dropped per attempt, the runs database upgraded in place to schema version 3 with per-attempt member results in the dashboard, and retry events carrying the attempt they end) after v0.3.14 (2026-12-05, the recording config rewritten: the dashboard's recording section replaced by a Video setting of always, on-failure, or never, set per test and per suite through `use.video` beside `use.retries`, a test file's removed `meta` block refused with the line to write, and the v3 control core retrying a suite as a whole on its own count) after v0.3.13 (2026-12-02, a new ctrl layer on a base core, Windows shell lines leaving the command token unquoted, and minimatch and ws lifted past their high advisories) after v0.3.12 (2026-11-24, new init improvements, next-steps commands, and CI fixes) after v0.3.11 (2026-11-23, improved logging for insight and debugging) after v0.3.10 (2026-11-19, UI translation support and an improved init experience) after v0.3.9 (2026-11-14, a live auth mounting fix and test runner experience improvements) after v0.3.8 (2026-11-14, an Appium v4 beta 7 startup fix) after v0.3.7 (2026-11-14, npm skipped a 0.3.6 publish) after v0.3.5 (2026-11-11, Sentry error reporting integrated) after v0.3.4 (2026-11-10, a new init experience plus a new MCP and skills structure) after v0.3.3 (2026-11-07, clean refusals and exit codes) after v0.3.2 released 2026-11-07, v0.3.1 and v0.3.0 (both 2026-11-06, the 0.3.0 line introducing a remote runner and first-party plugin support), after v0.2.6 (2026-11-03), v0.2.5 (2026-11-01), v0.2.4 (2026-10-31), and v0.2.3 (2026-10-24, three releases that day, the first after the npm train had sat on 0.1.21 since June), and the npm package publishing through GitHub Actions OIDC under SLSA provenance, 3,616 downloads over 2026-09-27 to 2026-10-27.
-The default branch moved again on 2026-12-16 without a release: an observation-reporting batch (a read's echo masked by every redactor the session holds, a shot's clip and bound taken in whole pixels with not-reported where the adapter does not know what the page saw and no image over its bound handed back, a scoped read or find carrying the frame that holds its scope, and a step's verified observation recorded with the judgment it belongs to), after the 2026-12-13 and 12-14 moves that read a password input's value and printed it like any input's, ending the field's special handling on the owner's decision.
+The default branch moved again on 2026-12-24 without a release: a CI and test batch (both macOS suites consolidated onto one Apple silicon runner, a broken-matrix Mac test batch, and the Appium HTTP and WebdriverIO HTML dependency lifts) after the 2026-12-23 evidence-masking batch (a read's echoed and carried lines, operation evidence, a target refusal's text, and dialog names all masked whole before being cut or framed) after the 2026-12-16 observation-reporting batch (a read's echo masked by every redactor the session holds, a shot's clip and bound taken in whole pixels with not-reported where the adapter does not know what the page saw, and a step's verified observation recorded with the judgment it belongs to), after the 2026-12-13 and 12-14 moves that read a password input's value and printed it like any input's, ending the field's special handling on the owner's decision.
 The 50-point launch thread (2026-05-19) is the main independent discussion, and the README sets its own bar: "Early stage. Expect bugs."
 The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99.6% completion on AppControlBench, run on gpt-6-sol with memory and self-improvement off, every task's run published with steps, screenshots, and video, and the site discloses that agent-qa is not an entry on the official AppControlBench leaderboard and that models, judges, and OS versions differ between compared columns.
 
@@ -47,12 +47,12 @@ The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99
 - The benchmarks are the vendor's own runs: per-task evidence is unusually open, but no third party has reproduced the 100% AndroidWorld claim, and the compared columns differ in models, judges, and OS versions.
 - FSL-1.1-ALv2 is fair-source, not open source: you cannot offer the product as a service until each version converts to Apache-2.0 two years after release.
 - Memory and self-improvement add a second moving part to trust: a lesson validated by runs can still encode a wrong verdict until your feedback catches it.
-- One maintainer, an early-stage README, and a 6,229-download month (trailing month ending 2026-12-19) are thin adoption signals for the claims being made.
+- One maintainer, an early-stage README, and a 5,427-download month (trailing month ending 2026-12-25) are thin adoption signals for the claims being made.
 - v0.3.14 moved the recording and retry settings: the dashboard's recording section became a Video setting on each test and suite (`use.video`, always, on-failure, or never, beside `use.retries`), and a test file's `meta` block is refused at parse with the line to write, so a suite carrying `meta.retries` or `meta.timeout` stops there until those lines move to `use.retries` and `use.timeout.test`.
 
 ## Pricing
 
-Does not apply: the site states there is no paid tier, hosted lock-in, seat fee, or required model vendor, and teams bring their own model credentials and devices.
+Does not apply: the product page publishes no pricing and its navigation links no pricing page as of 2026-12-25, and it tells teams to bring their own model (switch providers, endpoints, or models in config without rewriting tests), so the costs are the model tokens and the devices.
 
 ## Compared to
 
@@ -85,6 +85,9 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the repository, the npm registry still at 0.3.15, the npm download endpoint, the docs hub and CI guide, both benchmark pages, the license, and the launch thread), and the default branch's 12-10 and 12-11 commits recorded as web and ctrl fixes and refactors with no release; v0.3.15 still the newest release.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the v0.3.14 release notes, the vostride site, docs, CI guide, both benchmark pages, the license, the npm registry, and the launch thread still 50 points), v0.3.15 still the newest release with npm at 0.3.15, and the trailing-month download figure refreshed from 3,616 to 6,229 (window 2026-11-19 to 2026-12-19).
 
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the repository, the release notes, the vostride site, docs, CI guide, both benchmark pages re-confirmed at 116/116 and 99.6 percent, the license, the npm registry still 0.3.15, and the launch thread still 50 points), v0.3.15 still the newest release, the default branch's 12-23 and 12-24 commits recorded as an evidence-masking batch then a CI and test batch, and the trailing-month download figure refreshed from 6,229 to 5,427 (window 2026-11-25 to 2026-12-25).
+- 2026-12-25 - Corrected the Pricing sourcing: the product page no longer carries the explicit no-paid-tier, no-hosted-lock-in, no-seat-fee wording recorded through 2026-12-19 (it still publishes no pricing page and still tells teams to bring their own model), so Pricing now reads from what the page shows today.
+
 ## See also
 
 - [deepeval](../deepeval/index.md) - the CI-gating judge for model outputs, the counterpart to judging the app surface
@@ -96,12 +99,12 @@ Not for anyone needing an OSI-approved license today, a proven adoption base, or
 
 - https://github.com/vostride/agent-qa - repository, README claims, install, license badge, counts as of 2026-10-27
 - https://github.com/vostride/agent-qa/releases/tag/v0.3.14 - v0.3.14 (2026-12-05): the recording config change (PR 46), the control core (PR 45), and suite retry (PR 47); the `meta` block refusal is commit 5ca88d5
-- https://vostride.com/agent-qa - the no-paid-tier statement, benchmark summaries, and the non-leaderboard disclosure
+- https://vostride.com/agent-qa - the bring-your-own-model statement, benchmark summaries, and the benchmark links; the explicit no-paid-tier wording last seen 2026-12-19 is no longer on the page (read 2026-12-25)
 - https://vostride.com/docs/agent-qa - the docs hub: plain-English tests, memidex, self-improvement, MCP server, skills
 - https://vostride.com/docs/agent-qa/guides/ci - CI exit codes, JUnit output, artifact and learning rules
 - https://vostride.com/benchmark/android-world - the self-published 116/116 runs with per-task evidence
 - https://vostride.com/benchmark/app-control-bench - the AppControlBench runs, judge model, and comparison caveats
 - https://raw.githubusercontent.com/vostride/agent-qa/HEAD/LICENSE.md - FSL-1.1-ALv2 and the Apache-2.0 future-license grant (LICENSE.md re-read 2026-12-01: FSL-1.1-ALv2, Copyright 2026 Pranshu Chittora, which GitHub reports as NOASSERTION) <!-- preflight-license: unknown -->
 - https://registry.npmjs.org/agent-qa/latest - npm 0.3.15 (2026-12-07), Node 24 engine, SLSA provenance attestations
-- https://api.npmjs.org/downloads/point/2026-11-19:2026-12-19/agent-qa - the trailing-month download figure (6,229 as of 2026-12-19)
+- https://api.npmjs.org/downloads/point/2026-11-25:2026-12-25/agent-qa - the trailing-month download figure (5,427 as of 2026-12-25)
 - https://news.ycombinator.com/item?id=48191312 - the 50-point launch thread with the why-not-codex-and-playwright challenge

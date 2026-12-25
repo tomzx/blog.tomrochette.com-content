@@ -1,7 +1,7 @@
 ---
 title: SlopCodeBench
 created: 2026-11-22
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, iterative-development, code-quality]
 readability: 3
@@ -26,7 +26,7 @@ The provenance is academic: ten authors led by Gabriel Orlanski with Aws Albargh
 ## Status
 
 Active, young, with adoption beyond its makers.
-The repository was created 2025-12-17, pushed 2026-11-19, and holds 324 stars and 57 forks as of 2026-11-22, on a release train of v0.2 (2026-01-24) and v0.3 (2026-04-21), with the website's v1.0 label sitting ahead of the published releases.
+The repository was created 2025-12-17, pushed 2026-12-24 (the default branch's latest commits, 2026-12-24: a Vertex AI provider for the Claude Code agent, PR 50, and skipped tests excluded from apply_collection_inventory counts, PR 54, after the 2026-11-19 dashboard checkpoint fix), and holds 324 stars and 57 forks as of 2026-11-22, on a release train of v0.2 (2026-01-24) and v0.3 (2026-04-21), with the website's v1.0 label sitting ahead of the published releases.
 The paper's runs put 15 coding agents through the benchmark: no agent fully solves any problem end-to-end, the best agent passes 14.8% of checkpoints, structural erosion rises in 77% of trajectories and verbosity in 75.5%, and agent code reads 2.3x more verbose and 2.0x more eroded than 473 open-source Python repositories.
 **The footprint is practitioner-grade and independent of the makers: HumanLayer runs the benchmark against every new frontier model and publishes the runs (a 405-point Hacker News thread on Opus 5 and a 309-point thread on the 10/2026 board), and the AI That Works podcast covered it three times, including #81 with the creator.**
 
@@ -75,6 +75,8 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the paper's figures and the leaderboard site's v1.0 label (36 problems, 196 checkpoints, 22 models) re-confirmed, both Hacker News threads re-confirmed at 405 and 309 points, the Harbor registration still at version 4.0.0, and the repository unchanged (pushed 2026-11-19, v0.3 still the newest release).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's repository-level date re-confirmed at 2026-11-24 with its default branch quiet, and both HN threads re-confirmed at 405 and 309 points.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the two repository API URLs, which answered 403 to the batch fetcher and were re-read through the authenticated API (the 2026-12-17 ruling), the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's default branch re-confirmed quiet since 2026-10-07, the Harbor registration still at version 4.0.0, and both HN threads re-confirmed at 405 and 309 points.
+
+- 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the Vertex AI provider for the Claude Code agent (PR 50) and the skipped-test exclusion from collection-inventory counts (PR 54); v0.3 still the newest release.
 
 ## See also
 

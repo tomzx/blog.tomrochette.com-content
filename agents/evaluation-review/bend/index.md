@@ -1,7 +1,7 @@
 ---
 title: Bend
 created: 2026-12-14
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, programming-language, proof-checking, ai-code, verification]
 readability: 3
@@ -71,6 +71,8 @@ Not for teams whose agents write in existing languages, and not yet for anyone w
 
 - 2026-12-16 - Refreshed the activity line: pushed moved to 2026-12-15 with the clipboard `Window.paste` and `Window.copy` pair (PRs 2422 and 2423), `IO.zone` (PR 2421), and the Command-key fix; v2.0.41 still the newest release.
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the constant-array C build fix (PR 2428) after the arm64 segment-bank pad fix (PR 2426, 2026-12-16); v2.0.41 still the newest release.
+
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (pushed still 2026-12-18, v2.0.41 still the newest release, the launch thread still 616 points, the site still shipping the AGENTS.md snippet and the curl-pipe install, and the README's Isabelle, Agda, Lean, and Rocq checker comparisons intact).
 
 ## See also
 

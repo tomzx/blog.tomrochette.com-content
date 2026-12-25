@@ -1,7 +1,7 @@
 ---
 title: AgentInspect
 created: 2026-12-14
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, trajectory-checking, ci, typescript]
 readability: 3
@@ -24,7 +24,7 @@ The adapter list covers the TypeScript agent stack (LangChain, LangGraph, OpenAI
 
 ## Status
 
-Active and young: 223 stars as of 2026-12-14, the repository created 2026-05-02, pushed 2026-12-21 at repository level (a side-branch push; the default branch's latest commit the 2026-12-20 merge of PR 597, docs clarifying the S06 recorded-outcome failure in the broken-agent-debugging starter, after the 12-18 OTLP exporter preserving explicit cache token counts in OTLP JSON, PR 595, packaged through the changeset Version Packages release, then README commits marking 6.31.52 published with the OTLP cache verification recorded), npm at 6.31.52 (published 2026-12-18) and the newest GitHub release @agent-inspect/eval@6.31.37 (2026-11-18), MIT.
+Active and young: 223 stars as of 2026-12-14, the repository created 2026-05-02, pushed 2026-12-24 (the default branch's latest commits, 2026-12-24: the recipe-fix batch (refund checks failing for the cases they cover, and timeout-ledger checks requiring identity and a post-action read-back) and the Version Packages release-prep commit, PR 616, after the 2026-12-20 merge of PR 597, docs clarifying the S06 recorded-outcome failure in the broken-agent-debugging starter, which followed the 2026-12-21 repository-level side-branch push and the 12-18 OTLP exporter preserving explicit cache token counts in OTLP JSON, PR 595, packaged through the changeset Version Packages release, then README commits marking 6.31.52 published with the OTLP cache verification recorded), npm at 6.31.58 (published 2026-12-24) and the newest GitHub release @agent-inspect/eval@6.31.37 (2026-11-18), MIT.
 The README labels the project Stable.
 
 <picture>
@@ -72,6 +72,8 @@ Not for judging output quality, and not as a validated safety gate until someone
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the OTLP exporter preserving explicit cache token counts in OTLP JSON (PR 595) packaged by the changeset release, and npm moved to 6.31.52 (published 2026-12-18); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-21 with the default branch's 12-20 docs merge clarifying the S06 recorded-outcome failure in the broken-agent-debugging starter (PR 597); npm still 6.31.52 and @agent-inspect/eval@6.31.37 still the newest GitHub release.
+
+- 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the recipe-fix batch and the Version Packages release prep (PR 616), and npm moved from 6.31.52 to 6.31.58 (2026-12-24); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 
 ## See also
 
