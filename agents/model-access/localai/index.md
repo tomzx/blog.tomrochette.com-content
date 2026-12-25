@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -50,6 +50,8 @@ The 12-17 default-branch pushes then grouped the llama.cpp speed switches into s
 v5.3.0 then released 2026-12-18 23:37 UTC (LocalAI's own patched llama.cpp backend with faster prompt processing on selected GPUs, drafting from the text by default, and MTP with several streams, saved agents handed work from a messaging app with the questions, answers, and change approvals that loop needs, redesigned Workers and This machine pages showing live tokens per second, GPU use, and power, disk limits and space reclaim with distributed workers doing it by default, OAuth sign-in for personal MCP connectors with GitHub sign-in limitable to your organizations, and image editing through POST /v1/images/edits), the latest release past v5.2.0; the 12-18 evening and 12-19 default-branch pushes then added the llama.cpp ban_scripts model option with code point ranges and docs, the logit_bias_file model option applied from the model config, the ggml extension and localai.hc.pre op, addon fixes keeping who a turn and a run are for and re-asking on delivery changes without naming a file, and the config-only classification tests, with the repo pushed 2026-12-19 (as of 2026-12-19). The 12-19 evening and 12-20 default-branch pushes then added the avatarforcing-cpp Vulkan build with an arm64 image listed, moved the Colibri child server and OpenAI translation into pkg, read one NVFP4 token's experts with a single warp per row, ran more dense prompt projections as int8 behind a switch, asked for huge pages on a state save's buffer, and made gdn_mma off run the upstream kernel choice, with v5.3.0 still the latest release and the repo pushed 2026-12-20 (as of 2026-12-20); the site re-read the same day still serving neither its gallery counter nor its contributor count, so both stand at their 2026-11-12 reads.
 
 The 12-23 default-branch batch then arranged pinned add-ons in the Web UI and pinned them for everyone, kept nav.json savable with many pinned add-ons, never wrote a pin list that was not read, let an administrator unpin past the eight-add-on limit, documented the pins and the add-on rows of nav.json, and bumped llama.cpp to d01252fb5 re-porting the patches with the inclusive small-k cutoff kept on Thor only, beside a Windows llama.cpp CI Python fix and slow-runner test headroom, with v5.3.0 still the latest release and the repo pushed 2026-12-23 (as of 2026-12-23).
+
+v5.3.1 then released 2026-12-23 (a patch for 5.3.0 fixing high host memory use in the llama.cpp backend and collecting fixes for the APIs, gallery installs, and several backends), with the repo pushed 2026-12-25 (as of 2026-12-25).
 
 ## Strengths
 

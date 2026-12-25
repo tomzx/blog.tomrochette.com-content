@@ -1,7 +1,7 @@
 ---
 title: OpenRouter
 created: 2026-09-26
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, pay-per-token]
 readability: 3
@@ -20,7 +20,7 @@ Routing variants (:nitro for speed, :floor for price, :exacto for tool-calling q
 The dash-suffixed ids are upstream models, not router options: OpenAI serves -pro variants of its GPT-5.6 and GPT-6 Sol/Luna/Terra lines (gpt-5.6-terra-pro, gpt-5.6-sol-pro, gpt-5.6-luna-pro, gpt-6-sol-pro, gpt-6-luna-pro, gpt-6.1-sol-pro) as its own model ids, each described as the same underlying model as its base id with reasoning.mode set to pro.
 They are provider-side serving tiers, not aggregator lines: the endpoints run on OpenAI itself (flex, fast, and ultrafast variants) and Azure, carrying OpenAI's own dated snapshot names, checked 2026-10-23.
 Endpoint token prices match the base ids exactly, so the -pro bill arrives as far more reasoning tokens per answer, not a higher rate.
-The catalog listing rows disagreed through the 2026-12-10 read, openai/gpt-5.6-sol listing at $5.50/$33 per 1M with cache reads at $0.55 and cache writes at $6.875 against its -pro id's $5/$30; on the 2026-12-22 read the listing reads $5/$30, matching the -pro id and the base id's own endpoint rows on the OpenAI standard, Azure, and Amazon Bedrock rows to the token ($2.50/$15 on flex and $10/$60 on fast unchanged), so the recorded gap stands closed as of that read.
+The catalog listing rows disagreed through the 2026-12-10 read, openai/gpt-5.6-sol listing at $5.50/$33 per 1M with cache reads at $0.55 and cache writes at $6.875 against its -pro id's $5/$30; on the 2026-12-22 read the listing reads $5/$30, matching the -pro id and the base id's own endpoint rows on the OpenAI standard, Azure, and Amazon Bedrock rows to the token ($2.50/$15 on flex and $10/$60 on fast unchanged), so the recorded gap stands closed as of that read; on the 2026-12-25 read the listing reads $5.50/$33 again, the gap re-opened above the endpoints with the $5/$30 closure of 2026-12-22 kept dated.
 Both ids carry a 272K-prompt-token override that reads $10/$45 on the standard rows and $11/$49.50 on the base id's listing row, so long-context work pays above the headline rate.
 
 ## Status
@@ -46,7 +46,7 @@ The pricing page was rebuilt on 2026-09-20 into four tiers (Free, Standard, Busi
 - No public SLA below Enterprise.
 - Routing can silently move you to a different provider, and a provider price change flows straight to your bill.
 - Credits may expire after one year per the terms.
-- The -pro model ids are the cost trap to read twice: their endpoint rows price identically to their base ids (re-checked 2026-12-22), but pro-mode reasoning spends far more tokens per answer, so the effective cost is multiples of the listed rate; a listing row can also sit above the model's own standard endpoints for a stretch, as gpt-5.6-sol's $5.50/$33 did from the 2026-12-08 through 12-10 reads before closing to $5/$30 on 2026-12-22.
+- The -pro model ids are the cost trap to read twice: their endpoint rows price identically to their base ids (re-checked 2026-12-22), but pro-mode reasoning spends far more tokens per answer, so the effective cost is multiples of the listed rate; a listing row can also sit above the model's own standard endpoints for a stretch, as gpt-5.6-sol's $5.50/$33 did from the 2026-12-08 through 12-10 reads before closing to $5/$30 on 2026-12-22 and reading $5.50/$33 again on 2026-12-25, the gap re-opened.
 
 ## Pricing
 
@@ -95,6 +95,7 @@ My disagreeable claim: I would pay the 5.5% rather than run the same multi-provi
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page's table rendering with the platform-fees row at 5.5% and the Free/Standard/Business/Enterprise tiers and 25-plus free models unchanged, and the FAQ re-read now naming the plan PayGo Standard while stating the same fees (5.5% on card with the $0.80 minimum, 5% on crypto with no minimum, the $10 example charging $10.80 by card and $10.50 by crypto under the minimum, 8% on Business credit purchases restated, BYOK 5% above the free allowance and the $25,000/month no-fee Pay-as-you-go allowance restated); no fee change, so no price history row.
 
 - 2026-12-22 - Rotation re-verification with a listing correction: every cited URL re-fetched live (all 200), the fee state unchanged on the readable figures (Standard 5.5% with the $0.80 card minimum, 5% crypto, Business 8%, BYOK $25,000 a month with no fee, the one-year credit expiry restated), and the models API re-read at 488 catalog entries with 19 ids ending in -pro; the gpt-5.6-sol listing-versus-endpoints gap recorded on the 2026-12-08 and 12-10 reads is closed, the listing now reading $5/$30 like its -pro id and the base id's OpenAI standard, Azure, and Amazon Bedrock endpoint rows (flex and fast rows unchanged), recorded in What it is and Cautions with the from-date kept; no fee change, so no price history row.
+- 2026-12-25 - Daily-churn fee re-check: the pricing page re-fetched with the fee state holding on the readable figures (Standard 5.5%, Business 8%, BYOK $25,000 a month then 5%), the models API re-read at 489 catalog entries (from 488) with tencent/hy4.1-flash the new id at $0.035/$0.1405 and -pro ids holding at 19, and the gpt-5.6-sol listing reading $5.50/$33 again, re-opening the listing-versus-endpoints gap closed on 2026-12-22; recorded in What it is and Cautions with the closure date kept; no fee change, so no price history row.
 
 ## See also
 

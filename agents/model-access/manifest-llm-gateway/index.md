@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -40,6 +40,8 @@ manifest@6.34.0 then released 2026-12-17 15:23 UTC, the key-tags minor (keys car
 manifest@6.34.1 then released 2026-12-18 16:35 UTC (a new provider connection enabled only on the key it was connected for plus the Playground instead of on every key, with enableForAllAgents: true on POST /api/v1/routing/:agentName/providers or all_agents: true on the manifest_provider_connect MCP tool restoring the old cross-key behavior), and the 12-19 default-branch push merged the polydactyl-tornado branch (#3267), with manifest@6.34.1 the latest release and the repo pushed 2026-12-19 (as of 2026-12-19).
 
 manifest@6.34.2 then released 2026-12-22 15:05 UTC (assistant tool-call turns to Amazon Bedrock Runtime GPT cross-Region profiles sending `content: null` instead of an empty string so GPT-6.1 Terra stops answering with an empty completion, and a Connect-a-platform pass giving the gateway URL and API key named copy buttons with an Agent instructions card copying a fuller text an AI agent can act on), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-23).
+
+manifest@6.35.0 then released 2026-12-23 (the Keys list and Requests log gaining per-tag and per-platform columns with account-saved arrangements an agent or the CLI can change, the agent key accepted in the x-api-key header on the gateway endpoints so Anthropic SDKs authenticate, a per-model context-window field on the custom provider form, the fallback chain running on HTTP 200 replies that carry no output or an in-body error, and full-name hover tooltips in the routing picker), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-25).
 
 ## Strengths
 

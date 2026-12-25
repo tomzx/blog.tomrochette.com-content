@@ -1,7 +1,7 @@
 ---
 title: Ollama
 created: 2026-09-27
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, model-registry]
 readability: 3
@@ -48,6 +48,8 @@ The 12-18 evening and 12-19 default-branch pushes then added Muse Glimmer 1.5 to
 v0.40.25 then went stable 2026-12-19 09:09 UTC (the train's release object promoted past its v0.40.25-rc0 tag ref, which remains per the releases-and-tags ruling), its notes carrying the MLX draft-behind-a-lone-verification runner (#20590), NemoChonk (Mistral 5) with quantized trunk import (#20649), and the headless-Linux signin browser skip (#20662), so v0.40.25 is the latest stable release and the repo pushed 2026-12-19 (as of 2026-12-19); the cloud pricing page re-read 2026-12-20 with every plan price, credit grant ($60/$300/$1,000), concurrency cap (3 and 10), off-peak rows, and cited token rows (glm-5.3 $1.40/$4.40, deepseek-v4.1-flash $0.30/$1.20, kimi-k3 $3/$15, beside glm-5.4, glm-5.3-flash, kimi-k3.1-pro, and Nemotron rows) unchanged.
 
 The 12-22 and 12-23 default-branch commits then added a native agent runtime to Ollama (#20443), saved and loaded chats as JSON in `ollama run -x` (#20819), fixed the macOS installer app launch path (#16640), and used the default temperature for the Qwen 3.5 2B chat tests, with v0.40.25 still the latest stable release and the repo pushed 2026-12-23 (as of 2026-12-23).
+
+v0.40.26 then went stable 2026-12-24 (more reliable tool calling with Muse Glimmer 1.0 and 1.5, the MLX prompt cache kept when a client edits a reply before sending it back in Claude Code, faster streaming of long Responses-API replies, and empty-arguments tool calls no longer erroring /v1/chat/completions), with the repo pushed 2026-12-25 (as of 2026-12-25).
 
 ## Strengths
 

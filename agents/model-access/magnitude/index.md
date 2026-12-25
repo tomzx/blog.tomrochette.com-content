@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -52,6 +52,8 @@ CLI 0.3.39 then published 2026-12-18 16:44 UTC (native support and catalog entri
 CLI 0.3.42 then published 2026-12-19 22:53 UTC (DeepSeek V4.1 chat references rendered with the engine's kept reasoning and enable_thinking accepted on MiniMax, #700), 0.3.43 published 2026-12-20 01:39 UTC (upstream llama.cpp and community ergo.cpp Amazon Ergo GGUF tokenizers and tensor layouts with bit-exact tokenization parity), and 0.3.44 published 2026-12-20 06:38 UTC (a 4-tier priority AssessmentScheduler with Interactive, CatalogFrontier, and Picks tiers improving cold-cache Explore, Search, and Picks responsiveness), so 0.3.44 is the latest stable release; the 12-20 default-branch pushes beside them froze the watchdog HostClock during test-pulse starvation, aligned whole-bank multi-place reserve ceilings, verified exact routed_land OpMemoryBarrier, deferred ambient Explore Popular until Picks settle, and kept quantized vision linear weights packed in memory (#731), with the repo pushed 2026-12-20 (as of 2026-12-20); the models page served its percentage-of-frontier rows again on this read with Mistral 5 Flash 422B first at 70% of frontier (the first-row spot DeepSeek V4.1 Flash held at 67% at the 2026-12-18 read, the row still listed).
 
 CLI 0.3.49 then published 2026-12-22 12:58 UTC (a resizable workspace layout, Appearance settings, and an expandable prompt editor) and 0.3.50 published 2026-12-22 21:53 UTC (improved Windows detection for Cline Desktop and OpenCode Desktop, including case-insensitive Windows environment lookups, PATH and override checks, and an Uninstall Registry fallback), so 0.3.50 is the latest stable release, and the 12-23 default-branch pushes eliminated the AMD LLPC Wave64 MoE bloat and the M=5..16 ABI, LDS, and vector hazards, restored unrolled GEMV loops with direct M=0..7 FMAs, front-loaded oversized target weights to cut the VRAM upload peak, required confirmed multi-probe plain dominance before a mid-request MTP yield, hardened TLS reachability, IPv6 and Hugging Face URL parsing, and apt retries, and merged community catalog, Pacman lock-wait, and docs fixes, with the repo pushed 2026-12-23 (as of 2026-12-23).
+
+CLI 0.3.51 then published 2026-12-23 15:42 UTC (a custom Codex model_provider restored on disconnect instead of switching to openai, tool calls fixed when tool or parameter names collide with each other or with internal grammar rules, network.tls in config.json naming PEM certificate and key files for HTTPS service with loopback kept plain HTTP, pacman lock-waits of up to five minutes on Arch installs, and a Linux desktop relaunch fix), and 0.3.52 published 2026-12-24 22:29 UTC (quantized Elastic DFlash2 drafters with zero-VRAM progressive coarse draft readout, native EQ1 through EQ8 quantization with fused RHT256 input-basis rotation across CUDA, Metal, Vulkan, and CPU, a unified Linux host-tier 8 GiB OS reserve with PSI memory-pressure retreat, and Metal command-buffer flush and Placer::Bank lease fixes), so 0.3.52 is the latest stable release, with the repo pushed 2026-12-25 (as of 2026-12-25).
 
 ## Strengths
 

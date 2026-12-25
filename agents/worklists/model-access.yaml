@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-25
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-24
+    last_checked: 2026-12-25
 # 40 most recent digest lines here (269 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-23 | model-access | a vendor's dated-suffix model rename (DeepSeek 1017 to 1214) landing across two members' catalogs the same week is recorded as reads beside each note's prior dated read, the standing limits carried | opencode-go's DeepSeek V4.1 Flash row and synthetic's syn:large:text target both renamed to the 1214 suffix at unchanged $100/$200"

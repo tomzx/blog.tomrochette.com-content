@@ -1,7 +1,7 @@
 ---
 title: LiteLLM
 created: 2026-09-27
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted]
 readability: 3
@@ -53,6 +53,8 @@ v1.114.2 then published 2026-12-19 02:37 UTC (6 PRs, 1 added, 1 fixed, 2 changed
 The 12-19 evening and 12-20 default-branch pushes then added content-based memory search with native MCP tools (#59860), an Articul8 Bivia decisions provider (dec-1, #57962), supported_adaptive_thinking honored on native /v1/messages passthrough deployments, team /key/delete member-permission enforcement (#59280), Bedrock tool-call outputs sent under one toolResult block (#59995), a router that scans the model price list once per model-list build or database load, and a Fireworks GLM 5.3 Flash Ultra-fast cost-map row (#60015), with v1.114.2 still the newest stable release and the repo pushed 2026-12-20 (as of 2026-12-20).
 
 v1.115.0 then published 2026-12-22 21:49 UTC as the latest stable release (its notes carrying the pinned-key cosign verification block alone), and the 12-23 default-branch pushes carried the cloud-agents feature train (listing an agent's changes, approving new agents and proposed changes, reviewing and restoring agent versions, and saying why a cloud agent source is out of date, #60083, #60079, #60088, #59106), a breaking-change fix answering model-access denials with 404 not_found_error on the Anthropic routes, Bedrock Mantle Claude token counting, a cost-map reprice of the Fireworks DeepSeek V4.1 Flash 1214 flex rows to the billed rate, an Anthropic replay of programmatic tool calls with their caller's context, and an MCP 401 when the upstream rejects a caller's credential on a prompt or resource, with the repo pushed 2026-12-23 (as of 2026-12-23).
+
+v1.116.0-rc.1 then took the train head 2026-12-23 05:52 UTC, v1.114.3 patched the v1.114 line 2026-12-25 01:55 UTC, and v1.115.1 published 2026-12-25 02:10 UTC as the latest stable release, with the repo pushed 2026-12-25 (as of 2026-12-25).
 
 ## Strengths
 
