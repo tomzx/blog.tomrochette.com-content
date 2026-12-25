@@ -1,7 +1,7 @@
 ---
 title: aigate
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 readability: 3
 audience_notes: >
   Engineers who wrap coding agents in OS-level restriction and want to know what a small sandbox tool actually enforces.
@@ -35,6 +35,7 @@ Tiny but no longer quiet: 14 stars, 1 fork as of 2026-10-11, created 2026-02-12,
 
 v1.0.0 released 2026-07-19 and then nothing until 2026-11-10, when three releases cut the same day resumed the train: v1.1.0 (per-session Linux networks with loopback denied by default and a `--port` flag for one dev server, `allow_net` actually enforced under the stricter AppArmor bubblewrap profiles where it had silently not applied, the sandboxed command stripped of the privileges that could flush the firewall or unmount hidden files, plus `aigate init --upgrade` for the new masking presets), v1.1.1 (output streaming again with masking on, error messages that name the folders to allow when scope hides a program, dashboard cleanup), and v1.1.2 (security fixes: the macOS `SSH_AUTH_SOCK` no longer passed into sessions, where an agent could use your ssh keys, `deny_exec` applied under symlinked `/var` paths where blocked tools still ran, and Linux `deny_read` covering files that appear mid-session).
 The train then reached a second platform: v1.2.0 (2026-11-30) runs sessions in an AppContainer on Windows, and v1.3.0 (2026-12-01), the newest release as of 2026-12-02, has setup give Windows sessions the network.
+The train then jumped on 2026-12-23: v1.4.0 (the breaking macOS cut, a session with hosts in `allow_net` no longer starting because macOS cannot limit the network to a list of hosts yet, with more prompting before a project file opens and more secrets masked) and v1.4.1 (on Linux, concurrent sessions kept apart from each other even without bwrap: one session's rules, stand-in programs, and judge path out of the others' reach), v1.4.1 the newest release, both published hours after that day's pass named v1.3.0 newest, with the repository pushed 2026-12-23.
 **A missing community footprint is still the headline, and it sharpened: no audit, no SECURITY.md, no advisory process, and v1.1.2's ssh-agent leak is precisely the kind of bypass that sat unreported here, self-disclosed in release notes rather than through any security channel.**
 
 ## Strengths
@@ -89,6 +90,7 @@ Not for anyone needing a security boundary they did not audit themselves; use [O
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no push past 2026-12-01 and two open issues unchanged, so the resumed-train reading stands.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no push past 2026-12-01 and two open issues unchanged, so the reading stands.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no default-branch commit past 2026-12-01, the repository-level push date moving to 2026-12-23 with no default-branch commit behind it, and open issues moving from 2 to 3 by the repository API, so the quiet-train reading stands.
+- 2026-12-25 - Volatile refresh recording the 2026-12-23 train published hours after that day's pass named v1.3.0 newest: v1.4.0 (the breaking macOS cut, a session with hosts in `allow_net` no longer starting because macOS cannot limit the network to a list of hosts yet, with more prompting before a project file opens and more secrets masked) and v1.4.1 (on Linux, concurrent sessions kept apart from each other even without bwrap: one session's rules, stand-in programs, and judge path out of the others' reach), the newest release moving v1.3.0 -> v1.4.1, with the repository pushed 2026-12-23.
 
 ## See also
 

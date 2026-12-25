@@ -1,7 +1,7 @@
 ---
 title: Yolobox
 created: 2026-10-09
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, containers, docker, isolation, open-source]
 readability: 3
@@ -81,6 +81,7 @@ Not for hostile code, by its own docs, and not on hosts where Docker is unavaila
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record with the seventy-three-release train re-confirmed by a full read and v0.19.14 still newest); no release or push since the 2026-11-28 record.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record and the v0.19.9 through v0.19.11 release notes, v0.19.14 still newest); no release or push since the 2026-11-28 record, so the reading stands.
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record and the v0.19.9 through v0.19.11 release notes through the authenticated API path, the api.github.com URLs having answered the unauthenticated rate limit); no release or push since the 2026-11-28 record, v0.19.14 still the newest release on the seventy-three-release train, and 1 open issue by the search API as of 2026-12-25 (the repository API's 4 counting pull requests), so the reading stands.
 
 ## See also
 

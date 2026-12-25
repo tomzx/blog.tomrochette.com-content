@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-25
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -53,6 +53,7 @@ The train ran on through 2026-12-18, unreleased past v0.1.1: release CI checking
 The v0.1.2 rc train opened past the stable: v0.1.2-rc.1 through rc.3 cut between 2026-12-16 20:12 UTC and 2026-12-18 22:57 UTC, all with no release objects, and main carried onboarding that continues from onboard through plan, apply, and launch, the session report naming its harness and model with a per-session key, and telemetry sending schema 6.0 with values as read, with open issues and PRs at 296 (214 issues only by the search API) as of 2026-12-19, v0.1.1 still the newest release, and the repository pushed 2026-12-19.
 
 Main ran on through 2026-12-22: onboarding offering the Restricted and Balanced network tiers beside the existing presets, Docker managed gateways trusting private HTTPS destinations, the manual E2E workflow registration restored in CI, and the release notes naming the release that first attaches the one-command installer, with open issues and PRs moving from 296 to 315 (218 issues only by the search API) as of 2026-12-22, v0.1.1 still the newest release, and the repository pushed 2026-12-22.
+The stable v0.1.2 release object published 2026-12-23, hours after that day's pass read the releases list ending at v0.1.1, staged from a2e1c279 with the images tested in v0.1.2-rc.4 and resolving the rc.1-through-rc.4 train the note had tracked as tags alone; no default-branch commit followed through 2026-12-25, with the repository pushed 2026-12-25 (branch activity).
 Main ran on through 2026-12-23 and the v0.1.2 rc train extended to rc.4 (cut 2026-12-22 18:42 UTC, still with no release objects): hand-written HCL supported under Terraform 1.12 and later, Classic workspace files carried to a v1 deployment in the docs, the v0.1.2 release notes prepared with image pins updated, contract tests sharing the pinned OpenShell chart, onboarding labeling service runtime images with digests shown and guarded, and a fix clearing the v0.1.2 install path to a first reply, with open issues and PRs moving from 315 to 314 (219 issues only by the search API) as of 2026-12-23, v0.1.1 still the newest release, and the repository pushed 2026-12-23.
 
 ## Strengths
@@ -119,6 +120,7 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 - 2026-12-19 - Recorded the v0.1.2-rc.1 through rc.3 tag train (2026-12-16 through 2026-12-18) without release objects, main carrying onboarding that continues through plan, apply, and launch, the session report's harness and model names with a per-session key, and telemetry schema 6.0, v0.1.1 still the newest release, open issues and PRs moving from 304 to 296 (214 issues only by the search API), with the repository pushed 2026-12-19.
 - 2026-12-22 - Volatile refresh: main ran on through 2026-12-22 (onboarding offering the Restricted and Balanced network tiers, Docker managed gateways trusting private HTTPS destinations, the manual E2E workflow registration restored, and the release notes naming the one-command installer's first release), v0.1.1 still the newest release, open issues and PRs moving from 296 to 315 (218 issues only by the search API), with the repository pushed 2026-12-22.
 - 2026-12-23 - Volatile refresh: the v0.1.2 rc train extended to rc.4 (cut 2026-12-22 18:42 UTC, still no release objects) and main ran on through 2026-12-23 (hand-written HCL under Terraform 1.12 and later, the v0.1.2 release notes prepared with image pins updated, contract tests sharing the pinned OpenShell chart, onboarding service-runtime image labels with digests, and the v0.1.2 install-path fix), v0.1.1 still the newest release, open issues and PRs moving from 315 to 314 (219 issues only by the search API), with the repository pushed 2026-12-23.
+- 2026-12-25 - Volatile refresh recording the stable v0.1.2 release object (published 2026-12-23, hours after that day's pass read the releases list ending at v0.1.1, staged from a2e1c279 with the images tested in v0.1.2-rc.4) resolving the rc.1-through-rc.4 train the note had tracked as tags alone, the newest release moving v0.1.1 -> v0.1.2, no default-branch commit past 2026-12-23, with the repository pushed 2026-12-25 (branch activity).
 
 ## See also
 

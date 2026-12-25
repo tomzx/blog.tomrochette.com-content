@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-25
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -47,6 +47,7 @@ v0.7.5 still the newest tagged release while the channel-main 0.7.6 line added t
 The 0.7.6 line added three builds on 2026-12-18 (10:59, 11:40, and 23:59 UTC), carrying main's work through 2026-12-18: profiles shipping plugin installers for seven agents, a Brigfile target adding agent plugins, wrap installing a profile's agent plugins in the guest with the plugin lock made whole and installs bounded inside it, sh, exec, info, and logs reaching a target's session, doctor asking for vhost-vsock on qemu only, the broker serving gcloud's storage media paths without the route prefix, and the Linux runtime bundle pinned at rc26, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-19.
 
 The 0.7.6 line added three more builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC), carrying main's hostagent stop-and-remove semantics batch (the boot kept open on a managed stop or remove, a remove confirmed only when Exists reports the sandbox gone, a failed remove of a gone sandbox reported instead of left dangling, and a forged stop refused by its id), with v0.7.5 still the newest tagged release and the repository pushed 2026-12-22.
+The 0.7.6 line added three more builds (cut 2026-12-24 22:43 UTC, 23:56 UTC, and 2026-12-25 02:11 UTC), carrying main's hostagent stop-and-kill hardening batch through 2026-12-25 (a post in flight outliving the command loop, a held kill's statement refused under another id, the stop marker cleared when an enrollment is interrupted, a queued stop run when no signal ended the loop, and a held kill's nonce kept off disk until it is answered), with the docs naming when a person's files on the agent's home are lost and what a brig rm of a gone sandbox costs them, v0.7.5 still the newest tagged release, and the repository pushed 2026-12-25.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -113,6 +114,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 
 - 2026-12-20 - Volatile refresh: main's policy-relaxation train (hostlease relaxation journaling and revert paths, sandbox-profile ulimits, the gcp session token file for gcloud, and the remote secret-store adapter) with three channel-main 0.7.6 prerelease builds beside it, v0.7.5 still the newest tagged release, repository pushed 2026-12-20.
 - 2026-12-22 - Volatile refresh: the channel-main 0.7.6 line added three builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC) carrying main's hostagent stop-and-remove semantics batch, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-22.
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the release records, the brig.sh docs pages, the enterprise license, the launch-thread record); the channel-main 0.7.6 line's three new builds and main's hostagent stop-and-kill hardening batch recorded with the docs' file-loss and rm-of-gone-sandbox warnings named, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-25.
 
 ## See also
 

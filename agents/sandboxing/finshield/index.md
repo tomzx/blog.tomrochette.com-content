@@ -1,7 +1,7 @@
 ---
 title: FinShield
 created: 2026-12-20
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, proprietary, cross-platform, agent-clis]
 readability: 3
@@ -24,6 +24,7 @@ It targets Windows, macOS, and Linux, and carries a documentation site plus a se
 
 Active. The repository was created 2026-05-08 and showed 17 stars as of 2026-12-20.
 Its release train is dense: v0.12.7 (2026-12-17), v0.12.8 (2026-12-18), and v0.12.9 (2026-12-20), with the repository pushed the day I read it.
+v0.12.10 followed 2026-12-24 as the newest release, and the main batch since v0.12.9 is docs-only (sitemap freshness with post-deploy IndexNow updates, SEO/GEO review required for every article change, the bilingual reference pages retired, and the legacy documentation entry points redirected), with the repository pushed 2026-12-25.
 Community footprint is thin: a 1-point Show HN on 2026-11-30 with 3 comments is the only independent thread I found, and every benchmark and case study on its site is self-published.
 On 2026-12-21 the project added a self-published, AI-assisted cryptographic-code-audit article to its blog (an explainer on why encrypted data can still leak information, published with an experiment record), which is disclosure evidence rather than an audit.
 
@@ -66,6 +67,7 @@ Not for anyone who requires open source, an audit, or unrestricted commercial us
 
 - 2026-12-20 - Created.
 - 2026-12-23 - Recorded the self-published, AI-assisted cryptographic-audit blog article of 2026-12-21 as disclosure evidence rather than an audit, with the no-third-party-audit caution re-dated to 2026-12-23, and the docs-only main batch (the audit article, the experiment-record link, and the README syncs) recorded with the repository pushed 2026-12-21.
+- 2026-12-25 - Volatile refresh: recorded v0.12.10 (2026-12-24, the newest release) and the docs-only main batch (the sitemap-freshness and IndexNow commit, the SEO/GEO review requirement, the bilingual reference-page retirement, and the legacy documentation-entry redirect), with the repository pushed 2026-12-25.
 
 ## See also
 
@@ -77,7 +79,7 @@ Not for anyone who requires open source, an audit, or unrestricted commercial us
 
 - https://github.com/finogeeks/finsafe - repository, supported agents, Inspector description, CLI name.
 - https://api.github.com/repos/finogeeks/finsafe - license (NOASSERTION), stars, created and pushed dates as of 2026-12-20.
-- https://api.github.com/repos/finogeeks/finsafe/releases - release train, v0.12.9 newest on 2026-12-20.
+- https://api.github.com/repos/finogeeks/finsafe/releases - release train, v0.12.10 newest on 2026-12-24.
 - https://raw.githubusercontent.com/finogeeks/finsafe/main/LICENSE.md <!-- preflight-license: unknown --> - proprietary license terms: free personal non-commercial use, commercial use requires written authorization.
 - https://finshield.finogeeks.club/en/ - documentation site, download, Safety Arena, case studies.
 - https://raw.githubusercontent.com/finogeeks/finsafe/main/docs/en/blog/ai-crypto-code-audit.md - the self-published, AI-assisted cryptographic-audit article of 2026-12-21, disclosure evidence rather than an audit.

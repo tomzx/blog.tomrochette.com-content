@@ -1,7 +1,7 @@
 ---
 title: E2B
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-25
 readability: 3
 audience_notes: >
   Engineers choosing where agent code execution runs, comparing the hosted sandbox API against the self-hosted platforms.
@@ -46,6 +46,7 @@ Rotation re-verification on 2026-12-12: every cited URL re-fetched and alive, Py
 The volatile read on 2026-12-14: no release after the 2026-11-30 cuts and main's newest commit still the 2026-12-09 js-sdk batch, with the repository pushed 2026-12-14 and no default-branch commit past it, and the pricing page re-read with the caption carrying every recorded figure (Hobby 10 concurrent with the $100 credits, Pro $150 at 100, Pro+ $500 at 600, Pro++ $1,000 at 1,100, the Enterprise floor at $2,000 with 500 included, and both usage rates at $0.000014 per vCPU-second and $0.0000045 per GiB-second), the embedded per-step estimator object not present in the served HTML this read, so the $3,000-at-1,000 step keeps its 2026-12-12 reading and no Price history row.
 The volatile read on 2026-12-15 caught what the 2026-12-14 read missed: the release train cut at 2026-12-14 15:25 UTC, hours after that day's no-release reading, publishing e2b@2.68.0 and @e2b/python-sdk@2.68.0 with @e2b/cli@2.26.2, @e2b/code-interpreter-python@2.11.15, @e2b/dockerfile-utils@0.1.3, @e2b/desktop@2.5.1, @e2b/desktop-python@2.7.3, and @e2b/acp-python@0.1.4 alongside, so PyPI moved to 2.68.0, npm to 2.68.0, the CLI to 2.26.2, and the Python code-interpreter package to 2.11.15; 2.68.0 releases the openapi-fetch replacement as a breaking change (ApiClient.api becomes the internal typed HttpClient with use and eject middleware instead of the openapi-fetch client, and sandbox methods detect not-found and already-paused responses by HTTP status), adds native Bun proxy support, exposes a symlink's target type on EntryInfo, and rejects unrecognized files.read formats, and the pricing page re-read with both the rendered caption and the embedded estimator present and every recorded figure standing (the $2,000 floor with 500 included in the caption, the estimator's 2,000-at-500 and 3,000-at-1,000 steps, the Pro++ object still embedding 3,000, and both usage rates), so no Price history row.
 The volatile read on 2026-12-20: no release after the 2026-12-14 cuts (the releases list still ending at e2b@2.68.0), PyPI holding at 2.68.0, no default-branch commit since 2026-12-17 with the repository pushed 2026-12-20, and the pricing page re-read with both the rendered caption and the embedded estimator present and every recorded figure standing (the $2,000 floor with 500 included in the caption, the estimator's 2,000-at-500 and 3,000-at-1,000 steps, the Pro++ object still embedding 3,000, and both usage rates at $0.000014 per vCPU-second and $0.0000045 per GiB-second), so no Price history row.
+The volatile read on 2026-12-25 caught the patch train published 2026-12-23 19:30 UTC, hours after that day's read named e2b@2.68.0 newest: @e2b/acp-python@0.1.5, @e2b/python-sdk@2.68.1, and @e2b/code-interpreter-python@2.11.16, with @e2b/acp-python@0.1.5 the newest release object, and the pricing page re-read with the named Pro+ and Pro++ concurrency add-ons replaced by per-pack Extra concurrency at $500 per +500 pack stacking to 1,100 beside a new SSO add-on at $300 per month on Pro, the Enterprise $2,000 floor and both usage rates standing in the caption and the estimator data, recorded in Price history.
 A $21M Series A led by Insight Partners was announced 2025-07-28, $32M total, with company claims of 88 percent of the Fortune 100 signed up, hundreds of millions of sandbox sessions since October 2024, and named users including Hugging Face, LMArena, Perplexity, Groq, and Manus.
 **Hacker News never embraced it: the 2024 launch thread drew 2 points, the category's HN energy went to self-hosted challengers such as CubeSandbox's 7-point launch pitching itself as the open-source E2B, and every traction number above is the company's own.**
 
@@ -66,7 +67,7 @@ A $21M Series A led by Insight Partners was announced 2025-07-28, $32M total, wi
 ## Pricing
 
 Hobby: free, one-time $100 usage credits, 10 concurrent sandboxes (as of 2026-11-25), 1-hour sessions, 10 GiB storage included.
-Pro: $150 per month plus usage, 100 concurrent, 24-hour sessions, 20 GiB storage; Pro+ and Pro++ add-ons at $500 and $1,000 per month (as of 2026-11-25) raise concurrency to 600 and 1,100.
+Pro: $150 per month plus usage, 100 concurrent, 24-hour sessions, 20 GiB storage; concurrency raises through per-pack Extra concurrency add-ons at $500 per +500 pack, stacking to 1,100, and SSO is an add-on at $300 per month on Pro (as of 2026-12-25, the named Pro+ and Pro++ tiers replaced).
 Enterprise: custom, starting at a $2,000 monthly commit with 500 concurrent sandboxes included and 1,000 concurrent at a $3,000 commit (as of 2026-12-08; the minimum was $3,000 as of 2026-11-25), plus BYOC.
 Published usage rates as of 2026-12-08, unchanged since the 2026-10-11 reading: $0.000014 per vCPU-second and $0.0000045 per GiB-second, storage included free; sandboxes configure 1 to 8 vCPU and 1 to 8 GiB, CPU-only.
 
@@ -77,6 +78,7 @@ Published usage rates as of 2026-12-08, unchanged since the 2026-10-11 reading: 
 | 2026-10-06 | Hobby / Pro / Pro+ / Pro++ / Enterprise | Baseline: Hobby free with $100 one-time credits; Pro $150 per month plus usage at $0.000014 per vCPU-second and $0.0000045 per GiB-second; Pro+ $650 and Pro++ $1,150 concurrency add-ons; Enterprise $3,000 monthly minimum. | [E2B pricing](https://e2b.dev/pricing) |
 | 2026-11-25 | Hobby / Pro+ / Pro++ | Hobby concurrency 20 -> 10; Pro+ add-on $650 -> $500 per month (600 concurrent); Pro++ add-on $1,150 -> $1,000 per month (1,100 concurrent); Pro $150, the usage rates, and the Enterprise $3,000 monthly minimum unchanged. First read on 2026-11-25, after the unchanged 2026-11-07 check. | [E2B pricing](https://e2b.dev/pricing) |
 | 2026-12-04 | Enterprise | Monthly minimum $3,000 -> $2,000 (500 concurrent included, 1,000 concurrent at a $3,000 commit); Hobby, Pro, both concurrency add-ons, and the usage rates unchanged. First read on 2026-12-04, after the unchanged 2026-11-29 check. | [E2B pricing](https://e2b.dev/pricing) |
+| 2026-12-25 | Pro add-ons | The named Pro+ ($500 per month, 600 concurrent) and Pro++ ($1,000 per month, 1,100 concurrent) concurrency add-ons replaced by per-pack Extra concurrency pricing ($500 per +500 pack, stacking to 1,100) beside a new SSO add-on at $300 per month on Pro; Hobby, Pro $150, the Enterprise $2,000 monthly minimum (the estimator data carrying both the 2000 and 3000 commit steps), and both usage rates unchanged. First read on 2026-12-25. | [E2B pricing](https://e2b.dev/pricing) |
 
 ## Compared to
 
@@ -116,6 +118,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 
 - 2026-12-20 - Volatile refresh: no release after the 2026-12-14 cuts with PyPI holding at 2.68.0, and the pricing page re-read with every recorded figure standing in both the caption and the embedded estimator, so no Price history row.
 - 2026-12-23 - Volatile refresh: main's one commit since the 2026-12-20 read a devin-ai-integration bot fix on 2026-12-22 (the python-sdk globbing template files with the dockerignore matcher and dropping the wcmatch dependency), e2b@2.68.0 still the newest release, with the repository pushed 2026-12-22.
+- 2026-12-25 - Volatile refresh recording the patch train published 2026-12-23 19:30 UTC after that day's pass read e2b@2.68.0 newest (@e2b/acp-python@0.1.5 the newest release object, with @e2b/python-sdk@2.68.1 and @e2b/code-interpreter-python@2.11.16 in the same cut, main's commits the release chores and a python-sdk get_info symlink-type test fix) and the pricing re-read: the named Pro+ and Pro++ concurrency add-ons replaced by per-pack Extra concurrency at $500 per pack stacking to 1,100 with a new SSO add-on at $300 per month on Pro, recorded in Price history, with Hobby, Pro $150, the Enterprise $2,000 floor, and both usage rates unchanged and the repository pushed 2026-12-24 (branch activity past the 2026-12-23 release commit).
 
 ## See also
 
