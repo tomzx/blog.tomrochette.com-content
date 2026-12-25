@@ -1,7 +1,7 @@
 ---
 title: SkillOpt
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, self-improving-agents, research, microsoft]
 readability: 3
@@ -24,7 +24,7 @@ MIT, from Microsoft Research Asia with university collaborators, Python 3.10+.
 
 ## Status
 
-Research code with unusually strong product trappings: 18.3k stars and 1.7k forks as of 2026-10-13, created 2026-05-08, with 42 open issues by the search API as of 2026-12-23, 107 open issues and pull requests by open_issues_count the same day (144 as of 2026-12-22, 136 as of 2026-12-20, 136 as of 2026-12-19, 118 as of 2026-12-18, 117 as of 2026-12-17, 125 as of 2026-12-16, 117 as of 2026-12-15, 115 as of 2026-12-14, 110 as of 2026-12-13, 100 as of 2026-12-11, 98 as of 2026-12-10, 105 as of 2026-12-02, 95 as of 2026-11-29).
+Research code with unusually strong product trappings: 18.3k stars and 1.7k forks as of 2026-10-13, created 2026-05-08, with 42 open issues by the search API as of 2026-12-23, 107 open issues and pull requests by open_issues_count the same day (128 by that count with 31 issues by the search API as of 2026-12-25; 144 as of 2026-12-22, 136 as of 2026-12-20, 136 as of 2026-12-19, 118 as of 2026-12-18, 117 as of 2026-12-17, 125 as of 2026-12-16, 117 as of 2026-12-15, 115 as of 2026-12-14, 110 as of 2026-12-13, 100 as of 2026-12-11, 98 as of 2026-12-10, 105 as of 2026-12-02, 95 as of 2026-11-29). The 2026-12-24 and 12-25 pushes are the repository's automated stargazer commits, no content change past the 2026-12-23 fix batch, with forks at 1,917 as of 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/SkillOpt&type=date&theme=dark&legend=top-left" />
@@ -94,6 +94,7 @@ Not for subjective domains without reliable scoring, or anyone expecting trained
 - 2026-12-19 - Volatile refresh on the pushed signal: the 12-19 push confirmed again as the stargazers bot's own page update (20,067 stargazers recorded after 20,048 on 12-18), main at 497 commits past v0.2.0 with open issues and pull requests up to 136; v0.2.0 still the newest release.
 - 2026-12-22 - Volatile refresh on the pushed signal: the 12-21 and 12-22 pushes confirmed again as the stargazers bot's own page updates (20,127 and 20,213 stargazers recorded after 20,094 on 12-20), main at 500 commits past v0.2.0 with open issues and pull requests up to 144; v0.2.0 still the newest release.
 - 2026-12-23 - Volatile refresh on the pushed signal: the 12-23 morning batch landed 22 fixes (Sleep tasks-file split honoring, archived-task deduplication, and JSON-true mining, the meta-skill memory kept through empty updates, whitespace-only slow-update retries, protected-region markers out of slow-update guidance, Responses API multimodal input parts, MiniMax model preservation, Claude prompt-cache usage, Devin reply-prompt pairing, SpreadsheetBench lowercase columns and stale-run files, OfficeQA numeric-list, tool-error, and search-query fixes, livemath beyond seven choices, single-record dataset loading, and no retry on permanent HTTP errors), with the 02:12Z push the bot's own page update (20,245 recorded), moving main to 523 commits past v0.2.0 with open issues at 42 by the search API and 107 by open_issues_count as of 2026-12-23 (144 issues and pull requests as of 2026-12-22); v0.2.0 still the newest release.
+- 2026-12-25 - Volatile refresh on the pushed signal: the movement is the repository's automated stargazer commits, no content change past the 2026-12-23 fix batch; open_issues_count re-read at 128 with 31 issues by the search API (107 and 42 on 2026-12-23) and forks at 1,917; v0.2.0 still the newest release.
 
 ## See also
 
