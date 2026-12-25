@@ -1,7 +1,7 @@
 ---
 title: AGENTS.md
 created: 2026-08-24
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, protocols, conventions, context-files]
 readability: 3
@@ -26,7 +26,7 @@ The reference repository (MIT, about 24.9k stars as of 2026-10-13) mostly holds 
 
 **Active and effectively the standard.**
 The official site counts more than 60,000 open-source projects carrying an AGENTS.md as of 2026-10-25.
-Adopters include Codex, Gemini CLI, Cursor, GitHub Copilot's coding agent, Amp, Jules (still on the official roster as of 2026-12-12, though Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" since November 11, 2026), Factory, goose, opencode, Zed, Warp, VS Code, Devin, Junie, Windsurf, and Aider.
+Adopters include Codex, Gemini CLI, Cursor, GitHub Copilot's coding agent, Amp, Jules (still on the official roster as of 2026-12-25, though Google's October 29, 2026 notice says Jules "will wind down on December 31, 2026", read-only "until the end of the year" since November 11, 2026), Factory, goose, opencode, Zed, Warp, VS Code, Devin, Junie, Windsurf, and Aider.
 In this index, [Codex](../../harnesses/codex/index.md) treats it as first-class, [OpenCode](../../harnesses/opencode/index.md) reads it alongside CLAUDE.md, and [Crush](../../harnesses/crush/index.md) initializes projects with one.
 The last big holdout fell on 2026-09-18: Claude Code 2.1.277 added native AGENTS.md support, reading the file in any project without a CLAUDE.md, implemented as a built-in "mod".
 The first cut was limited to first-party sessions, a gap the community hit within a week, and 2.1.281 (2026-09-23) closed it: support now also works on Amazon Bedrock, Google Vertex AI, Microsoft Foundry, LLM gateways, and sessions with telemetry disabled.
@@ -88,6 +88,7 @@ The disagreeable part: I suspect most AGENTS.md prose is wasted tokens, and the 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster (the roster date moved to 2026-12-12 in Status), the reference repository stays pushed 2026-09-10, the support request stays closed as completed, the built-in agents-md mod directory is unchanged (.claude-plugin, README, hooks, tests), and the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.346 (2026-12-12 read)
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-16), and the official site, the Claude Code changelog and built-in mod directory, the support request, the ETH Zurich study, the Vercel evals, the AAIF donation page, and the Jules turndown notice all answered live
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster and OpenAI's repository still listed at 88 nested files (all re-read 2026-12-19), the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-19), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.353 (2026-12-19 read), and the support request, the built-in mod directory, the ETH Zurich study, the Vercel evals, the AAIF donation page, the announcement quote, and the Jules turndown notice all answered live
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster and OpenAI's repository still listed at 88 nested files (all re-read 2026-12-25, six days before the Jules wind-down date), the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-25), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.358 (2026-12-25 read), and the support request, the built-in mod directory, the ETH Zurich study, the Vercel evals, the AAIF donation page, the announcement quote, and the Jules turndown notice all answered live
 
 ## See also
 
@@ -104,7 +105,7 @@ The disagreeable part: I suspect most AGENTS.md prose is wasted tokens, and the 
 - https://arxiv.org/abs/2602.11988 - empirical evaluation: no general success-rate gain, over 20% added inference cost
 - https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals - counter-evidence: 100% versus 53% with a compressed docs index
 - https://github.com/anthropics/claude-code/issues/6235 - Claude Code support request, front-page traction in August 2026, closed 2026-08-17 as completed via a community patch
-- https://code.claude.com/docs/en/changelog - Claude Code changelog: 2.1.277 (2026-09-18) "Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead; change it under “Project instructions” in /config" and 2.1.281 (2026-09-23) "Changed AGENTS.md support to also work on Amazon Bedrock, Google Vertex AI, Microsoft Foundry, LLM gateways, and sessions with telemetry disabled" (re-fetched 2026-12-09)
+- https://code.claude.com/docs/en/changelog - Claude Code changelog: 2.1.277 (2026-09-18) "Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead; change it under “Project instructions” in /config" and 2.1.281 (2026-09-23) "Changed AGENTS.md support to also work on Amazon Bedrock, Google Vertex AI, Microsoft Foundry, LLM gateways, and sessions with telemetry disabled" (re-fetched 2026-12-25, its newest release now 2.1.358)
 - https://simonwillison.net/2026/Sep/18/thariq-shihipar/ - the announcement quote: support built on Claude Code mods
 - https://github.com/anthropics/claude-code/tree/main/mods/agents-md - the built-in agents-md mod in the Claude Code repository
 - https://jules.google/docs/changelog/2026-10-29 - Jules Turndown, Google's October 29, 2026 notice: sessions until November 11, 2026, read-only until the end of the year, and Jules "will wind down on December 31, 2026" (fetched 2026-11-25, re-fetched 2026-12-09 with the dates standing)
