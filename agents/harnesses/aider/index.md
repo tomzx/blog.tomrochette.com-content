@@ -1,7 +1,7 @@
 ---
 title: aider
 created: 2026-08-22
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, coding-agents, harnesses, pair-programming, open-source]
 readability: 3
@@ -85,6 +85,7 @@ Not for long autonomous tasks, hands-off refactors, or teams that need an active
 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, and the repository's default branch still unpushed after 2026-05-22 (GitHub API), against the leaderboard page and the GitHub API.
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, the site's "works best with" copy still naming the Claude 3.7 Sonnet-era roster, and the repository still stalled with no default-branch commits after 2026-05-22 and v0.86.0 still the newest release, against the leaderboard page and the GitHub API.
+- 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, and the repository still stalled with no default-branch commits after 2026-05-22 and v0.86.0 still the newest release, against the leaderboard page and the GitHub API.
 
 ## See also
 

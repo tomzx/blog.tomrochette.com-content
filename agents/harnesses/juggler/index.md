@@ -1,7 +1,7 @@
 ---
 title: Juggler
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, gui, go]
 readability: 3
@@ -103,6 +103,8 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the release head v0.8.7 (published December 16) re-read against the feed matching Status, the studio site re-read holding its free, open-source, vendor-neutral claims with Claude Code, Codex, Copilot, Gemini, and Ollama behind one interface, and the README re-read live, against the GitHub API and the site.
 - 2026-12-18 - Refreshed the push date to 2026-12-18 (the default branch's HEAD commit), with v0.8.7 (published December 16) still the newest release, against the GitHub API.
 - 2026-12-23 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.9.0 release (published December 21): LaTeX math rendering as formulas in replies, a GitHub pin listing a repository's open issues, pull requests, and Actions runs one click from an agent, terminal pins keeping their shell history across restarts, the running-tasks pin showing the machine's OS, CPU, memory, disk, and network, a web preview pin watching a dev server's page live from another device, and a ⇧⌘F search pin over project files and past conversations; the studio site re-read holding its free, open-source core with no account and existing-subscription claims beside the Claude Code, Codex, Copilot, Gemini, and Ollama provider list, the README and the 280-point launch thread (Algolia) re-read live, and the releases reference annotation swept from its stale v0.8.6 stamp; pushed 2026-12-22, against the GitHub releases API and the fetched pages.
+
+- 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.9.0 (published December 21) still the newest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -111,6 +111,8 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-16 - Refreshed the push date to 2026-12-16 (GitHub API), the changelog re-read this run still ending at the 2026.12.10 section with no CLI-named entry since September 16, against docs.warp.dev/_llms-txt/changelog.txt.
 - 2026-12-18 - Refreshed the push date to 2026-12-18 (GitHub API), the changelog re-read this run still ending at the 2026.12.10 section with no CLI-named entry since September 16, against docs.warp.dev/_llms-txt/changelog.txt.
 - 2026-12-23 - Terminal-train re-read through the changelog's plain-text feed: the newest section moved to 2026.12.17 (v0.2026.12.16.08.18, published December 16: reduced memory use restoring command history in existing conversations, reduced redundant repository downloads when loading Factory skills from prepared environments, the cloud agent setup guide and loading tips mentioning the Jira integration, and fixes for cloud agent setup commands failing in PowerShell, native agents missing structured MCP tool results, and agent follow-ups repeating command output after restoring a conversation), with a correction the re-read surfaced: the 2026.12.10 section reads today carrying a CLI-named entry beside the entries recorded December 12 (a crash fix at the end of Warp Agent CLI runs when the run's terminal window had already closed, #16077), so the no-CLI-entry-since-September-16 claim is corrected; pushed 2026-12-22, against docs.warp.dev/_llms-txt/changelog.txt.
+
+- 2026-12-25 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-23 read, and the terminal repository pushed 2026-12-24 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 
 ## See also
 

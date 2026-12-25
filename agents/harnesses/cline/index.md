@@ -1,7 +1,7 @@
 ---
 title: Cline
 created: 2026-08-24
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, byok]
 readability: 3
@@ -106,6 +106,8 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - 2026-12-11 - Rotation re-verification, re-reading every cited reference against its claims (all live): v4.1.28 (November 26) remains the newest release with the same-day cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2 component tags, ClinePass re-verified at a flat $9.99/month with 2-5x standard-API usage on the docs and the same six open-weight labs on the ClinePass page, the 11M+ vendor install claim re-confirmed on the site, and the marketplace install count refreshed to 6,195,570.
 - 2026-12-17 - Recorded the v4.1.29 and v4.1.30 releases (both published December 16): v4.1.29 adding a Settings Local Models tab for Ollama and LM Studio with hardware, runtime, and model-fit guidance, and v4.1.30 tidying the Cline credits and ClinePass ending notice, with the component tags moving beside them (cli-v3.0.77, desktop-v0.0.52, and sdk v0.2.3); swept the Status release lines from v4.1.28, against the GitHub releases API.
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): v4.1.30 (published December 16) still the newest release with the repository pushed 2026-12-21 (GitHub API), against the GitHub releases API.
+
+- 2026-12-25 - Refreshed the push date to 2026-12-23 (GitHub API), with v4.1.30 (published December 16) still the newest release.
 
 ## See also
 

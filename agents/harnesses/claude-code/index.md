@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -148,6 +148,8 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-19 - Recorded the v2.1.353 release (published December 18): Skills from MCP servers generally available, `earlier_results` on `claude -p --output-format json` returning earlier turns' answers when background work starts another turn, and `ctrl+x d` denying a blocked site or command and moving to the next prompt; recorded Trail of Bits' claude-code-config (2,206 stars and 171 forks as of 2026-12-19, no license file, pushed August 24, 2026) as ecosystem evidence, a configuration repository of opinionated defaults, docs, and workflows for Claude Code rather than a harness of its own, against the GitHub releases API and the repository's README.
 - 2026-12-22 - Recorded the v2.1.354 release (published December 21): Claude Opus 5.6 and Claude Sonnet 5.6 added as the default Opus and Sonnet models on most plans and providers at 1M context ($4/$20 and $2/$10 per Mtok) with saved 5.5 picks moving to 5.6 on accounts once an administrator allows it, and the v2.1.355 release (published December 22): bug fixes and reliability improvements, against the GitHub releases API.
 - 2026-12-23 - Recorded the v2.1.356 and v2.1.357 releases (published December 22 and 23): both bug fixes and reliability improvements, with npm latest and next at 2.1.357 and the stable dist-tag still parked at 2.1.352, against the GitHub releases API and the npm registry.
+
+- 2026-12-25 - Recorded the v2.1.358 release (published December 24): Windows auto mode checking an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing, with npm latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, and the repository pushed 2026-12-25, against the GitHub releases API and npm's dist-tags endpoint.
 
 ## See also
 

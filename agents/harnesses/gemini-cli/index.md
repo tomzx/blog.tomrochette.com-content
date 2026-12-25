@@ -1,7 +1,7 @@
 ---
 title: Gemini CLI
 created: 2026-08-22
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, google, developer-tools]
 readability: 3
@@ -95,6 +95,8 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-17 - Recorded the v0.75.0-preview.0 cut (published December 15) opening the 0.75 preview line beside the unchanged v0.74.0 stable, with the nightly train running through v0.76.0-nightly.20261217 (December 17), against the GitHub releases API.
 - 2026-12-23 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.75.0-preview.1 cut (published December 17) beside the unchanged v0.74.1 stable with the nightly train running through v0.76.0-nightly.20261218 (December 18), commits refreshed to about 6,687 (from about 6,675 as of 2026-12-16), the enterprise docs re-read still carrying the not-optimized-for-the-latest-Gemini-models banner, the releases reference annotation swept to v0.74.1 with the 0.75 preview line and the nightly head named, and the transition post, launch post, launch thread, and Codeg v0.50.2 notes re-read live, against the GitHub API and the fetched pages.
 - 2026-12-18 - Recorded the v0.74.1 stable (published December 17, a patch cut cherry-picked onto v0.74.0) beside the 0.75 preview line and the nightly train (v0.76.0-nightly.20261217 on December 17, v0.76.0-nightly.20261218 on December 18), against the GitHub releases API.
+
+- 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 
 ## See also
 

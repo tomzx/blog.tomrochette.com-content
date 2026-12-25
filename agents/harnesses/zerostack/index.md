@@ -1,7 +1,7 @@
 ---
 title: Zerostack
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, terminal]
 readability: 3
@@ -25,7 +25,7 @@ An ARCHITECTURE.md file complements AGENTS.md with shared core knowledge for age
 
 ## Status
 
-Active: the repository was pushed 2026-12-21 (GitHub API, as of 2026-12-22), created May 12, 2026, with the latest release v1.8.7 (published December 9, 2026, on GitHub and as crates.io's max version), which promoted the unreleased batch recorded here on November 27 (the TrustedRouter provider recipe, ACP session `mcpServers` wiring, `mid_turn_compact_threshold` honored in `-p` mode, and the models.dev catalog refreshes) alongside Cargo and GitHub Actions dependency bumps, crediting five first-time contributors, on top of v1.8.6 (published November 11, 2026), which turned `deny_repeated_reads` off by default, fixed its logic along with the TUI's span normalization and ACP session loading, added Pijul commands, documented `$XDG_DATA_HOME` and an API Route custom-provider recipe, refreshed the model catalog from models.dev, and updated the Cargo dependencies, after v1.8.5 on October 10, 2026, which deprecated the Ralph Wiggum `/loop` (still available until the next major but dropped from the default compile-time features), switched the lite binary family to shipping default features, added permission-wait status signals over protocol v1.1, added opencode-zen and opencode-go provider recipes, and credited four first-time external contributors.
+Active: the repository was pushed 2026-12-24 (GitHub API, as of 2026-12-24), created May 12, 2026, with the latest release v1.8.7 (published December 9, 2026, on GitHub and as crates.io's max version), which promoted the unreleased batch recorded here on November 27 (the TrustedRouter provider recipe, ACP session `mcpServers` wiring, `mid_turn_compact_threshold` honored in `-p` mode, and the models.dev catalog refreshes) alongside Cargo and GitHub Actions dependency bumps, crediting five first-time contributors, on top of v1.8.6 (published November 11, 2026), which turned `deny_repeated_reads` off by default, fixed its logic along with the TUI's span normalization and ACP session loading, added Pijul commands, documented `$XDG_DATA_HOME` and an API Route custom-provider recipe, refreshed the model catalog from models.dev, and updated the Cargo dependencies, after v1.8.5 on October 10, 2026, which deprecated the Ralph Wiggum `/loop` (still available until the next major but dropped from the default compile-time features), switched the lite binary family to shipping default features, added permission-wait status signals over protocol v1.1, added opencode-zen and opencode-go provider recipes, and credited four first-time external contributors.
 1,708 stars and 140 forks as of 2026-10-15.
 Main after v1.8.7 carried a single post-release commit as of 2026-12-10 (a homebrew release fix, December 9), with no newer tagged release.
 
@@ -94,6 +94,8 @@ I think the Rust-rewrite wave confuses a small memory footprint with a good agen
 
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): v1.8.7 still the newest release on the feed with the repository pushed 2026-12-15 (GitHub API, as of 2026-12-15), the crates.io download figure left standing on its as-of date, and the project site re-read holding its Rust terminal-agent claims (sandboxed execution, granular permissions, MCP support, session rewind), against the site and the GitHub API.
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): v1.8.7 still the newest release on the feed with the repository pushed 2026-12-21 (GitHub API, as of 2026-12-22), against the site and the GitHub API.
+
+- 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v1.8.7 (published December 9) still the newest release.
 
 ## See also
 
