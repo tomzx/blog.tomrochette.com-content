@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -57,6 +57,8 @@ As of 2026-12-23 the gui line stands at gui-v217 (2026-12-22) and the core line 
 As of 2026-12-03 the gui train has run on to gui-v180 (2026-12-01, one Cloud setup per team or repo), gui-v181, gui-v182, and gui-v183 (all 2026-12-02: slash commands opening controls, long chats opening without freezing, and Cloud threads waking up quicker), with core-v0.1.137 (2026-12-01, Hermes running more reliably in Cloud) through core-v0.1.140 (2026-12-02) beside them, per the GitHub releases feed.
 As of 2026-12-05 the gui train has run on to gui-v184 (2026-12-03) and gui-v185, gui-v186, and gui-v187 (all 2026-12-04, Antigravity error cards explaining Google outages and paused accounts, then a sign-in button in the chat when a Cloud Claude Code login stops mid-thread, with Hermes offering sign-in or a pasted API key in the chat), with core-v0.1.141 and core-v0.1.142 (both 2026-12-03) through core-v0.1.144 (2026-12-04) beside them, per the GitHub releases feed.
 As of 2026-12-07 the latest release is gui-v192 (2026-12-06, turning on the Director starts a short tour and it can offer to take over the thread), with core at core-v0.1.149 (2026-12-06).
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with gui-v221 (2026-12-25) the gui head with core at core-v0.1.178 (2026-12-25), both past the gui-v192 and core-v0.1.149 the Status carried (GitHub API).
+
 ## Strengths
 
 - **Teleport is the feature no peer in this category has**: a thread starts on your Mac, moves to a cloud sandbox before you close the lid, and comes back, keeping its chat, model, and reasoning level.
@@ -131,6 +133,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-20 - Volatile refresh: recorded the gui-v213 and core-v0.1.170 releases (both 2026-12-20).
 - 2026-12-22 - Volatile refresh: recorded gui-v216 and core-v0.1.173 (both 2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the gui line at gui-v217 and the core line at core-v0.1.174 (both 2026-12-22).
+- 2026-12-25 - Volatile refresh: recorded gui-v221 (2026-12-25) with core at core-v0.1.178 (2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

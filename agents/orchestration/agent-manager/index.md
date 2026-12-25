@@ -1,7 +1,7 @@
 ---
 title: Agent Manager
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, tmux, tui, multi-cli, worktrees]
 readability: 3
@@ -42,6 +42,8 @@ As of 2026-12-22 the nightly tag train publishes through nightly-501c040b (2026-
 
 Releases run roughly weekly: v0.41.0 shipped 2026-10-09, three days after v0.40.0 (2026-10-06), which itself capped a September with five releases.
 The Show HN thread from 2026-07-30 reached 98 points and about 80 comments, dominated by the genre question: one commenter argued submissions like it should be filtered automatically "since there are dozen of these and they are barely distinguishable except for couple of opinioned choices".
+
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -91,6 +93,7 @@ Not for teams that need cost tracking, per-task worktree defaults, or a GUI.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.50.0 still the latest release, the nightly tag train through nightly-16ee1c64 (2026-12-15).
 - 2026-12-22 - Volatile refresh: recorded the nightly train through nightly-501c040b (2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the v0.51.0 release head (2026-12-22) past v0.50.0, with the nightly train through nightly-501c040b (2026-12-21).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

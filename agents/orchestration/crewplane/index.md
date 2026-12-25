@@ -1,7 +1,7 @@
 ---
 title: Crewplane
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, workflows, cli, markdown]
 readability: 3
@@ -38,6 +38,8 @@ As of 2026-12-22 the latest release is v0.4.5 (2026-12-21) past v0.4.4 (2026-12-
 
 The repository is Python, passes an OpenSSF Best Practices badge, and documents an install-to-inspect path that runs a mock invoker before any real provider call.
 **At roughly three months old and 41 stars, Crewplane is a cohort-of-one tool from a single vendor; its value depends on whether the Markdown-as-workflow idea outlives the project.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -87,6 +89,7 @@ Not for anyone who wants a visual board, and not for shops that need a mature, m
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.4.4 (2026-12-07) still the latest release with the default branch pushed 2026-12-08, no factual drift..
 - 2026-12-22 - Volatile refresh: recorded v0.4.5 (2026-12-21).
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); v0.4.5 (2026-12-21) the latest release as recorded above, no factual drift.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

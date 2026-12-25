@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -50,6 +50,8 @@ As of 2026-12-23 the CLI line stands at cli-v28.0.9 (2026-12-23), the v28 train 
 The footprint is the maker's: two self-submitted 3-point Show HN threads (2026-02-02 and 2026-03-17, one comment between them) and dev.to posts under the author's own account.
 The one independent assessment I found is FollowAgents' source review of 2026-11-08, which scores it 60 of 100 with Trust at 13 of 29 and Verifiability at 4 of 8, on evidence it rates low-confidence.
 A French write-up that reads as a hands-on test of the Stop hook names the author's own linuxfr.org diary as its source, so it is not independent coverage.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) the train heads, the web line having jumped from the v18.9.x run to v19.x and v20.0.x the same day (GitHub API).
 
 ## Strengths
 
@@ -100,6 +102,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-20 - Recorded the license at the MIT + NO CLAUDE License (MITNC-1.0) the LICENSE file states (the MIT grant with Anthropic, PBC, and its affiliates as excluded parties, which GitHub cannot assert), the trains at cli-v27.7.1 (2026-12-20) and web-v18.6.0 (2026-12-19), and every cited URL re-fetched and live.
 - 2026-12-22 - Volatile refresh: recorded the CLI line at cli-v27.10.5 and the web line at web-v18.9.4 (both 2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the CLI line at cli-v28.0.9 (2026-12-23), the web line unchanged at web-v18.9.4.
+- 2026-12-25 - Volatile refresh: recorded cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

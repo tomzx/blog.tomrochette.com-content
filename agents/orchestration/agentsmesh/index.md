@@ -1,7 +1,7 @@
 ---
 title: AgentsMesh
 created: 2026-10-02
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-fleet, self-hosted, bsl]
 readability: 3
@@ -81,6 +81,7 @@ Not for open-source-license purists, solo users (a worktree manager is lighter),
 - 2026-11-22 - Re-verified in rotation: all cited sources re-fetched (repository and releases still 404, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, docs, Docker Hub, and the Show HN thread live, the 404 re-confirmed through gh api); the removal record stands unchanged.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live, the six-image Docker Hub record unchanged, five stamped 2026-09-23 and the oldest 2026-02-28); the removal record stands unchanged.
+- 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: GraphCode
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, graph, loops]
 readability: 3
@@ -41,6 +41,8 @@ As of 2026-12-22 the stable line stands at v0.1.89 (2026-12-21) past v0.1.88 (20
 
 It is maintained by one developer, scgopi, on top of Ghostty's terminal engine and the zmx session daemon.
 **Two months old, one maintainer, and a 0.1.x version mean GraphCode is an idea to try, not infrastructure to depend on, and its FSL-1.1-MIT license is source-available rather than OSI open source until the future license converts.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.91 (2026-12-25) the release head past v0.1.89 (2026-12-21) (GitHub API).
 
 ## Strengths
 
@@ -93,6 +95,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; the push date refreshed to 2026-12-09, v0.1.86 still the latest stable with 0.1.87-beta1 the newest prerelease.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched live; recorded 0.1.87-beta2, beta3, and beta4 (2026-12-08 and 2026-12-09) on the prerelease line, published before the 2026-12-11 verification and missed by it, v0.1.86 still the latest stable with the push date 2026-12-09 unchanged.
 - 2026-12-22 - Volatile refresh: recorded the stable line at v0.1.89 (2026-12-21).
+- 2026-12-25 - Volatile refresh: recorded v0.1.91 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

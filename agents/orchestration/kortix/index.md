@@ -1,7 +1,7 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
@@ -54,6 +54,7 @@ As of 2026-12-20 the train stands at v0.18.21 (2026-12-20), having run past the 
 As of 2026-12-22 the train stands at v0.18.24 (2026-12-22), per the GitHub releases feed.
 As of 2026-12-23 the train stands at v0.18.26 (2026-12-22) past v0.18.24 and v0.18.25 (both 2026-12-22), per the GitHub releases feed.
 
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.18.28 (2026-12-24) the train head past v0.18.26 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&legend=top-left" />
@@ -134,6 +135,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-20 - Volatile refresh: recorded the v0.18.21 release (2026-12-20).
 - 2026-12-22 - Volatile refresh: recorded the v0.18.24 release (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v0.18.26 (2026-12-22).
+- 2026-12-25 - Volatile refresh: recorded v0.18.28 (2026-12-24) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -52,6 +52,8 @@ As of 2026-12-03 the train stands at v0.9.72 (2026-12-03, integration tool calls
 As of 2026-12-05 the train stands at v0.9.74 (2026-12-05, credential groups with workflow connect links and connection requests, emails when two-factor settings change, and the model pages moved into the docs) after v0.9.73 (2026-12-03, read-only integration tool calls recorded in the audit log and a self-hosted Kubernetes sandbox provider), per the GitHub releases feed.
 As of 2026-12-07 the latest release is v0.9.75 (2026-12-05, an authenticated self-check and a Helm test proving a self-hosted install works, with sim-setup update adopting a manually installed compose file).
 As of 2026-12-10 the latest release is v0.9.79 (2026-12-10, the desktop app shipping on Windows and initial JS cut by lazy-loading off-first-paint surfaces) after v0.9.76 (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.9.91 (2026-12-23) the train head past v0.9.90 (2026-12-23), the v0.9.8x and v0.9.9x releases having run past the v0.9.79 last recorded here (GitHub API).
 
 ## Strengths
 
@@ -128,6 +130,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-18 - Recorded the v0.9.83 release (2026-12-17), the push date to 2026-12-18.
 - 2026-12-22 - Volatile refresh: recorded the train at v0.9.88 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v0.9.90 (2026-12-23).
+- 2026-12-25 - Volatile refresh: recorded v0.9.91 (2026-12-23) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.9.90.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Squad
 created: 2026-09-29
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, copilot]
 readability: 3
@@ -32,6 +32,7 @@ Traction is concentrated: npm recorded 11,413 downloads of `@bradygaster/squad-c
   As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-23 and v2.0.0 (2026-11-19) still the latest release (GitHub API).
 Independent discussion is nearly absent: the largest HN thread I found has 2 points, so the footprint is GitHub plus npm alone, which is itself a signal.
 
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=github/squad&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=github/squad&type=date&legend=top-left" />
@@ -82,6 +83,7 @@ Not for teams on other agent runtimes, or anyone who needs a stable, community-v
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-07, repo-level, after the 2026-11-25 verification, not archived); the record stands unchanged, v2.0.0 still the latest release.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the npm week ending 2026-12-13 reads 3,342 downloads, v2.0.0 (2026-11-19) still the latest release with the default branch pushed 2026-12-04.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository and main both pushed 2026-12-23 with v2.0.0 (2026-11-19) still the latest release.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

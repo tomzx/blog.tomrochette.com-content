@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -45,6 +45,8 @@ As of 2026-11-27 the repository titles itself Emdash Classic (README title and d
 The open-source line's head is v1.2.14 since 2026-12-03, which shipped the IBM Bob provider that main had carried unreleased since 2026-11-23.
 Its February 2026 Show HN reached 206 points with 71 comments.
 Founders Arne and Raban described the business model as a possible bundled agent subscription plus enterprise, funded by YC W26; cloud workspaces and enterprise tiers are contact-sales today.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v1.2.25 (2026-12-25) the Classic line head past v1.2.24 (2026-12-24) (GitHub API).
 
 ## Strengths
 
@@ -105,6 +107,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v1.2.19 (2026-12-10, no release notes beyond the publish trailer).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.2.19 (2026-12-10) still the release head with the default branch pushed 2026-12-13, no drift beyond liveness.
 - 2026-12-22 - Volatile refresh: recorded v1.2.22 (2026-12-21) as the newest stable.
+- 2026-12-25 - Volatile refresh: recorded v1.2.25 (2026-12-25) as the Classic line head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

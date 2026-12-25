@@ -1,7 +1,7 @@
 ---
 title: Agent Orchestrator
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, worktrees, multi-harness, desktop]
 readability: 3
@@ -42,6 +42,8 @@ As of 2026-12-22 v0.16.2 (2026-12-19) is still the latest stable, the nightly tr
 The stable line has moved to v0.15.x, with v0.15.6 (2026-11-24) the newest stable promoted from the nightly train, which publishes most days (GitHub releases API).
 **The identity record is the caution: the repository has lived under four organizations in eight months (ComposioHQ, AgentWrapper, Untrivial-ai, and now OrchestratorInc), each old URL a 301 today, which is the same rename churn this section flagged on Ruflo but repeated.**
 The community footprint is thin for the star count: the Show HN launch drew only 15 points on 2026-03-29 (a text post with no external link, HN Algolia), so the 12.8k stars spread through GitHub, X, and Discord rather than press, and the only third-party coverage I found is a competitor's roundup (Tembo, June 2026) and one technical review (Starlog, July 2026, at 8.6k stars).
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -99,6 +101,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.16.1 (2026-12-17) as the latest stable, the nightlies on to the v0.16.2 train, the default branch pushed 2026-12-18.
 - 2026-12-20 - Volatile refresh: recorded v0.16.2 (2026-12-19) as the latest stable release past v0.16.1.
 - 2026-12-22 - Volatile refresh: recorded the nightly train at v0.16.3-nightly.202612212145 (2026-12-21), v0.16.2 still the latest stable.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

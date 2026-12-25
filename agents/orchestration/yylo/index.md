@@ -1,7 +1,7 @@
 ---
 title: YYLO
 created: 2026-10-21
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflows, git-worktrees, evidence]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-20 main pushed 2026-12-18 with npm serving `@yylo/cli` 0.2.18 and 
 
 No independent coverage exists: no HN thread and no third-party write-up found as of 2026-10-21.
 **The README carries 55-plus awesome-list badges, mostly from small lists, which is curated reach without engagement, and the nine months of history are the only evidence there is.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -86,6 +88,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.2.17 (2026-12-09).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the latest release with main pushed 2026-12-11.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the newest GitHub release with main pushed 2026-12-11, npm moved to 0.2.18, the Ledger 0.4.0 pin unchanged, and What it is's stale 0.2.13 npm version repaired.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

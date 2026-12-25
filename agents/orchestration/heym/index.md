@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-20 the train stands at v0.0.189 (2026-12-19), with the default bra
 As of 2026-12-22 the train stands at v0.0.191 (2026-12-21), per the GitHub releases feed.
 As of 2026-12-23 the train stands at v0.0.192 (2026-12-22) past v0.0.191, per the GitHub releases feed.
 
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.0.195 (2026-12-25) the train head past v0.0.192 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&legend=top-left" />
@@ -91,6 +92,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 - 2026-12-20 - Volatile refresh: recorded the v0.0.189 release head (2026-12-19).
 - 2026-12-22 - Volatile refresh: recorded the train at v0.0.191 (2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the train at v0.0.192 (2026-12-22).
+- 2026-12-25 - Volatile refresh: recorded v0.0.195 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

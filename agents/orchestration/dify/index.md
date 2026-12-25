@@ -1,7 +1,7 @@
 ---
 title: Dify
 created: 2026-09-29
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -33,6 +33,7 @@ The category context is the risk: Flowise's shutdown discussion argued that capa
 As of 2026-12-19 the default branch's latest commit is 2026-12-19 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 As of 2026-12-20 main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with 1.21.1 (2026-12-25) the latest release past 1.21.0 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langgenius/dify&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langgenius/dify&type=date&legend=top-left" />
@@ -92,6 +93,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, 1.20.0 still the latest release; main's unreleased batch recorded (batched and cached hosted moderation, zero-credit hosted models kept available when credits run out, a Coachmark tour component).
 - 2026-12-11 - Volatile refresh: recorded 1.21.0 (2026-12-11) as the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
+- 2026-12-25 - Volatile refresh: recorded 1.21.1 (2026-12-25) as the latest release with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

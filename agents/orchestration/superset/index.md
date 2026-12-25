@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -47,6 +47,8 @@ As of 2026-12-23 the newest desktop release is desktop-v2.0.23 (2026-12-22), wit
 
 The Launch HN thread drew 108 points and 135 comments, and the founders say they ship daily.
 **Adoption claims beyond GitHub ("tens of thousands of engineers", big-company logos) are self-reported, and the codebase is still founder-dominated.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with desktop-v2.0.24 (2026-12-24) the desktop head past desktop-v2.0.23 with cli-v2.0.24 riding as a prerelease (GitHub API).
 
 ## Strengths
 
@@ -130,6 +132,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-17 - Recorded the desktop-v2.0.19 release (2026-12-16) past desktop-v2.0.18, with the CLI line's v2.0.19 tag published as a prerelease.
 - 2026-12-22 - Volatile refresh: recorded desktop-v2.0.22 (2026-12-21) past desktop-v2.0.21 (2026-12-18).
 - 2026-12-23 - Volatile refresh: recorded the desktop line at desktop-v2.0.23 (2026-12-22), cli-v2.0.23 riding as a prerelease.
+- 2026-12-25 - Volatile refresh: recorded desktop-v2.0.24 (2026-12-24) as the desktop head with cli-v2.0.24 riding as a prerelease and the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

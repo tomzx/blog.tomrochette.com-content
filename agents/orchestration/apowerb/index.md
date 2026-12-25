@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -41,6 +41,8 @@ The independent footprint is the founder's own HN threads, a four-point Show HN 
 As of 2026-12-03 v0.2.99 (2026-12-02, the release that ships the three-commit batch, a verify smoke-test skill for code agents and a self-hosted dots.ocr provider for the Read document node, plus a formatting instruction keeping visible text in the user's language on Gemini 3.x Flash-Lite and `gemini-3.6-flash` replacing the retired `gemini-2.0-flash` for transcription) is the latest tag, with PyPI at 0.2.99 (uploaded 2026-12-02, 142 releases) and the repository pushed 2026-12-02, per the GitHub API and the PyPI JSON API.
 As of 2026-12-07 the latest release is v0.2.100 (2026-12-03), one tag past v0.2.99 (2026-12-02), with main last pushed the same day (GitHub releases feed) and PyPI at 0.2.100 over 143 releases (PyPI JSON API, as of 2026-12-07).
   As of 2026-12-15 v0.2.100 (2026-12-03) remains the latest tag and PyPI release over 143 releases, with the default branch's last commit still 2026-12-03 (the repository-level pushed timestamp moved to 2026-12-15 on side branches).
+As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
+
 ## Strengths
 
 - The business-systems toolset is the deepest in its cohort: two office suites, two CRMs, an ERP, and four database families as built-in modules rather than a plugin hunt.
@@ -92,6 +94,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.2.100 (2026-12-03) still the latest release per the GitHub API, no drift found beyond liveness.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; PyPI re-read at 0.2.100 (2026-12-03) over 143 releases, the default branch quiet since 2026-12-03 with the repository-level pushed timestamp moved to 2026-12-15 on side branches.
 - 2026-12-20 - Volatile refresh: recorded v0.2.101 (2026-12-17) as the release head past v0.2.100.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -64,9 +64,9 @@ I re-searched HN this run and still found no launch thread and no third-party co
 
 ## Pricing
 
-The site replaced its four workspace tiers with per-seat pricing (the home page's #pricing section at www.tryatlas.cc, re-fetched and unchanged as of 2026-12-01; the /pricing path 404s).
+The site replaced its four workspace tiers with per-seat pricing (the home page's #pricing section at www.tryatlas.cc, re-read 2026-12-25 with the Team tier cut to $9.99; the /pricing path 404s).
 Community is free for up to three members with unlimited synced projects and your own AI subscription.
-Team costs $29 per seat per month and includes the shared timeline and memory, remote control, and $10 of AI, 5 GB, and 200 scans a seat.
+Team costs $9.99 per seat per month and includes the shared timeline and memory, remote control, and $10 of AI, 5 GB, and 200 scans a seat.
 Enterprise is quoted on a call and metered on usage: codebase indexing per repository synced, agent AI per token, simulations per run, and automatic fixes per fix.
 The Apache-2.0 repository itself is unchanged.
 The earlier table (Free, Pro $20, Team $100, Business $200 per month) is kept in the price history.
@@ -78,6 +78,7 @@ The earlier table (Free, Pro $20, Team $100, Business $200 per month) is kept in
 | 2026-10-18 | Free, Pro, Team, Business | Paid tiers first observed: no pricing page existed at creation (2026-09-29) or at the 2026-10-15 verification; site now lists Pro $20, Team $100, Business $200 per month beside the free tier | https://www.tryatlas.cc |
 | 2026-11-08 | Pro, Team, Business | Prices unchanged; Remote Runs moved from Pro to Team and Business (Pro now Not included) | https://www.tryatlas.cc |
 | 2026-11-24 | Community, Team, Enterprise | Pro $20, Team $100, and Business $200 per month retired: Team now $29 per seat per month, Community free for up to three members (announced 2026-11-20), Enterprise usage-metered and quoted on a call | https://www.tryatlas.cc |
+| 2026-12-25 | Team | $29 -> $9.99 per seat per month; Community and Enterprise unchanged | https://www.tryatlas.cc |
 
 ## Compared to
 
@@ -111,6 +112,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 - 2026-12-09 - Rolling-tag check per the section-root flag: recorded the release line advancing to alpha-0.6.0 (2026-12-09, readable permission card, arrow-key message recall) and the sighting of the same tag name on 2026-11-24 against a release object now created 2026-12-09, the AgentBox rolling-tag class (reads compare publish dates, not tag names); the matrix status cell moved with it.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10, no factual drift.
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through gh api; the pricing block re-read); the Team tier was cut from $29 to $9.99 per seat per month with Community and Enterprise unchanged; alpha-0.6.0 (2026-12-09) still the release head with main pushed 2026-12-18.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: OpenComputer
 created: 2026-11-27
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, slack, cloud-agents, open-source, devin-alternative]
 readability: 3
@@ -38,6 +38,8 @@ The footprint is one thread: a self-submitted 131-point Show HN on 2026-11-20 wi
 The LavX News write-up the 2026-11-26 scan recorded was not found this run.
 As of 2026-12-20 main pushed 2026-12-19 with v0.6.0.50 (2026-11-09) still the release head and the opc rc prerelease line beneath it (GitHub API).
 As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-22, v0.6.0.50 (2026-11-09) still the tagged release head and the opc rc prerelease line beneath it (GitHub API).
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -85,6 +87,7 @@ Not for anyone who needs a review gate before commands run, macOS or Windows env
 - 2026-12-09 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by opc-v0.1.0-rc.12 (2026-11-27), main pushed through 2026-12-09 (batched clone-sync helper passes and organization API-key routes), and the trial, Pro $20, and Max $200 tiers standing on the compare page.
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the releases list still headed by v0.6.0.50 (2026-11-09) with main pushed 2026-12-13.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-22 and v0.6.0.50 (2026-11-09) still the tagged release head.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

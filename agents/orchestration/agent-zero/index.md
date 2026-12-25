@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -37,6 +37,7 @@ A third major version that moves agent-run code into disposable gVisor sandboxes
 As of 2026-12-19 the default branch's latest commit reads 2026-11-20 while the repository-level pushed timestamp reads 2026-12-18 (side branches), and v2.16 (2026-11-17) is still the latest release (GitHub API).
 As of 2026-12-20 the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20, and v2.16 (2026-11-17) is still the latest release (GitHub API).
 
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&legend=top-left" />
@@ -88,6 +89,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-05 - Rotation depth re-read of the pages the morning pass checked for liveness only: every claim stands (the README's localhost-bound Docker command, MIT statement, and A0 CLI connector; the MIT LICENSE under an Agent Zero, s.r.o. header; the installation guide's reminder never to expose the instance without Web UI authentication; the Linux Foundation profile's no-commercial-plans remark; the 2025-06-27 CSRF write-up; issue 1474 opened 2026-04-08 and closed 2026-07-08); AGENTS.md's stack line now names a Python 3.13 agent execution runtime beside the 3.12+ framework, and the README's install paths lead with A0 Launcher v1.11 and A0 Install.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and v2.16 still the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations re-grounded through the authenticated API); the NVD keyword search still reads thirteen CVE records; the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20; the p/architecture/ citation removed (infinite redirect loop on re-fetch) and the A2A claim re-grounded on the README.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -43,6 +43,7 @@ The coverage footprint is two third-party writeups plus directory listings: Mind
 As of 2026-12-09 PandaCode's release line stands at v0.3.175 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-19 the train stands at v0.3.196 (2026-12-19), the v0.3.19x releases having run past the v0.3.194 last recorded here, with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 the train stands at v0.3.198 (2026-12-20), the v0.3.19x releases having run past the v0.3.196 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v0.3.199 (2026-12-24) the train head past v0.3.198 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&legend=top-left" />
@@ -112,6 +113,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-17 - Recorded the train at v0.3.194 (2026-12-17) past v0.3.192 (2026-12-14).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.3.194 still the newest release with npm matching across 147 versions.
 - 2026-12-20 - Volatile refresh: recorded the train at v0.3.198 (2026-12-20).
+- 2026-12-25 - Volatile refresh: recorded v0.3.199 (2026-12-24) as the train head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

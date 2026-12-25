@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -47,6 +47,8 @@ As of 2026-12-23 the latest release is v0.8.4 (2026-12-22) past v0.8.2 and v0.8.
 
 **The adoption signal is thin where it matters: GitHub traction is respectable, but the Hacker News footprint is a pair of Show HN threads at 8 and 6 points plus a 2-point repost, and neither the October star jump nor the release train has an independent discussion behind it yet.**
 The project describes itself as built by its own network of agent teams since March 2026, a self-reported claim that independent field reports do not yet corroborate.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -113,6 +115,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-12-20 - Volatile refresh: recorded v0.8.1 (2026-12-20) as the latest release past v0.8.0.
 - 2026-12-22 - Volatile refresh: recorded v0.8.2 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the latest release at v0.8.4 (2026-12-22).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

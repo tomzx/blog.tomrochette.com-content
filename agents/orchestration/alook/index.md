@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -46,6 +46,8 @@ As of 2026-12-23 the line stands at v0.1.113 (2026-12-22) past v0.1.110 through 
 As of 2026-12-03 the daily train has run on to v0.1.81 (2026-12-02, bug fixes for iOS Safari's safe-shell chrome color and the seq parameter's parsing) after v0.1.79 and v0.1.80 (both 2026-12-01, iOS associated domains preserved and approval profiles added to the message resource graph), per the GitHub API.
 As of 2026-12-05 the daily train has run on to v0.1.82 and v0.1.83 (both 2026-12-04, web fixes for selection quotes, markdown blockquotes, and the mobile safe shell, with v0.1.83 adding a unified floating status card for following bots), per the GitHub API.
 As of 2026-12-07 the latest release is v0.1.84 (2026-12-06, bug fixes: the daemon discovers the headless browser DevTools port from DevToolsActivePort and keeps a followed channel's typing active while a bot runs).
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.119 (2026-12-25) the train head past v0.1.118 (2026-12-24), the train having run past the v0.1.84 last recorded here (GitHub API).
 
 ## Strengths
 
@@ -105,6 +107,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-20 - Volatile refresh: recorded the v0.1.107 release (2026-12-19).
 - 2026-12-22 - Volatile refresh: recorded v0.1.110 (2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the line at v0.1.113 (2026-12-22).
+- 2026-12-25 - Volatile refresh: recorded v0.1.119 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.1.113.
 
 ## See also
 

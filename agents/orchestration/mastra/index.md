@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -35,6 +35,7 @@ On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple n
 
 As of 2026-12-19 the newest release is @mastra/core 1.91.0 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with `@mastra/core` 1.91.0 (2026-12-18) still the newest release (GitHub API), per the GitHub releases feed.
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&legend=top-left" />
@@ -105,6 +106,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-10 - Volatile refresh: recorded `@mastra/core` advancing to 1.89.0 (2026-12-10, gateway credits awareness through `MastraGateway.fetchCredits()`).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the pricing page again answered its scripted fetch with navigation only, the four tiers and Project Sizes table standing as read 2026-12-07, npm trailing month 15,553,929 (to 2026-12-13) with `@mastra/core` 1.89.0 (2026-12-10) still the newest release.
 - 2026-12-18 - Volatile refresh: recorded `@mastra/core` 1.90.0 (2026-12-17, Enterprise Vault storage domains and AgentIdentity short-lived agent tokens) as the newest release, the push date to 2026-12-18.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

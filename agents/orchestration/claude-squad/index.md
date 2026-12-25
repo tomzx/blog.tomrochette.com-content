@@ -1,7 +1,7 @@
 ---
 title: Claude Squad
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, orchestration, git-worktrees, terminal]
 readability: 3
@@ -34,7 +34,7 @@ The repository was created in March 2025, was last pushed to on 2026-11-13, a si
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=smtg-ai/claude-squad&type=date&legend=top-left" />
 </picture>
 
-Homebrew reports 5,110 installs over the last 365 days as of 2026-11-14 (5,142 as of 2026-10-29), modest usage for its star count.
+Homebrew reports 5,032 installs over the last 365 days as of 2026-12-25 (5,110 as of 2026-11-14, 5,142 as of 2026-10-29), modest usage for its star count.
 **Its Hacker News footprint is nearly empty (a 5-point launch thread in April 2025), so adoption spread through GitHub and word of mouth, not press.**
 
 ## Strengths
@@ -80,6 +80,7 @@ For most engineers, Claude Squad plus a small setup script covers 90 percent of 
 - 2026-11-21 - Rotation re-verification (every cited URL re-fetched live: repository, Homebrew formula, docs site, the launch thread); claims hold, v1.0.20 still the latest release and the push date still 2026-11-13.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived); the dormant record stands unchanged, v1.0.20 still the latest release.
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived; the homebrew formula re-read at 1.0.20 with 5,032 installs over the last 365 days); the dormant record stands unchanged, v1.0.20 still the latest release.
 
 ## See also
 

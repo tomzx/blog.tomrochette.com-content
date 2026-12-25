@@ -1,7 +1,7 @@
 ---
 title: AX
 created: 2026-09-21
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, kubernetes, multi-agent, open-source, google]
 readability: 3
@@ -36,6 +36,8 @@ As of 2026-12-19 the 0.4 line went stable: v0.4.0 (2026-12-07) is the latest rel
 
 v0.3.1 (September 25, 2026, a fix that includes runner binaries in the Docker context) is now the latest release.
 The site says it was born at Google from agentic-runtime research, though HN commenters caution that the Google label covers a team project, not a product line.
+
+As of 2026-12-25 the repository reads pushed 2026-12-22 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -83,6 +85,7 @@ Not for developers who want a desktop app supervising a handful of sessions; pic
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v0.3.1 still the latest release; main's unreleased batch recorded (AX_WORKSPACE set to the workspace path by the runner, the controller no longer reporting failures as Ready conditions).
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched live (repo state through gh api: pushed 2026-12-10, not archived); the push claim refreshed, v0.4.0 still the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live; the repository pushed 2026-12-18 with the default branch's latest commit 2026-12-18, v0.4.0 (2026-12-07) still the latest release (GitHub API).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-22 (repo-level, GitHub API).
 
 ## See also
 

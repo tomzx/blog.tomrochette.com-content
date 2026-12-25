@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -43,6 +43,8 @@ As of 2026-12-03 the train has run on to v0.18.0 (2026-12-02, `claudeCode()` tak
 As of 2026-12-07 the latest release is v0.19.0 (2026-12-05, docker() and podman() taking runArgs for extra docker or podman run flags Sandcastle has no option for).
 As of 2026-12-17 the latest release is v0.20.0 (2026-12-17), published after this run's work-list snapshot carried v0.19.0, per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-18 with v0.20.0 (2026-12-17) still the latest release (GitHub API), per the GitHub releases feed.
+As of 2026-12-25 the repository reads pushed 2026-12-23 (repo-level) (GitHub API).
+
 ## Strengths
 
 - Sandboxing is first-class, not bolted on: nine providers across native, container, and cloud classes, a documented custom-provider contract, and `noSandbox()` when you want the agent on the host.
@@ -92,6 +94,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-12-07 - Volatile refresh: recorded Sandcastle advancing to v0.19.0 (2026-12-05, runArgs on docker() and podman()).
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.19.0 (2026-12-05) still the latest release with the default branch pushed 2026-12-12, no factual drift..
 - 2026-12-17 - Recorded v0.20.0 (2026-12-17) at the release head past v0.19.0 (2026-12-05), published after this run's work-list snapshot.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 
 ## See also
 

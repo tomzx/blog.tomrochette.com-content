@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -38,6 +38,8 @@ The HN footprint is one five-point thread from 2026-03-17, posted by a maker, wi
 The one directory listing is self-submitted: a pull request to andyrewlee's awesome-agent-orchestrators list, opened 2026-11-24 by a contributor who states they work on RocketRide and merged 2026-11-26.
 I found no critical or skeptical coverage, and that absence is the signal: nothing outside the project tests its throughput and production-readiness claims.
 As of 2026-12-20 the repository was pushed 2026-12-20 (GitHub API) with the four v1.7.0 trains (server-v3.7.0, vscode-v1.7.0, client-typescript-v1.7.0, client-python-v1.7.0, all 2026-12-11) still the newest releases.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -80,6 +82,8 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 
 - 2026-12-12 - Volatile refresh: recorded the server train advancing to server-v3.7.0 (2026-12-11), past the v3.6.0 stable the prerelease tags had matched.
 - 2026-12-20 - Volatile refresh: recorded the client trains' stable v1.7.0 releases (vscode, typescript, python clients, all 2026-12-11), the prerelease-only client description replaced.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+
 ## See also
 
 - [Omnigent](../../harnesses/omnigent/index.md) - the coding-harness meta-harness RocketRide shares a label with

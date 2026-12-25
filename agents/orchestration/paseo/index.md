@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -50,6 +50,8 @@ As of 2026-12-05 the stable line stands at v0.19.1 (2026-12-03, agent messages a
 As of 2026-12-07 the latest release is v0.19.3 (2026-12-06, fixing agents repeatedly waking each other with finish notifications when both wait for the other to finish).
 
 **The structural risk is on the label: the maintainer described himself on Hacker News as a team of one, and monetization has now arrived as the hosted Hub at $15 per seat per month.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -142,6 +144,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-20 - Volatile refresh: recorded v0.22.1 (2026-12-19) past v0.22.0 (both 2026-12-19) with the nightly line riding.
 - 2026-12-22 - Volatile refresh: recorded the stable line at v0.22.3 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the release line at v0.22.4 (2026-12-23).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -37,6 +37,8 @@ The installer download badge reads 21.8k across all releases as of 2026-12-07, u
 </picture>
 
 Zero Hacker News stories found as of 2026-11-01; the footprint is the repository, the download badge, and the nodeterm.dev docs.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -88,6 +90,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.5.3 (2026-11-23) still the latest release with main pushed 2026-12-13.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; the installer badge reads 22.6k (up from 21.8k on 2026-12-07), v0.5.3 (2026-11-23) still the release head, the default branch last committing 2026-12-10 against the repository-level pushed timestamp of 2026-12-14.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-16 and v0.5.3 (2026-11-23) still the release head.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

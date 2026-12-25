@@ -1,7 +1,7 @@
 ---
 title: Orkas
 created: 2026-10-12
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, desktop, commander, byok]
 readability: 3
@@ -34,6 +34,7 @@ The site claims thousands of users and 100-plus agents and skills; both figures 
 As of 2026-12-19 the default branch's latest commit is 2026-12-18 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API).
 As of 2026-12-20 main pushed 2026-12-19 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API).
 
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v2026.12.25 (2026-12-25) the release head past v2026.12.11 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Orkas-AI/Orkas&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Orkas-AI/Orkas&type=date&legend=top-left" />
@@ -98,6 +99,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-12-10 - Volatile refresh: recorded the train advancing to v2026.12.10 (2026-12-10, connector activity managed on the device).
 - 2026-12-11 - Volatile refresh: recorded v2026.12.11 (published 2026-12-10, the tag carrying the next calendar day) past v2026.12.10.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-19 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API); the pricing page re-read through the Playwright Chromium and the new Lifetime credits pack recorded beside the unchanged tiers.
+- 2026-12-25 - Volatile refresh: recorded v2026.12.25 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: CAMEL
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, research, role-playing]
 readability: 3
@@ -35,6 +35,8 @@ As of 2026-12-19 the default branch's latest commit is 2026-12-14 and `camel-ai`
 **The footprint is academic and community-shaped rather than press-shaped: I found no CAMEL launch thread of note on Hacker News, while GitHub's blog named the org's Owl framework among the top open-source AI projects and the Eigent workforce launch (8 points, July 2025) was built on CAMEL.**
 That is the opposite of the pattern in the tools columns of this category, where a launch thread is the traction proof; here the citation record (the paper, GitHub's blog, and the Trendshift badge) does that work.
 A disambiguation trap worth naming: camelai.com is an unrelated natural-language analytics company, and its HN launch threads are what a naive search for "CamelAI" surfaces.
+
+As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -78,6 +80,8 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.2.90 (2026-03-22) still the latest release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository reads pushed 2026-12-16 with main's head commit 2026-12-14 (side branches), `camel-ai` still 0.2.90 on PyPI (GitHub API, PyPI).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
+
 ## See also
 
 - [AutoGen](../autogen/index.md) - the fellow 2023 conversational framework, now in maintenance mode, whose successor story parallels CAMEL's continuity.

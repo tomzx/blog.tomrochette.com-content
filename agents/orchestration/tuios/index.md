@@ -1,7 +1,7 @@
 ---
 title: tuios
 created: 2026-10-28
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, go, worktrees]
 readability: 3
@@ -35,6 +35,8 @@ Install paths cover Homebrew, AUR, Nix (including nixpkgs), an install script, a
 </picture>
 
 Re-fetched 2026-12-12, main pushed 2026-12-12 with v0.13.3 (2026-11-16) still the latest release (GitHub API, as of 2026-12-12).
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+
 ## Strengths
 
 - The deepest agent-state integration in the terminal family: five detection tiers (hook, OSC 7501, herdr protocol, screen rules, process) and an `unknown` state that refuses to call a silent pane idle.
@@ -76,6 +78,7 @@ Not for GUI-first teams, and not for anyone whose threat model needs sandboxed i
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, v0.13.3 (2026-11-16) still the latest release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-20 with v0.13.3 (2026-11-16) still the latest release, no factual drift.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

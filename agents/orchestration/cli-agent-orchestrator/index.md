@@ -1,7 +1,7 @@
 ---
 title: CLI Agent Orchestrator
 created: 2026-10-28
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, aws, python, tmux]
 readability: 3
@@ -29,6 +29,7 @@ As of 2026-12-14 CLI Agent Orchestrator's release line stands at GitHub v2.6.0 (
 As of 2026-12-20 main pushed 2026-12-20 with the GitHub v2.6.0 (2026-12-07) release still the newest and PyPI caught up at 2.6.0 (checked 2026-12-20), the two channels now level.
 As of 2026-12-22 PyPI has caught up to GitHub at 2.6.0 (published 2026-12-17, checked 2026-12-22), the two channels aligned, per PyPI and the GitHub releases feed.
 
+As of 2026-12-25 both channels stand at 2.7.0: GitHub v2.7.0 (2026-12-25) with PyPI re-read at 2.7.0, per PyPI and the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&legend=top-left" />
@@ -72,6 +73,7 @@ Not for anyone needing independent validation first, and not for local-first min
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to GitHub v2.6.0 (2026-12-07).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); GitHub v2.6.0 (2026-12-07) still the release head with PyPI re-read at 2.5.5 on 2026-12-14.
 - 2026-12-22 - Recorded PyPI catching up to GitHub at 2.6.0 (published 2026-12-17), the channels' divergence closed.
+- 2026-12-25 - Volatile refresh: recorded v2.7.0 (2026-12-25) on both channels, GitHub and PyPI level, with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

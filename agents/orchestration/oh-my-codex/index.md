@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -49,6 +49,8 @@ As of 2026-12-23 the train stands at v0.28.0 (2026-12-23), the v0.28 line having
 
 The 0.21 line was a consolidation: it retired legacy keywords behind a sunset-stub resolver (`$ralph` to `$ultragoal`, `$ultrawork` to `$team`) and removed writable MCP state tools.
 **The popularity is harness-specific: OMX is a Codex CLI layer, and the README itself warns that native Windows and the Codex App are not the default experience and may break, and that third-party "OMX v2" forks are not official.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.29.0 (2026-12-25) the release head, three cuts landing the same day (0.28.14, 0.28.15, 0.29.0) (GitHub API).
 
 ## Strengths
 
@@ -117,6 +119,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-20 - Volatile refresh: recorded the train at v0.27.1 (2026-12-20), the v0.27 line having run past the v0.25.1 last recorded.
 - 2026-12-22 - Volatile refresh: recorded the train at v0.27.6 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v0.28.0 (2026-12-23).
+- 2026-12-25 - Volatile refresh: recorded v0.29.0 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

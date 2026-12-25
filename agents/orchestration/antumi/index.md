@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -34,6 +34,7 @@ Hacker News carries no story naming the project (an Algolia search), and the REA
 
 As of 2026-12-07 the latest release is v0.23.0 (2026-12-06, a breaking-change minor: scheduled tasks, routines, and automation-created tasks all run unattended after upgrade, the scheduled-run permission loses its safe option, and agents gain persistent sessions with a fixed project; release notes in Chinese).
 As of 2026-12-11 the stable head is v0.23.1 (2026-12-10, CNB repositories creating pull requests from tasks with check, review, and merge state tracked, per-group Antumi tool toggles for what agents may use, and the WorkBuddy balance visible in account settings), per the GitHub releases feed.
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.23.4 (2026-12-24) the stable head, the train having run past the v0.23.1 last recorded here (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />
@@ -83,6 +84,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list carries three trains, the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18), the default branch pushed 2026-12-18.
 - 2026-12-18 - The repository relicensed from Apache-2.0 to AGPL-3.0 (the LICENSE file is the GNU AGPL v3 text and GitHub asserts AGPL-3.0), caught by the preflight license check; the definition, What it is, Pricing, Cautions, and license reference corrected.
 - 2026-12-20 - Volatile refresh: recorded v0.23.3 (2026-12-19) as the stable head, past the v0.23.2 stable the prerelease line had accompanied.
+- 2026-12-25 - Volatile refresh: recorded v0.23.4 (2026-12-24) as the stable head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -41,6 +41,8 @@ Trendshift carried its badge during the 2026 surge, and its HN footprint is mini
 
 As of 2026-12-03 v0.18.0 (2026-12-02) is the latest release: ended runs' files are removed after 14 days by default (`retention.days: false` turns retention off, the release's one breaking change), the home reports what it holds, item merges are recorded however a change was merged, an install can limit who starts work with a label, and the software factory pack 0.18.0 needs this version, per the GitHub releases feed.
 As of 2026-12-11 v0.19.0 (2026-12-10, Pi and ChatGPT subscriptions reaching providers as request data and Claude, Codex, and Pi running on their latest SDKs) is the latest release, per the GitHub releases feed.
+As of 2026-12-25 the repository reads pushed 2026-12-23 (repo-level) (GitHub API).
+
 ## Strengths
 
 - The determinism pitch is the category's sharpest: the workflow owns phases, gates, and artifacts, and the model fills in intelligence only inside nodes, so the same input walks the same path.
@@ -88,6 +90,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-11 - Volatile refresh: recorded v0.19.0 (2026-12-10) as the latest release.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.19.0 as recorded above still the release head, the repository pushed 2026-12-11.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; v0.20.2 (2026-12-19) still the latest release, the dev default branch pushed 2026-12-19 (GitHub API).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -50,6 +50,8 @@ As of 2026-12-23 the train stands at v2.23.0 (2026-12-23) past the v2.22.0 recor
 
 **The adoption evidence is real but early: a 63-point Show HN thread in February 2026 and a live public demo, with the production claims self-reported by the vendor, whose Capchase case study (updated 2026-11-02) now reads 70-plus users and 28 agents, up from 44 users, 10k-plus tasks weekly, and 26 agents within a single quarter, and no longer carries the 80 percent onboarded and 800 weekly human requests this note recorded on 2026-10-02.**
 The README's own tip that the repo "evolves every single day" is the plain read of the risk: this is a high-velocity single-vendor product, not a community project.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v2.24.0 (2026-12-23) the release head past v2.23.0 (GitHub API).
 
 ## Strengths
 
@@ -129,6 +131,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-20 - Volatile refresh: recorded the train at v2.21.1 (2026-12-20) past the v2.20.0 install-tag release recorded 2026-12-18.
 - 2026-12-22 - Volatile refresh: recorded the v2.22.0 release (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v2.23.0 (2026-12-23).
+- 2026-12-25 - Volatile refresh: recorded v2.24.0 (2026-12-23) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

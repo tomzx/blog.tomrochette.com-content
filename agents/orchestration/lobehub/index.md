@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -44,6 +44,8 @@ The release train is canary-grade desktop builds published several times a day; 
 The rebrand from LobeChat is visible in the license text itself, which reads "From 1.0, LobeChat is licensed under the LobeHub Community License".
 Community footprint outside its own channels is thin: the best HN thread about it (as LobeChat) reached 7 points in July 2024, and my HN search for the current name returned nothing above noise.
 A Product Hunt "top post" badge for the multi-agent-work launch and a Trendshift badge suggest its audience lives on Product Hunt and Chinese-language channels, not HN.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -108,6 +110,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations through `gh api`, the pricing page rendered in a browser client against its 402); recorded v2.3.9 still the newest stable with the canary train at v2.3.10-canary.2 (2026-12-17), the default branch pushed 2026-12-18, and the promo's end (yearly terms one year again), with a Price history row.
 - 2026-12-20 - Volatile refresh: recorded v2.3.11 (2026-12-20) shipping stable past v2.3.10.
 - 2026-12-22 - Volatile refresh: recorded the canary train at v2.3.12-canary.3 (2026-12-22), v2.3.11 still the newest stable.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: ClawTeam
 created: 2026-10-23
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, swarms, worktrees, tmux, python]
 readability: 3
@@ -77,6 +77,7 @@ Not for production use, and not for anyone needing a maintained tool, because no
 - 2026-11-21 - Rotation re-verification (every cited URL re-fetched live: repository and releases through the authenticated client, README, roadmap, lab profile, the org search, PyPI, the autoresearch sighting, and the HN search whose 26 hits are all other Claw-named projects); dormancy stands unchanged.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the record stands unchanged, v0.2.0 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the dormant record stands unchanged, v0.2.0 still the latest release.
+- 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the dormant record stands unchanged, v0.2.0 still the latest release.
 
 ## See also
 

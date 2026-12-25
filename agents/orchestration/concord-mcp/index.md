@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-17
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -39,6 +39,7 @@ The hosted cloud tier Hlido recorded as unshipped in September reached early acc
 As of 2026-12-15 the release line stands at v0.29.0 (2026-12-14), per the GitHub releases feed.
 As of 2026-12-17 the release line stands at v0.29.1 (2026-12-16), per the GitHub releases feed.
   As of 2026-12-09 Concord MCP's release line stands at v0.28.0 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-25 v0.29.1 (2026-12-16) still the release head with the repository pushed 2026-12-18 (repo-level), and npm caught up: latest 0.29.1 across 43 published versions (against 0.24.0 across 37 on 2026-11-24), drawing 4,621 downloads in the trailing month (2026-11-25 to 2026-12-24), past the 3,985 of the window before.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&legend=top-left" />
@@ -67,7 +68,7 @@ As of 2026-12-17 the release line stands at v0.29.1 (2026-12-16), per the GitHub
 The local open-source server is free under MIT on one machine.
 The cloud free tier is $0 in early access and adds multi-machine state, a dashboard, and Claude and ChatGPT apps.
 The Team tier is $15 per seat per month, where a seat is a human member and agents are not seats; the site's own example prices four members at $60 per month for 12 agents.
-As of 2026-11-24, re-fetched and unchanged since 2026-11-06.
+As of 2026-12-25, re-fetched and unchanged since 2026-11-06; the $15 per seat per month Team tier re-read on the page.
 
 ## Price history
 
@@ -99,6 +100,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.28.0 (2026-12-08) still the latest release with main pushed 2026-12-11.
 - 2026-12-15 - Recorded the v0.29.0 release (2026-12-14).
 - 2026-12-17 - Recorded the v0.29.1 release (2026-12-16).
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the pricing page re-read unchanged at $15 per seat per month, npm re-read at 0.29.1 across 43 versions with the trailing-month window re-queried at 4,621, the FollowAgents review page 403 to scripted clients again with its recorded facts standing); v0.29.1 (2026-12-16) still the release head, the push recorded at 2026-12-18.
 
 ## See also
 
@@ -112,7 +114,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - https://github.com/Get-Concord-AI/concord-mcp - repository, README with the five tools, MIT license, 978 stars as of 2026-11-06, release v0.20.0 (2026-11-05).
 - https://getconcord.ai/ - product surface, deployment model, and the not-an-orchestrator self-description.
 - https://getconcord.ai/pricing - the free local and cloud tiers, Team at $15 per seat per month as of 2026-11-06, re-fetched unchanged 2026-11-24.
-- https://api.npmjs.org/downloads/point/2026-10-25:2026-11-24/@concord-ai/concord-mcp - 3,985 downloads in the trailing month (2026-11-24 fetch); the 2026-10-20 to 2026-11-19 window read 4,366 and the 2026-10-14 to 2026-11-13 window 4,131.
+- https://api.npmjs.org/downloads/point/2026-11-25:2026-12-24/@concord-ai/concord-mcp - 4,621 downloads in the trailing month (2026-12-25 fetch); the 2026-10-25 to 2026-11-24 window read 3,985, the window before it 4,366, and 4,131 before that.
 - https://registry.npmjs.org/@concord-ai/concord-mcp - the npm package's 37 published versions and latest 0.24.0 (as of 2026-11-24).
 - https://api.github.com/repos/Get-Concord-AI/concord-mcp/releases?per_page=6 - the release feed, v0.24.0 (2026-11-23) back to v0.20.0 (2026-11-05).
 - https://news.ycombinator.com/item?id=49464704 - the Show HN thread of 2026-08-27, 9 points and 4 comments.

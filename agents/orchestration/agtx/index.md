@@ -1,7 +1,7 @@
 ---
 title: agtx
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal, worktree, blackboard]
 readability: 3
@@ -35,6 +35,8 @@ As of 2026-12-19 the release line stands at v1.0.7 (2026-12-19) past v1.0.6 (202
 </picture>
 
 Zero Hacker News stories found as of 2026-11-01; the footprint is the repository, a Trendshift listing, and the README feature set.
+
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v1.0.7 (2026-12-19) still the release head (GitHub API).
 
 ## Strengths
 
@@ -74,6 +76,7 @@ Not for GUI-first users, and not for remote or VPS workflows, which it does not 
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.6 still the latest release; main's unreleased batch recorded (the active task focused from the project sidebar, OpenCode's Working, Blocked, and Idle states reported through hooks).
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived); the record stands unchanged, v1.0.6 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived, and the HN search still only fuzzy non-agent noise); the record stands unchanged, v1.0.6 still the latest release.
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the push refreshed, v1.0.7 (2026-12-19) still the latest release.
 
 ## See also
 

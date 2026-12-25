@@ -1,7 +1,7 @@
 ---
 title: Buzz
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, communication, nostr, self-hosted]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 
 The single-relay design is upfront about its trade: one event log, no federation, no gossip.
 
 Re-fetched 2026-12-12, the repository pushed 2026-12-12 with main's head commit 2026-12-11, and desktop-v0.5.30 (2026-11-14) still the last release (GitHub API, as of 2026-12-12).
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
+
 ## Strengths
 
 - The signed-event foundation gives you chat, audit, and automation triggers from one event log, with new features as new event kinds that cannot break old clients.
@@ -87,6 +89,8 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-12 (main 2026-12-11), desktop-v0.5.30 (2026-11-14) still the last release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the repo API re-read through gh api); the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), desktop-v0.5.30 (2026-11-14) still the last release.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
+
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

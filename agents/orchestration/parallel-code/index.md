@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -40,6 +40,8 @@ As of 2026-12-22 v7.0.0 (2026-12-22, carrying the task to a cloud session and ba
 
 The independent footprint is thin: the Show HN launch on 2026-02-22 drew 2 points and no comments (HN Algolia), and I found no press coverage, so the 1.1k stars ride the author's Super Productivity audience and word of mouth.
 Four major versions in eight months is the other side of that coin: the surface moves faster than any community scrutiny has formed around it.
+
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v7.2.0 (2026-12-24) the release head past v7.0.0 (2026-12-22) (GitHub API).
 
 ## Strengths
 
@@ -89,6 +91,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v6.0.1 (2026-12-07) still the latest release with main pushed 2026-12-12.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-17, v6.0.1 still the latest release.
 - 2026-12-22 - Volatile refresh: recorded the v7.0.0 major (2026-12-22, cloud session carry and project Library) past v6.0.1 (2026-12-07).
+- 2026-12-25 - Volatile refresh: recorded v7.2.0 (2026-12-24) as the release head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

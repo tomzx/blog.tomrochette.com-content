@@ -1,7 +1,7 @@
 ---
 title: T3 Code
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile-client, control-surface]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-23 main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newe
 
 The site claims more than 400,000 developers tolerated it, a marketing number with no published denominator.
 Its Hacker News footprint is small (three submissions in March 2026, the largest at 6 points), so adoption evidence is the star curve and the vendor's own counter, not independent measurement.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -87,6 +89,7 @@ Not for teams needing audited remote access today, and not for anyone who wants 
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.1.15 (2026-12-08).
 - 2026-12-13 - Volatile refresh: recorded v0.1.16 (2026-12-12, thread groups and thread windows in beta) as the newest stable.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newest stable.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 

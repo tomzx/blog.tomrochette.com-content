@@ -1,7 +1,7 @@
 ---
 title: cmux
 created: 2026-08-24
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, terminal, parallel-agents, macos]
 readability: 3
@@ -36,6 +36,8 @@ As of 2026-12-19 the tags API reads v2.0.0, v1.38.1, v1.38.0, v1.37.0, v1.36.0, 
 
 The launch thread counted 18 releases in two days; the public changelog still tops out at v0.64.25 (2026-09-17) as of 2026-10-06, while the GitHub release line has moved to v0.65.2.2 (2026-10-27, bare patch releases after v0.65.2 on 2026-10-16 and v0.65.1 on 2026-10-12, the repair patch that fixed a window crash loop and Cloud port and team regressions after v0.65.0 on 2026-10-05), with a nightly channel alongside the release line.
 Three contributors dominate the history (about 5.2k, 3.8k, and 1.2k contributions), so this is a small funded team (Manaflow, Inc.) moving very quickly, not a broad community.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -114,6 +116,8 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the bounds.dev review 200, the repo API behind the shared unauthenticated limit re-read through gh api); releases/latest still answers v0.65.2.2 (2026-10-27) as the semver head with the ffi tag train continuing past it (pushed 2026-12-12), no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the `cmux-app-ffi` commit-hash prerelease builds continue daily (newest 2026-12-20) with the v2.0.0 and v1.38.x bare tags still standing unpublished past the v0.65.2.2 semver head (GitHub API).
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the orchestration layer this note belongs to

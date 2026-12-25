@@ -1,7 +1,7 @@
 ---
 title: Frink
 created: 2026-10-21
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, workflows, desktop, triggers]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-20 main pushed 2026-12-19 with 0.4.0 (2026-10-16) still the latest
 
 No independent coverage exists as of 2026-10-21: searching the name surfaces the Frink programming language and Frinkiac, not this product.
 **The missing community footprint is itself the status signal: four weeks of shipping and documentation are the only evidence there is.**
+
+As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -83,6 +85,7 @@ Not for headless or server-side automation, and not for anyone who needs a track
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, 0.4.0 still the latest release; main's unreleased batch recorded (Claude chats and terminal sessions messaging each other, hands-free voice conversations with any agent).
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live; frink.dev and its pricing page still dark (Vercel 402 DEPLOYMENT_DISABLED), pushes through 2026-12-04, 0.4.0 still the latest release.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); frink.dev and its pricing page still dark (Vercel 402 DEPLOYMENT_DISABLED), pushes through 2026-12-22 on the default branch with the repository pushed 2026-12-23, and 0.4.0 still the latest release.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 
 ## See also
 

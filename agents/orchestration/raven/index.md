@@ -1,7 +1,7 @@
 ---
 title: Raven
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, dag-planning, host-agent, self-hosted, benchmarking]
 readability: 3
@@ -39,6 +39,8 @@ As of 2026-12-20 main pushed 2026-12-20 with v0.2.10 (2026-12-15) still the rele
 
 The Show HN thread from 2026-09-29 drew 55 points and about 51 comments, and it is where the launch went wrong: dang, Hacker News's moderator, asked the authors to stop posting AI-generated or AI-edited comments, which site rules prohibit.
 The same thread produced the sharpest one-line critique of the positioning: "it is loops", with no weight updates anywhere in the system.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.2.10 (2026-12-15) still the release head (GitHub API).
 
 ## Strengths
 
@@ -84,6 +86,7 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 - 2026-12-03 - Volatile refresh: recorded v0.2.9 (2026-12-01, the Task Board recall and wall-clock bounding patch) as the latest release.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the push date refreshed to 2026-12-11, v0.2.9 still the latest release.
 - 2026-12-16 - Recorded the v0.2.10 release (2026-12-15).
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-25, not archived); the push refreshed, v0.2.10 (2026-12-15) still the release head.
 
 ## See also
 

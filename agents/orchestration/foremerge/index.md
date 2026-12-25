@@ -1,7 +1,7 @@
 ---
 title: Foremerge
 created: 2026-09-22
-updated: 2026-12-20
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, coordination, git-worktrees, open-source]
 readability: 3
@@ -40,6 +40,8 @@ v0.4.3 shipped 2026-09-18, v0.5.0 on 2026-09-23, and v0.7.0 became the latest pu
 v0.5.1 is a ledger-compatible patch: it fixes `doctor` on Windows and for setups installed as `fmg`, and keeps `foremerge mcp` answering when the CLI binary is renamed.
 The author reports it has been a critical part of GPTree's development flow since January, which makes it one of the few tools in this section dogfooded in production before it was a product.
 No published benchmark results exist yet; the project says so itself rather than claiming them.
+
+As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -90,6 +92,7 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
 - 2026-12-14 - Recorded the first 1.0 stable, v1.0.0 (2026-12-14).
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository pushed 2026-12-14 with v1.0.0 (2026-12-14) still the latest release, no factual drift; the two run-on Changes bullets above split onto their own lines.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -47,6 +47,8 @@ npm `ruflo` served 60,190 downloads in the week ending 2026-10-04.
 **Those stars are inherited: `github.com/ruvnet/claude-flow` returns a 301 redirect to `ruvnet/ruflo`, and the README's star badge still points at the claude-flow shields URL, so the number measures the repository's history under the Claude Flow name plus a rename, not adoption of Ruflo the product.**
 The independent evidence for that product is thin: a Show HN from July 2026 at 3 points and an April 2026 "Is any one using ruflo?" post at 1 point.
 The "8.1M+ ecosystem downloads" and "106k git clones in 14 days" badges link to JSON proof files committed inside the repository, which is self-measurement, not third-party measurement.
+
+As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -112,6 +114,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-14 - Recorded the v3.88.0 release (2026-12-14).
 - 2026-12-22 - Volatile refresh: recorded the release line at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14).
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the release line at v3.88.1 (2026-12-22), npm at 51,988 downloads in the week ending 2026-12-20 (60,190 at creation, 57,442 on 2026-11-24), no factual drift.
+- 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 ## See also
 
