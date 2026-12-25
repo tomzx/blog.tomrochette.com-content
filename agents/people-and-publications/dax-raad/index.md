@@ -1,7 +1,7 @@
 ---
 title: Dax Raad
 created: 2026-09-24
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, opencode, practitioner]
 readability: 3
@@ -77,6 +77,7 @@ Not for readers who need a citable feed or essays, and not as a source on Exo La
 - 2026-11-22 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to about 5.8k as of 2026-11-22, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
 - 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to about 6k as of 2026-12-09, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,129 followers (still about 6k) as of 2026-12-16, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
+- 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,278 followers (still about 6k) as of 2026-12-25, the bio still reads "building opencode", the exoharness/exo contributor list (18 named contributors) still excludes him, and no other claim moved.
 
 ## See also
 

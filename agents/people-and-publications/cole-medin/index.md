@@ -1,7 +1,7 @@
 ---
 title: Cole Medin
 created: 2026-10-15
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, video, agentic-engineering, tutorials]
 readability: 3
@@ -74,6 +74,7 @@ Not for anyone evaluating harnesses or model choices, where his register is tuto
 - 2026-11-22 - Rotation re-verification: the channel surface now renders to a browser user-agent fetch per the 2026-11-18 ruling, reading about 233,000 subscribers and 343 videos as of 2026-11-22 (was about 228,000 and 325 as of 2026-10-15); Archon's README dropped the "first open-source harness builder" billing and now leads with "factory builder" YAML-workflow framing while keeping the 363-of-524 claim, ottomator-agents remains a November 2025 snapshot, and every cited URL re-fetched live.
 - 2026-12-09 - Rotation re-verification: the channel surface reads about 234,000 subscribers and 351 videos as of 2026-12-09 (was about 233,000 and 343 as of 2026-11-22, fetched with hl=en per the 2026-12-05 ruling); Archon's README keeps the factory-builder framing and the 363-of-524 claim with the repository pushed the day of this check, ottomator-agents remains the 2025-11-09 snapshot, the weekly-Wednesday schedule claim holds, and every cited URL re-fetched live.
 - 2026-12-16 - Rotation re-verification: the channel about page reads 235K subscribers and 356 videos as of 2026-12-16 (was 234K and 351 as of 2026-12-09, fetched with hl=en per the 2026-12-05 ruling); Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-15, ottomator-agents remains the 2025-11-09 snapshot, the weekly-Wednesday schedule claim holds, and every cited URL re-fetched live.
+- 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the channel about page served only a JavaScript shell this run, so its counts keep their 2026-12-16 as-of read; Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-23, ottomator-agents remains the 2025-11-09 snapshot, and no claim moved.
 
 ## See also
 

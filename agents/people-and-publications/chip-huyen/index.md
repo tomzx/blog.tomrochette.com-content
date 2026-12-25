@@ -1,7 +1,7 @@
 ---
 title: Chip Huyen
 created: 2026-08-29
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, ai-engineering, systems, llm]
 readability: 3
@@ -74,6 +74,7 @@ Not for the practitioner who wants current, hands-on tool walkthroughs.
 - 2026-11-21 - Rotation re-verification, every cited URL re-fetched and live: the Amazon listing served 200 this run, clearing the 2026-11-05 outstanding re-fetch, and the books page and repo README still read the same translation picture (thirteen published languages, Greek, Ukrainian, and Uzbek announced); no claim moved.
 - 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: the site and books page still carry both most-read claims, and the repo README still lists the same thirteen published translations with Greek, Ukrainian, and Uzbek announced; no claim moved.
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the books page still carries both most-read claims and the same in-progress translation list, and the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced; no claim moved.
+- 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the homepage still carries the most-read-in-2025 claim, the books page still carries the since-release claim with the same in-progress translation list, the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced, and the Amazon listing served 200; no claim moved.
 
 ## See also
 

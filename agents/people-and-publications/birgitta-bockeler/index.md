@@ -1,7 +1,7 @@
 ---
 title: Birgitta Böckeler
 created: 2026-10-04
-updated: 2026-12-16
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, consulting, agentic-engineering, tdd, harness-engineering, spec-driven-development, llm=glm-5.4]
 readability: 3
@@ -79,6 +79,7 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the series still holds 33 memos with the 2026-10-13 colleague memo newest, the TDD evaluation (2026-08-10) is still her newest solo martinfowler.com piece, and the Unblocked onboarding post is still the newest entry on birgitta.info.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: the memo series is unchanged (33 memos, the 2026-10-13 colleague memo newest, the TDD evaluation still her newest solo piece), but birgitta.info now lists two November 2026 entries above the Unblocked onboarding post, the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" AI DevCon New York talk, so the newest-piece claim moved and both joined What-it-is (site and series index fetched this run).
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still leads with "Are Harnesses Worth the Cost?" (2026-10-13), so the 33-memo count holds and the TDD evaluation (2026-08-10) remains her newest solo piece.
+- 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still holds 33 memos with "Are Harnesses Worth the Cost?" (2026-10-13) newest and the TDD evaluation (2026-08-10) her newest solo piece.
 
 ## See also
 
