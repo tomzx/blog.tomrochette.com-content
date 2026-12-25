@@ -1,7 +1,7 @@
 ---
 title: PDD Kit
 created: 2026-10-23
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, product-model, agent-skills, open-source, llm=glm-5.4]
 readability: 3
@@ -25,8 +25,8 @@ Made by Itai Gendler, who dogfoods it: the repository's own `product-model/` des
 
 ## Status
 
-Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-23 from side-branch pushes, as of 2026-12-23 (GitHub API), MIT, solo steward.
-The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 638 downloads last month (the 2026-11-22 to 2026-12-21 window, re-read 2026-12-23, up from 550 on 2026-12-20, 552 on 2026-12-19, 548 on 2026-12-18, 534 on 2026-12-17, and 619 on 2026-12-11, 633 on 2026-12-10, 657 on 2026-12-08, 957 on 2026-12-05, and 1,017 on 2026-12-04 before that), so adoption still rides the star count.
+Active and young: 80 stars, 9 forks, repository created 2026-07-26, default branch still last committing 2026-11-06 (the v0.40.0 release commit) while the repository-level pushed_at reads 2026-12-25 from side-branch pushes, as of 2026-12-25 (GitHub API), MIT, solo steward.
+The npm package (published 2026-10-13) has nine releases to v0.40.0 (2026-11-06, install and update support for Gemini in Android Studio's agent mode with Android Studio project detection, on top of v0.39.0's view report showing what changed in the Product Model against any git ref with per-resource Changes tabs) and 740 downloads last month for pdd-toolkit (the 2026-11-25 to 2026-12-24 window, re-read 2026-12-25, the figure re-pointed to pdd-toolkit after the registry began answering Not Found for the old unscoped pdd-kit name this chain's earlier reads used, with the trail down from 638 on 2026-12-23, up from 550 on 2026-12-20, 552 on 2026-12-19, 548 on 2026-12-18, 534 on 2026-12-17, and 619 on 2026-12-11, 633 on 2026-12-10, 657 on 2026-12-08, 957 on 2026-12-05, and 1,017 on 2026-12-04 before that), so adoption still rides the star count.
 It ships a complete docs site (pdd-kit.dev) with a reasoned blog, and the steward's SDD critique (2026-10-06) names OpenSpec, spec-kit, and Kiro directly, arguing their specs describe the change while the product stays scattered.
 It entered this category's scan as the Engineering4AI awesome list's Development Frameworks entry, listed there as BusinessLens until the 2026-10-21 rename to pdd-kit; a 2026-10-13 sweep had rejected the repository under its old name below the bar, and the rebrand, the shipped site, and continued daily development re-listed it.
 
@@ -91,6 +91,7 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - 2026-12-19 - Volatile refresh: pushed_at 2026-12-19 from side-branch pushes, the default branch still at the v0.40.0 release commit, the npm figure re-read (552 last month, window 2026-11-18 to 2026-12-17), no new release.
 - 2026-12-20 - Volatile refresh: pushed_at 2026-12-20 from side-branch pushes, the default branch still at the v0.40.0 release commit, the npm figure re-read (550 last month, window 2026-11-20 to 2026-12-19), no new release.
 - 2026-12-23 - Volatile refresh: pushed_at 2026-12-23 from side-branch pushes, the default branch still at the v0.40.0 release commit, and the npm figure re-read (638 last month, window 2026-11-22 to 2026-12-21), no new release.
+- 2026-12-25 - Volatile refresh with a distribution correction: pushed_at reading 2026-12-25 from side-branch pushes with the default branch still at the v0.40.0 release commit, and the npm figure re-pointed to pdd-toolkit (740 last month, window 2026-11-25 to 2026-12-24) after the registry began answering Not Found for the old unscoped pdd-kit name, no new release.
 
 ## See also
 
@@ -106,7 +107,7 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - https://pdd-kit.dev - the site: positioning, the scattered-knowledge argument, the one-loop ideate-implement-verify cycle
 - https://pdd-kit.dev/docs/product-model - the resource types, coverage.md, the lint contract, and the present-tense doctrine
 - https://pdd-kit.dev/blog/pdd-and-spec-driven-development - the steward's SDD critique (2026-10-06) grounding the product-versus-change thesis
-- https://registry.npmjs.org/pdd-toolkit - the npm package: v0.40.0, nine versions, MIT, first published 2026-10-13; re-read 2026-12-18, unchanged
-- https://api.npmjs.org/downloads/point/last-month/pdd-toolkit - 550 downloads last month (2026-11-20 to 2026-12-19 window; 552 on 2026-12-19, 548 on 2026-12-18 and 534 on 2026-12-17), as of 2026-12-20
+- https://registry.npmjs.org/pdd-toolkit - the npm package: v0.40.0, nine versions, MIT, first published 2026-10-13; re-read 2026-12-25, unchanged, with the old unscoped pdd-kit name answering Not Found on the registry
+- https://api.npmjs.org/downloads/point/last-month/pdd-toolkit - 740 downloads last month (2026-11-25 to 2026-12-24 window), fetched 2026-12-25; the pdd-kit name the earlier chain read answers Not Found on the downloads API
 - https://api.github.com/repos/itai-gendler/pdd-kit - stars, forks, creation and push dates as of 2026-10-23 (pushed 2026-11-06, re-read 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=pdd-kit&hitsPerPage=5 - the footprint check: one 1-point submission, no third-party coverage

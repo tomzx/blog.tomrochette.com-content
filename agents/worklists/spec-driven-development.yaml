@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-25
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-24
+    last_checked: 2026-12-25
 # 40 most recent digest lines here (218 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-23 | spec-driven-development | the spec-kitty PyPI downloads read failing (429 then a 404 for the package name on pypistats) leaves the figure at its 2026-12-20 read | the distribution's recorded move to GitHub Releases makes the PyPI figure a shrinking remainder; retry on the next volatile pass before retiring the clause"
