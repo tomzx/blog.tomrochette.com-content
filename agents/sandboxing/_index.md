@@ -2,6 +2,7 @@
 showArticleList: false
 title: Sandboxing
 created: 2026-09-24
+updated: 2026-12-25
 visible: true
 status: in progress
 tags: [agents, sandboxing]
@@ -15,6 +16,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [aicontainer](aicontainer/index.md) - the twenty-star devcontainer-spec sandbox, auto-approve CLIs behind a digest-pinned Docker socket proxy with sanitized host config, the footprint carried by its boundary documentation.
 - [aigate](aigate/index.md) - the fourteen-star kernel-enforced wrapper, kept as the reference design for small-scale OS-level agent sandboxing.
 - [ArtifactFS](artifact-fs/index.md) - Cloudflare's FUSE driver that mounts big repos in seconds, the provisioning layer sandboxes need before isolation matters.
+- [BoxLite](boxlite/index.md) - Polygala's embeddable persistent micro-VM library, hardware-isolated Boxes running any OCI image with allow_net egress and proxy-held secrets, pre-1.0 with a thin public footprint.
 - [Brig](brig/index.md) - NOFire AI's per-agent microVM sandbox for Apple Silicon and Linux, the category's most detailed published security claims and cosign-verified boot assets.
 - [Brood Box](brood-box/index.md) - Stacklok's libkrun microVM runner, changes land only through a per-file diff engine on a copy-on-write snapshot, with interactive review opt-in.
 - [Clawk](clawk/index.md) - the disposable-VM workstation tool, the agent gets its own Linux machine instead of yours, pre-1.0 on macOS.
@@ -75,3 +77,4 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-12-20 - Added mantrap.
 - 2026-12-22 - Added Freestyle.
 - 2026-12-22 - Added Riza.
+- 2026-12-25 - Added BoxLite.
