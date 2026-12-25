@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-22, MIT, per the GitHub API as of 2026-12-22.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-25 with main's newest commit still the 2026-12-22 batch (the pushes landing off main), MIT, per the GitHub API as of 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-19 - Volatile re-verification: main's 2026-12-19 batch recorded unreleased past v0.3.28 (the Managed Deep Agent's model picked in the Deploy step, Robin's US prod preview and staging retired, prompt cache prefixes preserved across eval calls and compaction, the default mix's code agent calling `search_tools`, and a script calling a direct-only tool doing so as its own tool call, with the desktop version bumped to 0.3.29 on main); pushed date refreshed to 2026-12-19 with desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag.
 - 2026-12-20 - Volatile re-verification: main's 2026-12-20 batch recorded unreleased past v0.3.28 (Robin reusing LangSmith sandbox clients to skip per-call TLS setup, agent setup picking the Slack app icon with `AGENT_ICON`, MCP call failures classified instead of blamed on credentials, and the managed-deepagents, langsmith, langgraph, langchain-fireworks, tar, and croniter dependency bumps, desktop-v0.3.29 still nightly-only); pushed date refreshed to 2026-12-20 with desktop-v0.3.28 (2026-12-15) still the newest stable desktop tag.
 - 2026-12-22 - Recorded desktop-v0.3.29 (2026-12-21, 200 commits past v0.3.28) and v0.3.30 (the same day, 37 more) publishing after the 2026-12-20 read: the two same-day releases ship the 2026-12-16 through 2026-12-20 batches the Status carried as unreleased (per-run agent access tokens, the Channel Service move, the Slack stand-down and OpenUI views, the Deploy-step model pick, and the sandbox-client reuse), grounded through the by-tag compares with the releases list still a nightly wall; main's 2026-12-22 work recorded unreleased past v0.3.30 (19 commits, newest the `metadata.steer` follow-up steering); pushed date refreshed to 2026-12-22 with desktop-v0.3.30 (2026-12-21) the newest stable desktop tag.
+- 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-25 with main's newest commit still the 2026-12-22 batch (the pushes landing off main) and desktop-v0.3.30 (2026-12-21) still the newest stable desktop tag; no material change.
 
 ## See also
 
@@ -114,7 +115,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - https://github.com/langchain-ai/open-swe - the Robin README: the loop, deployment model, Deep Agents and LangGraph attribution, and the contribution policy
 - https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents - the March 2026 launch post: the Stripe, Ramp, and Coinbase pattern table, pluggable sandboxes, and the middleware design
 - https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md - the deployment guide: one-origin architecture, the Robin rebrand mechanics, and the repository trust model
-- https://api.github.com/repos/langchain-ai/open-swe/releases - the release train: Robin Desktop v0.3.30 (2026-12-21) after the same-day v0.3.29 (2026-12-21) and v0.3.28 (2026-12-15, no release notes, by-tag), v0.3.27 (2026-12-10, by-tag), the same-day v0.3.25 and v0.3.26 of 2026-12-09, and v0.3.24 of 2026-12-07, with the nightly desktop tags above (as of 2026-12-22)
+- https://api.github.com/repos/langchain-ai/open-swe/releases - the release train: Robin Desktop v0.3.30 (2026-12-21) after the same-day v0.3.29 (2026-12-21) and v0.3.28 (2026-12-15, no release notes, by-tag), v0.3.27 (2026-12-10, by-tag), the same-day v0.3.25 and v0.3.26 of 2026-12-09, and v0.3.24 of 2026-12-07, with the nightly desktop tags above (as of 2026-12-25)
 - https://api.github.com/repos/langchain-ai/open-swe/compare/desktop-v0.3.26...desktop-v0.3.27 - the by-tag compare grounding desktop-v0.3.27 (40 commits past v0.3.26), published without release notes like its two predecessors
 - https://api.github.com/repos/langchain-ai/open-swe/releases/tags/desktop-v0.3.23 - the stable desktop tag the releases list buries, published 2026-12-03 and read through the by-tag endpoint (106 commits after desktop-v0.3.22: a one-approval migration from Claude Code and Codex, a run's estimated cost shown while it runs, human review required for agent prompt changes, Corridor retired)
 - https://news.ycombinator.com/item?id=44838733 - the 111-point launch-day thread and its light discussion

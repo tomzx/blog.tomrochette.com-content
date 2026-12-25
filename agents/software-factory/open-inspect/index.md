@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-23
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 61 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-22 (main's newest commits the 2026-12-21 and 2026-12-22 dependency batches: hono 5.0.0 with the route path read through hono/route, #2852, the weekly dependabot schedule, #2880, the CodeQL alert resolutions, #2879, the OpenCode Zen and Go model sync with models.dev, #2877, the sandbox toolchain pins, #2876, and the npm dependency-group upgrades, #2891 and #2892, following the 2026-12-18 batch auto-merging queued prompts into one turn, #2834, and the 2026-12-19 semver bump, #2871), MIT, per the GitHub API as of 2026-12-23.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-24 (main's newest commit the 2026-12-23 batch adding Claude Opus 5.6 and Sonnet 5.6 support, #2893, after the 2026-12-21 and 2026-12-22 dependency batches: hono 5.0.0 with the route path read through hono/route, #2852, the weekly dependabot schedule, #2880, the CodeQL alert resolutions, #2879, the OpenCode Zen and Go model sync with models.dev, #2877, the sandbox toolchain pins, #2876, and the npm dependency-group upgrades, #2891 and #2892, following the 2026-12-18 batch auto-merging queued prompts into one turn, #2834, and the 2026-12-19 semver bump, #2871), MIT, per the GitHub API as of 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-17 - Volatile re-verification: pushed date refreshed to 2026-12-17 and main's 2026-12-16 batch recorded (a Slack session acknowledging with a reaction and putting the session link on the first plan, #2841, Fetch Metadata and Content-Type enforced on API mutations, #2851, and the react-doctor false positives documented and suppressed, #2854, #2856); the release list still empty; no loop change.
 - 2026-12-19 - Volatile re-verification: pushed date refreshed to 2026-12-19 and main's 2026-12-18 batch recorded (queued prompts auto-merged into one turn, #2834, beside the 2026-12-19 semver dependency bump, #2871); the release list still empty; no loop change.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched (repository, getting-started guide, changelog, releases API, the Ramp builders post, and the Hacker News search) with no dead source; pushed date refreshed to 2026-12-22 and the unreleased 2026-12-21 and 2026-12-22 batches recorded from the commit history (the CodeQL alert resolutions, #2879, the OpenCode Zen and Go model sync with models.dev, #2877, the sandbox toolchain pins, #2876, and the npm dependency-group upgrades, #2891 and #2892, joining the dependency bumps already recorded); contributors refreshed to 61; the release list still empty and the zero-coverage reading re-run and holding (seven unrelated hits); no loop change.
+- 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-24 with main's 2026-12-23 batch recorded (Claude Opus 5.6 and Sonnet 5.6 support, #2893, main's newest, after the dependency batches already recorded); the release list still empty; no loop change.
 
 ## See also
 

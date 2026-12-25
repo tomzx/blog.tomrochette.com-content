@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -22,7 +22,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-18 (main's newest commit the 2026-12-18 version bump to 0.451.0-nightly.1 after PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, after the 2026-12-15 merges replacing the Internal dependencies workflow with an agent script (#1152, #1153), PR #1151's internal-dependencies update merge, and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-19.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-24 (main's newest commit the 2026-12-24 version bump to 0.457.0-nightly.0 after the 2026-12-23 sqly store merges (#1160 auth, #1161 sessions), PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, after the 2026-12-15 merges replacing the Internal dependencies workflow with an agent script (#1152, #1153), PR #1151's internal-dependencies update merge, and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -30,7 +30,7 @@ Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&legend=top-left" />
 </picture>
 
-**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.451.0-nightly.1 of 2026-12-18 the newest past v0.451.0-nightly.0, v0.449.0-nightly.1, and v0.449.0-nightly.0, as of 2026-12-19), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
+**Every release since June 2026 is a nightly prerelease (the nightly train resumed, v0.457.0-nightly.0 of 2026-12-24 the newest past v0.451.0-nightly.1, v0.451.0-nightly.0, v0.449.0-nightly.1, and v0.449.0-nightly.0, as of 2026-12-25), the Homebrew tap serves fabro-nightly, and the 11 releases GitHub marks as full releases stop at v0.254.0 (2026-06-04), so no stable release exists on the current train.**
 The independent footprint is two self-submitted Show HN threads at 7 and 6 points, where the author names Stripe's Minions and Factory.ai Droids as the analogs and positions Fabro as the open, own-your-toolchain alternative.
 
 ## Strengths
@@ -87,6 +87,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-17 - Volatile re-verification: pushed date refreshed to 2026-12-17 with main's newest commit the 2026-12-16 version bump to 0.449.0-nightly.1 after PR #1155's sandbox-driver pin at tag v2.2, and the nightly train at v0.449.0-nightly.1 of 2026-12-16; no release past v0.254.0.
 - 2026-12-19 - Volatile re-verification: pushed date refreshed to 2026-12-18 with main's newest commit the 2026-12-18 version bump to 0.451.0-nightly.1 after PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, and the nightly train at v0.451.0-nightly.1 of 2026-12-18; no release past v0.254.0.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source and all claims confirmed, including the nightly-only train (v0.451.0-nightly.1 of 2026-12-18 still the newest nightly with main unchanged since its version bump, the 11 full releases still stopping at v0.254.0), the README's dark-software-factory positioning, and the two self-submitted 7 and 6 point threads; the releases Reference line's stale newest-nightly annotation moved to v0.451.0-nightly.1 as of 2026-12-22; no other material change.
+- 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-24 with main's newest commit the 2026-12-24 version bump to 0.457.0-nightly.0 after the 2026-12-23 sqly store merges (#1160 auth, #1161 sessions), and the nightly train at v0.457.0-nightly.0 of 2026-12-24; no release past v0.254.0.
 
 ## See also
 
@@ -100,6 +101,6 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - https://github.com/fabro-sh/fabro - repository, feature table, example workflow, install methods, and license
 - https://docs.fabro.sh/getting-started/why-fabro - the problem framing, the DOT-graph model, and the verification layers
 - https://news.ycombinator.com/item?id=47652404 - the author's launch thread, analogs, and positioning
-- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.451.0-nightly.1 (2026-12-18) the newest nightly as of 2026-12-22
+- https://api.github.com/repos/fabro-sh/fabro/releases - the nightly-only release train since v0.254.0 (2026-06-04), v0.457.0-nightly.0 (2026-12-24) the newest nightly as of 2026-12-25
 - https://hn.algolia.com/api/v1/search?query=fabro&tags=story - the thin independent-discussion footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note

@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-19
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -19,12 +19,12 @@ Ouroboros is an MIT-licensed Python "Agent OS" that turns a vague brief into ver
 A local-first workflow layer around existing coding agents: Interview produces a Seed (an immutable spec with an ambiguity gate at 0.2 or lower before any code is written), Execute decomposes work through a Double Diamond process, Evaluate runs the gate, and Evolve refines specs and accumulates reusable assets across generations within a budgeted loop (30-generation cap, stagnation detection, a three-tier cost router).
 The verification gate runs outside the worker: mechanical checks first (lint, build, tests, coverage at a 70 percent default, no LLM), then a semantic LLM judge against acceptance criteria at a 0.8 threshold, then multi-model consensus voting triggered only by six conditions such as seed modification or drift above 0.3.
 It drives 15 runtimes including Claude Code, Codex CLI, Copilot CLI, OpenCode, Gemini, Goose, Kiro, Pi, OMP, and Antigravity, installs as `ouroboros-ai` on PyPI or a Claude Code plugin, and ships an MCP server.
-The README now frames a three-repo Agent OS stack around this core: Ouro-labs/ourocode (a terminal shell, 22 stars) and Ouro-labs/ouroboros-plugins (a plugin contract, MIT, 16 stars), per the PyPI page and the GitHub API as of 2026-10-11.
+The docs frame a three-repo Agent OS stack around this core (the how-it-works doc): Ouro-labs/ourocode (a terminal shell, 22 stars) and Ouro-labs/ouroboros-plugins (a plugin contract, MIT, 16 stars), per the how-it-works doc and the GitHub API as of 2026-10-11; the README no longer carries that framing as of 2026-12-25.
 MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributors API as of 2026-12-07.
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 631 forks and 143 open issues and pull requests (99 issues by the search API) as of 2026-12-18, created 2026-01-14, pushed 2026-12-18 with main's newest commit the v0.65.9 release commit (#3176), v0.65.9 (2026-12-18) the newest release, with the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146) shipped on it.
+Very young, very active: 6,214 stars as of 2026-10-13, 631 forks and 169 open issues and pull requests (107 issues by the search API) as of 2026-12-25, created 2026-01-14, pushed 2026-12-20 with main's newest commit still the v0.65.9 release commit (#3176, the push landing off main), v0.65.9 (2026-12-18) the newest release, with the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146) shipped on it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-17 - Volatile re-verification: pushed date holding at 2026-12-16 with main's newest commit still the multi-criterion evaluation failure-reason fix (#3146), counts holding (630 forks, 142 open issues and pull requests, 98 issues by the search API), and v0.65.8 (2026-12-13) still the newest release; no material change.
 - 2026-12-18 - Volatile re-verification: recorded v0.65.9 (2026-12-18, GitHub and PyPI at 0.65.9) releasing the 2026-12-15 fix batch the Status carried as main commits (worktree recovery preserving unregistered checkout contents #3147, seed constraints approved at Restate preserved #3143, multi-criterion evaluation failure reasons #3146, subprocess cancellation races closed and the Codex doctor probe finishing cleanup before cancellation returns #3137 and #3157, the Windows sandbox probe's last stage reported on timeout #3148) beside the release-notes preservation fix on tag reruns (#3173) and the setup-uv and action-gh-release dependency bumps, with the Auto dirty-checkout known issue (#3081) restated; pushed date refreshed to 2026-12-18 with main's newest commit the v0.65.9 release commit (#3176), and counts refreshed (631 forks, 143 open issues and pull requests, 99 issues by the search API).
 - 2026-12-19 - Corrected the Status's walk-back paragraph lead, which still read Latest release v0.65.8 under the first paragraph's v0.65.9 reading; no other change.
+- 2026-12-25 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the releases API and the v0.60.0 tag, the evaluate and roadmap docs, the docs home, the PyPI project page and its JSON, the same-named arXiv paper, and the HN search) with no dead source and the claims re-read, all confirmed (the evaluate page's 70 percent coverage default and 0.8 semantic pass threshold, the roadmap's conditional enterprise and marketplace horizons, PyPI's Beta label at 0.65.9, the README's 15-runtime roster and its razzant naming note, and the single-digit self-submitted threads); the What-it-is stack sentence re-grounded in the how-it-works doc, which still carries the Agent OS stack framing, with the README no longer carrying it (both Ouro-labs siblings still live); pushed date refreshed to 2026-12-20 (main unchanged since the v0.65.9 release commit, the push landing off main) and counts refreshed (169 open issues and pull requests, 107 issues by the search API, 97 contributors holding); no material change.
 
 ## See also
 
@@ -110,7 +111,8 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 ## References
 
 - https://github.com/Q00/ouroboros - repository, pitch, runtimes, install, license
-- https://github.com/Q00/ouroboros/releases - the release train, v0.65.8 (2026-12-13) newest as of 2026-12-13
+- https://github.com/Q00/ouroboros/releases - the release train, v0.65.9 (2026-12-18) newest as of 2026-12-25
+- https://raw.githubusercontent.com/Q00/ouroboros/main/docs/how-ouroboros-works.md - the how-it-works doc carrying the Agent OS stack framing the What-it-is cites
 - https://ouroboros.page/learn/en/evaluate/ - the three-stage gate and the grading-outside-the-worker design
 - https://pypi.org/project/ouroboros-ai/ - release cadence and beta status
 - https://ouroboros.page/roadmap/ - claim-status policy and the conditional enterprise plans

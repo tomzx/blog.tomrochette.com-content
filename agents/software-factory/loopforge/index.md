@@ -1,7 +1,7 @@
 ---
 title: LoopForge
 created: 2026-11-21
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, sop, workflow-engine, self-hosted, docker]
 readability: 3
@@ -24,7 +24,7 @@ Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs buil
 
 ## Status
 
-Active and trending: 5,352 stars as of 2026-11-21, 999 forks and 711 open issues and pull requests (284 issues by the search API) as of 2026-12-22, since creation on 2026-07-28, pushed 2026-12-22 (main's newest commit the 2026-12-20 v0.4.6 release commit, #2204, so main carries nothing unreleased past the tag), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API as of 2026-12-22.
+Active and trending: 5,352 stars as of 2026-11-21, 1,026 forks and 739 open issues and pull requests (306 issues by the search API) as of 2026-12-25, since creation on 2026-07-28, pushed 2026-12-25 (main's newest commit the 2026-12-24 batch binding `AGENTFLOW_RUN_ID` for Runner CodeBuddy commands, #2241, beside the external-sync scope split to per-project switches and pull permissions, #2213, after the 2026-12-23 fixes confining the cache checkout cleanup to the opened directory #2210, fixing the path traversal and nested LOOP visibility holes #2217, and validating repositories before LOOP dispatch #2214), MIT (a Tencent LICENSE file that grants MIT beside a third-party-components list, which GitHub's classifier reads as no standard license), per the GitHub API as of 2026-12-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Tencent/LoopForge&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-12-19 - Volatile re-verification: counts refreshed (985 forks, 684 open issues and pull requests, 277 issues by the search API) and the pushed date moved to 2026-12-18 with main's newest commit still the 2026-12-16 runner task-concurrency fix (#2158) and the push landing off main; v0.4.5 (2026-12-06) still the newest release.
 - 2026-12-20 - Volatile re-verification: counts refreshed (990 forks, 685 open issues and pull requests, 277 issues by the search API) and the pushed date moved to 2026-12-20 with main's newest commit now the 2026-12-20 v0.4.6 pre-release QA regressions fix (skill body limit, gateway rewrite, e2e/macOS tests, #2202); v0.4.5 (2026-12-06) still the newest release with no v0.4.6 tag published.
 - 2026-12-22 - Recorded v0.4.6 (2026-12-20) published after the 2026-12-20 pass's no-tag reading: the release ships the 2026-12-07 to 2026-12-10 orchestration batch the Status carried as unreleased (issue decomposition with dependency orchestration, execution machines on roles, steps, and requirements, designated confirmers, interactive HTML prototype previews, WeCom group bots, CodeBuddy enterprise-domain keys with cache-inclusive pricing, the OpenCode npm-install fix, and the checkpoint-preservation and runner-concurrency fixes, 54 commits past v0.4.5) beside the DAG validation at publish, the full-diff unpushed-code warning, Main Bot skill and memory binding, the journal-overflow recovery, the Codex scoped Git credentials, shallow-cloned work branches, the DeepSeek platform-mode shell-tool disable, Antigravity base-URL normalization, native preview traffic isolation, and the chat-receipts and Runner-takeover fixes riding the release prep; the stale unreleased markers on the three earlier batches v0.4.4 shipped (152 commits, 2026-12-05) closed against the compare; counts refreshed (999 forks, 711 open issues and pull requests, 284 issues by the search API), pushed date refreshed to 2026-12-22 with main sitting at the v0.4.6 release commit; the HN footprint search re-run, still no story (only the unrelated lootforge, LoongForge, and LoopFrog near-namesakes), and the explainx review re-fetched live.
+- 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-25 with main's newest commit the 2026-12-24 batch binding `AGENTFLOW_RUN_ID` for Runner CodeBuddy commands (#2241) beside the external-sync scope split to per-project switches and pull permissions (#2213), after the 2026-12-23 cache-checkout, path-traversal, and repository-validation fixes (#2210, #2217, #2214); v0.4.6 (2026-12-20) still the newest release and counts refreshed (1,026 forks, 739 open issues and pull requests, 306 issues by the search API).
 
 ## See also
 
@@ -110,7 +111,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/README.md - the LOOP node kinds, built-in LOOPs, the `mode=direct` delivery, the executor table's CLI-prefixed model IDs, LoopForge Local marked deprecated with a planned sunset, FAQ positioning against Dify, n8n, and Flowise, and the trendshift badge (the README re-fetched 2026-12-15)
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/LICENSE - the MIT grant with the third-party-components preamble, read 2026-12-02 from the file itself (MIT terms headed by Tencent's notice that listed third-party components keep their own licenses, which is why GitHub asserts no standard license) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Tencent/LoopForge/main/docs/deployment.md - the deployment runbook: pinned image, first-use CLI installs, the managed updater's SRI checks, the bundled-CLI list, the Choosing-an-executor section's CodeBuddy defaults, the socket-is-root paragraph, and the privileged-sandbox setting (fetched 2026-11-29)
-- https://api.github.com/repos/Tencent/LoopForge/releases - the release train, v0.4.6 (2026-12-20) newest as of 2026-12-22
+- https://api.github.com/repos/Tencent/LoopForge/releases - the release train, v0.4.6 (2026-12-20) newest as of 2026-12-25
 - https://loopforge.cn - the product site (Chinese): MIT, self-deployable, a self-evolving cloud delivery platform, cloud sandboxes, shared sessions, gated workflows
 - https://explainx.ai/blog/tencent-loopforge-self-hosted-sop-coding-agents-claude-codex-2026 - the third-party critical read: the Docker-socket trust call, the 0.0.0.0:8090 and first-admin defaults, the CodeBuddy-pinned subsystems it found in November, and the planned-not-shipped SOP export (re-fetched 2026-12-22)
 - https://hn.algolia.com/api/v1/search?query=loopforge&tags=story - the footprint scan finding no story about the platform (the hits name the unrelated lootforge, LoongForge, and LoopFrog near-namesakes, re-run 2026-12-22)
