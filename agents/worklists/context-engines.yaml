@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-25
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-24
+    last_checked: 2026-12-25
 # 49 most recent digest lines here (223 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-23 | context-engines | a repository root LICENSE that stays Apache-2.0 while the README's editions section ships a BUSL-1.1 component is recorded from the README, the root license standing for the code it covers | rtk's default edition split Apache-2.0 + BUSL-1.1 (the pipeline engine) beside a pure Apache-2.0 `rtk-oss` edition and a BUSL-1.1-only proxy daemon, production use free"
