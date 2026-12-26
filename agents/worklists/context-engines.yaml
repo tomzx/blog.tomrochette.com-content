@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-26
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-25
+    last_checked: 2026-12-26
 # 52 most recent digest lines here (225 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-25 | context-engines | a changelog that skips a published version's section is recorded naming both facts (the registry publish landed, the section did not follow) rather than assuming the section follows the publish | graft's 0.32.0 published to npm on 2026-12-24 with the changelog jumping from 0.31.0 to 0.33.0, extending the 2026-12-23 merged-release-commit line"

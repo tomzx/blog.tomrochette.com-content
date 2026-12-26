@@ -1,7 +1,7 @@
 ---
 title: Entroly
 created: 2026-10-12
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, receipts, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Two offline commands are the trust surface: `entroly verify-claims` runs twelve 
 
 ## Status
 
-Young, active, and barely discovered: 476 stars as of 2026-10-18, 75 forks, created 2026-03-07, pushed 2026-12-24 on main, PyPI and npm both at 1.0.93 across 110 releases (registries re-checked 2026-12-08, GitHub figures as of 2026-12-25).
+Young, active, and barely discovered: 476 stars as of 2026-10-18, 75 forks, created 2026-03-07, pushed 2026-12-26 on main, PyPI and npm both at 1.0.94 across 111 releases (registries re-checked 2026-12-26, GitHub figures as of 2026-12-25).
 October 2026 development around the 1.0.87 release added a session journal of what a session did, returned on resume, source-bound cross-agent review in the work CLI, opt-in paired Decisions choice trials, and a rustls advisory fix.
 Release 1.0.88 (2026-11-01) shipped the PAC-KV cache-aligned compression (provider page-grid quantization, an economic break-even gate, paged Merkle trees, attention-aware tail compression), the receipt-backed graph memory with hybrid retrieval that main had carried unreleased, and frontier codecs, alongside 62 customer-visible dogfood fixes, an activation report naming a degraded hook's cause, and the scaffold of an opt-in action gate.
 Releases 1.0.89 and 1.0.90 (both 2026-11-14) shipped the previously unreleased 2026-11-07, 11-09, and 11-13 batches (held-out cascade-policy risk tests, STAVE and EICV calibration fixes, Claude Code host fixes, clean-room onboarding fixes, nested rename evidence, signed export-proof and verify-proof bundles, opt-in proxy header forwarding, and the pricing-catalog hardening) plus new work in the same window: the proxy keeps file reads intact and selects once per question with a usage-ledger over-claim fix, the dollars view leads with conservative net saving and prices OpenAI and Gemini, and a dogfood research round added native source retention, a 25-turn proxy replay, and usage-ledger hardening.
@@ -44,13 +44,15 @@ Main's unreleased 2026-12-13 to 12-14 round follows, nine commits (twenty-one ab
 
 Main's unreleased 2026-12-19 commit follows, twenty-three commits above the 1.0.93 tag at the compare re-check (was 22): credentials kept out of agent prompts, receipt indexes, and commits (#693), with PyPI and npm standing at 1.0.93 (releases feed checked 2026-12-19). Main's unreleased 2026-12-19 to 12-20 round follows, twenty-six commits above the 1.0.93 tag at the compare re-check (was 23): the privacy round removing telemetry, the collector, and federation while keeping the local features (#694), sixty-six issues fixed from a whole-codebase review (#695), and secret redaction with Claude Code compression and recovery fixes plus WITNESS and plugin-start corrections (#696), with PyPI and npm standing at 1.0.93 (releases feed checked 2026-12-20). Main's unreleased 2026-12-22 commit follows, the JetBrains extension's gradle-wrapper bump (#698), twenty-seven commits above the 1.0.93 tag at the compare re-check (was 26), with PyPI and npm standing at 1.0.93 (releases feed checked 2026-12-23).
 
+Release 1.0.94 (published 2026-12-25 22:39 UTC, hours after the 2026-12-25 feed check) then shipped the recorded unreleased batches since 1.0.93 (the #699 round included), with main one commit above the new tag at the 2026-12-26 compare re-check (the 2026-12-26 verification of mandatory requirements through compression, handoff, and release), and PyPI and npm both carrying 1.0.94 across 111 releases.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=juyterman1000/entroly&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=juyterman1000/entroly&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=juyterman1000/entroly&type=date&legend=top-left" />
 </picture>
 
-Adoption is near zero for now: about 1,314 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-25; earlier readings were 1,167 on 2026-12-14, 1,177 on 2026-12-12, 1,316 on 2026-12-08, 1,323 on 2026-12-03, and 1,385 on 2026-12-01) and 2,652 npm downloads summed for 2026-11-25 to 2026-12-25 (one zero day, the running day), and a Hacker News search returns no story about the product (re-checked 2026-12-12, every top hit unrelated entropy content).
+Adoption is near zero for now: about 1,314 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-25; earlier readings were 1,167 on 2026-12-14, 1,177 on 2026-12-12, 1,316 on 2026-12-08, 1,323 on 2026-12-03, and 1,385 on 2026-12-01) and 2,850 npm downloads summed for 2026-11-26 to 2026-12-26 (one zero day, the running day), beside the 2,652 read for the prior window, and a Hacker News search returns no story about the product (re-checked 2026-12-12, every top hit unrelated entropy content).
 Its one external listing is the [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) survey's Context Optimization Engines section, the same list that surfaced LLMLingua here.
 The missing community footprint is itself the finding to weigh: at this size the project is one person's bet with no independent signal in either direction.
 
@@ -113,6 +115,7 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - 2026-12-20 - Recorded main's unreleased 2026-12-19 to 12-20 round (the privacy round removing telemetry, the collector, and federation with local features kept, #694; sixty-six whole-codebase review fixes, #695; the secret-redaction and Claude Code compression-and-recovery round, #696), twenty-six commits above the 1.0.93 tag at the compare re-check (was 23); PyPI and npm unchanged at 1.0.93 (releases feed re-checked).
 - 2026-12-23 - Recorded main's unreleased 2026-12-22 commit, the JetBrains extension's gradle-wrapper bump (#698), twenty-seven commits above the 1.0.93 tag at the compare re-check (was 26); PyPI and npm unchanged at 1.0.93 (releases feed checked); pushed refreshed to 2026-12-22 and the GitHub figures to 2026-12-23.
 - 2026-12-25 - Recorded main's unreleased 2026-12-24 commit (opt-in, session-only Closed RSI shadow learning for local MCP, #699), twenty-eight commits above the 1.0.93 tag at the compare re-check (was 27); PyPI and npm unchanged at 1.0.93 (releases feed re-checked); pushed refreshed to 2026-12-24 and the GitHub figures to 2026-12-25; the adoption figures refreshed (1,314 PyPI downloads in the trailing month, 2,652 npm downloads summed 2026-11-25 to 2026-12-25).
+- 2026-12-26 - Caught release 1.0.94 (published 2026-12-25 22:39 UTC, hours after the same-day read's feed check) shipping the recorded unreleased batches above 1.0.93 (the 2026-12-03 accounting round #674 and #675, the 2026-12-06 hosted-selection round #677, the 2026-12-13 to 12-14 round, #685, #693, the 2026-12-19 to 12-20 privacy round #694 through #696, and the #698 and #699 rounds), PyPI and npm both at 1.0.94 across 111 releases (registries re-checked); main one commit above the new tag at the compare re-check (the 2026-12-26 verification of mandatory requirements through compression, handoff, and release); pushed refreshed to 2026-12-26 and the npm trailing-month figure refreshed (2,850 summed 2026-11-26 to 2026-12-26, one zero day, beside the 2,652 read for the prior window).
 
 ## See also
 
@@ -129,11 +132,13 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - https://raw.githubusercontent.com/juyterman1000/entroly/main/docs/witness-calibration.md - the WITNESS calibration policy: an optional caller-supplied input with marginal scope and unavailable evidence (fetched 2026-12-12)
 - https://pypi.org/pypi/entroly/json - version 1.0.93 across 110 releases (re-fetched 2026-12-12)
 - https://registry.npmjs.org/entroly - the npm distribution, dist-tags latest 1.0.93 (re-fetched 2026-12-12)
-- https://api.npmjs.org/downloads/range/2026-11-12:2026-12-12/entroly - 1,713 downloads summed for 2026-11-12 to 2026-12-12, two zero days in the window (fetched 2026-12-12)
+- https://api.npmjs.org/downloads/range/2026-11-26:2026-12-26/entroly - 2,850 downloads summed for 2026-11-26 to 2026-12-26, one zero day in the window (fetched 2026-12-26)
 - https://pypistats.org/api/packages/entroly/recent - 1,177 downloads in the trailing month as of 2026-12-12 (1,316 on 2026-12-08, 1,323 on 2026-12-03, 1,385 on 2026-12-01, 1,339 on 2026-11-29, 1,366 on 2026-11-25, 1,455 through 2026-11-01; the endpoint answered 429 once on 2026-11-25 and the figure came from the retry)
 - https://hn.algolia.com/api/v1/search?query=entroly&hitsPerPage=5 - the footprint check: no story about the product, all top hits unrelated (re-fetched 2026-12-12)
 - https://marketplace.visualstudio.com/items?itemName=entroly.entroly-vscode - the VS Code extension surface (re-fetched 200, 2026-12-12)
 - https://api.github.com/repos/juyterman1000/entroly/releases/tags/entroly-v1.0.93 - the 1.0.93 runtime release notes, published 2026-12-02 from validated source 8ee805a (fetched 2026-12-12; the 1.0.92 release object was fetched at the same path on 2026-12-01)
+- https://api.github.com/repos/juyterman1000/entroly/releases/tags/entroly-v1.0.94 - the 1.0.94 release object shipping the recorded unreleased batches since 1.0.93 (published 2026-12-25 22:39 UTC, fetched 2026-12-26)
+- https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.94...main - main one commit above the 1.0.94 tag at the 2026-12-26 compare re-check (fetched 2026-12-26)
 - https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.92...main - main five commits above the tag on 2026-12-01, all the npm OIDC publishing round (#666, #667) (fetched 2026-12-12)
 - https://api.github.com/repos/juyterman1000/entroly/compare/entroly-v1.0.93...main - main twelve commits above the tag, re-checked 2026-12-12 (fetched 2026-12-08 and 2026-12-12)
 - https://github.com/Meirtz/Awesome-Context-Engineering - the entrant source: Entroly listed under Context Optimization Engines (Repository and README fetched via the GitHub API, 2026-10-12; source re-scanned 2026-12-12, no commits on main since 2026-05-28 per the commits feed and the repository's pushed date, so the scan carried over)

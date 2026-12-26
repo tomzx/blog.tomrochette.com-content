@@ -1,7 +1,7 @@
 ---
 title: TOON
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, serialization, token-optimization, specification]
 readability: 3
@@ -23,7 +23,7 @@ The intended use is a translation layer: keep JSON in code, encode to TOON at th
 
 ## Status
 
-Active and widely adopted: created 2025-10-22, 25,494 stars, spec at v4.4, 12,833,422 npm downloads in the trailing month to 2026-12-20, one zero day in the window.
+Active and widely adopted: created 2025-10-22, 25,494 stars, spec at v4.4, 13,152,809 npm downloads in the trailing month to 2026-12-26, one zero day in the window.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=toon-format/toon&type=date&theme=dark&legend=top-left" />
@@ -91,7 +91,7 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 - https://github.com/toon-format/toon - repository, MIT license, README design rationale, and the benchmark framing (fetched 200, 2026-10-07)
 - https://api.github.com/repos/toon-format/toon - stars, created date, and push date for the as-of status (fetched 200, 2026-10-07)
 - https://raw.githubusercontent.com/toon-format/spec/HEAD/SPEC.md - the v4.4 specification: syntax, canonical number formatting, delimiter scoping, strict-mode validation, and conformance requirements (fetched 200, 2026-10-19)
-- https://api.npmjs.org/downloads/range/2026-11-10:2026-12-10/@toon-format/toon - 11,824,507 downloads summed for 2026-11-10 to 2026-12-10, two zero days in the window (fetched 2026-12-10)
+- https://api.npmjs.org/downloads/range/2026-11-26:2026-12-26/@toon-format/toon - 13,152,809 downloads summed for 2026-11-26 to 2026-12-26, one zero day in the window (fetched 2026-12-26)
 - https://api.npmjs.org/downloads/range/2026-11-13:2026-12-12/@toon-format/toon - 12,337,444 downloads summed for 2026-11-13 to 2026-12-12, no zero day in the window (fetched 2026-12-13)
 - https://api.npmjs.org/downloads/range/2026-11-16:2026-12-16/@toon-format/toon - 12,247,863 downloads summed for 2026-11-16 to 2026-12-16, two zero days in the window (fetched 2026-12-16)
 - https://api.npmjs.org/downloads/range/2026-11-20:2026-12-20/@toon-format/toon - 12,833,422 downloads summed for 2026-11-20 to 2026-12-20, one zero day in the window (fetched 2026-12-20)
