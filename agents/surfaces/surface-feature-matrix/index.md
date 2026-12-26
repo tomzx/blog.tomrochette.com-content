@@ -1,7 +1,7 @@
 ---
 title: "Surface Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-18
+updated: 2026-12-26
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, comparison, surfaces, ai-editors]
 readability: 3
@@ -60,7 +60,7 @@ Antigravity and OpenChamber are the extremes, a closed platform giving the most 
 - Want to co-edit documents and code with the agent under per-block diff review: Nimbalyst.
 - Want a review console instead of an editor, and can live on self-run benchmarks: px0, one Go binary over PR diffs and instant search, handing fixes to your own harness.
 - Want the agent to work in a plain folder of documents and code with Git-tracked redlines: puppyone, accepting a young product with no independent coverage.
-- Want a task board that spawns and closes agent sessions off the board, and can accept a single maintainer who has been quiet since September 2026: Vibeyard.
+- Want a task board that spawns and closes agent sessions off the board, and can accept a single maintainer whose resumed train carries thin release notes: Vibeyard.
 - Want the surface to also be the cloud: Cursor, Kiro, or Windsurf under Devin.
 - Want review fused into the work instead of filed afterward, and can accept hosted history: Delta, free while in beta, betting your team will read threads.
 - Want zero budget: Antigravity's free tier or Void's Individual plan, accepting the incident record or a workspace two weeks past its relaunch respectively.
@@ -126,6 +126,8 @@ Antigravity and OpenChamber are the extremes, a closed platform giving the most 
 - 2026-12-17 - Refreshed the CodeNomad column's Kind and Mobile surface cells for stable v2.0.0 (the Rune Rust rewrite replacing Electron and Tauri, the WebAssembly browser client, and native Android and iOS clients graduating the 1.3.0 previews), traced to the note's 2.0.0 recording.
 - 2026-12-18 - Refreshed the Whiteboard column's Kind, Free tier, and Cloud agents cells for the product site's hosted PR-review pivot (Devbot writing a PR's whiteboard, GitHub App thread sync, Free and Open source tiers at $0 with Team $0 until January 31, 2027 then $20 per user per month), traced to the note's 2026-12-18 recording, and re-pointed the CodeNomad server-README citation to packages/server-rs/README.md after the preflight's dead-URL finding.
 - 2026-12-19 - Refreshed the Void column's Kind, Open source, BYOK, and Parallel agent management cells for the repository's pivot from the legacy VS Code fork editor to the MIT-licensed agent-workspace desktop app (spec items over copy-on-write worktrees, the swarm manager, BYOK not yet evidenced on the new app), traced to the note's 2026-12-19 recording, and updated the zero-budget choosing line.
+
+- 2026-12-26 - Corrected the Choosing section's Vibeyard line, which still read quiet since September 2026 against the note's resumed November train (v0.3.9 through v0.3.11 with written notes on the last release).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Mysti
 created: 2026-12-05
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, vscode, agent-hosts, multi-agent]
 readability: 3
@@ -25,7 +25,7 @@ It needs VS Code 1.86 or newer, a trusted local workspace on Windows, macOS, or 
 **Mysti is active and self-published as a beta: 1,163 stars and 56 forks as of 2026-12-05, six releases since February 2026, 4,662 Marketplace installs as of 2026-12-10, and a 216-point self-submitted launch thread that 39 other accounts joined.**
 Created 2025-11-29, pushed 2026-12-01 while main's newest commit is dated 2026-11-10, with 4 open issues, 8 contributors, and 9 watchers as of 2026-12-05.
 Six releases run from v0.3.1 (February 18, 2026) and v0.4.0 (March 11) into the 2.0 beta line: v2.0.0-beta.1 (October 3), v2.0.1-beta.2 (November 5), v2.0.2-beta.3 (November 7), and v2.0.3-beta.4 (November 10), whose notes say agents now run natively, with questions answered in the same turn and visible thinking, and that Claude Code and Codex users should update.
-The Marketplace listing read 4,688 unique installations as of 2026-12-20, up from 4,668 on 2026-12-14, 4,662 on 2026-12-10, and 4,649 on 2026-12-05, with the version figure not re-readable in the December 20 fetch so the 2.0.3 reading stands dated 2026-12-14.
+The Marketplace listing read 4,697 unique installations as of 2026-12-26, up from 4,688 on 2026-12-20, 4,668 on 2026-12-14, 4,662 on 2026-12-10, and 4,649 on 2026-12-05, with the version figure not re-readable in the December 20 and 26 fetches so the 2.0.3 reading stands dated 2026-12-14.
 The project's own production-readiness checklist, updated November 6, 2026, states that Mysti remains a beta and lists its 36 agents-and-runtime cases as not run, with none fully accepted.
 On Hacker News the maker's own Show HN of 2025-12-23 read 216 points and 178 descendants as of 2026-12-05, with 40 top-level comments from 39 distinct accounts and only 2 by the submitter, so the discussion is independent even though the post is not; a second self-submitted story of 2026-02-18 read 1 point and 6 comments.
 
@@ -74,6 +74,8 @@ Not for anyone who needs parallel writes into one workspace, a production-suppor
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 with 4 open issues (Apache-2.0, not archived), and the Marketplace listing at 4,662 unique installations, up from 4,649 on December 5, still listing version 2.0.3.
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived), and the Marketplace listing at 4,668 unique installations, up from 4,662 on December 10, still listing version 2.0.3.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived, 4 open issues), and the Marketplace listing at 4,688 unique installations, up from 4,668 on December 14, with the version figure not re-readable in this fetch so the 2.0.3 reading stands dated.
+
+- 2026-12-26 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived, 6 open issues), and the Marketplace listing at 4,697 unique installations, up from 4,688 on December 20, the version figure again not re-readable so the 2.0.3 reading stands dated.
 
 ## See also
 

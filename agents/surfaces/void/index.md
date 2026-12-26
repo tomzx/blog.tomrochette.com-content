@@ -1,7 +1,7 @@
 ---
 title: Void
 created: 2026-08-24
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ The desktop app is Electron, and the legacy editor, the Apache-2.0 VS Code fork 
 ## Status
 
 **Pivoted: the repository came back from dormancy in December 2026 carrying a new product, with the editor preserved as legacy.**
-As of 2026-12-23 the GitHub API reads the repository not archived, pushed December 23, with v0.2.66 the newest release, v0.2.53 through v0.2.66 published December 22 and 23 with download-link bodies above v0.2.50 through v0.2.52 published December 20 through 22 with download-link bodies above v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19 (the revival day's own tail, landing after that day's pass recorded v0.2.40 as newest) and v0.2.36 through v0.2.40 the revival day's first five, all bodies download links only, the first releases since v1.3.4 (2025-04-15) and numbered on a fresh line below it.
+As of 2026-12-26 the GitHub API reads the repository not archived, pushed December 26, with v0.2.80 the newest release, fourteen more download-link-only releases v0.2.67 through v0.2.80 published December 23 through 26 (eight of them on the 23rd after that day's pass recorded v0.2.66, the rest over December 24 to 26) above v0.2.53 through v0.2.66 published December 22 and 23 with download-link bodies above v0.2.50 through v0.2.52 published December 20 through 22 with download-link bodies above v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19 (the revival day's own tail, landing after that day's pass recorded v0.2.40 as newest) and v0.2.36 through v0.2.40 the revival day's first five, all bodies download links only, the first releases since v1.3.4 (2025-04-15) and numbered on a fresh line below it.
 The December 3, 2026 commit that introduced the MIT LICENSE file describes the app as renamed, with the Void logo, and the README directs legacy-editor readers to voideditor/void-legacy and the repository's legacy tag, so the old product is preserved rather than continued.
 The site pitches swarms and shared memory, and the issues and description fields sit empty, consistent with a restarted repository.
 A December 2025 Show HN appeared titled "after Void slowed down", which is the community recording the editor stall independently.
@@ -89,6 +89,8 @@ Not for anyone expecting the Apache-2.0 editor to resume; that line is legacy, a
 - 2026-12-22 - Volatile re-verification on the released and pushed signals: the train grew to v0.2.52, with v0.2.50 through v0.2.52 published December 20 through 22 above v0.2.49, all bodies download links with no notes; the repository pushed December 22, 2026 (MIT, not archived).
 
 - 2026-12-23 - Volatile re-verification on the released and pushed signals: the train grew to v0.2.66, with v0.2.53 through v0.2.66 published December 22 and 23 with download-link bodies above v0.2.52; the repository pushed December 23, 2026 (MIT, not archived).
+
+- 2026-12-26 - Volatile re-verification on the pushed and released signals: recorded the fourteen download-link-only releases v0.2.67 through v0.2.80 (December 23 through 26, eight of them landing after the last-verified day's pass) above v0.2.66, the train head moving to v0.2.80 with the repository pushed December 26.
 
 ## See also
 
