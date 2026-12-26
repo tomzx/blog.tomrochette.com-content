@@ -1,7 +1,7 @@
 ---
 title: OpenResearch
 created: 2026-10-05
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, open-source, autoresearch, multi-agent, alphaXiv]
 readability: 3
@@ -40,6 +40,8 @@ The December 21-22 batch (seven commits, newest 02:19 UTC December 22) lets agen
 v0.3.0 then shipped the stretch: published 22:47 UTC December 22 on commit 6d84dd6, its generated notes listing 147 pull requests from #1269 to #1507, the December 21-22 batch among them, recorded as a count with its range and nothing claimed about the package contents; the December 23 batch (six commits, newest 05:30 UTC) follows unreleased past it: chat writes made durable, #1528, a remote connected in two SSH calls, #1529, a slow first start saying it is under way, #1515, open remotes stopped from freezing the app, #1489, shipped prompts moved into one folder, #1526, and AGENTS.md cut down with arc/ deleted, #1523; the canary tag's ref re-read points at that head (fb1d3c7). The open counts restated at 90 by the repository API as of 2026-12-23 (52 issues and 38 pull requests by the search API, against 52 and 31 on December 22).
 
 The December 24-25 batch adds twelve unreleased commits past v0.3.0 (newest 05:29 UTC December 25): machines kept connected during uploads, #1546, work kept going while a machine is stuck, #1544, small remote-machine bugs fixed, #1543, every sub-agent opened in a tab, #1542, Antigravity steers kept once the agent has read them, #1541, password and 2FA machine sign-ins, #1539, e2e servers stopped from losing their port, #1540, update offers for machines running the app, #1538, Codex given its own sign-in on Windows, #1483, drafts and sends kept across a reload, #1530, live usage for every machine and every run, #1296, and updates stopped from failing while an agent waits, #1537; the canary tag's ref re-read points at that head (82370cd). The open counts restated at 93 by the repository API as of 2026-12-25 (48 issues and 45 pull requests by the search API, against 52 and 38 on December 23).
+
+The December 26 chore commit names the two agent homes plainly (#1518, 07:53 UTC), none of it released (v0.3.0 still the latest stable); the canary tag's ref re-read still points at the December 25 head (82370cd), so the chore sits unreleased past it. The open counts restated at 101 by the repository API as of 2026-12-26 (48 issues and 53 pull requests by the search API, against 48 and 45 on December 25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alphaXiv/OpenResearch&type=date&theme=dark&legend=top-left" />
@@ -117,6 +119,7 @@ Not for anyone who needs a supported product, a security-reviewed remote deploym
 
 - 2026-12-23 - Volatile re-verification: recorded v0.3.0 (published 22:47 UTC December 22, its notes listing 147 pull requests from #1269 to #1507), which shipped the December 21-22 batch and the unreleased stretch back to v0.2.32 under the count-with-range ruling, the six December 23 commits as unreleased past it, the canary ref at fb1d3c7, and the open counts restated (90 by the repository API, 52 issues and 38 pull requests by the search API); the matrix Surface cell moved to v0.3.0.
 - 2026-12-25 - Volatile re-verification: recorded the December 24-25 batch of twelve unreleased commits past v0.3.0 (upload connection retention #1546, stuck-machine work continuation #1544, remote-machine fixes #1543, sub-agents opened in tabs #1542, Antigravity steer retention #1541, password and 2FA sign-ins #1539, the e2e port fix #1540, update offers #1538, Codex's own Windows sign-in #1483, drafts and sends kept across a reload #1530, live usage for every machine and run #1296, and the agent-wait update fix #1537), the canary ref re-read at the December 25 head (82370cd), the push date moved to December 25, and the open counts restated (93 by the repository API, 48 issues and 45 pull requests by the search API).
+- 2026-12-26 - Volatile re-verification: recorded the December 26 chore commit (#1518, naming the two agent homes) unreleased past v0.3.0, the canary ref re-read still at the December 25 head (82370cd), the push date moved to December 26, and the open counts restated (101 by the repository API, 48 issues and 53 pull requests by the search API, against 48 and 45 on December 25).
 
 ## See also
 
@@ -167,6 +170,7 @@ Not for anyone who needs a supported product, a security-reviewed remote deploym
 - https://api.github.com/repos/alphaXiv/OpenResearch/commits?since=2026-12-16T05:00:00Z&per_page=30 - the eleven December 16 evening and four December 17 commits behind this refresh, newest 03:30 UTC December 17 (fetched 200 through the authenticated API, 2026-12-17)
 - https://api.github.com/repos/alphaXiv/OpenResearch/git/refs/tags/canary - the canary tag's ref, re-read 2026-12-17 pointing at the December 17 head dcbfd2c (fetched 200 through the authenticated API, 2026-12-17)
 - https://api.github.com/repos/alphaXiv/OpenResearch/git/refs/tags/canary - the canary tag's ref, re-read 2026-12-18 pointing at the December 18 head 4f097c3 (fetched 200 through the authenticated API, 2026-12-18)
+- https://api.github.com/repos/alphaXiv/OpenResearch/git/refs/tags/canary - the canary tag's ref, re-read 2026-12-26 still pointing at the December 25 head 82370cd with the December 26 chore commit unreleased past it (fetched 200 through the authenticated API, 2026-12-26)
 - https://api.github.com/repos/alphaXiv/OpenResearch/commits?since=2026-12-17T04:00:00Z&per_page=30 - the December 17 late and December 18 commits behind this refresh, newest 04:07 UTC December 18 (fetched 200 through the authenticated API, 2026-12-18)
 - https://api.github.com/search/issues?q=repo:alphaXiv/OpenResearch+type:issue+state:open - 42 open issues behind the December 18 count, with the pull-request query returning 21 (fetched 200 through the authenticated API, 2026-12-18)
 - https://api.github.com/search/issues?q=repo:alphaXiv/OpenResearch+type:issue+state:open - 56 open issues behind the December 15 count, with the pull-request query returning 36 (fetched 200 through the GitHub API, 2026-12-15)

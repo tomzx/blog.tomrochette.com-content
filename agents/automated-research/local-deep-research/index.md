@@ -1,7 +1,7 @@
 ---
 title: Local Deep Research
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, open-source, deep-research, local-first]
 readability: 3
@@ -39,6 +39,7 @@ The December 22 evening and December 23 morning batch adds six unreleased commit
 The December 20 evening to December 22 batch adds seventy commits past the release (newest 07:09 UTC December 22): whole-library documents summarized from chunk citations, #8476, exact quotations highlighted in citation cards, #11370, Library downloads defaulting to text only, #11532, credentials redacted from GitHub API error logs, #8582, image OCR parsers isolated with the document loader registry lazy-loaded, #6545, the LangGraph tool list rebuilt each turn with exhausted fetches hidden, #11476, backup progress shown after sign-in with slow logins explained, #11503, scheduled document processing stopped between items during shutdown, #11531, and the puppeteer 26.3.0 test bump, #11575.
 
 The v2.1.1 release ended the December 23 stretch: published 18:20:43 UTC December 24, its notes headlining citation excerpt cards behind every numbered citation, unified file and image attachments in the New Research composer, and hybrid collection search combining exact keyword lookup with semantic retrieval, with PyPI serving 2.1.1 from 19:04:31 UTC the same evening; the December 25 batch follows unreleased past it (newest 08:07 UTC December 25: the IPv4-mapped-address private-IP check #11221, cloud providers dropped from the offline provider list #11555, the uncited-sources fallback reason logged #11437, citation numbers kept readable when focused or linked #11446, the OpenRouter smoke-test validation #11475, and the settings parity and direct-PDF failure hooks among a test-and-fix wave).
+The December 25 evening and December 26 morning batch adds twelve unreleased commits past v2.1.1 (newest 08:41 UTC December 26): the shared-infrastructure mindfulness note in the auto-research docs, #11675, the citation-retry hint letting refuted statements drop, #11676, chart points, individual searches, and library documents explored in Metrics, #11705, the obsolete tld exception dropped from the release license check, #11715, the PDM upgrade coverage shown with affected application tests selected, #11726, provider comparisons kept stable across LangChain updates, #11716, UTF-8 icons restored in the collection-upload help labels, #11674, XML-invalid characters stripped before the trafilatura pre-parse, #11484, the concurrent session-key creation fixed on filesystems without hard links, #11542, the ADR-0002 reconciliation with the rejected PR #3225, #11508, the bounded chunk reads during collection reconciliation tested, #11689, and unrecognized docket-file result links warned on, #11265), none of it released. The open count restated at 2,635 (1,652 issues and 984 pull requests by the search API, against 1,612 and 945 on December 25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=LearningCircuit/local-deep-research&type=date&theme=dark&legend=top-left" />
@@ -113,6 +114,7 @@ Not for anyone who needs machine-verified output or turnkey support: the loop en
 
 - 2026-12-23 - Volatile re-verification: recorded the December 22 evening and December 23 morning batch of six unreleased commits past v2.1.0 (the Playwright driver update #11585, the research-page document counting #11584, the parser-worker limits #11566, the relevance-filter indexing fix #11462, the package-install analysis verification with the one-time processing retry #11599, and the Quick Summary research-mode controls test #11592).
 - 2026-12-25 - Volatile re-verification: recorded the v2.1.1 release (published 18:20:43 UTC December 24, its notes headlining citation excerpt cards, unified file and image attachments, and hybrid collection search, PyPI serving 2.1.1 from 19:04:31) and the December 25 batch of unreleased commits past it (the IPv4-mapped-address private-IP check #11221, the offline provider list fix #11555, the uncited-sources fallback logging #11437, the focused-citation readability fix #11446, and the OpenRouter smoke-test validation #11475 among the test-and-fix wave), and the open count restated at 2,556 (1,612 issues and 945 pull requests by the search API).
+- 2026-12-26 - Volatile re-verification: recorded the December 25 evening and December 26 morning batch of twelve unreleased commits past v2.1.1 (the shared-infrastructure docs note #11675, the refuted-statement drop in the citation retry #11676, the Metrics exploration of chart points, searches, and library documents #11705, and the fixes and test wave beside them), v2.1.1 still the latest release, and the open count restated at 2,635 (1,652 issues and 984 pull requests by the search API, against 1,612 and 945 on December 25).
 
 ## See also
 

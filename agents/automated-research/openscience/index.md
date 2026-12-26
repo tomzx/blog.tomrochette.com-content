@@ -1,7 +1,7 @@
 ---
 title: OpenScience
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-workbench, scientific-agents]
 readability: 3
@@ -43,6 +43,8 @@ The December 20 afternoon and December 21 batch adds three unreleased commits pa
 The December 23 batch adds five unreleased commits past v2.0.156 (a remote MCP connector opting in to plain HTTP on container hosts, #1220, changed files collapsed with local jobs counted in Compute, #1223, a fork reusing its origin's provider cache, #1221, no second mount on paths the /usr runtime mount provides, #1222, and the PyPI placeholder installs removed with the removed SciPy CWT replaced, #1219); the open counts restated at 11 issues and pull requests by the repository API as of 2026-12-23 (1 issue and 10 pull requests by the search API, against 4 and 14 on December 22).
 
 The December 23 late and December 24 commits add three unreleased commits past v2.0.156 (OpenScience benchmarks linking FrontierML, #1225, the Grok sign-in availability clarified in docs, #1211, and git never reading a file or branch name as a command option, #1226); the open counts restated at 13 issues and pull requests by the repository API as of 2026-12-25 (1 issue and 12 pull requests by the search API, against 1 and 10 on December 23).
+
+v2.0.157 then shipped that stretch: published 14:42 UTC December 25 on commit 643a1c4, its Core, Website, and Docs notes listing the December 20-25 lines from the dropdown-visibility fix (#1201) through the large-git-output read (#1232), with the recorded #1202 secret-scanner test fix and #1229 provider-credit naming outside the notes' list and nothing claimed about the package contents beyond them; the 2026-12-26 pushed_at reads as side-branch pushes (feat/sandbox-git-protection) beside comment and pull-request events, with main ending at the release commit; the open counts restated at 12 issues and pull requests by the repository API as of 2026-12-26 (1 issue and 11 pull requests by the search API, against 1 and 12 on December 25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=synthetic-sciences/openscience&type=date&theme=dark&legend=top-left" />
@@ -105,6 +107,7 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 
 - 2026-12-23 - Volatile re-verification: recorded the December 23 batch of five unreleased commits past v2.0.156 (the MCP plain-HTTP opt-in #1220, the Compute changes-file collapse and local-job count #1223, the fork's provider-cache reuse #1221, the sandbox double-mount fix #1222, and the skills placeholder-install removal with the SciPy CWT replacement #1219) and the open counts restated (11 by the repository API, 1 issue and 10 pull requests by the search API).
 - 2026-12-25 - Volatile re-verification: recorded the December 23 late and December 24 commits (the FrontierML benchmark link #1225, the Grok sign-in availability docs #1211, and the git file and branch names never read as command options #1226) as unreleased past v2.0.156, the push date moved to December 24, and the open counts restated (13 by the repository API, 1 issue and 12 pull requests by the search API, against 1 and 10 on December 23).
+- 2026-12-26 - Volatile re-verification: recorded v2.0.157 (published 14:42 UTC December 25 on commit 643a1c4) shipping the December 20-25 unreleased stretch with two recorded fixes outside its notes' list, the pushed_at read as side-branch traffic past the release commit, the open counts restated (12 by the repository API, 1 issue and 11 pull requests by the search API, against 1 and 12 on December 25), and the matrix Surface cell moved to v2.0.157.
 
 ## See also
 
