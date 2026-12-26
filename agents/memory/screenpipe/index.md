@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -27,7 +27,9 @@ The README has led with workflow discovery and off-platform automation since its
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-23 (app-v2.7.226 released 2026-12-22), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-26 (app-v2.7.228 released 2026-12-26), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+
+app-v2.7.228 (December 26, published after the December 23 pass read the train at app-v2.7.226 with 9 commits pending) ships that batch: the canonical v61 model for offline raw redaction (#8272), Windows browser screenshots restored under strict URL and included-window rules (#8274), and repeated macOS capture stalls prevented (#8276), with zero commits past the tag as of 2026-12-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=screenpipe/screenpipe&type=date&theme=dark&legend=top-left" />
@@ -144,6 +146,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-19 - Recorded app-v2.7.221 (December 18, published after the December 18 pass read the train at app-v2.7.220, the lead moved): the Windows unified installer bundles ScreenpipeUpdater and strips PE double-NULs #8254; 14 commits sit past the tag; the push date refreshed to 2026-12-19.
 - 2026-12-22 - Recorded app-v2.7.224 and app-v2.7.226 (both December 22, published after the December 19 pass read the train at app-v2.7.221, the lead moving, with no v2.7.222 or v2.7.223 release object published between): v2.7.224 reports raw-only frame health from the active capture session (#8253) and enforces `X-Explabs-Storage: none` on unconsented Experiential requests (#8255), and v2.7.226 adds the CLI opt-in for strict capture privacy (#8270), preserves raw-ledger continuity across upload protocol upgrades (#8271), and moves offline raw redaction onto the canonical v61 checkpoint; 2 commits sit past the tag (the CLI v0.4.62 preparation); the push date refreshed to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after app-v2.7.226; the pending batch extended to 9 commits past the tag (December 23: the Windows strict-worktrace fix merge #8274 and macOS capture gated during consent with vision stall detection rebased on unlock #8276); the push date refreshed to 2026-12-23.
+- 2026-12-26 - Volatile re-verification: recorded app-v2.7.228 (December 26, published after the December 23 pass read the train at app-v2.7.226 with 9 commits pending, the lead moved, shipping that batch): the canonical v61 model for offline raw redaction (#8272), Windows browser screenshots restored under strict URL and included-window rules (#8274), and repeated macOS capture stalls prevented (#8276); zero commits past the tag; the push date refreshed to 2026-12-26.
 
 ## See also
 

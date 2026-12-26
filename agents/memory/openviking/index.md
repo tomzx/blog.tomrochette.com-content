@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-23, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-23).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-26, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-26).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -59,6 +59,8 @@ OpenViking SuperAgent 0.5.8-final-preview (December 9) followed as the superagen
 v0.5.9 (December 14, PyPI in sync at 0.5.9 as of 2026-12-15) was the newest release until v0.5.10, shipping the December 14 batch recorded the day before and adding timestamp-version conditional writes (a file's millisecond `meta.timestamp_version` read with `with_meta=true` or `ov read --with-meta`, `expected_timestamp_version` re-checked inside the write lock on content write and batch_write with an HTTP 409 `timestamp_version_mismatch` on mismatch or missing file) and per-file index abstracts (`/api/v1/content/abstract` and `ov abstract` returning a file URI's own L2 abstract instead of falling back to the parent directory's `.abstract.md`, 404 when the file carries no L2 record); the default branch moved on after it (December 14 to 15, 23 commits past the tag): ragfs reads bounded to the requested byte range (#8698), ingest replay reconcile kept stable across commits (#8694), JWKS keys without the optional alg member kept (#8407), NAS directory listings controlled with `parallel_stat` (#9391), and the wait and observer interfaces' scope parameters removed with role-based isolation (#9396) among them.
 
 v0.5.10 (December 21, published after the December 19 pass read the train at v0.5.9 with 73 commits pending) lands the unified metadata store: `storage.meta_store` assembles the Account, Task/Work, Watch, and Compile stores over file, sqlite, http, mysql, and postgres backends, with a SQLite account store (`server.account_store.provider: sqlite` writing `_system/accounts.db` and a Base64 32-byte `params.encryption_key` guarding Watch private state, #9416), the File to SQLite migration tool, ROOT full backup and restore, the open-source MCP tool set trimmed with directory TTL removed, file sizes returned in retrieval results, and storage, gateway, parsing, and Compile fixes. The default branch moved on after it (December 22-to-23, 60 commits past the tag): compile unified around a planned, validated worker pipeline (#9679), the React public API streamlined with React 19 compatibility, an Understanding API docs page (#9727), user temp bucket day-bucket storage (#9681), 16-hex suffixes on temp directory URIs against concurrent collisions (#9722), and cached account clients invalidated on config changes (#9719), joined by the December 23 additions: pgvector async dense hot queries reduced to one SELECT (#9765), a CodeWiki skill (#9710), and a model provider catalog with icons in the docs (#9789).
+
+v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews) ships that recorded batch and the SuperAgent merge: the daemon and control plane moved into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 24 commits sit past the v0.6.0 tag (December 24-to-26) as of 2026-12-26.
 
 ## Strengths
 
@@ -149,6 +151,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-19 - Volatile re-verification: no release after v0.5.9; the pending batch extended to 73 commits past the tag (December 18: the MiniMax Code host adapter added to the agent-hook plugins #8980, rule compilation unified under the compile API #9514, and Understanding resource attribution bound to the account context #9569); the push date refreshed to 2026-12-19.
 - 2026-12-22 - Recorded v0.5.10 (December 21, published after the December 19 pass read the train at v0.5.9 with 73 commits pending, the lead moved): the unified metadata store (storage.meta_store assembling the Account, Task/Work, Watch, and Compile stores over file, sqlite, http, mysql, and postgres backends) with a SQLite account store (`server.account_store.provider: sqlite` writing `_system/accounts.db`, a Base64 32-byte `params.encryption_key` guarding Watch private state, #9416), the File to SQLite migration tool, ROOT full backup and restore, the open-source MCP tool set trimmed with directory TTL removed, file sizes returned in retrieval results, and storage, gateway, parsing, and Compile fixes; 45 commits sit past the tag (December 22: compile unified around a planned, validated worker pipeline #9679, the React public API streamlined with React 19 compatibility, the Understanding API docs page #9727, user temp bucket day-bucket storage #9681, 16-hex suffixes on temp directory URIs #9722, and cached account clients invalidated on config changes #9719); the push date refreshed to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after v0.5.10; the pending batch extended to 60 commits past the tag (December 23: pgvector async dense hot queries reduced to one SELECT #9765, a CodeWiki skill #9710, and a model provider catalog with icons in the docs #9789); the push date refreshed to 2026-12-23.
+- 2026-12-26 - Volatile re-verification: recorded v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews, the lead moved, shipping the recorded 60-commit batch): the SuperAgent daemon and control plane merged into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 24 commits sit past the v0.6.0 tag (December 24-to-26); the push date refreshed to 2026-12-26.
 
 ## See also
 

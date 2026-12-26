@@ -1,7 +1,7 @@
 ---
 title: BrainAPI
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, agent-memory, knowledge-graph, source-available]
 readability: 3
@@ -24,7 +24,7 @@ It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source pr
 ## Status
 
 **Real documentation surface and steady commits, with a thin public record.**
-561 stars as of 2026-12-18 on a repository created 2025-10-19 and pushed 2026-12-20, default branch main, license NOASSERTION by the GitHub detector (the BSL 1.1 text reads fine), push date re-checked 2026-12-22 (GitHub API).
+561 stars as of 2026-12-18 on a repository created 2025-10-19 and pushed 2026-12-25, default branch main, license NOASSERTION by the GitHub detector (the BSL 1.1 text reads fine), push date re-checked 2026-12-26 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Lumen-Labs/brainapi2&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,8 @@ It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source pr
 
 The public footprint is thin: the project's own Show HN ("BrainAPI's event-centric graph from any data with four-stage pipeline", June 2026) sat at 2 points with 0 comments as of 2026-12-18, and I found no independent writeup or benchmark coverage, so the 561 stars rest on the docs site and directory placement, the category's stars-ahead-of-discussion pattern at its most closed.
 
-The default branch moved on after the creation record (December 20, 62 commits past the v2.22.0 tag of November 25): a Cohere embeddings client (#227) with contract tests across every embedding client (#249), recall passage fallback grounded with numeric evidence guarded by slot (#203), and graph-consolidation logging replacing debug prints (#248).
+v2.23.10 (December 23) shipped the recorded December 20 batch and everything else the branch had accumulated since v2.22.0: the release body names source sync and scheduled re-crawl, much stronger conflict detection, grounded recall with no-match filtering, staged batch ingestion, new embeddings providers (the Cohere client #227 among them), and the contributor launch docs, and it is the only release object after v2.22.0.
+The default branch moved on after it (30 commits past the v2.23.10 tag, December 23 to 25): URL ingestion gained a sync mode (#253) that re-imports only new or changed sections and holds unusually large changes for approval, agents check existing memory before saving new facts (#258), evidence search gained bounded PostgreSQL excerpts with reranking by full passage and question intent (#264, #265), MCP correction is blocked from changing verified facts (#260), and the graph refreshes when stored rows change rather than when their number does (#267).
 
 ## Strengths
 
@@ -68,6 +69,7 @@ Not for anyone who needs an open license in production before 2030, published be
 
 - 2026-12-18 - Created from the TeleAI source's 2026-12-18 additions (BrainAPI added to the Closed-Source products section), with the thin 2-point Show HN footprint recorded as the critical signal and the BSL 1.1 terms read from the LICENSE file.
 - 2026-12-22 - Volatile re-verification: no release after v2.22.0; recorded the default branch's December 20 movement (62 commits now sit past the v2.22.0 tag of November 25): a Cohere embeddings client (#227) with contract tests across every embedding client (#249), recall passage fallback grounded with numeric evidence guarded by slot (#203), and graph-consolidation logging replacing debug prints (#248); the push date re-check refreshed to 2026-12-20.
+- 2026-12-26 - Volatile re-verification: recorded v2.23.10 (December 23), the release object that shipped the recorded December 20 batch and the rest of the branch since v2.22.0; the pending batch moved to 30 commits past the v2.23.10 tag (December 23 to 25: sync-mode URL ingestion #253, agent ingestion checking existing memory before saving #258, bounded PostgreSQL evidence search with passage-intent reranking #264 and #265, verified facts blocked from MCP correction #260, graph freshness keyed to row changes #267); the push date re-check refreshed to 2026-12-25.
 
 ## See also
 

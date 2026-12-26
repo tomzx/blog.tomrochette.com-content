@@ -1,7 +1,7 @@
 ---
 title: Basic Memory
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, mcp, knowledge-base, markdown]
 readability: 3
@@ -26,7 +26,7 @@ The cloud adds cross-device sync, browser and mobile access, and shared workspac
 ## Status
 
 **Active and mid-scale, with a thin public-discussion footprint.**
-4,237 stars with the repository pushed 2026-12-22, created 2024-12-02, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-22).
+4,237 stars with the repository pushed 2026-12-25, created 2024-12-02, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-26).
 
 The default branch moved on after the November 26 addition (November 27 to 29, unreleased, v1.1.0 since December 6 the latest release with PyPI in sync at 1.1.0): a host-verified person can unlock a locked note, indexing resolves only the links a note write can affect, sync forgets an entity checksum when its index ends superseded and marks refused promotions as external changes, and search timeouts answer with a bounded 504 that records the vector scan plan.
 
@@ -59,6 +59,8 @@ The pending train extended (December 14 to 15, unreleased): the four December 14
 
 The pending train extended (December 16 to 21, unreleased, PyPI still at 1.1.0, 140 commits past the v1.1.0 tag): the December 16-to-17 additions already recorded (picoschema enforced on writes when a schema opts in #2390, the 1.0 bm_* tool contract exposed in OpenClaw #2382, and heading anchors resolved in bm_read and note wikilinks #2386, with the skills document-enrichment guidance and its opt-in eval #2389), the December 18 wave (multilingual hybrid hits ranked by local passage overlap #2399, staged Jev decisions opt-in for hybrid search #2408, recall benchmarks on fixed candidates #2407 and multilingual lexical recall #2396, a note's vector chunk writes serialized under an entity advisory lock #2404, NUL bytes stripped before Postgres text writes #2403, oversized wikilink targets kept from aborting relation persistence #2402, ordered-phrase retries on empty unspaced text searches #2397, insert_after_section inserting after the section body #2409, and the graph no longer eager-loaded on project-root listings #2401), and the December 21 additions (MCP path and directory aliases with natural-language since windows normalized #2416, and server instructions tightened with the non-assertion guidance moved to bm_observations #2415).
 
+The pending train extended again (December 22 to 23, unreleased, PyPI still at 1.1.0, 145 commits past the tag): each batch file projects to search once with extra writes cut (#2418), links with display text report relations_pending (#2422), tests keep away from the developer's config and tokens (#2423), bm_man discovery lists only the tools a client can see (#2427), and unsafe permalinks are skipped without blocking the project (#2428).
+
 ## Strengths
 
 - **Plain markdown on your disk is the canonical store**, so exit is git and the human side already has a mature editor in Obsidian.
@@ -77,7 +79,7 @@ The pending train extended (December 16 to 21, unreleased, PyPI still at 1.1.0, 
 ## Pricing
 
 Local server: free, AGPL-3.0, all data on your disk.
-Cloud: $19/month per workspace (2 members, 1,900 usage credits included, 7-day trial), as of 2026-12-03.
+Cloud: $19/month per workspace (2 members, 1,900 usage credits included, 7-day trial), as of 2026-12-26.
 Pro: $99/month (5 members, 9,900 credits, scoped API keys).
 Business: $249/month (25 members, 24,900 credits, audit logs, granular permissions), with SSO and HIPAA BAA as paid add-ons.
 Usage credits cost $0.01 each and pay for your model calls, the web app, and Basic Memory's agents; members cost nothing extra up to the plan's limit.
@@ -136,6 +138,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-12-17 - Volatile re-verification: no release after v1.1.0; the pending train extended to 127 commits past the tag (December 16-to-17: Picoschema enforced on writes when a schema opts in #2390, the 1.0 bm_* tool contract exposed in OpenClaw #2382, and heading anchors resolved in bm_read and note wikilinks #2386); the push date refreshed to 2026-12-17.
 - 2026-12-18 - Volatile re-verification: no release after v1.1.0 (PyPI in sync at 1.1.0); the pending train extended to 128 commits past the tag (the December 17-to-18 addition: the skills document-enrichment guidance with an opt-in eval #2389); the push date refreshed to 2026-12-18.
 - 2026-12-22 - Volatile re-verification: no release after v1.1.0; the pending train extended to 140 commits past the tag (December 18: multilingual hybrid hits ranked by local passage overlap #2399 with staged Jev decisions opt-in for hybrid search #2408, a note's vector chunk writes serialized under an entity advisory lock #2404, NUL bytes stripped before Postgres text writes #2403, oversized wikilink targets kept from aborting relation persistence #2402, ordered-phrase retries on empty unspaced text searches #2397, insert_after_section inserting after the section body #2409, and the graph no longer eager-loaded on project-root listings #2401; December 21: MCP path and directory aliases with natural-language since windows normalized #2416, and server instructions tightened with the non-assertion guidance moved to bm_observations #2415); the push date refreshed to 2026-12-22.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the product site and its pricing page, the PyPI JSON endpoint, and both HN items), and the pricing page re-read unchanged (Cloud $19/mo, Pro $99/mo, Business $249/mo per workspace, as of 2026-12-26); the pending train extended to 145 commits past the v1.1.0 tag (December 22-to-23: per-batch search projection #2418, relations_pending for display-text links #2422, config-and-token isolation in tests #2423, bm_man discovery limited to visible tools #2427, and unsafe permalinks skipped without blocking the project #2428), PyPI still in sync at 1.1.0 with no release after v1.1.0; the push date refreshed to 2026-12-25.
 
 ## See also
 
