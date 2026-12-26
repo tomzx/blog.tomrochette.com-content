@@ -1,7 +1,7 @@
 ---
 title: beads
 created: 2026-08-27
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, open-source, byok]
 readability: 3
@@ -25,7 +25,7 @@ It lives in the gastownhall organization (renamed from steveyegge, the old name 
 ## Status
 
 Active and moving fast.
-As of 2026-12-22: 27,853 stars (as of 2026-10-14), 2,001 forks, 1,928 open issues and pull requests (1,097 issues by the search API), created 2025-10-12, pushed_at 2026-12-22 with main's newest commit still 2026-12-18, latest stable release v1.4.2 on 2026-12-21 (v1.4.1 the same day, after its own rc.1 through rc.3 train of 2026-12-18 to 12-20), after the v1.3.3 and v1.3.4 pair of 2026-11-03 and 2026-11-04 (the security and data-loss fix release whose post-release known issue, `.beads/.env`'s `GT_ROOT` key dropped by a new env allowlist, v1.3.4 restored one day later), the v1.4.0 release-candidate train begun after it (rc.1 2026-11-12 through rc.4 2026-11-20, binary swaps after rc.1 with no new migration), and 71,011 npm downloads over the trailing month to 2026-12-18.
+As of 2026-12-26: 27,853 stars (as of 2026-10-14), 2,012 forks, 1,965 open issues and pull requests (1,119 issues by the search API), created 2025-10-12, pushed_at reading 2026-12-25 off main with main's newest commit still 2026-12-18, latest stable release v1.4.2 on 2026-12-21 (v1.4.1 the same day, after its own rc.1 through rc.3 train of 2026-12-18 to 12-20), after the v1.3.3 and v1.3.4 pair of 2026-11-03 and 2026-11-04 (the security and data-loss fix release whose post-release known issue, `.beads/.env`'s `GT_ROOT` key dropped by a new env allowlist, v1.3.4 restored one day later), the v1.4.0 release-candidate train begun after it (rc.1 2026-11-12 through rc.4 2026-11-20, binary swaps after rc.1 with no new migration), and 82,206 npm downloads over the trailing month to 2026-12-25.
 The v1.4.0 candidates carry a one-way schema migration (store moved to schema v74; bd 1.3.x and older refuse the database afterwards, so the release notes say to back up first), require Dolt server and CLI 2.6.0 or newer, and rc.2 fixes a 1.4.0 regression where `bd github sync` clobbered local label edits alongside a fix for server-mode pulls writing the remote URL, token included, into merge commits.
 v1.4.0 shipped on 2026-12-10 as the first stable of the 1.4 line, the rc.4 code with only the version stamp changed: the release notes direct Gas City 1.5.2 or newer before the upgrade and `BD_ALLOW_MIGRATE` and `BD_ALLOW_REMOTE_MIGRATE` unset wherever bd runs, since with either set the first 1.4.0 command can migrate a store without asking.
 v1.4.1 shipped 2026-12-21 after its own rc.1 through rc.3 train (2026-12-18 to 12-20), and v1.4.2 followed the same day as a patch on 1.4.1 carrying three HTTP-transport fixes for `bd connect` workspaces, with a behaviour change scripts must check: a multi-id `bd dep list` over `bd connect` now exits 1 with an error object when a request fails instead of printing a silently incomplete list with exit 0. The 1.4.x stable line sits on its own release branch with the compare's merge base at 2026-11-11, so the v1.4.1 and v1.4.2 tags carry none of main's block and main's unreleased work stays unreleased.
@@ -111,6 +111,7 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 - 2026-12-18 - Raised main's unreleased count since v1.4.0 to 78 commits (a 2026-12-18 docs update carrying the CLI reference, the first workflow, and the 1.4.0 upgrade guide, with the push landing on main) and refreshed counts (2,001 forks, 1,910 open issues and pull requests, 1,093 issues by the search API, pushed 2026-12-18 on main, 68,386 npm downloads over the trailing month to 2026-12-17); v1.4.0 still the newest stable release.
 - 2026-12-19 - Refreshed counts (1,903 open issues and pull requests, 1,092 issues by the search API, pushed_at reading 2026-12-19 off main with main's newest commit still 2026-12-18 and the 78-commit unreleased count unchanged, 71,011 npm downloads over the trailing month to 2026-12-18); v1.4.0 still the newest stable release.
 - 2026-12-22 - Recorded the v1.4.1 and v1.4.2 pair (both 2026-12-21, after the v1.4.1-rc.1 through rc.3 train of 2026-12-18 to 12-20: v1.4.2 a patch on 1.4.1 with three HTTP-transport fixes for `bd connect` workspaces and the multi-id `bd dep list` behaviour change to an error exit) with the 1.4.x stable line read as its own release branch (compare merge base 2026-11-11) leaving main's 78-commit block unreleased, main's newest commit still 2026-12-18, and pushed_at reading 2026-12-22 off main; refreshed counts (1,928 open issues and pull requests, 1,097 issues by the search API); v1.4.2 now the newest stable release.
+- 2026-12-26 - Refreshed counts (2,012 forks, 1,965 open issues and pull requests, 1,119 issues by the search API, pushed_at reading 2026-12-25 off main with main's newest commit still 2026-12-18 and the 78-commit unreleased count unchanged, 82,206 npm downloads over the trailing month to 2026-12-25); v1.4.2 still the newest stable release.
 
 ## See also
 
@@ -122,10 +123,10 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 ## References
 
 - https://github.com/gastownhall/beads - README: commands, Dolt modes, setup, git-free usage
-- https://api.github.com/repos/gastownhall/beads - stars, forks, push dates, MIT license as of 2026-12-19
+- https://api.github.com/repos/gastownhall/beads - stars, forks, push dates, MIT license as of 2026-12-26
 - https://api.github.com/repos/gastownhall/beads/releases - v1.4.0 (2026-12-10, re-fetched 2026-12-11) after the rc train (rc.1 2026-11-12 through rc.4 2026-11-20): the one-way migration, the Gas City 1.5.2 prerequisite, and the migrate-variable cautions
 - https://api.github.com/repos/gastownhall/beads/compare/v1.4.0...HEAD - the inflated ahead count (144 against a merge base of 2026-11-10) that the dated commit list supersedes
 - https://beads.gascity.com/ - official documentation site
 - https://github.com/Dicklesworthstone/beads_rust - the community Rust port freezing classic beads, and the Gas Town evolution note
 - https://news.ycombinator.com/item?id=46487580 - the 84-point replacement thread, the critical source
-- https://api.npmjs.org/downloads/point/2026-11-18:2026-12-18/@beads/bd - 71,011 downloads over the trailing month to 2026-12-18
+- https://api.npmjs.org/downloads/point/2026-11-26:2026-12-25/@beads/bd - 82,206 downloads over the trailing month to 2026-12-25

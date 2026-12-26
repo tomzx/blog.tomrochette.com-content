@@ -1,7 +1,7 @@
 ---
 title: Kata
 created: 2026-10-11
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, local-first, cli, mcp, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Kenn Software LLC maintains it under MIT, with documentation at katatracker.com.
 ## Status
 
 Active and on a steady release cadence.
-As of 2026-12-23: 464 stars (as of 2026-10-14), 67 forks, 234 open issues and pull requests (130 issues by the search API), created 2026-04-30, pushed 2026-12-23 on main, latest release v0.28.0 on 2026-12-23, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
+As of 2026-12-26: 464 stars (as of 2026-10-14), 71 forks, 524 open issues and pull requests (463 issues by the search API), created 2026-04-30, pushed 2026-12-26 on main, latest release v0.28.0 on 2026-12-23, with backward compatibility promised since v0.14.0 (v0.19.0's command rename is the declared exception).
 v0.24.0 (2026-11-27) got hub changes to direct spokes in milliseconds through held event watches instead of waits of up to 30 seconds, let a replica that joined through a credential provider switch between read_only and collaborate by editing its intent, kept a catalog daemon's bearer token in an owner-only token file, linked issues across projects that share an audience, and reworked the web UI: a resizable sidebar replacing the desktop top bar with the theme choice in Settings, the task list kept in view beside the open task with column sorting and resizing, a task edited in its own view with a Won't do completion, and a project pick in the New task dialog.
 v0.25.0 (2026-12-07) shipped the block the changelog had carried as an unreleased 0.25.0 section since 2026-12-04, the tag landing two days after the 2026-12-05 read that found no tag: members choose which company cron jobs their own adapters execute (spoke and relay daemons defaulting to `none`, an upgrade requirement for operators who run jobs locally), cron schedule presets in the TUI job form, one batched read of every active project's aliases on daemon API 0.77.0 or newer, and `kata notify --no-replace` and `--clear --if-from <actor>` for requests a recipient still holds.
 The release notes also list attachments listed, added, saved, and unlinked in `kata tui` with Docbank configured, the daemon's project search from the TUI search bar, `[tui] limit` in `config.toml`, attention requests and replies for assistants that only speak MCP, `kata delete --reason`, search by meaning through a shared embedding server, and hub errors read by code in `kata federation status`.
@@ -117,6 +117,7 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - 2026-12-19 - Re-derived the unreleased count past v0.27.0 from the dated commit list at 71 (the previous 48 had missed nine 2026-12-17 commits) and recorded the joined work (ready-issue priority sorting, the kata wait cancellation exit code, the read-only kata brief handoff packet, Logbook paging, full-width PostgreSQL embeddings, Docbank configuration in daemon health, warm Delegated and Today visits, SQLite reads kept available under a full writer pool, and cron filtering and transcripts) and refreshed counts (67 forks, 110 open issues and pull requests, 61 issues by the search API, pushed 2026-12-19 on main); v0.27.0 still the newest release.
 - 2026-12-22 - Raised the unreleased count past v0.27.0 to 85 commits (the 2026-12-20 to 12-22 wave: project_not_initialized naming the init project, standalone copies keeping timed claims through import, federation request signing reported optional when off, claim violations indexed for federation status on long histories, parse5 8.1.1, the read-only access level for shared identity-mode daemon tokens, and bridge-connect moves for direct spokes with cross-project links) and refreshed counts (135 open issues and pull requests, 92 issues by the search API, pushed 2026-12-22 on main); v0.27.0 still the newest release.
 - 2026-12-23 - Recorded v0.28.0 (2026-12-23: the 85-commit block shipped, led by `kata agent setup --mcp` registering the MCP server for Claude Code and Codex, the create-time duplicate-check tuning, the kata_notify if_from and no_replace MCP guards, the Docbank configuration mode in health, include_descendants snapshot reads, read-only tokens on the one-way Schema 64, and kata brief handoffs to agents with no chat history) with the unreleased paragraph reframed as shipped and main sitting level with the tag; refreshed counts (234 open issues and pull requests, 130 issues by the search API, pushed 2026-12-23 on main); v0.28.0 now the newest release.
+- 2026-12-26 - Raised main's unreleased count past v0.28.0 to 249 commits dated 2026-12-23 to 12-26 (a PR-merge wave: task edits allowed while the list reloads, task-picker words matched in any order, tasks found by pasted full ID and by label in any case, large moves, merges, purges, and Beads imports finishing, TUI task lists loading without descriptions, a Postgres hub-conversion doc, and an MCP loopback URL advertised for wildcard listeners, among dependency digest bumps) and refreshed counts (71 forks, 524 open issues and pull requests, 463 issues by the search API, pushed 2026-12-26 on main); v0.28.0 still the newest release.
 
 ## See also
 
@@ -132,6 +133,6 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - https://raw.githubusercontent.com/kenn-io/kata/main/docs/changelog.md - release history: v0.20.0 (2026-10-23) and v0.19.0 (2026-10-17) with their upgrade notes, and the unreleased block last edited 2026-12-01, re-fetched 2026-12-02
 - https://api.github.com/repos/kenn-io/kata/releases/tags/v0.19.0 - the v0.19.0 notes: sync targets, federation sharing, claims with TTL, MCP tools, upgrade requirements
 - https://raw.githubusercontent.com/kenn-io/kata/main/docs/workflows/agents.md - the agent contract, the 18-harness hook coverage table, teammate and inbox workflows, MCP setup
-- https://api.github.com/repos/kenn-io/kata - stars, forks, dates, MIT license as of 2026-12-19
-- https://api.github.com/repos/kenn-io/kata/releases - v0.28.0 (2026-12-23) newest, re-fetched 2026-12-23, after v0.27.0 (2026-12-14) and v0.26.0 (2026-12-08), after v0.25.0 (2026-12-07), v0.24.0 (2026-11-27), v0.23.0 (2026-11-09), v0.22.0 (2026-11-05), and v0.21.0 (2026-11-04)
+- https://api.github.com/repos/kenn-io/kata - stars, forks, dates, MIT license as of 2026-12-26
+- https://api.github.com/repos/kenn-io/kata/releases - v0.28.0 (2026-12-23) newest, re-fetched 2026-12-26, after v0.27.0 (2026-12-14) and v0.26.0 (2026-12-08), after v0.25.0 (2026-12-07), v0.24.0 (2026-11-27), v0.23.0 (2026-11-09), v0.22.0 (2026-11-05), and v0.21.0 (2026-11-04)
 - https://hn.algolia.com/api/v1/search?query=katatracker&tags=story - zero story hits as of 2026-10-25, the missing HN footprint
