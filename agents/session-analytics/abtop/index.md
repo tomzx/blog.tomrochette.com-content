@@ -1,9 +1,9 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, token-usage, terminal, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
 audience_notes: >
   Engineers who run Claude Code, Codex CLI, or OpenCode in several terminals and want one read-only terminal panel for tokens, context fill, and rate limits.
@@ -27,7 +27,7 @@ It installs through a release script or `cargo install abtop`, and Tae Hwan Jung
 
 **Quiet since its last release: v0.5.5 landed 2026-09-14 and main's newest commit is the same day.**
 3,902 stars (the dated baseline), 353 forks, 25 open issues, and 30 contributors counting anonymous ones, re-read 2026-12-13.
-The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 3,164 crates.io downloads as of 2026-12-13.
+The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 606 crates.io downloads in the rolling 90-day window as of 2026-12-26 (the September launch days still rolling out of that window).
 v0.5.5's release notes are install instructions only (the shell and PowerShell installers and the release binaries), with no changelog in the body.
 
 <picture>
@@ -49,7 +49,7 @@ The feature table and the read-only claim are the project's own word.
 ## Cautions
 
 - It is a view of the present, with no history, search, or export described, so it cannot tell you what a session cost last week.
-- The project has been quiet since 2026-09-14, with 25 open issues at this pass and no commit in nearly twelve weeks, so read it as stable or stalled depending on whether v0.5.5 works for you.
+- The project has been quiet since 2026-09-14, with 26 open issues at this pass and no commit in over fourteen weeks, so read it as stable or stalled depending on whether v0.5.5 works for you.
 - Coverage is uneven by agent: OpenCode sessions show no context fill, current task, or rate limit, and Codex CLI shows no sub-agents.
 - OpenCode monitoring on Linux depends on a system `sqlite3`, an easy miss.
 - No independent coverage: I found no review or thread outside the repository, so the feature table is untested in public.
@@ -77,6 +77,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest of 19 crates, 30 contributors counting anonymous ones), forks 353 to 352, open issues 25 to 44 on the repos endpoint with the issues-only search reading 26 beside 18 open pull requests (the difference open pull requests per the count ruling), crates.io downloads refreshed 3,164 to 3,193, and the empty Hacker News footprint unchanged.
 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 352 to 354, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 44 (18 open pull requests), crates.io downloads refreshed 3,193 to 624 in the rolling 90-day window (the September launch spike rolling out of the window rather than a real fall, the window now starting 2026-09-24), and the empty Hacker News footprint unchanged.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks and the issues-only open-issue count unchanged at 354 and 26 with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 624 to 606 (the window now starting 2026-09-27, the launch spike still rolling out), and the empty Hacker News footprint unchanged.
 
 ## See also
 

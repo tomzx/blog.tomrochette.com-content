@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
 
 ## Status
 
-Young: 3,971 stars (the dated baseline), 317 forks, 54 open issues, created 2026-02-07, pushed 2026-12-19, as of 2026-12-20.
+Young: 3,971 stars (the dated baseline), 318 forks, 34 open issues, created 2026-02-07, pushed 2026-12-19, as of 2026-12-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.5.0 (2026-05-13) and no default-branch commit after the two pull requests merged 2026-11-28; the docs site's structured-data offer still $0; forks 318 to 317, open issues 57 to 55.
 - 2026-12-18 - Rotation re-verification (owed from the 2026-12-17 sibling-count sweep): every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no release after v0.5.0, forks and open issues unchanged at 317 and 55); the Compared-to agentsview figure moved from 60-plus formats to the current 75 listed session sources.
 - 2026-12-20 - Recorded v0.6.0 (2026-12-19, published 08:46 UTC after the morning pass: session reading gaining copied tool results and intermediate assistant messages straight from the transcript, AI response groups staying expanded when opening a session or following live output, subagent following extended to the newer `Agent` tool beside older `Task` calls, optional local retention for desktop session copies, RPM builds on Ubuntu 24.04, and the Docker config persistence fix); open issues 55 to 54, forks unchanged at 317, the pushed date moved to 2026-12-19.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the two chart URLs answered 403 in the batch and 200 on solo retry, the known transient); the release line still at v0.6.0 (2026-12-19) read from the per_page=100 releases feed, the pushed date unchanged; forks 317 to 318, open issues 54 to 34 through the issues-only search with the repos endpoint reading 55, the difference 21 open pull requests per the count ruling.
 
 ## See also
 

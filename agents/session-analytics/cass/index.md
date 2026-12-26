@@ -1,9 +1,9 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, terminal, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
 audience_notes: >
   Engineers whose coding-agent sessions are spread across many harnesses and who want one search box over all of them, callable by their next agent session as well as by hand.
@@ -86,6 +86,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-22 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-22 (a single session's vectors refreshed without holding every vector in RAM, cass's own metadata kept out of a website export, masked text shown as stored, a truncated live session stored once, interrupted index runs recovered and a publish stopped between renames kept safe, renamed Pi and OMP session folders stored once, empty Pi and OMP sessions accepted, resumed Claude Code sessions indexed without a flag, and compressed Codex rollouts reconciled); open issues 30 to 26 through the issues-only search with the repos endpoint agreeing at 26, forks 161 to 163, the pushed date moved to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-23 (Craft Agents sessions indexed #571 and DeepSeek Harness sessions indexed #569 as new connectors unreleased, the MiniMax Code connector work recorded in the beads ledger, stored messages brought up to the redaction policy, `cass pack` reporting credentials search has already masked, one session's semantic vectors refreshed without every vector in RAM, `CASS_PARALLEL_SEARCH` controlling the vector search, unchanged vectors kept after an edit, ordinary text kept in unreadable JSON, and index, health, watch, and raw-mirror fixes); open issues 26 to 25 through the issues-only search with the repos endpoint agreeing beside no open pull requests, forks unchanged at 163, the pushed date moved to 2026-12-23.
 - 2026-12-25 - Volatile re-verification: no release after v0.12.0 with the unreleased wave extending through 2026-12-25 (the no-op content audit filed with its 0.12 upgrade result recorded, the search-index catch-up fix, the rebuild-only auto-refresh bug filed and claimed, the raw-mirror and masking follow-up beads closed, and the Bonsai, export-path-entropy, and Alma and Maka connector beads claimed); open issues 25 to 24 through the issues-only search with the repos endpoint agreeing beside no open pull requests, forks 163 to 162, the pushed date moved to 2026-12-25.
+- 2026-12-26 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-26 (a refused session's prefix naming its tool rather than always Codex, redaction accepting the marks older builds stored while keeping prose after a credential, #622, a unit test's checkpoint deadline failing that test instead of the whole run, one search-index catch-up no longer counted as a failed background run, the rebuild-only auto-refresh bug's test states completed, the T3 Code bead closed per the maintainer's #575 decision, and the Bonsai durable-stores bead claimed); open issues 24 to 25 through the issues-only search with the repos endpoint reading 26 beside one open pull request, forks 162 to 163, the pushed date moved to 2026-12-26.
 
 ## See also
 

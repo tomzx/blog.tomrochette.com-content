@@ -1,9 +1,9 @@
 ---
 title: Agent Flow
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, visualization, coding-agents, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
 audience_notes: >
   Engineers who want to watch one Claude Code or Codex session from the outside, as a graph of decisions, tool calls, and sub-agents, while it runs.
@@ -25,8 +25,8 @@ The author built it while developing Antics, an AI-driven game creation platform
 ## Status
 
 **Active through November, shipping again in December: created 2026-03-21, at v0.9.7 on 2026-12-16, with main's newest commit the release day.**
-1,834 stars (the dated baseline), 227 forks, 6 open issues, and 10 contributors, re-read 2026-12-16.
-The npm package counts 13 versions since 2026-03-27, and the VS Code Marketplace lists 4,353 installs as of 2026-12-13 (3 ratings as of 2026-12-05).
+1,834 stars (the dated baseline), 226 forks, 6 open issues, and 10 contributors, re-read 2026-12-26.
+The npm package counts 13 versions since 2026-03-27, and the VS Code Marketplace lists 4,508 installs as of 2026-12-26 (3 ratings as of 2026-12-05).
 v0.9.6 fixes a collapse in the graph: parallel calls to the same tool were matched by agent and tool name and merged into one node, so several `Read` calls starting together showed only the first file, until tool call events began carrying the call's id.
 v0.9.7 (2026-12-16) gives sessions that only reach Agent Flow through hooks their own tab, ending on SessionEnd and staying listed when the panel reopens, with the transcript found later taking the tab over and the standalone `npx agent-flow-app` build the same behavior.
 
@@ -79,6 +79,7 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 - 2026-12-17 - Recorded v0.9.7 (2026-12-16, published 14:41 UTC after the morning pass, missed by the 12-16 pass reading the pushed signal alone: hook-only sessions get their own tab, #113 and #116, ending on SessionEnd and staying listed when the panel reopens, with the transcript found later taking the tab over, the standalone `npx agent-flow-app` build the same behavior, and the npm package now shipping its README); forks unchanged at 227, the issues-only count unchanged at 6, the pushed date moved to 2026-12-16.
 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-16; forks 227 to 225, the issues-only count unchanged at 6.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and the pushed date unchanged at 2026-12-16; forks 225 to 226, the issues-only count unchanged at 6 with the repos endpoint reading 18, and the Marketplace listing refreshed 4,353 to 4,508 installs.
 
 ## See also
 

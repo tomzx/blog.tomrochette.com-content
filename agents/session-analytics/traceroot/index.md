@@ -1,7 +1,7 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Deployment is traceroot Cloud or a self-hosted instance through docker-compose, 
 
 ## Status
 
-Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 559 forks, and 602 open issues beside 721 open pull requests as of 2026-12-25, with the repos endpoint's 1,323 being the sum of the two, pushed 2026-12-25, latest release v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
+Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 570 forks, and 608 open issues beside 747 open pull requests as of 2026-12-26, with the repos endpoint's 1,355 being the sum of the two, pushed 2026-12-26, latest release v1.3.19 on 2026-12-26 after v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&theme=dark&legend=top-left" />
@@ -80,6 +80,7 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-22 - Volatile re-verification: no release after v1.3.18 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-22 (BYOK runs priced from the catalogue row's rates, the hidden Bedrock Base URL kept out of saves and tests, the semver range parsing hardened, and claude-sonnet-5-6 and claude-opus-5-6 pricing rows added); forks 528 to 542, open issues 554 to 578 beside open pull requests 648 to 699 (the repos endpoint's 1,277 the sum of the two), the pushed date moved to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after v1.3.18 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-22, the 2026-12-23 push landing outside the default branch; forks 542 to 546, open issues 578 to 599 beside open pull requests 699 to 730 (the repos endpoint's 1,329 the sum of the two), the pushed date moved to 2026-12-23.
 - 2026-12-25 - Volatile re-verification: no release after v1.3.18 with the wave landing unreleased through 2026-12-25 (eval run cost totals and the eval run page's error fixes, the eval result scorer colored by outcome, the eval run summary carrying LLM metrics, the eval result gaining token metrics, and compare's save-new-case fixed, beside worker scheduling and frontend parser dependency upgrades); open issues 599 to 602 beside open pull requests 730 to 721 with the repos endpoint's 1,323 the sum of the two, forks 546 to 559, the pushed date moved to 2026-12-25.
+- 2026-12-26 - Recorded v1.3.19 (published 2026-12-26 05:54 UTC after the morning pass: the evaluation comparison page shipping the compare cluster the 12-25 bullet carried unreleased, two or more runs lining up by case or by shared input across datasets with a case opening in the trace viewer against the baseline, each evaluation result storing the task's tokens, LLM calls, and model time with the public run read returning those means plus a usage block, email verification required before email sign-in when verification mail is configured, and the public SQL views checking the project in the API-issued query id) with the unreleased wave growing through 2026-12-26 (the onboarding setup command pinned to CLI 0.12.0, AccessKey lastUseTime writes debounced on key validation, #1352, a long AND chain scoped without recursing, #4224, future-dated traces and spans deleted once they outlive the TTL, #4288, a user-set task span kind kept from marking a trace as an evaluation, #4349, and worker scheduling and frontend parser dependency upgrades); forks 559 to 570, open issues 602 to 608 beside open pull requests 721 to 747 with the repos endpoint's 1,355 the sum of the two, the pushed date moved to 2026-12-26.
 
 ## See also
 
