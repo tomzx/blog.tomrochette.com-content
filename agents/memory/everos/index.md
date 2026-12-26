@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -28,7 +28,7 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 ## Status
 
 **Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-23 (the default branch moved November 30 to December 23 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-23).
+13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-25 (the default branch moved November 30 to December 25 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-26).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
@@ -52,6 +52,8 @@ I found no Hacker News thread through 2026-10-09 searches, so the 13k stars rest
 The pending December 7 batch (unreleased as of 2026-12-07, no release after v1.8.0): unfinished memcell extraction resumed (#668), the system database private on POSIX (#670), and Hangul tokens kept with character bigrams (#657).
 
 The pending batch extended again (December 19 to 23, no release after v1.8.0, 130 commits past the tag): an NVIDIA NeMo Relay memory worker plugin (#830) matching the Relay 1.0 CLI install and headers (#831), the MCP server reporting queued memory flushes as pending (#810), requiring the user turn for personal memory saves (#782), rejecting unconfirmed memory API responses (#783), and honoring the requested agent memory kind during recall (#781), Hermes server env and active profile isolation (#792), and benchmark tables linking their sources (#829), beside the README's unified hero and 10-language translation wave recorded December 20 and the December 23 additions: cascade honoring the caller's scan and maintenance intervals (#767), README curl-quoting fixes with NeMo Relay release setup docs (#847), and skill lineage refreshed after source case edits (#842).
+
+The plugin train published its release objects beside the frozen product line (no product release after v1.8.0, PyPI in sync at 1.8.0 as of 2026-12-26): nemo-relay-v0.1.0 (December 22), the NeMo Relay worker's first cut (the official Python gRPC worker bundle for NeMo Relay 1.x), and dsh-plugin-v0.2.0 (December 24), the DeepSeek Harness plugin's prebuilt npm tarball cut. The pending batch extended to 146 commits past the tag (December 23-to-26: a Python SDK with `wrap_openai` and add, search, and status CLI commands (#883), a built-in `/mcp` HTTP endpoint exposing the server with agent skills (#886), OME queued runs recovered after a restart (#874), MCP gateway writes guarded against unconfirmed retries (#871), Codex function calls and results retained in captured turns (#865), a turn whose text was cut inside an emoji kept whole (#872) with new captures staying pending after a late flush (#864), and Antigravity using serverUrl with MCP Registry CI added (#869)).
 
 ## Strengths
 
@@ -115,6 +117,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-20 - Volatile re-verification: no product release after v1.8.0; the pending batch extended to 85 commits past the tag (December 19-to-20: 10-language README translations added #776 with localized READMEs pointed at the in-repo plugins #790, official EverOS plugins consolidated #777, and the README leading with day-one multi-agent onboarding #797 beside the 30-plus agent and plugin ecosystem showcase #796 and WebP media compression #795); the push date refreshed to 2026-12-20.
 - 2026-12-22 - Volatile re-verification: no release after v1.8.0; the pending batch extended to 96 commits past the tag (December 21-to-22: an NVIDIA NeMo Relay memory worker plugin #830 matching the Relay 1.0 CLI install and headers #831, the MCP server reporting queued memory flushes as pending #810, requiring the user turn for personal memory saves #782, rejecting unconfirmed memory API responses #783, and honoring the requested agent memory kind during recall #781, Hermes server env and active profile isolation #792, and benchmark tables linking their sources #829); the push date refreshed to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after v1.8.0; the pending batch extended to 130 commits past the tag (December 23: cascade honoring the caller's scan and maintenance intervals #767, README curl quoting fixed with NeMo Relay release setup docs #847, and skill lineage refreshed after source case edits #842); the push date refreshed to 2026-12-23.
+- 2026-12-26 - Volatile re-verification: recorded the plugin-train release objects (nemo-relay-v0.1.0, December 22, the NeMo Relay worker's first cut, and dsh-plugin-v0.2.0, December 24), no product release after v1.8.0 with PyPI re-verified in sync at 1.8.0; the pending batch extended to 146 commits past the tag (December 23-to-26: the Python SDK with wrap_openai and add/search/status CLI commands #883, the built-in /mcp HTTP endpoint with agent skills #886, OME queued-run recovery #874, the MCP gateway write-retry guard #871, Codex function calls retained in captured turns #865, the emoji-cut turn and late-flush capture fixes #872 and #864, and Antigravity's serverUrl with MCP Registry CI #869); the push date refreshed to 2026-12-25.
 
 ## See also
 

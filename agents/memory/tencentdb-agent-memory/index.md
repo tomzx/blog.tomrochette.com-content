@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Published by Tencent (the repository moved from the Tencent org to TencentCloud)
 ## Status
 
 **Large and fast-rising, with a license detector footnote.**
-29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-23 (side branches; the `feat/server_team` default branch quiet since the December 12 fixes, its newest commit still the December 11 wiki import-results validation #2108), with the branch's movement since the 2026-12-02 verification a README translation, dead-link docs cleanup, local-time ISO 8601 logger timestamps, a copyable Pi setup and API endpoint, same-name skill replacement with confirmation on import, and panel fixes around team asset listing, stale team requests, cascade deletion with SkillCore disabled, per-resource saving state, and keyboard-operable Chat_Memory L2 row controls, as of 2026-12-12 (GitHub API); the branch has begun carrying panel and skill feature work past the scheduled count refreshes, keeping the in-development team-server signal (or a branch-management slip).
+29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-26 (side branches; the `feat/server_team` default branch moving again past the recorded December 12 movement with wiki-import hardening and SKILL.md parsing fixes, 22 commits past the v2.0.4 tag), with the branch's movement since the 2026-12-02 verification a README translation, dead-link docs cleanup, local-time ISO 8601 logger timestamps, a copyable Pi setup and API endpoint, same-name skill replacement with confirmation on import, and panel fixes around team asset listing, stale team requests, cascade deletion with SkillCore disabled, per-resource saving state, and keyboard-operable Chat_Memory L2 row controls, as of 2026-12-12 (GitHub API); the branch has begun carrying panel and skill feature work past the scheduled count refreshes, keeping the in-development team-server signal (or a branch-management slip).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-20 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 movement (its newest commit stays the December 11 wiki import-results validation #2108) and the pushed_at movement to 2026-12-20 sits outside it again; no facts changed.
 - 2026-12-22 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 movement (its newest commit stays the December 11 wiki import-results validation #2108) and the pushed_at movement to 2026-12-22 sits outside it again; no facts changed.
 - 2026-12-23 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded December 11-to-12 movement (its newest commit stays the December 11 wiki import-results validation #2108) and the pushed_at movement to 2026-12-23 sits outside it again; no facts changed.
+- 2026-12-26 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` branch's movement past the recorded December 12 fixes is the wiki-import hardening batch (source extensions scanned case-insensitively #2105, blank external pages reported as import failures #2109, and import results kept when the name map load or save fails #2104) and SKILL.md line endings normalized before frontmatter parsing (#2116), 22 commits past the tag; the push date refreshed to 2026-12-26.
 
 ## See also
 

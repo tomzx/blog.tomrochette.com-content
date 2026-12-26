@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -28,7 +28,7 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 ## Status
 
 **Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-23 on side branches (v3.1.1 released 2026-12-17 from the default branch, quiet since), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-23).
+15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-24 on side branches (v3.1.1 released 2026-12-17 from the default branch, quiet since), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-26).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-12-18 - Recorded v3.1.1 (December 17, published after the December 16 rotation read named v3.1.0 the newest tag): a patch release for one lint performance fix, lint no longer slowing quadratically on one very long line of repeated list or quote markers (parsing now linear with results unchanged), privately reported with a reproducer and a suggested fix by Siwen Jin, Jiahao Zeng, Yanwei Sun, and Zifeng Kang of BUPT; no commit sits past the tag; the default-branch-dormancy sentence in Status reworded and the push date refreshed to 2026-12-17.
 - 2026-12-22 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-20 sits outside the default branch, quiet since the December 17 release); no facts changed.
 - 2026-12-23 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-23 sits outside the default branch, quiet since the December 17 release); the Status lead moved from the stale v3.1.0 to v3.1.1 with the release paragraph landed beside it (the 2026-12-18 record had left the lead and the paragraph unlanded); the push date refreshed to 2026-12-23.
+- 2026-12-26 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-24 sits outside the default branch, quiet since the December 17 release); no facts changed.
 
 ## See also
 

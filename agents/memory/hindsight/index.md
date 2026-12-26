@@ -1,7 +1,7 @@
 ---
 title: Hindsight
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, benchmarks, open-source]
 readability: 3
@@ -27,7 +27,7 @@ Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cu
 ## Status
 
 **Active and suddenly large: 50,146 stars rank it third in this category behind claude-mem and mem0, on a repository that is barely a year old.**
-50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-22, stars as of 2026-11-29 (GitHub API).
+50,146 stars as of 2026-10-28 (GitHub API), created 2025-10-30, with the repository pushed 2026-12-24, stars as of 2026-11-29 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hindsightai/hindsight&type=date&theme=dark&legend=top-left" />
@@ -53,7 +53,7 @@ The pending December 2-to-4 batch (unreleased as of 2026-12-07, no release after
 
 v1.4.0 (December 21, published after the December 17 rotation read the pending batches at 82 commits, the lead moved from v1.3.3) ships the recorded train and more: the coding-agents plugin gains reflect sources, entity ingest, recall tag groups, and git origin placeholders (#7728), the retention sweep also expires the turns a memories store keeps (#7667), a resumed Hermes chat's turns reach the session thread, the docs claim the most-popular open-source agent-memory spot (#7735), and the Sessions API launch post ships (#7753); the same day's maintenance sweep crashed every tick on 1.4.0 and is already fixed on the default branch (December 22, #7800), with bookkeeping tags kept out of media embeddings (#7786) and an ingest extension able to drop the original file (#7784) beside it; five commits sit past the tag.
 v1.4.1 (December 22, published after the December 22 pass read the train at v1.4.0, the lead moved) ships that recorded default-branch batch: the maintenance-sweep crash fixed (#7800), bookkeeping tags kept out of media embeddings (#7786), and an ingest extension able to drop the original file (#7784), beside retain fixes (any entity label key the config accepts works at retain, #7779, and an oversized item without a document_id staying one document, #7803), Hermes sessions reaching the embedded daemon's port with tool results kept in their own chat (#7804), empty hits no longer sent to the reranker (#7801), and a missing PyAV failing the file once with a clear error (#7808).
-Nine commits sit past the v1.4.1 tag as of 2026-12-23.
+Seventeen commits sit past the v1.4.1 tag as of 2026-12-26.
 
 ## Strengths
 
@@ -131,6 +131,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the hindsight.ai site and pricing pages, benchmarks.hindsight.ai, the PyPI JSON endpoint, the npm download endpoint, the release-tag citations, and the HN footprint scans); no release after v1.3.2; the pending batch extended from 47 to 82 commits past the tag (December 16-to-17: a re-run append adding its text once on banks whose store owns the documents #7590, and the OpenBot blog post on agents keeping their memory in Hindsight with its slug fix #7583 and #7593); the push date refreshed to 2026-12-16.
 - 2026-12-22 - Recorded v1.4.0 (December 21, published after the December 17 rotation read the pending batches at 82 commits, the lead moved from v1.3.3): the coding-agents plugin gains reflect sources, entity ingest, recall tag groups, and git origin placeholders (#7728), the retention sweep also expires the turns a memories store keeps (#7667), a resumed Hermes chat's turns reach the session thread, and the Sessions API launch post ships (#7753); the same-day maintenance-sweep crash on 1.4.0 (every tick failing) is already fixed on the default branch (December 22, #7800); 5 commits sit past the tag; the push date refreshed to 2026-12-22.
 - 2026-12-23 - Recorded v1.4.1 (December 22, published after the December 22 pass read the train at v1.4.0, the lead moved; PyPI hindsight-api in sync at 1.4.1): the recorded default-branch batch shipped (the maintenance-sweep crash on 1.4.0 fixed #7800, bookkeeping tags kept out of media embeddings #7786, an ingest extension able to drop the original file #7784) beside the retain fixes (any entity label key the config accepts works at retain #7779, an oversized item without a document_id staying one document #7803), Hermes sessions reaching the embedded daemon's port with tool results kept in their own chat (#7804), empty hits no longer sent to the reranker (#7801), and a missing PyAV failing the file once with a clear error (#7808); nine commits sit past the tag; the push date stands at 2026-12-22.
+- 2026-12-26 - Volatile re-verification: no release after v1.4.1; the pending batch extended from nine to 17 commits past the tag (December 23-to-24: the Hermes plugin's 2.1 line announced with its launch post and shipped at v2.1.3 with the API key kept on its host, tool output opt-in, and extra banks keeping every turn #7824, the Thoughts proactive-memory announcement post #7810, the Coding Agents 0.10 post #7805, agent-framework v0.2.0 with a per-run bank, stable turn document ids, async retain, and memory tools #7822 and #7851, and finer write scopes and bank access for operation validators #7850 and #7853); the push date refreshed to 2026-12-24.
 
 ## See also
 

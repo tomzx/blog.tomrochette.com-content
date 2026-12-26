@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Sync is git over your own remotes, with scope-filtered pushes (shared remotes ne
 ## Status
 
 **Active and shipping, young, with self-published benchmarks and no independent coverage yet.**
-304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-23 on side branches with the default branch quiet since the December 13 merge of #2058, latest release v0.25.1 (December 13), Apache-2.0, as of 2026-12-23 (GitHub API; stars and forks as of 2026-10-19).
+304 stars as of 2026-10-19, 37 forks, created 2026-03-19, pushed 2026-12-24, latest release v0.25.1 (December 13) with 68 commits past its tag (the 0.26.0 train reaching the default branch), Apache-2.0, as of 2026-12-26 (GitHub API; stars and forks as of 2026-10-19).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=plur-ai/plur&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,7 @@ v0.25.1 (December 13) is the restructure release: 130,741 lines of product sourc
 Its headline benchmark claims (full LongMemEval-S recall at 97.6 percent with a reranker, and Haiku with PLUR beating Opus without it at roughly ten times less cost) are self-published, with the harness public at plur-ai/plur-bench, a pinned corpus, and reproduction explicitly invited, but I found no independent reproduction or coverage of the project as of 2026-10-14.
 The README has since broadened in three directions worth knowing before adopting: the benchmark page now reports answer accuracy separately from retrieval (60.5 percent end to end with the reranker stack, 52.0 for dumping full context, 5.5 with no memory, LLM-judged, still self-run), every engram carries an actor stamp in `provenance.origin` so a shared store shows who wrote each record, and indexing tiers by store size (plain YAML under 5,000 engrams, embedded Postgres from 5,000, a Postgres server beyond), with the caveat that the Postgres tier holds no embeddings, so semantic recall there scores in memory.
 The engram specification is at v2.1 (March 2026) and now defines optional temporal validity windows (`valid_from`, `valid_until`) for time-scoped queries and expiration, typed entity references, episodic emotional weight, usage hit/miss tracking, and append-only episode records beside the engrams.
+The default branch resumed after v0.25.1 (68 commits past the tag as of 2026-12-26, merged from the development line after the December 23 pass read no commit past the tag): the 0.26.0 train is in flight with learn completeness feedback, strict mode, and zero-drift CLI/MCP parity (#2091) at its head, carried by pre-release audit fixes (recurrence, pack projection, and unsent-content handling, #2107), beside the /packs install and global-scope gate fixes (#2070, #2092), graph anonymisation (#2083), harness-audit and meta-tool answers bounded under the 64 KB limit (#2100, #2102), the changelog's removed-exports docs (#2080), and the PGLite index closed when a CLI command finishes (#2085); no release object after v0.25.1.
 
 ## Strengths
 
@@ -101,6 +102,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-20 - Volatile re-verification: no release after v0.25.1; the pushed_at movement to 2026-12-19 sits outside the default branch (its newest commit stays the December 13 merge of #2058); no facts changed.
 - 2026-12-22 - Volatile re-verification: no release after v0.25.1 and no commit past the tag (the pushed_at movement to 2026-12-21 sits outside the default branch, whose newest commit stays the December 13 merge of #2058); no facts changed.
 - 2026-12-23 - Volatile re-verification: no release after v0.25.1 and no commit past the tag (the pushed_at movement to 2026-12-23 sits outside the default branch, whose newest commit stays the December 13 merge of #2058); no facts changed.
+- 2026-12-26 - Volatile re-verification: no release after v0.25.1; recorded the 0.26.0 train reaching the default branch (68 commits past the tag, merged from the development line after the December 23 pass read no commit past it: learn completeness feedback, strict mode, and zero-drift CLI/MCP parity #2091 with its pre-release audit fixes #2107, the /packs install and global-scope gate fixes #2070 and #2092, graph anonymisation #2083, audit and meta-tool answers bounded under 64 KB #2100 and #2102, and the PGLite index closed on CLI exit #2085); the push date refreshed to 2026-12-24.
 
 ## See also
 

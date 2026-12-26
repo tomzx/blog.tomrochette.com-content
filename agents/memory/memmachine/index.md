@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The project was incubated inside MemVerge and is now described as community-driv
 ## Status
 
 **Active and mid-scale, with a corporate backer and no benchmark record.**
-3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-22, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-22).
+3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-24, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-26).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&theme=dark&legend=top-left" />
@@ -43,6 +43,8 @@ The default branch moved again (December 3 to 5, no release after v0.4.0): the n
 The default branch moved again (December 1 to 3, no release after v0.4.0): a segment deletion and its partition purge kept from deadlocking on PostgreSQL (#1995), and the first commit of a numbered partitions series adds `list_partitions`, which lists a partition namespace's partitions by name.
 
 The default branch moved again (December 19 to 22, no release after v0.4.0): the episode count cache disabled by default (#2054), the SQLite store publishing vector index files atomically and durably (#1460), the Cohere and Bedrock rerankers' keys naming an environment variable the way api_key does (#2072), a Cohere rerank retried once when its idle connection drops, and Ollama installed from its release build on macOS CI runners (#2063).
+
+The default branch moved again (December 23 to 24, no release after v0.4.0): the SQLite store fixes continue with row ids never reused in SQLiteVectorStore (#1469), a Qdrant datetime property stored as its instant in UTC (#2136), and partition name limits shared without private imports (#2122).
 
 ## Strengths
 
@@ -100,6 +102,7 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-18 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 17-to-18: the Qdrant client pool size made configurable #1888 and the single Docker image installing every optional dependency except gpu); the push date refreshed to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 18: clients' health checks no longer retrying a 503 from /api/v2/ready with its body carried on the error #2043, and JSON metadata compared with a number or boolean only when it is one, identically on SQLite and PostgreSQL #1932); the push date refreshed to 2026-12-19.
 - 2026-12-22 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 21-to-22: the episode count cache disabled by default #2054, the SQLite store publishing vector index files atomically and durably #1460, the Cohere and Bedrock rerankers' keys naming an environment variable #2072, a Cohere rerank retried once when its connection drops, and Ollama installed from its release build on macOS CI runners #2063); the push date refreshed to 2026-12-22.
+- 2026-12-26 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 23-to-24: the SQLite store fixes continuing with row ids never reused in SQLiteVectorStore #1469, a Qdrant datetime property stored as its UTC instant #2136, and partition name limits shared without private imports #2122); the push date refreshed to 2026-12-24.
 
 ## See also
 

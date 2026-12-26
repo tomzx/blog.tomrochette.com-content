@@ -1,7 +1,7 @@
 ---
 title: MemOS
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -34,7 +34,7 @@ The one independent common-framework datapoint: the academic Agent Memory Leader
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MemTensor/MemOS&type=date&legend=top-left" />
 </picture>
 
-Latest engine release v2.0.36 (2026-11-09), the first engine release since September's v2.0.34: it restores the OpenClaw installation and automatic memory hooks, hardens memory evolution and the Hermes installation, adds per-operation provider switches through the LLM facade and configurable per-model Redis GCRA rate limiting, and fixes playground recall across every searched cube; the local-plugin line sits at v2.0.21 (2026-09-29) per the GitHub releases API, with a v2.0.21-beta.1 package prerelease published 2026-11-04 for validation through npm's beta dist-tag; the PyPI package is `MemoryOS` at 2.0.33 (the bare `MemOS` name on PyPI belongs to an unrelated project, arkohut's Pensieve screen recorder), still behind the engine release.
+Latest engine release v2.0.36 (2026-11-09), the first engine release since September's v2.0.34: it restores the OpenClaw installation and automatic memory hooks, hardens memory evolution and the Hermes installation, adds per-operation provider switches through the LLM facade and configurable per-model Redis GCRA rate limiting, and fixes playground recall across every searched cube; the local-plugin line moved to memos-local-plugin-v2.0.22 (2026-12-19, published after the December 19 pass read the plugin train at v2.0.21), which ships the recorded December 18-to-19 plugin batch: the Viewer signs in with ChatGPT and picks models for summarization and skill evolution, relevant facts stay eligible for recall when a request goes unanswered or recall filtering times out, and DSH Desktop installs validate their bundle and on-disk patch without CLI startup; before it, v2.0.21 (2026-09-29) with the v2.0.21-beta.1 package prerelease published 2026-11-04 for validation through npm's beta dist-tag; the PyPI package is `MemoryOS` at 2.0.33 (the bare `MemOS` name on PyPI belongs to an unrelated project, arkohut's Pensieve screen recorder), still behind the engine release.
 The plugin's v2.0.21 release shipped the SQLite 13.0.3 Node-API prebuilds and Node 22 floor the main-branch commits had prepared, exposed local model settings (mirror URL, model path, cache directory, offline mode, load timeout) in the Viewer, and fixed dirty-data recovery, orphan trace writes, and empty-response retry stability; a further plugin commit (2026-11-04, pending release) adds support for validated DSH 0.2 preview APIs.
 The benchmark table is the vendor's own: LoCoMo 88.83 and LongMemEval 89.20 via OmniMemEval, the company's self-published evaluation framework spanning 14 commercial memory products.
 The Hacker News footprint is nearly absent: a 2-point story in August 2025, no discussion since.
@@ -103,6 +103,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2026-12-19 - Volatile re-verification: no release after v2.0.36; the default-branch batch grew from three CI commits to 19 past the tag (December 18-to-19: viewer plugin support for DSH 0.2.2 and 0.3.0 RCs with ChatGPT sign-in and model selection #2632 and #2617, and macos-26 runners for the local plugin ARM64 prebuilds #2746); the push date refreshed to 2026-12-19.
 - 2026-12-22 - Volatile re-verification: no release after v2.0.36; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-22 sits outside the default branch; no facts changed.
 - 2026-12-23 - Volatile re-verification: no release after v2.0.36; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-23 sits outside the default branch; no facts changed.
+- 2026-12-26 - Recorded memos-local-plugin-v2.0.22 (December 19, published after the December 19 pass read the plugin train at v2.0.21, shipping the recorded December 18-to-19 plugin batch): ChatGPT sign-in and model picking in the Viewer for summarization and skill evolution, relevant facts staying eligible for recall when a request goes unanswered or recall filtering times out, and DSH Desktop install checks running without CLI startup; no engine release after v2.0.36 (PyPI MemoryOS still 2.0.33), the batch past the v2.0.36 tag stays at 19 commits, and the pushed_at movement to 2026-12-26 sits outside the default branch; the push date refreshed.
 
 ## See also
 

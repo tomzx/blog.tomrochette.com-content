@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -99,11 +99,11 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-11-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); the pricing page served its plans only in the JSON-LD structured data on this fetch (Hobby $0, Starter $19, Pro $249, unchanged) with the visible text not rendering, so the pricing FAQ's BYOK figures stay on their 2026-11-20 reading; recorded the November 23-to-27 default-branch movement as Dependabot security sweeps and a README update with no release after v2.2.1 and ts-v3.3.1.
 - 2026-12-05 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1 and no default-branch commit since 2026-11-27 (the pushed_at movement to 2026-12-04 is side branches); the push date refreshed.
 - 2026-12-09 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1; the default branch's only movement since 2026-11-27 is a platform-docs commit documenting that search hides superseded memories by default (#8215); the push date refreshed.
-
 - 2026-12-12 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1 and no default-branch commit after the December 9-read platform-docs commit (the pushed_at movement to 2026-12-12 is side branches); the push date refreshed.
 - 2026-12-16 - Volatile re-verification: no release after v2.2.1 and ts-v3.3.1; recorded the default branch's first commit past the December 8 platform-docs commit (owned vector stores released on reset and Memory.close() in the TypeScript SDK, #8333, December 16); the push date refreshed to 2026-12-16.
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the DolphinBench repository, and the HN items), no facts changed (the ladder stands as of its 2026-11-29 structured-data read and the 2026-10-26 restructure record).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the Zep critical piece, the DolphinBench repository and site, and the HN items), no facts changed (no release after v2.2.1 and ts-v3.3.1, the pushed_at still 2026-12-16 with no default-branch commit after #8333, and the ladder standing as of its 2026-11-29 structured-data read).
+- 2026-12-26 - The pricing page's JSON-LD offers surfaced again on a plain fetch (they had not since the 2026-11-29 read): Hobby $0, Starter $19, Pro $249, and an Enterprise offer with no price, the ladder unchanged, so the no-change record now stands on a fresh structured-data read.
 
 ## See also
 
@@ -115,7 +115,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 
 - https://mem0.ai/ - product surfaces, developer-count claim, deployment options
 - https://github.com/mem0ai/mem0 - stars and commits as of 2026-10-08, April 2026 algorithm, OSS-vs-platform disclaimer
-- https://mem0.ai/pricing - tier and quota structure re-verified unchanged as of 2026-11-29 through the page's JSON-LD offers (Hobby free, Starter $19, Pro $249), the visible text not rendering on that fetch
+- https://mem0.ai/pricing - tier and quota structure re-verified unchanged as of 2026-12-26 through the page's JSON-LD offers (Hobby free, Starter $19, Pro $249, Enterprise unpriced); the visible text not rendering on the 2026-11-29 through 2026-12-20 fetches, the offers surfacing again on 2026-12-26
 - https://docs.mem0.ai/platform/pricing - the pricing FAQ page (added 2026-10-26): legacy-plan grandfathering, the free plan's 30-day sponsored window and post-window BYOK limits, and the per-1,000-adds provider cost estimate
 - https://dolphinbench.ai/ - DolphinBench: the action-graded benchmark, its three personas and 600 tasks, and the client-rendered leaderboard
 - https://arxiv.org/abs/2609.24971 - the DolphinBench paper (submitted 2026-09-21) with Mem0's founders as authors
