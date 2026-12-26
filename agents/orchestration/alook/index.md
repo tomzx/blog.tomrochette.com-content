@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -48,6 +48,7 @@ As of 2026-12-05 the daily train has run on to v0.1.82 and v0.1.83 (both 2026-12
 As of 2026-12-07 the latest release is v0.1.84 (2026-12-06, bug fixes: the daemon discovers the headless browser DevTools port from DevToolsActivePort and keeps a followed channel's typing active while a bot runs).
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.119 (2026-12-25) the train head past v0.1.118 (2026-12-24), the train having run past the v0.1.84 last recorded here (GitHub API).
+As of 2026-12-26 the train head reads v0.1.123 (2026-12-25) past v0.1.121, both cuts published the same day (GitHub API).
 
 ## Strengths
 
@@ -108,6 +109,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-22 - Volatile refresh: recorded v0.1.110 (2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the line at v0.1.113 (2026-12-22).
 - 2026-12-25 - Volatile refresh: recorded v0.1.119 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.1.113.
+- 2026-12-26 - Volatile refresh: recorded v0.1.123 (2026-12-25) as the train head past v0.1.121, both cuts published the same day (GitHub API).
 
 ## See also
 

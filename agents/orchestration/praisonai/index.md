@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -42,6 +42,7 @@ As of 2026-12-22 the latest release is v4.9.12 (2026-12-21) after v4.9.11, v4.9.
 Press traction is thin, two 2-point Hacker News threads in July 2024, while the README carries a "Highlighted by Elon Musk" badge linking an X post I could not fetch (X serves no machine-readable pages), so I record the badge as a claim and the HN record as the measurable footprint.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v4.10.0 (2026-12-25) the release head past v4.9.12 (GitHub API).
+As of 2026-12-26 the release head reads v4.12.0 (2026-12-25) past v4.11.0 (2026-12-25) (GitHub API).
 
 ## Strengths
 
@@ -100,6 +101,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-17 - Recorded v4.9.3 (2026-12-17) at the release head past v4.9.2 (2026-12-16) and `praisonaiagents` 1.9.4 on PyPI (up from 1.9.1).
 - 2026-12-22 - Volatile refresh: recorded v4.9.12 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v4.10.0 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded v4.12.0 (2026-12-25) as the release head past v4.11.0 (2026-12-25) (GitHub API).
 
 ## See also
 

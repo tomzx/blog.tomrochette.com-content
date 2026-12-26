@@ -1,7 +1,7 @@
 ---
 title: CCB (Claude Code Bridge)
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, terminal, agent-teams, open-source]
 readability: 3
@@ -24,9 +24,9 @@ It installs from npm (`@seemseam/ccb`) or a release package on Linux, macOS, WSL
 
 ## Status
 
-Pushed 2026-11-25 on the default branch; 104 open issues, 3,640 stars, and 348 forks as of 2026-12-05 (GitHub API).
+Pushed 2026-12-25 on the default branch (GitHub API, re-read 2026-12-26); 104 open issues, 3,640 stars, and 348 forks as of 2026-12-05 (GitHub API).
 The release list fills two pages of 100 and ends at v8.7.25 (2026-11-23), which restores automatic message delivery to Codex panes.
-The npm package counts 111 versions since 2026-06-12 and 2,984 downloads in the trailing month to 2026-12-04.
+The npm package counts 111 versions since 2026-06-12 and 2,984 downloads in the trailing month to 2026-12-04, re-read 2026-12-26 at 3,833 to 2026-12-25.
 Hacker News carries no story naming the repository (the bridge stories its name matches link other projects), and no independent test surfaced in this pass.
 
 As of 2026-12-07 the latest release is v8.7.26 (2026-12-06, restoring automatic message and reply delivery with Codex CLI 0.174.0 when its empty composer has borders and the status line wraps in a narrow tmux pane).
@@ -92,5 +92,5 @@ Not for a team that needs the canonical license text on file, a queue implementa
 - https://api.github.com/repos/SeemSeam/claude_codex_bridge/releases/latest - the v8.7.25 note: restored message delivery to Codex panes (PR 405)
 - https://api.github.com/repos/SeemSeam/claude_codex_bridge/contributors?per_page=100 - 49 contributors, as of 2026-12-05
 - https://registry.npmjs.org/@seemseam/ccb - 111 versions since 2026-06-12, latest 8.7.25
-- https://api.npmjs.org/downloads/point/last-month/@seemseam/ccb - 2,984 downloads from 2026-11-05 to 2026-12-04
+- https://api.npmjs.org/downloads/point/last-month/@seemseam/ccb - 2,984 downloads from 2026-11-05 to 2026-12-04; re-read 2026-12-26 at 3,833 to 2026-12-25
 - https://hn.algolia.com/api/v1/search?query=claude%20codex%20bridge&tags=story&hitsPerPage=8 - no story naming the repository, as of 2026-12-05

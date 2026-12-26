@@ -1,7 +1,7 @@
 ---
 title: Swarm Orchestrator
 created: 2026-10-24
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, coding-agent, evidence, git-worktrees]
 readability: 3
@@ -30,6 +30,7 @@ Active and fast-moving under one maintainer: the repository was created 2026-01-
 As of 2026-12-01 the default branch's latest commit is 2026-11-27 and the GitHub release line reads v17.1.0 and v17.1.1 (both published 2026-11-27) once the overhaul branch landed, with npm matching at 17.1.1 across 24 published versions (GitHub API and npm registry).
 The GitHub release line moved to v15.0.0 on 2026-10-30, the verifier-first rebuild (ADR 0014) that superseded the unreleased 14.5.0 work and turned `swarm run` into a single-bash-tool loop through the chokepoint, with the standalone verifier rebuilt as swarm-verify 2.0.0 alongside it; the package drew 1,526 downloads in the trailing month to 2026-11-29 (npm downloads API, as of 2026-12-01, after 1,204 in the month to 2026-11-17 and 540 in the month ending 2026-10-29).
 As of 2026-12-11 the trailing month reads 689 downloads (npm downloads API, month to 2026-12-09).
+As of 2026-12-26 the trailing month reads 841 downloads (npm downloads API, month to 2026-12-25).
 That overhaul cut the repository down to the agent-plus-verifier pair (commit a37496b, "Cut the repository down to the verifier and archive the research"): docs/claims.md, the claim-to-artifact table and forbidden-claims list this note once cited, was deleted with its 125 lines, and neither the README nor docs/results.md, docs/history.md, or docs/DECISIONS.md carries a replacement (as of 2026-12-01).
 
 As of 2026-12-19 the default branch's latest commit is 2026-12-16 with v17.1.1 (2026-11-27) still the latest release (GitHub API).

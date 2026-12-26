@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -52,6 +52,7 @@ The one independent assessment I found is FollowAgents' source review of 2026-11
 A French write-up that reads as a hands-on test of the Stop hook names the author's own linuxfr.org diary as its source, so it is not independent coverage.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) the train heads, the web line having jumped from the v18.9.x run to v19.x and v20.0.x the same day (GitHub API).
+As of 2026-12-26 the train heads read cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) (GitHub API).
 
 ## Strengths
 
@@ -103,6 +104,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-22 - Volatile refresh: recorded the CLI line at cli-v27.10.5 and the web line at web-v18.9.4 (both 2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the CLI line at cli-v28.0.9 (2026-12-23), the web line unchanged at web-v18.9.4.
 - 2026-12-25 - Volatile refresh: recorded cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) as the train heads (GitHub API).
 
 ## See also
 

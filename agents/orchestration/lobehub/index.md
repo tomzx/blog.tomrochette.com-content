@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -46,6 +46,7 @@ Community footprint outside its own channels is thin: the best HN thread about i
 A Product Hunt "top post" badge for the multi-agent-work launch and a Trendshift badge suggest its audience lives on Product Hunt and Chinese-language channels, not HN.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-26 the stable head reads v2.3.12 (2026-12-26) past v2.3.11 (2026-12-20), the repository pushed 2026-12-26 (GitHub API).
 
 ## Strengths
 
@@ -111,6 +112,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-20 - Volatile refresh: recorded v2.3.11 (2026-12-20) shipping stable past v2.3.10.
 - 2026-12-22 - Volatile refresh: recorded the canary train at v2.3.12-canary.3 (2026-12-22), v2.3.11 still the newest stable.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded v2.3.12 (2026-12-26) as the stable head past v2.3.11 (2026-12-20) with the push refreshed to 2026-12-26 (GitHub API).
 
 ## See also
 

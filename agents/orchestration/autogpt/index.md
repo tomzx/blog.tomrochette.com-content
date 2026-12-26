@@ -1,7 +1,7 @@
 ---
 title: AutoGPT
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, workflows, source-available]
 readability: 3
@@ -45,6 +45,7 @@ License is dual: the platform folder is Polyform Shield (source-available, not O
 A Team plan is marked "coming soon", which tells you the company is still mid-pivot from phenomenon to business.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with autogpt-platform-beta-v0.12.20 (2026-12-25) the platform beta head past v0.12.19 (GitHub API).
+As of 2026-12-26 the beta head reads autogpt-platform-beta-v0.12.24 (2026-12-26) past v0.12.23 (2026-12-25) (GitHub API).
 
 ## Strengths
 
@@ -107,6 +108,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - 2026-12-22 - Volatile refresh: recorded the platform beta at v0.12.6 (2026-12-21).
 - 2026-12-23 - Volatile refresh: recorded the platform beta at v0.12.9 (2026-12-23) past v0.12.7 (2026-12-22) and v0.12.8 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded autogpt-platform-beta-v0.12.20 (2026-12-25) as the platform beta head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded autogpt-platform-beta-v0.12.24 (2026-12-26) as the platform beta head past v0.12.23 (2026-12-25) (GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Conductor
 created: 2026-08-24
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, llm=glm-5.3-flash, orchestration, git-worktrees, macos]
 readability: 3
@@ -35,6 +35,7 @@ Release cadence is extreme: 0.90.0 (October 2) ships Conductor for iOS, chat wit
 The gap closed at thirteen days: 0.91.0 shipped on 2026-10-15, a release the changelog lists as "A (mostly) boring update", so the quiet spell was the schedule's longest gap rather than a stop (changelog, as of 2026-10-18), and 0.92.0 followed on October 23 with iOS remote control of the Mac's local workspaces (browse and create workspaces, read chats, send messages, pick models, and stop agents from the phone, behind an experimental setting).
 The team behind cmd joined in April 2026.
 The train has kept running past the 0.104.0 recorded here: the changelog's newest entries read 0.107.1 (December 21, Claude Opus 5.6 and Sonnet 5.6 available in Conductor, the bundled Claude Code updated to 2.1.354) above 0.107.0 (December 18, Introducing Conductors: a long-running chat that runs your other agents, starting workspaces and chats for you and coming back only when it needs you) (changelog, as of 2026-12-22).
+The sub-section pattern repeats above them: the changelog now closes with a "New in 0.107.2" block (onboarding importing recent Claude Code and Codex sessions as chats, answering or ignoring a Conductor's decision from a paired iPhone, chats ending with a visible error when agents fail to start) rather than a 0.107.2 section on top (changelog, as of 2026-12-26).
 
 ## Strengths
 
@@ -102,6 +103,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - 2026-12-07 - Rotation depth re-read: the changelog's newest entry reads 0.104.0 (2026-12-04), closing with a "New in 0.104.1" sub-section where the 2026-12-05 read recorded a 0.104.1 section on top; the announcement still reads "Plans have changed" beside a promise of something new to use early next year; the 228-point launch thread, the 8-point sandbox-escape report, and the Series A post stand; the pricing path rendered in a browser serves the home page with a Download button and no price; the docs privacy page still draws the local-versus-cloud data boundary; and the Cloud Computer docs now list a 4 vCPU, 8 GB, 32 GB NVMe microVM on Amazon Linux 2023 per cloud workspace, where the note recorded the pricing page's 8-core, 16GB, us-east-1 Vercel sandbox.
 - 2026-12-13 - Rotation re-verified: conductor.build re-fetched and live, still carrying the Download button and the Building Conductor at Meta banner with no plan table on the pricing path, no factual drift since the 2026-12-01 read..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the changelog answering the scripted fetch this run); recorded the train past 0.104.0 at 0.107.0 (2026-12-18, Introducing Conductors, a long-running chat that runs your other agents, starting workspaces and chats and reporting back only when it needs you) and 0.107.1 (2026-12-21, Claude Opus 5.6 and Sonnet 5.6 available, the bundled Claude Code updated to 2.1.354).
+- 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; recorded the changelog's "New in 0.107.2" head block (session import on onboarding, paired-iPhone answers to Conductor decisions, visible error endings) above 0.107.1 (2026-12-21).
 
 ## See also
 
@@ -119,7 +121,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - https://www.conductor.build/docs/cloud/cloud-computer - the Cloud Computer specifications: 4 vCPUs, 8 GB RAM, 32 GB of ephemeral NVMe storage, Amazon Linux 2023 per cloud workspace (as of 2026-12-07)
 - https://conductor.build/pricing/ - tiers, cloud sandbox specs, local vs cloud privacy terms (since the 2026-11-04 announcement the page no longer lists tiers; browser-rendered 2026-12-05 and 2026-12-07, it serves the home page's content with no price, so the privacy terms are now grounded by the docs privacy page)
 - https://conductor.build/blog/series-a - $22M Series A and growth claims
-- https://conductor.build/changelog - release cadence through 0.87.6, past the "final" 0.93.0 (2026-11-04) through 0.104.0 (2026-12-04), then 0.107.0 (2026-12-18, Introducing Conductors) and 0.107.1 (2026-12-21, Claude Opus 5.6 and Sonnet 5.6) as the newest entries (re-fetched 2026-12-22, the page answering the scripted fetch)
+- https://conductor.build/changelog - release cadence through 0.87.6, past the "final" 0.93.0 (2026-11-04) through 0.104.0 (2026-12-04), then 0.107.0 (2026-12-18, Introducing Conductors) and 0.107.1 (2026-12-21, Claude Opus 5.6 and Sonnet 5.6) as the newest entries (re-fetched 2026-12-22, the page answering the scripted fetch); re-fetched 2026-12-26 with a "New in 0.107.2" block above 0.107.1
 - https://conductor.build/announcement - the joining-Meta announcement; the wind-down timeline and refund terms were recorded 2026-11-06, the page re-fetched 2026-11-21 now reads "Plans have changed! We'll still be developing Conductor" with no dates
 - https://news.ycombinator.com/item?id=44594584 - launch thread including OAuth and sandbox discussion
 - https://news.ycombinator.com/item?id=47256614 - the sandbox-escape report under Conductor defaults

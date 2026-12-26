@@ -1,7 +1,7 @@
 ---
 title: AgentGrid
 created: 2026-10-02
-updated: 2026-12-18
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, desktop, canvas, closed-source]
 readability: 3
@@ -25,8 +25,8 @@ A built-in source-control view and an agent review bot put worktree state, pull 
 
 ## Status
 
-Active and fast-moving: the changelog carried v2.12.15 (2026-12-16) as the latest release as of 2026-12-16, on top of near-daily releases through September into December, with mobile apps in beta and a headless standalone CLI added since this note was created.
-The vendor's pricing page still serves Free $0, while Pro now reads $39/month billed monthly or $32.50/month billed $390/year annual (the annual toggle badged 2 months free), and a Team tier at $39 per seat per month, same as Pro, is announced as coming soon (as of 2026-12-16); the Early bird badging of November and the stated regular value of $600/year the page carried at creation are gone.
+Active and fast-moving: the changelog reads v2.12.26 (2026-12-25) as the latest release (as of 2026-12-26), on top of near-daily releases through September into December, with mobile apps in beta and a headless standalone CLI added since this note was created.
+The vendor's pricing page still serves Free $0, now stating the free tier's caps (1 project open at a time, 3 agents working at once, 1 scheduled job, 1 account per AI tool, 1 computer, no phone app), while Pro reads $49/month, a Max tier sits at $200/month with doubled voice allowances, and an Enterprise tier at custom pricing adds SSO, SCIM provisioning, observability, an audit log, and seat management; the annual billing option and the coming-soon Team tier of mid-December are no longer listed (as of 2026-12-26); the Early bird badging of November and the stated regular value of $600/year the page carried at creation are gone.
 **The community footprint is the weakest part of the story: a Show HN thread from 2026-08-25 that sits at 1 point with 0 comments, no public repository, and a "1,000+ AI builders" homepage claim that only the vendor's own site corroborates (the homepage said 5,000+ when this note was created), so the traction numbers stay marketing until an independent source confirms them.**
 
 ## Strengths
@@ -41,14 +41,14 @@ The vendor's pricing page still serves Free $0, while Pro now reads $39/month bi
 
 - Closed source with no public repository, so there is nothing to audit and nothing to fork if the two-person team stops shipping.
 - Near-zero independent footprint: one 1-point Show HN thread and vendor-claimed community size.
-- The pricing is early-adopter churn in motion: the $20/month and $192/year Early bird lines of November read $39/month and $32.50/month billed $390/year a month later, and the stated regular value of $600/year the page carried at creation is gone (as of 2026-12-16).
+- The pricing is early-adopter churn in motion: the $20/month and $192/year Early bird lines of November read $39/month and $32.50/month billed $390/year in mid-December, and the late-December read raised Pro to $49/month, dropped annual billing and the coming-soon Team tier, and added a Max tier at $200/month (as of 2026-12-26).
 - Delegation runs on the vendor's MCP tool surface, so workflows built on it are AgentGrid-specific by construction.
 - Pane-per-agent on an infinite canvas invites clutter faster than a board or queue UI; the product leans on your own discipline.
 
 ## Pricing
 
-Free tier: $0 with agents on your own machine; the 3-projects and 10-parallel-agents caps recorded at creation are no longer stated on the page (as of 2026-12-16).
-Pro: $39/month billed monthly or $32.50/month billed $390/year annual (the annual toggle badged 2 months free), with multiple accounts per agent, auto-switch at usage limits, voice features, multi-device use, and local Cua Lab VM testing included; a Team plan at $39 per seat per month, same as Pro, is announced as coming soon (as of 2026-12-16).
+Free tier: $0 with agents on your own machine; the page now states the free tier's caps, 1 project open at a time, 3 agents working at once, 1 scheduled job, 1 account per AI tool, and 1 computer with no phone app (as of 2026-12-26; the 3-projects and 10-parallel-agents caps recorded at creation are no longer stated).
+Pro: $49/month with unlimited projects, agents, and scheduled jobs, multiple accounts per agent, auto-switch at usage limits, voice features, multi-device use, and local Cua Lab VM testing included; a Max tier at $200/month doubles the voice allowances; an Enterprise tier at custom pricing adds single sign-on (SAML), SCIM provisioning, observability, an audit log, and seat management; the annual billing option and the coming-soon Team tier are no longer listed (as of 2026-12-26).
 AI subscriptions and API usage are paid separately to your providers.
 
 ## Price history
@@ -58,6 +58,7 @@ AI subscriptions and API usage are paid separately to your providers.
 | 2026-10-02 | Free, Pro | Free $0 (3 projects, 10 parallel agents each) and Pro $16/mo billed annually ($192/yr early-adopter, regular value $600/yr) observed | https://agentgrid.sh/pricing |
 | 2026-11-16 | Pro, Team | Monthly billing now $20/month (annual unchanged at $192/yr, badged Early bird, $16/mo); the stated $600/yr regular value removed; a Team tier announced at $20/seat/mo, coming soon | https://agentgrid.sh/pricing |
 | 2026-12-16 | Pro, Team | Pro raised to $39/month billed monthly and $32.50/month billed $390/year annual (badged 2 months free) from $20/month and $192/year; Team repriced to $39/seat/month, same as Pro, still coming soon | https://agentgrid.sh/pricing |
+| 2026-12-26 | Free, Pro, Max, Enterprise | Pro raised to $49/month from $39 with the $32.50/month annual option gone; Max introduced at $200/month with doubled voice allowances; Enterprise listed at custom pricing with SAML, SCIM, observability, and seats; the coming-soon Team tier no longer listed; Free's caps now stated as 1 project and 3 agents | https://agentgrid.sh/pricing |
 
 ## Compared to
 
@@ -83,6 +84,7 @@ Not for anyone who requires open source, an auditable supply chain, or pricing t
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched live; the no-repository record stands unchanged.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched live; recorded v2.12.15 (2026-12-16) as the changelog's latest, up from v2.9.64 with persistent-effort Codex workers and experimental Multiplayer in the head notes, and the Pro and Team price rises, with a Price history row; the docs' eleven-harness list and the homepage's 1,000+ AI builders claim unchanged, and a sibling banner for AgentSmith (Product Hunt) on the homepage noted.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live; the changelog rendered server-side this run and reads v2.12.16 (2026-12-16, relay-only guest sharing, canvases in database projects, basic OpenCode v2 turns, and credential masking in guest transcripts) past the recorded v2.12.15, and the pricing page rendered with Free $0 and Pro annual at $32.50/month billed $390 yearly (2 months free), the recorded tiers standing.
+- 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; recorded the changelog at v2.12.26 (2026-12-25) past v2.12.16 and a pricing restructure (Pro raised to $49/month, the annual option and the coming-soon Team tier dropped, Max added at $200/month, Enterprise custom), with a Price history row.
 
 ## See also
 
@@ -96,6 +98,6 @@ Not for anyone who requires open source, an auditable supply chain, or pricing t
 
 - https://agentgrid.sh/ - product positioning, platform support, the harness list, and the vendor's community-size claim; the AgentSmith sibling banner (Product Hunt) as of 2026-12-16
 - https://agentgrid.sh/docs - the canvas, space, pane, master, and worker mental model and MCP delegation tools
-- https://agentgrid.sh/pricing - the Free and Pro tiers, the early-adopter price against the stated regular value, and the BYO-subscription note, fetched 2026-10-02 and re-fetched 2026-10-05 (HTTP 500 on 2026-10-03); re-fetched 2026-11-08 with tiers unchanged (Pro $16/month or $192/year); re-fetched 2026-12-16 with Pro raised ($39/month monthly, $32.50/month billed $390/year annual) and Team at $39/seat/month
-- https://agentgrid.sh/docs/changelog - the release cadence, now serving at this path (the old /changelog path 301s here), with entries through v2.12.15 (2026-12-16) at re-verification
+- https://agentgrid.sh/pricing - the Free and Pro tiers, the early-adopter price against the stated regular value, and the BYO-subscription note, fetched 2026-10-02 and re-fetched 2026-10-05 (HTTP 500 on 2026-10-03); re-fetched 2026-11-08 with tiers unchanged (Pro $16/month or $192/year); re-fetched 2026-12-16 with Pro raised ($39/month monthly, $32.50/month billed $390/year annual) and Team at $39/seat/month; re-fetched 2026-12-26 with Pro at $49/month, Max at $200/month, and Enterprise custom, the annual option and the Team tier gone
+- https://agentgrid.sh/docs/changelog - the release cadence, now serving at this path (the old /changelog path 301s here), with entries through v2.12.26 (2026-12-25) at re-verification (re-fetched 2026-12-26)
 - https://news.ycombinator.com/item?id=49436219 - the 2026-08-25 Show HN thread (1 point, 0 comments), evidence of the missing community footprint

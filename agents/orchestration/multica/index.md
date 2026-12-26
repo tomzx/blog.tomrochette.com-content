@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -47,6 +47,7 @@ Releases land every one to three days, which corroborates real maintenance.
 **Two caveats travel with the headline number: the star count is extraordinary for an eight-month-old repo, and independent reviewers found at least eight near-identical zero-star clones carrying the same marketing description, a pattern associated with star farming, while the license is a custom Apache-2.0-derived "Multica License" that GitHub reports as NOASSERTION.**
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.17.3 (2026-12-24) the release head past v0.17.2 (GitHub API).
+As of 2026-12-26 the release head reads v0.17.4 (2026-12-25) (GitHub API).
 
 ## Strengths
 
@@ -110,6 +111,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-17 - Recorded the v0.16.1 release (2026-12-16) past v0.16.0.
 - 2026-12-22 - Volatile refresh: recorded v0.17.1 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v0.17.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded v0.17.4 (2026-12-25) as the release head (GitHub API).
 
 ## See also
 

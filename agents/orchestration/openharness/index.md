@@ -1,7 +1,7 @@
 ---
 title: OpenHarness
 created: 2026-10-24
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, encryption, hardware]
 readability: 3
@@ -57,6 +57,7 @@ No HN thread of its own exists: every one of the nine OpenHarness hits on HN is 
 Independent coverage is launch echo only: the news roundups restate the vendor's page, and the performance figures (11-13 ms UI medians, 304 MiB idle, 0.1 percent of a core) are the company's own measurements on its own benchmark, with no independent test cited.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.7.97_cli and v1.4.96_desktop (both 2026-12-25) the train heads (GitHub API).
+As of 2026-12-26 the train heads read v0.7.98_cli and v1.4.97_desktop (both 2026-12-26) (GitHub API).
 
 ## Strengths
 
@@ -135,6 +136,7 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-22 - Volatile refresh: recorded the CLI line at v0.7.83_cli and the desktop line at v1.4.88_desktop (both 2026-12-22), the web line still at v1.4.12_web.
 - 2026-12-23 - Volatile refresh: recorded the CLI line at v0.7.84_cli and the desktop line at v1.4.89_desktop (both 2026-12-23), the web line unchanged at v1.4.12_web.
 - 2026-12-25 - Volatile refresh: recorded v0.7.97_cli and v1.4.96_desktop (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-26 - Volatile refresh: recorded v0.7.98_cli and v1.4.97_desktop (both 2026-12-26) as the train heads (GitHub API).
 
 ## See also
 

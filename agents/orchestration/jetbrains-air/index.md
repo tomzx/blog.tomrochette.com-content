@@ -1,7 +1,7 @@
 ---
 title: JetBrains Air
 created: 2026-09-12
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, jetbrains, agentic-development-environment]
 readability: 3
@@ -101,7 +101,7 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - https://air.dev/ - product claims, supported agents, isolation options, FAQ, and pricing terms, as of 2026-09-18, re-fetched 2026-10-08 with the Air Teams, Gateway, Air Context, and mobile surfaces now named on the homepage
 - https://air.dev/ - product claims, supported agents, isolation options, FAQ, and pricing terms, as of 2026-09-18, re-fetched 2026-10-08 with the Air Teams, Gateway, Air Context, and mobile surfaces now named on the homepage; re-fetched 2026-11-13, when the domain itself began redirecting to www.jetbrains.com/air/
 - https://air.dev/changelog - version 262.834.41 (2026-09-11), platform dates, ACP support, and feature history, fetched 2026-09-18; fetched again 2026-09-22, when the URL redirected to the repositioned homepage; re-fetched 2026-10-08 with the redirect unchanged and 262.834.41 still the last verifiable release; re-fetched 2026-11-13, when the domain began redirecting to www.jetbrains.com/air/
-- https://www.jetbrains.com/help/air/changelog.html - the changelog's new help-site home (fetched 2026-11-13): a weekly Air Governance console changelog through the week of November 8, 2026, carrying no desktop version numbers
+- https://www.jetbrains.com/help/air/changelog.html - the changelog's new help-site home (fetched 2026-11-13): a weekly Air Governance console changelog, carrying no desktop version numbers; re-fetched 2026-12-26 with the weekly entries through December 20, 2026
 - https://www.jetbrains.com/help/air/run-environments.html - the four run environments and the isolation model, as of 2026-08-18; re-fetched 2026-11-13, when the page began redirecting to air-teams-editor.html (the isolation model now lives in the Air Teams editor documentation)
 - https://www.jetbrains.com/help/air/supported-agents.html - the agent and provider-account matrix, as of 2026-08-25
 - https://www.jetbrains.com/help/air/tasks.html - cloud tasks, the org web version, lifecycle, and credits, as of 2026-08-20 (canonical path since the page's 2026-11-04 rename from cloud-tasks.html)

@@ -1,7 +1,7 @@
 ---
 title: Clowder AI
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source]
 readability: 3
@@ -36,6 +36,7 @@ I found no hands-on write-up, no benchmark, and no hosted tier.
 As of 2026-12-19 the repository was last pushed 2026-12-17 (GitHub API) with v0.14.1 (2026-10-31) still the release line top.
 As of 2026-12-23 the repository was last pushed 2026-12-21 with the default branch head still 2026-12-07 and the release line still topping at v0.14.1 (GitHub API).
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with the release line topping at v2.1.1 (2026-12-25), the line having renumbered from the v0.14.x line to v2.x between the 2026-12-23 verification and this read (v2.1.0 published 2026-12-24) (GitHub API).
+As of 2026-12-26 the stable head stands at v2.1.1 with a v2.1.2-beta prerelease line riding past it (three beta cuts on 2026-12-26) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zts212653/clowder-ai&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zts212653/clowder-ai&type=date&legend=top-left" />
