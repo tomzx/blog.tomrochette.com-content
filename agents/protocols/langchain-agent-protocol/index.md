@@ -1,7 +1,7 @@
 ---
 title: Agent Protocol (LangChain)
 created: 2026-10-07
-updated: 2026-12-20
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, protocols, interoperability, agent-serving, rest-apis]
 readability: 3
@@ -26,7 +26,7 @@ MIT licensed, stewarded in the `langchain-ai` GitHub organization (repository cr
 ## Status
 
 **Active and implementation-backed, with a thin independent footprint.**
-The repository shows 687 stars (as of 2026-10-13), 65 forks, and a push on 2026-12-11 (the streaming-protocol deprecation notice #114, the only commit since 2026-11-19 besides #113's dependabot dev-dependency bump); the spec stays at OpenAPI 0.1.6 and PyPI at 0.0.22 (uploaded 2026-11-19), both re-fetched 2026-12-20, all as of 2026-12-20 (GitHub API).
+The repository shows 687 stars (as of 2026-10-13), 66 forks, and a push on 2026-12-11 (the streaming-protocol deprecation notice #114, the only commit since 2026-11-19 besides #113's dependabot dev-dependency bump); the spec stays at OpenAPI 0.1.6 and PyPI at 0.0.22 (uploaded 2026-11-19), both re-fetched 2026-12-26, all as of 2026-12-26 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/agent-protocol&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ The repository shows 687 stars (as of 2026-10-13), 65 forks, and a push on 2026-
 
 The spec is exercised by shipping software: LangGraph Platform implements a superset of it commercially, and the open-source LangGraph.js API and deepagents example servers implement it directly.
 The second implementation is no longer hypothetical: Aegra (github.com/aegra/aegra, 1,329 stars, Apache-2.0, as of 2026-11-21) is an independent open-source Agent Protocol server, self-hosted on your own Postgres behind the same LangGraph SDK, with four named production users per its site (Mercanis, tmarket, ROQ Markets, Diag n'Grow).
-The community footprint is the weak signal: an Algolia scan found no dedicated Hacker News launch thread for this spec (re-run 2026-12-20, when 69 stories matched the phrase and the five strongest were other protocols, the 2023 e2b Show HN among them), and its 687 stars sit far below every wire protocol in this index.
+The community footprint is the weak signal: an Algolia scan found no dedicated Hacker News launch thread for this spec (re-run 2026-12-26, when 69 stories matched the phrase and the five strongest were other protocols, the 2023 e2b Show HN among them), and its 687 stars sit far below every wire protocol in this index.
 The name is a collision hazard: a different "Agent Protocol" (agentprotocol.ai, from the 2023 e2b and AI Engineer Foundation effort, Show HN July 2023) standardized CLI agent invocation and shows up in the same search results.
 
 ## Strengths
@@ -96,14 +96,14 @@ My disagreeable claim: this lane matters more than the protocol-sprawl critics a
 
 ## References
 
-- https://github.com/langchain-ai/agent-protocol - repository: 687 stars (as of 2026-10-13), 65 forks, MIT, created 2024-11-12, pushed 2026-12-11 (#114, the streaming deprecation) (GitHub API, re-read 2026-12-20)
-- https://raw.githubusercontent.com/langchain-ai/agent-protocol/main/README.md - purpose, endpoint rationale, streaming spec, server stubs, implementations, and the LangGraph Platform superset claim (re-fetched 2026-11-21)
-- https://langchain-ai.github.io/agent-protocol/openapi.json - the OpenAPI document: title Agent Protocol, version 0.1.6, agents, threads, runs, streaming (its tag description now pointing at the streaming deprecation notice), and store endpoints (re-fetched 2026-12-20, still 0.1.6)
-- https://raw.githubusercontent.com/langchain-ai/agent-protocol/main/streaming/README.md - the streaming protocol's deprecation notice (2026-12-11, #114): LangChain's Agent Server and SDKs moving off it, no more releases of `@langchain/protocol` on npm or `langchain-protocol` on PyPI, the runs-threads-store core unaffected (fetched 2026-12-12)
-- https://langchain-ai.github.io/agent-protocol/api.html - the docs home the repository lists as its homepage (re-fetched 2026-11-21)
-- https://www.langchain.com/pricing-langgraph-platform - the commercial LangGraph Platform page (now a 301 redirect to https://www.langchain.com/pricing, which renders client-side), the superset implementation (re-fetched 2026-11-21)
-- https://hn.algolia.com/api/v1/search?query=langchain%20agent%20protocol&hitsPerPage=6 - the footprint scan: no dedicated launch thread for the LangChain spec, found 2026-10-07, re-fetched 2026-12-20
-- https://hn.algolia.com/api/v1/search?query=%22agent%20protocol%22&tags=story - the name-collision record: Show HN Agent Protocol (2023-07-24) and related stories for the older agentprotocol.ai spec (re-fetched 2026-12-20)
-- https://pypi.org/pypi/langchain-protocol/json - the streaming bindings' PyPI distribution: 0.0.22 latest, uploaded 2026-11-19 (re-fetched 2026-12-20, unchanged)
-- https://www.aegra.dev/ - the independent implementation's site: an open-source Agent Protocol server on your own Postgres behind the same LangGraph SDK, Apache-2.0, 1,329 GitHub stars, production users Mercanis, tmarket, ROQ Markets, and Diag n'Grow (re-fetched 2026-12-20, the four production users still listed)
-- https://github.com/aegra/aegra - the Aegra repository: 1,329 stars, 288 forks, Apache-2.0, Python, created 2025-07-20, pushed 2026-12-17, self-described open-source alternative to LangGraph Platform (GitHub API, re-read 2026-12-20)
+- https://github.com/langchain-ai/agent-protocol - repository: 687 stars (as of 2026-10-13), 66 forks, MIT, created 2024-11-12, pushed 2026-12-11 (#114, the streaming deprecation) (GitHub API, re-read 2026-12-26)
+- https://raw.githubusercontent.com/langchain-ai/agent-protocol/main/README.md - purpose, endpoint rationale, streaming spec, server stubs, implementations, and the LangGraph Platform superset claim (re-fetched 2026-12-26)
+- https://langchain-ai.github.io/agent-protocol/openapi.json - the OpenAPI document: title Agent Protocol, version 0.1.6, agents, threads, runs, streaming (its tag description now pointing at the streaming deprecation notice), and store endpoints (re-fetched 2026-12-26, still 0.1.6)
+- https://raw.githubusercontent.com/langchain-ai/agent-protocol/main/streaming/README.md - the streaming protocol's deprecation notice (2026-12-11, #114): LangChain's Agent Server and SDKs moving off it, no more releases of `@langchain/protocol` on npm or `langchain-protocol` on PyPI, the runs-threads-store core unaffected (re-fetched 2026-12-26, unchanged)
+- https://langchain-ai.github.io/agent-protocol/api.html - the docs home the repository lists as its homepage (re-fetched 2026-12-26)
+- https://www.langchain.com/pricing-langgraph-platform - the commercial LangGraph Platform page (now a 301 redirect to https://www.langchain.com/pricing, which renders client-side), the superset implementation (re-fetched 2026-12-26, still 301 to /pricing)
+- https://hn.algolia.com/api/v1/search?query=langchain%20agent%20protocol&hitsPerPage=6 - the footprint scan: no dedicated launch thread for the LangChain spec, found 2026-10-07, re-fetched 2026-12-26
+- https://hn.algolia.com/api/v1/search?query=%22agent%20protocol%22&tags=story - the name-collision record: Show HN Agent Protocol (2023-07-24) and related stories for the older agentprotocol.ai spec (re-fetched 2026-12-26)
+- https://pypi.org/pypi/langchain-protocol/json - the streaming bindings' PyPI distribution: 0.0.22 latest, uploaded 2026-11-19 (re-fetched 2026-12-26, unchanged)
+- https://www.aegra.dev/ - the independent implementation's site: an open-source Agent Protocol server on your own Postgres behind the same LangGraph SDK, Apache-2.0, 1,329 GitHub stars, production users Mercanis, tmarket, ROQ Markets, and Diag n'Grow (re-fetched 2026-12-26, the four production users still listed)
+- https://github.com/aegra/aegra - the Aegra repository: 1,329 stars (as of 2026-11-21), 307 forks, Apache-2.0, Python, created 2025-07-20, pushed 2026-12-22, latest release v0.14.0 (2026-12-15), self-described open-source alternative to LangGraph Platform (GitHub API, re-read 2026-12-26)
