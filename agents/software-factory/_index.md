@@ -19,6 +19,7 @@ End-to-end agent factories: stamped pipelines, learning loops, fleet harnesses, 
 - [Machinist](machinist/index.md) - the Go control plane that never starts agents, with dial-in runners, pipeline-gated jobs (presets until the 2026-11-30 rename), and a code-owned merge step (auto-merge on by default, opt-outable), early access, zero independent coverage.
 - [Open SWE](open-swe/index.md) - LangChain's async coding agent, rebranded Robin, that takes Slack threads, Linear issues, and PR conversations through sandboxed investigation, implementation, and validation to delivered pull requests, with review and CI in the loop and one deployment per trust boundary.
 - [Open-Inspect](open-inspect/index.md) - the community's open replica of Ramp's Inspect: a single-tenant, self-hosted background agent that takes sessions from web, Slack, GitHub, and Linear to attributed pull requests, with per-session scoped sandbox credentials and no release train.
+- [Orbi](orbi/index.md) - the AGPL GitHub-native factory that turns an `ai-ready` issue into an independently reviewed, merged PR and, on your label, a tagged release, with GitHub Issues as the only state store; self-hosted or Orbi Cloud, Pi-bound, zero independent coverage.
 - [Ouroboros](ouroboros/index.md) - the Agent OS that freezes a spec from an interview and verifies with the grading hidden from the worker, 15 runtimes.
 - [Super Simple Software Factory](super-simple-software-factory/index.md) - a repeatable agents-plus-code pipeline stamped into any repo as a skill, where Python owns the loop and each agent owns one bounded phase.
 - [SuperPlane](superplane/index.md) - a self-hosted platform that turns confidence-gated backlog issues into review-ready pull requests with durable run records.
@@ -41,3 +42,4 @@ Its members are compared on shared rows in the [Software Factory Feature Matrix]
 - 2026-11-07 - Added Open SWE.
 - 2026-11-07 - Added Open-Inspect.
 - 2026-11-21 - Added LoopForge.
+- 2026-12-26 - Added Orbi.
