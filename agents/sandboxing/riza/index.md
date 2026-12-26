@@ -1,7 +1,7 @@
 ---
 title: Riza
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, wasm, code-execution]
 readability: 3
@@ -22,7 +22,7 @@ SDKs for Python, TypeScript, and Go are Apache-2.0, generated with Stainless.
 ## Status
 
 Shutting down: the docs carried the banner "The Code Interpreter API is shutting down on October 1st, 2025" when I read them on 2026-12-22.
-The contradiction is visible in the same read: the pricing page and homepage stayed live, the changelog stops at self-hosted v0.6.0 (2026-08-04), and the SDK repositories have been quiet since August 2025.
+The contradiction is visible in the same read: the pricing page and homepage stayed live, the changelog stops at self-hosted v0.6.0 (2025-08-04), and the SDK repositories have been quiet since August 2025.
 SOC 2 Type 1 arrived in December 2024; the WASM boundary itself has no external audit.
 
 ## Strengths
@@ -62,6 +62,7 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 ## Changes
 
 - 2026-12-22 - Created.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the pricing page with every tier figure and rate unchanged, the docs root still carrying the 2025-10-01 shutdown banner, the changelog, the security, client-libraries, and self-hosting docs, both launch threads, the organization and Python SDK API reads); corrected the changelog's final entry to self-hosted v0.6.0 (2025-08-04), the note having carried the year as 2026.
 
 ## See also
 
@@ -74,7 +75,7 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 
 - https://riza.io/ - homepage: product claims, Hyperscout testimonial, scale language.
 - https://riza.io/pricing - tiers, limits table, SOC 2 and limitations FAQ, self-hosting mention.
-- https://riza.io/changelog - the changelog ending at self-hosted v0.6.0 (2026-08-04) and the remote MCP server.
+- https://riza.io/changelog - the changelog ending at self-hosted v0.6.0 (2025-08-04) and the remote MCP server.
 - https://docs.riza.io - docs root carrying the shutdown banner naming 2025-10-01.
 - https://docs.riza.io/interpreters/security.md - the WASM isolation guarantees.
 - https://docs.riza.io/getting-started/client-libraries.md - the Stainless-generated Python, Node.js, and Go SDKs.

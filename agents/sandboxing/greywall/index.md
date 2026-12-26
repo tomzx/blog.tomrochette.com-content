@@ -1,7 +1,7 @@
 ---
 title: Greywall
 created: 2026-10-08
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -39,6 +39,8 @@ At one hundred twenty-one days without a commit to main as of 2026-12-12 the rea
 At one hundred twenty-five days without a commit to main as of 2026-12-16 the reading stands, greyproxy still quiet since 2026-06-02, v0.3.7 still the newest release, and open issues holding at 31.
 
 At one hundred thirty-one days without a commit to main as of 2026-12-22 the reading stands, greyproxy still quiet since 2026-06-02 (re-read this run), v0.3.7 still the newest release (releases list re-read), and open issues holding at 31.
+
+At one hundred thirty-five days without a commit to main as of 2026-12-26 the reading stands, greyproxy still quiet since 2026-06-02 (re-read this run), v0.3.7 still the newest release (releases list re-read), and open issues holding at 31.
 
 ## Strengths
 
@@ -88,6 +90,8 @@ Not for containing actively malicious code (its own docs say so), and not as the
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred twenty-one days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, and the fork count refreshed (41 forks, 31 open issues unchanged, as of 2026-12-12, the star figure untouched per the exemption).
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred twenty-five days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, the Compared-to, Cautions, and Bottom-line Fence claims updated for the parent's train reaching v0.1.70 (2026-12-12), and open issues holding at 31 (the star figure untouched per the exemption).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search, the independent review); the quiet window extended to one hundred thirty-one days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, and open issues holding at 31 (the star figure untouched per the exemption).
+
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search still returning the near-zero footprint, the independent review); the quiet window extended to one hundred thirty-five days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, and open issues holding at 31 (the star figure untouched per the exemption).
 
 ## See also
 

@@ -21,7 +21,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Brood Box](brood-box/index.md) - Stacklok's libkrun microVM runner, changes land only through a per-file diff engine on a copy-on-write snapshot, with interactive review opt-in.
 - [Clawk](clawk/index.md) - the disposable-VM workstation tool, the agent gets its own Linux machine instead of yours, pre-1.0 on macOS.
 - [Container Use](container-use/index.md) - Dagger's MCP server giving each agent a container on its own git branch, the parallel-workflow entry archived by its README on 2026-12-03 after a release train that stopped in August 2025.
-- [CubePod](cubepod/index.md) - CubePlex's Kubernetes-native Kata microVM sandbox platform with a persistent block-backed rootfs, zero-export hibernation, and an E2B wire-compatible API, five weeks old with self-published numbers.
+- [CubePod](cubepod/index.md) - CubePlex's Kubernetes-native Kata microVM sandbox platform with a persistent block-backed rootfs, zero-export hibernation, and an E2B wire-compatible API, six weeks old with self-published numbers.
 - [CubeSandbox](cubesandbox/index.md) - Tencent's E2B-compatible RustVMM/KVM microVM sandbox, sub-60ms boots, its traction built on launch announcements rather than community discussion.
 - [Drop](drop/index.md) - the rootless namespace sandbox that reuses your installed Linux distro instead of an image or VM, optional gVisor underneath.
 - [E2B](e2b/index.md) - the hosted Firecracker-microVM sandbox API the category's self-hosted members measure themselves against, with its runtime now open source.
@@ -30,6 +30,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Flue](flue/index.md) - the Astro team's agent framework whose contribution is a three-tier sandbox taxonomy and durable execution.
 - [Freestyle](freestyle/index.md) - the hosted full-Linux-VM cloud for coding agents, memory-inclusive cloning and hibernation on its own bare metal, the category's strongest launch-day HN signal.
 - [Greywall](greywall/index.md) - the Fence fork that adds proxy-swapped credentials and an allow-by-default watch mode with a live dashboard, quiet since August 2026.
+- [Kuasar Sandbox](kuasar-sandbox/index.md) - the self-hosted Apache-2.0 microVM platform speaking the E2B Python SDK, with pause/resume keeping process memory and checkpoint loading, eight stars on a December release train.
 - [Landrun](landrun/index.md) - the Landlock-only kernel CLI wrapper with the category's largest wrapper-class footprint and Ubuntu and Debian packages, v0.2.0 (November 2026) shipping the ABI 10 UDP restrictions as a breaking default.
 - [mantrap](mantrap/index.md) - the fail-closed Linux bubblewrap wrapper that refuses to run when enforcement is unavailable, MIT and pip-installable, young at 17 stars.
 - [Microsandbox](microsandbox/index.md) - the libkrun microVM runtime with container workflows, agent-created sandboxes via skills and MCP, and the category's largest HN launch.
@@ -41,6 +42,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Overalls](overalls/index.md) - Geoffrey Huntley's self-hosted platform of persistent Firecracker microVM dev machines, the renamed Weaving Loom, a research preview whose second announced launch date (12 November 2026) has passed without a release.
 - [Riza](riza/index.md) - the WASM-isolate code-execution API from the sqlc authors, its hosted surface carrying a 2025 shutdown banner while the pricing page stayed live.
 - [Sandstorm](sandstorm/index.md) - DeepLethe's fleet-scale sandbox lifecycle manager, pausing idle gVisor containers and Firecracker microVMs to disk and restoring them on demand, v0.6.0 (November 2026) making gVisor the default backend.
+- [Uno](uno/index.md) - the hosted Firecracker microVM service with keyless air-gapped Instant VMs and persistent memory-kept cloud computers, effectively no community footprint yet.
 - [Yolobox](yolobox/index.md) - the container wrapper that gives coding agents full sudo inside while the home directory stays unmounted, accidents fenced and attackers out of scope by its own docs.
 
 Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandboxing-feature-matrix/index.md).
@@ -78,3 +80,5 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-12-22 - Added Freestyle.
 - 2026-12-22 - Added Riza.
 - 2026-12-25 - Added BoxLite.
+- 2026-12-26 - Added Kuasar Sandbox.
+- 2026-12-26 - Added Uno.

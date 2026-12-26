@@ -1,7 +1,7 @@
 ---
 title: CubePod
 created: 2026-12-15
-updated: 2026-12-22
+updated: 2026-12-26
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, kubernetes, kata, microvm, e2b-compatible]
 readability: 3
@@ -33,7 +33,8 @@ It self-hosts on Kubernetes with Kata and a raw-block CSI provider (Longhorn V2,
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cubeplexai/cubepod&type=date&legend=top-left" />
 </picture>
 
-v0.8.0 shipped 2026-11-24 with v0.8.1 on 2026-11-27, v0.8.2 on 2026-12-07, v0.8.3 on 2026-12-08, and v0.8.4 on 2026-12-10, and v0.8.5 shipped 2026-12-21 04:59 UTC as the newest release as of 2026-12-22, carrying per-sandbox CPU and memory overrides (the create call's `extension.resource` with cpu, memory, cpuRequest, and memoryRequest as Kubernetes quantity strings, validated in cubepod-gate, and `PodBox.spec.resources` beside it), with the PodTemplate resource-limit preservation fix landed the same day.
+v0.8.0 shipped 2026-11-24 with v0.8.1 on 2026-11-27, v0.8.2 on 2026-12-07, v0.8.3 on 2026-12-08, and v0.8.4 on 2026-12-10, and v0.8.5 shipped 2026-12-21 04:59 UTC, carrying per-sandbox CPU and memory overrides (the create call's `extension.resource` with cpu, memory, cpuRequest, and memoryRequest as Kubernetes quantity strings, validated in cubepod-gate, and `PodBox.spec.resources` beside it), with the PodTemplate resource-limit preservation fix landed the same day.
+v0.8.6 (2026-12-25 11:02 UTC) and v0.8.7 (2026-12-25 11:57 UTC) followed on 2026-12-25 as the newest releases as of 2026-12-26, the first adding an explicit image refresh on RootFS reset (the reset-rootfs call's `refresh_image` body re-resolving the template ref), the second fixing the resolved-image annotation's persistence across a concurrent SyncFromKube, with the repository pushed 2026-12-25.
 The Show HN launch on 2026-11-23 drew 1 point and zero comments, and a search of Hacker News returns no other story about the project, so the community footprint is the repository and its own documentation.
 
 ## Strengths
@@ -47,7 +48,7 @@ The Show HN launch on 2026-11-23 drew 1 point and zero comments, and a search of
 
 - **Every performance and comparison claim is self-published**: the README's table against E2B and standard sandboxes, the sub-50ms warm-pool claim, the about-1-second resume, and the 100 percent wire-compatibility claim have no independent replication, and a launch thread at 1 point means nobody has tested any of it in public.
 - The self-host path needs Kubernetes with Kata Containers and a raw-block CSI provider, a heavier stack than a single-binary sandbox, and the single-node Docker Compose path gives up the multi-node resume story.
-- The repository is five weeks old with a 0.8 line and CEP-numbered enhancements, so the API and the compatibility surface are still moving.
+- The repository is six weeks old with a 0.8 line and CEP-numbered enhancements, so the API and the compatibility surface are still moving.
 - The E2B comparison table is written by a competitor to E2B's hosted service, so read it as a spec sheet, not a benchmark.
 
 ## Pricing
@@ -70,6 +71,7 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 - 2026-12-15 - Created.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); v0.8.4 (2026-12-10) still the newest release with no push since 2026-12-14, so the young-platform reading stands.
 - 2026-12-22 - Recorded v0.8.5 (published 2026-12-21 04:59 UTC, per-sandbox CPU and memory overrides through the create call's `extension.resource` with cubepod-gate validation and `PodBox.spec.resources`, with the PodTemplate resource-limit fix landed the same day), with the repository pushed 2026-12-21.
+- 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); recorded v0.8.6 (2026-12-25 11:02 UTC, the reset-rootfs image refresh) and v0.8.7 (2026-12-25 11:57 UTC, the resolved-image persistence fix) as the newest releases, with the repository pushed 2026-12-25.
 
 ## See also
 
