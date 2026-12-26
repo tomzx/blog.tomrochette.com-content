@@ -1,7 +1,7 @@
 ---
 title: Veto
 created: 2026-09-27
-updated: 2026-12-22
+updated: 2026-12-25
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-authorization, policy-enforcement, tool-calls, human-in-the-loop, open-source]
 readability: 3
@@ -25,8 +25,8 @@ It is made by Plaw, Inc. (US), which lists Veto as an EU AI Pact signatory.
 ## Status
 
 Active product; the open-source repository woke up.
-The repository was created 2026-01-02 and sits at 14 stars and 2 forks as of 2026-11-05, with 2 open pull requests and no open issues as of 2026-12-22 (earlier reads took GitHub's open-item count for open issues), and after 113 days of silence (no push since 2026-06-18) it received five release-engineering commits on 2026-10-09: CI moved to Depot, npm trusted publishing enabled, a first receipt package staged with provenance, and a Neon Postgres receipt persistence example, and on 2026-10-14 the revival gained its first feature commit (runtime action SDK clients, PR 252), followed by a docs-only commit on 2026-10-30 (a Neon logo and README link, PR 260), still with no new tag (the latest published release remains `veto-sdk@2.9.3` on 2026-05-07).
-The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), still open and off the default branch; master's newest commit moved on 2026-12-19 to the merge of pull request 262 (Linux CI runners, Zod 4 supported alongside Zod 3, and release-branch refreshes preserved), after holding at the 2026-10-30 commit through 2026-12-10.
+The repository was created 2026-01-02 and sits at 14 stars and 2 forks as of 2026-11-05, with no open pull requests and no open issues as of 2026-12-26 (none on 2026-12-25, 2 open pull requests on 2026-12-22; earlier reads took GitHub's open-item count for open issues), and after 113 days of silence (no push since 2026-06-18) it received five release-engineering commits on 2026-10-09: CI moved to Depot, npm trusted publishing enabled, a first receipt package staged with provenance, and a Neon Postgres receipt persistence example, and on 2026-10-14 the revival gained its first feature commit (runtime action SDK clients, PR 252), followed by a docs-only commit on 2026-10-30 (a Neon logo and README link, PR 260); the tag drought ended on 2026-12-24 with the sdk-py@0.19.0 release, the first published release since veto-sdk@2.9.3 (2026-05-07), whose strict mode now refuses every tool call until its rules can be used (0.15.3 skipped an unusable rule file and let the calls run) and whose Veto Cloud path asks the server on every allowed call and refuses when the server is down.
+The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), merged since the 2026-12-22 read; master's newest commit moved on 2026-12-24 to the test fix leaving the schema compile out of the speed test (PR 265) beside the CI pinning every action to a commit (PR 264), after the 2026-12-19 merge of pull request 262 (Linux CI runners, Zod 4 supported alongside Zod 3, and release-branch refreshes preserved), which had held from the 2026-10-30 commit through 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PlawIO/veto&type=date&theme=dark&legend=top-left" />
@@ -34,7 +34,7 @@ The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), stil
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PlawIO/veto&type=date&legend=top-left" />
 </picture>
 
-The website, docs, and pricing pages remain live with plan prices unchanged (re-verified 2026-12-22), and the company markets to agent vendors and regulated buyers, so the commercial product is clearly alive while the public source has shipped nothing new yet.
+The website, docs, and pricing pages remain live with plan prices unchanged (re-verified 2026-12-26), and the company markets to agent vendors and regulated buyers, so the commercial product is clearly alive and the public source shipped its first release of the revival on 2026-12-24 (sdk-py@0.19.0).
 **The public footprint is small: a Hacker News search for Veto returns nothing relevant, and the starred count is in the low tens, so adoption evidence comes from the product surfaces rather than the community.**
 One operational wrinkle the README states plainly: Plaw does not yet control the unscoped `veto` npm name, so installs use the `veto-cli` package form until the transfer completes.
 
@@ -93,6 +93,8 @@ Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Gu
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live, the plan prices, policy packs, and Hosted volume selector re-read in the raw HTML and unchanged ($0, $299, $1,499, $3,999, $0.75 overage, the three packs at $1,500, $2,000, and $750 on the home page), and the repository quiet with no push past 2026-11-03 and no new tag past veto-sdk@2.9.3; no drift.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the plan prices re-read in the raw HTML unchanged ($0, $299, $1,499, and $3,999 behind the same JSX comment splits, the $0.75 overage and the 5,000-check free cap present); the repository quiet with no push past 2026-11-03 and no new tag past veto-sdk@2.9.3, and the HN search still returning nothing relevant; no drift.
 - 2026-12-22 - Full rotation re-verification: every cited URL re-fetched and live, the plan prices re-read in the raw HTML unchanged ($0, $299, $1,499, and $3,999 behind the same JSX comment splits, the $0.75 overage and the 5,000-check free cap present), the three policy packs unchanged on the home page ($1,500, $2,000, $750), the README's adapter matrix (the Browser Use and OpenClaw rows included), the npm-name caveat, and the docs' approval and receipt content confirmed, and the repository holding at the 2026-12-19 merge of pull request 262 with no new tag past veto-sdk@2.9.3, 2 open pull requests and no open issues by the search API as of 2026-12-22; no drift.
+
+- 2026-12-25 - The public source shipped its first release of the revival: sdk-py@0.19.0 (2026-12-24), the first published release since veto-sdk@2.9.3 (2026-05-07), and its notes carry two enforcement changes: strict mode now refuses every tool call until the rules can be used, where 0.15.3 skipped an unusable rule file and let the calls run, and the Veto Cloud path asks the server on every allowed call and refuses when the server is down; both open pull requests from the 2026-12-22 read (261 and 262's follow-ups) have merged and the counters read zero open.
 
 ## See also
 
