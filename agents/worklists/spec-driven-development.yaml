@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-26
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-25
+    last_checked: 2026-12-26
 # 40 most recent digest lines here (221 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-25 | spec-driven-development | the spec-kitty pypistats retry failed again (404 for the package name), the figure standing at its 2026-12-20 read | keeps the 2026-12-23 line's retry-then-retire rule in force for the next volatile pass"
