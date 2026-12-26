@@ -1,7 +1,7 @@
 ---
 title: "Skills Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-25
+updated: 2026-12-26
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, skills, agent-extensions]
 readability: 3
@@ -55,7 +55,7 @@ The permissions row tells the story: SkillMD's published verdicts stopped advert
 The standard needs no registry at all, skills.sh won the distribution slot by wrapping git and symlinking into 76 harnesses (agent table as of 2026-12-22), its leaderboard counts opt-out CLI telemetry rather than ratings, one company controls the ranking surface of a nominally open ecosystem, which is the cell I would watch, and skills.md is the counter-model where the artifact never arrives as a git checkout, it executes on the vendor's servers.
 
 **The Agent-Native column is the first pack in the matrix, and it reads differently from the nine infrastructure columns and from the two content columns that joined after it: it consumes the spec's portable core, adds no enforcement of its own, and its pull is toward Builder.io's own stack, the hosted Dispatch MCP endpoint and the hosted plans app its flagship skills default to.**
-The cell to watch is stewardship: the pack has grown to 30 skills (the 12-18 sync of the four an-mod skills, #136, after the 11-15 remix addition and the 10-28 efficient-orchestrator addition with two helpers converted to explicit-only aliases) with an experimental factory family, the catalog ships an MIT LICENSE file and the framework's license signal healed on 2026-10-20 (root LICENSE file restored, package.json back to MIT, GitHub detection agreeing, catalog 4.6k and framework 7.1k stars, npm now 0.4.39 as of 2026-12-25), and there is still no independent coverage as of 2026-12-16, so the pack is one company's opinion on a multiple-releases-a-day cadence.
+The cell to watch is stewardship: the pack has grown to 30 skills (the 12-18 sync of the four an-mod skills, #136, after the 11-15 remix addition and the 10-28 efficient-orchestrator addition with two helpers converted to explicit-only aliases) with an experimental factory family, the catalog ships an MIT LICENSE file and the framework's license signal healed on 2026-10-20 (root LICENSE file restored, package.json back to MIT, GitHub detection agreeing, catalog 4.6k and framework 7.1k stars, npm now 0.4.40 as of 2026-12-26), and there is still no independent coverage as of 2026-12-16, so the pack is one company's opinion on a multiple-releases-a-day cadence.
 
 **Fourteen of the fifteen columns cost nothing outright, and the missing row is still versioning.**
 skills.md is the first paid column (Pro $20 per month with 2,500 credits bundled, repriced from $12 at the 1.0 relaunch recorded 2026-12-25, Max $49 and Ultra $99 added, plus per-run credits), Snyk's scanner is free on a Snyk account with the enterprise Evo fleet reporting paid, the spec has no version or dependency story, OpenCode has none, Anthropic versions only through its Skills API, and pinning is left to git discipline or third parties like Skilleton.
@@ -135,6 +135,7 @@ skills.md is the first paid column (Pro $20 per month with 2,500 credits bundled
 - 2026-12-22 - Volatile refresh: the Headcount Kind cell records the second account disappearance (the repository, the account endpoint, the raw README, and the github.com page all 404 on 2026-12-22, the GitHub Pages still serving, after the worklist pass read pushed_at 2026-12-21), and the reading prose's Agent-Native npm figure moved to 0.4.35 as of 2026-12-22, and the skills-sh install-target cell and comparison prose moved from 78 to 76 (the CLI's agent table re-counted at 32 rows naming 76 `--agent` targets, its README headline still reading 74 more and disagreeing with the table); no membership change.
 - 2026-12-23 - Volatile refresh: the Snyk Agent Scan tagged-releases cell moved to v0.7.5 (published 2026-12-22) and the reading prose's Agent-Native npm figure moved to 0.4.36 as of 2026-12-23; no membership change.
 - 2026-12-25 - Volatile refresh: the skills.md Cost, Runtimes, and Distribution cells and cost prose moved to the 1.0 relaunch reading (Pro $20 with 2,500 credits bundled, Max $49 and Ultra $99 added, most skills free, documented agents Claude, Codex, Cursor, OpenCode, Antigravity, self-hosting gone from the docs) and the Agent-Native npm figure in prose moved to 0.4.39; no membership change.
+- 2026-12-26 - Volatile refresh: the reading prose's Agent-Native npm figure moved to 0.4.40 as of 2026-12-26; no membership change.
 
 ## See also
 
