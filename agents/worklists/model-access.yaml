@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-26
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-25
+    last_checked: 2026-12-26
 # 40 most recent digest lines here (278 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-25 | model-access | a source-commit delta flagged against a last-checked date is re-read by commit date before a continuation is dispatched, because the commits API's newest entries can predate the boundary | the rafska/awesome-local-llm 2-commit README delta resolved empty: both commits carry author and committer dates of 2026-12-23, before the 2026-12-24 last-checked, no addition to resolve"
