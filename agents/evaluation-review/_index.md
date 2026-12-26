@@ -37,6 +37,7 @@ Where quality control lives in the agent workflow: CI gates, dashboards, machine
 - [slop-grader](slop-grader/index.md) - the MIT CLI that grades documents and diffs line by line against Markdown rulesets with Jev decision models, exhaustive by construction and priced in thousandths of a cent per question.
 - [SlopCodeBench](slopcodebench/index.md) - the UW-Madison-led MIT benchmark that scores coding agents across 196 checkpoints of extending their own code as the specification grows, pricing the structural erosion and verbosity single-shot benchmarks never charge for; 324 stars as of 2026-11-22 with HumanLayer's public model shootouts as the loudest adoption.
 - [SWE-bench](swe-bench/index.md) - the Princeton NLP benchmark scoring whether a generated patch resolves a real GitHub issue under the repository's own held-out tests, the field's default yardstick with its leakage and contamination critiques documented.
+- [Validation Bench](validation-bench/index.md) - Greptile's Apache-2.0 code-review benchmark: 168 merged PRs labelled with the 1,046 bugs they introduced, judged by published graders on Harbor tasks, every official leaderboard run team-conducted and the vendor's own reviewer on top.
 - [Verbatim Citation Gate](verbatim-citation-gate/index.md) - the MIT two-stage citation auditor: a zero-token deterministic gate for fabricated quotes, then a skeptical judge that fails closed.
 - [Workshop](workshop/index.md) - Raindrop's local debugger where the coding agent reads traces, writes evals, and fixes what fails.
 - [τ²-bench](tau2-bench/index.md) - Sierra's dual-control benchmark scoring tool-using customer-service agents on the simulated database's end state while an LLM-simulated user works their own tools, deterministic reward, text and full-duplex voice in six languages.
@@ -75,3 +76,4 @@ Its members are compared on shared rows in the [Evaluation and Review Feature Ma
 - 2026-12-05 - Added Millennium Harness.
 - 2026-12-14 - Added AgentInspect.
 - 2026-12-14 - Added Bend.
+- 2026-12-26 - Added Validation Bench.
