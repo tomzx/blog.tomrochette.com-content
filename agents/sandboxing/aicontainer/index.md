@@ -1,7 +1,7 @@
 ---
 title: aicontainer
 created: 2026-10-12
-updated: 2026-12-23
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, devcontainer, containers, isolation, open-source]
 readability: 3
@@ -96,6 +96,7 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (repository, npm registry and downloads, GitHub releases, the devcontainer spec, the Trail of Bits devcontainer, the HN search); 0.16.2 still the newest npm and GitHub release with 1,626 trailing-month downloads (2026-11-20 to 2026-12-19), main's only movement the unreleased 2026-12-16 CLI fix, repository pushed 2026-12-17.
 - 2026-12-23 - Volatile check: no default-branch commit past the 2026-12-16 CLI fix with the repository-level push holding at 2026-12-21, npm and the GitHub releases still at 0.16.2.
+- 2026-12-27 - Volatile check: the repository-level push moved to 2026-12-26 with the 2026-12-25 FUNDING.yml sponsor-username update the only default-branch commit past the 2026-12-16 CLI fix, npm and the GitHub releases still at 0.16.2.
 
 ## See also
 

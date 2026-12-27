@@ -1,7 +1,7 @@
 ---
 title: CubeSandbox
 created: 2026-09-16
-updated: 2026-12-25
+updated: 2026-12-27
 readability: 3
 audience_notes: >
   Engineers comparing self-hosted alternatives to hosted sandbox APIs, who need to serve untrusted agent code at density on their own fleet.
@@ -120,6 +120,7 @@ Not for macOS or workstation use, and not for anyone who needs independently ver
 - 2026-12-22 - Volatile refresh: the batch ran on through 2026-12-22 (the static resolver grant required before DNS learning, cube-proxy's file-descriptor exhaustion fixed, cubemastercli accepting multiple snapshot IDs per delete, and templatecenter's redo --all-nodes), v0.9.0 still the newest versioned release, open issues and PRs moving from 238 to 244 (110 issues only by the search API), with the repository pushed 2026-12-22.
 - 2026-12-23 - Recorded v0.9.1 (2026-12-23, 113 PRs from 28 contributors: CubeS3lvol and the Tencent Cloud Terraform deployer formally removed on the schedule their v0.9.0 deprecations set for v1.0.0, Cubestor cluster-shared template system disks with one-click XFS and JuiceFS migration, ublk block-device storage, streamed template builds, the global egress denylist overriding sandbox policies, DNS server identity validation, built-in alerting and Tempo tracing, the bundled JuiceFS plugin with NFSv4, and Helm control-plane console logging), open issues and PRs moving from 244 to 243 (114 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-25 - Volatile refresh: main ran on through 2026-12-24 past v0.9.1 (the Cubestor prealloc ramp-up, reflink meta-band, and remap-sync optimization, cubeapi accepting E2B's cpuCount and memoryMB on sandbox create, and two cubelet probe fixes isolating internal probe traffic from sandbox idle activity and closing readiness-probe connections so auto-pause lands on time), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-24.
+- 2026-12-27 - Volatile refresh: main ran on through 2026-12-26 past v0.9.1 (Cubestor fixes preserving unknown header flags and unifying overlay metadata checks, image import/export concurrency races closed, and cubestord auto-deriving its worker thread count), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-26.
 
 ## See also
 

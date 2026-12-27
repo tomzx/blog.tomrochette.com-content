@@ -2,7 +2,7 @@
 showArticleList: false
 title: Sandboxing
 created: 2026-09-24
-updated: 2026-12-25
+updated: 2026-12-27
 visible: true
 status: in progress
 tags: [agents, sandboxing]
@@ -40,6 +40,8 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [OpenSandbox](opensandbox/index.md) - the Apache-2.0 general sandbox platform (SDKs, CLI, MCP, K8s runtimes) that grew on GitHub trend charts, not Hacker News.
 - [OpenShell](openshell/index.md) - NVIDIA's container-and-MicroVM runtime, donated to the CNCF as a Sandbox project, where declarative policy and inference-proxy keys make the boundary credible.
 - [Overalls](overalls/index.md) - Geoffrey Huntley's self-hosted platform of persistent Firecracker microVM dev machines, the renamed Weaving Loom, a research preview whose second announced launch date (12 November 2026) has passed without a release.
+- [Panes](panes/index.md) - the hosted persistent Windows-desktop VM service for agents, Office automation over MCP and SDKs with per-second billing, young and self-published.
+- [Quiet Robot Sandboxes](quiet-robot-sandboxes/index.md) - the hosted Linux-microVM sandbox suite with half-second start and resume claims, outbound network rules, and approval-gated commands, effectively no community footprint.
 - [Riza](riza/index.md) - the WASM-isolate code-execution API from the sqlc authors, its hosted surface carrying a 2025 shutdown banner while the pricing page stayed live.
 - [Sandstorm](sandstorm/index.md) - DeepLethe's fleet-scale sandbox lifecycle manager, pausing idle gVisor containers and Firecracker microVMs to disk and restoring them on demand, v0.6.0 (November 2026) making gVisor the default backend.
 - [Uno](uno/index.md) - the hosted Firecracker microVM service with keyless air-gapped Instant VMs and persistent memory-kept cloud computers, effectively no community footprint yet.
@@ -82,3 +84,5 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-12-25 - Added BoxLite.
 - 2026-12-26 - Added Kuasar Sandbox.
 - 2026-12-26 - Added Uno.
+- 2026-12-27 - Added Panes.
+- 2026-12-27 - Added Quiet Robot Sandboxes.

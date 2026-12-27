@@ -1,7 +1,7 @@
 ---
 title: Freestyle
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, virtual-machines]
 readability: 3
@@ -65,6 +65,7 @@ Not for self-hosting purists, Windows workloads, or anyone who needs an audited 
 ## Changes
 
 - 2026-12-22 - Created.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the site, the pricing page re-read answering with the plan tiers present and the usage-rate figures beyond the condensed read, the organization API read answering through the authenticated path); the recorded usage rates keep their 2026-12-22 as-of, and with no repository and no release train to track the hosted-product reading stands.
 
 ## See also
 

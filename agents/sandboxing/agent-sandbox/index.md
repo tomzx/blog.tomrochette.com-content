@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -111,6 +111,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-12-17 - Volatile refresh: main ran on through 2026-12-17 (wide printer columns on the Agent Sandbox CRDs, sandboxd error responses cleaned up for bad cwd and watch paths and retry-unfixable filesystem errors, and the docs and example updates), v1.0.14 still the newest release, open issues and PRs moving from 252 to 244 (153 issues only by the search API), with the repository pushed 2026-12-17.
 - 2026-12-19 - Recorded v1.0.15 (2026-12-17 19:58 UTC, published after that day's volatile read still naming v1.0.14 newest: the PVC retention policy for Sandbox and SandboxTemplate, namespace-scoped controller deployments, -o wide printer columns, GKE Pod Snapshots SDK extensions, the sandboxd, SandboxClaim, and managed-Client error-handling work, and credential-free release tooling) landing the train recorded above, and main's post-release batch through 2026-12-19 (the Python SDK claim-tracking fix, the TypeScript enableTracing fix matching Go and Python trace context, the docs-site README link resolution, the Helm and OLM installation docs, and the OCI Helm chart publish-and-promote CI), open issues and PRs moving from 244 to 238 (146 issues only by the search API), with the repository pushed 2026-12-19.
 - 2026-12-23 - Volatile refresh: main ran on through 2026-12-23 unreleased past v1.0.15 (the retained-PVC fix safe across controller downgrades, the PR template's AI usage disclosure, Helm CRD guidance in the release tooling, and the vscode-sandbox router-path docs), open issues and PRs moving from 238 to 241 (140 issues only by the search API), with the repository pushed 2026-12-23.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Show HN record); the pushed date holds at 2026-12-23 with v1.0.15 still the newest release, so the active-train reading stands.
 
 ## See also
 

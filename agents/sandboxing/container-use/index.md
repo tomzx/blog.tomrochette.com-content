@@ -1,7 +1,7 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2026-12-23
+updated: 2026-12-27
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
@@ -84,6 +84,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread); container-use.com still answers 301 and the GitHub archived flag is still unset as of 2026-12-14, with no push past 2026-12-07, so the archived reading stands.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread), and the GitHub archived flag now reads set, with no push past 2026-12-07, so the archived reading stands confirmed.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread), the GitHub archived flag still set with no push past 2026-12-07, so the archived reading stands.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing, the README through its raw copy, the five docs pages through theirs); the archived reading stands with no push past 2026-12-07 and v0.4.2 still the newest release.
 
 ## See also
 
