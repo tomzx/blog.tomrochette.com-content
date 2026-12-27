@@ -1,7 +1,7 @@
 ---
 title: Workshop
 created: 2026-08-30
-updated: 2026-12-19
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source]
 readability: 3
@@ -89,6 +89,7 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (v0.1.24 still the newest release, the repository last pushed 2026-11-05, the 2026-12-05 pricing read stands).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the raindrop.ai pages, the pricing home, the Series A post, and the launch thread still 9 points), v0.1.24 still the newest release, and the repository-level 2026-12-17 push read as a side-branch move with the default branch still 2026-11-05.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, the raindrop.ai home re-read with Hobby still $0 with 1,000 events a month included and Pro still $299 plus the $0.003 up to 1M then $0.002 per-event overage, the launch thread re-confirmed at 9 points), no dated volatile figure to refresh.
 
 ## See also
 
