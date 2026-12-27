@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -111,6 +111,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the light star-history chart's batch 403 answered 200 on a solo retry), no push since December 2, and the README's Palomar submission framing and project table unchanged.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, no push since December 2, and the README's project table and the vp-vnp and isp-hilbert-spaces disclosure cautions standing.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the formal-math light star-history chart's batched 403 answered 200 on a solo re-attempt), no push on formal-math since December 2, the community riemann-hypothesis cleanup repository still moving (pushed December 22) with its recorded description standing, and Nature's November 20 report answering 503 to scripted and browser-user-agent clients, the wall recorded on its citation line.
 
 ## See also
 
@@ -140,7 +141,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ - the Lean FRO and Mathlib Initiative joint statement of November 21, 2026: 17 million lines, the four satisfied criteria, and the independent checkers (fetched 200, 2026-11-24)
 - https://math.mit.edu/~drew/grh/ - Andrew Sutherland's verification page: the check-by-check results as of November 23, 2026, with the lake comparator run still in progress (fetched 200, 2026-11-24)
 - https://github.com/leanprover-community/riemann-hypothesis - the community cleanup repository: the five theorem statements, the comparator setup, and the `original` branch preserving Alpöge's release (fetched 200, 2026-11-24)
-- https://www.nature.com/articles/d41586-026-03812-7 - Nature's November 20, 2026 report (updated November 23): Masullo's rival preprint, Granville's and Maynard's assessments, the $1.5 trillion IPO valuation, and Anthropic's non-response (fetched 200, 2026-11-24)
+- https://www.nature.com/articles/d41586-026-03812-7 - Nature's November 20, 2026 report (updated November 23): Masullo's rival preprint, Granville's and Maynard's assessments, the $1.5 trillion IPO valuation, and Anthropic's non-response (fetched 200, 2026-11-24; 503 to scripted and browser-user-agent clients on 2026-12-27, the wall recorded and the facts kept in the prose)
 - https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/ - Scientific American's November 20, 2026 report: Sutherland's independent compilation and the Pasten and Pagano reactions (fetched 200, 2026-11-24)
 - https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem - The Verge's November 20, 2026 report: the Thursday IPO, Anthropic's non-involvement, and the Clay two-year rule (fetched 200, 2026-11-24)
 - https://github.com/anthropics/formal-math/tree/main/vp-vnp - the vp-vnp README: the VP ≠ VNP statement, the internal-research-model discovery, the no-human-check disclosure, and the build and comparator instructions (fetched 200, 2026-11-24)
