@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-27
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
 # 53 most recent digest lines here (229 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-26 | context-engines | a matrix correction that names a cell is verified against the cell text itself, not only the reading prose, because the 2026-12-20 code-review-graph platform-count correction landed only in the prose while the cell still read sixteen | the cell fixed 2026-12-26 in the same run that surfaced it"

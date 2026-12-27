@@ -1,7 +1,7 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
 readability: 3
@@ -88,6 +88,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-12-23 - The 2026-12-23 pushed signal resolved as off-main activity: main's commits feed read empty above the recorded 2026-12-19 origin-guard merge (#1050) and the sol-pi-v2-exp compare read even with no branch commits (ahead 0, thirteen behind main's tip), with no release since voxt-fast-v0.4.0; pushed refreshed to 2026-12-23 and forks and open issues and pull requests refreshed (308 and 97).
 - 2026-12-25 - The 2026-12-25 pushed signal resolved as star-history branch activity (the events feed naming refs/heads/star-history pushes), main's commits feed empty above the recorded state and the sol-pi-v2-exp compare still even with no branch commits, with no release since voxt-fast-v0.4.0; pushed refreshed to 2026-12-25 and forks and open issues and pull requests refreshed (308 and 97).
 - 2026-12-26 - Caught the 2026-12-25 SoL-Studio addition the same-day feed check missed (the sol-studio branch work landing on main as #145 at 11:37 UTC, hours after the check): the README's 2026-12-24 news introducing SoL-Studio, which links skills through a local MCP server for Claude Code, Codex CLI, and Pi so one call runs several, with one `look()` call rebuilding and previewing after an edit and the 50-task CrossSkill-Bench beside it, the README claiming 6.1 percent higher pass rate, 26.5 percent lower model cost, and 19.8 percent faster average completion against native tools; the definition, What it is, and Status updated; forks and open issues and pull requests refreshed (308 and 96), the later 2026-12-25 and 2026-12-26 pushes resolving as star-history branch activity.
+- 2026-12-27 - The 2026-12-27 pushed signal resolved as star-history branch activity (the events feed naming refs/heads/star-history), main's commits feed empty above the recorded state and the sol-pi-v2-exp compare reading the branch merged (0 ahead, 14 behind main's tip, was 13), with no release since voxt-fast-v0.4.0; pushed refreshed to 2026-12-27 and forks and open issues and pull requests refreshed (308 and 96).
 
 ## See also
 
