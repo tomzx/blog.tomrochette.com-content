@@ -1,7 +1,7 @@
 ---
 title: TinyAGI
 created: 2026-08-27
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, one-person-company, open-source, stall-record]
 readability: 3
@@ -23,7 +23,7 @@ It began life as jlia0's TinyClaw, a tiny Claude Code wrapper for a 24/7 persona
 ## Status
 
 Stalled, kept here as the record.
-Created 2026-02-09, last release v0.0.20 on 2026-03-26, last push 2026-03-30, with 3,621 stars, 502 forks, and 72 open issues accumulating since (stall unchanged when re-checked 2026-12-26; stars exempt).
+Created 2026-02-09, last release v0.0.20 on 2026-03-26, last push 2026-03-30, with 3,621 stars, 502 forks, and 72 open items accumulating since (46 issues and 26 pull requests by the search API; stall unchanged when re-checked 2026-12-27; stars exempt).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TinyAGI/tinyagi&type=date&theme=dark&legend=top-left" />
@@ -81,6 +81,7 @@ The disagreeable claim I will defend: TinyAGI's death was not failure of executi
 - 2026-12-09 - Full rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal, the TinyClaw origin still redirecting, the 1-point launch thread, the repository and its API live through the authenticated reads), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters held (506 forks, 72 open issues), stars exempt.
 - 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal, the TinyClaw origin still redirecting, the 1-point launch thread, the repository and its API live through the authenticated reads), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters moved to 505 forks with the 72 open issues held, stars exempt.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal, the TinyClaw origin still redirecting, the 1-point launch thread, the repository and its API read through the authenticated API), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters held (505 forks, 72 open items of which 46 issues and 26 pull requests by the search API), stars exempt.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal still serving the TinyAGI Office shell, the TinyClaw origin still redirecting to the TinyAGI repository, the 1-point launch thread still zero comments, the repository and its API read through the authenticated API), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters moved to 502 forks with the open items refreshed by type (46 issues and 26 pull requests), stars exempt.
 
 ## See also
 

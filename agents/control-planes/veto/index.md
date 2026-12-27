@@ -1,7 +1,7 @@
 ---
 title: Veto
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-authorization, policy-enforcement, tool-calls, human-in-the-loop, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is made by Plaw, Inc. (US), which lists Veto as an EU AI Pact signatory.
 
 Active product; the open-source repository woke up.
 The repository was created 2026-01-02 and sits at 14 stars and 2 forks as of 2026-11-05, with no open pull requests and no open issues as of 2026-12-26 (none on 2026-12-25, 2 open pull requests on 2026-12-22; earlier reads took GitHub's open-item count for open issues), and after 113 days of silence (no push since 2026-06-18) it received five release-engineering commits on 2026-10-09: CI moved to Depot, npm trusted publishing enabled, a first receipt package staged with provenance, and a Neon Postgres receipt persistence example, and on 2026-10-14 the revival gained its first feature commit (runtime action SDK clients, PR 252), followed by a docs-only commit on 2026-10-30 (a Neon logo and README link, PR 260); the tag drought ended on 2026-12-24 with the sdk-py@0.19.0 release, the first published release since veto-sdk@2.9.3 (2026-05-07), whose strict mode now refuses every tool call until its rules can be used (0.15.3 skipped an unusable rule file and let the calls run) and whose Veto Cloud path asks the server on every allowed call and refuses when the server is down.
-The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), merged since the 2026-12-22 read; master's newest commit moved on 2026-12-24 to the test fix leaving the schema compile out of the speed test (PR 265) beside the CI pinning every action to a commit (PR 264), after the 2026-12-19 merge of pull request 262 (Linux CI runners, Zod 4 supported alongside Zod 3, and release-branch refreshes preserved), which had held from the 2026-10-30 commit through 2026-12-10.
+The push of 2026-11-03 is pull request 261 (release jobs on Depot runners), merged since the 2026-12-22 read; master's newest commit moved on 2026-12-26 to the release chore minting sdk-py@0.19.1 (#267) beside the sdk-python homepage fix pointing the PyPI page at veto.so (#266), after the 2026-12-24 test fix leaving the schema compile out of the speed test (PR 265) beside the CI pinning every action to a commit (PR 264), after the 2026-12-19 merge of pull request 262 (Linux CI runners, Zod 4 supported alongside Zod 3, and release-branch refreshes preserved), which had held from the 2026-10-30 commit through 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PlawIO/veto&type=date&theme=dark&legend=top-left" />
@@ -95,6 +95,8 @@ Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Gu
 - 2026-12-22 - Full rotation re-verification: every cited URL re-fetched and live, the plan prices re-read in the raw HTML unchanged ($0, $299, $1,499, and $3,999 behind the same JSX comment splits, the $0.75 overage and the 5,000-check free cap present), the three policy packs unchanged on the home page ($1,500, $2,000, $750), the README's adapter matrix (the Browser Use and OpenClaw rows included), the npm-name caveat, and the docs' approval and receipt content confirmed, and the repository holding at the 2026-12-19 merge of pull request 262 with no new tag past veto-sdk@2.9.3, 2 open pull requests and no open issues by the search API as of 2026-12-22; no drift.
 
 - 2026-12-25 - The public source shipped its first release of the revival: sdk-py@0.19.0 (2026-12-24), the first published release since veto-sdk@2.9.3 (2026-05-07), and its notes carry two enforcement changes: strict mode now refuses every tool call until the rules can be used, where 0.15.3 skipped an unusable rule file and let the calls run, and the Veto Cloud path asks the server on every allowed call and refuses when the server is down; both open pull requests from the 2026-12-22 read (261 and 262's follow-ups) have merged and the counters read zero open.
+
+- 2026-12-27 - Volatile refresh: sdk-py@0.19.1 (2026-12-26) is a packaging patch pointing the Python SDK's PyPI homepage at veto.so (#266) with its release chore the newest master commit (#267); no enforcement-surface change and the counters holding at zero open.
 
 ## See also
 
