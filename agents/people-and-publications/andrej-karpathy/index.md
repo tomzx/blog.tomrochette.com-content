@@ -1,7 +1,7 @@
 ---
 title: Andrej Karpathy
 created: 2026-08-29
-updated: 2026-12-19
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, people, publications, developer, model-researcher]
 readability: 3
@@ -81,6 +81,7 @@ Not for people who need a current-events feed or want vendor-neutral, non-fronti
 - 2026-12-07 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and the blog-index reference line corrected to name HackerTube as the newest entry, having still read the Sequoia Ascent essay.
 - 2026-12-11 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch again): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch again): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
+- 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch again): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
 
 ## See also
 

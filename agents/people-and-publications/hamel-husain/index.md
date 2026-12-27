@@ -1,7 +1,7 @@
 ---
 title: Hamel Husain
 created: 2026-08-29
-updated: 2026-12-18
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, evals, applied-ai, llm-practitioner, llm=glm-5.4]
 readability: 3
@@ -87,6 +87,7 @@ Not for someone looking for survey-level breadth or for a tool recommendation; i
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): the newest post is still "How To Use Decision Models for Evals" (2026-10-20), the Maven page now lists one open cohort (Cohort 8, January 30 to March 27, 2027) after the October 10 cohort ended 2026-11-21 at an unchanged $4,500, and the Cautions line still carrying the pre-reprice $4,200 is corrected to $4,500.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): his site now states he works on Applied Evals at OpenAI, ending the independent-consultant framing (opening and What-it-is updated), the newest post is still "How To Use Decision Models for Evals" (2026-10-20), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): "Lies, Damned Lies, and AI Benchmarks" (2026-12-17, co-written with Antaripa Saha) ends the seven-week posting quiet and leads the blog, added to Status and References (URL fetched this run); the O'Reilly book moved from forthcoming to out per Shreya Shankar's homepage (read this run); the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
+- 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): the blog still leads with "Lies, Damned Lies, and AI Benchmarks" (2026-12-17), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 
 ## See also
 

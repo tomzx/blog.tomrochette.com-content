@@ -1,7 +1,7 @@
 ---
 title: Geoffrey Huntley
 created: 2026-09-24
-updated: 2026-12-18
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, agentic-engineering, automation]
 readability: 3
@@ -86,6 +86,7 @@ Not for teams seeking a vetted brownfield process, and not for readers who canno
 - 2026-11-22 - Rotation re-verification: the pause ended, "the answer to ai is engineering" (2026-11-11, the AI DevCon New York talk write-up) now leads the homepage; added to Status and References (URL fetched this run), every other cited URL re-fetched and live.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: no new essay since "the answer to ai is engineering" (2026-11-11), a month quiet now, recorded in Status (homepage fetched this run).
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: "automatically verifying software via loops of agony" (2026-12-14, the Dune agony-box essay on automatically verifying AI-generated software, with the five-months-under-Antithesis note) leads the homepage and ends the second quiet stretch; added to Status and References (URL fetched this run).
+- 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: no new essay since "automatically verifying software via loops of agony" (2026-12-14), which still leads the homepage after thirteen quiet days, so the second quiet stretch continues (homepage fetched this run).
 
 ## See also
 
