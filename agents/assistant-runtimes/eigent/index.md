@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -36,6 +36,7 @@ v1.0.8 rebuilt the app's navigation around a slim left rail with Home, pinned Sp
 v1.0.9 followed on 2026-11-30 as a system performance upgrade with no feature notes.
 v1.0.10 followed on 2026-12-10 as a dependability release: the Windows installer dropping from about 1.09 GB to about 500 MB by shipping the bundled Python runtime once instead of twice, first launches of a new version preparing that runtime in the background so the window keeps responding and sign-in works straight away, and update checks running while the app stays open.
 v1.0.11 followed on 2026-12-18 as the terminal release: the new `eigent` command starting, following, and steering Tasks from a shell (`eigent status`, `eigent tasks`, `eigent follow`, `eigent answer`, `eigent approve`, `eigent deny`, `eigent stop`), with a Task started there following the permissions chosen in Desktop, beside Codex models picked from a list, several ChatGPT accounts switched between, attached files shown inline in the chat input, and a single title bar on Windows.
+v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts).
 **The smallest community of the Cowork trio, and the launch thread matters: the "ranked top 1 on GAIA benchmark" claim referred to the predecessor project OWL, the founder acknowledged it, and 1-karma accounts posted praise.**
 
 ## Strengths

@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 767 open issues and pull requests (393 of them issues) with the default branch last committed on 2026-12-25 as of 2026-12-26, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 776 open issues and pull requests (397 of them issues) with the default branch last committed on 2026-12-25 as of 2026-12-27, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -105,6 +105,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-20 - Refreshed the open issue count (the default branch still parked at 2026-12-11 with later pushes landing off it, v1.0.3b12 still the latest release).
 
 - 2026-12-23 - Refreshed the open issue count (the default branch still parked at 2026-12-21 with later pushes landing off it, v1.0.3b14 still the newest tag).
+- 2026-12-27 - Rotation repair: the v1.0.3b13 and v1.0.3b14 pair (2026-12-21), v1.0.3b15 (2026-12-24), and the v1.0.3 stable release (2026-12-25, GitHub and PyPI the same day, the beta line's fifteen releases formalized) had moved into the Status chain without Changes bullets and are recorded here; the releases and PyPI Reference lines, which still ended at v1.0.3b12 and the 1.0.2 stable channel, re-grounded against the live releases and registry reads; with the open issue count refreshed (776 open issues and pull requests, 397 of them issues).
 
 ## See also
 
@@ -117,8 +118,8 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 
 - https://github.com/TencentCloud/Octop - repository, license, and adoption numbers as of 2026-10-10
 - https://raw.githubusercontent.com/TencentCloud/Octop/main/README.md - architecture, experts, channels, ACP, roadmap, install paths
-- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3b12 (2026-12-11, GitHub release and PyPI upload the same day) atop the v1.0.3 beta line after v1.0.3b11 (2026-12-09) and v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
-- https://pypi.org/pypi/octop/json - the PyPI stable channel at 1.0.2 since 2026-10-18, with the v1.0.3 betas uploaded as prereleases on their GitHub release days (b3 2026-11-04, b4 2026-11-06, b5 2026-11-11, b6 2026-11-15, b7 2026-11-18, b8 2026-11-27, b9 2026-12-03, b11 2026-12-09, b12 2026-12-11)
+- https://api.github.com/repos/TencentCloud/Octop/releases?per_page=3 - v1.0.3 stable (2026-12-25, GitHub release and PyPI upload the same day) atop the v1.0.3 line after v1.0.3b15 (2026-12-24), the v1.0.3b13 and v1.0.3b14 pair (2026-12-21), v1.0.3b12 (2026-12-11), v1.0.3b11 (2026-12-09), and v1.0.3b9 (2026-12-03), v1.0.3b8 (2026-11-27), v1.0.3b7 (2026-11-18), v1.0.3b6 (2026-11-15), and v1.0.3b5 (2026-11-11), back to the v1.0.2 stable (2026-10-18)
+- https://pypi.org/pypi/octop/json - the PyPI stable channel at 1.0.3 since the 2026-12-25 upload (the 1.0.2 stable it held from 2026-10-18 until then), with the v1.0.3 betas uploaded as prereleases on their GitHub release days (b3 2026-11-04, b4 2026-11-06, b5 2026-11-11, b6 2026-11-15, b7 2026-11-18, b8 2026-11-27, b9 2026-12-03, b11 2026-12-09, b12 2026-12-11)
 - https://github.com/TencentCloud/octop-harness - the agent-runtime sub-repo and its 39-star footprint
 - https://hn.algolia.com/api/v1/items/49976872 - the single 1-point Hacker News thread (2026-10-06), the zero-scrutiny evidence
 - https://trendshift.io/repositories/95504 - the Trendshift trending badge the README carries <!-- preflight-allow: https://trendshift.io/repositories/95504 -->

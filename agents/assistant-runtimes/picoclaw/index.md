@@ -1,7 +1,7 @@
 ---
 title: PicoClaw
 created: 2026-08-27
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, assistant-runtimes, personal-assistants, golang, edge, risc-v, open-source, llm=glm-5.4]
 readability: 3
@@ -23,7 +23,7 @@ It reached 20k stars in 17 days from a February 2026 start.
 ## Status
 
 Active on side branches, pre-1.0, and explicit about both.
-30,020 stars and 4,449 forks as of 2026-10-14 since creation on 2026-02-04, 36 open issues and pull requests (25 of them issues) as of 2026-12-26, v0.3.1 still the latest release (2026-07-03) after the v0.2.x line through May, with main's last commit on 2026-08-19 while the repo-level pushed-at stayed on side branches at 2026-11-26 as of 2026-12-26.
+30,020 stars and 4,449 forks as of 2026-10-14 since creation on 2026-02-04, 36 open issues and pull requests (25 of them issues) as of 2026-12-27, v0.3.1 still the latest release (2026-07-03) after the v0.2.x line through May, with main's last commit on 2026-08-19 while the repo-level pushed-at stayed on side branches at 2026-11-26 as of 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sipeed/picoclaw&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ My disagreeable claim: the size race is now the category's main axis of progress
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live TLS handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain), the 10MB RAM and sub-1-second boot figures, the 16-plus-channels count, and the Kimi, MiniMax, Xiaomi MiMo, AWS Bedrock, and Azure provider table intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming-ladder sentence corrected (SmolClaw and FemtoClaw have left the README, the site, and the docs), with refreshed issue counts.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) and the 10MB RAM and sub-1-second boot figures intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, the naming ladder still absent, with the issue count refreshed (36 open issues and pull requests, 26 of them issues).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (37 open issues and pull requests, 25 of them issues).
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (36 open issues and pull requests, 25 of them issues).
 
 ## See also
 
