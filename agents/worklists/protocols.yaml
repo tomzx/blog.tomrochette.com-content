@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-27
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
 # 40 most recent digest lines here (246 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-26 | protocols | the sandboxing-routed uno-mcp adapter resolves on the servers-and-utility-layers ruling | bladerz01/uno-mcp (0 stars, 1 fork, Apache-2.0, created 2026-12-25, pushed 2026-12-26, Uno Remote MCP Server config, Claude Code plugin and docs connecting clients to the Uno cloud computers), zero relevant HN stories; reopen on traction or independent coverage"
