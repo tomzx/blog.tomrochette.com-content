@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-27
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
 # 40 most recent digest lines here (226 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-26 | spec-driven-development | the spec-kitty pypistats 404 lifted on this volatile pass's retry (1,741 downloads last month, fetched 2026-12-26), the figure and its clause re-grounded at the new read | the 2026-12-23 retry-then-retire rule closes resolved with no clause retired"

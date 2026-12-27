@@ -1,7 +1,7 @@
 ---
 title: GitHub Spec Kit
 created: 2026-08-26
-updated: 2026-12-25
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, github, ai-agents, llm=glm-5.4]
 readability: 3
@@ -98,6 +98,7 @@ Not for solo work where the ceremony exceeds the blast radius of a bad change.
 - 2026-12-16 - Recorded the v1.5.1 release (2026-12-15: the post-release default-branch work shipped as the release cut, the bracketed-step-ID status fix, the git extension README link, the Wiremark Wireframes extension, the iSAQB Architecture Governance preset at v0.2.6, and the Checkwright extension at v0.85.0 among it), which the 12-15 volatile pass had read as unreleased, development opening on 1.5.2.dev0.
 - 2026-12-18 - Rotation re-verification of every cited source (all alive, the launch thread re-read at 15 points and 1 comment, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API) and volatile refresh: pushed 2026-12-17 with the default branch carrying the unreleased 1.5.2-era work (five community-catalog additions, Checkwright, ThreatSpec, and AttackTree extension bumps, and four fixes), the release train unchanged at v1.5.1, no new release.
 - 2026-12-23 - Rotation re-verification of every cited source (all alive: the launch thread re-read at 15 points, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API, the releases list still ending at v1.5.1) and volatile refresh: pushed 2026-12-22 with the default branch carrying the task-list design-document links (#5826) and the preset CR-preservation fix (#5827) past the catalog and extension work, no new release.
+- 2026-12-27 - Rotation re-verification of every cited source (all alive: the launch thread, the 225-point critique and the 128-point ecosystem writeup through the Algolia items API, the release train still ending at v1.5.1, the docs and integrations catalog, and the PowerShell deprecation PR); pushed_at still reading 2026-12-24 from the side-branch push past main's 2026-12-22 commits, and no facts changed.
 
 ## See also
 

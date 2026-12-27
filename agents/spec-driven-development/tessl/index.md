@@ -1,7 +1,7 @@
 ---
 title: Tessl
 created: 2026-08-27
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, platform, venture-backed]
 readability: 3
@@ -88,6 +88,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - 2026-12-14 - Rotation re-verification of every cited source (all alive; the Fowler analysis read through a browser user agent after answering DEAD to the scripted fetcher): pricing tiers re-read unchanged on tessl.io/pricing (Free $0 with 1,000 monthly credits, Team $100, Enterprise custom).
 
 - 2026-12-20 - Rotation re-verification of every cited source (all alive, the Fowler analysis answering 200 to the scripted checker this run): the pricing page re-read showing Free at $0 with 1,000 monthly credits and Team at $100 per month unchanged, the Series A and Skills posts alive, the Series A thread re-read at 24 points through the Firebase API, the LICENSE.md still all rights reserved under Tessl's Terms of Service, the tessl.io root still leading with the software-factory and agent-context control-plane framing, and the CLI still quiet with no push since 2026-03-05; no facts changed.
+- 2026-12-27 - Rotation re-verification of every cited source (all alive): the pricing page re-read still showing Free at $0 with 1,000 monthly credits and Team at $100 per month with the same credit model, and the CLI still quiet with no push since 2026-03-05; no facts changed.
 
 ## See also
 
