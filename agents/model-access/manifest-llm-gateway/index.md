@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-25
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -42,6 +42,7 @@ manifest@6.34.1 then released 2026-12-18 16:35 UTC (a new provider connection en
 manifest@6.34.2 then released 2026-12-22 15:05 UTC (assistant tool-call turns to Amazon Bedrock Runtime GPT cross-Region profiles sending `content: null` instead of an empty string so GPT-6.1 Terra stops answering with an empty completion, and a Connect-a-platform pass giving the gateway URL and API key named copy buttons with an Agent instructions card copying a fuller text an AI agent can act on), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-23).
 
 manifest@6.35.0 then released 2026-12-23 (the Keys list and Requests log gaining per-tag and per-platform columns with account-saved arrangements an agent or the CLI can change, the agent key accepted in the x-api-key header on the gateway endpoints so Anthropic SDKs authenticate, a per-model context-window field on the custom provider form, the fallback chain running on HTTP 200 replies that carry no output or an in-body error, and full-name hover tooltips in the routing picker), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-25).
+manifest@6.35.1 then released 2026-12-26 (Bedrock discovery listing the Runtime inference profiles for Claude Opus 5.6, Claude Sonnet 5.6, GLM 5.4, and Amazon Ergo 1.0, with GLM 5.4 routed to Bedrock Runtime), manifest@6.35.2 the same day (dashboard accessibility: keyboard access to table rows, labelled switches, selects, and inputs, page landmarks, heading order, and announced errors), manifest@6.35.3 (the thinking trace kept for Anthropic Messages clients routed to Ollama or OpenRouter reasoning models that return it as reasoning instead of reasoning_content, and Anthropic streaming error statuses preserved instead of rewritten), and manifest@6.35.4 (2026-12-27, Claude requests Anthropic or Bedrock rejects with the block-bound-to-a-different-conversation error resent once without the outdated thinking blocks, `mnfst agent configure --connection` pinning fallback models to that connection, and hosted tools kept on the Responses API for custom OpenAI-compatible providers when they are required or the only tools available) published, so manifest@6.35.4 is the latest release, with the repo pushed 2026-12-27 (as of 2026-12-27).
 
 ## Strengths
 
@@ -91,6 +92,7 @@ Recommended for engineers running several agents against multiple providers who 
 - 2026-12-22 - Release refresh: manifest@6.34.1 released 2026-12-18 (a new provider connection enabled only on the key it connected for plus the Playground instead of every key, enableForAllAgents restoring the old behavior), arriving after the 12-18 read had recorded manifest@6.34.0; the default-branch listing shows one 2026-12-19 merge while the repo pushed 2026-12-22 per the API.
 
 - 2026-12-23 - Release refresh: manifest@6.34.2 released 2026-12-22 15:05 UTC (Bedrock Runtime GPT profiles receiving `content: null` on assistant tool-call turns, and named copy buttons plus an Agent instructions card on the Connect-a-platform screen), so manifest@6.34.2 is the latest release (as of 2026-12-23).
+- 2026-12-27 - Release refresh: manifest@6.35.1 through 6.35.4 released 2026-12-26 and 12-27 (Bedrock Runtime inference profiles for Claude Opus 5.6, Sonnet 5.6, GLM 5.4, and Amazon Ergo 1.0, dashboard accessibility, thinking-trace preservation on Ollama and OpenRouter reasoning models, and the bound-thinking-block resend with connection-pinned fallbacks), so manifest@6.35.4 is the latest release (as of 2026-12-27).
 
 ## See also
 

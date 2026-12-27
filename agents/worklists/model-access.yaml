@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-27
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
 # 40 most recent digest lines here (284 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-26 | model-access | a recorded plan relaunch that reaches the matrix late is closed by the named catch-up pass, the stale cells moved to the note's recorded terms | qwen-coding-plan's cheapest-entry, top-tier, and price-trajectory cells moved to the 2026-12-09 relaunch pricing ($3 first month / $6 regular, Pro $43, the relaunch terms in the trajectory cell)"
