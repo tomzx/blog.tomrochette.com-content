@@ -28,6 +28,7 @@ The editors and IDEs where agents meet your code, from AI-native platforms and a
 - [Kiro](kiro/index.md) - AWS's spec-driven agentic IDE, credits-metered, from a 50-credit free tier to $200/month.
 - [Mysti](mysti/index.md) - the Apache-2.0 VS Code extension running Claude Code, Codex, Gemini CLI, and 13 other adapters plus its own coordinator in one conversation with explicit then handoffs, a beta by its own readiness checklist.
 - [Nimbalyst](nimbalyst/index.md) - the MIT visual workspace where you and Claude Code or Codex edit the same markdown, diagrams, and code, every agent change a per-block diff.
+- [OpenBitFun](openbitfun/index.md) - the MIT desktop-and-CLI agent workspace for software development hosting Claude Code, Codex, OpenCode, Cursor, DeepSeek Harness, Pi, and Zcode side by side, sessions followed from phone, browser, or chat bots over an encrypted link.
 - [OpenChamber](openchamber/index.md) - the MIT open-source session cockpit around OpenCode, worktrees and multi-model fusion included.
 - [OpenDesign](opendesign/index.md) - the Apache-2.0 local-first design agent workspace where the coding-agent CLIs on your PATH become the design engine through skills, a read-only MCP server, and a DESIGN.md brand contract, with a credit-metered Go ladder behind it.
 - [puppyone](puppyone/index.md) - the Apache-2.0 local-first desktop editor where coding CLIs and general agents work in one plain folder under Git-tracked redlines, with an Early Access cloud context file system behind it.
@@ -49,8 +50,7 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 
 ## Changes
 
-- 2026-08-23 - Added Cursor.
-- 2026-08-23 - Added JetBrains IDEs.
+- 2026-08-23 - Added Cursor.- 2026-08-23 - Added JetBrains IDEs.
 - 2026-08-23 - Added VS Code + Copilot.
 - 2026-08-23 - Added Windsurf.
 - 2026-08-23 - Added Zed.
@@ -86,3 +86,4 @@ Its members are compared on shared rows in the [Surface Feature Matrix](surface-
 - 2026-12-14 - Added tmux-ide.
 - 2026-12-16 - Void's one-liner corrected after the rotation caught the repository un-archived (the release train still frozen at April 2025); no membership change.
 - 2026-12-19 - Void's one-liner rewritten for the repository's pivot from the legacy editor to the MIT-licensed agent-workspace desktop app; no membership change.
+- 2026-12-27 - Added OpenBitFun.
