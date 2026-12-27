@@ -1,7 +1,7 @@
 ---
 title: Roo Code
 created: 2026-08-26
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -82,6 +82,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - 2026-12-09 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, roomote.dev, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence.
 - 2026-12-14 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, and The New Stack write-up (curl 403, the wall standing) all stand; the marketplace listing still returns 404, kept as the evidence of absence, the open-work split ticked down to 545 issues and 479 pull requests, and roomote.dev's pitch now leads with the cloud coding agent you actually own, work verified and reviewed by a second model, and infrastructure you control.
 - 2026-12-20 - Rotation re-verification, all cited URLs re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread, and The New Stack write-up (curl 403, the wall standing) all stand, the open-work split re-read unchanged at 545 issues and 479 pull requests, the marketplace listing still 404 as the evidence of absence, and roomote.dev's pitch unchanged.
+- 2026-12-27 - Rotation re-verification, every cited URL re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread (28 points), and roomote.dev's pitch all stand, the open-work split re-read unchanged at 545 issues and 479 pull requests, The New Stack article still serving its 403 wall to curl while reading in full, and the marketplace listing re-checked with a browser user agent answering a plain 404, confirming removal rather than a wall after this run's batched check returned a non-200 status to the script user agent.
 
 ## See also
 
@@ -99,4 +100,4 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - https://news.ycombinator.com/item?id=47851734 - the shutdown thread with the fork-economics critique, re-verified 2026-11-15 (28 points), re-verified again 2026-11-21 unchanged
 - https://thenewstack.io/roo-code-cloud-ides-ai-coding/ - press coverage of the pivot, re-fetched 2026-11-15 (the article serves a 403 bot wall to curl while webfetch reads it in full), wall and article confirmed standing on the 2026-11-21 re-fetch
 - https://roomote.dev/ - where the team went, re-fetched 2026-11-15 (the pitch now leads with self-hosted, source-available, single-tenant, model-agnostic), confirmed standing on the 2026-11-21 re-fetch; re-fetched 2026-12-14, the pitch now leading with the cloud coding agent you actually own, work verified and reviewed by a second model, and live-preview PRs on infrastructure you control
-- https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline - install count and rating, as of 2026-10-27 (2,107,585 installs; 4.7 average rating; the listing still carried the shutdown notice pointing to ZooCode and Cline); the listing now returns 404 as of 2026-11-06, the extension removed from the marketplace; still 404 on 2026-12-02 and 2026-12-14, kept as the evidence of absence <!-- preflight-allow: https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline -->
+- https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline - install count and rating, as of 2026-10-27 (2,107,585 installs; 4.7 average rating; the listing still carried the shutdown notice pointing to ZooCode and Cline); the listing now returns 404 as of 2026-11-06, the extension removed from the marketplace; still 404 on 2026-12-02 and 2026-12-14, kept as the evidence of absence; re-checked 2026-12-27 with a browser user agent after this run's batched check answered a non-200 status to the script user agent, reading a plain 404 again, the removal reading confirmed <!-- preflight-allow: https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline -->

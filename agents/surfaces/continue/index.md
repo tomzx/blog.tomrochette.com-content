@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -24,7 +24,7 @@ The final 2.x releases (2.0.0 and 2.1.0, both tagged 2026-06-19) removed anonymo
 
 Dead as an independent, by acquisition.
 The [homepage](https://www.continue.dev/) reads "Continue was acquired by Cursor", announced 2026-06-15 (the [HN thread](https://news.ycombinator.com/item?id=48548758) dates it).
-The README states the repository "is no longer actively maintained and is read-only for all users", a notice that still stands even though the repo API recorded metadata pushes as recently as November 2026.
+The README states the repository "is no longer actively maintained and is read-only for all users", a notice that still stands even though the repo API recorded metadata pushes as recently as December 2026.
 As of 2026-10-16 the repo shows about 36.2k stars (36,230) and 5.5k forks (5,479), the docs remain online, and the marketplace extension still installs at a 3.2 average rating (as of 2026-10-27) with the install counter at 4,661,488 as of 2026-12-05.
 The frozen docs' feature list is the as-they-were surface record: Agent, Chat, Edit, and Autocomplete modes plus the Continue CLI, with rules managed in `.continue/rules`, no AGENTS.md support documented, and no cloud-agent, session-grid, scheduled-work, or mobile-remote surface anywhere in them.
 
