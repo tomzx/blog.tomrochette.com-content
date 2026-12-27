@@ -47,7 +47,7 @@ Antigravity and OpenChamber are the extremes, a closed platform giving the most 
 
 **BYOK plus local models is the sovereignty column pair, and JetBrains (via Junie), OpenChamber (via OpenCode), Cate (via your agent CLIs), cc-haha (via its local endpoints), puppyone (its built-in agent on a local model), VS Code, Zed, Whiteboard (its own harnesses, local or on SSH hosts), Visual Studio 2026 (Ollama through the BYOK preview), and the departed columns Roo Code and Continue fill both cells today.**
 
-**Two of the thirty-four columns are death records, Continue acquired by Cursor in June 2026 and Roo Code sunset by its own team in May 2026, so their cells read as as-they-were snapshots; both exits point at [Cline](../../harnesses/cline/index.md), which tells you where the extension generation's value consolidated.**
+**Two of the thirty-five columns are death records, Continue acquired by Cursor in June 2026 and Roo Code sunset by its own team in May 2026, so their cells read as as-they-were snapshots; both exits point at [Cline](../../harnesses/cline/index.md), which tells you where the extension generation's value consolidated.**
 
 ## Choosing from the matrix
 
