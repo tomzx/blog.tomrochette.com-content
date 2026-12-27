@@ -1,7 +1,7 @@
 ---
 title: Qwen Code
 created: 2026-08-24
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, alibaba]
 readability: 3
@@ -26,7 +26,7 @@ It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama 
 ## Status
 
 **Active and self-hosting in an unusual sense: the README states the project uses its own agent to file issues, submit PRs, review code, and run tests.**
-The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-26 (GitHub API, as of 2026-12-26).
+The repository shows about 28.5k stars as of 2026-10-15 and was pushed 2026-12-27 (GitHub API, as of 2026-12-27).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QwenLM/qwen-code&type=date&theme=dark&legend=top-left" />
@@ -121,6 +121,7 @@ Not for workflows where model behavior provenance or data residency is tightly g
 - 2026-12-23 - Refreshed the pushed date to 2026-12-23 (GitHub API), with v0.31.0 and sdk-typescript-v0.1.60 (both published December 22) still the newest stables on the feed.
 - 2026-12-25 - Recorded the v0.31.1 stable (published December 24, with sdk-typescript-v0.1.61 bundling CLI 0.31.1 and desktop-v0.31.1 tagged the same day): `--channel` support in local managed mode through the shared managed channel, sweeping the stable head from v0.31.0, with the repository pushed 2026-12-25 (GitHub API), against the GitHub releases API.
 - 2026-12-26 - Recorded the v0.32.0 stable (published December 26, with sdk-typescript-v0.1.62 bundling CLI 0.32.0 and desktop-v0.32.0 tagged the same day): session worktrees on SSH_LOCAL storage, the inbox's restricted threads isolated with native creation and cold restore, a global read-only Ask AI drawer over the Event Inbox, `qwen serve` running the new CLI as its ACP child, and one-shot tool approvals offered to the PermissionRequest hook first; swept the stable head from v0.31.1 and the pushed date to 2026-12-26 (GitHub API), against the GitHub releases API.
+- 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API), with v0.32.0 and sdk-typescript-v0.1.62 (both published December 26) still the newest stables on the feed.
 
 ## See also
 

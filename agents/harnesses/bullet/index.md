@@ -1,7 +1,7 @@
 ---
 title: Bullet
 created: 2026-08-30
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, model-routing, benchmarks]
 readability: 3
@@ -89,6 +89,7 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - 2026-12-14 - Rotation re-verification found the pivot: the vendor site now advertises industry research through personal AI agents with no coding-agent surface left on it, so the note records the subject as pivoted with the coding agent frozen at v1.4.23 (still the newest build on npm and the releases repository, published September 23, 2026), the npm download windows refreshed (monthly 144 to 330, weekly 45 to 132 on shifted windows), the Pricing section corrected, and a category move proposed for the coordinator.
 - 2026-12-17 - Rotation re-verification, re-fetching every cited reference (all live, the two Internet Archive snapshots and the codewithbullet.com home page among them): v1.4.23 still the newest build on npm and the releases repository with the train frozen since September 23, and the npm download windows left standing per the range-recalc ruling, against the GitHub API and the archive.
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): the releases feed still ending at v1.4.23 (published September 23) with the coding agent frozen and the vendor site on its industry-research pivot, against the GitHub API.
+- 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the npm package re-read at 1.4.23 latest, UNLICENSED, with the dead repository URL unchanged, the two fixed npm download windows re-read at 330 and 132 unchanged against their dated annotations, the vendor home page re-read still carrying the industry-research pivot, and the desktop release feed still ending at v1.4.23 (published September 23) with the coding agent frozen, against the npm registry, the npm downloads API, the vendor site, and the GitHub API.
 
 ## See also
 
