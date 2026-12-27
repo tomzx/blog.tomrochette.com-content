@@ -1,7 +1,7 @@
 ---
 title: BAML
 created: 2026-10-11
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, dsl, validation, agents]
 readability: 3
@@ -143,6 +143,7 @@ My disagreeable claim: BAML is the strongest bet in this category that the struc
 - 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no stable past 0.28.0, no nightly build past the 20261220.a): twenty commits landed on canary past the 2026-12-21 batch the 20261220.a nightly carries, headlined by the native shared-library SDK line (`baml build --shared` with the `backend = "native"` bridge config, native SDK generation for Python, TypeScript, Go, and Rust, sdkgen from compiled .bmeta package interfaces with bmeta preserving docstrings, crossing kinds, and JSON tags, shared export descriptions and sysop policies, and the native codec speed-up with multi-platform native SDK CI) beside the typed-stdlib-tags reflect migration and the Bedrock EventStream decoding, sap package move, and unused-auth-fork-crate cleanup of 2026-12-24 (#6140, #6138, #6136, #6135, #6134, #6143, the many-idle-cores exit-stall fix, and the pure-native-test caching); the default branch still canary with the canary-to-main switch not landed; npm's trailing-month window re-read at 1,751,198 (2026-11-24 to 2026-12-23, up from 1,706,555).
 
 - 2026-12-26 - Volatile re-verification after the pushed-date move to 2026-12-26 (no stable past 0.28.0, no nightly build past the 20261220.a): two canary commits past the twenty the 2026-12-25 read held, the typed-tag checking unified with the legacy reflection metadata dropped in a breaking refactor (#6147) and unreachable BAML types omitted from std_common_bindings with single-crate lang rust items defaulted (#6162), both unreleased; the default branch still canary with the canary-to-main switch not landed; npm's trailing-month window re-read at 1,656,117 (2026-11-26 to 2026-12-25, down from 1,751,198).
+- 2026-12-27 - Volatile re-verification after the pushed-date move to 2026-12-27 (no stable past 0.28.0, no nightly build past the 20261220.a): seven canary commits past the twenty-two the 2026-12-26 read held (baml.Cleanup values kept alive until scope exit with closed-loop Python callback tasks pruned, #6171, the built-in set<T> type with Array.is_empty() and typed wildcard match patterns, #6163, EnumVariant, GenericClass, GenericInterface, and Primitive.kind added to TypeKind, #6164, baml.json.schema<T>() running natively via pure BAML, #6167, the Go handle-release test's spin count calibrated for Apple Silicon, #6173, output format rendering and reaches_media running natively via pure BAML, #6168, and schema-aligned parsing running natively with two std_sap helpers, #6169), twenty-nine commits unreleased past the 20261220.a build at this read; the default branch still canary with the canary-to-main switch not landed; npm's trailing-month window re-read at 1,622,585 (2026-11-27 to 2026-12-26, down from 1,656,117).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: CUA-S1
 created: 2026-09-20
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, computer-use, system-one-models, open-weights]
 readability: 3
@@ -122,6 +122,8 @@ The disagreeable claim I will defend: a 706k-parameter model trained in public o
 - 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no cua-s1 model release): the wave ran through cua-spaces v0.45.1 to v0.45.5 (published 2026-12-24 and 12-25), cua-spacesd v0.23.0 to v0.23.2, cua-sdk v0.35.0 and v0.35.1, the driver line moving to v0.86.0 with its v0.86.1 nightly, and lume v0.11.5 with its v0.11.6 nightly, all Spaces, daemon, SDK, driver, and bench releases; the component's own path gains two commits past the 2026-12-22 security bump (#9995), the S1 service's Ascend NPU vision-feature pooling (#10174) and the setuptools bump in the S1 python lib (#8625), both counted per the component-path rule.
 
 - 2026-12-26 - Volatile re-verification after the pushed-date move to 2026-12-26 (no cua-s1 model release): the wave ran on through cua-spaces v0.45.6 to v0.45.14 (published 2026-12-25 and 12-26), cua-spacesd v0.23.3, v0.23.4, and v0.24.0, cua-sdk running on to v0.35.7, and lume v0.11.6 publishing (its nightly made good), all Spaces, daemon, SDK, and lume releases; the component's own path carries no commit past the two the 2026-12-25 read held (the Ascend NPU vision-feature pooling, #10174, and the S1 python lib's setuptools bump, #8625).
+
+- 2026-12-27 - Volatile re-verification after the pushed-date move to 2026-12-27 (no cua-s1 model release): the wave ran through cua-spaces v0.45.15 to v0.45.26 (published 2026-12-26 and 12-27), cua-spacesd v0.24.1 to v0.24.6, cua-sdk v0.35.8 to v0.35.13, the driver line moving to v0.87.0 (published 2026-12-27), lume v0.11.7 with its v0.11.8 nightly, and bench v0.4.51, all Spaces, daemon, SDK, driver, lume, and bench releases; the component's own path carries no commit past the two the 2026-12-25 read held (the Ascend NPU vision-feature pooling, #10174, and the S1 python lib's setuptools bump, #8625), and nothing names the S1 service past the 2026-12-11 stalled body-read bound (#9424).
 
 ## See also
 

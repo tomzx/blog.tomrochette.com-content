@@ -1,7 +1,7 @@
 ---
 title: Jeeves
 created: 2026-10-06
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, reasoning, open-weights]
 readability: 3
@@ -84,6 +84,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, the 242-point thread, the weights, Ollaya's library with the jeeves:9b row live): the 2026-12-02 push recorded as docs-only (a commit asking for reviews through the PostHog stamp over MCP, #12, on a branch; the default branch still at its 2026-10-16 head), forks re-read at 25, the weights re-read at 90 downloads and 9 likes (window drift), and the thread re-read at 242; nothing else changed.
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures, the thread re-read at 242 points, the weights re-read at 85 downloads and 9 likes (window drift), forks re-read at 26, and Ollaya's library re-read with the jeeves:9b row live at its unchanged 0.756 accuracy and 182 ms; nothing else changed.
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures, the thread re-read at 242 points, the weights re-read at 71 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-read with the jeeves:9b row live at its unchanged 0.756 accuracy and 182 ms; nothing else changed.
+- 2026-12-27 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures (0.905 test, 0.896 on the JevBench public items, the fp8 weights repository named), the thread re-read at 242 points, the weights re-read at 66 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-checked with the jeeves:9b row live (Jeeves v2, the entry data-updated 2026-10-16, the same row the 2026-12-16 read held at 0.756 accuracy and 182 ms); nothing else changed.
 
 ## See also
 

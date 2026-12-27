@@ -1,7 +1,7 @@
 ---
 title: NanoJev
 created: 2026-09-21
-updated: 2026-12-19
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, game-agents]
 readability: 3
@@ -84,6 +84,7 @@ The disagreeable claim I will defend: NanoJev beating hosted Jev at three of fou
 
 - 2026-12-14 - Rotation re-verification: all six references re-fetched and live, the repository still unchanged since 2026-10-16 (forks re-read at 269), the README unchanged (System1-Arena, JevHarness, and the RLCD roadmap line still present), the HN submission still 2 points with zero comments, the weights still license-less, and the rolling-month counters re-read with a fresh as-of date (weights 809 downloads and 96 likes, dataset 651 and 12, window drift with no trend read into it); nothing material moved.
 - 2026-12-19 - Volatile re-verification after the pushed-date move to 2026-12-18: three evening commits added a CITATION.cff and a README citation section citing NanoJev as "A Nano Replica of Jev" (the README otherwise unchanged, still leading with System1-Arena and JevHarness with RLCD on the roadmap), and the rolling-month counters re-read with a fresh as-of date (weights 797 downloads and 96 likes, dataset 483 and 12, window drift with no trend read into it); the HN submission still 2 points with zero comments.
+- 2026-12-27 - Rotation re-verification: all six references re-fetched and live, the repository still pushed 2026-12-18 on the citation commit batch (forks refreshed to 270), the README re-read with the citation title heading it and System1-Arena, JevHarness, and the RLCD roadmap line all present, the HN submission still 2 points with zero comments, the weights still license-less, and the rolling-month counters re-read with a fresh as-of date (weights 757 downloads and 97 likes, dataset 413 and 12, window drift with no trend read into it); nothing material moved.
 
 ## See also
 
@@ -95,7 +96,7 @@ The disagreeable claim I will defend: NanoJev beating hosted Jev at three of fou
 
 ## References
 
-- https://github.com/TianyuCodings/NanoJev - repository: MIT, created 2026-09-17, about 2,500 stars, 269 forks (GitHub API, as of 2026-12-19; pushed 2026-12-18 on the citation commit batch)
+- https://github.com/TianyuCodings/NanoJev - repository: MIT, created 2026-09-17, about 2,500 stars, 270 forks (GitHub API, as of 2026-12-27; pushed 2026-12-18 on the citation commit batch)
 - https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/README.md - the four-game claims, dataset scale, and the roadmap with RLCD pending (re-fetched 2026-12-19, still leading with System1-Arena, the citation section added)
 - https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/docs/SONIC_PREDICT_POSITION_RESULTS.md - the detailed test and OOD tables, including the Maze losses and McNemar p-values (re-fetched 200, 2026-12-19)
 - https://huggingface.co/C-Tianyu/NanoJev - weights: created 2026-09-17, 797 downloads, 96 likes, no license tag (as of 2026-12-19, rolling window)
