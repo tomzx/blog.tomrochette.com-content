@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -75,7 +75,7 @@ The self-hosted cloud instance is a technical preview.
 ## Compared to
 
 - [ccusage](../ccusage/index.md): the zero-install terminal report over twenty sources with no dashboard; TokenTracker adds the desktop apps, widgets, and limit tracking, and gives up ccusage's one-command, no-hooks footprint.
-- [Tokscale](../tokscale/index.md): the terminal TUI with 68 named stores and its own opt-in leaderboard; TokenTracker moves the same ledger into a windowed app and adds a paid cloud tier Tokscale does not have.
+- [Tokscale](../tokscale/index.md): the terminal TUI with 69 named stores and its own opt-in leaderboard; TokenTracker moves the same ledger into a windowed app and adds a paid cloud tier Tokscale does not have.
 - [Token Monitor](../token-monitor/index.md): the 56-tool live widget with self-hosted sync; TokenTracker is the web-dashboard-first tool with hosted sync, where Token Monitor keeps every sync path on infrastructure you run.
 
 ## Bottom line
@@ -105,6 +105,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-23 - Recorded v1.5.67 (2026-12-22, published 16:25 UTC after the morning pass: official Claude Opus 5.5 Fast, Fable 5.1, Opus 5.6, Sonnet 5.6, and GPT-6.3 Astra Law rates, #1326, and Kimi K3.2 Flash and OpenAI Cyber model rates, #1330, both riding the pricing worker the 12-22 bullet recorded unreleased, beside model-pricing, timezone-day-key, and local-runtime-HTML memoization, #1325, and the macOS menu bar icon animated with Core Animation, #1331), with the badge-pacing, OIDC-authenticated maintenance reads, import-spike, compaction, and lifetime-build work still unreleased; the detection table re-counted at 53 rows on main, unchanged, the headline still reading 49; npm latest moved to 1.5.67 with trailing-month downloads refreshed (28,769 to 28,401, window 2026-11-23 to 2026-12-22, against 739,481 for ccusage); forks 272 to 273, open issues 24 to 26 through the issues-only search (the repos endpoint reading 38, the difference twelve open pull requests), the pushed date unchanged at 2026-12-22.
 - 2026-12-25 - Recorded v1.5.68 (2026-12-24, published 02:14 UTC: a dependabot @sentry/node production-dependency bump) and v1.5.69 (2026-12-24, published 14:13 UTC: the Usage Trend redesigned with curves and every date picker unified), with dashboard polish fixes landing unreleased through 2026-12-24 (contrast, alignment, and small-screen layout, the date-picker scrollbar removed, and mobile toolbar spacing widened); open issues 26 to 21 through the issues-only search (the repos endpoint's 31 counting ten open pull requests), forks 273 to 277, the pushed date moved to 2026-12-24.
 - 2026-12-26 - Recorded v1.5.70 (2026-12-25, published 15:47 UTC after the morning pass: sign-in network errors shown and self-hosted sites opened on their own dashboard, #1350, a Doubao keychain prompt kept open until answered, #1348, achievement details shown in leaderboard badge tooltips, #1349, the selected period persisted in URL query params, #1342, and Copilot, CodeBuddy, and Kimi records half-written during a sync counted once, #1341 and #1339), with the iFlytek MaaS Spark-X2.6 AStudio pricing rates landing unreleased on 2026-12-26, #1354; the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; npm latest moved to 1.5.70 with trailing-month downloads refreshed (28,769 to 29,705, window 2026-11-27 to 2026-12-26, against 694,569 for ccusage); forks 277 to 280, open issues 21 to 22 through the issues-only search with open pull requests 10 to 12 (the repos endpoint's 34 agreeing), the pushed date moved to 2026-12-26.
+- 2026-12-27 - Volatile re-verification: no release after v1.5.70 (read from the per_page=100 releases feed) and npm latest unchanged at 1.5.70, with the unreleased wave growing through 2026-12-27 (stashes and merges no longer counted as accepted work, #1364, and the worker using the full DeepSeek off-peak calendar, #1353); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49 and the description still saying 31; trailing-month downloads refreshed (29,705 to 28,641, window 2026-11-28 to 2026-12-27, against 688,756 for ccusage); forks 280 to 282, open issues unchanged at 22 through the issues-only search with open pull requests 12 to 16 (the repos endpoint's 38 agreeing), the pushed date moved to 2026-12-27.
 
 ## See also
 

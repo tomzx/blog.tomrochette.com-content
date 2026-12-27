@@ -1,7 +1,7 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
@@ -61,7 +61,7 @@ Free and MIT licensed, with no paid tier and no sponsor tier in the README.
 ## Compared to
 
 - [Token Monitor](../token-monitor/index.md): the desktop widget with multi-device sync that keeps history after harnesses prune their transcripts; abtop stays in the terminal and keeps none.
-- [Tokscale](../tokscale/index.md): the retrospective ledger across 66 named local sources; abtop reports the live session only.
+- [Tokscale](../tokscale/index.md): the retrospective ledger across 69 named local sources; abtop reports the live session only.
 - [agents-observe](../agents-observe/index.md): the hook-fed live dashboard with multi-agent trees; abtop installs no hooks by default and reads process and file state instead.
 
 ## Bottom line
@@ -78,6 +78,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 352 to 354, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 44 (18 open pull requests), crates.io downloads refreshed 3,193 to 624 in the rolling 90-day window (the September launch spike rolling out of the window rather than a real fall, the window now starting 2026-09-24), and the empty Hacker News footprint unchanged.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks and the issues-only open-issue count unchanged at 354 and 26 with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 624 to 606 (the window now starting 2026-09-27, the launch spike still rolling out), and the empty Hacker News footprint unchanged.
+- 2026-12-27 - The Compared-to Tokscale figure moved from 66 to the current 69 named local sources (owed by the 2026-12-25 recount sweep).
 
 ## See also
 
