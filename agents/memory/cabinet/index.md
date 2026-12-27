@@ -1,7 +1,7 @@
 ---
 title: Cabinet
 created: 2026-10-02
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, knowledge-base, file-based, self-hosted]
 readability: 3
@@ -58,6 +58,7 @@ Cabinet Cloud Pro: $39/month on the yearly billing (the page's Pay yearly toggle
 Cabinet Cloud Max: $69/month on the yearly billing, 5 agents at once, 4 processors and 6 GB, 10 GB of files, and priority support (waitlist, as of 2026-11-29).
 Cabinet Cloud Ultra: $119/month on the yearly billing, unlimited agents, 8 processors and 8 GB, 20 GB of files, and priority support (waitlist, as of 2026-11-29).
 Cabinet AI is included in every plan at $30 of AI use per month with top-ups, chosen once when the cabinet is created, in place of the earlier add-on from $10/month; the desktop app stays free with your own AI accounts.
+Bringing your own AI instead of Cabinet AI bills a lower ladder the FAQ names beside the headline one: Pro $20, Max $50, and Ultra $100 a month, the figures the page's "from $20 a month" title refers to, as of 2026-12-27.
 Enterprise: custom pricing with everything in Ultra, SSO/SAML, dedicated infrastructure, and custom data retention and compliance.
 
 ## Price history
@@ -95,6 +96,7 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the npm website link still serving its bot wall with the registry API answering for create-cabinet), no facts changed (the repository still quiet since 2026-08-25 with no release after v0.6.0); the pricing page answered 522 on both of this run's reads, the 2026-12-10 unchanged read of the 2026-11-29 ladder standing.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the repository, the site, the pricing page, the Show HN thread, and the registry, create-cabinet still 0.5.0, with a preflight-allow marker added to the npm site reference that keeps serving its bot wall); the pricing page re-read unchanged at the 2026-11-29 ladder (Pro $39, Max $69, Ultra $119 on the yearly billing with Cabinet AI included, Cloud waitlist; the page's SEO title still reads from $20 a month while the body carries the current ladder); the repository still quiet since 2026-08-25 with v0.6.0 the last release; no facts changed.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, the pricing page, the HN thread, and npm answered through the registry where the package page served 403 to the fetch, create-cabinet confirmed live at 0.5.0), no facts changed (no release after v0.6.0, the repository quiet since 2026-08-25, and the pricing ladder unchanged: Pro $39, Max $69, and Ultra $119 on the yearly billing with Cabinet AI included and Cloud on waitlist); the push date re-check refreshed to 2026-12-22.
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository still quiet since 2026-08-25 with v0.6.0 the last release, create-cabinet still 0.5.0 on the registry, the npm site still serving its bot wall, the pricing page re-read), the recorded ladder unchanged (Pro $39, Max $69, and Ultra $119 on the yearly billing with Cabinet AI included and Cloud on waitlist), with the bring-your-own-AI ladder the page's "from $20 a month" title refers to named in Pricing (Pro $20, Max $50, Ultra $100); no headline facts changed.
 
 ## See also
 

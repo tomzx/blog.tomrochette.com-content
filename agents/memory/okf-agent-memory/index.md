@@ -1,7 +1,7 @@
 ---
 title: OKF Agent Memory
 created: 2026-10-17
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, okf, git-native, go, mcp]
 readability: 3
@@ -85,6 +85,7 @@ Not for cross-user or cross-app memory (one repo bundle, no multi-user API), and
 - 2026-12-11 - Recorded v0.9.2 (December 10): the maintenance patch aligning the Homebrew formula, embedded agent skill assets, reference example bundles, and user-facing documentation with OKF v0.3, with routine Go dependency updates; the upstream spec re-read still at Version 0.2; the push date refreshed to 2026-12-10.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (the api.github.com releases endpoint answered 403 on the anonymous check and re-read through authenticated gh api, the keyless rate limit), no facts changed (v0.9.2 still the newest release object and the repository pushed 2026-12-10, both re-read through authenticated gh api).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository, its raw README and AGENT_ACTION_GRAMMAR_RFC, the releases endpoint answering anonymously this time, the ecosystem repositories, okf-memory.dev, and the chart endpoints, with the upstream spec re-read at the GoogleCloudPlatform knowledge-catalog), no facts changed (v0.9.2 still the newest release object with the repository pushed 2026-12-10, and the upstream spec still Version 0.2).
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and releases state re-read through authenticated gh api where the anonymous fetches answered 403, the raw README and Agent Action Grammar RFC, the docs site, the ecosystem repositories, and the chart endpoints, with the upstream spec re-read at the GoogleCloudPlatform knowledge-catalog), no facts changed (v0.9.2 still the newest release object with the repository pushed 2026-12-10, and the upstream spec still Version 0.2).
 
 ## See also
 

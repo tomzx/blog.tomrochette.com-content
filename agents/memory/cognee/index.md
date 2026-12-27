@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-24, and v1.6.19 (December 24) the latest stable release with PyPI in sync at 1.6.19 (re-verified 2026-12-26).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-27, and v1.6.19 (December 24) the latest stable release with PyPI in sync at 1.6.19 (re-verified 2026-12-27).
 
 v1.6.13 (December 13, PyPI in sync at 1.6.13 as of 2026-12-14) is the largest cut in the line's recent history, 23 features, 87 fixes, and 26 improvements in one release: code-graph labels and metadata for repositories (SDK-793), per-call max_routed_datasets with routing to the three best datasets (SDK-2089), two new enola API routes plus an enola serve keep-alive, and the pull-request run #5341 through #7157; the cognee-mcp 0.5.13 pin that read as its one pending commit on December 15 shipped inside v1.6.14 the next day.
 v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
@@ -138,6 +138,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-19 - Recorded v1.6.17 (December 18, published after the December 18 pass read the train at v1.6.16, the lead moved; PyPI in sync at 1.6.17): 3 features and 31 fixes, led by COGX 1.0 as the OMP runtime interchange payload (COG-7056) and the chunking default moved to 2048 with a DEFAULT_CHUNK_SIZE setting (SDK-2132); four commits sit past the tag; the push date refreshed to 2026-12-19.
 - 2026-12-23 - Recorded v1.6.18 (December 22, published after the December 22 volatile pass read the train at v1.6.17 with 87 commits past the tag, the lead moved; PyPI in sync at 1.6.18): 3 features, 14 fixes, and 60 improvements, led by choosing a repository branch through codegraph_config (SDK-2207) and enola answers naming the file content an answer was computed from; the recorded December 19-to-22 docstring-campaign batch shipped inside it with zero commits past the new tag; the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded v1.6.19 (December 24, published after the December 23 pass read the train at v1.6.18, the lead moved; PyPI in sync at 1.6.19): 7 features, 31 fixes, and 4 improvements, led by the remember flow's forward distillation mode; zero commits past the new tag; the push date refreshed to 2026-12-24.
+- 2026-12-27 - Volatile re-verification: no release after v1.6.19 and no default-branch commit past its tag (the pushed_at movement to 2026-12-27 is side branches); the push date refreshed.
 - 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
 
 ## See also

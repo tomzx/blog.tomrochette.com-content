@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-27
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-26
+    last_checked: 2026-12-27
 # 71 most recent digest lines here (271 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-26 | memory | a member's plugin train carries its own release objects beside a frozen product line, recorded as plugin-train cuts rather than read against the product train (everos's nemo-relay-v0.1.0 and dsh-plugin-v0.2.0, memos's memos-local-plugin-v2.0.22 published past its same-day pass) | extends the 2026-12-18 everos media-assets ruling to product-adjacent plugin cuts"

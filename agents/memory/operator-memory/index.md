@@ -1,7 +1,7 @@
 ---
 title: Operator Memory
 created: 2026-10-17
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, documentation, markdown, context-engineering]
 readability: 3
@@ -26,7 +26,7 @@ It came out of the author's August 2025 internal/ folder convention and ships wi
 ## Status
 
 **Young, single-author, and carried by one viral essay.**
-461 stars as of 2026-11-04 (GitHub API), with the repository pushed 2026-12-14, created 2026-08-16, BSD-3-Clause, re-checked 2026-12-15.
+461 stars as of 2026-11-04 (GitHub API), with the repository pushed 2026-12-14, created 2026-08-16, BSD-3-Clause, re-checked 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aerovato/operator-memory&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched live (the repository, the README, architecture and comparison docs, the license, the npm registry, and the issue comment re-read through authenticated gh api where the anonymous fetch answered 403), all reachable; helper still at 1.14.1 on the registry and the repository still quiet since 2026-11-26; no facts changed.
 - 2026-12-15 - Recorded deepseek@v0.5.1 (December 14): the DeepSeek adapter's memory prompt ordered and version gating removed (PR #84), the first release after the quiet stretch that began November 26; the Status push date refreshed to 2026-12-14.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the architecture and comparison docs, the raw LICENSE, the npm registry, and the issue comment), no facts changed (helper still at 1.14.1 on the registry and the repository quiet since the December 14 deepseek@v0.5.1 release).
+- 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and issue-comment state re-read through authenticated gh api where the anonymous fetches answered 403, the raw README, the architecture and comparison docs, the raw LICENSE, the npm registry at 1.14.1, and the essay site, which answered 200 again after its 403 bot wall), no facts changed (helper still at 1.14.1 on the registry and the repository quiet since the December 14 deepseek@v0.5.1 release).
 
 ## See also
 
@@ -102,6 +103,6 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/docs/comparison.md - the anti-replay comparison and the five failure modes of capture-based memory
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/LICENSE - the BSD-3-Clause license text
 - https://registry.npmjs.org/@aerovato%2Foperator-helper - publish history: 24 releases, 1.0.0 (2026-08-16) to 1.13.0 (2026-11-21)
-- https://liao.gg/blog/agents-dont-need-memory - the author's essay (2026-10-03, updated 2026-10-05), the project's public argument (the site serves a site-wide 403 bot wall to non-browser fetches as of 2026-11-13, recorded per the bot-wall ruling)
+- https://liao.gg/blog/agents-dont-need-memory - the author's essay (2026-10-03, updated 2026-10-05), the project's public argument (the site served a site-wide 403 bot wall to non-browser fetches as of 2026-11-13, recorded per the bot-wall ruling; it answered 200 again on the 2026-12-27 rotation read)
 - https://news.ycombinator.com/item?id=49945933 - the essay's thread (392 points, 312 comments, 2026-10-03), the critical engagement with the documentation-over-recall position
 - https://api.github.com/repos/aerovato/operator-memory/issues/comments/5979061413 - the benchmark exchange in issue #48: the counterparty's position that current memory benchmarks test RAG wrappers, not memory systems

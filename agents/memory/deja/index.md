@@ -1,7 +1,7 @@
 ---
 title: deja
 created: 2026-10-10
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, transcripts, retrieval, mcp, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Beyond search it adds `deja promote` (curated notes with accepted and rejected l
 ## Status
 
 **Young, fast-moving, and single-maintainer, with adoption ahead of any public discussion.**
-1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-26, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
+1,206 stars and 120 forks as of 2026-10-16 (GitHub API), created 2026-07-14, pushed 2026-12-27, MIT, with 77 open issues and pull requests as of 2026-10-19 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vshulcz/deja-vu&type=date&theme=dark&legend=top-left" />
@@ -63,7 +63,7 @@ v0.26.1 (December 18) adds git-backed team memory isolated from the repository w
 
 v0.26.2 (December 21, published after the December 19 pass read the train at v0.26.1 with 32 commits pending) ships that batch as the cross-clone release: project joining across worktrees and separate checkouts that share a canonical Git remote URL (#6834), `deja install --dry-run` previewing the per-agent files it would create, update, or remove without writing, recurring friction and fix candidates surfaced in `deja rules`, Antigravity `conversation_summaries.db` titles, a bounded index and OpenCode v2 SQLite memory, and parser, redaction, Chinese-recall, and Windows fixes across 26 contributors. Eleven commits sit past the tag (December 21-to-23): the four December 21-to-22 additions named above (multi-repo recall isolated from marathon compaction #6855, a shared ingestion conformance suite across harnesses #6854, team edge cases fixed with the bench gated behind dejabench #6851, and Qoder install and resume wiring #6669) joined by hooks tightening long-session context hygiene and rule promotion (#6867), FreeHand memory and delete-session guides (#6870), and a durability-and-privacy hardening across index, vault, and sources (#6871).
 
-v0.26.3 (December 24, published after the December 23 pass read the pending batch at 11 commits) ships that batch: Qoder CLI install and resume wiring, `deja install --no-hook` event filtering, `index.include_headless`, modular extractions for `mcpserver`, `wiring`, and `doctor`, quieter long-session hook recall, and parser, redaction, durability, and extension fixes across 16 contributors; the rolling nightly object republished December 25, and 32 commits sit past the v0.26.3 tag as of 2026-12-26.
+v0.26.3 (December 24, published after the December 23 pass read the pending batch at 11 commits) ships that batch: Qoder CLI install and resume wiring, `deja install --no-hook` event filtering, `index.include_headless`, modular extractions for `mcpserver`, `wiring`, and `doctor`, quieter long-session hook recall, and parser, redaction, durability, and extension fixes across 16 contributors; the rolling nightly object republished December 25, and 48 commits sit past the v0.26.3 tag as of 2026-12-27 (December 26-to-27: compaction transcripts and database extensions matched case-insensitively #6979, a policy.json leading BOM stripped on load and diagnosis #6978, the Gemini reader accepting uppercase extensions and BOM headers #6980, `show` paging a session with role filters #6981, the Kiro reader accepting uppercase extensions and BOM headers #6983, and vault LoadConfig and file encryption stripping a leading BOM #6982).
 
 ## Strengths
 
@@ -136,6 +136,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-22 - Recorded v0.26.2 (December 21, published after the December 19 pass read the train at v0.26.1 with 32 commits pending, the lead moved): cross-clone project joining over canonical Git remotes (#6834), `deja install --dry-run` previewing per-agent file changes without writing, recurring friction and fix candidates surfaced in `deja rules`, Antigravity `conversation_summaries.db` titles, a bounded index and OpenCode v2 SQLite memory, and parser, redaction, Chinese-recall, and Windows fixes across 26 contributors; 7 commits sit past the tag (December 21-to-22: multi-repo recall isolated from marathon compaction #6855, a shared ingestion conformance suite across harnesses #6854, team edge cases with the bench gated behind dejabench #6851, and Qoder install and resume wiring #6669); the push date refreshed to 2026-12-22.
 - 2026-12-23 - Volatile re-verification: no release after v0.26.2; the pending batch extended to 11 commits past the tag (December 22-to-23: hooks tightening long-session context hygiene and rule promotion #6867, FreeHand memory and delete-session guides #6870, and a durability-and-privacy hardening across index, vault, and sources #6871); the Status lead replaced the bare stale v0.25.0 fragment with a sentence naming v0.26.2 (the 2026-12-22 record's lead move had left the fragment); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded v0.26.3 (December 24, published after the December 23 pass read the pending batch at 11 commits, the lead moved, shipping that batch): Qoder CLI install and resume wiring, `deja install --no-hook` event filtering, `index.include_headless`, modular extractions for `mcpserver`, `wiring`, and `doctor`, quieter long-session hook recall, and parser, redaction, durability, and extension fixes across 16 contributors; the rolling nightly object republished December 25; 32 commits sit past the v0.26.3 tag; the push date refreshed to 2026-12-26.
+- 2026-12-27 - Volatile re-verification: no release after v0.26.3; the pending batch extended from 32 to 48 commits past the tag (December 26-to-27: the case-insensitive extension matches, the BOM strips in the policy, Gemini, Kiro, and vault paths #6978 to #6983, and the MCP `show` session paging with role filters #6981); the push date refreshed to 2026-12-27.
 
 ## See also
 
