@@ -1,7 +1,7 @@
 ---
 title: "The Tells Are Structural"
 created: 2026-09-02
-updated: 2026-12-23
+updated: 2026-12-27
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, ai, llm, writing, evaluation, llm=glm-5.4]
 readability: 3
@@ -13,7 +13,7 @@ I generate drafts with LLMs every day, and so does almost every engineer I know.
 Somewhere along the way a reader can tell, and the text starts getting discounted before its content gets read.
 **The popular fixes are word swaps, and word swaps fail because the tell is not the words, it is the structure.**
 A 2026 study put numbers on this, and the numbers should change how you edit anything AI-assisted that other engineers will read.
-Every source below was fetched and re-verified on 2026-11-26.
+Every source below was fetched and re-verified on 2026-12-27.
 
 ## The humanizer trap
 
@@ -100,6 +100,7 @@ If you review other people's writing, read structure rather than vocabulary; a d
 - 2026-12-13 - Re-fetched all eight cited sources, every one 200, with no fact move this pass; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 - 2026-12-17 - Rotation re-verification: re-fetched all eight cited sources, every one 200 this run, with the StoryScope figures re-checked on the abstract (61,608 stories, 304 features, 93.2 percent narrative-only detection), the human-detector's 1-of-300 majority vote and the LAMP seven-category taxonomy and 1,057 paragraphs on their abstracts, the slop-study subjectivity wording unchanged, the sepia README's calibrate-to-the-human-distribution governing principle intact, the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact, and the two repositories re-verified through the GitHub API (sepia and slop-grader, both MIT, both live and unarchived); the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
 - 2026-12-23 - Link liveness pass: all eight cited sources re-fetched, every one 200 this run, with no content re-read and no fact move; the star figures left untouched per the stars exemption, and the intro's re-verification date holds at 2026-11-26 since no fact moved.
+- 2026-12-27 - Rotation re-verification: all eight cited sources re-fetched, every one 200 this run, with the StoryScope figures re-checked on the paper's full text (61,608 stories, 304 features, 93.2 percent narrative-only detection, 93.9 percent after style editing), the human-detector's 1-of-300 majority vote on its abstract, the LAMP 1,057 paragraphs, 18 writers, and seven-category taxonomy on the paper's full text, the slop-study subjectivity wording on its abstract, the sepia README's calibrate-to-the-human-distribution principle and the no-ai-slop ruleset's six structural rule ids (binary_contrast, throat_clearing, faux_insight, dramatic_fragmentation, fake_profound_kicker, summary_recap) intact with the banned-word rules beside them, and the two repositories re-verified through the GitHub API (sepia and slop-grader, both MIT, both live and unarchived); the star figures left untouched per the stars exemption, and the intro's re-verification date re-dated to this run.
 
 ## See also
 

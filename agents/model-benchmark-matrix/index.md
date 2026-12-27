@@ -1,7 +1,7 @@
 ---
 title: "Model Benchmark Matrix"
 created: 2026-09-24
-updated: 2026-12-23
+updated: 2026-12-27
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, llm=glm-5.4, comparison, benchmarks, evaluation, model-selection]
 readability: 3
@@ -135,6 +135,7 @@ When two boards rank the same models differently, the gap tells you where the mo
 - 2026-12-13 - Link re-verification: every cited URL re-fetched, all 200 this run (the OpenAI PaperBench page included), Terminal-Bench still at 4.1 on its homepage, and the other rows' content not re-read; no fact moved, so the intro as-of stays at 2026-12-09.
 - 2026-12-17 - Link liveness pass: every cited URL re-fetched, all 200 this run, with no content re-read and no fact move, so the intro's as-of date stays at 2026-12-09.
 - 2026-12-23 - Link liveness pass with one fact move: every cited URL re-fetched, all 200 this run, Terminal-Bench still at 4.1 on its homepage, and Terminal-Bench-Science's README count moved from 97 to 133 expert-curated tasks, the row, its reading note, and the reference updated, and the intro as-of re-dated to this run.
+- 2026-12-27 - Link liveness pass: every cited URL re-fetched, all 200 this run, with no content re-read and no fact move, so the intro's as-of date holds at 2026-12-23.
 
 ## See also
 
