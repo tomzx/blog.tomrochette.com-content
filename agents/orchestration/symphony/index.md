@@ -1,7 +1,7 @@
 ---
 title: Symphony
 created: 2026-10-10
-updated: 2026-12-22
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, elixir, openai]
 readability: 3
@@ -78,6 +78,8 @@ My disagreeable claim: **the 27.6k stars measure OpenAI's brand on a preview, be
 
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo and releases APIs behind the shared unauthenticated limit re-read through gh api); no push since 2026-09-15 and v0.0.3 still the last release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo and releases APIs behind the shared unauthenticated limit re-read through gh api); no push since 2026-09-15 and v0.0.3 still the last release, no factual drift.
+
+- 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.0.3 still the only release, quiet since 2026-09-15.
 
 ## See also
 

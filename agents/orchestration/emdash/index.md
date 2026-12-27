@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -48,6 +48,7 @@ Founders Arne and Raban described the business model as a possible bundled agent
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v1.2.25 (2026-12-25) the Classic line head past v1.2.24 (2026-12-24) (GitHub API).
 As of 2026-12-26 the Classic line head reads v1.2.26 (2026-12-26) (GitHub API).
+As of 2026-12-27 the newest stable is v1.2.28 (2026-12-27) past v1.2.27 (2026-12-26), the canary line riding (GitHub releases feed).
 
 ## Strengths
 

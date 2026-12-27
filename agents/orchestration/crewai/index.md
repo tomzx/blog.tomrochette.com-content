@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -35,6 +35,7 @@ As of 2026-12-18 the default branch pushed 2026-12-18, 1.15.52 (2026-12-11) stil
 As of 2026-12-19 the latest release is 1.15.54 (2026-12-19) past 1.15.53 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with 1.15.54 (2026-12-19) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-27 1.15.55 (2026-12-26) is the latest release past 1.15.54 (2026-12-19), with the repository pushed 2026-12-27 (repo-level) (GitHub API and releases feed).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />

@@ -1,7 +1,7 @@
 ---
 title: JetBrains Air
 created: 2026-09-12
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, jetbrains, agentic-development-environment]
 readability: 3
@@ -87,6 +87,8 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 
 - 2026-12-12 - Rotation re-verified: the five help pages and the launch post re-fetched live; the help-site changelog now runs weekly console entries through December 6, 2026 still carrying no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live; the help-site changelog's weekly console entries now run through December 13, 2026 with no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release.
+
+- 2026-12-27 - Rotation re-verified: every cited URL re-fetched live; the site-page record stands unchanged.
 
 ## See also
 

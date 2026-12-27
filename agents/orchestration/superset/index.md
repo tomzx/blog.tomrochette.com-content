@@ -1,7 +1,7 @@
 ---
 title: Superset
 created: 2026-08-30
-updated: 2026-12-25
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, parallel-agents, ide, worktrees]
 readability: 3
@@ -49,6 +49,7 @@ The Launch HN thread drew 108 points and 135 comments, and the founders say they
 **Adoption claims beyond GitHub ("tens of thousands of engineers", big-company logos) are self-reported, and the codebase is still founder-dominated.**
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with desktop-v2.0.24 (2026-12-24) the desktop head past desktop-v2.0.23 with cli-v2.0.24 riding as a prerelease (GitHub API).
+As of 2026-12-27 the newest desktop release is desktop-v2.0.25 (2026-12-27) with cli-v2.0.25 the same day, past desktop-v2.0.24 (2026-12-24) (GitHub releases feed).
 
 ## Strengths
 

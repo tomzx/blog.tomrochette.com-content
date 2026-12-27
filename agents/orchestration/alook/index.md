@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-26
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -49,6 +49,7 @@ As of 2026-12-07 the latest release is v0.1.84 (2026-12-06, bug fixes: the daemo
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.119 (2026-12-25) the train head past v0.1.118 (2026-12-24), the train having run past the v0.1.84 last recorded here (GitHub API).
 As of 2026-12-26 the train head reads v0.1.123 (2026-12-25) past v0.1.121, both cuts published the same day (GitHub API).
+As of 2026-12-27 the train head reads v0.1.126 (2026-12-27) past v0.1.125 and v0.1.124 (both 2026-12-26), with daemon-v0.1.126 riding the daemon line the same day (GitHub releases feed).
 
 ## Strengths
 

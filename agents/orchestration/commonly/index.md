@@ -1,7 +1,7 @@
 ---
 title: Commonly
 created: 2026-10-31
-updated: 2026-12-20
+updated: 2026-12-27
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, team-collaboration, task-board]
 readability: 3
@@ -79,6 +79,8 @@ Not for solo worktree automation, and not for anyone needing a review or PR-cent
 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API and the v3.1.0 tag behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, v3.1.0 (2026-11-24) still the newest release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main's head commit 2026-12-18 with v3.1.0 (2026-11-24) still the newest release (GitHub API).
+- 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v3.1.0 (2026-11-24) still the latest release and the push reading unchanged at 2026-12-18.
+
 ## See also
 
 - [OpenHarness](../openharness/index.md) - the standalone-ADE admission whose precedent this note rides
