@@ -1,7 +1,7 @@
 ---
 title: Steve Yegge
 created: 2026-08-29
-updated: 2026-12-19
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, developer, agent-pragmatist, llm=glm-5.4]
 readability: 3
@@ -84,6 +84,7 @@ Not for readers who prefer neutral synthesis or who object to the chaotic, credi
 - 2026-11-25 - Rotation re-verification, every cited URL re-fetched and live: the Gas Town page now names Gas City as the retired project's successor (component parts reusable as an SDK, run by a company he advises) and the homepage pairs Beads with Gas City as his current work; the site's recent list adds a 2026-11-03 AI Native DevCon New York talk; the atlas is unchanged at 170 essays and roughly 725,000 words with the feed still ending at "The Counting House" (2026-10-27), and the Gas Town repo's latest push is still 2026-11-14.
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: the site's recent list adds a 2026-11-24 CSI Chat #57 podcast and a 2026-11-11 "Software Factories: Escape from Trash Mountain" talk while the feed still ends at "The Counting House" (2026-10-27), the atlas holds at 170 essays and roughly 725,000 words, and the Gas Town repo's latest push is still 2026-11-14.
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at "The Counting House" (2026-10-27) with the recent list unchanged since the 2026-11-24 podcast and 2026-11-11 talk, the atlas holds at 170 essays and roughly 725,000 words, and the Gas Town repo pushed again (latest push 2026-12-18, per the GitHub API).
+- 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at "The Counting House" (2026-10-27) and the homepage's recent list still holds the 2026-11-24 CSI Chat #57 podcast and the 2026-11-11 talk as its newest entries, and the Gas Town repo's latest push is still 2026-12-18 (per the GitHub API).
 
 ## See also
 
