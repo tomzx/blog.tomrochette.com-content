@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-28 | task-management | a pass that records a release into a note refreshes that member's Current status cell in the same pass, since the note's newest-release claim and the matrix cell are one record | epiq's cell read v1.19.3 (2026-12-10) through 2026-12-27 while the note had recorded v1.19.4 (2026-12-20) on 2026-12-22
+
 - 2026-12-28 | context-engines | a pushed-signal resolution's branch classification re-derives from the API's current default_branch field on each read, and a superseded characterization is corrected in a new bullet rather than by rewriting the old one | code-review-graph's 2026-12-23 off-default-branch framing superseded by the API naming staging the default branch (read 2026-12-28), the staging-to-testing-to-main promotion flow unchanged
 
 - 2026-12-28 | model-access | a mapped awesome-list source with no commits past its last-checked date carries its scan over with no entrant work | rafska/awesome-local-llm read through the commits API 2026-12-28 with nothing since 2026-12-27, extending the 2026-12-26 byte-identical-baseline ruling

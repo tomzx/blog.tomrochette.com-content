@@ -1,7 +1,7 @@
 ---
 title: kanban-md
 created: 2026-10-11
-updated: 2026-12-22
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, markdown, multi-agent, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The antopolskiy identity maintains it under MIT, and two installable skills ship
 ## Status
 
 Active and young.
-As of 2026-12-18: 224 stars (as of 2026-10-11), 34 forks, 9 open issues and pull requests, created 2026-02-07, pushed 2026-12-04, latest release v0.40.0 on 2026-12-04.
+As of 2026-12-28: 224 stars (as of 2026-10-11), 35 forks, 10 open issues and pull requests, created 2026-02-07, pushed 2026-12-04, latest release v0.40.0 on 2026-12-04.
 v0.40.0 (2026-12-04) is the first release since October: image references in tasks, with Ctrl+O importing a PNG, JPEG, or GIF into the board's `attachments/` directory as a relative Markdown link and Ctrl+V or Cmd+V in cmux pasting a clipboard image, RFC 3339 start and completion times on `kanban-md edit --started` and `--completed` that lead and cycle times keep to the minute, and hierarchy labels beside card IDs made opt-in, with existing boards migrating to config version 13.
 
 <picture>
@@ -83,6 +83,7 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 - 2026-12-18 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the config schema still at version 13 and the two bundled skills still listed, the bundled development-loop skill, API, releases, HN search with the launch thread still at 19 points and 4 comments, the dark-chart URL answering the documented 403 transient inside the batch with its light variant and fallback at 200): nothing changed, with v0.40.0 still the newest tag, the last push still 2026-12-04, and the fork count corrected to 34 with open issues down to 9.
 
 - 2026-12-22 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, the kanban-based-development SKILL.md, the HN search, the chart): nothing material changed with pushed still 2026-12-04, and counts refreshed (10 open issues and pull requests); v0.40.0 (2026-12-04) still the newest release.
+- 2026-12-28 - Rotation re-verification with every cited URL re-fetched live (repository page with the config schema still at version 13 and the two bundled skills still listed, the kanban-based-development SKILL.md, API, releases, the HN search with the launch thread still at 19 points, the chart): nothing material changed, with v0.40.0 (2026-12-04) still the newest release, the last push still 2026-12-04, and main level with the tag, and counts refreshed (35 forks, 10 open issues and pull requests).
 
 ## See also
 
@@ -93,8 +94,8 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 
 ## References
 
-- https://github.com/antopolskiy/kanban-md - README: storage, claims, classes of service, TUI, skills, design principles (re-fetched 2026-12-04)
+- https://github.com/antopolskiy/kanban-md - README: storage, claims, classes of service, TUI, skills, design principles (re-fetched 2026-12-28)
 - https://raw.githubusercontent.com/antopolskiy/kanban-md/main/.agents/skills/kanban-based-development/SKILL.md - the bundled development-loop skill: worktrees, board-home discipline, handoffs, defer-to-user rules
-- https://api.github.com/repos/antopolskiy/kanban-md - stars, forks, dates, MIT license as of 2026-12-18
-- https://api.github.com/repos/antopolskiy/kanban-md/releases - v0.40.0 (2026-12-04) newest after v0.39.0 (2026-10-05), re-fetched 2026-12-04, and the release history
+- https://api.github.com/repos/antopolskiy/kanban-md - stars, forks, dates, MIT license as of 2026-12-28
+- https://api.github.com/repos/antopolskiy/kanban-md/releases - v0.40.0 (2026-12-04) newest after v0.39.0 (2026-10-05), re-fetched 2026-12-28, and the release history
 - https://hn.algolia.com/api/v1/search?query=%22kanban-md%22&tags=story - the 19-point Show HN thread (2026-02-10), the main independent footprint
