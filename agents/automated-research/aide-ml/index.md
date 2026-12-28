@@ -1,7 +1,7 @@
 ---
 title: AIDE ML
 created: 2026-10-11
-updated: 2026-12-20
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, machine-learning-engineering, tree-search, open-source]
 readability: 3
@@ -76,6 +76,8 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the README's reference-build framing and MLE-Bench medal claim unchanged.
 - 2026-12-20 - Rotation re-verification: all six references re-fetched and live (the dark star-history chart's batch 403 answered 200 on a solo retry through its redirect), PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 
+- 2026-12-28 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
+
 ## See also
 
 - [Karpathy Autoresearch](../karpathy-autoresearch/index.md) - the keep-or-revert counterpart whose single lineage AIDE's tree generalizes
@@ -86,8 +88,8 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 ## References
 
 - https://github.com/WecoAI/aideml - repository, MIT license, 1,576 stars, last push 2026-10-16, MLE-bench reference (as of 2026-10-17)
-- https://raw.githubusercontent.com/WecoAI/aideml/main/README.md - the two-layer split since the November 21 cleanup removed the Weco product row (algorithm, reference build) and the tree-search description; the three-layer split with the product pointer at the earlier fetches (fetched 200, 2026-10-11 and 2026-11-22)
-- https://arxiv.org/abs/2502.13138 - the AIDE paper: authors and the tree-search formulation (fetched 200 via the arXiv API, 2026-10-11)
-- https://pypi.org/pypi/aideml/json - the aideml package at version 0.2.2 (fetched 200, 2026-10-11)
-- https://agentlaboratory.github.io/ - the independent MLE-Bench medal comparison scoring AIDE at two medals on ten challenges (fetched 200, 2026-10-11)
-- https://hn.algolia.com/api/v1/search?query=aideml - the 1-point, zero-comment launch thread from April 2024 (fetched 200, 2026-10-11)
+- https://raw.githubusercontent.com/WecoAI/aideml/main/README.md - the two-layer split since the November 21 cleanup removed the Weco product row (algorithm, reference build) and the tree-search description; the three-layer split with the product pointer at the earlier fetches (fetched 200, 2026-10-11 and 2026-11-22, 2026-12-28)
+- https://arxiv.org/abs/2502.13138 - the AIDE paper: authors and the tree-search formulation (fetched 200 via the arXiv API, 2026-10-11, 2026-12-28)
+- https://pypi.org/pypi/aideml/json - the aideml package at version 0.2.2 (fetched 200, 2026-10-11, 2026-12-28)
+- https://agentlaboratory.github.io/ - the independent MLE-Bench medal comparison scoring AIDE at two medals on ten challenges (fetched 200, 2026-10-11, 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=aideml - the 1-point, zero-comment launch thread from April 2024 (fetched 200, 2026-10-11, 2026-12-28)

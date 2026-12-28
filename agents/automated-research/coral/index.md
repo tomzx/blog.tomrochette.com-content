@@ -1,7 +1,7 @@
 ---
 title: CORAL
 created: 2026-10-11
-updated: 2026-12-20
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, multi-agent, evolution, self-evolving, open-source]
 readability: 3
@@ -73,6 +73,8 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause read at just over fourteen weeks.
 - 2026-12-20 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause re-read at just over fifteen weeks.
 
+- 2026-12-28 - Rotation re-verification: all seven references re-fetched (the releases and events API references re-read through the authenticated API, the events feed still carrying stars and forks only), status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19); the release pause re-read at sixteen weeks.
+
 ## See also
 
 - [Kapso](../kapso/index.md) - the campaign-and-memory member closest in mechanism
@@ -82,10 +84,10 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 
 ## References
 
-- https://github.com/Human-Agent-Society/CORAL - repository, Apache-2.0, 1,063 stars, COLM 2026 news, last push 2026-09-08 (as of 2026-10-11; fetched 200, 2026-11-20 and 2026-12-05)
-- https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/README.md - grader-isolation news, multi-island v0.6.0, rubric judges, supported agents, paper link (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05)
-- https://coral.compounding-intelligence.ai/ - the loop diagram, the .coral/public and .coral/private layout, manager and grader daemon architecture, example domains (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05)
-- https://arxiv.org/abs/2604.01658 - the paper: authors, autonomous multi-agent evolution framing, heartbeat interventions, evaluator separation (fetched 200 via the arXiv API, 2026-10-11, 2026-11-20 and 2026-12-05)
-- https://api.github.com/repos/Human-Agent-Society/CORAL/releases?per_page=3 - the v0.7.19 through v0.7.21 release dates (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05)
-- https://api.github.com/repos/Human-Agent-Society/CORAL/events?per_page=30 - the October 19 merges of PRs #276 and #282 into the dev branch (fetched 200, 2026-10-19 and 2026-11-20); at the 2026-12-05 re-fetch the feed carried stars and forks only, so both merges were re-read from their pull request records (merged 2026-10-19 at 05:19 and 04:29 UTC)
-- https://hn.algolia.com/api/v1/search?query=CORAL%20agents%20evolution - the search returning no relevant threads (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05)
+- https://github.com/Human-Agent-Society/CORAL - repository, Apache-2.0, 1,063 stars, COLM 2026 news, last push 2026-09-08 (as of 2026-10-11; fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/README.md - grader-isolation news, multi-island v0.6.0, rubric judges, supported agents, paper link (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://coral.compounding-intelligence.ai/ - the loop diagram, the .coral/public and .coral/private layout, manager and grader daemon architecture, example domains (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://arxiv.org/abs/2604.01658 - the paper: authors, autonomous multi-agent evolution framing, heartbeat interventions, evaluator separation (fetched 200 via the arXiv API, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://api.github.com/repos/Human-Agent-Society/CORAL/releases?per_page=3 - the v0.7.19 through v0.7.21 release dates (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://api.github.com/repos/Human-Agent-Society/CORAL/events?per_page=30 - the October 19 merges of PRs #276 and #282 into the dev branch (fetched 200, 2026-10-19 and 2026-11-20); at the 2026-12-05 re-fetch the feed carried stars and forks only, so both merges were re-read from their pull request records (merged 2026-10-19 at 05:19 and 04:29 UTC), re-read through the authenticated API on 2026-12-28 with the feed still carrying stars and forks only
+- https://hn.algolia.com/api/v1/search?query=CORAL%20agents%20evolution - the search returning no relevant threads (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)

@@ -1,7 +1,7 @@
 ---
 title: Agon
 created: 2026-09-27
-updated: 2026-12-20
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, automated-research, multi-agent, autonomous-research, claude-code]
 readability: 3
@@ -81,6 +81,8 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the README's Prompt Economy framing and the topic-to-experiment workflow unchanged.
 - 2026-12-20 - Rotation re-verification: all eight references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the paper's v2 framing, the prompt-surface table, and the sibling records unchanged.
 
+- 2026-12-28 - Rotation re-verification: all eight references re-fetched and live (the repository API reference re-read through the authenticated API), no push since October 6 and the HN footprint still at zero, and the three AutoResearch-Factory siblings re-read (AutoSR still the most recently pushed, December 1), with the paper's v2 framing and the prompt-surface records unchanged.
+
 ## See also
 
 - [OpenAI Deep Research](../openai-deep-research/index.md) - the prose-output research loop Agon trades citations for experiments against
@@ -91,11 +93,11 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 
 ## References
 
-- https://github.com/AutoResearch-Factory/Agon - repository, plugin layout, commands, license, and install requirements (fetched 200, 2026-11-20 and 2026-12-05)
-- https://raw.githubusercontent.com/AutoResearch-Factory/Agon/HEAD/README.md - the factory workflow, mandated Claude Code settings, and the multi-model wrapper (fetched 200, 2026-11-20 and 2026-12-05)
-- https://arxiv.org/abs/2606.24177 - abstract, authors, submission date, and the 444-iteration and taxonomy summary (fetched 200, 2026-11-20 and 2026-12-05)
-- https://arxiv.org/html/2606.24177v1 - design principles, architecture, prompt-surface comparison, and the failure-mode taxonomy, v1 carrying the 444-iteration figure (fetched 200, 2026-12-05)
-- https://arxiv.org/html/2606.24177v2 - the v2 revision: the hundreds-of-iterations adoption record replacing v1's 444 figure, the prompt-surface table and 22-entry taxonomy unchanged, and the code link pointing at the repository's lite branch (fetched 200, 2026-11-20 and 2026-12-05)
-- https://haizhaoyang.github.io/research/autoresearch.html - project-page framing, the six principles, and the 30-day unattended run (fetched 200, 2026-11-20 and 2026-12-05)
-- https://api.github.com/repos/AutoResearch-Factory/Agon - stars, forks, creation and push dates, and MIT license for the as-of status (fetched 200, 2026-11-20 and 2026-12-05)
-- https://hn.algolia.com/api/v1/search?query=%22Agon%22%20autonomous%20research - the absent community footprint as of 2026-10-02 (fetched 200, 2026-11-20 and 2026-12-05)
+- https://github.com/AutoResearch-Factory/Agon - repository, plugin layout, commands, license, and install requirements (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://raw.githubusercontent.com/AutoResearch-Factory/Agon/HEAD/README.md - the factory workflow, mandated Claude Code settings, and the multi-model wrapper (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://arxiv.org/abs/2606.24177 - abstract, authors, submission date, and the 444-iteration and taxonomy summary (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://arxiv.org/html/2606.24177v1 - design principles, architecture, prompt-surface comparison, and the failure-mode taxonomy, v1 carrying the 444-iteration figure (fetched 200, 2026-12-05, 2026-12-28)
+- https://arxiv.org/html/2606.24177v2 - the v2 revision: the hundreds-of-iterations adoption record replacing v1's 444 figure, the prompt-surface table and 22-entry taxonomy unchanged, and the code link pointing at the repository's lite branch (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://haizhaoyang.github.io/research/autoresearch.html - project-page framing, the six principles, and the 30-day unattended run (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://api.github.com/repos/AutoResearch-Factory/Agon - stars, forks, creation and push dates, and MIT license for the as-of status (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=%22Agon%22%20autonomous%20research - the absent community footprint as of 2026-10-02 (fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)

@@ -1,7 +1,7 @@
 ---
 title: ARIS
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, agentic-llm, machine-learning, open-source, skills]
 readability: 3
@@ -31,6 +31,7 @@ Late October added two community search skills, `/keenable-search` (keyless web 
 The technical report carries Hugging Face's #1 Paper of the Day badge on the repository's README, the only independent-attention signal in its footprint beside the PaperWeekly feature.
 Unreleased since the last check: the December 1-2 merges are #518 (the Antigravity CLI for Gemini literature discovery), #515 (build-manifest options kept), #520 (the OpenAlex API key kept out of error messages), #521 (job IDs kept inside the jobs directory in two MCP servers), and #516 (incoming request IDs validated before queued calls are tracked), then the December 14 merges #525, #527, #529, #531, #532, #533, and #535 (the research-direction check, the Codex plugin fixes, the MiniMax-M4 schema entry, and the bilingual research-direction article), then the December 15 merges #530 (the opt-in WebRouter search and document-reading skill), #536 (paper-snowball-no-s2 added to External Projects), and #534 (cited DOIs excluded after Roman-numbered and Chinese introduction headings), then the December 21 merge #547 (the EasyARIS feature in both README introductions), with v0.4.28 still the latest tag (as of 2026-12-22).
 The December 23-24 batches add the family's own benchmark arena: December 23 installs harrytea's Codex fan-out role at its documented global path with the credit merged as pull request #539, and December 24 leads the README's ARIS-family section with AutoResearch Arena (agentos-openlab/autoresearch-arena), which one command (`python3 scripts/arena.py run --topic all --framework all`) runs head to head through Docker across eight auto-research frameworks (ARIS, AI-Scientist-v2, AI-Researcher, AutoResearchClaw, DeepScientist, Dr. Claw, EvoScientist, and VeriLoop) over five mostly-from-scratch tasks, its leaderboard scoring final results and six evidence-linked process dimensions, with an adapter for plugging in your own framework, an arXiv paper (2612.10395), and the ARIS team stating it took part in building the Arena; the skills directory re-read at 92 raw entries and v0.4.28 still the latest tag, as of 2026-12-25.
+The 2026-12-28 pushed_at carries no default-branch commit (the newest stays the December 24 AutoResearch Arena README batch) and no push event for the move in the events feed, the branch-traffic reading per the pushed_at precedents, with v0.4.28 still the latest tag, as of 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wanshuiyin/Auto-claude-code-research-in-sleep&type=date&theme=dark&legend=top-left" />
@@ -90,6 +91,8 @@ Not for anyone who needs a machine verifier behind results, a small inspectable 
 - 2026-12-15 - Volatile re-verification: the December 15 merges recorded (#530 the opt-in WebRouter search and document-reading skill, #536 paper-snowball-no-s2 added to External Projects, #534 cited DOIs excluded after Roman-numbered and Chinese introduction headings), the push date moved to December 15.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched (the batch API 403s re-read through the authenticated API, all live), the skills directory re-read at 92 raw entries (88 carrying SKILL.md by the counting rule, the December 15 WebRouter addition the 88th), v0.4.28 still the latest release, and the December 21 README batch recorded (pull request #547 featuring EasyARIS, Ferry1231's community project, in both README introductions), the push date moved to December 21.
 - 2026-12-25 - Volatile re-verification: recorded the December 23-24 batches (pull request #539 installing harrytea's Codex fan-out role at the documented global path with the credit, and the README leading the family section with AutoResearch Arena, the agentos-openlab one-command head-to-head runner across eight auto-research frameworks whose leaderboard scores final results and six evidence-linked process dimensions, with the arXiv paper and the ARIS team's stated participation in building it), the push date moved to December 24, the skills directory re-read at 92 raw entries, and v0.4.28 still the latest release.
+
+- 2026-12-28 - Volatile re-verification: the 2026-12-28 pushed_at read as branch traffic with no commit and no push event behind it, no default-branch commit since December 24, and v0.4.28 still the latest tag.
 
 ## See also
 

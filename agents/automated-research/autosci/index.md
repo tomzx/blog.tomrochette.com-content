@@ -1,7 +1,7 @@
 ---
 title: AutoSci
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-wiki, memory, multi-harness, open-source]
 readability: 3
@@ -18,7 +18,7 @@ AutoSci is a memory-centric research agent from Peking University's DAIR lab tha
 
 A bilingual English-and-Chinese platform (github.com/PKU-DAIR/AutoSci, MIT; the repository moved from the skyllwt personal account into the PKU-DAIR organization in October 2026) described in the May 2026 paper "AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle" (arXiv 2605.31468, 19 listed authors led by Weitong Qian, with Bin Cui, the DAIR lab's head, as senior author).
 Four modules carry the loop: SciMem (schema-governed research memory splitting long-term knowledge from project memory), SciFlow, SciDAG, and SciEvolve.
-A December 2026 restructure rewrote main into the portal-facing README, with paper (also the arxiv-v1 tag) carrying the paper's full system; the autosci-codex and autosci-opencode preview branches were removed on December 9 and their refs were back by 2026-12-18 at July 12 and September 28 heads that predate the removal, so the OpenCode build this note originally profiled (wiki generation, an llm-review MCP server, confirmation gates before destructive actions) is reachable again as a stale ref, its branch README fetched live on 2026-12-18, with no work on either preview past those heads.
+A December 2026 restructure rewrote main into the portal-facing README, with paper (also the arxiv-v1 tag) carrying the paper's full system; the autosci-codex and autosci-opencode preview branches were removed on December 9 and their refs were back by 2026-12-18 at July 12 and September 28 heads that predate the removal, so the OpenCode build this note originally profiled (wiki generation, an llm-review MCP server, confirmation gates before destructive actions) is reachable again as a stale ref, its branch README fetched live on 2026-12-18 and 2026-12-28, with no work on either preview past those heads.
 The hosted web platform at autosci.pkudair.site is a cloud personal research agent with a persistent research space, a Research Tree view of a project's branching directions, live LaTeX and PDF preview, and remote compute integration (your own lab servers and Slurm clusters), and it brings Claude Code, Codex, Kimi Code, and Antigravity subscriptions straight into the space on macOS, Windows, and Linux.
 The paper-branch README traces the project to an earlier OmegaWiki prototype, and it carries the works-produced table, the internal-beta badge, and a 28-entry skills table, with the September 28 `/hiera-experiment` guided method-iteration skill no longer listed.
 
@@ -79,6 +79,8 @@ Not for anyone needing a self-hosted multi-harness release: the preview branches
 - 2026-12-16 - Volatile re-verification: the push unchanged at the December 14 Feishu QR commit (#106) and v1.5.0 still the latest release, so the Status reading stands.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, with the push unchanged at the December 14 Feishu QR commit (#106), v1.5.0 still the latest release, and the Hacker News search still returning only other projects' threads; the December 9 branch-removal reading expired, the branches API listing seven branches again with the autosci-codex and autosci-opencode refs back at heads predating the removal (July 12 and September 28) beside Morrow-Yang-patch-1, dev-dcy-biology, and hiera-opencode-dev, so the What-it-is, Status, caution, and bottom-line readings moved to the stale-ref state with the restored OpenCode README fetched live.
 
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (the four api.github.com references re-read through the authenticated API), the push unchanged at the December 14 Feishu QR commit (#106), v1.5.0 still the latest release, the seven-branch list unchanged with the codex and opencode preview refs at their July 12 and September 28 heads (re-read from the commits API), and the platform pages still up.
+
 ## See also
 
 - [Kapso](../kapso/index.md) - the other cross-project memory design in the category
@@ -88,15 +90,15 @@ Not for anyone needing a self-hosted multi-harness release: the preview branches
 
 ## References
 
-- https://github.com/PKU-DAIR/AutoSci - repository (the skyllwt/AutoSci URL redirects here), MIT license, 1,698 stars, last push 2026-10-30 (as of 2026-10-30; fetched 200, 2026-11-20, 2026-12-05 and 2026-12-09)
-- https://api.github.com/repos/PKU-DAIR/AutoSci - pushed_at 2026-12-08 (the README BibTeX and community-group commits), zero open issues, license MIT, and the repository state behind the 2026-12-09 status line (fetched 200 through the GitHub API, 2026-11-14, 2026-11-20, 2026-12-03, 2026-12-05 and 2026-12-09)
-- https://api.github.com/repos/PKU-DAIR/AutoSci/branches - the branch list: main and paper only at the 2026-12-09 read, seven branches at the 2026-12-18 re-read with the autosci-codex and autosci-opencode refs back at July 12 and September 28 heads beside Morrow-Yang-patch-1, dev-dcy-biology, and hiera-opencode-dev (fetched 200, 2026-12-09 and 2026-12-18)
-- https://api.github.com/repos/PKU-DAIR/AutoSci/releases/latest - v1.5.0, published 07:30 UTC December 9, 2026, the paper version with the arxiv-v1 tag at the same commit, its notes naming SciMem, SciFlow, SciDAG, and SciEvolve and Claude Code as the runtime (fetched 200, 2026-12-09)
-- https://api.github.com/orgs/PKU-DAIR - the organization: Data and Intelligence Research (DAIR) Lab at Peking University, email bin.cui@pku.edu.cn (fetched 200, 2026-10-25, 2026-11-20, 2026-12-05 and 2026-12-09)
-- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/main/README.md - the rewritten portal-facing README: the platform table, the four-subscription line, the feedback channels (issues for public bugs, the private in-platform button for unpublished material), the Feishu and WeChat QR groups, and the citation BibTeX (fetched 200, 2026-10-25, 2026-11-20, 2026-12-05 and 2026-12-09)
-- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/paper/README.md - the open-source project's README: the internal-beta badge, the works-produced table, the 28-entry skills table with `/research` human gates, `/exp-eval`'s verdict gate, and `/reset`'s scoped cleanup, the `/daily-arxiv` inform and auto-ingest modes, the cross-model review line, and the OmegaWiki origin (fetched 200, 2026-12-09)
-- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/autosci-opencode/README.md - the restored OpenCode-build README, with the llm-review MCP server and the confirmation gates back on disk (fetched 200, 2026-12-18)
-- https://autosci.pkudair.site - the hosted research space (fetched 200, 2026-12-09)
-- https://docs.autosci.pkudair.site - the platform documentation site (fetched 200, 2026-12-09)
-- https://arxiv.org/abs/2605.31468 - the paper: authors and the four-module memory-centric design (fetched 200 via the arXiv API, 2026-10-11, 2026-11-20 and 2026-12-05; the abs page fetched 200, 2026-12-09)
-- https://hn.algolia.com/api/v1/search?query=AutoSci - the search returning no threads for this project (fetched 200, 2026-10-11, 2026-11-20, 2026-12-05 and 2026-12-09, the last with tags=story and the hits other projects)
+- https://github.com/PKU-DAIR/AutoSci - repository (the skyllwt/AutoSci URL redirects here), MIT license, 1,698 stars, last push 2026-10-30 (as of 2026-10-30; fetched 200, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://api.github.com/repos/PKU-DAIR/AutoSci - pushed_at 2026-12-08 (the README BibTeX and community-group commits), zero open issues, license MIT, and the repository state behind the 2026-12-09 status line (fetched 200 through the GitHub API, 2026-11-14, 2026-11-20, 2026-12-03, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://api.github.com/repos/PKU-DAIR/AutoSci/branches - the branch list: main and paper only at the 2026-12-09 read, seven branches at the 2026-12-18 re-read with the autosci-codex and autosci-opencode refs back at July 12 and September 28 heads beside Morrow-Yang-patch-1, dev-dcy-biology, and hiera-opencode-dev (fetched 200, 2026-12-09 and 2026-12-18, 2026-12-28)
+- https://api.github.com/repos/PKU-DAIR/AutoSci/releases/latest - v1.5.0, published 07:30 UTC December 9, 2026, the paper version with the arxiv-v1 tag at the same commit, its notes naming SciMem, SciFlow, SciDAG, and SciEvolve and Claude Code as the runtime (fetched 200, 2026-12-09, 2026-12-28)
+- https://api.github.com/orgs/PKU-DAIR - the organization: Data and Intelligence Research (DAIR) Lab at Peking University, email bin.cui@pku.edu.cn (fetched 200, 2026-10-25, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/main/README.md - the rewritten portal-facing README: the platform table, the four-subscription line, the feedback channels (issues for public bugs, the private in-platform button for unpublished material), the Feishu and WeChat QR groups, and the citation BibTeX (fetched 200, 2026-10-25, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/paper/README.md - the open-source project's README: the internal-beta badge, the works-produced table, the 28-entry skills table with `/research` human gates, `/exp-eval`'s verdict gate, and `/reset`'s scoped cleanup, the `/daily-arxiv` inform and auto-ingest modes, the cross-model review line, and the OmegaWiki origin (fetched 200, 2026-12-09, 2026-12-28)
+- https://raw.githubusercontent.com/PKU-DAIR/AutoSci/autosci-opencode/README.md - the restored OpenCode-build README, with the llm-review MCP server and the confirmation gates back on disk (fetched 200, 2026-12-18, 2026-12-28)
+- https://autosci.pkudair.site - the hosted research space (fetched 200, 2026-12-09, 2026-12-28)
+- https://docs.autosci.pkudair.site - the platform documentation site (fetched 200, 2026-12-09, 2026-12-28)
+- https://arxiv.org/abs/2605.31468 - the paper: authors and the four-module memory-centric design (fetched 200 via the arXiv API, 2026-10-11, 2026-11-20 and 2026-12-05; the abs page fetched 200, 2026-12-09, 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=AutoSci - the search returning no threads for this project (fetched 200, 2026-10-11, 2026-11-20, 2026-12-05 and 2026-12-09, the last with tags=story and the hits other projects, 2026-12-28)
