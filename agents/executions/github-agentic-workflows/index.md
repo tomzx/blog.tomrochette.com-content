@@ -1,7 +1,7 @@
 ---
 title: GitHub Agentic Workflows
 created: 2026-08-24
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, github-actions, workflows]
 readability: 3
@@ -25,7 +25,7 @@ It is built by GitHub Next with Microsoft Research, MIT-licensed, in public prev
 ## Status
 
 **Active preview with real traction.**
-About 5.4k stars as of 2026-10-13, 22,395 commits and 692 forks as of 2026-12-27 in `github/gh-aw`.
+About 5.4k stars as of 2026-10-13, 22,397 commits and 694 forks as of 2026-12-28 in `github/gh-aw`.
 The February 2026 Hacker News launch thread drew 302 points and 141 comments.
 The trust story has kept moving: an August 2026 billing bug forced the retirement of releases 0.68.4 through 0.71.3, a critical security advisory published August 27 forced the pre-emptive retirement of releases 0.83.3 through 0.85.3 (patched in 0.85.4), a notice that still sits in the README while the billing one was cleared, and a high-severity advisory published September 23 added an HTTPS egress allowlist bypass via TLS SNI domain fronting, affecting releases through 0.89.17 and patched in 0.89.17.
 Four more critical advisories landed on 2026-10-14: the worst (CVSS 9.2) lets sandboxed agent code steal the workflow job token through the credential sidecar and exfiltrate it past the egress filter, and three more cover MCP flag injection, an ungated `mcp-inspect` command path, and argv injection into spawned `gh aw` subcommands, all patched in the v0.91.12 to v0.91.13 window with no README notice for this batch as of 2026-10-16.
@@ -151,6 +151,8 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - 2026-12-25 - Volatile refresh after the 2026-12-24 and 2026-12-25 pushes: recorded the v1.5.6 prerelease (2026-12-23, published after that day's pass had recorded v1.5.5 topping the train), which adds keyless Claude authentication on Azure (Claude workflows through AWF using Azure Entra OIDC no longer need `ANTHROPIC_API_KEY` when `ANTHROPIC_BASE_URL` is set), the `gh aw deploy --split` multi-repository rollout, and work-queue reliability fixes (stale-pull-request cleanup as a producer-and-worker split on a dedicated pool), with no breaking-change section; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release, and the counters refreshed (22,295 to 22,387 commits, 687 to 689 forks).
 - 2026-12-26 - Volatile refresh after the 2026-12-26 push: the default branch took three content commits ([docs] Astro dependency update #93302, instruction files synced with release 1.4.8 #93053, the Agent-of-the-Day blog post #93155) with no release; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release with the v1.5.6 prerelease (2026-12-23) still topping the train, and the counters refreshed (22,387 to 22,393 commits, 689 to 692 forks).
 - 2026-12-27 - Volatile refresh after the 2026-12-27 push: two more default-branch commits recorded, the Copilot SDK truncated-empty-final-reply recovery (#93512, late 2026-12-26) and the Copilot SDK mode upgrade to SDK 2.0.16 with CLI 1.0.129 (2026-12-27), neither on a release; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release with the v1.5.6 prerelease (2026-12-23) still topping the train, and the counters refreshed (22,393 to 22,395 commits, forks steady at 692).
+
+- 2026-12-28 - Volatile refresh after the 2026-12-28 push: two docs-only default-branch commits (the GHE data-residency endpoint settings clarification #92178 and the GHCR blob host note for self-hosted runners #92177), neither on a release; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release with the v1.5.6 prerelease (2026-12-23) still topping the train, and the counters refreshed (22,395 to 22,397 commits, 692 to 694 forks).
 
 ## See also
 
