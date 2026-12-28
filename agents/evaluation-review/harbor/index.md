@@ -1,7 +1,7 @@
 ---
 title: Harbor
 created: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, harness]
 readability: 3
@@ -87,6 +87,7 @@ Not for judging your own application's outputs (that is deepeval or agent-qa ter
 - 2026-12-22 - Recorded the v0.31.0 release (2026-12-21: the ATIF v2 news post with the v0.29 and v0.30 changelog highlights, a shared trajectory loader showing v2-only trials in the viewer, Hub share links accepted in harbor download and harbor run -d, and a CLI help text escaping fix) and refreshed the activity line: pushed moved to 2026-12-21 with the repository security policy (PR 4980).
 
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-23 with the ACP fix constraining the runner SDK below 1.0 (PR 4997); v0.31.0 still the newest release.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (pushed 2026-12-25, a repository-level side-branch push with the default branch's latest commit still the 2026-12-23 ACP fix, PR 4997; v0.31.0 still the newest release).
 
 ## See also
 
