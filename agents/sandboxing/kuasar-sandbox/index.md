@@ -1,7 +1,7 @@
 ---
 title: "Kuasar Sandbox"
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, e2b-compatible]
 readability: 3
@@ -24,7 +24,8 @@ A sibling orchestrator repository owns multi-node clusters, managed lifecycle AP
 
 ## Status
 
-Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-26, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest release, carrying the remote-checkpoint start.
+Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-28, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest stable release, carrying the remote-checkpoint start.
+The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC) is the newest release object, with main's standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter.
 Preview tags ride beside the stable cuts, and the train visible in the releases list is a December phenomenon despite the August repository creation, so the project's public history is shallow.
 The only Hacker News story is a 2023 namesake about the earlier Kuasar container runtime, which I cannot tie to this repository, so I treat the community footprint as the repository and its docs.
 
@@ -68,6 +69,7 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 ## Changes
 
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the self-hosted E2B-SDK microVM platform with on-demand snapshot loading.
+- 2026-12-28 - Volatile refresh: the 0.5.0 Daily line opened on main with 0.4 builds routed to maintenance, recorded release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main's Kubernetes CRI Pod Workers, CRI policy transaction confirmation, and the native Worker images paired with Piloter, with the repository pushed 2026-12-28.
 
 ## See also
 

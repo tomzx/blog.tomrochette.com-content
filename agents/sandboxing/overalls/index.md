@@ -1,7 +1,7 @@
 ---
 title: Overalls
 created: 2026-10-21
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, firecracker, nixos, self-hosted]
 readability: 3
@@ -80,6 +80,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage as of 2026-12-14); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, thirty-two days past the announced date, trunk advancing from 2,390 to 2,393 commits with its newest commit the 2026-12-14 Cargo security dependency update, and still no release or tag, so the passed-launch reading stands.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, thirty-eight days past the announced date, trunk holding at 2,393 commits with its newest commit still the 2026-12-14 Cargo security dependency update, and still no release or tag, so the passed-launch reading stands.
 - 2026-12-23 - Volatile check: trunk's only movement a 2026-12-21 devenv dependency bump by the release bot, still no release or tag, with the repository pushed 2026-12-21.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, forty-six days past the announced date, trunk advancing from 2,393 to 2,394 commits with its newest commit still the 2026-12-21 devenv dependency bump, and still no release or tag, so the passed-launch reading stands.
 
 ## See also
 

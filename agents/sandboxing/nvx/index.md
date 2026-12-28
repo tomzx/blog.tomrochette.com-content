@@ -1,7 +1,7 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-28
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
@@ -108,6 +108,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 
 - 2026-12-20 - Volatile refresh: the OpenVMM pin rebased onto microVM v12.0 with the restore, Unicode-refusal, and documentation changes beside it and the performance baselines refreshed, the newest dev prerelease cut 2026-12-20 04:57 UTC, still no stable release, repository pushed 2026-12-20.
 - 2026-12-23 - Volatile refresh: the train ran on through 2026-12-23 (virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test covering a partially persisted history, serde 1.0.230 third-party notices, and refreshed baselines) with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the design and non-goals documents, the benchmarks record, the HN item, and the star-history charts); the train holds since the 2026-12-23 read (the newest dev prerelease still the 01:11 UTC cut, the day's performance-baselines commit behind it), still no stable release, and the repository pushed 2026-12-23, the research-preview reading unchanged.
 
 ## See also
 

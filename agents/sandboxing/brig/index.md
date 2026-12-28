@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-27
+updated: 2026-12-28
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -49,6 +49,7 @@ The 0.7.6 line added three builds on 2026-12-18 (10:59, 11:40, and 23:59 UTC), c
 The 0.7.6 line added three more builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC), carrying main's hostagent stop-and-remove semantics batch (the boot kept open on a managed stop or remove, a remove confirmed only when Exists reports the sandbox gone, a failed remove of a gone sandbox reported instead of left dangling, and a forged stop refused by its id), with v0.7.5 still the newest tagged release and the repository pushed 2026-12-22.
 The 0.7.6 line added three more builds (cut 2026-12-24 22:43 UTC, 23:56 UTC, and 2026-12-25 02:11 UTC), carrying main's hostagent stop-and-kill hardening batch through 2026-12-25 (a post in flight outliving the command loop, a held kill's statement refused under another id, the stop marker cleared when an enrollment is interrupted, a queued stop run when no signal ended the loop, and a held kill's nonce kept off disk until it is answered), with the docs naming when a person's files on the agent's home are lost and what a brig rm of a gone sandbox costs them, v0.7.5 still the newest tagged release, and the repository pushed 2026-12-25.
 The 0.7.6 line added three builds on 2026-12-26 (08:43, 08:53, and 09:19 UTC), carrying main's wrap home-identity checks (a sandbox is attached past a home identity only when checked on it, and the guest home is checked on boot with a moved HOME refused for aws) and the MCP fix recording an error answer cut by the end of its call as an error, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-26.
+The 0.7.6 line added three more builds (2026-12-27 19:06 UTC, then 00:24 and 02:50 UTC on 2026-12-28), carrying main's managed-exec output streaming (execsup spooling up to 64 MiB of a command's output, the hostagent sending it while the command runs and holding it while the gate is closed, and the Control Room appending a running command's output, beside the output-append fixes for out-of-bounds offsets and failed appends), a broker fix keeping a complete gzip answer whole when its grant ends, and `brig sh --pass-env` passing a host variable to one command, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-28.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -117,6 +118,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-22 - Volatile refresh: the channel-main 0.7.6 line added three builds on 2026-12-22 (03:25, 07:01, and 09:24 UTC) carrying main's hostagent stop-and-remove semantics batch, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-22.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the release records, the brig.sh docs pages, the enterprise license, the launch-thread record); the channel-main 0.7.6 line's three new builds and main's hostagent stop-and-kill hardening batch recorded with the docs' file-loss and rm-of-gone-sandbox warnings named, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-25.
 - 2026-12-27 - Volatile refresh: the channel-main 0.7.6 line added three builds on 2026-12-26 (08:43, 08:53, and 09:19 UTC) carrying main's wrap home-identity checks (a sandbox is attached past a home identity only when checked on it, and the guest home is checked on boot with a moved HOME refused for aws) and the MCP error-answer fix recording a call cut by its end as an error, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-26.
+- 2026-12-28 - Volatile refresh: the channel-main 0.7.6 line added three builds (2026-12-27 19:06 UTC, then 00:24 and 02:50 UTC on 2026-12-28) carrying main's managed-exec output streaming (execsup spooling up to 64 MiB, the hostagent sending output while a command runs and holding it while the gate is closed, the Control Room appending a running command's output, and the output-append fixes), the broker's whole-gzip-answer fix, and `brig sh --pass-env`, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-28.
 
 ## See also
 

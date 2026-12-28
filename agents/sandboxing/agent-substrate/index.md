@@ -1,7 +1,7 @@
 ---
 title: Agent Substrate
 created: 2026-11-14
-updated: 2026-12-25
+updated: 2026-12-28
 readability: 3
 audience_notes: >
   Platform engineers deciding how to run many concurrent, mostly idle agent sessions on Kubernetes with strong isolation.
@@ -107,6 +107,7 @@ Not for workstation or single-agent use (Microsandbox's slot), not for teams who
 - 2026-12-19 - Volatile refresh: main ran on through 2026-12-19 (ReferencePolicy RPCs served with ListUsableExternalVolumes exposed, a minimal envtest replacement, the gVisor checkpoint cgroup-move fix, durdir's multi-file /runscript mode, the benchmarking orchestrator's --out flag and per-test summaries, and post-merge CI split into its own badged workflow), v1.1.0 still the newest release, with the repository pushed 2026-12-19.
 - 2026-12-22 - Volatile refresh: main ran on through 2026-12-22 (ate-setup accepting extra ingress router IDs, the EgressTC rule API gaining tcp.hostnames with DNS correlation for TCP names, a storage workload joining the benchmarking suite, and boomer supporting multi-task sweperf runs), v1.1.0 still the newest release, with the repository pushed 2026-12-22.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the repository API record, the latest-release record, the CNCF application, ate.dev, the Google Open Source donation post, both Google Cloud announcements, the GKE concepts page, the CNCF milestone announcement, the NVIDIA blog, the Solo.io kagent post, the VMware post, and both HN Algolia threads through the authenticated API path); the default branch's one commit past the 2026-12-22 batch recorded (the nightly-build workflow, #4670, 2026-12-23), v1.1.0 still the newest release, with the repository pushed 2026-12-23.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (repository data and releases, ate.dev, the CNCF application, the Google donation and GKE announcements, the GKE concepts page, the CNCF milestone announcement, the NVIDIA blog, the Solo.io kagent post, the VMware post, and both HN threads); the default branch holds past the 2026-12-22 batch only the nightly-build workflow commit of 2026-12-23, v1.1.0 still the newest release, with the repository pushed 2026-12-23.
 
 ## See also
 
