@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-22
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -79,6 +79,7 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 - 2026-12-15 - Volatile re-verification: no release after v0.48.0 and the default branch quiet since the December 12 release (the pushed_at movement to 2026-12-14 is the release merge); the push date refreshed to 2026-12-14.
 - 2026-12-17 - Rotation re-verification (the first full pass since creation): every cited URL re-fetched live (the repository, the raw README, the product site, the arXiv abstract, the HN footprint scan, and the releases API citation re-verified through authenticated gh api where the anonymous fetch answered 403); no release after v0.48.0 and the default branch quiet since the December 12 release merge (the pushed_at movement to 2026-12-14 is the release merge, re-checked 2026-12-17); the site and README re-read standing (the site hero still names Claude Code, Codex, Pi, and OpenCode without the Antigravity engine v0.48.0 added, so the note's five-engine count comes from the release and README, not the site).
 - 2026-12-22 - Recorded v0.50.0 (December 22, published after the December 19 pass read the train at v0.49.0, the lead moved): Developer ID signing and Apple notarization on both macOS builds (stapled tickets in the DMG and the ZIP), the iOS app launching on recent simulators through the scene lifecycle, AskUserQuestion approval rows showing the question text, and wide windows showing the project list beside the chat; 6 commits sit past the tag; the push date refreshed to 2026-12-22.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the releases endpoint re-read through authenticated gh api with v0.50.0 still newest and no commit after 2026-12-22), no facts changed.
 
 ## See also
 

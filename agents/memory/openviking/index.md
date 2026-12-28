@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-27, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-27).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-28, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-28).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -60,7 +60,7 @@ v0.5.9 (December 14, PyPI in sync at 0.5.9 as of 2026-12-15) was the newest rele
 
 v0.5.10 (December 21, published after the December 19 pass read the train at v0.5.9 with 73 commits pending) lands the unified metadata store: `storage.meta_store` assembles the Account, Task/Work, Watch, and Compile stores over file, sqlite, http, mysql, and postgres backends, with a SQLite account store (`server.account_store.provider: sqlite` writing `_system/accounts.db` and a Base64 32-byte `params.encryption_key` guarding Watch private state, #9416), the File to SQLite migration tool, ROOT full backup and restore, the open-source MCP tool set trimmed with directory TTL removed, file sizes returned in retrieval results, and storage, gateway, parsing, and Compile fixes. The default branch moved on after it (December 22-to-23, 60 commits past the tag): compile unified around a planned, validated worker pipeline (#9679), the React public API streamlined with React 19 compatibility, an Understanding API docs page (#9727), user temp bucket day-bucket storage (#9681), 16-hex suffixes on temp directory URIs against concurrent collisions (#9722), and cached account clients invalidated on config changes (#9719), joined by the December 23 additions: pgvector async dense hot queries reduced to one SELECT (#9765), a CodeWiki skill (#9710), and a model provider catalog with icons in the docs (#9789).
 
-v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews) ships that recorded batch and the SuperAgent merge: the daemon and control plane moved into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 28 commits sit past the v0.6.0 tag (December 24-to-27) as of 2026-12-27, the December 26-to-27 additions carrying a SuperAgent timer-state-loss fix on reload (#9903), delivered Lark card text preserved in OpenViking session history (#9972), a Studio cleanup of local identities after a user request is accepted (#9899), and the docs site's typography refresh (#9931, #9942, #9944).
+v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews) ships that recorded batch and the SuperAgent merge: the daemon and control plane moved into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 28 commits sit past the v0.6.0 tag (December 24-to-27) as of 2026-12-27, the December 26-to-27 additions carrying a SuperAgent timer-state-loss fix on reload (#9903), delivered Lark card text preserved in OpenViking session history (#9972), a Studio cleanup of local identities after a user request is accepted (#9899), and the docs site's typography refresh (#9931, #9942, #9944). The pending batch extended to 41 commits past the tag (December 28: vector-index description isolation in the metadata store #9794, the Windows encoding, CRLF, file-handle, and DirectBackend compatibility batch #10045, user prompts kept before trailing system messages in zcode #10022, portable session IDs for explicit memory commits #9580, UTF-8 git identity decoding in ingest #10029, in-place cp target vector upserts #9890, concurrent grep candidate scanning #9775, snapshot history matched for shortened UTF-8 filenames #9990, SQLite meta-storage enabled by default only on fresh configs #9898, and the unused mount and FUSE demo code removed #10044, beside Studio usage-card alignment #9509).
 
 ## Strengths
 
@@ -153,6 +153,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-23 - Volatile re-verification: no release after v0.5.10; the pending batch extended to 60 commits past the tag (December 23: pgvector async dense hot queries reduced to one SELECT #9765, a CodeWiki skill #9710, and a model provider catalog with icons in the docs #9789); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews, the lead moved, shipping the recorded 60-commit batch): the SuperAgent daemon and control plane merged into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 24 commits sit past the v0.6.0 tag (December 24-to-26); the push date refreshed to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 24 to 28 commits past the tag (December 26-to-27: the SuperAgent timer-state and delivered-Lark-card-text fixes #9903, #9972, the Studio identity cleanup #9899, and the docs typography refresh); the push date refreshed to 2026-12-27.
+- 2026-12-28 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 28 to 41 commits past the tag (December 28: the metadata vector-index description isolation #9794, the Windows encoding and file-handle batch #10045, portable session IDs for explicit commits #9580, fresh-config-only SQLite meta-storage #9898, and the unused mount and FUSE demo code removal #10044 among them); the push date refreshed to 2026-12-28.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Engrim
 created: 2026-09-10
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, sqlite, local-first]
 readability: 3
@@ -99,6 +99,7 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the repository page, the raw README, the license and releases API endpoints, and the PyPI JSON), no facts changed (the repository still pushed 2026-12-14, v1.5.0 still the newest release with PyPI in sync at 1.5.0 as of 2026-12-16).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository page, the raw README, the license and releases API endpoints, the PyPI JSON, the Show HN thread and its Algolia record), and recorded v1.5.1 (December 19, published after the December 16 rotation read the train at v1.5.0, PyPI in sync at 1.5.1): `engrim doctor --fix` now actually rewrites a hook or status line whose program no longer exists and re-checks after repairing (exit 1 naming what remains), `setup --strict` upgrades an existing non-strict Stop hook to gate mode while a plain re-run never turns strict off, writes from unrecognised MCP clients are labelled `mcp` instead of `cursor` with Windsurf recognised, and the one-time safe-to-/clear prompt v1.5.0 added is removed (`setup --claude` writes the pre-1.5.0 Stop hook again, existing 1.5.0 hooks keep working, no database change); the push date refreshed to 2026-12-19.
 - 2026-12-23 - Recorded v1.5.2 (December 22, published after the December 20 rotation read the train at v1.5.1, PyPI in sync at 1.5.2) and landed the v1.5.1 Status paragraph the 2026-12-20 bullet had recorded without one: the v1.5.2 delta is packaging and capture refinements (the sdist shipping tests/conftest.py so sdist test runs stay offline, the live-store evaluation test opt-in through `ENGRIM_LIVE_EVAL=1`, the Docker build context an allowlist, a save prompt after auto-compaction, fewer false uncaptured-decision reports), with the release body restating v1.5.1's doctor --fix, setup --strict, and MCP-client-label items in its cumulative format; two commits sit past the tag; the push date refreshed to 2026-12-22.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the anonymous GitHub API 403s re-read through authenticated gh api, the MIT license and v1.5.2 latest standing), PyPI re-verified in sync at 1.5.2 with no release after v1.5.2 and the tag compare unchanged at two commits; no facts changed.
 
 ## See also
 
