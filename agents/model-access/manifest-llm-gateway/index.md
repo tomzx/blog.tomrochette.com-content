@@ -1,7 +1,7 @@
 ---
 title: Manifest LLM Gateway
 created: 2026-12-12
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, gateway, self-hosted, llm-routing]
 readability: 3
@@ -43,6 +43,7 @@ manifest@6.34.2 then released 2026-12-22 15:05 UTC (assistant tool-call turns to
 
 manifest@6.35.0 then released 2026-12-23 (the Keys list and Requests log gaining per-tag and per-platform columns with account-saved arrangements an agent or the CLI can change, the agent key accepted in the x-api-key header on the gateway endpoints so Anthropic SDKs authenticate, a per-model context-window field on the custom provider form, the fallback chain running on HTTP 200 replies that carry no output or an in-body error, and full-name hover tooltips in the routing picker), with no release past it and the repo pushed 2026-12-23 (as of 2026-12-25).
 manifest@6.35.1 then released 2026-12-26 (Bedrock discovery listing the Runtime inference profiles for Claude Opus 5.6, Claude Sonnet 5.6, GLM 5.4, and Amazon Ergo 1.0, with GLM 5.4 routed to Bedrock Runtime), manifest@6.35.2 the same day (dashboard accessibility: keyboard access to table rows, labelled switches, selects, and inputs, page landmarks, heading order, and announced errors), manifest@6.35.3 (the thinking trace kept for Anthropic Messages clients routed to Ollama or OpenRouter reasoning models that return it as reasoning instead of reasoning_content, and Anthropic streaming error statuses preserved instead of rewritten), and manifest@6.35.4 (2026-12-27, Claude requests Anthropic or Bedrock rejects with the block-bound-to-a-different-conversation error resent once without the outdated thinking blocks, `mnfst agent configure --connection` pinning fallback models to that connection, and hosted tools kept on the Responses API for custom OpenAI-compatible providers when they are required or the only tools available) published, so manifest@6.35.4 is the latest release, with the repo pushed 2026-12-27 (as of 2026-12-27).
+manifest@6.35.5 then released 2026-12-27 16:30 UTC (a caller who disconnects before the first token of a streaming answer recorded as cancelled instead of a provider failure, with nothing more sent to the provider for that request), manifest@6.35.6 the same hour (an API key hashed once every five minutes instead of on every request, with revoked and expired keys still refused at once), manifest@6.35.7 that evening (the bundled Docker Compose file restarting the gateway and its database after a crash or host reboot), and manifest@6.35.8 on 2026-12-28 (the alert email settings' test email sent as an actual alert is, from EMAIL_FROM when it is set), so manifest@6.35.8 is the latest release, and the 12-28 default-branch pushes then stripped roughly 30,000 lines of repeated test and unused code, kept database connections free for agent traffic, and connected local servers during first setup, with the repo pushed 2026-12-28 (as of 2026-12-28).
 
 ## Strengths
 
@@ -93,6 +94,7 @@ Recommended for engineers running several agents against multiple providers who 
 
 - 2026-12-23 - Release refresh: manifest@6.34.2 released 2026-12-22 15:05 UTC (Bedrock Runtime GPT profiles receiving `content: null` on assistant tool-call turns, and named copy buttons plus an Agent instructions card on the Connect-a-platform screen), so manifest@6.34.2 is the latest release (as of 2026-12-23).
 - 2026-12-27 - Release refresh: manifest@6.35.1 through 6.35.4 released 2026-12-26 and 12-27 (Bedrock Runtime inference profiles for Claude Opus 5.6, Sonnet 5.6, GLM 5.4, and Amazon Ergo 1.0, dashboard accessibility, thinking-trace preservation on Ollama and OpenRouter reasoning models, and the bound-thinking-block resend with connection-pinned fallbacks), so manifest@6.35.4 is the latest release (as of 2026-12-27).
+- 2026-12-28 - Release refresh: manifest@6.35.5 through 6.35.7 released 2026-12-27 (streaming disconnects before the first token recorded as cancelled, API keys hashed once per five minutes, and a crash-restarting Docker Compose file) and manifest@6.35.8 released 2026-12-28 (the alert test email sent as an actual alert is), so manifest@6.35.8 is the latest release (as of 2026-12-28).
 
 ## See also
 
@@ -104,7 +106,7 @@ Recommended for engineers running several agents against multiple providers who 
 
 ## References
 
-- https://github.com/mnfst/llm-gateway - README: feature set, $19/month cloud line, deployment paths, provider table, npm self-host discontinued (fetched 200, 2026-12-12)
+- https://github.com/mnfst/llm-gateway - README: feature set, $19/month cloud line, deployment paths, provider table, npm self-host discontinued (fetched 200, 2026-12-12); the repo state re-read through the GitHub API 2026-12-28 (pushed 2026-12-28, manifest@6.35.8 the latest release)
 - https://manifest.build/llm-gateway/docs/introduction/ - cloud $19/month with 365-day history, M204 for unsubscribed workspaces, self-host free with local-model reach (fetched 200, 2026-12-12)
 - https://manifest.build/llm-gateway/docs/llm-gateway.md - request flow: harness auth, M200 limit block, routing tiers, one model plus five fallbacks, Autofix then fallback (fetched 200, 2026-12-12)
 - https://manifest.build/llm-gateway/docs/providers/subscription-based-providers.md - the 18 subscription flows and their auth mechanics (fetched 200, 2026-12-12)
