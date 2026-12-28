@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -53,6 +53,7 @@ The 0.21 line was a consolidation: it retired legacy keywords behind a sunset-st
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.29.0 (2026-12-25) the release head, three cuts landing the same day (0.28.14, 0.28.15, 0.29.0) (GitHub API).
 As of 2026-12-26 the release head reads v0.30.0 (2026-12-26) (GitHub API).
 As of 2026-12-27 the release head reads v0.31.5 (2026-12-27), the v0.31 line having run past the v0.30.0 last recorded here (GitHub releases feed).
+As of 2026-12-28 the release head reads v0.31.7 (2026-12-28), the v0.31 line having run past the v0.31.5 last recorded here (GitHub releases feed).
 
 ## Strengths
 
@@ -123,6 +124,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-23 - Volatile refresh: recorded the train at v0.28.0 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v0.29.0 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.30.0 (2026-12-26) as the release head (GitHub API).
+- 2026-12-28 - Volatile refresh: recorded v0.31.7 (2026-12-28) as the release head (GitHub releases feed).
 
 ## See also
 

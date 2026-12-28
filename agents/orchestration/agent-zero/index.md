@@ -1,7 +1,7 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
@@ -38,6 +38,7 @@ As of 2026-12-19 the default branch's latest commit reads 2026-11-20 while the r
 As of 2026-12-20 the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20, and v2.16 (2026-11-17) is still the latest release (GitHub API).
 
 As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
+As of 2026-12-28 the repository reads pushed 2026-12-27 (repo-level) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&legend=top-left" />
@@ -90,6 +91,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and v2.16 still the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations re-grounded through the authenticated API); the NVD keyword search still reads thirteen CVE records; the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20; the p/architecture/ citation removed (infinite redirect loop on re-fetch) and the A2A claim re-grounded on the README.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state, the NVD keyword search, and the HN Algolia query re-read); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and the push refreshed to 2026-12-27 (repo-level) with v2.16 still the latest release.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: YYLO
 created: 2026-10-21
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflows, git-worktrees, evidence]
 readability: 3
@@ -11,18 +11,17 @@ audience_notes: >
   at least one agent CLI and read changelogs before upgrading.
 ---
 
-YYLO is an MIT, npm-distributed CLI that coordinates coding agents through a typed task lifecycle: each task records one bounded outcome, runs in its own worktree with session provenance preserved, passes delivery verification at finish, and lands through a merge under Git expected-old-ref protection, with task and kanban state kept in a separate Git-native ledger.
+YYLO is an MIT, Rust-native CLI that coordinates coding agents through a typed task lifecycle: each task records one bounded outcome, runs in its own worktree with session provenance preserved, passes delivery verification at finish, and lands through a merge under Git expected-old-ref protection, with task and kanban state kept in a separate Git-native ledger.
 
 **YYLO's bet is that agent work needs receipts: a task is not done because the agent said so, but because tests, evidence, and a protected merge say so.**
 
 ## What it is
 
-A three-layer, open-source system from JUNO AI INC.
-The control plane is the YYLO CLI (`@yylo/cli` 0.2.18 on npm, with equivalent `yylo` and `yy` launchers), which delegates bounded work to agents such as Pi and Codex, preserves each attempt's worktree, model, and session provenance, and validates candidates before integration.
-The engineering memory is YYLO Ledger (`yylo-ledger` 0.4.0 on PyPI), a Git-native store of tasks, records, receipts, and archives with a shell-friendly CLI, so task truth lives in the repository instead of a database.
-The evaluation layer is YYLO Benchmark, which retains cases, delegates independent attempts, and reports separate check results and judge assessments against frozen checklist criteria.
-The lifecycle is deliberately strict: `yy task finish` enforces admission and validation, the merge keeps ownership and conflict protection under expected-ref semantics, historical attempts are preserved and never auto-replayed, and the watch/status commands are read-only observers, because, in the changelog's own words, missing evidence is not success.
-Eight independently versioned Skills teach agents the procedures for ledger records, planning, bounded delivery, and benchmark checklists.
+An open-source system from JUNO AI INC., rebuilt as a native Rust monorepo on 2026-12-27 (release v3: CLI 0.4.3, yylo-flow 0.2.1, yylo-ledger 1.0.5).
+The launcher is the YYLO CLI (`yylo` / `yy`), a sub-1ms, zero-dependency Rust binary that drives harnesses such as Pi, Codex, and agy through `execve(2)` with no resident wrapper process, tracks sessions O(1) per terminal pane, and enforces config-driven safeguards: deny lists for paths and commands, confirm prompts, tool-output truncation receipts, native Git hooks, and one sub-500-token AGENTS.md across harnesses.
+The task layer is `yylo-flow`, the optional Rust companion running parallel isolated task worktrees with Git-style task and merge commands over `git merge-tree`.
+The memory layer is `yylo-ledger`, the optional Rust companion carrying the ledger, kanban, and wiki commands, so task truth stays Git-native instead of a database.
+The npm package `@yylo/cli` still serves the older TypeScript line (0.2.21 as of 2026-12-28) and trails the Rust release line, so installing from npm does not get the rewrite.
 
 ## Status
 
@@ -41,6 +40,7 @@ No independent coverage exists: no HN thread and no third-party write-up found a
 **The README carries 55-plus awesome-list badges, mostly from small lists, which is curated reach without engagement, and the nine months of history are the only evidence there is.**
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-28 the release line stands at v0.4.3 (2026-12-28), the native Rust rewrite (release v3, published 2026-12-27: CLI 0.4.3, yylo-flow 0.2.1, yylo-ledger 1.0.5), with the repository pushed 2026-12-28 (repo-level) and npm trailing at 0.2.21 on the TypeScript line, per the GitHub releases feed and the npm registry.
 
 ## Strengths
 
@@ -54,8 +54,8 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API
 
 - 65 stars and zero independent coverage; the badge wall is self-curated, not adoption.
 - Exact-version pins across layers (the CLI admits exactly one Ledger version) make upgrades an all-or-nothing dance.
-- The ecosystem is three repositories at 65, 1, and 2 stars: every layer is one maintainer's bet.
-- 0.2.x with breaking changelog entries (autonomous run/resume refused without dispatch, watch demoted to read-only).
+- The ecosystem is one Rust monorepo with the ledger and flow as companion submodules: every layer is one maintainer's bet.
+- 0.2.x carried breaking changelog entries (autonomous run/resume refused without dispatch, watch demoted to read-only), and the v0.4 rewrite strands npm users on TypeScript 0.2.21 because the Rust binaries build from source.
 - The company behind it (JUNO AI INC.) has no public funding record this note could find.
 
 ## Pricing
@@ -89,6 +89,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the latest release with main pushed 2026-12-11.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.2.17 (2026-12-09) still the newest GitHub release with main pushed 2026-12-11, npm moved to 0.2.18, the Ledger 0.4.0 pin unchanged, and What it is's stale 0.2.13 npm version repaired.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-28 - Volatile refresh and preflight fix: the repository restructured into the native Rust monorepo (CLI 0.4.3, yylo-flow 0.2.1, yylo-ledger 1.0.5, release v3 of 2026-12-27) with npm trailing at 0.2.21 on the TypeScript line; What it is rewritten against the v0.4 README, and the dead CHANGELOG.md citation (the file was removed by the rewrite) re-grounded on the repository README.
 
 ## See also
 
@@ -103,7 +104,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - https://api.github.com/repos/yylo-dev/yylo - repository, license, counts, and dates (as of 2026-10-21)
 - https://yylo.dev/ - the three-layer system, per-layer versions, and the product-direction disclaimers
 - https://yylo.dev/docs/ - the documentation index and the ecosystem procedures
-- https://raw.githubusercontent.com/yylo-dev/yylo/main/CHANGELOG.md - the breaking 0.2.x boundary and the read-only watch rule
-- https://registry.npmjs.org/@yylo/cli/latest - the npm latest tag (0.2.12 at creation, 0.2.18 as of 2026-12-17), the launchers, and the MIT license
-- https://api.github.com/repos/yylo-dev/yylo/releases - the GitHub release train: 0.2.1-rc.14 (2026-09-02) as the last tag through 2026-11-19, v0.2.16 (2026-11-24) on the 2026-11-25 re-fetch
+- https://github.com/yylo-dev/yylo - the v0.4 native Rust README (launcher, session continuity, zero-token safeguards, and the yylo-ledger and yylo-flow companions); the previously cited CHANGELOG.md was removed from the repository by the rewrite
+- https://registry.npmjs.org/@yylo/cli/latest - the npm latest tag (0.2.12 at creation, 0.2.21 as of 2026-12-28), the launchers, and the MIT license
+- https://api.github.com/repos/yylo-dev/yylo/releases - the GitHub release train: 0.2.1-rc.14 (2026-09-02) as the last tag through 2026-11-19, v0.2.16 (2026-11-24), v0.2.17 (2026-12-09), and v0.4.3 (2026-12-28, the Rust rewrite) on later re-fetches
 - https://raw.githubusercontent.com/yylo-dev/yylo-ledger/main/README.md - the Git-native Ledger contract and the exact-version pin

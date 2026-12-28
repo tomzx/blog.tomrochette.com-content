@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -53,6 +53,7 @@ The README's own tip that the repo "evolves every single day" is the plain read 
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v2.24.0 (2026-12-23) the release head past v2.23.0 (GitHub API).
 As of 2026-12-27 the release head reads v2.25.0 (2026-12-27) past v2.24.0 (2026-12-23), with the repository pushed 2026-12-27 (repo-level) (GitHub API and releases feed).
+As of 2026-12-28 the release head reads v2.25.1 (2026-12-28) past v2.25.0 (2026-12-27), with the repository pushed 2026-12-28 (repo-level) (GitHub API and releases feed).
 
 ## Strengths
 
@@ -133,6 +134,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-22 - Volatile refresh: recorded the v2.22.0 release (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v2.23.0 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v2.24.0 (2026-12-23) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-28 - Volatile refresh: recorded v2.25.1 (2026-12-28) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 
 ## See also
 

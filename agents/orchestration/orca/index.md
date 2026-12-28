@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -56,6 +56,7 @@ Stably is a YC W22 company with a separate revenue product (Stably testing), so 
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v1.4.322 (2026-12-24) the release head past v1.4.321 (GitHub API).
 As of 2026-12-26 the release head reads v1.4.323 (2026-12-25) (GitHub API).
+As of 2026-12-28 the release head reads v1.4.324 (2026-12-27) (GitHub API).
 
 ## Strengths
 
@@ -139,6 +140,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-23 - Volatile refresh: recorded the train at v1.4.320 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v1.4.322 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v1.4.323 (2026-12-25) as the release head (GitHub API).
+- 2026-12-28 - Volatile refresh: recorded v1.4.324 (2026-12-27) as the release head (GitHub API).
 
 ## See also
 

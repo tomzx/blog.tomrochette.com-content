@@ -1,7 +1,7 @@
 ---
 title: Agent Teams
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, desktop, kanban, multi-cli, agpl]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-20 main pushed 2026-12-20 with v2.19.0 (2026-11-25) still the late
 The screenshots document the feature set honestly (kanban with team messages, execution logs with tool calls, token and budget analytics, code review with file-level and hunk-level controls), and the product screenshots are the only evidence besides the repo itself.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -82,6 +83,7 @@ Not for teams that need vendor accountability or a permissive license.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (repo state through gh api: pushed 2026-12-10, not archived); the record stands unchanged, v2.19.0 still the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20, v2.19.0 (2026-11-25) still the latest release (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v2.19.0 (2026-11-25) still the latest release.
 
 ## See also
 

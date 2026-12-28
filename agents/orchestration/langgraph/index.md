@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -43,8 +43,10 @@ As of 2026-11-27 the CLI line has moved to cli==0.4.44 (2026-11-25, the URL adde
 As of 2026-12-11 the CLI line has run to cli==0.5.1 (2026-12-11, the inmem extra requiring langgraph-api 0.20.1 or newer and the agent server type honored for implied deployments), now the release feed's head, per the GitHub releases feed.
 As of 2026-12-03 the core line has moved to 1.2.25 (2026-12-01, `add_messages` writes and StateGraph input message ids fixed) and the CLI line to cli==0.4.45 (2026-12-01, unchanged create-only flags accepted when updating an Agent Server), per the GitHub releases feed.
 
-npm `@langchain/langgraph` served 3,725,541 downloads in the week ending 2026-10-07, down from 4,552,953 the week before, 3,765,811 in the week ending 2026-10-08, 3,789,072 in the week ending 2026-10-09, 3,802,787 in the week ending 2026-10-10, 3,795,517 in the week ending 2026-10-11, and 3,741,572 in the week ending 2026-10-12, so the dip held roughly flat in the 3.7 to 3.8 million band rather than deepening (npm API, as of 2026-10-17), and then 5,114,655 in the week ending 2026-11-22, a step above that band (npm API, fetched 2026-11-24).
+npm `@langchain/langgraph` served 3,725,541 downloads in the week ending 2026-10-07, down from 4,552,953 the week before, 3,765,811 in the week ending 2026-10-08, 3,789,072 in the week ending 2026-10-09, 3,802,787 in the week ending 2026-10-10, 3,795,517 in the week ending 2026-10-11, and 3,741,572 in the week ending 2026-10-12, so the dip held roughly flat in the 3.7 to 3.8 million band rather than deepening (npm API, as of 2026-10-17), and then 5,114,655 in the week ending 2026-11-22, a step above that band (npm API, fetched 2026-11-24), and 4,811,350 in the week ending 2026-12-27, back under the step (npm API, fetched 2026-12-28).
 **For scale: that is more weekly installs than any other column in this matrix by a wide margin, and probably more than the rest of the table combined.**
+
+As of 2026-12-28 the repository reads pushed 2026-12-27 (repo-level) with 1.3.6 (2026-12-22) still the latest release and PyPI matching at 1.3.6 (GitHub API).
 
 ## Strengths
 
@@ -114,6 +116,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-16 - Recorded the CLI line at cli==0.5.2 (2026-12-15).
 - 2026-12-17 - Recorded core 1.3.4 (2026-12-16) past 1.3.3 and the checkpoint package at checkpoint==4.4.1 (2026-12-16).
 - 2026-12-23 - Volatile refresh: recorded the core line at 1.3.6 and the checkpoint package at checkpoint==4.4.2 (both 2026-12-22).
+- 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the npm last-week endpoint re-read at 4,811,350 downloads for the week ending 2026-12-27 and the push refreshed to 2026-12-27 (repo-level), with 1.3.6 still the latest release and PyPI matching.
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

@@ -1,7 +1,7 @@
 ---
 title: gwq
 created: 2026-10-21
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, git-worktrees, cli, tmux]
 readability: 3
@@ -37,6 +37,7 @@ The independent footprint exists but is small: a two-point HN submission from Ma
 **Seventeen months of existence, a year of it before the agent boom, gives gwq the oldest creation date of any tool in its seat; the quiet release train is the trade.**
 
 As of 2026-12-25 the release line stands at v0.2.0 (2026-12-24, `gwq add --base` choosing a new branch's start point from a branch, tag, or commit), past the v0.1.x line that ended at v0.1.2 (2026-10-02), with the default branch pushed 2026-12-24, per the GitHub releases feed.
+As of 2026-12-28 the release line stands at v0.2.2 (2026-12-27) past v0.2.0 (2026-12-24), with the repository pushed 2026-12-28 (repo-level), per the GitHub releases feed.
 
 ## Strengths
 
@@ -82,6 +83,7 @@ Not for anyone expecting review, PR, or session management from the same tool.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-02, not archived); the record stands unchanged, v0.1.2 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-02, not archived); the record stands unchanged, v0.1.2 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api); recorded v0.2.0 (2026-12-24, gwq add --base) as the release head past v0.1.2 with the push refreshed to 2026-12-24.
+- 2026-12-28 - Volatile refresh: recorded v0.2.2 (2026-12-27) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 
 ## See also
 

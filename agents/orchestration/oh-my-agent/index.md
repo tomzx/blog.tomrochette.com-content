@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -54,6 +54,7 @@ A French write-up that reads as a hands-on test of the Stop hook names the autho
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) the train heads, the web line having jumped from the v18.9.x run to v19.x and v20.0.x the same day (GitHub API).
 As of 2026-12-26 the train heads read cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) (GitHub API).
 As of 2026-12-27 the train heads read cli-v29.16.5 and web-v20.10.6 (both 2026-12-27), having run past the cli-v29.6.0 and web-v20.5.0 recorded here (GitHub releases feed).
+As of 2026-12-28 the train heads read cli-v29.18.0 and web-v20.11.1 (both 2026-12-28), having run past the cli-v29.16.5 and web-v20.10.6 recorded here (GitHub releases feed).
 
 ## Strengths
 
@@ -106,6 +107,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-23 - Volatile refresh: recorded the CLI line at cli-v28.0.9 (2026-12-23), the web line unchanged at web-v18.9.4.
 - 2026-12-25 - Volatile refresh: recorded cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) as the train heads (GitHub API).
+- 2026-12-28 - Volatile refresh: recorded cli-v29.18.0 and web-v20.11.1 (both 2026-12-28) as the train heads (GitHub releases feed).
 
 ## See also
 

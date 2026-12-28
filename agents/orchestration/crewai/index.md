@@ -1,7 +1,7 @@
 ---
 title: CrewAI
 created: 2026-09-29
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-19 the latest release is 1.15.54 (2026-12-19) past 1.15.53 (2026-1
 As of 2026-12-20 main pushed 2026-12-20 with 1.15.54 (2026-12-19) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 As of 2026-12-27 1.15.55 (2026-12-26) is the latest release past 1.15.54 (2026-12-19), with the repository pushed 2026-12-27 (repo-level) (GitHub API and releases feed).
+As of 2026-12-28 1.15.56 (2026-12-27) is the latest release past 1.15.55 (2026-12-26), with the repository pushed 2026-12-28 (repo-level) (GitHub API and releases feed).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewAIInc/crewAI&type=date&legend=top-left" />
@@ -106,6 +107,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.15.52 (2026-12-11, conversational agents and agent projects out of experimental).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with Basic free (the 50 monthly executions) and Enterprise custom unchanged and the 65 percent Fortune 500 claim standing, the default branch pushed 2026-12-18, 1.15.52 still the latest release on GitHub and PyPI.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-28 - Volatile refresh: recorded 1.15.56 (2026-12-27) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-07 the latest release is v0.23.0 (2026-12-06, a breaking-change mi
 As of 2026-12-11 the stable head is v0.23.1 (2026-12-10, CNB repositories creating pull requests from tasks with check, review, and merge state tracked, per-group Antumi tool toggles for what agents may use, and the WorkBuddy balance visible in account settings), per the GitHub releases feed.
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.23.4 (2026-12-24) the stable head, the train having run past the v0.23.1 last recorded here (GitHub API).
 As of 2026-12-27 the stable head reads v0.24.0 (2026-12-26) past v0.23.4 (2026-12-24), with mobile-v0.2.6 and harmony-v0.3.3 (both 2026-12-26) riding their lines (GitHub releases feed).
+As of 2026-12-28 the stable head reads v2026.12.1 (2026-12-28), the line renumbered to calendar versioning past the v0.24.0 (2026-12-26) recorded here (GitHub releases feed).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />
@@ -86,6 +87,7 @@ Not for anyone who needs English documentation beyond the README, a stable relea
 - 2026-12-18 - The repository relicensed from Apache-2.0 to AGPL-3.0 (the LICENSE file is the GNU AGPL v3 text and GitHub asserts AGPL-3.0), caught by the preflight license check; the definition, What it is, Pricing, Cautions, and license reference corrected.
 - 2026-12-20 - Volatile refresh: recorded v0.23.3 (2026-12-19) as the stable head, past the v0.23.2 stable the prerelease line had accompanied.
 - 2026-12-25 - Volatile refresh: recorded v0.23.4 (2026-12-24) as the stable head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-28 - Volatile refresh: recorded the calendar renumber to v2026.12.1 (2026-12-28) as the stable head past v0.24.0 (GitHub releases feed).
 
 ## See also
 
