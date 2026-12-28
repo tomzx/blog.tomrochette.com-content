@@ -12,6 +12,9 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-28 | cross-category | the six broad sources and the openorchestrators.org directory carry no additions since the 2026-12-27 cutoff, so no candidates surfaced and there are no admissions or rejections | five sources sit at pre-cutoff HEADs, the two 2026-12-28 HEADs hold only metric or process churn, and all 79 directory entries trace to members or logged resolutions
+- 2026-12-28 | cross-category | diri, coppice, dure, and motiscope are README-only additions: none of the four names appears on the live openorchestrators.org directory, whose news list tops out at 2026-12-25 | the 2026-12-27 holds and rejections ride unchanged; the website is the narrower surface and live-site checks should not expect those names
+- 2026-12-28 | orchestration | an AMO news item naming a member fact resolves against the member note's own dated chain, not the news date | multica's Scale-pricing news item (2026-12-25) resolved as a real first public price table (fetched 2026-12-28) recorded with a Price history seed, vibe-kanban's hosted-cloud-removal item resolved as already covered by the note's shutdown chain
 - 2026-12-28 | section-root | Kimi K3.2 Flash is live on Moonshot's API platform and models.dev lists it (2026-12-22 release date); the 12-26/12-27 contact-sales gating wording is superseded | pricing page, launch banner, quickstart's callable id, and models.dev fetched 2026-12-28
 
 - 2026-12-28 | trackers-and-leaderboards | the aireleasetracker CDX window preflight ERR resolved on the run's first solo fetch (200 in 9.4s, the October 7-10 capture inventory unchanged), a fetch flake without edits or a marker | extends the 2026-12-03 through 2026-12-26 solo-retry lines

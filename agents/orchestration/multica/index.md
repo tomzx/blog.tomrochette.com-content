@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-15 the release line stands at v0.15.1 (2026-12-14), per the GitHub
 As of 2026-12-19 the release line stands at v0.17.0 (2026-12-18) past v0.16.1 (2026-12-16), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with v0.17.0 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v0.17.1 (2026-12-21) past v0.17.0 (2026-12-18), per the GitHub releases feed.
+As of 2026-12-28 the latest release is v0.18.0 (2026-12-28) past v0.17.4 (2026-12-25), v0.17.3 (2026-12-24), and v0.17.2 (2026-12-23), with main pushed 2026-12-28 (GitHub API), per the GitHub releases feed; the pricing page's first public table was fetched this read.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&theme=dark&legend=top-left" />
@@ -63,13 +64,21 @@ As of 2026-12-26 the release head reads v0.17.4 (2026-12-25) (GitHub API).
 - The license is not plain Apache-2.0: the Multica License adds conditions on hosted services and commercial embedding, so read it before either use.
 - Skills do not compound automatically yet; reviewers report most teams still hand-write them like runbooks.
 - Self-hosting means operating PostgreSQL with pgvector, and agent failure modes (loops, repeated state transitions) can swamp a human-run board.
-- No published pricing page was found; hosted pricing exists only behind a free trial and a sales conversation, and self-hosted images can lag the cloud by a release.
+- The hosted price table is new (the first readable read landed 2026-12-28 after months of trial-and-sales-only pricing), and self-hosted images can lag the cloud by a release.
 
 ## Pricing
 
-No public price table was found on multica.ai as of 2026-09-27; the site offers a free trial and a "talk to sales" path, and self-hosting requires no hosted account.
-The source is available under the custom Multica License; agents run on your own provider accounts, and Multica does not charge for tokens.
-As of 2026-11-24 the pricing route on multica.ai serves no readable table, while v0.12.0's changelog (2026-11-23) names a cap on Free workspace members with an upgrade and invite path and Cloud guests released with the commercial launch; no hosted price table is recorded yet.
+multica.ai/pricing now publishes a hosted plan table (first readable read 2026-12-28): Free at $0 for up to 2 members (200 autopilot runs and 100 app calls a month, 1 GB storage), Pro at $12 per member a month billed annually ($15 monthly, unlimited members, 1,000 autopilot runs per member), Business at $24 per member a month billed annually ($30 monthly) adding private projects and priority support, Scale at $299 a month flat for unlimited members ($375 monthly), and Enterprise on an annual contract adding SAML SSO, self-hosted deployment, and dedicated support.
+A 30-percent launch offer discounts the first year on annual plans until 2027-01-31 (Pro $8.40, Business $16.80, Scale $209.30 a month), and extra autopilot runs cost $10 per 1,000 on every paid plan.
+No public price table existed before this read: the 2026-09-27 and 2026-11-24 reads found only a free trial and a talk-to-sales path, and v0.12.0's changelog (2026-11-23) had named a Free workspace member cap with an upgrade path.
+The source stays available under the custom Multica License; agents run on your own provider accounts, and Multica does not charge for tokens.
+Self-hosting carries the free Community edition for internal use, with Enterprise support sold on contract.
+
+## Price history
+
+| Date | Plan | Change | Source |
+| ---- | ---- | ------ | ------ |
+| 2026-12-28 | All hosted plans | First public price table: Free $0 (up to 2 members), Pro $12/member/mo annual ($15 monthly), Business $24 ($30 monthly), Scale $299 flat ($375 monthly), Enterprise custom; 30% first-year launch offer through 2027-01-31 | https://multica.ai/pricing |
 
 ## Compared to
 
@@ -108,6 +117,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v0.15.0 (2026-12-11).
 - 2026-12-15 - Recorded the v0.15.1 release (2026-12-14).
 - 2026-12-16 - Recorded the v0.16.0 release (2026-12-15) after v0.15.0 and v0.15.1.
+- 2026-12-28 - Recorded the hosted price table (Free, Pro $12, Business $24, Scale $299 flat, Enterprise; 30% first-year launch offer through 2027-01-31) with a Price history section seeded to this read, superseding the no-table reads of 2026-09-27 and 2026-11-24, and recorded the release line advancing to v0.18.0 (2026-12-28) past v0.17.2 through v0.17.4.
 - 2026-12-17 - Recorded the v0.16.1 release (2026-12-16) past v0.16.0.
 - 2026-12-22 - Volatile refresh: recorded v0.17.1 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v0.17.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
@@ -129,7 +139,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - https://raw.githubusercontent.com/multica-ai/multica/HEAD/LICENSE - the custom Multica License and its hosted-service and commercial-embedding conditions <!-- preflight-license: unknown -->
 - https://www.promptquorum.com/power-local-llm/multica-review - the star-count caveat, the license analysis, and the absence of a public price table
 - https://andrew.ooo/posts/multica-open-source-managed-agents-platform/ - independent review of the runtime abstraction and its limitations
-- https://api.github.com/repos/multica-ai/multica/releases?per_page=6 - the release feed, v0.12.1 and v0.12.0 (2026-11-23) back to v0.9.0 (2026-11-13), with the guest role, Cloud guests, and Free workspace member cap in the v0.12.0 notes (as of 2026-11-24).
+- https://api.github.com/repos/multica-ai/multica/releases?per_page=6 - the release feed, v0.18.0 (2026-12-28) back through v0.17.2 (2026-12-23) this read, the 2026-11-24 read having topped at v0.12.1 with the guest role and Free workspace member cap notes (as of 2026-12-28).
 - https://multica.ai/changelog - the site's release list, which already carries a v0.12.2 dated 2026-11-24 with no GitHub release yet (as of 2026-11-24).
-- https://multica.ai/pricing - a script-rendered route serving no readable price table (as of 2026-11-24).
+- https://multica.ai/pricing - the hosted price table (Free, Pro, Business, Scale, Enterprise) first readable on this route 2026-12-28 after the 2026-09-27 and 2026-11-24 no-table reads.
 - https://api.github.com/repos/multica-ai/multica/tags?per_page=3 - the tag list headed by v0.12.2, whose release is not published (the release-by-tag endpoint returns 404 and the feed tops at v0.12.1; fetched 2026-11-24)
