@@ -1,7 +1,7 @@
 ---
 title: Gemini CLI
 created: 2026-08-22
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, google, developer-tools]
 readability: 3
@@ -97,6 +97,7 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-18 - Recorded the v0.74.1 stable (published December 17, a patch cut cherry-picked onto v0.74.0) beside the 0.75 preview line and the nightly train (v0.76.0-nightly.20261217 on December 17, v0.76.0-nightly.20261218 on December 18), against the GitHub releases API.
 
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.74.1 (published December 17) still the newest release.
+- 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 
 ## See also
 

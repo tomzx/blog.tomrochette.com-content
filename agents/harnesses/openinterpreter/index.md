@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -49,7 +49,7 @@ The README now opens by calling the project "a coding agent optimized for low-co
 ## Cautions
 
 - **The star count flatters the present: most of the 68k stars date to the 2023 hype cycle, and the current user base is whoever adopted a July 2026 fork, not the historical total.**
-- It is a downstream fork of Codex, pinned to upstream base commit 6837a0f9 in FORK_DELTA.md as of 2026-12-27 (re-read, unchanged), a base the fork moved up from 90b9cdaa on a December sync that no release has carried (rust-v0.0.71, published December 7, still the newest), and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
+- It is a downstream fork of Codex, pinned to upstream base commit 6837a0f9 in FORK_DELTA.md as of 2026-12-28 (re-read, unchanged), a base the fork moved up from 90b9cdaa on a December sync that no release has carried (rust-v0.0.71, published December 7, still the newest), and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
 - The evidence for harness emulation is vendor-run: the relaunch post reports the project's own Terminal-Bench 2.1 measurement of DeepSeek V4 Flash, unverified independently.
 - The identity churn is three pivots deep (code interpreter, OS-mode natural language interface, Codex fork), so anything built on its platform story should expect another turn.
 - An installer that pipes `curl | sh` from the project's own domain, for a binary fork of a fast-moving upstream, is a supply-chain surface worth pinning.
@@ -107,7 +107,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 ## References
 
-- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests; re-read 2026-12-23: pushed 2026-12-22; re-read 2026-12-27: pushed 2026-12-27, the default branch's last commit still December 14)
+- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests; re-read 2026-12-23: pushed 2026-12-22; re-read 2026-12-27: pushed 2026-12-27, the default branch's last commit still December 14; re-read 2026-12-28: pushed 2026-12-28, FORK_DELTA.md's base unchanged at 6837a0f9)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md - the Kimi K3 note, the `/harness` list, ACP and Codex SDK compatibility, and the portability story
 - https://www.openinterpreter.com/blog/open-interpreter - the 2026-07-13 relaunch post: Apache-2.0, built on Codex CLI, and the harness-emulation rationale (the page is JS-rendered, so I extracted its text through a proxy; the direct fetch returned 200 with only the title)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-27, the base commit re-read at 6837a0f9 (90b9cdaa at the 2026-12-12 reading, a288a05d at the 2026-12-08 reading)

@@ -1,7 +1,7 @@
 ---
 title: Ante
 created: 2026-08-30
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, single-binary, local-models]
 readability: 3
@@ -127,6 +127,7 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 - 2026-12-18 - Recorded the v0.4.11 release (published December 17, the default branch pushed 2026-12-17): Bash honoring a `timeout` argument, the built-in `grep` and `find` accepting more common options, and models with a 1M-token context compacting earlier, against the GitHub releases API.
 - 2026-12-23 - Rotation re-verification, re-fetching every cited reference (all live): the eval page re-read still leading with Terminal-Bench 4.1 and the 65.6 percent Gemini 4 Neon best, the docs site, README, BINARY-TERMS preview terms, and the 169-point launch thread (Algolia) re-read live, and the releases reference annotation swept from its stale v0.4.10 stamp to v0.4.11 (published December 17); the default branch pushed 2026-12-22 with no release past v0.4.11 on the feed, against the GitHub API, the eval page, and the Algolia API.
 - 2026-12-26 - Recorded the v0.5.0 release (published December 25): background subagents the model and you can work past, wait on, or stop, and Bash stdout and stderr merged into one output, opening the 0.5 series with breaking changes (the Wire protocol changes break protocol clients); refreshed the pushed date to 2026-12-25 (GitHub API), against the GitHub releases API.
+- 2026-12-28 - Refreshed the pushed date to 2026-12-28 (GitHub API), with v0.5.0 (published December 25) still the newest release, against the GitHub API.
 
 ## See also
 

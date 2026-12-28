@@ -1,7 +1,7 @@
 ---
 title: jcode
 created: 2026-08-30
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, rust, yc, memory, multi-agent]
 readability: 3
@@ -143,6 +143,7 @@ Not for teams needing IDE integration, HTTP MCP, or independent benchmarking tod
 
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with v1.11.7 (published December 19) still the newest release.
 - 2026-12-27 - Recorded the v1.12.0 release (published December 27): one chat across your phone and computer, with an offline computer's eligible hosted OpenAI or Claude reply followable from your phone and continuing in the same chat, and sessions startable from the phone in the connected computer's project or home folder or forked from a saved conversation; the push re-check moved to 2026-12-27 (GitHub API), against the GitHub releases API.
+- 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v1.12.0 (published December 27) still the newest release, against the GitHub API.
 
 ## See also
 

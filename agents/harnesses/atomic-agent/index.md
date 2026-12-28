@@ -1,7 +1,7 @@
 ---
 title: Atomic Agent
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, local-first, llama-cpp, open-source]
 readability: 3
@@ -88,6 +88,7 @@ Not for anyone needing a stable API contract today (developer preview), and not 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live, the two api.github.com references re-read through the authenticated API): leveled the Status push claim to 2026-12-09 (the 2026-12-08 reading predating the day's final push), swept the releases reference annotation from its stale v0.8.0 head to the v0.12.0 train Status already carried, and re-ran the HN community-footprint search (27 hits, all other Atomic Agents projects, none this one), against the GitHub API and the Algolia API.
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the release record re-read at v0.12.0 and desktop-v0.0.14 (published December 8) still the newest with the pushed date still 2026-12-18, the GAIA experiment figures (69.8 percent at 37/53, the 52.8 and 45.3 scaling rows), the site's Inception disclosure, and the no-HN-thread search re-confirmed, and the README's TurboQuant claims corrected for the dropped 30-50 percent throughput-gain figure, against the GitHub API and the cited pages.
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): v0.12.0 and desktop-v0.0.14 (published December 8) still the newest releases with the pushed date still 2026-12-18, the README re-read with its GAIA 69.8 percent badge and no 30-50 percent throughput figure, the product site re-read carrying the TurboQuant and Inception banners, and the no-HN-thread search re-run with every hit still an unrelated Atomic Agents project, against the GitHub API, the README, the product site, and the Algolia API.
+- 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed unchanged with v0.12.0 and desktop-v0.0.14 (December 8) still the newest tags and the repository pushed 2026-12-18, the README TurboQuant claims and the site GAIA banner (69.8 percent, Hermes 58.5 percent) re-read intact, and the community-footprint search re-run still returning no thread for this project, against the GitHub API and the fetched pages.
 
 ## See also
 
@@ -100,9 +101,9 @@ Not for anyone needing a stable API contract today (developer preview), and not 
 ## References
 
 - https://github.com/AtomicBot-ai/atomic-agent - repository: README, architecture, tool surface, license
-- https://api.github.com/repos/AtomicBot-ai/atomic-agent - stars, forks, issues, creation and push dates as of 2026-11-17
-- https://api.github.com/repos/AtomicBot-ai/atomic-agent/releases - v0.12.0 and desktop-v0.0.14 published 2026-12-08; v0.11.1 and desktop-v0.0.13 published 2026-12-02; v0.11.0 published 2026-12-01 (re-verified via the GitHub API 2026-12-13, the annotation swept from its stale v0.8.0 head)
+- https://api.github.com/repos/AtomicBot-ai/atomic-agent - stars, forks, issues, creation and push dates as of 2026-11-17; re-read through the authenticated API 2026-12-28 (pushed 2026-12-18, v0.12.0 still the newest release)
+- https://api.github.com/repos/AtomicBot-ai/atomic-agent/releases - v0.12.0 and desktop-v0.0.14 published 2026-12-08; v0.11.1 and desktop-v0.0.13 published 2026-12-02; v0.11.0 published 2026-12-01 (re-verified via the GitHub API 2026-12-28, the annotation swept from its stale v0.8.0 head)
 - https://atomicagent.io - product site: installer, benchmark banner, and the consumer-ecosystem surface
 - https://raw.githubusercontent.com/AtomicBot-ai/atomic-agent/main/eval-agents/docs/GAIA-L1-EXPERIMENT.md - the benchmark write-up: environment, dataset, and artifact publication
 - https://raw.githubusercontent.com/AtomicBot-ai/atomic-agent/main/README.md - the full README: loop design, TurboQuant claims, import matrix, privacy and egress
-- https://hn.algolia.com/api/v1/search?query=atomic-agent&hitsPerPage=5 - the no-thread community-footprint check as of 2026-10-10, re-run 2026-12-13 with the 27 hits all naming other Atomic Agents projects, none this one
+- https://hn.algolia.com/api/v1/search?query=atomic-agent&hitsPerPage=5 - the no-thread community-footprint check as of 2026-10-10, re-run 2026-12-13 with the 27 hits all naming other Atomic Agents projects, none this one, and again 2026-12-28 with the same result

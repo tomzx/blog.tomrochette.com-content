@@ -1,7 +1,7 @@
 ---
 title: "Kimi Code"
 created: 2026-09-05
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, cli, coding-agent, moonshot, byok]
 readability: 3
@@ -194,6 +194,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-25 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.11.0 and the desktop train reaching kimi-code-desktop@1.8.0 (both published December 23): 2.11.0 adding mid-turn steering in `kimi acp` so steering-capable ACP editors send follow-up messages into a running turn, and 1.8.0 turning pasted web links into titled pills with built-in site icons in the composer (GitHub PR and issue links showing their number right away), with the canary bursts continuing into December 24 (the desktop line opening its 1.9.0 canaries and the npm line its 2.12.0 canaries); npm's dist-tags re-read this run at 2.11.0 latest with the 2.12.0 canary head, the npm chain head swept from 2.10.2, and the repository pushed 2026-12-25 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-26 - Extended the canary burst into December 25: the desktop canary line through kimi-code-desktop@1.9.0-canary.20261225211823-be117e0 (four canary tags since December 24) with the npm canary head unmoved at 2.12.0-canary.20261224025742-024c2ec, npm latest still 2.11.0 and desktop stable still 1.8.0 (both December 23); refreshed the pushed date to 2026-12-26 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-27 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.11.1 and the desktop train reaching kimi-code-desktop@1.8.1 (both published December 27, one prompt-optimization patch changeset, #7334, riding both trains), with the desktop 1.9.0 canary line continuing into December 27 and npm's canary head unmoved at 2.12.0-canary.20261224025742-024c2ec; swept the npm and desktop chain heads from 2.11.0 and 1.8.0 and refreshed the pushed date to 2026-12-27 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-28 - Extended the canary burst into December 28: both heads moved to the fb475a2 build (the desktop line through kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2 and the npm line through 2.12.0-canary.20261228020153-fb475a2), npm latest still 2.11.1 and desktop stable still 1.8.1 (both December 27), and the pushed date refreshed to 2026-12-28 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 
 ## See also
 

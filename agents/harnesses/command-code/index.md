@@ -1,7 +1,7 @@
 ---
 title: Command Code
 created: 2026-10-05
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, open-models, personalization, closed-source, llm=glm-5.4]
 readability: 3
@@ -102,6 +102,7 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.100.1 (published December 19) after 1.96.2 through 1.100.0 on December 14-18, refreshed the monthly download window to 270,823 (November 19 to December 18, range query), re-read every pricing figure and credit grant unchanged, re-read the 1.79.2 changelog entries in the raw payload with the 468 counter still absent from it, and recorded the home page no longer carrying the $5 million seed line or the 100,000/40,000 adoption claims it named at creation (the seed facts now resting on the Tech Stackups comparison), against the registry, the downloads API, the pricing and changelog pages, and the Algolia API.
 
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.100.3 (published December 24) after 1.100.2 (December 23), refreshed the monthly download window to 265,293 (November 25 to December 24, range query), re-read every pricing figure and credit grant unchanged, re-read the 1.79.2 Haiku and Glyph entries in the raw payload with the 468 counter still absent from it, and re-read the home page still carrying neither the seed line nor the adoption claims, against the registry, the downloads API, the pricing and changelog pages, and the raw payload.
+- 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the npm latest still 1.100.3 (December 24) with the rolling 30-day downloads window re-read at 243,042, the changelog counter still absent from the payload with the 1.79.2 entries present, the pricing figures unchanged on re-read, the repository still issues-only and unpushed since November 27, and the critical source re-read with the Preston-Werner seed figures intact, against the npm registry, the downloads API, and the fetched pages.
 
 ## See also
 
@@ -113,11 +114,11 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 ## References
 
 - https://commandcode.ai/ - product surface, taste-1 claims, and company positioning; the $5M seed line and the 100,000/40,000 adoption claims it carried on 2026-10-05 are absent from the page and its raw payload on the 2026-12-19 re-read
-- https://commandcode.ai/pricing - plan ladder, credits, Provider API plan, and Teams pricing, as of 2026-10-30 (GOAT and Pro credit grants raised; re-read 2026-12-25, figures unchanged)
-- https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model (re-read in the page's raw payload 2026-12-13, 2026-12-19, and 2026-12-25, the counter not present in the payload so its dated reads stand)
-- https://registry.npmjs.org/command-code - latest build 1.100.3 published 2026-12-24, package created 2025-08-07 (verified via the registry API, most recently 2026-12-25)
-- https://api.npmjs.org/downloads/point/2026-11-25:2026-12-24/command-code - 265,293 downloads, window November 25 to December 24, as of 2026-12-25 (range query; the cited November 19 to December 18 window read 270,823 on 2026-12-19)
-- https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source and no LICENSE file (re-checked 2026-12-01), as of 2026-10-13 (verified via the GitHub API) <!-- preflight-license: unknown -->
-- https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (re-read 2026-12-19 with the Preston-Werner seed figures, the 25-issues 48-hour record, and the Langbase history standing; now the seed line's only live source)
-- https://hn.algolia.com/api/v1/items/48031887 - the May 6, 2026 Show HN, 3 points (verified via the Algolia API)
-- https://hn.algolia.com/api/v1/items/49188656 - the August 5, 2026 GOAT-plan Show HN, 6 points
+- https://commandcode.ai/pricing - plan ladder, credits, Provider API plan, and Teams pricing, as of 2026-10-30 (GOAT and Pro credit grants raised; re-read 2026-12-25 and again 2026-12-28, figures unchanged with Pro $20 in the payload)
+- https://commandcode.ai/changelog - the release train (468 releases counted 2026-10-30, counter still reading 468 on 2026-11-07) and the 1.79.2 entries naming Claude Haiku 5.5 on the GOAT plan and Glyph Cluster as a free model (re-read in the page's raw payload 2026-12-28 with the counter still absent (the 468 matches are SVG coordinates) and the 1.79.2 entries still present, earlier reaad 2026-12-13, 2026-12-19, and 2026-12-25, the counter not present in the payload so its dated reads stand)
+- https://registry.npmjs.org/command-code - latest build 1.100.3 published 2026-12-24, package created 2025-08-07 (verified via the registry API, most recently 2026-12-28, 1.100.3 of December 24 still latest)
+- https://api.npmjs.org/downloads/point/2026-11-25:2026-12-24/command-code - 265,293 downloads, window November 25 to December 24, as of 2026-12-25 (range query; the cited November 19 to December 18 window read 270,823 on 2026-12-19; the November 28 to December 28 window read 243,042 on 2026-12-28)
+- https://github.com/CommandCodeAI/command-code - issues-only repository, 4,121 stars, no source and no LICENSE file (re-checked 2026-12-28), as of 2026-10-13 (verified via the GitHub API) <!-- preflight-license: unknown -->
+- https://techstackups.com/comparisons/coding-agent-harness-comparison-2026/ - the critical source: closed-source classification, funding details, ex-Langbase history, and the 48-hour launch-issue record (re-read 2026-12-28 with the Preston-Werner seed figures intact, earlier rea, the 25-issues 48-hour record, and the Langbase history standing; now the seed line's only live source)
+- https://hn.algolia.com/api/v1/items/48031887 - the May 6, 2026 Show HN, 3 points (verified via the Algolia API, re-read 2026-12-28, unchanged)
+- https://hn.algolia.com/api/v1/items/49188656 - the August 5, 2026 GOAT-plan Show HN, 6 points (re-read 2026-12-28, unchanged)

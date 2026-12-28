@@ -1,7 +1,7 @@
 ---
 title: Codex
 created: 2026-08-22
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, openai, developer-tools]
 readability: 3
@@ -116,6 +116,7 @@ Not the cheapest path if your usage is light and token-based (aider or OpenCode 
 
 - 2026-12-25 - Recorded the alpha burst continuing through rust-v0.181.0-alpha.22 (published December 25) past the recorded alpha.6 head, bodies bare, with the stable rust-v0.180.0 unmoved and the repository pushed 2026-12-25, against the GitHub releases API.
 - 2026-12-27 - Recorded the alpha burst continuing through rust-v0.181.0-alpha.27 (published December 27, alpha.23 on December 26 and alpha.24 through alpha.27 on December 27) past the recorded alpha.22, bodies bare, with the stable rust-v0.180.0 unmoved and the repository pushed 2026-12-27, against the GitHub releases API.
+- 2026-12-28 - Recorded the alpha burst continuing through rust-v0.181.0-alpha.33 (published December 28, alpha.28 through alpha.32 landing December 27) past the recorded alpha.27, with the stable rust-v0.180.0 unmoved and the repository pushed 2026-12-28, against the GitHub releases API.
 
 ## See also
 

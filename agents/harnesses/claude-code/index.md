@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -150,6 +150,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-23 - Recorded the v2.1.356 and v2.1.357 releases (published December 22 and 23): both bug fixes and reliability improvements, with npm latest and next at 2.1.357 and the stable dist-tag still parked at 2.1.352, against the GitHub releases API and the npm registry.
 
 - 2026-12-25 - Recorded the v2.1.358 release (published December 24): Windows auto mode checking an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing, with npm latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, and the repository pushed 2026-12-25, against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the changelog train ending at 2.1.358, npm's dist-tags re-read with latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, the releases feed still headed by v2.1.358 (December 24), the HN threads re-read at 486 and 2,095 points, and the repository pushed 2026-12-28, with the models-overview figures standing from the December 3 read after both re-fetches returned no readable payload, against the GitHub releases API, npm's dist-tags endpoint, and the fetched pages.
 
 ## See also
 
@@ -162,12 +163,12 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 ## References
 
 - https://code.claude.com/docs/en/overview - surfaces, skills, hooks, subagents, routines, installation
-- https://platform.claude.com/docs/en/about-claude/models/overview - Fable 5.2's `claude-fable-5-2` API ID, $8/$40 per MTok pricing, 1M context window, and 128K token max output, read 2026-12-03
+- https://platform.claude.com/docs/en/about-claude/models/overview - Fable 5.2's `claude-fable-5-2` API ID, $8/$40 per MTok pricing, 1M context window, and 128K token max output, read 2026-12-03; the 2026-12-28 re-fetches (plain and plain-text fetcher) returned no readable payload, figures standing from the 2026-12-03 read
 - https://code.claude.com/docs/en/model-config - the `fable` alias resolving to Fable 5.2 outside Claude apps gateway sessions and the v2.1.321 minimum version, read 2026-12-03
 - https://claude.com/product/claude-code - pricing tiers and 2026 feature timeline
 - https://github.com/anthropics/claude-code - repository scale (about 150.9k stars) and npm deprecation, as of 2026-10-15
 - https://github.com/anthropics/claude-code/issues/95690 - the report that AGENTS.md support was gated behind a remote flag only fetched when telemetry was on
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-16 with the train ending at 2.1.348
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-28 with the train ending at 2.1.358
 - https://github.com/anthropics/claude-code-security-review - the dormant security-review GitHub Action behind the Status sentence: 7,071 stars as of 2026-11-24, MIT, last commit 2026-02-11, no releases
 - https://news.ycombinator.com/item?id=49814947 - the 486-point September 23, 2026 thread that surfaced the telemetry gating
 - http://web.archive.org/web/20260814104128/https://thereallo.dev/blog/claude-code-prompt-steganography - independent analysis of hidden prompt markers (archived; the live site blocks automated fetches)

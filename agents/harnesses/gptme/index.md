@@ -1,7 +1,7 @@
 ---
 title: gptme
 created: 2026-10-13
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, cli, terminal, local-first, autonomous-agents]
 readability: 3
@@ -93,6 +93,7 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-25 - Recorded the v0.40.0 release (published December 24: the web UI answering fewer questions by reading files in the chat's workspace and running simple commands such as `ls` and `cat` there) and the v0.40.1 release (published December 25, a fixes-only cut keeping answers' square brackets), sweeping the Status head from v0.39.0, with the repository pushed 2026-12-25 (GitHub API), against the GitHub releases API.
 - 2026-12-26 - Recorded the v0.40.2 release (published December 26: a consent-tightening fixes cut, the `gh` tool asking before changing something on GitHub and read-only shell commands asking on variable paths and unusual quoting), sweeping the Status head from v0.40.1, with the repository pushed 2026-12-26 (GitHub API), against the GitHub releases API.
 - 2026-12-27 - Recorded the v0.41.0 release (published December 26: Stop now really stopping, a restart or a lost connection keeping what you wrote, changed files reversible, and PDF, Word, Excel, and PowerPoint files readable) and the v0.41.1 release (published December 26: a TUI sentence you are in the middle of no longer approving a command by accident, models OpenAI switches off in January dropped from the picks, and the web UI counting a whole chat's cost rather than its last turn), both published after the same day's v0.40.2 recording, sweeping the Status head from v0.40.2 and the pushed date to 2026-12-27 (GitHub API), against the GitHub releases API.
+- 2026-12-28 - Refreshed the pushed date to 2026-12-28 (GitHub API), with v0.41.1 (published December 26) still the newest stable, against the GitHub API.
 
 ## See also
 

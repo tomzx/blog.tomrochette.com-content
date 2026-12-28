@@ -1,7 +1,7 @@
 ---
 title: AutoDev
 created: 2026-10-13
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, ide-plugin, jetbrains, vscode, kotlin]
 readability: 3
@@ -23,7 +23,7 @@ AutoDev 2.0, the stable predecessor on the autodev2 branch, is the Sketch IDE-ca
 
 ## Status
 
-Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-12-03 (GitHub API, as of 2026-12-03), created April 2023.
+Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-12-28 (GitHub API, as of 2026-12-28), created April 2023.
 The commit record shows a June 2026 train (IDEA plugin 0.4.2 on 2026-06-19), a single commit on 2026-09-25, and a December 2026 dependency-modernization batch (five commits on December 2 and a Kotlin/Wasm packaging fix on December 3, the HEAD the push date carries), and Xiuper's releases are alpha-only (compose-v3.0.0-alpha5, February 2026).
 Distribution traction is small: the Xiuper JetBrains plugin shows 777 downloads and the stable Sketch plugin 4,764 as of 2026-12-25, and the VS Code extension about 5,555 installs (last updated December 2025, re-read 2026-12-19).
 The repository moved from the unit-mesh organization to the author's personal account (the old path redirects), and the docs site still links the old location.
@@ -83,6 +83,7 @@ Not for anyone needing a large community, vendor accountability, or a non-alpha 
 - 2026-12-13 - Rotation re-verification, re-fetching every cited reference (all live except the five api.github.com references, re-read through the authenticated API, and the marketplace endpoint, POST-only and unchangeable by GET): refreshed the JetBrains download counters (Xiuper 760, Sketch 4,731), re-read the repository metadata, alpha-only release record, December commit batch, and contributor table (phodal 7,511 of 7,623) unchanged, against the GitHub API and the JetBrains plugins API.
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API and the marketplace extension re-read through the gallery query POST that named the Phodal AutoDev Xiuper entry): refreshed the JetBrains download counters (Xiuper 767, Sketch 4,750), re-read the VS Code extension at about 5,555 installs still last updated December 2025, re-read the contributor table (phodal 7,511 of roughly 7,657), and confirmed the repository metadata, December commit batch, and alpha-only release record unchanged, against the GitHub API, the JetBrains plugins API, and the marketplace query.
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): refreshed the JetBrains download counters (Xiuper 777, Sketch 4,764), re-read the contributor table's leading entry (phodal 7,511) and the alpha-only release record unchanged, and left the VS Code install figure standing on its 2026-12-19 dated read as the gallery query POST failed this run with the GET answering 405, against the GitHub API and the JetBrains plugins API.
+- 2026-12-28 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): recorded the development train resuming past dependency modernization with the December 28 merges (PR #570 durable SQLite phase 1, PR #571 the autodev4 pi runtime), refreshed the Xiuper plugin downloads to 780, the Sketch plugin to 4,770, the VS Code install count to about 5,557 through the gallery query POST, and phodal's contribution share to 7,623, with the alpha-only release record and the unit-mesh redirect unchanged, against the GitHub API, the plugin APIs, and the marketplace POST endpoint.
 
 ## See also
 
@@ -94,15 +95,15 @@ Not for anyone needing a large community, vendor accountability, or a non-alpha 
 
 ## References
 
-- https://api.github.com/repos/phodal/auto-dev - repository metadata: MPL-2.0 license, 4,557 stars, 500 forks, push and creation dates (as of 2026-10-29, pushed 2026-09-25)
-- https://api.github.com/repos/phodal/auto-dev/readme - the README: Xiuper platform scope, module table, agent and subagent roster, AGENTS.md loading, ecosystem integrations, and MPL-2.0 statement
-- https://api.github.com/repos/unit-mesh/auto-dev - the former organization path, which resolves to phodal/auto-dev and grounds the repository-move record
-- https://api.github.com/repos/phodal/auto-dev/commits?per_page=8 - the June 2026 commit train, the single 2026-09-25 commit, and the December 2026 dependency-modernization batch behind the cadence reading
+- https://api.github.com/repos/phodal/auto-dev - repository metadata: MPL-2.0 license, 4,557 stars, 500 forks, push and creation dates (as of 2026-10-29, pushed 2026-09-25); re-read through the authenticated API 2026-12-28 (pushed 2026-12-28, MPL-2.0 held)
+- https://api.github.com/repos/phodal/auto-dev/readme - the README: Xiuper platform scope, module table, agent and subagent roster, AGENTS.md loading, ecosystem integrations, and MPL-2.0 statement (re-read 2026-12-28 through the authenticated API: the Xiuper and mpp-* modules remain)
+- https://api.github.com/repos/unit-mesh/auto-dev - the former organization path, which resolves to phodal/auto-dev and grounds the repository-move record (re-checked 2026-12-28)
+- https://api.github.com/repos/phodal/auto-dev/commits?per_page=8 - the June 2026 commit train, the single 2026-09-25 commit, and the December 2026 dependency-modernization batch behind the cadence reading, extended by the December 28 train (PR #570 durable SQLite phase 1 and PR #571 the autodev4 pi runtime)
 - https://api.github.com/repos/phodal/auto-dev/releases?per_page=6 - the alpha-only Xiuper release record (compose-v3.0.0-alpha5, 2026-02-07)
 - https://ide.unitmesh.cc/ - the project site: AutoDev positioning, AI-friendly architecture, and Unit Mesh community footer
 - https://ide.unitmesh.cc/en/intro - the English docs: supported IDEs, AutoDev 2.0 Sketch, feature overview, and DevIns agent language
-- https://plugins.jetbrains.com/api/plugins/29223 - the Xiuper IDEA plugin record: 777 downloads as of 2026-12-25
-- https://plugins.jetbrains.com/api/plugins/26988 - the stable Sketch IDEA plugin record: 4,764 downloads as of 2026-12-25
-- https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - the VS Code extension record: about 5,555 installs, last updated 2025-12-14 (as of 2026-12-19, re-read through the gallery query POST on the Phodal AutoDev Xiuper entry)
-- https://api.github.com/repos/phodal/auto-dev/contributors?per_page=5 - the contributor table with phodal at 7,511 of roughly 7,657 contributions (as of 2026-12-19)
-- https://hn.algolia.com/api/v1/search?query=%22autodev%22&tags=story&hitsPerPage=10 - the name-collision evidence: every AutoDev HN thread concerns Microsoft's framework, none this project
+- https://plugins.jetbrains.com/api/plugins/29223 - the Xiuper IDEA plugin record: 780 downloads as of 2026-12-28
+- https://plugins.jetbrains.com/api/plugins/26988 - the stable Sketch IDEA plugin record: 4,770 downloads as of 2026-12-28
+- https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - the VS Code extension record: about 5,557 installs, last updated 2025-12-14 (as of 2026-12-28, re-read through the gallery query POST on the Phodal AutoDev Xiuper entry)
+- https://api.github.com/repos/phodal/auto-dev/contributors?per_page=5 - the contributor table with phodal at 7,623 of roughly 7,750 contributions (as of 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=%22autodev%22&tags=story&hitsPerPage=10 - the name-collision evidence: every AutoDev HN thread concerns Microsoft's framework, none this project (re-run 2026-12-28)
