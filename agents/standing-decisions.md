@@ -12,6 +12,8 @@ The log under `agents/logs/` stays the audit trail; this digest never contradict
 Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (date = last confirmation).
 
 ## Scope rulings
+- 2026-12-28 | section-root | Kimi K3.2 Flash is live on Moonshot's API platform and models.dev lists it (2026-12-22 release date); the 12-26/12-27 contact-sales gating wording is superseded | pricing page, launch banner, quickstart's callable id, and models.dev fetched 2026-12-28
+
 - 2026-12-28 | trackers-and-leaderboards | the aireleasetracker CDX window preflight ERR resolved on the run's first solo fetch (200 in 9.4s, the October 7-10 capture inventory unchanged), a fetch flake without edits or a marker | extends the 2026-12-03 through 2026-12-26 solo-retry lines
 - 2026-12-28 | trackers-and-leaderboards | the per-refresh dedicated-list check re-ran with no change | SAILResearch/awesome-ai-leaderboard (388 stars, pushed 2026-12-19, zero commits since 2026-12-26, so the additions scan carries over) still rides as the pending proposal awaiting the owner's wiring call, panilya/awesome-ai-benchmarks (53 stars, pushed 2026-12-24) and awelist/awesome-ai-benchmarks-evaluation (14 stars, pushed_at moved to 2026-12-28) stay below bar, and the repository-name search surfaced only sub-bar lists (johntron 3, epoyraz 0, mvarga1989 0), none a credible dedicated source
 - 2026-12-28 | skills | wondelai/skills (67 skills, 14 guided journeys, MIT, 4,400 stars as of 2026-12-28, pushed 2026-12-25) rejects below the 25.4k pack floor | a book-methods content pack at old-member scale, spec-conformant and Agent-Plugins-packaged; reopen on crossing the floor or independent coverage
