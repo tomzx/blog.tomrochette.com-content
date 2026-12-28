@@ -1,7 +1,7 @@
 ---
 title: "Context Engines Feature Matrix"
 created: 2026-08-24
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, comparison, context-engines, code-retrieval, developer-tools]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what MCP, code intelligence, and token budgets mean; each column links to a full note with sources.
 ---
 
-This matrix compares the twenty-two context tools profiled in this section, feature by feature, so the shortlisting step does not require reading twenty-one notes.
+This matrix compares the twenty-two context tools profiled in this section, feature by feature, so the shortlisting step does not require reading twenty-two notes.
 
 **The interesting question is not which engine is best but whether a repository needs one at all: most codebases sit below the only published payback threshold in the category, and I claim most buyers of these engines are paying for an index their own vendors' data cannot justify.**
 
@@ -132,6 +132,7 @@ LLMLingua's 20x and RAG-gain numbers are the only ones here that went through pe
 - 2026-12-11 - Extended from twenty-one to twenty-two columns with Ripwire (Red Hat Emerging Technologies' zero-dependency call-graph repo-map CLI with an opt-in MCP server), inserted in sorted position between Repowise and rtk and traced to the new note; the intro, reading, efficiency, and choosing sections updated for the twenty-second job.
 - 2026-12-20 - Corrected the code-review-graph delivery cell's platform count from sixteen to eighteen (the README's installer list grew, per the 2026-12-20 rotation re-verification of the note); no membership change.
 - 2026-12-26 - Corrected the code-review-graph delivery cell's platform count to eighteen again, the 2026-12-20 correction having landed in the reading prose but not the cell itself; no membership change.
+- 2026-12-28 - Corrected the intro's notes count to twenty-two, matching the twenty-two columns; no membership change.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: qmd
 created: 2026-08-30
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, retrieval, local-search, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Tobias Lütke (Shopify CEO), who authored about three quarters of the co
 
 ## Status
 
-Young with unusual traction: 30,421 stars as of 2026-10-18, 2,044 forks and 332 open issues and pull requests as of 2026-12-23, created 2025-12-08.
+Young with unusual traction: 30,421 stars as of 2026-10-18, 2,049 forks and 343 open issues and pull requests as of 2026-12-28, created 2025-12-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tobi/qmd&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ Not for code-symbol search (use grep-class tools), constrained machines, or team
 - 2026-12-18 - Recorded main's unreleased 2026-12-17 fixes above v2.9.0 (pull request #1144 opening an initialized store without taking the write lock, the #1133 fix, merged 2026-12-17 18:28 UTC, and the process-spawning logic updated for different runtimes), v2.9.0 still the latest release (releases feed re-checked); forks and open issues and pull requests refreshed (2,030 and 321).
 - 2026-12-19 - Recorded main's unreleased 2026-12-19 merge extending the origin guard to opaque origins (pull request #1050), main eleven commits above the v2.9.0 tag at the compare re-check (was three at the 2026-12-12 check); no release since v2.9.0 (releases feed re-checked); open issues and pull requests unchanged at 321.
 - 2026-12-23 - Full rotation re-verification: every cited URL re-fetched and intact (the repository page and API, the README with its three search modes and the stdio-plus-HTTP MCP surface, the CHANGELOG with its Unreleased section still above the 2.9.0 section, the rerank pull request #1169, the pooled-embedding pull request #1129, the store fix #1144, the compare still reading main eleven commits above the v2.9.0 tag, and the author's HN thread); no release since v2.9.0 and no push since 2026-12-19; forks and open issues and pull requests refreshed (2,044 and 332), counts as of 2026-12-23.
+- 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the repository unchanged with no push since 2026-12-19, the README with its three search modes and the stdio-plus-HTTP MCP surface, the CHANGELOG with its Unreleased section still holding the #1133 store fix and the pooled-embedding item above the 2.9.0 section, the compare still reading main eleven commits above the v2.9.0 tag, and the author's HN thread); v2.9.0 still the latest release; refreshed the counts (2,049 forks and 343 open issues and pull requests), counts as of 2026-12-28.
 
 ## See also
 
