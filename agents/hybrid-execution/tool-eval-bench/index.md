@@ -1,7 +1,7 @@
 ---
 title: tool-eval-bench
 created: 2026-10-08
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, tool-calling, benchmarking, structured-outputs, open-source]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   Assumes you know what a tool call and a deterministic mock are.
 ---
 
-tool-eval-bench is an MIT benchmark harness that audits how well an LLM serving stack actually calls tools, running 69 deterministic multi-turn scenarios plus 42 opt-in Hard Mode ones (111 total) against any OpenAI-compatible endpoint, with a second track that scores Jev-class decision-model probabilities over the same `/v1/systemone` surface the rest of this category speaks.
+tool-eval-bench is an MIT benchmark harness that audits how well an LLM serving stack actually calls tools, running 69 deterministic multi-turn scenarios plus 47 opt-in Hard Mode ones (116 total) against any OpenAI-compatible endpoint, with a second track that scores Jev-class decision-model probabilities over the same `/v1/systemone` surface the rest of this category speaks.
 
 **It is the first member aimed at the tool-calling half of this category's contract rather than the decision half, and its distinguishing property is determinism: mock tools with seeded payload noise, a fixed in-prompt date, and a full conversation trace per scenario, so a failing scenario is a bug report you can replay rather than a vibe.**
 
@@ -50,7 +50,7 @@ The engineering inside is unusually disciplined for that footprint: the reposito
 - **The README states its own limits: difficulty tiers are author estimates, not calibrated rankings, localization coverage is German-focused, and it measures single-assistant conversations, not independent agents, delegation, or handoffs.**
 - There is no standing leaderboard: results are per-run artifacts, so it audits your stack rather than ranking the field, and nothing here lets you compare hosted vendors without running them yourself.
 - Self-graded end to end: the evaluators are the author's deterministic functions, and the thin community footprint means the scenario design has had no public stress-testing.
-- Coverage breadth costs depth per backend: 111 scenarios (69 standard plus 42 Hard Mode) is small next to BFCL's 1,700-plus tests, a trade the methodology comparison owns.
+- Coverage breadth costs depth per backend: 116 scenarios (69 standard plus 47 Hard Mode) is small next to BFCL's 1,700-plus tests, a trade the methodology comparison owns.
 
 ## Pricing
 
@@ -106,6 +106,7 @@ The disagreeable claim I will defend: this category spent September learning to 
 - 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no release past v3.3.0) with the preflight repair: twenty-three commits join the unreleased set past the nineteen the 2026-12-23 read held - the completed-action grader fix and the GSM8K LaTeX answer read (#413, #414), the 95 percent intervals beside plugin accuracy scores (#415), the fuzz-hardening, dead-code, and doc-sync batch (#416), the lazy-load dispatch cleanup (#417) that dropped docs/related-work.md from the default branch, the CSV export and web-UI fixes, the toolscale interval-narrowing fix (#420), the MMLU option-label fixes (#421, #429), the metadata quantization read (#422), the TOOL_EVAL_ENV_FILE override (#423), the Student-t mean-score interval (#425), the dependency bumps (#426 to #428), the extractor and ReDoS hardening (#430, #431), and the explicit state-machine refactors - forty-two unreleased past the v3.3.0 tag at this read; the related-work.md reference re-points to the methodology page's comparison section where the BFCL, ToolBench, API-Bank, ToolCall-15, and PinchBench tables survive, and the definition and caution's scenario count corrected to 69 standard plus 40 Hard Mode (109 total, the v3.2.0 count the prose had not caught up with); fetched and re-cited.
 
 - 2026-12-26 - Volatile re-verification after the pushed-date move to 2026-12-26 (no release past v3.3.0, PyPI still at 3.3.0): twenty-seven commits join the unreleased set past the forty-two the 2026-12-25 read held (sixty-nine unreleased past the tag at this read), headlined by two new Hard Mode scenarios, TC-110 (a sales forecast from a stated definition, #439) and TC-111 (discount approval routing by effective discount, #448), taking Hard Mode from 40 to 42 and the total from 109 to 111 with the definition and caution counts corrected, EVAL_RUBRIC_VERSION bumped to 19 and then 23 (#444, #456), the OpenAI stream tool-call accumulation and Gemini blockReason parity hardening (#452), unmatched-YAML tool-call rejection (#449), the IFEval and MMLU/MMLU-Pro extractor hardening (#457, #458), leaderboard summaries persisted in schema v7 (#459), WCAG 2.2 accessibility fixes (#445, #455), and further state-machine and CI coverage-floor work, with the README's backend list gaining Rapid-MLX (the definition's backend list corrected for Splash, Flare, and Rapid-MLX, stale since their v3.2.0-era and #410 additions); fetched and re-cited.
+- 2026-12-28 - Volatile re-verification after the pushed-date move to 2026-12-28 (no release past v3.3.0, PyPI still at 3.3.0): Hard Mode grew from 42 to 47 and the total from 111 to 116 with five new scenarios, TC-112 (payment reminders by open balance and days past due, #454), TC-113 (contract cancellations by last day for notice, #466), TC-114 (refund still due after a partial refund, #469), TC-115 (sales commission above quota with a cancelled deal, #476), and TC-116 (duplicate contacts with an email opt-out, #477), with the definition and caution counts corrected, the compare API reading eighty-nine commits unreleased past the v3.3.0 tag at this read around the 12-27 and 12-28 batches' compare-report, adapter-hardening, evaluator-hardening, and streaming-perf commits (#464 to #481); fetched and re-cited.
 
 ## See also
 
