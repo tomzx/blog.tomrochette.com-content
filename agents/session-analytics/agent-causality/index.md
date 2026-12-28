@@ -1,7 +1,7 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
@@ -85,6 +85,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-12-16 - Volatile re-verification: a paper-PDF update landing 2026-12-15 on the project site (agentic_causality_paper.pdf replaced, no README, release, or registry change); forks 3 to 2, the pushed date moved to 2026-12-15.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after 2026-11-30, the 2026-12-15 push still the paper-PDF site update; recorded the OpenCode plugin shipping 0.1.9 to npm on 2026-11-30 without a GitHub release tag, caught by the rotation's registry re-read; downloads refreshed (PyPI week 151 to 20, npm month 773 to 389); forks and open issues unchanged at 2 and 2.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 checked across the rotation slice, all answering 200); no release after v0.3.2 and no default-branch commit after 2026-11-30, the pushed date unchanged at 2026-12-15; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 20 to 45, npm month 389 to 395, window 2026-11-24 to 2026-12-23); forks and open issues unchanged at 2 and 2.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 checked across the rotation slice, the orcareplay stargazers line the only non-200 and preflight-allowed there); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 45 to 51, npm month 395 to 421, window 2026-11-29 to 2026-12-28); forks and open issues unchanged at 2 and 2.
 
 ## See also
 
@@ -101,7 +102,8 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - https://api.github.com/repos/Psionic-labs/Agent-Causality/releases - v0.3.1 and plugin-v0.1.8 (both 2026-11-16), v0.3.0 and plugin-v0.1.7 (both 2026-10-30), v0.2.1 (2026-10-22), v0.2.0 (2026-10-18), v0.1.4 (2026-10-14) (re-fetched 2026-11-29)
 - https://pypi.org/pypi/agent-causality/json - PyPI package, version 0.3.1, Python 3.11 or newer (re-fetched 2026-11-18)
 - https://registry.npmjs.org/@psionic-labs/opencode-agent-causality - the OpenCode plugin, latest 0.1.9 (published 2026-11-30 to npm without a GitHub release tag) after 0.1.8 (2026-11-16) (re-fetched 2026-12-18)
-- https://pypistats.org/api/packages/agent-causality/recent - 20 downloads in the week to 2026-12-18, behind the adoption claim (re-fetched 2026-12-18; 151 in the week to 2026-11-18)
+- https://pypistats.org/api/packages/agent-causality/recent - 51 downloads in the week to 2026-12-28, behind the adoption claim (re-fetched 2026-12-28; 45 in the week to 2026-12-23, 20 in the week to 2026-12-18, 151 in the week to 2026-11-18)
+- https://api.npmjs.org/downloads/range/2026-11-29:2026-12-28/@psionic-labs/opencode-agent-causality - 421 downloads in the month to 2026-12-28 (fetched 2026-12-28)
 - https://api.npmjs.org/downloads/range/2026-10-19:2026-11-18/@psionic-labs/opencode-agent-causality - 773 downloads in the month to 2026-11-18 (fetched 2026-11-18)
 - https://api.npmjs.org/downloads/range/2026-11-19:2026-12-18/@psionic-labs/opencode-agent-causality - 389 downloads in the month to 2026-12-18 (fetched 2026-12-18)
 - https://psionic-labs.github.io/Agent-Causality/opencode.html - the OpenCode integration guide (re-fetched 2026-11-18)

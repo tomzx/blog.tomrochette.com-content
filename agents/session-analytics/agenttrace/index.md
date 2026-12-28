@@ -1,7 +1,7 @@
 ---
 title: AgentTrace
 created: 2026-09-27
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, tui, open-source]
 readability: 3
@@ -93,6 +93,7 @@ Not for live observation, transcript search, or line-level provenance.
 
 - 2026-12-22 - Volatile re-verification: no release after v0.11.0 (read from the per_page=100 releases feed) and no default-branch commit after it, the 2026-12-21 push landing off the default branch; npm still distributes 0.10.1 with v0.11.0 unpublished there (re-read); open issues unchanged at 1 through the issues-only search with the repos endpoint reading 3, the difference two open pull requests; forks unchanged at 10, the pushed date moved to 2026-12-21.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); no release after v0.11.0 (read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-21; npm still distributes 0.10.1 with v0.11.0 unpublished there (re-read); open issues unchanged at 1 through the issues-only search with the repos endpoint reading 3 counting two open pull requests.
+- 2026-12-28 - Volatile re-verification: no release after v0.11.0 (read from the per_page=100 releases feed) and no default-branch commit after it, the 2026-12-28 push landing off the default branch; npm still distributes 0.10.1 with v0.11.0 unpublished there; open issues unchanged at 1 through the issues-only search with the repos endpoint reading 3 counting two open pull requests, forks unchanged at 10, the pushed date moved to 2026-12-28.
 
 ## See also
 

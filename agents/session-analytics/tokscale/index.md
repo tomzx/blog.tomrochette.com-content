@@ -1,7 +1,7 @@
 ---
 title: Tokscale
 created: 2026-10-06
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Made by junhoyeo, an independent developer, MIT-licensed.
 
 ## Status
 
-Young and fast: 5,656 stars, 493 forks, 81 open issues and pull requests on the repos endpoint with the issues-only search reading 60 beside 21 open pull requests, created 2025-12-01, pushed 2026-12-27, as of 2026-12-27 (the star figure keeps its earlier fetch date, everything else refreshed this run).
+Young and fast: 5,656 stars, 494 forks, 74 open issues and pull requests on the repos endpoint with the issues-only search reading 61 beside 13 open pull requests, created 2025-12-01, pushed 2026-12-28, as of 2026-12-28 (the star figure keeps its earlier fetch date, everything else refreshed this run).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=junhoyeo/tokscale&type=date&theme=dark&legend=top-left" />
@@ -97,6 +97,7 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 - 2026-12-23 - Recorded v4.27.2 (2026-12-22, published 11:12 UTC after the morning pass: fx usage attributed to its model and provider with cost, fx tokens counted once where cached and reasoning tokens were double-counted with totals falling accordingly, forked fx sessions no longer repeating their source session's usage, and tokscale.ai keeping submitted days' counts while adding multi-day sessions' earlier days), shipping the native v2 log attribution fix the 12-22 bullet recorded unreleased (#1837); the source table re-counted at 68 named client rows on main, unchanged and all released; npm latest moved to 4.27.2 with trailing-month downloads refreshed (168,292 to 162,244, window 2026-11-23 to 2026-12-22); forks 483 to 488, open issues 66 to 73 on the repos endpoint with the issues-only search reading 59 beside 14 open pull requests, the pushed date unchanged at 2026-12-22.
 - 2026-12-25 - Volatile re-verification: no release after v4.27.2 with the unreleased wave growing through 2026-12-24 (Antigravity proofs accepted across snapshot cost rounding, TUI sort clicks aligned with the rendered columns in narrow tables, Wrapped 2026 moved into a full-width profile banner beside shareable cards on public profiles, a /capital page about AI lab funding, the home page middle redesigned, and Next.js upgraded to 16.5.3); the source table re-counted at 69 named client rows on main with Sable the newest row, merged after v4.27.2 and unreleased, moving the Strengths figure and the matrix and index counts the same run; npm latest unchanged at 4.27.2 with trailing-month downloads refreshed (162,244 to 167,930, window 2026-11-25 to 2026-12-24); forks 488 to 491, open issues and pull requests 73 to 71 on the repos endpoint with the issues-only search reading 59 beside 12 open pull requests, the pushed date moved to 2026-12-24.
 - 2026-12-27 - Recorded v4.28.0 (2026-12-26, published 23:00 UTC after the 12-25 pass: Sable and Pi Roam sessions tracked with Pi Roam riding the existing Pi row so the source table stays at 69 named client rows, LiteLLM virtual key and team budgets viewed, clickable column headers, rows, scrollbars, and shortcuts in the TUI with offline clicks showing the URL, reasoning tokens included in model and hourly JSON totals and cost per million, Copilot parallel request copies matched in completion order without double-counting, and client and date filters rejected before subcommands), shipping the Sable row the 12-25 bullet carried unreleased; the definition's stale 68 named figure moved to the recounted 69 (owed by the 12-25 sweep); npm latest moved to 4.28.0 with trailing-month downloads refreshed (167,930 to 169,461, window 2026-11-28 to 2026-12-27); forks 491 to 493, open issues and pull requests 71 to 81 on the repos endpoint with the issues-only search reading 60 beside 21 open pull requests, the pushed date moved to 2026-12-27.
+- 2026-12-28 - Volatile re-verification: no release after v4.28.0 (read from the per_page=100 releases feed) and npm latest unchanged at 4.28.0, with one commit landing unreleased on 2026-12-28 (the clients view showing Codex thread index coverage, #1880, beside the 12-27 Gemini session-cleanup flag and the preview and backfill docs); the client table re-counted at 69 named rows on main, unchanged; trailing-month downloads refreshed (169,461 to 169,207, window 2026-11-29 to 2026-12-28); forks 493 to 494, open issues and pull requests 81 to 74 on the repos endpoint with the issues-only search reading 61 beside 13 open pull requests, the pushed date moved to 2026-12-28.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Agent Sessions
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, macos, open-source]
 readability: 3
@@ -78,6 +78,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - 2026-12-18 - Volatile re-verification: no release after v8.0.2 with the unreleased wave growing through 2026-12-18 (OpenCode Go quota tracking added and the rejected-Claude-OAuth request loop stopped with the OpenCode Go reset and meter behavior corrected); open issues 3 to 2 through the issues-only search (the repos endpoint's 4 counting two open pull requests), forks unchanged at 76, the pushed date moved to 2026-12-18.
 - 2026-12-19 - Volatile re-verification: no release after v8.0.2 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-19 (recorded OpenCode session costs shown, PR #106, and OpenCode session responsiveness improved, PR #107, beside the light Quota Meter screenshot added to the docs); the prior pass's two open pull requests merged into that wave with the repos endpoint now reading 2, the sum of the issues-only count, forks unchanged at 76, the pushed date moved to 2026-12-19.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API after the unauthenticated 403s per the transient-403 ruling); repository state unchanged (pushed 2026-12-19, v8.0.2 still the newest release with no tag after it, main's newest commit still 2026-12-19); the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row; open issues unchanged at 2 through the issues-only search with the repos endpoint reading 4 counting two open pull requests, forks 76 to 78, contributors 14 to 16 on the anon=true endpoint.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice); repository state unchanged (pushed 2026-12-19, v8.0.2 still the newest release with no tag after it, main's newest commit still 2026-12-19); the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row; open issues unchanged at 2 through the issues-only search with the repos endpoint reading 4 counting two open pull requests, forks unchanged at 78.
 
 ## See also
 
