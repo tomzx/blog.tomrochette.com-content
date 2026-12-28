@@ -12,19 +12,19 @@ agent_sessions:
   - ses_fc86479fbffeFATCXXl5ZqLUNX
 ---
 
-Every engineer I know eventually reaches the same limit: the amount of valuable queued work exceeds the hours in a day.
+My own limit arrives the same way every time: the amount of valuable queued work exceeds the hours in a day.
 The instinct is to scale vertically, to work longer, read faster, and switch contexts harder.
 That direction has a hard ceiling, and the ceiling is low.
-**When you cannot scale vertically, you scale horizontally: you build systems that do things for you.**
+**When you cannot scale vertically, you scale horizontally. You build systems that do things for you.**
 The resource everyone names as the unscalable one is attention, and I want to push on that claim, because attention is only half the story.
 
 ## Scaling Vertically Ends Early
 
 Scaling vertically means adding capacity to the node itself: more hours, more speed, more skill.
 The day has twenty-four hours, working memory holds a handful of items at once, and energy refills at a fixed rate.
-You can buy maybe two or three times more effective attention by sleeping properly and working in focused blocks, which is a genuine gain but constant-order.
+You can buy maybe a factor of two more effective attention by sleeping properly and working in focused blocks, which is a genuine gain, but a fixed one.
 No amount of discipline buys a tenth of you.
-**Vertical scaling tops out around a factor of two; everything past that has to come from replication.**
+**In my experience, vertical scaling tops out around a factor of two; everything past that has to come from replication.**
 
 Scaling horizontally means adding nodes instead of upgrading one.
 A node is a system that acts on your behalf while you are absent: a check, a script, a runbook, an agent, a colleague you taught.
@@ -52,20 +52,19 @@ The leverage accounting, as I run it today, looks like this:
 Building systems is an old set of options: teach, hire, document, automate.
 What changed is the cost of building one.
 Teaching a person takes months and produces one system that generalizes.
-Writing an agent skill takes an afternoon and produces unlimited instances that never generalize.
+Writing an agent skill takes me an afternoon and produces unlimited instances that never generalize.
 Cheap narrow systems for procedures, expensive general ones for judgment, and the current challenge is knowing which decisions belong in a system and which must stay with you.
 The scheduled tasks in my own repositories already work this way: triage, review, and daily curation are systems built out of decisions I once made manually, and they run continuously.
 
 ## The Most Expensive System
 
-One item on that list behaves differently from all the others.
-A person you coach is the most expensive system to build and the only one that eventually exceeds your judgment.
+The person you coach is the one item on that list that behaves differently from all the others.
 **Every other system can only replay decisions you already made, so none of them can tell you that you are wrong.**
 
 The economics push the cheap layers toward machines.
-Teaching a machine your preferences takes an afternoon; teaching a person takes months.
+Teaching a machine my preferences takes an afternoon; teaching a person takes months.
 The rote layer of teaching, conventions, procedures, mechanics, migrates to machines for the same reason generation did: the cheap system wins on cost.
-What cannot migrate is the point of the expensive one.
+What cannot migrate is the judgment that makes the person the expensive system.
 A person generalizes to situations you never saw, dissents when you are wrong, and eventually holds taste decisions in your place, and no skill file does any of the three.
 **Teaching people does not disappear; it shifts from transferring procedures to growing judgment.**
 
@@ -77,19 +76,19 @@ If everyone teaches machines their current preferences and nobody teaches people
 ## So Does Attention Scale or Not?
 
 The claim I keep hearing, including from myself, is that attention is the only resource you cannot scale.
-Three answers, in increasing order of usefulness.
+I have three answers, in increasing order of usefulness.
 
-In quantity, no.
+In quantity, attention does not scale.
 The stock is fixed: one serial consciousness, a small working memory, a day that does not extend, and a decision process that handles one thing at a time ([Attention Engineering](../attention-engineering/index.md) covers what that means in practice).
 
-In quality, slightly.
+In quality, attention scales slightly.
 Focus, sleep, and single-tasking produce a genuine multiplier over a frazzled baseline.
 That factor of two is worth claiming, and almost nobody has claimed it.
 But a constant is not a curve.
 
-In leverage, without bound.
+In leverage, attention scales without bound.
 **Attention is the only resource you cannot scale in quantity, and the only one whose yield per unit is unbounded.**
-A test attends so that you do not have to; verification substitutes for supervision.
+A test checks a behavior so that you do not have to look at it; verification substitutes for supervision.
 A check written once removes a minute of checking on every future use, forever.
 A system built this year raises the return on every hour of attention you will ever spend afterward.
 The attention itself does not compound.
@@ -128,16 +127,16 @@ Automate away all the doing and you cut off the supply of experience that made y
 
 Code review is where misallocated attention is easiest to see, so let me be specific about it.
 When a change arrives, the reflex is to open the diff and read the implementation.
-**The question that deserves your attention is not what the change looks like but what it resulted in: the failing test that now passes, the before-and-after recording, the benchmark that moved, the error rate that dropped.**
+**The question that deserves your attention is what the change resulted in: the failing test that now passes, the before-and-after recording, the benchmark that moved, the error rate that dropped.**
 The implementation is how the result was produced, and the how is increasingly the machine's business.
 
 Concretely, this means review discussions argue about outcomes: what the change does to behavior, to latency, to failure modes, to the rollback path.
 Style and implementation details are preferences, and preferences belong in the gates, where they run on every change instead of when a reviewer remembers to mention them ([Verifying Code Without Reading It](../verifying-code-without-reading-it/index.md) builds the full system).
-Read the diff itself only when the evidence is missing or the blast radius is large, the classification [The Merge Gate](../the-merge-gate/index.md) argues for.
+Read the diff itself only in the cases [The Merge Gate](../the-merge-gate/index.md) identifies, when evidence is missing or the blast radius is large.
 And when the evidence is missing, treat that absence as the review finding, rather than reconstructing the answer by reading the code.
 
 This is how one serial consciousness keeps up with many producers.
-You audit results and sample implementation, because the day you read every diff is the day the systems outproduce your review capacity ([You Are the Bottleneck](../you-are-the-bottleneck/index.md)).
+You audit results and sample implementation, because reading every diff would let the systems outproduce your review capacity ([You Are the Bottleneck](../you-are-the-bottleneck/index.md)).
 
 ## What to Do Next
 
@@ -149,7 +148,7 @@ Automate the checkable, where correctness can be tested mechanically.
 The taste decisions, whether a thing is good enough or should exist at all, have no oracle and stay yours, so give them protected time on your calendar instead of letting reviewing more output crowd them out.
 
 Spend the freed attention upstream, on specifications and on deciding what should exist at all, not on reviewing more output faster.
-That reallocation is the entire point of scaling horizontally, and [You Are the Bottleneck](../you-are-the-bottleneck/index.md) is what happens when you skip it and let the systems outproduce your review capacity.
+That reallocation is the entire point of scaling horizontally. [You Are the Bottleneck](../you-are-the-bottleneck/index.md) is what happens when you skip it.
 
 Keep a deliberate budget of attention that never gets handed to a system: the taste decisions, plus enough hands-on work to keep your judgment regenerating.
 You are protecting the source of future judgment, not being inefficient.
