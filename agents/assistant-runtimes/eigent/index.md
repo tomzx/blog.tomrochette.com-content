@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 271 open issues and pull requests (180 of them issues) with the last push on 2026-12-25 as of 2026-12-26, v1.0.12 (2026-12-22) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 272 open issues and pull requests (181 of them issues) with the last push on 2026-12-28 as of 2026-12-28, v1.0.12 (2026-12-22) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -56,7 +56,7 @@ v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-
 ## Pricing
 
 Free: BYOK and local models, with the Free card's highlight now a 16-supported-models line as of 2026-11-24 (Eigent, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Muse Spark 1.3, DeepSeek V4 Pro, DeepSeek V4 Flash, MiniMax M3, Hy3, GLM 5.3, GLM 5.3 Flash, Ling 2.6 1T, Qwen3.8 Max, and Kimi K3) in place of the 1,000-registration-credits bonus it stated on 2026-11-18, that bonus text surviving only in the page's embedded data, and the paused-credits notice still absent.
-Plus $19.99/month (2,000 task credits) and Pro $99.99/month (10,000 credits), each after a 7-day free trial shown on the pricing page, with annual billing options now shown (Plus $199.90/year, Pro $999.90/year, both marked 2 months free), Teams coming soon, Enterprise custom with local deployment.
+Plus $19.99/month (2,000 task credits) and Pro $99.99/month (10,000 credits), each after a 7-day free trial shown on the pricing page, with annual billing options now shown (Plus $199.90/year, Pro $999.90/year, both marked 2 months free), Teams coming soon, Enterprise custom with local deployment. As re-read 2026-12-28 the paid cards lead with a $0-today promotional framing (Then $19.99/month, Then $99.99/month) beside the standing 7-day free trial.
 Ten percent of subscriptions is pledged to CAMEL-AI.org.
 
 ## Price history
@@ -74,7 +74,7 @@ Ten percent of subscriptions is pledged to CAMEL-AI.org.
 
 - [OpenWork](../openwork/index.md): the larger, OpenCode-based Cowork alternative with an MCP portability story; choose Eigent for true multi-agent workforces and the permissive license, OpenWork for ecosystem and skills portability.
 - [OpenClaw](../openclaw/index.md): the messaging-first always-on assistant; choose OpenClaw for phone-driven personal assistance, Eigent for desktop-supervised work on files and tasks.
-- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's product page now bills the product as "Claude Cowork is now just Claude", rolling out to Pro, Max, and Ultra first, and its help center describes the new Claude experience that combines chat and Cowork); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
+- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's product page billed the product as "Claude Cowork is now just Claude" on the 2026-12-04 read and as "Cowork is now part of Claude" on the 2026-12-28 re-read, rolling out to Pro, Max, and Ultra first, and its help center describes the new Claude experience that combines chat and Cowork); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
 
 ## Bottom line
 
@@ -109,6 +109,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-19 - Recorded v1.0.11 (2026-12-18: the `eigent` command line starting, following, and steering Tasks from a shell, a Task started there following the permissions chosen in Desktop, with Codex models picked from a list, several ChatGPT accounts switched between, attached files inline in the chat input, and a single Windows title bar), with the open issue count and the last push date refreshed.
 - 2026-12-20 - Refreshed the open issue count and the last push date (v1.0.11 still the latest release).
 - 2026-12-23 - Recorded v1.0.12 (2026-12-22: the Get started checklist on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts), with the open issue count and the last push date refreshed.
+- 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repo and README, the pricing page, the about page, the launch thread, the Cowork product page, and the Cowork help-center article), v1.0.12 (2026-12-22) confirmed still the latest release, the README's local-model list (vLLM, Ollama, and LM Studio) intact, the paid tiers confirmed unchanged in the page source (Plus $19.99/month and Pro $99.99/month, the 7-day trials still shown) now led by a $0-today promotional framing, and the Cowork product page's banner re-read as "Cowork is now part of Claude" with the Compared-to line and the reference re-dated, with the open issue count and the last push date refreshed.
 
 ## See also
 
@@ -124,5 +125,5 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - https://www.eigent.ai/pricing - the tiers and credits for the pricing rows
 - https://www.eigent.ai/about - the company and CAMEL-AI relationship
 - https://news.ycombinator.com/item?id=44736010 - the corrected GAIA claim and astroturfing flag, the critical source
-- https://claude.com/product/cowork - the Cowork comparison baseline, its latest-news banner stating "Claude Cowork is now just Claude" and rolling out to Pro, Max, and Ultra with more plans to follow
+- https://claude.com/product/cowork - the Cowork comparison baseline, its latest-news banner stating "Claude Cowork is now just Claude" when read 2026-12-04 and "Cowork is now part of Claude" when re-read 2026-12-28, rolling out to Pro, Max, and Ultra with more plans to follow
 - https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center describing the new Claude experience that combines chat and Cowork, rolling out to Pro, Max, and Ultra plans

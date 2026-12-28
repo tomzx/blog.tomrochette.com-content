@@ -1,7 +1,7 @@
 ---
 title: Open WebUI
 created: 2026-09-27
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, rag, licensing]
 readability: 3
@@ -25,7 +25,7 @@ The ecosystem now includes a native desktop app, an Open Terminal sandboxed exec
 
 ## Status
 
-Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 289 open issues and pull requests (215 of them issues) with the default branch last committed on 2026-12-19 as of 2026-12-26, v0.14.3 (2026-12-18) the latest release.
+Very active and huge for the category: 155,578 stars and 22,676 forks as of 2026-10-14, created 2023-10-06, 313 open issues and pull requests (223 of them issues) with the default branch still parked at 2026-12-19 as of 2026-12-28, v0.14.3 (2026-12-18) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-webui/open-webui&type=date&theme=dark&legend=top-left" />
@@ -102,6 +102,7 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-19 - Recorded v0.14.3 (2026-12-18: chat controls moving to the + menu when the machine and working-directory labels do not fit beside the message box, faster large canvas edits, and screen-reader announcements), with the open issue count and the last commit date refreshed.
 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after anonymous 403s, the LICENSE file with the branding conditions confirmed in the text, the license docs page, the README, the license thread at 73 points, and the Algolia story search), v0.14.3 (2026-12-18) confirmed still the latest release with nothing newer on the list, the branding clause, the 50-user threshold, the CLA, and the non-OSI admission unchanged, and the default branch still parked at 2026-12-19 with later pushes landing off it, with the open issue count refreshed.
+- 2026-12-28 - Refreshed the open issue count (the default branch still parked at 2026-12-19 with later pushes landing off it, v0.14.3 still the latest release).
 
 ## See also
 

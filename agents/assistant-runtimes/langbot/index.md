@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Created 2022-12-07, one day before AstrBot, and now maintained under the langbot
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 119 open issues and pull requests (79 of them issues) with the last push on 2026-12-26 as of 2026-12-26, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 128 open issues and pull requests (86 of them issues) with the last push on 2026-12-28 as of 2026-12-28, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -99,6 +99,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-18 - Refreshed the open issue count and the last push date (v4.12.3 still the latest release).
 - 2026-12-20 - Refreshed the open issue count and the last push date (v4.12.3 still the latest release).
 - 2026-12-23 - Recorded v4.12.4 (2026-12-23, GitHub and PyPI the same day: knowledge bases redesigned with versioned documents and indexing without a configured embedding model, Agent Team directing several Agents and workflows from one board, workflow steps sharing one sandbox, personal WeChat QR login accepting the phone's verification number, and a stability round across schedules, plugins, and the plugin runtime), with the open issue count and the last push date refreshed.
+- 2026-12-28 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 
 ## See also
 
@@ -112,7 +113,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - https://github.com/langbot-app/LangBot - repository, positioning, platform and integration lists
 - https://raw.githubusercontent.com/langbot-app/LangBot/HEAD/README.md - capabilities, quick-start paths, plugin-market split
 - https://api.github.com/repos/langbot-app/LangBot - stars, forks, issues, license, and dates as of 2026-10-30
-- https://api.github.com/repos/langbot-app/LangBot/releases?per_page=4 - the releases list re-read 2026-12-26: v4.12.4 (2026-12-23, GitHub and PyPI the same day) still the newest, above v4.12.3 (2026-12-15) and v4.12.2 (2026-12-12), following the v4.12 line from v4.12.0 (2026-12-04)
+- https://api.github.com/repos/langbot-app/LangBot/releases?per_page=4 - the releases list re-read 2026-12-28: v4.12.4 (2026-12-23, GitHub and PyPI the same day) still the newest, above v4.12.3 (2026-12-15) and v4.12.2 (2026-12-12), following the v4.12 line from v4.12.0 (2026-12-04)
 - https://pypi.org/pypi/langbot/json - the Production/Stable classification, the Python floor, and the PyPI release dates
 - https://langbot.app/docs/en/insight/features - the feature documentation entry
 - https://space.langbot.app/cloud - the LangBot Cloud console: the Dedicated product's Basic and Pro monthly prices in USD, CNY, and JPY, read from its structured data on 2026-11-29, 2026-12-08, 2026-12-15, 2026-12-16, and 2026-12-26, unchanged since 2026-12-08 (no prices in the markup on 2026-10-30)

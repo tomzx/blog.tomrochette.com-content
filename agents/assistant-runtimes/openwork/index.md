@@ -1,7 +1,7 @@
 ---
 title: OpenWork
 created: 2026-08-30
-updated: 2026-12-26
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, desktop, open-source]
 readability: 3
@@ -23,7 +23,7 @@ By different-ai (Benjamin Shafii), YC-backed.
 
 ## Status
 
-Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 476 open issues and PRs (99 of them issues) with `dev` the default branch and `main` answering 404, last committed on 2026-12-25, as of 2026-12-26.
+Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 531 open issues and PRs (104 of them issues) with `dev` the default branch and `main` still without commits, `dev` last committed on 2026-12-28, as of 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=different-ai/openwork&type=date&theme=dark&legend=top-left" />
@@ -93,7 +93,7 @@ It churned a twenty-fourth time by 2026-11-22: the two add-ons returned to the p
 
 ## Compared to
 
-- Claude Cowork: polished, closed, subscription-tied with managed security, and as of 2026-09-16 merging into Claude chat itself, which narrows the workflow gap OpenWork was built for (Anthropic's Cowork product page now bills the product as "Claude Cowork is now just Claude", rolling out to Pro, Max, and Ultra plans); choose OpenWork for parity workflows without vendor or model lock-in.
+- Claude Cowork: polished, closed, subscription-tied with managed security, and as of 2026-09-16 merging into Claude chat itself, which narrows the workflow gap OpenWork was built for (Anthropic's Cowork product page billed the product as "Claude Cowork is now just Claude" on the 2026-12-05 read and as "Cowork is now part of Claude" on the 2026-12-28 re-read, rolling out to Pro, Max, and Ultra plans); choose OpenWork for parity workflows without vendor or model lock-in.
 - [Superset](../../orchestration/superset/index.md): the developer-IDE side of the same open wave; choose Superset for coding workflows, OpenWork for files-and-skills knowledge work beyond code.
 - [Eigent](../eigent/index.md): the multi-agent workforce desktop; choose OpenWork for the OpenCode ecosystem and MCP portability, Eigent for visual multi-agent teams.
 
@@ -166,6 +166,7 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-20 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.81 still the latest release).
 - 2026-12-22 - Recorded v0.18.82 (2026-12-22, the build-split conventions train), with the open issue count and the last push date refreshed and the `main` 404 re-checked.
 - 2026-12-23 - Recorded v0.18.83 (2026-12-23: artifact naming split into public openwork-*, cloud openwork-cloud-* requiring sign-in without enterprise activation, and enterprise openwork-enterprise-*, with separate updater manifests per channel), with the open issue count and the last commit date refreshed and the `main` 404 re-checked.
+- 2026-12-28 - Refreshed the open issue count and the last push date, with the `dev` default branch committed 2026-12-28 and the `main` re-check still finding no commits (v0.18.83 still the latest release); the Compared-to line and both Cowork reference lines re-dated after the product page's banner changed to "Cowork is now part of Claude".
 
 ## See also
 
@@ -185,5 +186,5 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - https://api.github.com/repos/different-ai/openwork/releases - the release tags through v0.18.76 (2026-12-04; v0.18.70 has no published release)
 - https://github.com/different-ai/openwork/releases/tag/v0.18.42 - release cadence and installer signing
 - https://news.ycombinator.com/item?id=46612494 - the launch thread with the security-boundary questions
-- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center article, which on 2026-12-05 describes the new Claude experience combining chat and Cowork, the "now just Claude" banner wording having moved to the product page
-- https://claude.com/product/cowork - the Cowork product page carrying the "Claude Cowork is now just Claude" banner, read 2026-12-05
+- https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center article, which on 2026-12-05 describes the new Claude experience combining chat and Cowork, the "now just Claude" banner wording having moved to the product page, the article re-read live 2026-12-28
+- https://claude.com/product/cowork - the Cowork product page carrying the "Claude Cowork is now just Claude" banner when read 2026-12-05 and the "Cowork is now part of Claude" banner when re-read 2026-12-28
