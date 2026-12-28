@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -15,12 +15,12 @@ agent-shell is Álvaro Ramírez's GPL-3.0 Emacs package that runs Claude Code, G
 ## What it is
 
 agent-shell brings the agents to Emacs with its buffers and bindings and no terminal emulation, and talks to each one over ACP through the author's acp.el package, on top of shell-maker and comint.
-It works with 26 agents as of 2026-12-15, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, and Qwen Code, plus any other agent that speaks ACP.
+It works with 27 agents as of 2026-12-28, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, and Qwen Code, plus any other agent that speaks ACP.
 Some agents carry ACP built in (Gemini CLI) and others need an adapter package (claude-code-acp for Claude Code, codex-acp for Codex), and the README's FAQ states that agents without ACP are out of scope.
 Sessions live in a comint shell or in a viewport for paging through earlier interactions, with thought, tool call, and activity sections that fold, a prompt history, and a traffic viewer for the ACP exchange.
 MCP servers can be declared once in `agent-shell-mcp-servers` so the configuration is not repeated for every agent.
 An experimental mode runs agents in devcontainers or Docker containers.
-It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.2 with Emacs 29.1 as the minimum, read December 22, 2026 above the 1.0.9 recorded December 19.
+It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.8 with Emacs 29.1 as the minimum, read December 28, 2026 above the 1.1.5 recorded December 23.
 
 ## Status
 
@@ -83,6 +83,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-22 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.2 above the recorded 1.0.9, the README roster unchanged at 26 supported agents, the repository pushed December 21, 2026 (GPL-3.0, not archived).
 
 - 2026-12-23 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.5 above the recorded 1.1.2, the repository pushed December 23, 2026 (GPL-3.0, not archived), still no tagged release.
+- 2026-12-28 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.8 above the recorded 1.1.5, the README roster re-read at 27 supported agents above the recorded 26, the repository pushed December 27, 2026 (GPL-3.0, not archived), still no tagged release.
 
 ## See also
 

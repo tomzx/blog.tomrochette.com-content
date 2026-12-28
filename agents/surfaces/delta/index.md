@@ -1,7 +1,7 @@
 ---
 title: Delta
 created: 2026-10-04
-updated: 2026-12-22
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, agentic-development-environments, version-control, code-review, multiplayer, llm=glm-5.4]
 readability: 3
@@ -83,6 +83,7 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing ladder (Personal $0, Pro $10 with $5 of tokens) re-read unchanged, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, the blog index still ending at the December 8 Pull Requests: The Good Parts post, and the beta thread still reading 154 points; DeltaDB still has no public release.
 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests post, and the homepage still pitching the agents' code forge from the creators of Zed.
+- 2026-12-28 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests: The Good Parts post, the homepage still pitching the agents' code forge from the creators of Zed, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, and the beta thread still reading 154 points.
 
 ## See also
 
@@ -98,7 +99,7 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - https://zed.dev/blog/introducing-deltadb - the 2026-06-11 DeltaDB announcement: deltas with stable identities, message-and-edit pairing, CRDT worktrees
 - https://delta.dev/docs/concepts/core-concepts - threads, projects, and Delta worktrees, and the Git-compatibility guarantee
 - https://delta.dev/docs/privacy-and-security/data-storage - what is stored server-side, the Cloudflare backend, email-only deletion, and what Delete Locally does not remove
-- https://delta.dev/pricing - Personal $0 and Pro $10/month, accounts and credits shared with Zed, re-verified 2026-11-22
+- https://delta.dev/pricing - Personal $0 and Pro $10/month, accounts and credits shared with Zed, re-verified 2026-11-22, re-verified 2026-12-28
 - https://delta.dev/blog - the blog index dating the October and November posts: Escaping the tyranny of worktrees (October 6), The Diff: September 2026 (October 7), Please Stop Sending Me Google Docs (October 8), DeltaDB: The Future of Version Control (October 15), Claude Code is now multiplayer (October 27), Building fine-grained version control for agents with Rust and Durable Objects (October 29), The Diff: October 2026 (November 5), Building a thread UI on hard mode (November 9), Bring your Conductor conversations into Delta (November 10), Cloud Runners are now in Delta (November 11), Claude Agent is now in Delta (November 12), and Remote control that actually works (November 17), Introducing Agent Blame (December 3), The Diff: November 2026 (December 4), and Pull Requests: The Good Parts (December 8), re-fetched 2026-12-11
 - https://delta.dev/blog/remote-control - the November 17, 2026 post: Personal Runners, turns that run on your own machines via the runner menu or `delta runner serve --name` for servers and VMs, machine switching between turns, fetched 2026-11-22
 - https://delta.dev/blog/agent-blame - the December 3, 2026 Agent Blame announcement (available in Delta Desktop, on the web, and through the Claude Code plugin)

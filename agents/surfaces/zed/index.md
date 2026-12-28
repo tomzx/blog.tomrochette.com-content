@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -100,6 +100,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16) with v1.34.0-pre (December 16) above it.
 
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16).
+- 2026-12-28 - Volatile re-verification on the pushed and released signals: the repository pushed December 27, 2026 (not archived), the weekly train shipped stable v1.34.0 (December 23, published after that day's pass, its release body reading v1.34.x stable) with v1.35.0-pre above it, no release tracked at note level per this note's convention.
 
 ## See also
 

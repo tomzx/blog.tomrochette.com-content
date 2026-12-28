@@ -1,7 +1,7 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-12-20
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source, llm=glm-5.4]
 readability: 3
@@ -85,6 +85,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-12-11 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README unchanged with the coming-soon providers still unshipped, and the Show HN thread (2 points, zero comments) still the only project thread in the Algolia search, whose newer high-point hits are vineyard stories.
 - 2026-12-16 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the Claude Code, Codex CLI, and Gemini CLI wrapping and the kanban cards still described, and the HN search endpoint answering live.
 - 2026-12-20 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveats and the coming-soon providers still unshipped (now phrased "More AI CLI providers coming soon"), and the HN search still returning the lone 2-point Show HN among the vineyard noise.
+- 2026-12-28 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveat and the coming-soon providers still unshipped, and the Show HN thread (2 points, zero comments) still the only project thread in the Algolia search.
 
 ## See also
 
@@ -96,7 +97,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 
 ## References
 
-- https://api.github.com/repos/elirantutia/vibeyard - 1,387 stars, 173 forks, MIT license, created 2026-03-19, pushed 2026-09-03, as of 2026-10-16 (stars and forks), re-fetched 2026-10-20 (still pushed 2026-09-03, not archived), re-fetched 2026-11-14 (pushed 2026-11-13, not archived), re-fetched again 2026-11-29 (pushed 2026-11-26, not archived), re-fetched once more 2026-12-11 (pushed 2026-11-26, not archived)
+- https://api.github.com/repos/elirantutia/vibeyard - 1,387 stars, 173 forks, MIT license, created 2026-03-19, pushed 2026-09-03, as of 2026-10-16 (stars and forks), re-fetched 2026-10-20 (still pushed 2026-09-03, not archived), re-fetched 2026-11-14 (pushed 2026-11-13, not archived), re-fetched again 2026-11-29 (pushed 2026-11-26, not archived), re-fetched once more 2026-12-11 (pushed 2026-11-26, not archived), re-fetched 2026-12-28 (still pushed 2026-11-26, not archived)
 - https://raw.githubusercontent.com/elirantutia/vibeyard/main/README.md - the feature set (kanban-to-session loop, swarm grid, isolated Claude profiles, WebRTC sharing, inspector, embedded browser), install paths, and the not-affiliated notice; re-fetched 2026-11-14 with the vibeyard-ctl tab-control section, its not-a-security-boundary token caveat, and Windows installers added
 - https://api.github.com/repos/elirantutia/vibeyard/releases - the v0.3.4 (2026-07-22) through v0.3.8 (2026-09-03) release train, re-fetched 2026-11-14 with v0.3.9 (2026-11-13, no written notes) and v0.3.10 (2026-11-13, "No user-facing changes; this release only fixes the release pipeline") above it, and again 2026-11-22 with v0.3.11 (2026-11-21, written notes: current-project session search scope, the python3 hooks and status-line fixes, Claude Code hook session state with plan usage limits) on top, and once more 2026-12-11 (still ending at v0.3.11)
 - https://hn.algolia.com/api/v1/search?query=vibeyard&tags=story - the search that found exactly one relevant thread, re-fetched 2026-11-14 (still only the Show HN among the vineyard noise), re-fetched again 2026-12-11 (115 hits, still only the Show HN relevant, the newer high-point hits vineyard stories)
