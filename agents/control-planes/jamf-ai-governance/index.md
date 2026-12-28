@@ -1,7 +1,7 @@
 ---
 title: Jamf AI Governance
 created: 2026-10-05
-updated: 2026-12-23
+updated: 2026-12-28
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-planes, governance, endpoint, macos, commercial]
 readability: 3
@@ -86,4 +86,4 @@ Not for Linux or Windows fleets, for teams needing per-action runtime authorizat
 - https://www.jamf.com/solutions/ai-governance/ - product page: shadow-AI framing and the Anthropic and AWS control validation
 - https://community.jamf.com/from-jamf-179/ai-governance-for-mac-launches-today-58538 - the launch post listing the prerequisites (SSO/OIDC, blueprints, Jamf Protect agent)
 - https://learn.jamf.com/r/en-US/jamf-account-documentation/AI_Governance - official Jamf Account documentation
-- https://www.businesswire.com/news/home/20260630510591/en/Jamf-launches-AI-Governance-a-first-of-its-kind-native-AI-control-plane-for-Mac - the wire release confirming the date, plan bundling, and vendor control tracking engine (a mirror of the Jamf press release above; it returned 403 to scripted fetch on 2026-10-16 and again on 2026-12-07)
+- https://www.businesswire.com/news/home/20260630510591/en/Jamf-launches-AI-Governance-a-first-of-its-kind-native-AI-control-plane-for-Mac - the wire release confirming the date, plan bundling, and vendor control tracking engine (a mirror of the Jamf press release above; it returned 403 to scripted fetch on 2026-10-16, 2026-12-07, and 2026-12-28)
