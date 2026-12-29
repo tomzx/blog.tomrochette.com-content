@@ -1,7 +1,7 @@
 ---
 title: px0
 created: 2026-10-11
-updated: 2026-12-22
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, code-review, browser-ide, go, open-source]
 readability: 3
@@ -83,6 +83,8 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (MIT, not archived), v0.1.21 (November 6) still the latest release.
 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the repository still pushed December 13 (MIT, not archived), v0.1.21 (November 6) still the newest release, and px0.ai still pitching the speed-first review workbench with the v0.1.21 banner, the no-paid-tier pricing record standing.
+
+- 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the repository still pushed December 13, 2026 (MIT, not archived), v0.1.21 (November 6) still the newest release with the train paused fifty-three days, the README and site standing on the review-workbench pitch, and the Show HN thread still reading 7 points and no comments.
 
 ## See also
 

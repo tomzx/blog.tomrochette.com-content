@@ -1,7 +1,7 @@
 ---
 title: Waku
 created: 2026-10-23
-updated: 2026-12-22
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, desktop, open-source, multi-agent]
 readability: 3
@@ -78,6 +78,8 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched live: the dormant record stands, v0.1.20 (October 2) still the latest release with pushed_at still reading December 4 and the repository not archived (GPL-3.0), the README, waku.sh, the Show HN thread, and the author record answering live, and the wakujs/waku name-collision caution unchanged.
 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still December 4, the README and waku.sh standing with the native pitch and the Not-backed-by-Y-Combinator line unchanged, the Show HN thread live, the author record refreshed (14,206 followers, 852 public repositories), and the wakujs/waku name-collision caution standing (GPL-3.0, not archived).
+
+- 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still reading December 4, the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,256 followers, 853 public repositories), and the wakujs/waku name-collision caution standing at 6,516 stars (GPL-3.0, not archived).
 
 ## See also
 

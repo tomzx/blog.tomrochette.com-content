@@ -1,7 +1,7 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
 readability: 3
@@ -24,7 +24,7 @@ It needs Windows 10 2004 (19041) or later and installs from the Microsoft Store,
 ## Status
 
 **Intelligent Terminal is active, Microsoft-backed, and still experimental: 2,313 stars and 189 forks as of 2026-12-05, nine releases in seven months, and a modest 29-point launch thread.**
-Created 2026-05-18, pushed 2026-12-26, and 166 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2026-05-18, pushed 2026-12-29, and 166 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
 Ten releases run from v0.1.0 (May 29, 2026) through v0.2.2572 (September 14) to v0.3.3491 (December 17), a patch bringing five usability improvements (copy that keeps scrolling while the drag holds at the Agent pane's top or bottom edge, the whole command readable in chat before choosing Run or Insert when a suggestion card overflows, a delegated task's full prompt previewed in chat before its tab opens, right-click menus on tabs in the collapsed sidebar, and first-run setup defaulting to restoring the window layout and content), one performance fix (the sidebar history refreshing once per tab switch instead of 41 times with 40 tabs open), four bug fixes (the crash when reordering vertical tabs, duplicate tabs from opening the same session twice in quick succession, Claude plugin notifications claiming Waiting for input when Claude needs no response, and the wta.exe dialog blocking a Windows restart), and missing Settings translations filled for 66 languages, above v0.3.3301 (December 1), a patch that makes agent warnings, errors, and status indicators more reliable and fixes tool calls, copying, and window restoration.
 On Hacker News the launch thread of 2026-06-02 read 29 points and 17 descendants, and submissions of a Phoronix report and a BleepingComputer hands-on read 2 and 1 point, all as of 2026-12-05.
 

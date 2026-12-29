@@ -1,7 +1,7 @@
 ---
 title: Windsurf
 created: 2026-08-23
-updated: 2026-12-22
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, cognition, devin, llm=glm-5.4]
 readability: 3
@@ -94,6 +94,8 @@ Not for new adoption: picking a brand mid-retirement means betting on one compan
 - 2026-12-16 - Rotation re-verification, all cited URLs answering live: the redirect chain re-confirmed by header, the Devin Desktop docs and the Devin ladder (Free $0, Pro $20, Max $200, Teams $80 for up to 100 users) standing, all three threads live, and the Bloomberg page answering 403 again (its wall, standing on the 2026-12-02 full read); the funding record updated: the round reported closing on September 2 closed on September 8 at over $2 billion and a $48 billion valuation per Cognition's Series E announcement.
 
 - 2026-12-22 - Rotation re-verification, cited URLs re-fetched live: the Devin pricing page re-read with the ladder unchanged (Free $0, Pro $20, Max $200, Team $80 with up to 100 users, Enterprise by sales contact, no per-full-dev-seat add-on returning) and the Bloomberg wall answering 403 to both fetchers again.
+
+- 2026-12-29 - Rotation re-verification, cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com and docs.windsurf.com both answering 308 into the devin.ai surfaces), the Devin Desktop docs, both Cognition posts, and the funding record standing; the devin.ai/pricing route served 200 with the four headline prices unchanged (Free $0, Pro $20, Max $200, Teams $80 for up to 100 members, no per-full-dev-seat add-on returning), the page also carrying a free-offer row advertising a Devin-powered-by-ChatGPT plan at $0 with $200 of cloud credit for 30 days (a $0 offer, no ladder price changes); the Bloomberg page answering 403 to both the scripted fetch and the alternate fetcher again (its wall, standing on the 2026-12-02 full read).
 
 ## See also
 

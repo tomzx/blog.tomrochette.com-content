@@ -1,7 +1,7 @@
 ---
 title: OpenBitFun
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, agent-workspace, multi-agent, remote-development]
 readability: 3
@@ -22,7 +22,7 @@ It is built by a small team under the openBitFun organization, first shipped as 
 
 ## Status
 
-**Active and mid-pivot into a 2.0 preview: 5,147 stars and 346 forks as of 2026-12-27, created 2026-02-02, 157 open issues, pushed 2026-12-27, MIT, Rust with a TypeScript surface.**
+**Active and mid-pivot into a 2.0 preview: 5,147 stars and 346 forks as of 2026-12-27, created 2026-02-02, 164 open issues, pushed 2026-12-29, MIT, Rust with a TypeScript surface.**
 The 1.x line shipped as BitFun, with its legacy mobile clients preserved at the OpenBitFun-Mobile repository.
 The 2.0 rebuild on the native NSH framework ships as a preview train: v2.0.0-preview (December 17, 2026) and v2.0.0-preview.2 (December 26, 2026, a unified SessionPane and a new Android release certificate) are the newest releases.
 The community footprint is invisible to Hacker News: an Algolia search for the OpenBitFun name returned zero stories as of 2026-12-27, and the 1.x BitFun Show HN of 2026-03-05 read 1 point with 1 comment.
