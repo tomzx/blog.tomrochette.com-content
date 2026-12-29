@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-29
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
 # 40 most recent digest lines here (251 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-28 | cross-category | the six broad sources and the openorchestrators.org directory carry no additions since the 2026-12-27 cutoff, so no candidates surfaced and there are no admissions or rejections | five sources sit at pre-cutoff HEADs, the two 2026-12-28 HEADs hold only metric or process churn, and all 79 directory entries trace to members or logged resolutions"

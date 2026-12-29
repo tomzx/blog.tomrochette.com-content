@@ -1,7 +1,7 @@
 ---
 title: Agent Client Protocol (ACP)
 created: 2026-08-24
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, editor-integration]
 readability: 3
@@ -123,6 +123,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 - 2026-12-23 - Volatile re-verification on the pushed and release signals: the 2026-12-22 afternoon moved the release trains again (13:25 UTC, v1.26.1 with schema-v1.39.1 and schema-v2.0.0-beta.9, carrying the five v2 clarification docs #3172 to #3176) with both flagship SDKs following the same afternoon (the Rust crate to 5.10.0, the TypeScript package to 2.16.0), and the client docs added Muster Console, Clew, Kettu, Farming, Kansei, CADground, Kraft, emagent, and Savrion (#3122 to #3180), with the agents list holding at 58; the What-it-is SDK figures and as-of, the Status train paragraph, and the crates and npm reference lines moved with the re-reads
 - 2026-12-25 - Re-verification on the pushed signal: the default branch carried the 2026-12-23 evening and 12-24 batch with the client docs adding Cubo (#3189), Warding (#3191), and Nodecode to the agents list (#3193), the unstable-v2 fixes limiting numeric request IDs to safe integers (#3192) and requiring name and currentValue on unknown types (#3184), and the v2 docs clarifications (#3179, #3181, #3182, #3185 to #3188, #3190), with the npm package moving to 2.16.1 (published 2026-12-24) and no new tag past v1.26.1 with schema-v1.39.1 and schema-v2.0.0-beta.9; the What-it-is SDK figures, the Status train tail, and the crates and npm reference lines moved with the re-reads
 - 2026-12-27 - Re-verification on the pushed signal: the 2026-12-26 batch with the client docs adding Veynode to the Desktop and Phones clients (#3196), the draft Quotas pages (#3178), and the unstable-v2 session-rewind and retry message-ID clarifications (#3202, #3198), with both flagship SDKs standing at their 2026-12-22 and 12-24 publishes (Rust 5.10.0, npm 2.16.1, registry re-reads 2026-12-27), no new tag past v1.26.1 with schema-v1.39.1 and schema-v2.0.0-beta.9, and the agents list holding at 58; the Status train tail and the crates and npm reference lines moved with the re-reads
+- 2026-12-29 - Re-verification on the pushed signal: the 2026-12-28 pushed_at moved at the repository level with zero default-branch commits behind it (a side-branch push), with the trains standing at v1.26.1 with schema-v1.39.1 and schema-v2.0.0-beta.9, both flagship SDKs at their 2026-12-22 and 12-24 publishes, and the agents list holding at 58
 
 ## See also
 
