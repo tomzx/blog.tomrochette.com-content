@@ -1,7 +1,7 @@
 ---
 title: Magnitude
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, inference-engine]
 readability: 3
@@ -128,6 +128,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 - 2026-12-23 - Release train refresh: CLI 0.3.49 (2026-12-22 12:58 UTC, resizable workspace layout, Appearance settings, expandable prompt editor) and 0.3.50 (2026-12-22 21:53 UTC, Windows detection for Cline Desktop and OpenCode Desktop) published, so 0.3.50 is the latest stable release (as of 2026-12-23).
 - 2026-12-27 - Release train and models-page refresh: CLI 0.3.53 (2026-12-25, maxToolCallsPerTurn configurable in Settings), 0.3.54 (2026-12-26, managed Pi installations detected in Connections), and 0.3.55 (2026-12-26, a custom Claude Code ANTHROPIC_BASE_URL restored on disconnect) published, so 0.3.55 is the latest stable release, and the models page re-read with DeepSeek V4.1 Flash first at 70% of frontier and Mistral 5 Flash 422B second at 68% (as of 2026-12-27); stars stand at their 2026-10-24 verification.
 - 2026-12-28 - Release and push refresh: CLI 0.3.56 published 2026-12-28 04:14 UTC (the Custom instructions UI with a config.json chatSystemPrompt override), and the post-release pushes added Pure Elastic EQ1-EQ8 model support end to end across all backends, so 0.3.56 is the latest stable release (as of 2026-12-28); stars stand at their 2026-10-24 verification.
+- 2026-12-29 - Release refresh: CLI 0.3.57 (2026-12-28 evening, the Pure Elastic EQ1-EQ8 native `token_embd` support the default branch had added, with fused RHT256 and per-row scales, strictly-nested Dual-Bank EQ5-EQ8 with backward-compatible legacy EQ6/EQ8 GGUF reading, and a Metal threadgroup fix) and 0.3.58 (2026-12-29, a CUDA prefill stall fix when streamed experts convert while the driver's launch queue is full) published, so 0.3.58 is the latest stable release (as of 2026-12-29); stars stand at their 2026-10-24 verification.
 
 ## See also
 

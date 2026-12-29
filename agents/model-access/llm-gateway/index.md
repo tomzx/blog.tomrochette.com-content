@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -137,6 +137,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-12-23 - Push refresh: the 12-23 pushes added Inkling 2 Mini on inference.net, Voxtral Mini TTS 3 on Mistral, Nemotron 3.5 Rerank, Nemotron 3.5 Embed on DeepInfra, and Titan v2 on Bedrock to the catalog, with v1.31.0 still the latest release (as of 2026-12-23).
 - 2026-12-27 - Push and page refresh: the 12-26 and 12-27 pushes counted the tokens of canceled prompts, answered client errors with 4xx, and confirmed addresses on password reset, and the home, pricing, and DevPass pricing pages re-read with the 300+ models claim, 5% fee, 1.5% card fee, retention price, $10-to-$5,000 top-up bounds, DevPass $29/$79/$179 prices, 2x usage, and 140+ catalog claim all holding, the per-day price lines present again (as of 2026-12-27); stars stand at their 2026-10-16 verification.
 - 2026-12-28 - Push refresh: the 12-27 evening and 12-28 pushes shipped the opt-in Blood gateway, an opt-in Gemini Interactions API, mid-chat tool additions, GCS-backed stored responses, and memory and body-size metrics, with v1.31.0 (2026-12-21) still the latest release (as of 2026-12-28); stars stand at their 2026-10-16 verification.
+- 2026-12-29 - Release refresh: v1.32.0 released 2026-12-28 morning, past the v1.31.0 the previous reads carried (lounge replies and paid results protected, video downloads kept readable, a period limit exposed in /v1/key, React audit hardening, and model-catalog additions), with the repo pushed 2026-12-29 (as of 2026-12-29); stars stand at their 2026-10-16 verification.
 
 ## See also
 

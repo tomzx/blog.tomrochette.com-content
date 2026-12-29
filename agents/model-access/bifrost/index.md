@@ -1,7 +1,7 @@
 ---
 title: Bifrost
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, gateway, self-hosted]
 readability: 3
@@ -114,6 +114,7 @@ Not for the broadest provider matrix or the largest community, where LiteLLM sti
 - 2026-12-23 - Push refresh: the 12-23 push is an es-toolkit, parse5, and litellm dependency bump (#11625), with the 2026-12-18 train (transports/v2.9.2, ent-v2.9.2-base) still the newest tags (as of 2026-12-23).
 - 2026-12-27 - Push refresh: the 12-26 and 12-27 pushes refactored feature flags onto the live store's record shape, fixed a partial transports reload applying every edit it read, deleted a downloaded plugin's file once loaded, resolved STDIO MCP host environment references on Windows (#7117), rejected role-less chat messages at HTTP ingress (#9330), and recorded batch jobs created through a key alias under the requested model (#10401), with no release past the 2026-12-18 train (as of 2026-12-27); stars stand at their 2026-10-16 verification.
 - 2026-12-28 - Push refresh: the 12-28 pushes charged a broken-stream background create once on finish, restored signature-after-text ordering on non-streaming Anthropic answers, transactionalized the config.json governance sync, and corrected cached-read accounting in log-rebuilt usage, with no release past the 2026-12-18 train (as of 2026-12-28); stars stand at their 2026-10-16 verification.
+- 2026-12-29 - Release refresh: transports/v2.10.0 released 2026-12-28 evening, the first release past the 2026-12-18 train (an `openai_config.exclude_chatgpt_passthrough_from_limits` setting leaving Codex requests sent on the caller's own ChatGPT sign-in token out of budgets and rate limits with their cost still logged under a `usage_not_charged` row, and agents requiring AWS IAM SigV4 registrable and callable on Amazon Bedrock AgentCore), with the repo pushed 2026-12-29 (as of 2026-12-29); stars stand at their 2026-10-16 verification.
 
 ## See also
 
