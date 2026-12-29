@@ -1,7 +1,7 @@
 ---
 title: Lilian Weng (Lil'Log)
 created: 2026-08-29
-updated: 2026-12-20
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, people, publications, research, agents, reference]
 readability: 3
@@ -76,6 +76,7 @@ Not for practitioners who want current tooling guidance or a daily feed.
 - 2026-12-07 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile answered 403 to the scripted fetchers and 200 to the webfetch tool (read 2026-12-07), so its citation stays with the split recorded on its reference line.
 - 2026-12-11 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile still answers 403 to the scripted fetchers under its standing preflight-allow marker.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
+- 2026-12-29 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
 
 ## See also
 
