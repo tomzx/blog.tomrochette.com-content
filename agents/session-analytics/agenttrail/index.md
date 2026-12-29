@@ -1,7 +1,7 @@
 ---
 title: Agenttrail
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
@@ -26,7 +26,7 @@ Kelly Sun publishes it as the `agenttrail` npm package, and the README is its on
 ## Status
 
 **Young and unreleased on GitHub: created 2026-08-21, no GitHub release, npm at 0.4.1 on 2026-11-06, and no commit since that day at this pass.**
-1,096 stars (the dated baseline), 87 forks, 5 open issues, and one contributor, re-read 2026-12-25.
+1,096 stars (the dated baseline), 87 forks, 5 open issues, and one contributor, re-read 2026-12-29.
 The npm package counts five versions between 2026-08-24 and 2026-11-06.
 The experimental 3D view, Kitchen, was retired so the project could focus on Map, and its last release stays on npm as `agenttrail-kitchen`.
 
@@ -36,7 +36,7 @@ The experimental 3D view, Kitchen, was retired so the project could focus on Map
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sodiumsun/agenttrail&type=date&legend=top-left" />
 </picture>
 
-The Hacker News search I ran on the name returned fifteen fuzzy matches, all about other projects, and no story about the tool.
+The Hacker News search on the name returns 49 fuzzy matches as of 2026-12-29 (15 at creation), still none about this tool itself, though the top hit is now a 2-point, comment-free 2026-12-25 story for Cod3XdecodE/agenttrail, a distinct same-named project: a local dashboard for Claude Code, Codex, and Aider sessions created 2026-12-19.
 The README's own FAQ lists what is unverified, which is the most candid self-assessment in this batch of admissions.
 
 ## Strengths
@@ -54,7 +54,7 @@ The README's own FAQ lists what is unverified, which is the most candid self-ass
 - Token billing and full model traces are not implemented, per the README's own FAQ.
 - One contributor, no GitHub release, and Windows untested; the README says automated checks run on Linux and macOS.
 - Run cards can show shortened command text and search terms, which matters on a shared screen.
-- No independent coverage: no Hacker News story, and no review outside the repository that I could find.
+- No independent coverage of the tool itself: the closest search hit is a 2-point, comment-free story for a distinct same-named project, and no review of this repository exists that I could find.
 
 ## Pricing
 
@@ -78,6 +78,7 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, one contributor, forks unchanged at 84, open issues unchanged at 5) and the empty Hacker News footprint unchanged.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, forks unchanged at 84), open issues unchanged at 5 through the issues-only search (the repos endpoint's 9 counting four open pull requests per the count ruling), and the empty Hacker News footprint unchanged.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, 5 open issues, one contributor), forks 84 to 87, and the empty Hacker News footprint unchanged.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, forks unchanged at 87, 5 open issues), open pull requests 4 to 5 with the repos endpoint moving 9 to 10 (the split recorded per the count ruling), and the HN search re-read at 49 fuzzy hits whose top hit is a 2-point, comment-free 2026-12-25 story for Cod3XdecodE/agenttrail, a distinct same-named project, nothing about this tool.
 
 ## See also
 
@@ -88,13 +89,14 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 
 ## References
 
-- https://api.github.com/repos/sodiumsun/agenttrail - 1,096 stars, 87 forks, MIT, created 2026-08-21, pushed 2026-11-06 (stars the dated baseline, counts re-read 2026-12-25)
+- https://api.github.com/repos/sodiumsun/agenttrail - 1,096 stars, 87 forks, MIT, created 2026-08-21, pushed 2026-11-06 (stars the dated baseline, counts re-read 2026-12-29)
 - https://api.github.com/repos/sodiumsun/agenttrail/readme - the map, the PLAN.md format, the per-agent table, the two-hour and 2 MiB limits, the Herdr mod, the local-by-construction claims, and the FAQ
 - https://api.github.com/repos/sodiumsun/agenttrail/license - the MIT text, Copyright (c) 2026 Kelly Sun
 - https://api.github.com/repos/sodiumsun/agenttrail/contents/docs/INGEST.md - the POST /hook ingest endpoint on ports 5330 to 5344 and the pi extension example
 - https://api.github.com/repos/sodiumsun/agenttrail/commits - main's newest commit dated 2026-11-06
 - https://api.github.com/repos/sodiumsun/agenttrail/releases/latest - 404, no GitHub release <!-- preflight-allow: https://api.github.com/repos/sodiumsun/agenttrail/releases/latest -->
 - https://api.github.com/search/issues?q=repo:sodiumsun/agenttrail+type:issue+state:open - 5 open issues
-- https://registry.npmjs.org/agenttrail - 0.4.1 as the latest of 5 versions, first published 2026-08-24, last modified 2026-11-06, MIT (re-fetched 2026-12-25)
-- https://hn.algolia.com/api/v1/search?query=agenttrail&tags=story&hitsPerPage=4 - 15 fuzzy hits, none about the tool
+- https://registry.npmjs.org/agenttrail - 0.4.1 as the latest of 5 versions, first published 2026-08-24, last modified 2026-11-06, MIT (re-fetched 2026-12-29)
+- https://hn.algolia.com/api/v1/search?query=agenttrail&tags=story&hitsPerPage=4 - 49 fuzzy hits as of 2026-12-29, the top hit the 2-point story for the distinct same-named Cod3XdecodE/agenttrail project (15 fuzzy hits, none about the tool, at creation)
+- https://hn.algolia.com/api/v1/items/51052381 - the 2-point, comment-free 2026-12-25 story naming the distinct same-named project (fetched 2026-12-29)
 - https://herdr.dev - the desktop app the Map mod targets, with 576 mods listed

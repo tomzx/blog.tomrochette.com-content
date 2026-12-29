@@ -1,7 +1,7 @@
 ---
 title: cass
 created: 2026-12-05
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, session-search, coding-agents, terminal, open-source]
 readability: 3
@@ -89,6 +89,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-26 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-26 (a refused session's prefix naming its tool rather than always Codex, redaction accepting the marks older builds stored while keeping prose after a credential, #622, a unit test's checkpoint deadline failing that test instead of the whole run, one search-index catch-up no longer counted as a failed background run, the rebuild-only auto-refresh bug's test states completed, the T3 Code bead closed per the maintainer's #575 decision, and the Bonsai durable-stores bead claimed); open issues 24 to 25 through the issues-only search with the repos endpoint reading 26 beside one open pull request, forks 162 to 163, the pushed date moved to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-27 (MiniMax Code v2 sessions indexed as a new connector, #591, a run that finds nothing new no longer re-reading the whole archive, a loaded worker's time limits bounded in tests, and the withheld semantic tier's rebuild named in the fix, #623); the README re-read at 4,560 lines with its provider list now naming 38 connectors including MiniMax Code; open issues unchanged at 25 through the issues-only search with the repos endpoint reading 26 beside one open pull request, forks unchanged at 163, the pushed date moved to 2026-12-27.
 - 2026-12-28 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-28 (an Antigravity transcript exporting its messages, #624, merged with the bead recording it, the changelog describing the running-program scan fix, #600, and the beads tracking the query per stored message on every append, the Windows semantic refusal, and the signal-pipe abort, beside the embedding deadline and coverage tests); open issues unchanged at 25 through the issues-only search with the repos endpoint reading 26 beside one open pull request, forks unchanged at 163, the pushed date moved to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-29 (the beads ledger filing the Vibe unified store behind GitHub issue #627 and the old vector files' leak); open issues 25 to 27 through the issues-only search with open pull requests unchanged at 1 (the repos endpoint's 28 agreeing), forks unchanged at 163, the pushed date moved to 2026-12-29.
 
 ## See also
 

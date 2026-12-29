@@ -1,7 +1,7 @@
 ---
 title: AgentMeasure
 created: 2026-10-16
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, audit, cli, open-source]
 readability: 3
@@ -125,6 +125,7 @@ Not for multi-harness coverage, live observation, transcript search, or anyone w
 - 2026-12-25 - Recorded the v2.0.0 through v2.0.2 wave (2026-12-24 and 12-25, again titled Verovo: the first major line since v1.0.0 stable, v2.0.0 delivering all ten tickets of the v1.15.0 to v2.0.0 iteration plan, routing evidence, removal accounting, and pool settlement, v2.0.1 the LiteLLM adapter pack with a README hero refresh and a strict live-key conformance fix, and v2.0.2 the packaged Skill in the wheel and the O(N) telemetry identity hash index); forks 15 to 16, open issues unchanged at 10 through the issues-only search beside one open pull request (the repos endpoint's 11 agreeing), the pushed date moved to 2026-12-25.
 - 2026-12-26 - Recorded the v2.0.3 through v2.1.2 wave (v2.0.3 on 2026-12-25 15:39 UTC after the morning pass: the optional shadow identity-chain subkernel `kernel-rs` held to 130 conformance vectors with bounded module splits and the default runtime still Python; v2.1.0 today 04:11 UTC: `associate` gaining the full pre-economics Rust kernel covering identity chains, direct and protocol disambiguation, objects and edges, charge grouping, cross-source collisions, charge attribution, and case assembly, `task_economics.evaluate` the single shared evaluator; v2.1.1 04:31 UTC: the platform wheels repackaged with macOS arm64 tags, Linux-published artifacts, and `verovo-buyer-ledger` aligned; v2.1.2 05:21 UTC: offline `--no-isolation` wheel builds falling back to pure Python without `wheel` metadata or Cargo); PyPI moved to 2.1.2; forks unchanged at 16, open issues unchanged at 10 (the repos endpoint's 11 counting one open pull request, the issues-only search refusing the repository so the count read from the issues list), the pushed date moved to 2026-12-26.
 - 2026-12-28 - Recorded v2.2.0 (2026-12-28, published 09:00 UTC, PyPI moved to 2.2.0: the CLI unified into eight command groups and buyer-period eligibility replayed independently of the booking case, #167, through the release-branch merge); the 12-27 docs push highlighting Proof Bundle verification in the README beside the Verovo star figure recorded as facts with the owner's pending seat question untouched; forks 16 to 17, open issues 10 to 11 through the issues list beside one open pull request (the repos endpoint's 12 agreeing, the issues-only search still refusing the repository per the fallback ruling), the pushed date moved to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release after v2.2.0 (read from the releases feed) and no default-branch commit after the 2026-12-28 release-branch merge, the pushed date moving to 2026-12-29 with that merge still the newest default-branch commit; open issues unchanged at 11 with open pull requests 1 to 3 (the repos endpoint's 14 agreeing, the issues-only search answering 11 beside 3 this pass where the prior pass recorded the fallback), forks unchanged at 17, the pushed date moved to 2026-12-29.
 
 ## See also
 
