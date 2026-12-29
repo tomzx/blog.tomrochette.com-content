@@ -1,7 +1,7 @@
 ---
 title: agentmemory
 created: 2026-10-09
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, session-memory, mcp, open-source]
 readability: 3
@@ -122,6 +122,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-23 - Volatile re-verification: no release after v0.9.39; the pending batch extended to 139 commits past the tag (December 22-to-23: the answer-heading fix merge #2053 and a connect fix preserving malformed Lumo and JSON MCP settings #2056); the push date refreshed to 2026-12-23.
 - 2026-12-27 - Volatile re-verification: no release after v0.9.40; the pending batch extended from 25 to 45 commits past the tag (December 26: the compress-file backup fixes and the enrichment-truncation fix #2103, #2104); the push date refreshed to 2026-12-27.
 - 2026-12-28 - Volatile re-verification: no release after v0.9.40 (npm re-verified in sync at 0.9.40); the pending batch jumped from 45 to 309 commits past the tag (December 27-to-28, a wave of 30-plus merged pull requests recorded by its headlines: the graph name-index and self-recall-exclusion fixes #2093, #2071, capture from patches and JSON tool inputs #2085, the custom rerank API #2034, bounded provider concurrency with 429s off the breaker count #1259, opt-in Codex turn text retention #2084, and the Windows, diagnostics, fs-watcher, and compress-file fixes among the rest); the push date refreshed to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release after v0.9.40; the pending batch extended from 309 to 464 commits past the tag (December 28: the min-heap VectorIndex top-k search #2141, the Obsidian export filename-collision fix #2143, JSON export failing loudly on a project-profile read #2140, expired checkpoint resolutions rejected #2136, and a v0.9.41 release-prep commit #2138 still without its release object); the push date refreshed to 2026-12-29.
 
 ## See also
 

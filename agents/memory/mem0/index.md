@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-12-26
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -59,8 +59,8 @@ The first independent academic comparison naming Mem0 has landed: SWE-ContextBen
 
 ## Pricing
 
-The paid ladder restructured on 2026-10-26: Starter $19/month and Pro $249/month (graph memory and Dream land at Pro) are no longer sold to new accounts, existing subscribers keep their price, limits, and billing date, and plan changes or higher limits now go through the team as custom plans.
-The free plan is the default path: the first 30 days run on Mem0-paid model calls with 10,000 adds and 1,000 retrievals a month, after which you connect your own LLM key and the limits rise to 50,000 adds and 10,000 retrievals a month at no charge from Mem0; past-limit calls error until the month resets, and without a key after the 30 days, adds error out while searches continue up to 1,000 a month.
+The page now sells two plans only (read 2026-12-29): Free and Custom, the $19 Starter and $249 Pro legacy plans gone from the rendered plans entirely after the 2026-10-26 restructure stopped selling them to new accounts (existing subscribers keep their price, limits, and billing date, and plan changes or higher limits go through the team as custom plans).
+The free plan is the default path: the first 30 days run on Mem0-paid model calls with 10,000 adds and 1,000 retrievals a month, after which you connect your own LLM key and the limits rise to 50,000 adds and 10,000 retrievals a month at no charge from Mem0; past the limits the page now reads usage-based billing with a monthly cap you set (the 2026-10-26 read had past-limit calls erroring until the month reset), and without a key after the 30 days, adds error out while searches continue up to 1,000 a month.
 The BYOK bill is real: Mem0's recommended models cost about $3.55 to $5.34 per 1,000 adds (GPT-6 Luna, Claude Haiku 5.5, DeepSeek V4.1 Flash), billed to your own provider account, which is how the free tier stays free at the higher limits.
 Enterprise custom with on-prem and SSO remains.
 **The OSS SDK is free but the benchmarked brain is the paid platform, which is the real price of the headline numbers.**
@@ -71,6 +71,7 @@ Enterprise custom with on-prem and SSO remains.
 | ---- | ---- | ------ | ------ |
 | 2026-09-18 | Starter, Pro | Baseline: Hobby free (10k add and 1k retrieval requests/mo), Starter $19/mo, Pro $249/mo, Enterprise custom; OSS SDK free. | [mem0.ai/pricing](https://mem0.ai/pricing) |
 | 2026-10-26 | Free, Starter, Pro | Starter $19/mo and Pro $249/mo stopped being sold to new accounts (existing plans grandfathered, plan changes go through custom plans); the free plan rebuilt around BYOK: 30 days of Mem0-paid model calls at 10k adds/1k retrievals per month, then your own LLM key lifts limits to 50k adds/10k retrievals at no Mem0 charge. | [docs.mem0.ai/platform/pricing](https://docs.mem0.ai/platform/pricing) |
+| 2026-12-29 | Starter, Pro | The $19 Starter and $249 Pro legacy plans left the rendered pricing page entirely; the page now sells Free and Custom only, and the free plan's past-limit behavior reads usage-based billing with a self-set monthly cap (existing subscribers stay grandfathered on the 2026-10-26 terms). | [mem0.ai/pricing](https://mem0.ai/pricing) |
 
 ## Compared to
 
@@ -104,6 +105,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the DolphinBench repository, and the HN items), no facts changed (the ladder stands as of its 2026-11-29 structured-data read and the 2026-10-26 restructure record).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the Zep critical piece, the DolphinBench repository and site, and the HN items), no facts changed (no release after v2.2.1 and ts-v3.3.1, the pushed_at still 2026-12-16 with no default-branch commit after #8333, and the ladder standing as of its 2026-11-29 structured-data read).
 - 2026-12-26 - The pricing page's JSON-LD offers surfaced again on a plain fetch (they had not since the 2026-11-29 read): Hobby $0, Starter $19, Pro $249, and an Enterprise offer with no price, the ladder unchanged, so the no-change record now stands on a fresh structured-data read.
+- 2026-12-29 - Rotation re-verification re-read the pricing page and found the self-serve ladder gone from the rendered plans: the page now sells Free and Custom only, the $19 Starter and $249 Pro legacy plans no longer appear at all, and the free plan's past-limit behavior reads usage-based billing with a self-set monthly cap instead of the erroring record; Pricing rewritten, a Price history row appended, and the matrix pricing cell moved with it.
 
 ## See also
 
@@ -115,7 +117,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 
 - https://mem0.ai/ - product surfaces, developer-count claim, deployment options
 - https://github.com/mem0ai/mem0 - stars and commits as of 2026-10-08, April 2026 algorithm, OSS-vs-platform disclaimer
-- https://mem0.ai/pricing - tier and quota structure re-verified unchanged as of 2026-12-26 through the page's JSON-LD offers (Hobby free, Starter $19, Pro $249, Enterprise unpriced); the visible text not rendering on the 2026-11-29 through 2026-12-20 fetches, the offers surfacing again on 2026-12-26
+- https://mem0.ai/pricing - tier structure re-read 2026-12-29 with the rendered page selling Free and Custom only (Starter and Pro gone from the page, legacy subscribers grandfathered per the 2026-10-26 terms); the ladder had surfaced in the page's JSON-LD offers as recently as 2026-12-26 (Hobby free, Starter $19, Pro $249, Enterprise unpriced)
 - https://docs.mem0.ai/platform/pricing - the pricing FAQ page (added 2026-10-26): legacy-plan grandfathering, the free plan's 30-day sponsored window and post-window BYOK limits, and the per-1,000-adds provider cost estimate
 - https://dolphinbench.ai/ - DolphinBench: the action-graded benchmark, its three personas and 600 tasks, and the client-rendered leaderboard
 - https://arxiv.org/abs/2609.24971 - the DolphinBench paper (submitted 2026-09-21) with Mem0's founders as authors

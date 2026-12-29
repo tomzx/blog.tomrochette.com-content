@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -103,6 +103,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-26 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` branch's movement past the recorded December 12 fixes is the wiki-import hardening batch (source extensions scanned case-insensitively #2105, blank external pages reported as import failures #2109, and import results kept when the name map load or save fails #2104) and SKILL.md line endings normalized before frontmatter parsing (#2116), 22 commits past the tag; the push date refreshed to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded wiki-import and SKILL.md batch (its newest commits now carrying December 24 author dates, 22 commits past the tag) and the pushed_at movement to 2026-12-27 sits outside it; the push date refreshed.
 - 2026-12-28 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded wiki-import and SKILL.md batch (22 commits past the tag) and the pushed_at movement to 2026-12-28 sits outside it; no facts changed.
+- 2026-12-29 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded wiki-import and SKILL.md batch (22 commits past the tag) and the pushed_at movement to 2026-12-29 sits outside it; no facts changed.
 
 ## See also
 

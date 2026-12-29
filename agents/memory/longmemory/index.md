@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-26
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -96,6 +96,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-20 - Volatile re-verification: no release after V2.1.3 with npm in sync at 2.1.3; the pending batch extended to 12 commits past the tag (the December 19-to-20 README update and its contributor-readme refresh); the push date refreshed to 2026-12-20.
 - 2026-12-23 - Recorded the V2.1.4 and V2.1.5 release objects (both December 22, published after the December 20 volatile pass read the train at V2.1.3 with 12 commits past the tag, npm re-verified in sync at 2.1.5 with zero commits past the new tag): V2.1.4 the security release closing seven reported advisories led by the dashboard proxy path traversal (GHSA-jg67-4fc9-jcv3, High) with every reported dependency advisory cleared and five community pull requests included, and V2.1.5 closing all 71 findings of an independent security, correctness, architecture, performance, and test audit led by unified authorization (one permission builder powering the MCP tools, REST routes, and dashboard proxy); the registry-train claims in What it is and the npm Reference moved to 2.1.5; the push date refreshed to 2026-12-22.
 - 2026-12-26 - Volatile re-verification: the registry train moved ahead of the release train again (npm at 2.1.6, published December 24, with no GitHub release object after V2.1.5); recorded the eight commits past the tag (two Qedix-reported security fixes, a dashboard proxy path traversal and the `::` wildcard bind, a sponsors README section, and the 2.1.5.1 and 2.1.6 version-bump merges); the registry-train claims in What it is and the npm Reference moved to 2.1.6; the push date refreshed to 2026-12-24.
+- 2026-12-29 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, published December 24, with no GitHub release object after V2.1.5); the push date refreshed to 2026-12-29.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Funes
 created: 2026-10-16
-updated: 2026-12-26
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, local-first, mcp, hugging-face]
 readability: 3
@@ -107,6 +107,7 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2026-12-18 - Volatile re-verification: no release after v1.15.0 and no default-branch commit past the recorded December 15-to-16 batch (the pushed_at movement to 2026-12-18 sits outside the default branch); no facts changed.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, the contributors and releases endpoints, and the chart endpoints), no facts changed (no release after v1.15.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-22.
 - 2026-12-26 - Volatile re-verification: no release after v1.15.0 and no default-branch commit past the recorded 24 (its newest commit stays the December 16 CI-runner review, with the pushed_at movement to 2026-12-25 sitting outside the default branch); no facts changed.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); no fact the note records moved (v1.15.0 (December 9) still the newest tagged release and the pushed_at movement to 2026-12-25 still sitting outside the default branch).
 
 ## See also
 

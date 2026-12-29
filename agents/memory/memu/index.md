@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -130,6 +130,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-22 - Volatile re-verification: no release after v3.0.0-beta.0; the pending batch extended to 21 commits past the tag (December 21: recall files matched by exact name on commit #973); the push date re-check refreshed to 2026-12-21.
 - 2026-12-26 - Volatile re-verification: recorded the December 25 releases-endpoint move: memu-cli-v0.10.0 and memu-cli-v0.11.0b4 (prerelease) are the newest release objects, both created December 25 with backdated PyPI dates in their bodies (August 5 and December 21), while the v3.0.0-beta.0 release object is gone from the endpoint with its tag remaining and releases/latest now answering memu-cli-v0.10.0 (v0.10.0's silent event-drop reporting fix with distinct per-action event names; v0.11.0b4's automatic memory across Codex, Claude Code, Cursor, OpenClaw, Hermes, WorkBuddy, and pi); PyPI re-verified at 0.10.0 latest; the push date re-check refreshed to 2026-12-26.
 - 2026-12-28 - Volatile re-verification: no release after memu-cli-v0.11.0b4 (PyPI memu-cli re-verified at 0.10.0); the pending work extended (December 26 and 28: the pi timestamp-recall fix #982, the VitePress docs CI with gh-pages publication and memu.pro links #991, #990, and hosts configuring and inspecting endpoints before init #995), 125 commits past the memu-cli-v0.10.0 tag; the push date re-check refreshed to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release after memu-cli-v0.11.0b4; the pending work extended to 129 commits past the memu-cli-v0.10.0 tag (December 29: the README linking directly to the host setup guides #1001); the push date re-check refreshed to 2026-12-29.
 
 ## See also
 

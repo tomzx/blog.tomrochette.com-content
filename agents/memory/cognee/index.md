@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,7 +23,7 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-27, and v1.6.19 (December 24) the latest stable release with PyPI in sync at 1.6.19 (re-verified 2026-12-27).
+About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-28, and v1.6.21 (December 28) the latest stable release with PyPI in sync at 1.6.21 (re-verified 2026-12-29).
 
 v1.6.13 (December 13, PyPI in sync at 1.6.13 as of 2026-12-14) is the largest cut in the line's recent history, 23 features, 87 fixes, and 26 improvements in one release: code-graph labels and metadata for repositories (SDK-793), per-call max_routed_datasets with routing to the three best datasets (SDK-2089), two new enola API routes plus an enola serve keep-alive, and the pull-request run #5341 through #7157; the cognee-mcp 0.5.13 pin that read as its one pending commit on December 15 shipped inside v1.6.14 the next day.
 v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
@@ -56,6 +56,7 @@ The default branch ran on after v1.6.17 (87 commits past the tag as of 2026-12-2
 v1.6.18 (December 22, published after the December 22 volatile pass read the train at v1.6.17 with those 87 commits past the tag) ships the recorded default-branch batch on a clean compare (zero commits past the new tag): 3 features, 14 fixes, and 60 improvements, led by choosing a repository branch through codegraph_config (SDK-2207) and enola answers naming which file content an answer was computed from.
 
 v1.6.19 (December 24, published after the December 23 pass read the train at v1.6.18) ships 7 features, 31 fixes, and 4 improvements on a clean compare (zero commits past the new tag as of 2026-12-26), led by the remember flow's forward distillation mode (#6951, #6980, and #7387 among the named pulls); PyPI in sync at 1.6.19.
+v1.6.20 and v1.6.21 (both December 28, published after the December 27 pass read the train at v1.6.19, PyPI in sync at 1.6.21 as of 2026-12-29) follow: v1.6.20 sends the documents of one add request in a single request with 17 fixes beside it (the Type0-font PDF fixture that pypdf 6.21.4 could not read dropped, #7427 through #7438), and v1.6.21 answers a query on a dataset with no chunks the way search does (COG-7711) and removes the issue greeting bot (#7474, #7475); zero commits past the new tag as of 2026-12-29.
 
 ## Strengths
 
@@ -139,6 +140,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-23 - Recorded v1.6.18 (December 22, published after the December 22 volatile pass read the train at v1.6.17 with 87 commits past the tag, the lead moved; PyPI in sync at 1.6.18): 3 features, 14 fixes, and 60 improvements, led by choosing a repository branch through codegraph_config (SDK-2207) and enola answers naming the file content an answer was computed from; the recorded December 19-to-22 docstring-campaign batch shipped inside it with zero commits past the new tag; the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded v1.6.19 (December 24, published after the December 23 pass read the train at v1.6.18, the lead moved; PyPI in sync at 1.6.19): 7 features, 31 fixes, and 4 improvements, led by the remember flow's forward distillation mode; zero commits past the new tag; the push date refreshed to 2026-12-24.
 - 2026-12-27 - Volatile re-verification: no release after v1.6.19 and no default-branch commit past its tag (the pushed_at movement to 2026-12-27 is side branches); the push date refreshed.
+- 2026-12-29 - Volatile re-verification: recorded v1.6.20 and v1.6.21 (both December 28, published after the December 27 pass read the train at v1.6.19, the lead moved, PyPI in sync at 1.6.21): the one-request document send with 17 fixes (#7427 through #7438) and the no-chunk dataset query answer with the greeting bot's removal (#7474, #7475); zero commits past the new tag; the push date refreshed to 2026-12-28.
 - 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
 
 ## See also

@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -154,6 +154,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-26 - Volatile re-verification: recorded v0.6.0 (December 24, published with cli@0.5.8, python-sdk@0.1.26, and the superagent 0.6.0 previews, the lead moved, shipping the recorded 60-commit batch): the SuperAgent daemon and control plane merged into the main repository with `viking://buckets` namespacing and session images persisted to memory, Compile unified into one plan-then-validate pipeline, redundant retrieval, storage, and PostgreSQL I/O cut, and a batch of legacy interfaces removed; 24 commits sit past the v0.6.0 tag (December 24-to-26); the push date refreshed to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 24 to 28 commits past the tag (December 26-to-27: the SuperAgent timer-state and delivered-Lark-card-text fixes #9903, #9972, the Studio identity cleanup #9899, and the docs typography refresh); the push date refreshed to 2026-12-27.
 - 2026-12-28 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 28 to 41 commits past the tag (December 28: the metadata vector-index description isolation #9794, the Windows encoding and file-handle batch #10045, portable session IDs for explicit commits #9580, fresh-config-only SQLite meta-storage #9898, and the unused mount and FUSE demo code removal #10044 among them); the push date refreshed to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 41 to 57 commits past the tag (December 29: the scoped-resource read pruning redundant storage roots #10105); the push date refreshed to 2026-12-29.
 
 ## See also
 

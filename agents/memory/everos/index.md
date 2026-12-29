@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -119,6 +119,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-23 - Volatile re-verification: no release after v1.8.0; the pending batch extended to 130 commits past the tag (December 23: cascade honoring the caller's scan and maintenance intervals #767, README curl quoting fixed with NeMo Relay release setup docs #847, and skill lineage refreshed after source case edits #842); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded the plugin-train release objects (nemo-relay-v0.1.0, December 22, the NeMo Relay worker's first cut, and dsh-plugin-v0.2.0, December 24), no product release after v1.8.0 with PyPI re-verified in sync at 1.8.0; the pending batch extended to 146 commits past the tag (December 23-to-26: the Python SDK with wrap_openai and add/search/status CLI commands #883, the built-in /mcp HTTP endpoint with agent skills #886, OME queued-run recovery #874, the MCP gateway write-retry guard #871, Codex function calls retained in captured turns #865, the emoji-cut turn and late-flush capture fixes #872 and #864, and Antigravity's serverUrl with MCP Registry CI #869); the push date refreshed to 2026-12-25.
 - 2026-12-28 - Volatile re-verification: recorded the plugin train's mcp-v0.2.1 (December 28, the standalone EverOS MCP server patch cut shipping the recorded MCP items with pending-flush recovery cleared after confirmed session deletion #892 and personal saves requiring a user message #782, #845, #781, PyPI in sync at 0.2.1); no product release after v1.8.0, the pending batch extended to 147 commits past the tag (December 27: #892); the push date refreshed to 2026-12-28.
+- 2026-12-29 - Volatile re-verification: no release object after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch grew from 147 to 151 commits past the tag (December 29: docs and MCP-registry listing commits #913, #914, #917); the push date refreshed to 2026-12-29.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -148,6 +148,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-23 - Volatile re-verification: no release after app-v2.7.226; the pending batch extended to 9 commits past the tag (December 23: the Windows strict-worktrace fix merge #8274 and macOS capture gated during consent with vision stall detection rebased on unlock #8276); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: recorded app-v2.7.228 (December 26, published after the December 23 pass read the train at app-v2.7.226 with 9 commits pending, the lead moved, shipping that batch): the canonical v61 model for offline raw redaction (#8272), Windows browser screenshots restored under strict URL and included-window rules (#8274), and repeated macOS capture stalls prevented (#8276); zero commits past the tag; the push date refreshed to 2026-12-26.
 - 2026-12-28 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-27 sits outside the release branch; no facts changed.
+- 2026-12-29 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-29 sits outside the release branch; no facts changed.
 
 ## See also
 

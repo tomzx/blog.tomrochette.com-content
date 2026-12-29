@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-26
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -103,6 +103,7 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-19 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 18: clients' health checks no longer retrying a 503 from /api/v2/ready with its body carried on the error #2043, and JSON metadata compared with a number or boolean only when it is one, identically on SQLite and PostgreSQL #1932); the push date refreshed to 2026-12-19.
 - 2026-12-22 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 21-to-22: the episode count cache disabled by default #2054, the SQLite store publishing vector index files atomically and durably #1460, the Cohere and Bedrock rerankers' keys naming an environment variable #2072, a Cohere rerank retried once when its connection drops, and Ollama installed from its release build on macOS CI runners #2063); the push date refreshed to 2026-12-22.
 - 2026-12-26 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 23-to-24: the SQLite store fixes continuing with row ids never reused in SQLiteVectorStore #1469, a Qdrant datetime property stored as its UTC instant #2136, and partition name limits shared without private imports #2122); the push date refreshed to 2026-12-24.
+- 2026-12-29 - Volatile re-verification: no release after v0.4.0; the pending batch stands at 52 commits past the tag (December 28-to-29: the unused SQL lease-lock service removed #2151); the push date refreshed to 2026-12-29.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -124,6 +124,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-23 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended to 105 commits past the tag (December 23: per-organization rate limits by plan documented #2035); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended to 106 commits past the tag (December 23-to-26: @supermemory/tools installing next to AI SDK 5 and 7 on npm 10 and 11, #2052); the push date refreshed to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 106 to 109 commits past the tag (December 26-to-27: the AI SDK persistence-guide link #1982, the Python agent-framework integration keeping the prompt cache with recall capped at 3 seconds and the reply saved, and prior assistant replies kept in memory uploads #2007), with the #2052 addition landed in the Status paragraph its Changes record had left out; the push date refreshed to 2026-12-27.
+- 2026-12-29 - Volatile re-verification: no release after server-v0.0.9; the pending batch stays at 109 commits past the tag and the pushed_at movement to 2026-12-28 sits outside the release branch; no facts changed.
 
 ## See also
 

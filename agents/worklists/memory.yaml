@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-29
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
 # 72 most recent digest lines here (277 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-27 | memory | a stale mid-chain registry fragment (an npm-sync or version sentence an earlier pass left beside newer records) is removed in the run that lands the newer record, not re-dated (claude-mem's December 23 npm 17.19.0 line, hippo-memory's 3.33.0 line) | extends the 2026-12-23 bare-lead-fragment line to fragments sitting inside the chain"

@@ -1,7 +1,7 @@
 ---
 title: Sno Station
 created: 2026-10-28
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, cross-harness, encryption, open-source]
 readability: 3
@@ -132,6 +132,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2026-12-26 - Volatile re-verification: recorded the v2.7.3 through v2.7.9 train (December 23 to 26, seven releases published after the December 23 pass read no release after v2.7.2, the lead moved): v2.7.3 starts each session from the squad's recently given rules and keeps long-task memory visible to Claude Code, v2.7.9 makes the install machine-name-independent (a Mac, a DESKTOP-style Windows box, or a generic laptop each get their agent mail address, and a stalled install resumes by rerunning the command), with v2.7.4 through v2.7.8 the intermediate cuts of the train; 14 commits sit past the v2.7.9 tag as of 2026-12-26; the push date refreshed to 2026-12-26.
 - 2026-12-26 - Amended the train record after reading the v2.7.4 through v2.7.8 release bodies (left unread when the train was recorded; all five carry material squad features): v2.7.4 staggers a job's late timed tasks one conversation at a time, v2.7.5 lets Codex and Claude Code join on an API key with the standing rules restated at session start and unseen memories delivered per message, v2.7.6 lets an agent close the results, failure notices, and approvals another agent sends, v2.7.7 makes a task's reference the handle another conversation reads findings, progress, and the review through, and v2.7.8 makes a quota-blocked timed task retry hourly without duplicating its conversation.
 - 2026-12-27 - Volatile re-verification: recorded the v2.7.10 through v2.7.13 train (December 27, four releases published after the December 26 pass read the train at v2.7.9, the lead moved, shipping the recorded 14-commit batch and more): the one-shared-memory-engine consolidation with per-agent copies dissolved and install retries (v2.7.10), Intel Mac and older-Linux support with the offline install and the capital-name routing fix (v2.7.11), the slow-connection resilience with resumable model downloads and stuck-install recovery (v2.7.12), and saves kept past an expired Claude or Codex login (v2.7.13); zero commits past the tag; the push date refreshed to 2026-12-27.
+- 2026-12-29 - Volatile re-verification: no release after v2.7.13; one commit sits past the tag (December 27: a new event chain starting when the server holds other events under the same numbers); the push date refreshed to 2026-12-28.
 
 ## See also
 
