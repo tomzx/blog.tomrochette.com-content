@@ -10,7 +10,7 @@ readability: 3
 
 Where quality control lives in the agent workflow: CI gates, dashboards, machine review, human annotation, and the academic studies that benchmark the harnesses themselves.
 
-- [agent-qa](agent-qa/index.md) - vostride's fair-source self-improving QA agent that runs plain-English user journeys against actual web, Android, and iOS apps, judging each step on screen with recorded evidence, its benchmark claims self-published.
+- [agent-qa](agent-qa/index.md) - vostride's Apache-2.0 self-improving QA agent that runs plain-English user journeys against actual web, Android, and iOS apps, judging each step on screen with recorded evidence, its benchmark claims self-published.
 - [AgentInspect](agent-inspect/index.md) - Raju Dandigam's MIT local-first trajectory evidence toolkit for TypeScript agents: execution trees from one recorded run, deterministic provider-free CI checks that fail on the wrong tool path, and shareable offline Evidence v2 bundles; zero HN footprint so far.
 - [Bend](bend/index.md) - the bendlang org's Apache-2.0 proof-gated language: Python-syntax and GPU-capable, with LAWS.bend rules the compiler enforces by demanding machine-checked proofs before AI-edited code runs; the 616-point launch thread carries the performance skepticism.
 - [Better Harness](better-harness/index.md) - Qoder's MIT harness-engineering platform that judges the agent work loop itself (goals, steps, validation, safeguards, lessons) from project and session evidence, findings carrying acceptance checks, 2.4k stars and no independent footprint yet.

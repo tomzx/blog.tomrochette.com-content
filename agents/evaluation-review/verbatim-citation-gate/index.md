@@ -1,7 +1,7 @@
 ---
 title: Verbatim Citation Gate
 created: 2026-10-10
-updated: 2026-12-23
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, citations, hallucination, guardrails, rag]
 readability: 3
@@ -24,9 +24,15 @@ The docs page describes the maintainer as the Palo Alto AI Research Lab, a self-
 
 ## Status
 
-Dead: the whole tonydzi GitHub account is gone as of 2026-12-23, taking the repository, its releases, and the docs page with it (the user record, the repository, the release endpoints, and the Pages site all answer 404), four days after the 2026-12-19 rotation had re-fetched every one of them live (pushed 2026-12-14, v0.3.5 released 2026-12-12 as the newest of eight releases stretching back to v0.1.0 on 2026-08-04).
-The PyPI registry record survives the account's deletion (fetched 2026-12-23): 0.3.5 is still the newest of the four versions published there (0.3.2 through 0.3.5), and its project URLs still point at the now-dead repository and docs site, so the package installs but is orphaned, with no source home and no issue tracker.
-The Hacker News search still returns zero threads as of 2026-12-23, so the project died with its thin adoption intact: a solo mechanism whose outside contributions (PRs 12, 18, 19, 20, 22, 23, and 24) all landed in its last two months.
+Dormant, restored: the whole tonydzi GitHub account vanished as of 2026-12-23 (user, repository, releases, and docs page all 404), four days after the 2026-12-19 rotation had re-fetched every one of them live, and was back by 2026-12-29 with every artifact intact, the user record keeping its original 2025-01-14 creation date, all eight releases from v0.1.0 (2026-08-04) to v0.3.5 (2026-12-12) answering again, and the docs page serving its title.
+The restoration added one commit the pre-outage runs never saw: the default branch's head is a 2026-12-22 docs commit correcting statements the code does not support, which landed after the 2026-12-19 rotation and which the 2026-12-23 death check missed, and the repository-level pushed date now reads 2026-12-22.
+The project stays dormant: v0.3.5 (2026-12-12) is still the newest release, the PyPI registry still carries exactly the four versions 0.3.2 through 0.3.5 with its project URLs pointing at the repository, issue tracker, and docs page (all live again), and the HN search still returns zero threads as of 2026-12-29, so the outside picture is unchanged: a solo mechanism whose outside contributions (PRs 12, 18, 19, 20, 22, 23, and 24) all landed in its last two months.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tonydzi/verbatim-citation-gate&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tonydzi/verbatim-citation-gate&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tonydzi/verbatim-citation-gate&type=date&legend=top-left" />
+</picture>
 
 ## Strengths
 
@@ -37,10 +43,10 @@ The Hacker News search still returns zero threads as of 2026-12-23, so the proje
 
 ## Cautions
 
-- Dead upstream: the tonydzi GitHub account was deleted between the 2026-12-19 rotation and 2026-12-23, so the repository, its releases, and the docs page are all gone, and the PyPI package (0.3.5) is orphaned with no issue tracker and no channel for bugs or fixes.
+- Dormant upstream with a disrupted history: the tonydzi account disappeared for roughly six days (observed gone 2026-12-23, restored by 2026-12-29) and its last activity is a 2026-12-22 docs commit correcting statements the code does not support, so check its docs claims against the tests rather than the prose.
 - Near-zero adoption: 4 stars and zero discussion as of 2026-10-11, with the October v0.3.0 contribution the only outside involvement on record at that date, so treat it as a promising pattern to copy, not a dependency to trust.
 - Exact-verbatim matching misses legitimate paraphrase and cross-sentence citations by design, so it fits quote-style citation systems only.
-- The distribution moved from a git-URL install to PyPI in November 2026 (0.3.2 through 0.3.5 published there by 2026-12-12), and the release train ran twice in August, paused, then resumed in October and stayed roughly monthly until the account's deletion ended it.
+- The distribution moved from a git-URL install to PyPI in November 2026 (0.3.2 through 0.3.5 published there by 2026-12-12), and the release train ran twice in August, paused, then resumed in October and stayed roughly monthly until the account's deletion briefly ended it (restored 2026-12-29, no release since v0.3.5).
 - The "Palo Alto AI Research Lab" branding on the docs was uncorroborated by any organization, funding, or publication record a reader could check.
 
 ## Pricing
@@ -56,7 +62,7 @@ Does not apply: MIT-licensed, free, stage one costs zero tokens and stage two co
 ## Bottom line
 
 **Recommended as a pattern and a small library for quote-citing pipelines: adopt the two-stage order (deterministic verbatim check, then skeptical judge) even if you reimplement it.**
-Not for paraphrase-tolerant citation systems; the upstream is gone as of 2026-12-23, so treat the code as a pattern to reimplement rather than a package to depend on.
+Not for paraphrase-tolerant citation systems; the upstream went dark for six days in December 2026 and is dormant again as of 2026-12-29, so treat the code as a pattern to reimplement rather than a package to depend on.
 
 ## Changes
 
@@ -78,6 +84,7 @@ Not for paraphrase-tolerant citation systems; the upstream is gone as of 2026-12
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record now at 0.3.5, and the zero-thread HN search re-confirmed), recorded the v0.3.5 release (2026-12-12: the gate reads any Mapping as a document store, not only a dict, PR 24, an outside contribution credited in the changelog), and refreshed the activity line: pushed moved to 2026-12-12.
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record still at 0.3.5, and the zero-thread HN search), nothing moved since the 2026-12-14 verification (pushed still 2026-12-14, v0.3.5 still the newest release).
 - 2026-12-23 - Recorded the death: the whole tonydzi GitHub account is gone as of 2026-12-23 (user, repository, releases, and docs page all 404), four days after every cited URL had answered live on the 2026-12-19 rotation, with the PyPI record surviving at 0.3.5 and its project URLs still pointing at the dead repository and docs site, the HN search re-confirmed at zero threads; the status moved to dead, the star-history chart dropped with the repository, the dead citations kept as evidence-of-absence records behind preflight-allow markers, and the dead-upstream caution added.
+- 2026-12-29 - Recorded the reversal: the tonydzi account was restored by this re-check with the repository, all eight releases, and the docs page intact (the user record keeping its 2025-01-14 creation date), the default branch's head now the 2026-12-22 docs commit correcting statements the code does not support, and the status moved from dead back to dormant with the star-history chart restored and the death-window references re-annotated; PyPI still at 0.3.5, HN still at zero threads.
 
 ## See also
 
@@ -88,10 +95,10 @@ Not for paraphrase-tolerant citation systems; the upstream is gone as of 2026-12
 
 ## References
 
-- https://github.com/tonydzi/verbatim-citation-gate - repository: README, two-stage design, test names, license; dead as of 2026-12-23 with the whole tonydzi account, kept as the dated record of the outage <!-- preflight-allow: https://github.com/tonydzi/verbatim-citation-gate -->
-- https://api.github.com/repos/tonydzi/verbatim-citation-gate - stars, forks, issues, creation and push dates as of 2026-10-11; 404 as of 2026-12-23 <!-- preflight-allow: https://api.github.com/repos/tonydzi/verbatim-citation-gate -->
-- https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases - v0.2.0 (2026-08-25) and v0.1.0 (2026-08-04); 404 as of 2026-12-23 <!-- preflight-allow: https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases -->
-- https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases/tags/v0.3.0 - v0.3.0 (2026-10-16): the span_gate release notes and the first outside contribution (PR 12); 404 as of 2026-12-23 <!-- preflight-allow: https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases/tags/v0.3.0 -->
-- https://tonydzi.github.io/verbatim-citation-gate/ - the docs page: two-stage diagram, known limits, and the self-styled lab attribution; dead as of 2026-12-23, kept as the dated record of the outage <!-- preflight-allow: https://tonydzi.github.io/verbatim-citation-gate/ -->
-- https://pypi.org/pypi/verbatim-citation-gate/json - the PyPI registry record, survived the account's deletion: 0.3.2 through 0.3.5 published, 0.3.5 newest with its project URLs still pointing at the dead repository and docs site (fetched 2026-11-21, re-fetched 2026-11-24, 2026-12-07, and 2026-12-23)
-- https://hn.algolia.com/api/v1/search?query=verbatim-citation-gate&hitsPerPage=3 - the zero-thread community-footprint check (zero as of 2026-10-11, re-confirmed 2026-12-23)
+- https://github.com/tonydzi/verbatim-citation-gate - repository: README, two-stage design, test names, license; gone 2026-12-23 with the whole tonydzi account, restored intact by 2026-12-29 (re-fetched 2026-12-29)
+- https://api.github.com/repos/tonydzi/verbatim-citation-gate - stars, forks, issues, creation and push dates as of 2026-10-11; 404 on 2026-12-23, restored 2026-12-29 with the pushed date at 2026-12-22
+- https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases - v0.2.0 (2026-08-25) and v0.1.0 (2026-08-04); 404 on 2026-12-23, all eight releases restored by 2026-12-29
+- https://api.github.com/repos/tonydzi/verbatim-citation-gate/releases/tags/v0.3.0 - v0.3.0 (2026-10-16): the span_gate release notes and the first outside contribution (PR 12); 404 on 2026-12-23, restored by 2026-12-29
+- https://tonydzi.github.io/verbatim-citation-gate/ - the docs page: two-stage diagram, known limits, and the self-styled lab attribution; gone 2026-12-23, restored by 2026-12-29 (title served 2026-12-29)
+- https://pypi.org/pypi/verbatim-citation-gate/json - the PyPI registry record: 0.3.2 through 0.3.5 published, 0.3.5 newest, its project URLs pointing at the restored repository, issue tracker, and docs site (fetched 2026-11-21, re-fetched 2026-11-24, 2026-12-07, 2026-12-23, and 2026-12-29)
+- https://hn.algolia.com/api/v1/search?query=verbatim-citation-gate&hitsPerPage=3 - the zero-thread community-footprint check (zero as of 2026-10-11, re-confirmed 2026-12-23 and 2026-12-29)

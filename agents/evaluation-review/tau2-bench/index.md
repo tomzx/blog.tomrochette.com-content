@@ -1,7 +1,7 @@
 ---
 title: "τ²-bench"
 created: 2026-11-18
-updated: 2026-12-23
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, tool-agents, voice]
 readability: 3
@@ -76,6 +76,7 @@ Not for coding-agent evaluation, and never without the simulator and prompt-vari
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the OpenAI gpt-live-1.2 voice-v2 and voice-v2-entity leaderboard submissions (PR 921) and the Google gemini-live-1 voice-v2-entity submission (PR 911); v2.0.0 still the newest release.
 
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-22 on a side-branch push with the default branch unchanged since 12-18; v2.0.0 still the newest release.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, nothing moved since the 2026-12-23 verification (the repository-level push still 2026-12-22 on a side-branch push, the default branch's latest commits still the 12-18 gpt-live-1.2 merges, PRs 921 and 911); v2.0.0 still the newest release.
 
 ## See also
 
