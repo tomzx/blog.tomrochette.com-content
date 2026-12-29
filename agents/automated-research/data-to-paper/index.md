@@ -1,7 +1,7 @@
 ---
 title: data-to-paper
 created: 2026-10-15
-updated: 2026-12-22
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-agent, traceability, open-source]
 readability: 3
@@ -72,6 +72,8 @@ Not for novelty-seeking discovery runs, which the authors themselves score as th
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch, a solo re-fetch, and the alternate text client erroring, the citation kept with the wall recorded.
 - 2026-12-22 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch with the solo text-client re-attempt erroring, the citation kept with the wall recorded.
 
+- 2026-12-29 - Rotation re-verification: status unchanged (last push still 2025-07-19, dormant, no release); every cited URL re-fetched, the NEJM AI DOI's 403 wall met again from two clients and recorded on its line.
+
 ## See also
 
 - [Agent Laboratory](../agent-laboratory/index.md) - the other academic ancestor this note sits beside in the lineage
@@ -86,5 +88,5 @@ Not for novelty-seeking discovery runs, which the authors themselves score as th
 - https://raw.githubusercontent.com/Technion-Kishony-lab/data-to-paper/main/README.md - the data-chaining description, autopilot and copilot modes, coding guardrails, and the example manuscripts (fetched 200, 2026-10-15, 2026-11-20 and 2026-12-05)
 - https://pypi.org/pypi/data-to-paper/json - package version 1.1.22 uploaded 2025-07-19, thirteen releases in the train (fetched 200, 2026-10-15, 2026-11-20 and 2026-12-05)
 - https://arxiv.org/abs/2404.17605 - the preprint abstract: the 80 to 90 percent recapitulation figure, the limited-novelty admission, and the co-piloting caveat (fetched 200, 2026-10-15, 2026-11-20 and 2026-12-05)
-- https://doi.org/10.1056/AIoa2400555 - the NEJM AI paper of record (Ifargan, Hafner, Kern, Alcalay, Kishony); the creation fetch hit its Cloudflare wall (recorded 403, 2026-10-15), lifted on 2026-11-20 when the endpoint returned 200 with the citation metadata, grounding the publication facts beside the repository's citation and the preprint (fetched 200, 2026-11-20); the 2026-12-05 re-fetch met the 403 wall again, from the batch and a solo browser request, the citation kept with the wall recorded; the 2026-12-14 re-fetch met the 403 wall again, from the batch, a solo re-fetch, and the alternate text client erroring
+- https://doi.org/10.1056/AIoa2400555 - the NEJM AI paper of record (Ifargan, Hafner, Kern, Alcalay, Kishony); the creation fetch hit its Cloudflare wall (recorded 403, 2026-10-15), lifted on 2026-11-20 when the endpoint returned 200 with the citation metadata, grounding the publication facts beside the repository's citation and the preprint (fetched 200, 2026-11-20); the 2026-12-05 re-fetch met the 403 wall again, from the batch and a solo browser request, the citation kept with the wall recorded; the 2026-12-14 re-fetch met the 403 wall again, from the batch, a solo re-fetch, and the alternate text client erroring; the 2026-12-29 rotation re-fetch met the 403 wall again, from the batch and a solo browser-UA client, the citation kept with the wall recorded
 - https://hn.algolia.com/api/v1/items/40331850 - the 139-point Show HN thread: the p-hacking critique, the paper-mill concern, and the authors' responsibility disclaimer (fetched 200, 2026-10-15, 2026-11-20 and 2026-12-05)

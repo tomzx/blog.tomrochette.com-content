@@ -1,7 +1,7 @@
 ---
 title: OpenResearch
 created: 2026-10-05
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, open-source, autoresearch, multi-agent, alphaXiv]
 readability: 3
@@ -43,6 +43,8 @@ The December 24-25 batch adds twelve unreleased commits past v0.3.0 (newest 05:2
 
 The December 26 chore commit names the two agent homes plainly (#1518, 07:53 UTC), none of it released (v0.3.0 still the latest stable); the canary tag's ref re-read still points at the December 25 head (82370cd), so the chore sits unreleased past it. The open counts restated at 101 by the repository API as of 2026-12-26 (48 issues and 53 pull requests by the search API, against 48 and 45 on December 25).
 The 2026-12-28 pushed_at carries no default-branch commit (main ends at the December 26 chore, #1518) and no push event for the move in the events feed, the branch-traffic reading; the canary ref re-read 2026-12-28 still points at the December 25 head (82370cd), the chore unreleased past it, and the open counts restated at 114 by the repository API as of 2026-12-28 (51 issues and 63 pull requests by the search API, against 48 and 53 on December 26), with v0.3.0 still the latest stable.
+
+The December 28 evening and December 29 batch (twenty-three commits, newest 07:06 UTC December 29) stops agents rewriting Git history (#1534), turns off skills orx chats cannot show (#1387), keeps long Codex chats from hanging (#1586) and chat pictures through a finished reply (#1587), keeps New Chat off a signed-out machine (#1590), reads sub-agent tab names from the chat (#1591), keeps Overleaf checks and /side sends alive (#1593), looks up Hugging Face jobs by label (#1595), keeps $$ in Kubernetes run commands (#1596), cleans container runs up on busy hosts (#1600), finishes Vercel runs on its latest SDK (#1597), detects the GitHub CLI on Windows desktop (#1598), ends Slurm runs Slurm has forgotten (#1599), stops the Windows Git install hanging (#1601), streams run source instead of storing tars (#1532), and organizes ui/src into folders (#1607), among lint and chore commits, none of it released (v0.3.0 still the latest stable); the canary tag's ref re-read points at that head (d928797), so the December 26 chore and everything since ride the channel, and the open counts restated at 126 by the repository API as of 2026-12-29 (50 issues and 76 pull requests by the search API, against 51 and 63 on December 28).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alphaXiv/OpenResearch&type=date&theme=dark&legend=top-left" />
@@ -123,6 +125,8 @@ Not for anyone who needs a supported product, a security-reviewed remote deploym
 - 2026-12-26 - Volatile re-verification: recorded the December 26 chore commit (#1518, naming the two agent homes) unreleased past v0.3.0, the canary ref re-read still at the December 25 head (82370cd), the push date moved to December 26, and the open counts restated (101 by the repository API, 48 issues and 53 pull requests by the search API, against 48 and 45 on December 25).
 
 - 2026-12-28 - Volatile re-verification: the 2026-12-28 pushed_at read as branch traffic with no commit and no push event behind it, the canary ref re-read still at the December 25 head (82370cd) with the December 26 chore unreleased past it, v0.3.0 still the latest stable, and the open counts restated (114 by the repository API, 51 issues and 63 pull requests by the search API, against 48 and 53 on December 26).
+
+- 2026-12-29 - Volatile re-verification: recorded the December 28 evening and December 29 batch of twenty-three commits (newest 07:06 UTC December 29: Git-history rewrite prevention #1534, long Codex chats kept from hanging #1586, Hugging Face jobs looked up by label #1595, forgotten Slurm runs ended #1599, the Windows Git install unhang #1601, run source streamed instead of stored tars #1532, and the ui/src reorganization #1607 among them), the canary ref re-read advanced to that head (d928797), and the open counts restated at 126 (50 issues and 76 pull requests by the search API, against 51 and 63 on December 28).
 
 ## See also
 
