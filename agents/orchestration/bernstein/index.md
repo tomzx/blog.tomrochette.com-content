@@ -1,7 +1,7 @@
 ---
 title: Bernstein
 created: 2026-10-06
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, deterministic-scheduling, policy-as-code, worktrees, audit]
 readability: 3
@@ -42,7 +42,7 @@ The governance framing puts it next to control-plane products, but its unit of w
 
 As of 2026-12-03 v4.0.3 (2026-12-02, a patch on v4.0.2 covering multi-tenant route and stream scope isolation, MCP URL path containment, and authenticated task actor binding) is the latest release, per the GitHub releases feed.
 As of 2026-12-07 the latest release is v4.0.4 (2026-12-05, a dependency patch keeping FastAPI installs inside the supported OpenTelemetry API range).
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v4.1.3 (2026-12-24) the release head past v4.1.2 and v4.1.1 (both 2026-12-19), the line having run past the v4.0.4 last recorded here (GitHub API).
+As of 2026-12-29 the repository reads pushed 2026-12-29 with main's head commit the same day, v4.1.3 (2026-12-24) still the release head on GitHub and PyPI past v4.1.2 and v4.1.1 (both 2026-12-19) (GitHub API).
 
 ## Strengths
 
@@ -90,6 +90,7 @@ Not for teams that want LLM-driven planning, a GUI-first experience, or a projec
 - 2026-12-20 - Volatile refresh: recorded v4.1.2 (2026-12-19, the self-create idempotency-key retry) past v4.1.1.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); v4.1.2 (2026-12-19) recorded as the latest release past v4.1.1, the repository pushed 2026-12-20.
 - 2026-12-25 - Volatile refresh: recorded v4.1.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v4.1.2.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-29 with v4.1.3 (2026-12-24) still the release head on GitHub and PyPI.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -95,6 +95,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; PyPI re-read at 0.2.100 (2026-12-03) over 143 releases, the default branch quiet since 2026-12-03 with the repository-level pushed timestamp moved to 2026-12-15 on side branches.
 - 2026-12-20 - Volatile refresh: recorded v0.2.101 (2026-12-17) as the release head past v0.2.100.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); v0.2.101 (2026-12-17) still the latest tag and PyPI release, the default branch quiet since 2026-12-17 with the repository pushed 2026-12-21 on side branches, no factual drift.
 
 ## See also
 

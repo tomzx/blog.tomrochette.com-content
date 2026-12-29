@@ -1,7 +1,7 @@
 ---
 title: AgentBox
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, sandboxing, docker, cloud, checkpoints]
 readability: 3
@@ -80,6 +80,7 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; npm advanced to 0.36.0 (2026-12-14) and the rolling tray-latest tag moved to AgentBox 0.5.0 (re-published 2026-12-14), both moves invisible to the released signal (a rolling tag and an npm train).
 - 2026-12-17 - Recorded the rolling tray-latest tag re-published carrying AgentBox 0.6.0 (2026-12-16) past 0.5.0 (2026-12-14).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); npm advanced to 0.38.0 (published 2026-12-16) past 0.36.0 while tray-latest still carries 0.6.0 (2026-12-16), the npm train moving beside the rolling tag.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); npm still 0.38.0 and the rolling tray-latest tag still carrying AgentBox 0.6.0 (both 2026-12-16), the repository pushed 2026-12-18, no factual drift.
 
 ## See also
 

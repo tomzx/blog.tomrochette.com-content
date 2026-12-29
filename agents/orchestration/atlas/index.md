@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -34,7 +34,7 @@ Active and growing fast: 9,601 stars in five months (as of 2026-10-15), last pus
 **The identity record moved: the repository transferred from pacifio's personal account into the tryatlas organization between the 2026-11-06 verification and this run, the old path a 301 redirect to tryatlas/atlas.**
 
 As of 2026-12-09 the release line stands at alpha-0.6.0 (2026-12-09, a readable chat permission card and arrow-key message recall, the compare link running from alpha-0.5.3), per the GitHub releases API.
-As of 2026-12-20 the repository reads pushed 2026-12-18 with main's head commit 2026-12-09 (side branches) with alpha-0.6.0 (2026-12-09) still the release head (GitHub API).
+As of 2026-12-29 the repository reads pushed 2026-12-28 (side branches, main's head commit still 2026-12-09) with alpha-0.6.0 (2026-12-09) still the release head (GitHub API).
 The section-root pass sighted the alpha-0.6.0 name on 2026-11-24 while the release list's latest was alpha-0.5.3, and the release object now carries a 2026-12-09 created date against a commit cut the same day, the rolling-tag class the AgentBox tray-latest ruling covers: the tag name dates nothing here, and release reads compare publish dates.
 
 <picture>
@@ -113,6 +113,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10, no factual drift.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through gh api; the pricing block re-read); the Team tier was cut from $29 to $9.99 per seat per month with Community and Enterprise unchanged; alpha-0.6.0 (2026-12-09) still the release head with main pushed 2026-12-18.
+- 2026-12-29 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through gh api; the pricing block re-read at Team $9.99 per seat, Community free for up to three members, Enterprise usage-metered); alpha-0.6.0 (2026-12-09) still the release head with main pushed 2026-12-09 and the repository pushed 2026-12-28 on side branches, no factual drift.
 
 ## See also
 

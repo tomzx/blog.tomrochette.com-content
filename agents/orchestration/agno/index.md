@@ -1,7 +1,7 @@
 ---
 title: Agno
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python]
 readability: 3
@@ -48,7 +48,7 @@ As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 
 The pricing page now positions the control plane as framework-agnostic, connecting to AgentOS from Agno, LangGraph, or Claude Code.
 No disclosed funding round surfaced in my search, which is unusual at this star scale and worth rechecking.
 
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v3.3.6 (2026-12-23) the release head past v3.3.5 (GitHub API).
+As of 2026-12-29 the repository reads pushed 2026-12-29 (repo-level) with main's head commit the same day, v3.3.6 (2026-12-23) still the release head on GitHub and PyPI (GitHub API).
 
 ## Strengths
 
@@ -114,6 +114,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-12-15 - Recorded the v3.3.4 release (2026-12-14).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with the Free, Pro $150 (the $30, $95, and $300 add-ons), and Enterprise tiers unchanged, the default branch pushed 2026-12-18, v3.3.4 still the latest release on GitHub and PyPI.
 - 2026-12-25 - Volatile refresh: recorded v3.3.6 (2026-12-23) as the release head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-29 with v3.3.6 (2026-12-23) still the release head on GitHub and PyPI.
 
 ## See also
 

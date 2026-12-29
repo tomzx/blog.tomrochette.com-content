@@ -1,7 +1,7 @@
 ---
 title: Open Swarm
 created: 2026-09-27
-updated: 2026-12-23
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mission-control, human-in-the-loop, worktrees]
 readability: 3
@@ -38,7 +38,7 @@ The last open-source state documented below is the AGPL-3.0 experimental line, a
 </picture>
 
 **The signal across the note's whole life is a license story in three acts: a README MIT badge over an AGPL-3.0 file (September 2026), then a proprietary declaration with the source history replaced by a build shell (October 2026). The badge was the first piece of documentation not to trust, and the pivot was the second.**
-As of 2026-12-20 the repository reads pushed 2026-12-16 with main's head commit 2026-10-03 (side branches) with v1.8.1 (2026-11-24) still the newest stable and the v1.8.2-exp prerelease line riding (GitHub API), per the GitHub releases feed.
+As of 2026-12-29 the repository reads pushed 2026-12-28 with main's head commit 2026-10-03 (side branches) with v1.8.1 (2026-11-24) still the newest stable and the v1.8.2-exp prerelease line at exp.4 (2026-12-23) (GitHub API), per the GitHub releases feed.
 
 ## Strengths
 
@@ -92,6 +92,7 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 - 2026-12-07 - Rotation depth re-read: the author's Show HN post (item 47593100) now reads [deleted] on Hacker News and the Algolia API no longer returns it, so the cost and approval rationale it grounded now rests on the Wayback Machine snapshot of 2026-04-01 (2 points) and the 2026-12-05 read; the curated directory entry and the privacy policy (effective 2026-10-03) stand.
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v1.8.1 (2026-11-24) still the latest release with the default branch pushed 2026-11-24, no factual drift..
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the readings recorded 2026-12-20 stand (repository pushed 2026-12-16 with the default branch still the 2026-10-03 shell commit, v1.8.1 (2026-11-24) still the newest stable and the v1.8.2-exp prerelease line riding), no factual drift.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-28 with the default branch still the 2026-10-03 shell commit, v1.8.1 (2026-11-24) still the newest stable, and the v1.8.2-exp prerelease line at exp.4 (2026-12-23), builds for installed copies' update checks rather than open development.
 
 ## See also
 

@@ -42,7 +42,7 @@ Trendshift carried its badge during the 2026 surge, and its HN footprint is mini
 
 As of 2026-12-03 v0.18.0 (2026-12-02) is the latest release: ended runs' files are removed after 14 days by default (`retention.days: false` turns retention off, the release's one breaking change), the home reports what it holds, item merges are recorded however a change was merged, an install can limit who starts work with a label, and the software factory pack 0.18.0 needs this version, per the GitHub releases feed.
 As of 2026-12-11 v0.19.0 (2026-12-10, Pi and ChatGPT subscriptions reaching providers as request data and Claude, Codex, and Pi running on their latest SDKs) is the latest release, per the GitHub releases feed.
-As of 2026-12-25 the repository reads pushed 2026-12-23 (repo-level) (GitHub API).
+As of 2026-12-29 the repository reads pushed 2026-12-29 with the dev default branch's head commit the same day, v0.21.0 (2026-12-28) still the release head (GitHub API).
 
 ## Strengths
 
@@ -94,6 +94,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 
 - 2026-12-29 - Volatile refresh: recorded the breaking v0.21.0 release (2026-12-28: event files under ~/.archon/events requiring `archon event move`, a plugin marketplace, crash isolation for PostgreSQL, plugins, and projects).
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the dev default branch pushed 2026-12-29 with v0.21.0 (2026-12-28) still the latest release, no factual drift past the volatile record above.
 
 ## See also
 
