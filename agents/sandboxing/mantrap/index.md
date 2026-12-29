@@ -1,7 +1,7 @@
 ---
 title: mantrap
 created: 2026-12-20
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, linux, bubblewrap, cli]
 readability: 3
@@ -26,7 +26,8 @@ Its release train sat at v1.6.1 and v1.7.0 (both 2026-10-11) until v1.7.1 shippe
 v1.7.3 followed 2026-12-24 (exec gate rules evaluating in policy order across every spelling of the binary path, closing the case where a later broad allow on the raw spelling won over an earlier specific deny on the canonical path) and v1.7.4 shipped 2026-12-25 as the newest release (net.domain gate rules matching on the canonical domain spelling, trailing dot stripped, lowercased, IDNA-encoded, the same normalization the proxy allowlist applies, closing the case where a denied domain stayed reachable as secret.example.com. or under its unicode spelling), with the repository pushed 2026-12-25.
 v1.7.5 followed 2026-12-26 (plain-HTTP egress restricted to port 80 or an explicit allow_ports) and v1.7.6 shipped 2026-12-27 as the newest release (exec gate rules matching against the sandbox PATH and working directory).
 v1.7.7 shipped 2026-12-28 07:13 UTC as the newest release (mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow, closing the case where either overrode what the sandbox manages), with the repository pushed 2026-12-28.
-PyPI carries mantrap 1.7.7 (uploaded 2026-12-28 07:14 UTC) requiring Python 3.10 or newer.
+v1.7.8 shipped 2026-12-29 07:02 UTC as the newest release (audit --verify cross-checking the tip sentinel, so a truncated or deleted audit log fails verification instead of reporting the surviving chain as intact), with the repository pushed 2026-12-29.
+PyPI carries mantrap 1.7.8 (uploaded 2026-12-29 07:03 UTC) requiring Python 3.10 or newer.
 I found no Hacker News story mentioning the tool when I searched this run, so every claim about its behavior rests on the project's own README.
 
 <picture>
@@ -69,6 +70,8 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 - 2026-12-25 - Volatile refresh: recorded v1.7.3 (2026-12-24, exec gate rules evaluating in policy order across every spelling of the binary path, closing the case where a later broad allow on the raw spelling won over an earlier specific deny on the canonical path) and v1.7.4 (2026-12-25, the newest release: net.domain gate rules matching on the canonical domain spelling, trailing dot stripped, lowercased, IDNA-encoded, the same normalization the proxy allowlist applies, closing the case where a denied domain stayed reachable as secret.example.com. or under its unicode spelling), the newest release moving v1.7.2 -> v1.7.4, with the repository pushed 2026-12-25.
 - 2026-12-27 - Volatile refresh: recorded v1.7.5 (2026-12-26 15:51 UTC, plain-HTTP egress restricted to port 80 or an explicit allow_ports) and v1.7.6 (2026-12-27 07:19 UTC, the newest release: exec gate rules matching against the sandbox PATH and working directory), the newest release moving v1.7.4 -> v1.7.6, PyPI carrying mantrap 1.7.6 (uploaded 2026-12-27 07:20 UTC), with the repository pushed 2026-12-27.
 - 2026-12-28 - Volatile refresh: recorded v1.7.7 (2026-12-28 07:13 UTC, the newest release: mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow), the newest release moving v1.7.6 -> v1.7.7, PyPI carrying mantrap 1.7.7 (uploaded 2026-12-28 07:14 UTC), open issues at 0, with the repository pushed 2026-12-28.
+
+- 2026-12-29 - Volatile refresh: recorded v1.7.8 (2026-12-29 07:02 UTC, the newest release: audit --verify cross-checking the tip sentinel, a truncated or deleted audit log failing verification instead of reporting the surviving chain as intact), the newest release moving v1.7.7 -> v1.7.8, PyPI carrying mantrap 1.7.8 (uploaded 07:03 UTC) requiring Python 3.10 or newer, with the repository pushed 2026-12-29.
 
 ## See also
 

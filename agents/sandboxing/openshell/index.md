@@ -1,7 +1,7 @@
 ---
 title: OpenShell
 created: 2026-08-30
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, nvidia, open-source]
 readability: 3
@@ -137,6 +137,8 @@ Not for production-critical paths this quarter, or shops that cannot run Docker 
 - 2026-12-25 - Volatile refresh: the v0.1.15 pre-train advanced with the pre.2 and pre.3 tags cut beside it (no release objects, v0.1.14 still the newest release) and main ran on through 2026-12-25 (the supervisor raising its soft open-file limit at startup, the OCSF event builder sharing its fields with the unused event fields removed, and the CLI waiting for sandbox readiness before exec during supervisor takeover), with the repository pushed 2026-12-25.
 - 2026-12-27 - Volatile refresh: the v0.1.15 pre-train extended with the pre.4 tag (cut 2026-12-25 07:41 UTC on the supervisor-takeover readiness commit, no release objects, v0.1.14 still the newest release) and main ran on through 2026-12-26 (Kubernetes reporting the workload Pod's terminal reason in the Ready condition, dollar signs passed through to the main process, and the CLI labeling a false Ready condition as Not ready in sandbox get), with the repository pushed 2026-12-26.
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (the default install pinned to v0.1.12), the pre train still ending at pre.4 with no release objects, v0.1.14 still the newest release, open issues and PRs moving from 932 to 894 by the repository API (638 issues only by the search API), with the repository pushed 2026-12-28.
+
+- 2026-12-29 - Volatile refresh: the v0.1.15 pre-train extended with the pre.5 tag (cut 2026-12-28 12:21 UTC, carrying the supervisor requiring upstream TLS for L4 HTTP credentials and the z3 0.25.1 update for RUSTSEC-2026-0725, no release objects, v0.1.14 still the newest release) and main ran on through 2026-12-29 (external TCP connect identity work moved off the broker thread), with the repository pushed 2026-12-29.
 
 ## See also
 

@@ -45,6 +45,7 @@ Where agent isolation should live: the workstation, the cluster, the wrapper, th
 - [Riza](riza/index.md) - the WASM-isolate code-execution API from the sqlc authors, its hosted surface carrying a 2025 shutdown banner while the pricing page stayed live.
 - [Sandstorm](sandstorm/index.md) - DeepLethe's fleet-scale sandbox lifecycle manager, pausing idle gVisor containers and Firecracker microVMs to disk and restoring them on demand, v0.6.0 (November 2026) making gVisor the default backend.
 - [Uno](uno/index.md) - the hosted Firecracker microVM service with keyless air-gapped Instant VMs and persistent memory-kept cloud computers, effectively no community footprint yet.
+- [Virtax](virtax/index.md) - the source-available KVM microVM platform from boxd with orchestration, storage, and networking under one API and a PolyForm Noncommercial core with a small-company exception.
 - [Yolobox](yolobox/index.md) - the container wrapper that gives coding agents full sudo inside while the home directory stays unmounted, accidents fenced and attackers out of scope by its own docs.
 
 Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandboxing-feature-matrix/index.md).
@@ -86,3 +87,4 @@ Its members are compared on shared rows in the [Sandboxing Feature Matrix](sandb
 - 2026-12-26 - Added Uno.
 - 2026-12-27 - Added Panes.
 - 2026-12-27 - Added Quiet Robot Sandboxes.
+- 2026-12-29 - Added Virtax.

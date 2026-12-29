@@ -1,7 +1,7 @@
 ---
 title: Landrun
 created: 2026-10-09
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, landlock, linux, open-source]
 readability: 3
@@ -85,6 +85,8 @@ Not as an agent boundary by itself: no egress policy, no audit trail, no profile
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, and 0 open issues, so the resumed-train reading stands.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, 0 open issues, and the Compared-to and See-also Fence entries updated for the parent's revival train reaching v0.1.70 (2026-12-12).
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); main's v0.2.1 work recorded unreleased (`--accept-unenforced` silencing the known unenforced-restriction warnings, `--env` values keeping their commas, the 0.2.1 version bump) with no v0.2.1 tag or release object, v0.2.0 still the newest release, 0 open issues, with the repository pushed 2026-12-23.
+
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the README, the v0.2.0 release record, and the critical zoup.org piece); the GitHub API citations re-checked through the authenticated API (v0.2.0 of 2026-11-21 still the newest release, pushed 2026-12-23), with the recorded reading unchanged.
 
 ## See also
 

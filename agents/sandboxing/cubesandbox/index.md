@@ -1,7 +1,7 @@
 ---
 title: CubeSandbox
 created: 2026-09-16
-updated: 2026-12-28
+updated: 2026-12-29
 readability: 3
 audience_notes: >
   Engineers comparing self-hosted alternatives to hosted sandbox APIs, who need to serve untrusted agent code at density on their own fleet.
@@ -123,6 +123,8 @@ Not for macOS or workstation use, and not for anyone who needs independently ver
 - 2026-12-25 - Volatile refresh: main ran on through 2026-12-24 past v0.9.1 (the Cubestor prealloc ramp-up, reflink meta-band, and remap-sync optimization, cubeapi accepting E2B's cpuCount and memoryMB on sandbox create, and two cubelet probe fixes isolating internal probe traffic from sandbox idle activity and closing readiness-probe connections so auto-pause lands on time), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-24.
 - 2026-12-27 - Volatile refresh: main ran on through 2026-12-26 past v0.9.1 (Cubestor fixes preserving unknown header flags and unifying overlay metadata checks, image import/export concurrency races closed, and cubestord auto-deriving its worker thread count), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-26.
 - 2026-12-28 - Volatile refresh: the batch ran on through 2026-12-28 (the OnFailure default restart policy with the liveness probe decoupled, cubeapi's refresh-duration and list-filter additions, architecture-selected one-click bundles, Cubestor io-queue unification with nanosecond token-bucket scaling and shared-read image-lock release, the cubemaster snapshot-delete deadlock fix, the Python SDK readiness-deadline, write_files-progress, unknown-key, and NDJSON-splitting fixes, templatecenter continuing builds past layer-cache write errors, and the production deployment selection guide), v0.9.1 still the newest versioned release, open issues and PRs moving from 243 to 254 (110 issues only by the search API), with the repository pushed 2026-12-28.
+
+- 2026-12-29 - Volatile refresh: the batch ran on through 2026-12-29 (Cubestor hardening the overlay data plane's locking, CRC reconciliation, and metadata error handling, the Go SDK preserving data and chart in RunCode results, and third-party volume plugins registered through Helm values), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-29.
 
 ## See also
 
