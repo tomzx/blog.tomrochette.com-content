@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -32,6 +32,7 @@ As of 2026-12-15 the package lines have moved past it, checkpoint==4.4.0 and che
   As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
 As of 2026-12-19 the core line has moved to 1.3.5 (2026-12-18) past 1.3.4, with the prebuilt package at prebuilt==1.2.0 (2026-12-18), per the GitHub releases feed.
 As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with 1.3.5 (2026-12-18) still the core-line head and prebuilt==1.2.0 (2026-12-18) beside it (GitHub API), per the GitHub releases feed.
+As of 2026-12-29 the core line still stands at 1.3.6 (2026-12-22) with checkpoint==4.4.2 (2026-12-22) and prebuilt==1.2.0 (2026-12-18) beside it, and the releases list's newest tag, checkpointpostgres==3.3.1 (2026-12-29), opens a checkpointpostgres package line, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />
@@ -117,6 +118,8 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-17 - Recorded core 1.3.4 (2026-12-16) past 1.3.3 and the checkpoint package at checkpoint==4.4.1 (2026-12-16).
 - 2026-12-23 - Volatile refresh: recorded the core line at 1.3.6 and the checkpoint package at checkpoint==4.4.2 (both 2026-12-22).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the npm last-week endpoint re-read at 4,811,350 downloads for the week ending 2026-12-27 and the push refreshed to 2026-12-27 (repo-level), with 1.3.6 still the latest release and PyPI matching.
+- 2026-12-29 - Volatile refresh: recorded the checkpointpostgres package line opening at checkpointpostgres==3.3.1 (2026-12-29).
+
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

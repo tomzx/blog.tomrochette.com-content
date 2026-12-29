@@ -1,7 +1,7 @@
 ---
 title: Paseo
 created: 2026-08-30
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, parallel-agents, mobile, open-source]
 readability: 3
@@ -38,6 +38,7 @@ As of 2026-12-20 the stable line stands at v0.22.1 (2026-12-19) past v0.22.0, th
 As of 2026-12-22 the latest stable is v0.22.3 (2026-12-22), the nightly line riding, per the GitHub releases feed.
 As of 2026-12-23 the release line stands at v0.22.4 (2026-12-23) past v0.22.3, per the GitHub releases feed.
 
+As of 2026-12-29 the stable line stands at v0.23.0 (2026-12-28) past v0.22.4 (2026-12-23), the nightly line riding at v0.23.1-nightly.20261228.2 (2026-12-28), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=getpaseo/paseo&type=date&legend=top-left" />
@@ -145,6 +146,8 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-22 - Volatile refresh: recorded the stable line at v0.22.3 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the release line at v0.22.4 (2026-12-23).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+
+- 2026-12-29 - Volatile refresh: recorded the stable line moving to v0.23.0 (2026-12-28) with the nightly line riding.
 
 ## See also
 

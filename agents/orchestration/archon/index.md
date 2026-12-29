@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -30,6 +30,7 @@ Two releases then followed the quiet stretch: v0.15.0 (2026-11-25, runs belongin
 
 As of 2026-12-19 the latest release is v0.20.2 (2026-12-19, a patch on the 0.20 line: `archon chat` exits 1 when its message fails, commands work from the home directory again, scheduled runs work on Windows, and a reply cut off at the output limit can no longer pass as a node's structured output) after v0.20.1 (2026-12-18, the first 0.20 release with working binaries: v0.20.0 was tagged but its release build failed, so it shipped none), per the GitHub releases feed.
 
+As of 2026-12-29 the line stands at v0.21.0 (2026-12-28, a breaking release: event sources and bindings became their own files under `~/.archon/events` and no label or webhook starts work until `archon event move` runs, a plugin marketplace arrived, events apply without a restart, and Archon keeps running when PostgreSQL, a plugin, or one project fails) past v0.20.2 (2026-12-19), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&legend=top-left" />
@@ -91,6 +92,8 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.19.0 as recorded above still the release head, the repository pushed 2026-12-11.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; v0.20.2 (2026-12-19) still the latest release, the dev default branch pushed 2026-12-19 (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
+
+- 2026-12-29 - Volatile refresh: recorded the breaking v0.21.0 release (2026-12-28: event files under ~/.archon/events requiring `archon event move`, a plugin marketplace, crash isolation for PostgreSQL, plugins, and projects).
 
 ## See also
 

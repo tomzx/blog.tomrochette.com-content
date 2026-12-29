@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -43,6 +43,7 @@ As of 2026-12-20 the train stands at v1.4.316 (2026-12-20), with the default bra
 As of 2026-12-22 the train stands at v1.4.318 (2026-12-22), per the GitHub releases feed.
 As of 2026-12-23 the train stands at v1.4.320 (2026-12-23) past v1.4.318 and v1.4.319, per the GitHub releases feed.
 
+As of 2026-12-29 the train stands at v1.4.326 (2026-12-28) past the v1.4.320 recorded here, with v1.4.324 (2026-12-27) beside the head, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stablyai/orca&type=date&legend=top-left" />
@@ -141,6 +142,8 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-25 - Volatile refresh: recorded v1.4.322 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v1.4.323 (2026-12-25) as the release head (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v1.4.324 (2026-12-27) as the release head (GitHub API).
+
+- 2026-12-29 - Volatile refresh: recorded the train moving to v1.4.326 (2026-12-28).
 
 ## See also
 

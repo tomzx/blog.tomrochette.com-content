@@ -1,7 +1,7 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
@@ -48,6 +48,7 @@ As of 2026-12-20 the gui line stands at gui-v213 (2026-12-20) past gui-v211 and 
 As of 2026-12-22 the gui line stands at gui-v216 (2026-12-21) and core at core-v0.1.173 (2026-12-21), per the GitHub releases feed.
 As of 2026-12-23 the gui line stands at gui-v217 (2026-12-22) and the core line at core-v0.1.174 (2026-12-22), per the GitHub releases feed.
 
+As of 2026-12-29 the gui line stands at gui-v226 (2026-12-28) and the core line at core-v0.1.183 (2026-12-28), the two trains having run past the gui-v217 and core-v0.1.174 pair recorded here through gui-v225 and core-v0.1.182 (both 2026-12-27), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
@@ -139,6 +140,8 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-25 - Volatile refresh: recorded gui-v221 (2026-12-25) with core at core-v0.1.178 (2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded gui-v222 (2026-12-25) as the gui head with core still at core-v0.1.178 (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded gui-v225 (2026-12-27) as the gui head with core at core-v0.1.182 (GitHub releases feed).
+
+- 2026-12-29 - Volatile refresh: recorded the gui and core trains moving to gui-v226 and core-v0.1.183 (both 2026-12-28).
 
 ## See also
 

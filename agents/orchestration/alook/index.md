@@ -1,7 +1,7 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-20 the line stands at v0.1.107 (2026-12-19), having run past the v
 As of 2026-12-22 the latest release is v0.1.110 (2026-12-21), per the GitHub releases feed.
 As of 2026-12-23 the line stands at v0.1.113 (2026-12-22) past v0.1.110 through v0.1.112, per the GitHub releases feed.
 
+As of 2026-12-29 the line stands at v26.12.2804 (2026-12-28) past v26.12.2802 (2026-12-28), the versioning having renumbered from the 0.1.x semver line, which ran past the v0.1.113 recorded here through v0.1.127 (2026-12-27) with a daemon-v0.1.x line riding it, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
@@ -113,6 +114,8 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-25 - Volatile refresh: recorded v0.1.119 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.1.113.
 - 2026-12-26 - Volatile refresh: recorded v0.1.123 (2026-12-25) as the train head past v0.1.121, both cuts published the same day (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.1.127 (2026-12-27) as the train head (GitHub releases feed).
+
+- 2026-12-29 - Volatile refresh: recorded the renumber to calendar versioning: the line moved from v0.1.127 (2026-12-27) to v26.12.2804 (2026-12-28) with the daemon train riding both readings.
 
 ## See also
 
