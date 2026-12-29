@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 272 open issues and pull requests (181 of them issues) with the last push on 2026-12-28 as of 2026-12-28, v1.0.12 (2026-12-22) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 269 open issues and pull requests (183 of them issues) with the last push on 2026-12-29 as of 2026-12-29, v1.0.12 (2026-12-22) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -110,6 +110,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-20 - Refreshed the open issue count and the last push date (v1.0.11 still the latest release).
 - 2026-12-23 - Recorded v1.0.12 (2026-12-22: the Get started checklist on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts), with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repo and README, the pricing page, the about page, the launch thread, the Cowork product page, and the Cowork help-center article), v1.0.12 (2026-12-22) confirmed still the latest release, the README's local-model list (vLLM, Ollama, and LM Studio) intact, the paid tiers confirmed unchanged in the page source (Plus $19.99/month and Pro $99.99/month, the 7-day trials still shown) now led by a $0-today promotional framing, and the Cowork product page's banner re-read as "Cowork is now part of Claude" with the Compared-to line and the reference re-dated, with the open issue count and the last push date refreshed.
+- 2026-12-29 - Refreshed the open issue count and the last push date (v1.0.12 still the latest release).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Each agent group gets its own container, workspace, memory, and mounts; Slack pr
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-26 with 1,091 open issues and pull requests (356 of them issues) as of 2026-12-28, the last push on 2026-12-28.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-28 with 1,091 open issues and pull requests (355 of them issues) as of 2026-12-29, the last push on 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -33,7 +33,7 @@ Active and independently credible.
 </picture>
 
 The [533-point launch thread](https://news.ycombinator.com/item?id=46850205) pitched it as "Clawdbot in 500 lines of TS with Apple container isolation", followed by a 169-point thread on the move from Apple Containers to Docker and a 112-point thread on adopting the OneCLI Agent Vault.
-The versioning moved to calendar dates: v2.4.0 (2026-09-23) was the last of the 2.x line, 2026.10.0 published on 2026-10-09 after two release candidates (rc.1 on 2026-10-04, rc.2 on 2026-10-05), the next line opened as v2026.10.1-rc.1 on 2026-10-20 with rc.2 following on 2026-10-22, and on 2026-11-09 v2026.11.0-beta.1 opened the November line that takes 2026.10.1's place (that line never publishes stable, its two release candidates stay published with everything they brought folded into the beta), with v2026.11.0-beta.2 following on 2026-11-12 and v2026.11.0-beta.3 following on 2026-11-14, the beta channel tracking v2026.11.0 and stable staying on 2026.10.0 until it publishes, with v2026.11.0-beta.4 following on 2026-11-16 and v2026.11.0-rc.1 after it on 2026-11-17, the November line's first release candidate, the build expected to ship as stable unless testing finds a problem, so no more betas come before it publishes, the candidate line advancing through v2026.11.0-rc.2 on 2026-11-18 to v2026.11.0-rc.3 on 2026-11-19 (since rc.2, Linux setup enables systemd lingering without a polkit prompt and setup shows the provider image rebuild), and the line publishing stable as v2026.11.0 on 2026-11-20, ending the 2026.10.0 hold, with `/update-nanoclaw` following published releases instead of the tip of main.
+The versioning moved to calendar dates: v2.4.0 (2026-09-23) was the last of the 2.x line, 2026.10.0 published on 2026-10-09 after two release candidates (rc.1 on 2026-10-04, rc.2 on 2026-10-05), the next line opened as v2026.10.1-rc.1 on 2026-10-20 with rc.2 following on 2026-10-22, and on 2026-11-09 v2026.11.0-beta.1 opened the November line that takes 2026.10.1's place (that line never publishes stable, its two release candidates stay published with everything they brought folded into the beta), with v2026.11.0-beta.2 following on 2026-11-12 and v2026.11.0-beta.3 following on 2026-11-14, the beta channel tracking v2026.11.0 and stable staying on 2026.10.0 until it publishes, with v2026.11.0-beta.4 following on 2026-11-16 and v2026.11.0-rc.1 after it on 2026-11-17, the November line's first release candidate, the build expected to ship as stable unless testing finds a problem, so no more betas come before it publishes, the candidate line advancing through v2026.11.0-rc.2 on 2026-11-18 to v2026.11.0-rc.3 on 2026-11-19 (since rc.2, Linux setup enables systemd lingering without a polkit prompt and setup shows the provider image rebuild), and the line publishing stable as v2026.11.0 on 2026-11-20, ending the 2026.10.0 hold, with `/update-nanoclaw` following published releases instead of the tip of main. The v2026.12.0 line opened as v2026.12.0-beta.1 on 2026-12-23, with stable still on v2026.11.0.
 The stable's headline changes are trust moves: each agent group gets only the keys you give it (OneCLI moves to 1.45, and its database gains its own password, which the notes say closes a critical security hole), agents can create other agents from templates, Cursor joins as an agent provider, and eight changes need action from some installs.
 The family is real: microclaw (734 stars) describes itself as inspired by NanoClaw, and the prompt-security clawsec suite explicitly covers it.
 
@@ -97,6 +97,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-12-20 - Refreshed the open issue count and the last push date; the default branch's last commit moved to 2026-12-19 (v2026.11.0 still the latest release).
 - 2026-12-23 - Refreshed the open issue count and the last push date (the default branch's last commit still 2026-12-22, v2026.11.0 still the latest release).
 - 2026-12-28 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-26, v2026.11.0 still the latest release).
+- 2026-12-29 - Recorded the v2026.12.0 line opening as v2026.12.0-beta.1 (2026-12-23, stable still on v2026.11.0), and refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-28).
 
 ## See also
 
