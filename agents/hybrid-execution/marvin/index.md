@@ -1,7 +1,7 @@
 ---
 title: Marvin
 created: 2026-10-15
-updated: 2026-12-23
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, pydantic, validation, agents]
 readability: 3
@@ -23,7 +23,7 @@ Under the model layer it is Pydantic AI all the way: the README states Marvin na
 
 ## Status
 
-Active on a resumed train: 6,204 stars as of 2026-10-15, 436 forks and 172 open issues on the repository endpoint, which counts pull requests too, as of 2026-12-23, created 2023-03-10, pushed 2026-12-15 on branch activity with the default branch head still the 2026-12-10 turbopuffer dependency bump (#1481, one commit past the v3.3.2 release day's #1464) and v3.3.2 the latest release (GitHub API, as of 2026-12-23).
+Active on a resumed train: 6,204 stars as of 2026-10-15, 437 forks and 179 open issues on the repository endpoint, which counts pull requests too, as of 2026-12-29, created 2023-03-10, pushed 2026-12-23 on branch activity with the default branch head still the 2026-12-10 turbopuffer dependency bump (#1481, one commit past the v3.3.2 release day's #1464) and v3.3.2 the latest release (GitHub API, as of 2026-12-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&theme=dark&legend=top-left" />
@@ -84,6 +84,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 - 2026-12-12 - Volatile re-verification after the pushed-date move to 2026-12-10: one default-branch commit past the v3.3.2 release-day head, a turbopuffer dependency bump to 3.2.2 (#1481, 2026-12-10), with v3.3.2 still the latest release; forks re-read at 433 and open issues at 170 on the repository endpoint, which counts pull requests too.
 - 2026-12-16 - Volatile re-verification after the pushed-date move to 2026-12-15: branch activity, the default branch head still the 2026-12-10 turbopuffer bump (#1481), with v3.3.2 still the latest release; forks re-read at 434 and open issues at 171 on the repository endpoint, which counts pull requests too.
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository still pushed 2026-12-15 with no default-branch commit past the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 436 and open issues at 172 on the repository endpoint, which counts pull requests too; nothing else changed.
+- 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository pushed 2026-12-23 on branch activity with the default branch head still the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 437 and open issues at 179 on the repository endpoint, which counts pull requests too; nothing else changed.
 
 ## See also
 
@@ -95,7 +96,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 
 ## References
 
-- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, 6,204 stars, 434 forks, 171 open issues on the repository endpoint, pushed 2026-12-15 on branch activity with the default branch head still the 2026-12-10 turbopuffer bump (#1481) past the v3.3.2 release day's #1464 commit, described as "an ambient intelligence library" (GitHub API, as of 2026-12-23; 434 forks and 171 open issues on 2026-12-16, 433 and 170 on 2026-12-12, 430 and 168 on 2026-12-05)
+- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, 6,204 stars, 434 forks, 171 open issues on the repository endpoint, pushed 2026-12-15 on branch activity with the default branch head still the 2026-12-10 turbopuffer bump (#1481) past the v3.3.2 release day's #1464 commit, described as "an ambient intelligence library" (GitHub API, as of 2026-12-23; 434 forks and 171 open issues on 2026-12-16, 433 and 170 on 2026-12-12, 430 and 168 on 2026-12-05; re-fetched 2026-12-29 with the pushed date at 2026-12-23 on branch activity, the head still #1481, 437 forks and 179 open issues)
 - https://raw.githubusercontent.com/PrefectHQ/marvin/main/README.md - the four structured-output utilities (cast, extract, classify, and generate), the task-agent-thread layer, and the Pydantic AI model support (re-fetched 2026-12-05; the ControlFlow lineage this line once credited to the README is no longer in it, the archived parent staying on its own reference)
 - https://pypi.org/pypi/marvin/json - the published package, 3.3.2 (3.3.1 published 2026-11-29 and 3.3.2 on 2026-12-01; fetched 2026-12-05)
 - https://api.github.com/repos/PrefectHQ/marvin/releases - v3.2.5 through v3.2.7, 2026-01-06 through 2026-03-04, then v3.2.8 through v3.2.10 all published 2026-10-27, v3.3.0 published 2026-11-20, v3.3.1 on 2026-11-29, and v3.3.2 on 2026-12-01 (fetched 2026-12-04)
