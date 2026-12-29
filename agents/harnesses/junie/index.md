@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -118,6 +118,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-22 - Recorded the installer train reaching 4414.1 (published December 22) past the recorded 4390.1, with 4402.1, 4403.1, 4406.1, 4409.1, and 4410.1 (all published December 21) between and the 4327.10 and 4327.11 backports (December 21) riding the old 4327 train, fifteen commits across the 4390.1...4414.1 compare, bodies still empty, against the GitHub releases API and the compare endpoint.
 - 2026-12-23 - Recorded the installer train reaching 4428.1 (published December 22) past the recorded 4414.1, with 4415.1, 4416.1, 4418.1, 4419.1, 4422.1, 4424.1, and 4426.1 (all published December 22) between and 4417.1 absent from the feed, bodies still empty, sixteen commits across the 4414.1...4428.1 compare, against the GitHub releases API and the compare endpoint.
 - 2026-12-25 - Recorded the installer train reaching 4433.1 (published December 23) past the recorded 4428.1, with 4429.1 and 4430.1 (both published December 23) between, and the 4327.12 and 4327.13 backports (both published December 23) riding the old 4327 train, against the GitHub releases API.
+- 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the three blog posts, which answered 202 to the plain fetcher this run and were re-confirmed present on the blog's RSS feed): 4433.1 (published December 23) still the newest installer tag with the 4327 backport train unmoved, and the JetBrains AI store page re-read at AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing, against the GitHub API and the fetched pages.
 
 ## See also
 

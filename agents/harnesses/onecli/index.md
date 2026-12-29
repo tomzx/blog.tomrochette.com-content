@@ -1,7 +1,7 @@
 ---
 title: OneCLI
 created: 2026-08-30
-updated: 2026-12-25
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, security, sandboxing, teams]
 readability: 3
@@ -114,6 +114,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-18 - Rotation re-verification, re-fetching every cited reference (all live; the light chart variant answered 403 while the dark variant answered 200 the same minute, transient): v3.4.0 (published December 13) still the newest release with the repository pushed 2026-12-14 (GitHub API), the three HN threads still at 88, 161, and 110 points, open issues re-read 124 (as of 2026-12-18), and the pricing page's Pro plan now reading 250,000 monthly credits against the 500,000 recorded through 2026-12-10, the $90 price and the other tiers unchanged, with the matching Price history row appended and the releases reference annotation swept to v3.4.0, against the GitHub API and the live pricing page.
 - 2026-12-22 - Recorded the v3.5.0 release (published December 21): agent sign-up, secret manager keys, Claude key failover, and git and gh through the gateway (#700), with the repository pushed 2026-12-21 (GitHub API) and the releases reference annotation swept to v3.5.0, against the GitHub releases API.
 - 2026-12-25 - Recorded the v3.5.1 release (published December 23, a fix cut stamping the actual ChatGPT account id into the Codex auth stub, #578), with the repository pushed 2026-12-24 (GitHub API) and the releases reference annotation swept to v3.5.1, against the GitHub releases API.
+- 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live; the three HN threads re-read at 88, 161, and 110 points): v3.5.1 (published December 23) still the newest release with the repository pushed 2026-12-24 (GitHub API), and the pricing ladder re-read unchanged on the live page (Free $0 with 5,000 credits, Developer $20 with 50,000, Pro $90 with 250,000), against the GitHub API and the fetched pages.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: "Kimi Code"
 created: 2026-09-05
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, cli, coding-agent, moonshot, byok]
 readability: 3
@@ -195,6 +195,7 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-26 - Extended the canary burst into December 25: the desktop canary line through kimi-code-desktop@1.9.0-canary.20261225211823-be117e0 (four canary tags since December 24) with the npm canary head unmoved at 2.12.0-canary.20261224025742-024c2ec, npm latest still 2.11.0 and desktop stable still 1.8.0 (both December 23); refreshed the pushed date to 2026-12-26 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-27 - Recorded the npm train reaching @moonshot-ai/kimi-code@2.11.1 and the desktop train reaching kimi-code-desktop@1.8.1 (both published December 27, one prompt-optimization patch changeset, #7334, riding both trains), with the desktop 1.9.0 canary line continuing into December 27 and npm's canary head unmoved at 2.12.0-canary.20261224025742-024c2ec; swept the npm and desktop chain heads from 2.11.0 and 1.8.0 and refreshed the pushed date to 2026-12-27 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-28 - Extended the canary burst into December 28: both heads moved to the fb475a2 build (the desktop line through kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2 and the npm line through 2.12.0-canary.20261228020153-fb475a2), npm latest still 2.11.1 and desktop stable still 1.8.1 (both December 27), and the pushed date refreshed to 2026-12-28 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
+- 2026-12-29 - Extended the canary burst into December 29: both heads moved to the ad911e3 build (the desktop line through kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3 and the npm line through 2.12.0-canary.20261229020126-ad911e3), npm latest still 2.11.1 and desktop stable still 1.8.1 (both December 27), and the pushed date refreshed to 2026-12-29 (GitHub API), against the GitHub releases API.
 
 ## See also
 
