@@ -1,7 +1,7 @@
 ---
 title: CCPM
 created: 2026-10-23
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, github-issues, worktrees, multi-agent, spec-driven, open-source]
 readability: 3
@@ -23,7 +23,7 @@ It came out of Automaze, Ran Aroussi's CTO-as-a-service consultancy, as the open
 ## Status
 
 Active and used in the vendor's own practice, mid-scale for this category.
-As of 2026-12-27: 8,414 stars (as of 2026-10-23), 839 forks, 3 open issues and pull requests, created 2025-08-18, pushed 2026-11-04, MIT-licensed, with no tagged releases, development moving on branches (main, v1, rc).
+As of 2026-12-29: 8,414 stars (as of 2026-10-23), 839 forks, 4 open issues and pull requests, created 2025-08-18, pushed 2026-11-04, MIT-licensed, with no tagged releases, development moving on branches (main, v1, rc).
 The 2026-11-04 push ended the quiet stretch that ran from 2026-10-19: a fix syncing issue bodies, dependency checks, task globs, and validate exit codes (#1031), beside README updates adding a Neon database guide and its `neon-branch.sh` helper script; no push has landed since.
 
 <picture>
@@ -93,6 +93,7 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 
 - 2026-12-22 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no release published, and counts refreshed (2 open issues and pull requests).
 - 2026-12-27 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (3 open issues and pull requests).
+- 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (4 open issues and pull requests).
 
 ## See also
 
@@ -107,7 +108,7 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 - https://github.com/automazeio/ccpm - repository, MIT license, stars baseline, and push activity as of 2026-11-13
 - https://raw.githubusercontent.com/automazeio/ccpm/main/README.md - the workflow, parallel streams, proven-results claims, and the agent-skill rewrite (re-fetched 2026-12-14)
 - https://raw.githubusercontent.com/automazeio/ccpm/main/skill/ccpm/SKILL.md - the skill entry point: the five phases, the script-first rule, and the harness list (re-fetched 2026-12-14)
-- https://api.github.com/repos/automazeio/ccpm - stars, forks, dates, and license as of 2026-12-18
+- https://api.github.com/repos/automazeio/ccpm - stars, forks, dates, and license as of 2026-12-29
 - https://news.ycombinator.com/item?id=44960594 - the 175-point, 112-comment Show HN launch thread (2025-08-20), re-fetched 2026-11-13
 - https://hn.algolia.com/api/v1/items/44960594 - the launch thread's comment tree, the supervision and review skepticism, re-fetched 2026-11-13
 - https://finance.biggo.com/news/202508201915_Claude_Code_PM_Parallel_AI_Development_Questioned - the critical read of the parallel-execution claims, re-fetched 2026-11-13
