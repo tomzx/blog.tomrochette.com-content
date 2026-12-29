@@ -1,7 +1,7 @@
 ---
 title: Cordum
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, safety-kernel, approvals, claude-code, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ Enterprise features (SSO, SCIM, advanced RBAC, SIEM export, legal hold) ship in 
 
 ## Status
 
-Active and young: 509 stars and 34 forks as of 2026-10-10, with 23 open issues and pull requests (13 issues and 10 pull requests by the search API) as of 2026-12-28, the same counts as 2026-12-23, and the latest default-branch push on 2026-12-19 (the vite 8.4.4 dev-dependency bump in the TypeScript SDK, #622, after the 2026-12-01 integration/next batch 11), with the 2026-12-16 and 2026-12-22 repository pushes off it (after the 2026-12-15 off-branch push and the 2026-12-09 off-branch push with the integration/next branch gone, its compare answering Not Found), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.19.0 (2026-11-29, published to PyPI and npm the same day after four months at 2.17.0).
+Active and young: 509 stars and 34 forks as of 2026-10-10, with 23 open issues and pull requests (13 issues and 10 pull requests by the search API) as of 2026-12-29, the same counts as 2026-12-28 and 2026-12-23, and the latest default-branch push on 2026-12-19 (the vite 8.4.4 dev-dependency bump in the TypeScript SDK, #622, after the 2026-12-01 integration/next batch 11), with the 2026-12-16 and 2026-12-22 repository pushes off it (after the 2026-12-15 off-branch push and the 2026-12-09 off-branch push with the integration/next branch gone, its compare answering Not Found), created 2026-01-11, latest tagged release v1.3.2 (2026-11-26, a security patch cut from the release/1.3 branch), with the CAP SDKs versioned separately at 2.19.0 (2026-11-29, published to PyPI and npm the same day after four months at 2.17.0).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cordum-io/cordum&type=date&theme=dark&legend=top-left" />
@@ -88,6 +88,7 @@ Not for OSI-only shops, and not for anyone who needs an adopted project with ind
 - 2026-12-12 - Full rotation re-verification: every cited URL re-fetched and live, with the three cordum.io pages serving again after the 2026-11-27 refusal and their facts re-read unchanged (the Community and Team tier caps identical, CordClaw still marking control-plane recording as in progress with result gating on the roadmap); the CAP SDKs moved to 2.19.0 on PyPI and npm (both 2026-11-29) after four months at 2.17.0; no release past v1.3.2 and the default branch unchanged since 2026-12-01; the open counters unchanged at 19 issues and pull requests, 13 of them issues (re-read 2026-12-12).
 - 2026-12-17 - No release past v1.3.2; the default branch unchanged since the 2026-12-01 integration/next batch 11 commit (#609) with the repository pushed 2026-12-16 off it; the CAP SDK registries re-read holding at 2.19.0 on both PyPI and npm; the counters refreshed (22 open issues and pull requests, 13 of them issues and 9 of them pull requests).
 - 2026-12-23 - Volatile refresh: the counters refreshed by type (13 open issues, 10 open pull requests as of 2026-12-23) with the default branch holding at the 2026-12-19 dev-dependency bump and the repository pushed 2026-12-22 off it.
+- 2026-12-29 - Full rotation re-verification: every cited URL re-fetched, all live including the three cordum.io pages serving again, with the pricing caps re-read identical (Community at 3 workers, 3 concurrent jobs, 500 requests per second, a single approver per gate, and 7-day audit retention; Team at 25 workers, 2,000 requests per second, multi-approver gates) and the CordClaw page still marking control-plane recording as in progress; the CAP SDK registries re-read holding at 2.19.0 on both PyPI and npm; no release past v1.3.2 with the default branch holding at the 2026-12-19 dev-dependency bump and the counters unchanged by type (13 open issues, 10 open pull requests as of 2026-12-29); no drift.
 
 ## See also
 
@@ -106,7 +107,7 @@ Not for OSI-only shops, and not for anyone who needs an adopted project with ind
 - https://cordum.io/cordclaw - the CordClaw OpenClaw adapter: hook points, five decision types, threat model, connected-mode status
 - https://github.com/cordum-io/cap - the CAP protocol repository (Apache-2.0)
 - https://api.github.com/repos/cordum-io/cordum/releases - v1.3.2, 2026-11-26, the latest tagged release
-- https://pypi.org/pypi/cap-sdk-python/json - cap-sdk-python 2.19.0, re-read 2026-12-28 (2.17.0 was the upload of 2026-07-22 and held until the 2.19.0 publish of 2026-11-29)
-- https://registry.npmjs.org/cap-sdk-node - cap-sdk-node 2.19.0, re-read 2026-12-28 (2.17.0 was the publish of 2026-07-22 and held until the 2.19.0 publish of 2026-11-29)
+- https://pypi.org/pypi/cap-sdk-python/json - cap-sdk-python 2.19.0, re-read 2026-12-29 (2.17.0 was the upload of 2026-07-22 and held until the 2.19.0 publish of 2026-11-29)
+- https://registry.npmjs.org/cap-sdk-node - cap-sdk-node 2.19.0, re-read 2026-12-29 (2.17.0 was the publish of 2026-07-22 and held until the 2.19.0 publish of 2026-11-29)
 - https://news.ycombinator.com/item?id=49880505 - the 1-point, zero-comment Show HN, the thin-footprint signal
 - https://dev.to/yaron_torgeman_104570d968/-mcp-vs-cap-why-your-ai-agents-need-both-protocols-3g4l - the founder's MCP-versus-CAP deep dive grounding the protocol layering

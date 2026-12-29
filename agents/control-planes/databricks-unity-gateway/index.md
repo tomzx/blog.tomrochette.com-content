@@ -1,7 +1,7 @@
 ---
 title: Databricks Unity Gateway
 created: 2026-10-02
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-plane, governance, mcp, enterprise]
 readability: 3
@@ -76,6 +76,7 @@ Not for multi-cloud agent fleets, for batch-inference-heavy workloads that need 
 - 2026-12-11 - Full rotation re-verification: all ten references re-fetched live (the vendor forum serving this run) and every claim re-grounded: the April 15, 2026 announcement with on-behalf-of execution, the August 4, 2026 general availability with Smart Routing in Beta, the service-policies page with streaming evaluation in Beta, embedding input checks only, and no policies on Agent Services, the agent services Beta with registration only, the rate-limits page still without the batch-inference sentence, and the GovCloud absence on the third-party guide; no drift.
 - 2026-12-16 - Full rotation re-verification: all ten references re-fetched live and the claims re-grounded (the service-policies page still carrying streaming evaluation in Beta, embedding input checks, and the Agent Services skip, the rate-limits page still without the batch-inference sentence in the text a scripted fetch returns, and the vendor forum serving again); no drift.
 - 2026-12-23 - Full rotation re-verification: all ten references re-fetched live and the claims re-grounded: the service-policies page (updated 2026-12-10) still in Beta with the streaming and embedding-input checks re-read on the page, the agent-services page (updated 2026-12-17) still Beta with registration only, the rate-limits page (updated 2026-12-03) still without the batch-inference sentence in the text a scripted fetch returns, the GA post still carrying the August 4, 2026 date and the smart-routing line, and the GovCloud absence re-found in the third-party guide's raw HTML after the condensed fetch dropped it; the vendor forum serving again; no drift.
+- 2026-12-29 - Full rotation re-verification: all ten references re-fetched live and the claims re-grounded (the service-policies page still carrying streaming evaluation in Beta, embedding input checks only, and the Agent Services skip, the agent-services page still Beta with registration only, the rate-limits page still without the batch-inference sentence in the text a scripted fetch returns, the GA post still carrying the August 4, 2026 date and the Smart Routing beta line, the announcement still carrying on-behalf-of execution, the vendor forum serving, and the third-party guide's text still without the GovCloud sections); no drift.
 
 ## See also
 

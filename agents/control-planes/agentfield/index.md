@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -24,7 +24,7 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 72 open issues and pull requests (39 issues and 33 pull requests by the search API) as of 2026-12-28 (70 with 38 issues and 32 pull requests on 2026-12-19) and the last default-branch push on 2026-12-21, unchanged on the 2026-12-28 re-read (the v0.1.148 candidate line running to rc.35 (2026-12-21), its newest default-branch commit the observability fix losing no webhook events while the receiver is down and redriving them automatically, #1341, after the factory-rules proof of a documentation-only change by checking its claims, #1337, and the older-exports mixed-signer docs, #1338; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI verified holding at 0.1.147 as of 2026-12-22), created 2025-11-05 (the company organization in March 2025).
+Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 73 open issues and pull requests (39 issues and 34 pull requests by the search API) as of 2026-12-29 (72 with 39 issues and 33 pull requests on 2026-12-28, 70 with 38 issues and 32 pull requests on 2026-12-19) and the last default-branch push on 2026-12-21, unchanged on the 2026-12-28 re-read (the v0.1.148 candidate line running to rc.35 (2026-12-21), its newest default-branch commit the observability fix losing no webhook events while the receiver is down and redriving them automatically, #1341, after the factory-rules proof of a documentation-only change by checking its claims, #1337, and the older-exports mixed-signer docs, #1338; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI verified holding at 0.1.147 as of 2026-12-29), created 2025-11-05 (the company organization in March 2025).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />
@@ -96,6 +96,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the GitHub API endpoints and the Medium write-up 403 to scripted fetches again); the tag line holding at v0.1.148-rc.10 with PyPI verified at 0.1.147 as of 2026-12-15, the push counter at 2026-12-11, and the counters unchanged (59 open issues and pull requests, 38 of them issues); no drift.
 - 2026-12-17 - Volatile refresh: the candidate line ran on from rc.10 to rc.32 (2026-12-17) with no new stable past v0.1.147 and PyPI verified in step; the counters refreshed (62 open issues and pull requests, 38 of them issues); the release-history line still reading PyPI at 0.1.146 corrected to the 2026-11-27 stable tag.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the api.github.com endpoints 403 to the unauthenticated check and read through `gh`, the Medium writeup's standing 403), with PyPI verified in step at 0.1.147, the candidate line holding at v0.1.148-rc.35, the pricing.md one-tier statement and the policy docs re-read unchanged, the HN search still returning no relevant thread on the name (17 hits, all unrelated projects sharing the words), and the counters and push date holding (70 open issues and pull requests as of 2026-12-19, pushed 2026-12-21); no drift.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the Medium writeup's standing 403), with PyPI verified holding at 0.1.147, the candidate line holding at v0.1.148-rc.35 and no new stable past v0.1.147, and the default branch holding at the 2026-12-21 observability fix (#1341); the counters refreshed by type (39 open issues, 34 open pull requests as of 2026-12-29); no drift beyond the counters.
 
 ## See also
 
@@ -108,8 +109,8 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 
 - https://github.com/Agent-Field/agentfield - README: control-plane framing, governance pillars, scaling model, harness providers, telemetry default, self-reported case studies
 - https://api.github.com/repos/Agent-Field/agentfield - stars, forks, issues, contributors, creation and push dates as of 2026-10-13
-- https://api.github.com/repos/Agent-Field/agentfield/releases - the release-candidate train (rc.35 on 2026-12-21) with v0.1.147 published 2026-11-27 the newest stable, re-read 2026-12-28
-- https://pypi.org/pypi/agentfield/json - agentfield 0.1.147, re-read 2026-12-28 (the 2026-10-27 read held 0.1.145)
+- https://api.github.com/repos/Agent-Field/agentfield/releases - the release-candidate train (rc.35 on 2026-12-21) with v0.1.147 published 2026-11-27 the newest stable, re-read 2026-12-29
+- https://pypi.org/pypi/agentfield/json - agentfield 0.1.147, re-read 2026-12-29 (the 2026-10-27 read held 0.1.145)
 - https://agentfield.ai/ - homepage: the build-like-APIs framing and the control-plane language
 - https://agentfield.ai/docs/build/governance/policy - the access-policy documentation: tag ALLOW/DENY semantics, the fail-open no-match default, tag approval workflow, tag VCs, and DID revocations
 - https://agentfield.ai/about - founders (Agnostiq, acquired by DataRobot 2025; Covalent) and the partner list

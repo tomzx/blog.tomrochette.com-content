@@ -1,7 +1,7 @@
 ---
 title: Jamf AI Governance
 created: 2026-10-05
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-planes, governance, endpoint, macos, commercial]
 readability: 3
@@ -71,6 +71,7 @@ Not for Linux or Windows fleets, for teams needing per-action runtime authorizat
 - 2026-12-11 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, the after-yes positioning, and the JNUC 2026 coming-soon line on the solutions page), the learn.jamf.com path still a client-rendered shell; no drift.
 - 2026-12-16 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, and the JNUC 2026 coming-soon line on the solutions page), the learn.jamf.com path still a client-rendered shell; no drift.
 - 2026-12-23 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta for AI Agents integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, and the after-yes positioning on the blog), the JNUC 2026 coming-soon line and the Gartner citations re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
+- 2026-12-29 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, the comes-after-yes positioning on the blog, and the Gartner citations on the solutions page), the JNUC 2026 coming-soon line re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
 
 ## See also
 
