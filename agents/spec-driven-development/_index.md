@@ -23,6 +23,7 @@ Specification-first workflows: the movement's process layers and toolkits, sized
 - [Mycelium](mycelium/index.md) - the MIT Claude Code plugin whose hooks gate the agent's first source file on a four-question discovery brief (problem, who has it, assumptions, falsifiers) written as evidence-graded YAML, the discovery-gate kind, 47 stars with no independent coverage as of 2026-10-16.
 - [OpenSpec](openspec/index.md) - the brownfield spec toolkit whose delta proposals archive into a living ledger, about 7.9M npm downloads a month.
 - [PDD Kit](pdd-kit/index.md) - the solo MIT skill trio that keeps a standing, present-tense product model under product-model/ and checks the code against it, with coverage.md naming what the model does not account for, 80 stars and no independent coverage as of 2026-10-23.
+- [PeerSpec](peerspec/index.md) - the Apache-2.0-with-Commons-Clause desktop review app where teammates and coding agents discuss specs with comments pinned to the passages they concern, the specs staying in your repo, 2 stars and ten days old as of 2026-12-29.
 - [Spec Kitty](spec-kitty/index.md) - the Spec Kit-derived governance CLI whose work packages run in isolated git worktrees behind review gates, about 1.7k stars.
 - [Spec-Driven Develop](spec-driven-develop/index.md) - the solo pure-Markdown skills pack that runs large changes as one GitHub Issue per task and one batch PR per phase, with a drift score that halts plan decay, 986 stars and quiet since July.
 - [Superpowers](superpowers/index.md) - the mandatory-workflow skill suite installed in 16 harnesses behind the category's largest adoption figure, about 299k stars, with 7.0's rebuilt brainstorming sizing the ceremony to the work.
@@ -51,3 +52,4 @@ Its members are compared on shared rows in the [Spec Driven Development Feature 
 - 2026-10-21 - Added Archcore.
 - 2026-10-23 - Added PDD Kit.
 - 2026-11-01 - Added MCP Probe Kit.
+- 2026-12-29 - Added PeerSpec.

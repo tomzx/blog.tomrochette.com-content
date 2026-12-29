@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-29
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
 # 40 most recent digest lines here (235 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-28 | cross-category | the six broad sources and the openorchestrators.org directory carry no additions since the 2026-12-27 cutoff, so no candidates surfaced and there are no admissions or rejections | five sources sit at pre-cutoff HEADs, the two 2026-12-28 HEADs hold only metric or process churn, and all 79 directory entries trace to members or logged resolutions"
