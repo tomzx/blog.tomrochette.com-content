@@ -21,6 +21,7 @@ The tools that decide what enters the context window: semantic engines, code gra
 - [Jevgrep](jevgrep/index.md) - the MIT CLI that answers a question about a repo with files, leads, and excerpts, Jev judging relevance per query with no index at all, about 2.7k stars in three weeks.
 - [LLMLingua](llmlingua/index.md) - Microsoft Research's MIT prompt-compression library (perplexity token pruning plus a GPT-4-distilled BERT-class compressor), the peer-reviewed ancestor of this category's compression products, 6.7k stars.
 - [qmd](qmd/index.md) - Tobias Lütke's local hybrid search engine for notes, docs, and knowledge bases, BM25 plus vectors plus reranking.
+- [Recursive Language Models](recursive-language-models/index.md) - the MIT inference library that hands the model its own context as a REPL variable and lets it recurse over snippets instead of fitting the window, the paper-backed bet on inference-time scaling from MIT CSAIL.
 - [Repomix](repomix/index.md) - the MIT CLI that packs a whole repo into one AI-friendly file, retrieval-free by design.
 - [Repowise](repowise/index.md) - the AGPL-3.0 local index of call graph, git history, tests, and decisions served to agents over ten task-shaped MCP tools, with code-health analytics and self-run context-tool benchmarks on the same index.
 - [Ripwire](ripwire/index.md) - Red Hat Emerging Technologies' zero-dependency C++23 call-graph CLI plus opt-in MCP server answering agent questions from a ranked repo map with every uncertainty labelled, about 2.6k stars with a divided Hacker News reception.
@@ -59,3 +60,4 @@ Its members are compared on shared rows in the [Context Engines Feature Matrix](
 - 2026-10-13 - Added SoL-Pi.
 - 2026-10-13 - Added Repowise.
 - 2026-12-11 - Added Ripwire.
+- 2026-12-29 - Added Recursive Language Models.

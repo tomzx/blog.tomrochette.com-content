@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-29
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-28
+    last_checked: 2026-12-29
 # 54 most recent digest lines here (234 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-28 | context-engines | a pushed-signal resolution's branch classification re-derives from the API's current default_branch field on each read, and a superseded characterization is corrected in a new bullet rather than by rewriting the old one | code-review-graph's 2026-12-23 off-default-branch framing superseded by the API naming staging the default branch (read 2026-12-28), the staging-to-testing-to-main promotion flow unchanged"

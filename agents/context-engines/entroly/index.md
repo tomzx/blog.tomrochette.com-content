@@ -1,7 +1,7 @@
 ---
 title: Entroly
 created: 2026-10-12
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, receipts, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Two offline commands are the trust surface: `entroly verify-claims` runs twelve 
 
 ## Status
 
-Young, active, and barely discovered: 476 stars as of 2026-10-18, 75 forks, created 2026-03-07, pushed 2026-12-28 on main, PyPI and npm both at 1.0.94 across 111 releases (registries re-checked 2026-12-28, GitHub figures as of 2026-12-28).
+Young, active, and barely discovered: 476 stars as of 2026-10-18, 76 forks as of 2026-12-29, created 2026-03-07, pushed 2026-12-29 on main, PyPI and npm both at 1.0.94 across 111 releases (registries re-checked 2026-12-29, GitHub figures as of 2026-12-29).
 October 2026 development around the 1.0.87 release added a session journal of what a session did, returned on resume, source-bound cross-agent review in the work CLI, opt-in paired Decisions choice trials, and a rustls advisory fix.
 Release 1.0.88 (2026-11-01) shipped the PAC-KV cache-aligned compression (provider page-grid quantization, an economic break-even gate, paged Merkle trees, attention-aware tail compression), the receipt-backed graph memory with hybrid retrieval that main had carried unreleased, and frontier codecs, alongside 62 customer-visible dogfood fixes, an activation report naming a degraded hook's cause, and the scaffold of an opt-in action gate.
 Releases 1.0.89 and 1.0.90 (both 2026-11-14) shipped the previously unreleased 2026-11-07, 11-09, and 11-13 batches (held-out cascade-policy risk tests, STAVE and EICV calibration fixes, Claude Code host fixes, clean-room onboarding fixes, nested rename evidence, signed export-proof and verify-proof bundles, opt-in proxy header forwarding, and the pricing-catalog hardening) plus new work in the same window: the proxy keeps file reads intact and selects once per question with a usage-ledger over-claim fix, the dollars view leads with conservative net saving and prices OpenAI and Gemini, and a dogfood research round added native source retention, a 25-turn proxy replay, and usage-ledger hardening.
@@ -118,6 +118,7 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - 2026-12-26 - Caught release 1.0.94 (published 2026-12-25 22:39 UTC, hours after the same-day read's feed check) shipping the recorded unreleased batches above 1.0.93 (the 2026-12-03 accounting round #674 and #675, the 2026-12-06 hosted-selection round #677, the 2026-12-13 to 12-14 round, #685, #693, the 2026-12-19 to 12-20 privacy round #694 through #696, and the #698 and #699 rounds), PyPI and npm both at 1.0.94 across 111 releases (registries re-checked); main one commit above the new tag at the compare re-check (the 2026-12-26 verification of mandatory requirements through compression, handoff, and release); pushed refreshed to 2026-12-26 and the npm trailing-month figure refreshed (2,850 summed 2026-11-26 to 2026-12-26, one zero day, beside the 2,652 read for the prior window).
 - 2026-12-27 - Recorded main's unreleased rounds above 1.0.94, four commits above the tag at the compare re-check (was one): the 2026-12-26 packaging round (the MCP fallback, init CLI, minimal profile, and Edge SDK exports unified with a GitHub Action, #702), the CodeQL remediation with the guarded alerts documented (#704), and the docker/setup-buildx-action bump (#705); PyPI and npm unchanged at 1.0.94 (registries re-checked); pushed refreshed to 2026-12-27 and the adoption figures refreshed (1,390 PyPI downloads in the trailing month, 2,952 npm downloads summed 2026-11-27 to 2026-12-27, one zero day, beside the 2,850 read for the prior window).
 - 2026-12-28 - Recorded main's unreleased 2026-12-28 commit (the API-monitoring, recovery-encryption, and release-security hardening round, #707), five commits above the 1.0.94 tag at the compare re-check (was four); PyPI and npm unchanged at 1.0.94 (registries re-checked); pushed refreshed to 2026-12-28 and the adoption figures refreshed (1,400 PyPI downloads in the trailing month, 3,009 npm downloads summed 2026-11-28 to 2026-12-28, one zero day, beside the 2,952 read for the prior window).
+- 2026-12-29 - Recorded main's unreleased 2026-12-29 round (the Cloudflare rollout and rollback revision verification with scheduled-probe identification #718, and the Cloudflare rate-limit checks kept within a one-minute window #719), seven commits above the 1.0.94 tag at the compare re-check (was five); PyPI and npm unchanged at 1.0.94 (registries re-checked); pushed refreshed to 2026-12-29 and the adoption figures refreshed (1,363 PyPI downloads in the trailing month, 3,067 npm downloads summed 2026-11-29 to 2026-12-29, one zero day, beside the 3,009 read for the prior window).
 
 ## See also
 

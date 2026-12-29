@@ -1,7 +1,7 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2026-12-27
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
 readability: 3
@@ -23,7 +23,7 @@ The project page reports the efficiency results from the paper's auto-research b
 
 ## Status
 
-Young and active: 3,479 stars as of 2026-10-18, 308 forks and 96 open issues and pull requests as of 2026-12-26, created 2026-09-02, main newest-committed 2026-12-25 with the SoL-Studio addition after the Voxt Fast 0.4.0 work and the repository restructure (pushed 2026-12-26, the later pushes resolving as star-history branch activity), MIT licensed.
+Young and active: 3,479 stars as of 2026-10-18, 311 forks and 97 open issues and pull requests as of 2026-12-29, created 2026-09-02, main newest-committed 2026-12-25 with the SoL-Studio addition after the Voxt Fast 0.4.0 work and the repository restructure (pushed 2026-12-29, the later pushes resolving as star-history branch activity), MIT licensed.
 On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; **on 2026-12-16 the branch and the separate v2-swarm work merged to main** (pull requests #138 and #136, hours after the 2026-12-16 read still found the branch three commits past the announcement), with the SoL-Pi Swarm import and the Voxt Fast build (rebranded, with license headers and third-party notices) landing in main, and the repository's first release object, voxt-fast-v0.3.0 (published 2026-12-16), shipping **Voxt Fast**, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm (its source at v2/swarm/examples/voxt-fast, the release notes saying the app is not notarized by Apple); and the README News announced **SoL-Pi v2 released on 2026-12-17** (its project page live at nvlabs.github.io/SoL-Pi/v2, fetched 2026-12-18), with **Model Switch** joining the mechanism set (the execution steps of a session handed to a cheaper model, for Pi, Codex CLI, and Claude Code, at 26 percent lower API cost on EdgeBench within one point of the frontier model alone) and the v2 section carrying install commands from the restructured repository. The releases feed then answered with the repository's second release object, voxt-fast-v0.4.0 (published 2026-12-18 09:49 UTC, hours after that day's read), shipping lighter models for Macs with less than 24 GB of memory (new installs take Qwen3-ASR 0.6B and Qwen3.5-2B at about 2.4 GB loaded against the standard pair's 5.8 GB), a Settings picker listing all four models with the recommended pair marked, and updates keeping existing models (release notes fetched 2026-12-19); the sol-pi-v2-exp compare read even with main at the 2026-12-19 check.
 The 2026-12-25 SoL-Studio addition then carried the README's 2026-12-24 news figures, vendor-run like the rest of the project's claims: against native tools SoL-Studio raised the pass rate by 6.1 percent while cutting model costs by 26.5 percent and average completion time by 19.8 percent.
 On 2026-10-14 the repository gained an official SoL-Pi skill packaging a Claude Code and Codex hand-off, with a News section of visual examples; it hands the ideas to other agents' sessions rather than porting the mechanisms off Pi.
