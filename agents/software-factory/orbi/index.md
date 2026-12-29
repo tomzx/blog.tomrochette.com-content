@@ -1,7 +1,7 @@
 ---
 title: Orbi
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, software-factory, github-native, agpl]
 readability: 3
@@ -21,9 +21,9 @@ Self-hosting runs on a user scheduler timer (systemd on Linux, launchd on macOS,
 
 ## Status
 
-Active and pushed daily: the repository was created 2026-08-24 and last pushed 2026-12-25, with 275 stars as of 2026-12-26.
+Active and pushed daily: the repository was created 2026-08-24 and last pushed 2026-12-28, with 275 stars as of 2026-12-26.
 The engine's release train is well past v0.5 (the README's recorded loops cite v0.5.x deliveries and the community Paseo plugin targets engine v0.7.48).
-The community footprint is thin by design of its youth: zero Hacker News stories under both the repository name and the orbi.build domain as of 2026-12-26, so the evidence is the repository ledger itself, three fixes Orbi wrote into foreign projects that their maintainers merged (brig, LLMVault, pyinfra), and a read-only third-party Paseo plugin.
+The community footprint is thin by design of its youth: zero Hacker News stories under both the repository name and the orbi.build domain as of 2026-12-29, so the evidence is the repository ledger itself, three fixes Orbi wrote into foreign projects that their maintainers merged (brig, LLMVault, pyinfra), and a read-only third-party Paseo plugin.
 It was rejected here on 2026-10-11 at 213 stars on that same zero-coverage line; this category's 2026-12-26 pass admitted it as growth and recorded delivery evidence accumulated, reversing that holding.
 
 <picture>
@@ -52,7 +52,7 @@ It was rejected here on 2026-10-11 at 213 stars on that same zero-coverage line;
 
 Self-hosted is free under AGPL-3.0.
 Orbi Cloud is hosted delivery on the same GitHub-native line, with a 14-day trial that needs no credit card: Solo at US$14.50 per month (list US$29 struck, 400M tokens of model usage a month, about 80 to 210 merged deliveries) and Pro at US$39.50 per month (list US$79 struck, 1.2B tokens a month), yearly at US$145 and US$395 respectively.
-Founding members take 50% off for life while 6 places last, applied at checkout, and there is no per-token overage billing (as of 2026-12-26).
+Founding members take 50% off for life while places last (5 of the 6 places left as of 2026-12-29), applied at checkout, and there is no per-token overage billing (prices re-read unchanged 2026-12-29).
 
 ## Price history
 
@@ -75,6 +75,8 @@ Not for GitLab or other forges, teams that need per-node harness choice, or anyo
 ## Changes
 
 - 2026-12-26 - Created.
+
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the site, the pricing page, the docs, the pyinfra upstream merge, and both HN searches) with no dead source and all claims re-read holding (the Issue-to-PR loop text, the GitHub-only state store, the review and merge gates, and the recorded loop unchanged); the pricing page re-read with Solo US$14.50 and Pro US$39.50 monthly, the 400M and 1.2B token allowances, the yearly figures, and the no-overage line unchanged, the founding discount now showing 5 of 6 places left; the README gained a Trust Audited Open Source badge (2026-12-28) with the loop text it frames unchanged; the zero-coverage searches re-run and holding; pushed date refreshed to 2026-12-28.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: "Machinist"
 created: 2026-09-05
-updated: 2026-12-28
+updated: 2026-12-29
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, orchestration, go]
 readability: 3
@@ -111,6 +111,8 @@ Not for teams needing proven scale, resumable pipelines, or a community to escal
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched (repository, README, the pipelines, factory, configuration, run-API, and runners docs, RSI.md, machinist.sh, the releases list, the compare endpoint, and the HN search) with no dead source and the pages the What-it-is rests on re-read with no drift (the README still opening on the job-runner framing with pipelines, merge-gate steps, the four-harness roster, and `factory/agents/`, the configuration doc's `run_timeout: 60m` and default-on `github.auto_merge` holding, machinist.sh still titling itself a self-hosted software factory, RSI.md still carrying the seven-pillar rotation and the `MACHINIST_AUTO_MERGE` human-review clause); recorded main's 2026-12-24 batch (PR #906 carrying the consecutive-dots slug rejection fix) with the nightly tag push resuming 2026-12-25 (v0.6.1-nightly.20261225.fcde612), the compare count moved to 833 commits past v0.4.0, counts refreshed (139 forks, 40 open issues and pull requests, 40 issues by the search API), the zero-coverage claim re-run and holding to 2026-12-25, and pushed date refreshed to 2026-12-25 on the nightly tag push.
 - 2026-12-27 - Volatile re-verification: recorded v0.7.0 (2026-12-26, 99 commits past v0.6.0) shipping every batch main had carried unreleased since 2026-12-09 (the site rework and control-plane hardening, the RSI runbook wiring, the scorer and versioned factory.yaml line, the migrate path, the `base:<branch>` label, Retry-as-new-job, and the #906 slug fix) beside items new to the note (checkpoint restores authenticated with scoped GitHub credentials #828, screenshots or videos required as proof of work on visual PRs #822, a Machinist terminology doc #856, and #915 preparing a compatible standalone Automations release), closing the Status's unreleased markers; the nightly train restarted at v0.7.1-nightly.20261227.52d5c5b with main 9 commits past v0.7.0; counts refreshed (141 forks, 42 open issues and pull requests, 24 issues by the search API); pushed date refreshed to 2026-12-27 on the nightly tag push; the README re-read still opening on the job-runner framing and labeling the project early-access.
 - 2026-12-28 - Volatile re-verification: recorded main's 2026-12-27 to 2026-12-28 batch unreleased past v0.7.0 (an opt-in native Codex workspace sandbox, #926, with cross-harness overrides on codex_sandbox agents rejected at validation and intake and codex_sandbox agent refs cached on loaded presets, #933, beside docs clarifying first-job onboarding and factory readiness #929, setup distinguished from live runner capacity #928, fresh unresolved review feedback shown to job readers, failed jobs opened in paginated history #922, and the walkthrough video and five-benefits refresh #925 and #927); counts refreshed (143 forks, 44 open issues and pull requests, 24 issues by the search API) and the pushed date refreshed to 2026-12-28.
+
+- 2026-12-29 - Volatile re-verification: pushed date refreshed to 2026-12-29 on the nightly tag push (v0.7.1-nightly.20261229.0f337e7 the newest nightly, main's newest commits the 2026-12-28 codex_sandbox batch already recorded, the nightly train running through the 2026-12-29 nightly); no material change.
 
 ## See also
 
