@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,7 +24,7 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,399 open issues and pull requests (762 of them issues) with the last push on 2026-12-29 as of 2026-12-29, AGPL-3.0.
+Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,410 open issues and pull requests (760 of them issues) with the last push on 2026-12-30 as of 2026-12-30, AGPL-3.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
@@ -104,6 +104,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after anonymous 403s, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release with the v4.30.0, v4.30.2, and v4.30.3 stable tags confirmed on the same read, the 1,329-plugin badge and the zero-English-footprint record (only astroturfing typo-matches) intact, and the description still carrying no openclaw mention with the README neither, with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, the description still carrying no openclaw mention, the README's Agent Sandbox and the WhatsApp (Coming Soon) platform row intact, the marketplace badge still reading 1,329 plugins, and the zero-English-footprint record intact (the Algolia story search still returning only astroturfing typo-matches), with the open issue count and the last push date refreshed.
 - 2026-12-29 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
+- 2026-12-30 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 
 ## See also
 

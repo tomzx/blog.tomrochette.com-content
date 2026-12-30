@@ -1,7 +1,7 @@
 ---
 title: Octop
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, python, self-hosted, open-source]
 readability: 3
@@ -26,7 +26,7 @@ It is published under the TencentCloud GitHub org and built from four focused su
 
 ## Status
 
-Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 793 open issues and pull requests (405 of them issues) with the default branch last committed on 2026-12-25 as of 2026-12-29, MIT.
+Fast out of the gate and young: 9,156 stars and 1,125 forks in its first three months as of 2026-10-14 (created 2026-07-08), 794 open issues and pull requests (405 of them issues) with the default branch last committed on 2026-12-25 as of 2026-12-30, MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/Octop&type=date&theme=dark&legend=top-left" />
@@ -108,6 +108,7 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-27 - Rotation repair: the v1.0.3b13 and v1.0.3b14 pair (2026-12-21), v1.0.3b15 (2026-12-24), and the v1.0.3 stable release (2026-12-25, GitHub and PyPI the same day, the beta line's fifteen releases formalized) had moved into the Status chain without Changes bullets and are recorded here; the releases and PyPI Reference lines, which still ended at v1.0.3b12 and the 1.0.2 stable channel, re-grounded against the live releases and registry reads; with the open issue count refreshed (776 open issues and pull requests, 397 of them issues).
 - 2026-12-28 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 - 2026-12-29 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
+- 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 
 ## See also
 

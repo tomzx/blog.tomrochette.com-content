@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 390 open issues and pull requests (327 of them issues) with the last push on 2026-12-24 as of 2026-12-28.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 438 open issues and pull requests (347 of them issues) with the last push on 2026-12-24 as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -55,7 +55,7 @@ The repo's own topics now include computer use and agent harness terms, which te
 
 Desktop is free and MIT-licensed; the optional Pro subscription removes daily limits on the Magic features (Echo dictation, Beacon, Tab completion) that all have free tiers.
 Hosted AnythingLLM Cloud starts at Basic $50/month for a private instance and Pro $99/month with priority resources and a 72-hour support SLA, with Enterprise custom (as of 2026-09-27).
-The pricing page served a client-rendered shell to scripted fetches on 2026-12-16, carrying no tier names or prices in its markup; on 2026-12-19 the tiers were back in the page source (Basic $50/month, Pro $99/month, Enterprise custom), so the tiers are re-read current and the browser read the 2026-12-16 read called for is no longer owed. The page walled again on 2026-12-28, serving a 21-byte shell with no tier names, prices, or structured-data prices to scripted fetches, so the tiers stand at their 2026-12-23 reads (Basic $50/month, Pro $99/month, Enterprise custom).
+The pricing page served a client-rendered shell to scripted fetches on 2026-12-16, carrying no tier names or prices in its markup; on 2026-12-19 the tiers were back in the page source (Basic $50/month, Pro $99/month, Enterprise custom), so the tiers are re-read current and the browser read the 2026-12-16 read called for is no longer owed. The page walled again on 2026-12-28, serving a 21-byte shell with no tier names, prices, or structured-data prices to scripted fetches, so the tiers stand at their 2026-12-23 reads (Basic $50/month, Pro $99/month, Enterprise custom). On 2026-12-30 the tiers were back in the page source (Basic $50/month, Pro $99/month, Enterprise custom), re-read unchanged.
 
 ## Price history
 
@@ -100,6 +100,7 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (both API endpoints through the authenticated API after anonymous 403s, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, the Pro overview's free-tier line (Every Magic feature has a generous free tier, and Pro simply removes those daily limits) intact, and the pricing page serving the tiers to scripted fetches again (Basic $50/mo, Pro $99/mo, Enterprise custom in the markup), with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API, whose points field read null on this read, so the thread's liveness stands for the 368-point figure per the 2026-12-14 null-points pattern), v1.21.0 (2026-12-11) confirmed still the latest release with the topics still carrying the computer-use and agent-harness terms, the Pro overview's free-tier line intact, and the pricing page walled again (a 21-byte shell, no tier names, prices, or structured-data prices), so the tiers stand at their 2026-12-23 reads, with the open issue count refreshed.
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo and releases APIs, the repo page with the topics still carrying the computer-use and agent-harness terms, the docs site, the Pro overview with the free-tier line intact, the pricing page, and the Show HN thread via the Algolia items API, re-read live at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, and the pricing page serving the tiers to scripted fetches again after the 2026-12-28 wall (Basic $50/month, Pro $99/month, Enterprise custom re-read unchanged in the markup), with the open issue count refreshed.
 
 ## See also
 
@@ -110,10 +111,10 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 
 ## References
 
-- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-28
+- https://api.github.com/repos/Mintplex-Labs/anything-llm - stars, forks, issues, license, and dates as of 2026-12-30
 - https://github.com/Mintplex-Labs/anything-llm - repository and positioning
 - https://api.github.com/repos/Mintplex-Labs/anything-llm/releases?per_page=4 - v1.21.0 released 2026-12-11 (custom roles and permissions), following v1.20.0 (2026-11-17, browser-extension sidebar chat), v1.19.0 (2026-10-26, built-in LLM for Docker via Lemonade and llama.cpp), and v1.18.0 (2026-10-13)
 - https://docs.anythingllm.com/ - features, agents, MCP compatibility, Docker self-hosting, Community Hub
 - https://docs.anythingllm.com/pro/overview - the Pro tier scope and the free-tier commitment
-- https://anythingllm.com/pricing - hosted tiers re-read in page source 2026-12-23 (Basic $50/mo, Pro $99/mo, Enterprise custom); it served a client-rendered shell to scripted fetches on 2026-12-16 with the tiers back in the markup since 2026-12-19; it walled again on 2026-12-28 (a 21-byte shell, no tiers or prices in markup)
+- https://anythingllm.com/pricing - hosted tiers re-read in page source 2026-12-23 (Basic $50/mo, Pro $99/mo, Enterprise custom); it served a client-rendered shell to scripted fetches on 2026-12-16 with the tiers back in the markup since 2026-12-19; it walled again on 2026-12-28 (a 21-byte shell, no tiers or prices in markup); the tiers were back in the markup and re-read unchanged on 2026-12-30
 - https://news.ycombinator.com/item?id=41457633 - the Show HN thread (368 points), including the citation and sandbox critiques, fetched via the Algolia items API

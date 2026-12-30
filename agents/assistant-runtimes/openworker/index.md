@@ -1,7 +1,7 @@
 ---
 title: OpenWorker
 created: 2026-10-02
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, desktop, security, sandboxing]
 readability: 3
@@ -49,7 +49,7 @@ The project says rough edges are being polished; treat it as beta in fact, not j
 ## Cautions
 
 - Beta software with root-adjacent powers: an agent that reads your code, cloud config, and inbox deserves more scrutiny than its ten-week age suggests.
-- The product site and both download hosts still did not resolve as of 2026-12-27, so every README-linked build, including the Windows one whose signing is still in progress, is unreachable until the team restores or repoints the domain, a distribution failure to weigh before adopting.
+- The product site serves again behind a downloads-and-online-services-are-paused banner and download.openworker.com still did not resolve as of 2026-12-30, so every README-linked build, including the Windows one whose signing is still in progress, remains unreachable until the team ends the pause, a distribution failure to weigh before adopting.
 - The coworker roster beyond security is mostly roadmap; the launch promise is narrower than the homepage's everyday-work examples.
 - Its governance vocabulary (approvals, logs, sandboxes) overlaps what your OS and IAM already enforce, and the two layers are not integrated.
 - The 18k-star traction has no independent usage record behind it yet.
@@ -98,6 +98,7 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the raw README, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, and the open-beta disclaimer, the Harness SDK line, and the unsigned Windows note intact, while the product site was recorded dead: openworker.com and download.openworker.com stopped resolving entirely (NXDOMAIN) three days after the 2026-12-19 rotation read both pages live, the dead citations kept as dated outage records behind preflight-allow markers and the README re-grounded as the surviving primary source, with the push date refreshed.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the raw README, the OpenShell sandbox doc, the approval-guidance doc), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, the open-beta disclaimer, the Harness SDK line, and the unsigned Windows 10/11 build note intact, both hosts still NXDOMAIN with the outage record extended to 2026-12-27, with the push date refreshed.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the raw README, the OpenShell sandbox doc and the approval-guidance doc answering 200, the product site and its desktop page serving again), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, and the open-beta disclaimer, the Harness SDK line, and the unsigned Windows note intact, while the 2026-12-22 outage partially lifted: openworker.com resolved again serving the downloads-and-online-services-are-paused service-update banner while download.openworker.com still does not resolve and every download remains paused, the site citations re-grounded and their evidence-of-absence preflight-allow markers dropped, with the push date refreshed (2026-12-28).
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo page and its README with the open-beta disclaimer, the Harness SDK line, and the unsigned Windows note intact, the releases API, the OpenShell sandbox doc, the approval-guidance doc, and both site pages serving behind the downloads-and-online-services-are-paused service-update banner while download.openworker.com still did not resolve), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, and the HN footprint still one 5-point thread plus a pair of 2-point follow-ups; the Cautions outage line, still reading the 2026-12-27 both-hosts-NXDOMAIN state, re-dated to the partial rebound, with the push date unchanged at 2026-12-28.
 
 ## See also
 
@@ -110,8 +111,8 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 ## References
 
 - https://github.com/andrewyng/openworker - repository, MIT license, stars, beta disclaimer, use cases, and the governed-by-design section as of 2026-12-26
-- https://openworker.com/ - the official product site, dead with the domain (NXDOMAIN) 2026-12-22 through 2026-12-27, resolving again on 2026-12-29 serving the downloads-and-online-services-are-paused service-update banner
-- https://openworker.com/desktop - the site's desktop download page, dead with the domain 2026-12-22 through 2026-12-27, serving again on 2026-12-29 behind the downloads-and-online-services-are-paused service-update banner with every download still paused and download.openworker.com still not resolving
+- https://openworker.com/ - the official product site, dead with the domain (NXDOMAIN) 2026-12-22 through 2026-12-27, resolving again on 2026-12-29 serving the downloads-and-online-services-are-paused service-update banner, re-read 2026-12-30 still behind the banner
+- https://openworker.com/desktop - the site's desktop download page, dead with the domain 2026-12-22 through 2026-12-27, serving again on 2026-12-29 behind the downloads-and-online-services-are-paused service-update banner with every download still paused and download.openworker.com still not resolving, re-read 2026-12-30 unchanged
 - https://github.com/andrewyng/openworker/releases - the v0.3.0 release (2026-09-30) and v0.3.1 (2026-10-05, still latest as of 2026-12-27 with the skills-v0.1.0-beta.2 prerelease of 2026-11-07 still newest), the ghcr.io CLI image and the OpenShell 0.1.2 pin anchoring the version claims
 - https://github.com/andrewyng/openworker/blob/main/docs/openshell.md - the NVIDIA OpenShell sandbox integration behind the isolation claims
 - https://github.com/andrewyng/openworker/blob/main/docs/approval-guidance.md - the approval model behind the governance claims

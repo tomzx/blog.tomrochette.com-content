@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-08-27
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, nous-research, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Dayto
 ## Status
 
 Massive and fast-moving.
-253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-29 pushed that day with 58,397 open issues and pull requests (22,716 of them issues), a support surface bigger than most projects' users.
+253,488 stars and 54,982 forks as of 2026-10-14 since creation on 2025-07-22, MIT per the repository's LICENSE file (the file appends a fork notice requiring forks to run their own Google Cloud OAuth client and barring reuse of Nous Research's registered credentials, which is why GitHub's license API asserts no license), and as of 2026-12-30 pushed that day with 58,159 open issues and pull requests (22,570 of them issues), a support surface bigger than most projects' users.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NousResearch/hermes-agent&type=date&theme=dark&legend=top-left" />
@@ -129,6 +129,7 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-23 - Refreshed the open issue count and the last push date (v1.0.8 still the latest release).
 - 2026-12-28 - Rotation repair: v1.1.0, "The Marquee Release" (2026-12-23, the rollup delivering the curated notes deferred since v0.23.1, the headline directable video), v1.1.1 (2026-12-24, the patch fixing mobile-app sign-in against a v1.1.0 gateway), and v1.1.2 (published 2026-12-28 02:40 UTC with its notes dated 2026-12-27, the patch rollup of 343 pull requests since v1.1.1 into a stable release for every channel, with the full curated notes for this window shipping with v1.2.0) had moved into the Status chain without Changes bullets, the 2026-12-23 bullet still naming v1.0.8 the latest release, and are recorded here, with the open issue count and the last push date refreshed.
 - 2026-12-29 - Refreshed the open issue count and the last push date (v1.1.2 still the latest release).
+- 2026-12-30 - Refreshed the open issue count and the last push date (v1.1.2 still the latest release).
 
 ## See also
 

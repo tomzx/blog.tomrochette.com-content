@@ -1,7 +1,7 @@
 ---
 title: NanoClaw
 created: 2026-08-27
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, containers, open-source]
 readability: 3
@@ -24,7 +24,7 @@ Each agent group gets its own container, workspace, memory, and mounts; Slack pr
 ## Status
 
 Active and independently credible.
-30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-28 with 1,091 open issues and pull requests (355 of them issues) as of 2026-12-29, the last push on 2026-12-29.
+30,940 stars and 12,759 forks as of 2026-10-14 since creation on 2026-01-31, last committed on 2026-12-29 with 1,079 open issues and pull requests (354 of them issues) as of 2026-12-30, the last push on 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nanocoai/nanoclaw&type=date&theme=dark&legend=top-left" />
@@ -98,6 +98,7 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-12-23 - Refreshed the open issue count and the last push date (the default branch's last commit still 2026-12-22, v2026.11.0 still the latest release).
 - 2026-12-28 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-26, v2026.11.0 still the latest release).
 - 2026-12-29 - Recorded the v2026.12.0 line opening as v2026.12.0-beta.1 (2026-12-23, stable still on v2026.11.0), and refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-28).
+- 2026-12-30 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-29, v2026.11.0 still the latest stable with the v2026.12.0-beta.1 prerelease still its only member).
 
 ## See also
 

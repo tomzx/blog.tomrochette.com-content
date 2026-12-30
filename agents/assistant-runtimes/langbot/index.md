@@ -1,7 +1,7 @@
 ---
 title: LangBot
 created: 2026-10-30
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Created 2022-12-07, one day before AstrBot, and now maintained under the langbot
 
 ## Status
 
-Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 147 open issues and pull requests (84 of them issues) with the last push on 2026-12-29 as of 2026-12-29, Apache-2.0.
+Active and steady: 18,601 stars and 1,676 forks as of 2026-10-30, created 2022-12-07, 163 open issues and pull requests (95 of them issues) with the last push on 2026-12-30 as of 2026-12-30, Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langbot-app/LangBot&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-23 - Recorded v4.12.4 (2026-12-23, GitHub and PyPI the same day: knowledge bases redesigned with versioned documents and indexing without a configured embedding model, Agent Team directing several Agents and workflows from one board, workflow steps sharing one sandbox, personal WeChat QR login accepting the phone's verification number, and a stability round across schedules, plugins, and the plugin runtime), with the open issue count and the last push date refreshed.
 - 2026-12-28 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 - 2026-12-29 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
+- 2026-12-30 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 
 ## See also
 

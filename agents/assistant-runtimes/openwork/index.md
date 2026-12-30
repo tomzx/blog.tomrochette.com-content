@@ -1,7 +1,7 @@
 ---
 title: OpenWork
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, desktop, open-source]
 readability: 3
@@ -23,7 +23,7 @@ By different-ai (Benjamin Shafii), YC-backed.
 
 ## Status
 
-Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 436 open issues and PRs (104 of them issues) with `dev` the default branch and `main` still without commits, `dev` last committed on 2026-12-29, as of 2026-12-29.
+Alive and shipping hard: 24,080 stars and 2,434 forks as of 2026-10-14, created 2026-01-14, 450 open issues and PRs (105 of them issues) with `dev` the default branch and `main` still without commits, `dev` last committed on 2026-12-30, as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=different-ai/openwork&type=date&theme=dark&legend=top-left" />
@@ -168,6 +168,7 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-23 - Recorded v0.18.83 (2026-12-23: artifact naming split into public openwork-*, cloud openwork-cloud-* requiring sign-in without enterprise activation, and enterprise openwork-enterprise-*, with separate updater manifests per channel), with the open issue count and the last commit date refreshed and the `main` 404 re-checked.
 - 2026-12-28 - Refreshed the open issue count and the last push date, with the `dev` default branch committed 2026-12-28 and the `main` re-check still finding no commits (v0.18.83 still the latest release); the Compared-to line and both Cowork reference lines re-dated after the product page's banner changed to "Cowork is now part of Claude".
 - 2026-12-29 - Recorded v0.18.84 (2026-12-29, carrying the same build-split conventions with no further notes), with the open issue count refreshed, the `dev` default branch committed 2026-12-29, and the `main` re-check still finding no commits.
+- 2026-12-30 - Refreshed the open issue count and the last commit date (the `main` re-check still finding no commits, the `dev` default branch committed 2026-12-30, v0.18.84 still the latest release).
 
 ## See also
 

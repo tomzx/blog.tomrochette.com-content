@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,7 +24,7 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 269 open issues and pull requests (183 of them issues) with the last push on 2026-12-29 as of 2026-12-29, v1.0.12 (2026-12-22) the latest release.
+Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 268 open issues and pull requests (183 of them issues) with the last push on 2026-12-30 as of 2026-12-30, v1.0.14 (2026-12-29) the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
@@ -36,7 +36,7 @@ v1.0.8 rebuilt the app's navigation around a slim left rail with Home, pinned Sp
 v1.0.9 followed on 2026-11-30 as a system performance upgrade with no feature notes.
 v1.0.10 followed on 2026-12-10 as a dependability release: the Windows installer dropping from about 1.09 GB to about 500 MB by shipping the bundled Python runtime once instead of twice, first launches of a new version preparing that runtime in the background so the window keeps responding and sign-in works straight away, and update checks running while the app stays open.
 v1.0.11 followed on 2026-12-18 as the terminal release: the new `eigent` command starting, following, and steering Tasks from a shell (`eigent status`, `eigent tasks`, `eigent follow`, `eigent answer`, `eigent approve`, `eigent deny`, `eigent stop`), with a Task started there following the permissions chosen in Desktop, beside Codex models picked from a list, several ChatGPT accounts switched between, attached files shown inline in the chat input, and a single title bar on Windows.
-v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts).
+v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts). v1.0.13 followed on 2026-12-29 (images sent and produced showing as thumbnails that open in a viewer with zoom and download, formulas rendering as math instead of raw TeX, and agents reading files attached from outside the Space), and v1.0.14 followed the same afternoon (an approval answer reaching the step that asked so the Task carries on right away instead of waiting out the request, the app moving to Electron 45, and a dead login returning you to sign-in).
 **The smallest community of the Cowork trio, and the launch thread matters: the "ranked top 1 on GAIA benchmark" claim referred to the predecessor project OWL, the founder acknowledged it, and 1-karma accounts posted praise.**
 
 ## Strengths
@@ -111,6 +111,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-23 - Recorded v1.0.12 (2026-12-22: the Get started checklist on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts), with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repo and README, the pricing page, the about page, the launch thread, the Cowork product page, and the Cowork help-center article), v1.0.12 (2026-12-22) confirmed still the latest release, the README's local-model list (vLLM, Ollama, and LM Studio) intact, the paid tiers confirmed unchanged in the page source (Plus $19.99/month and Pro $99.99/month, the 7-day trials still shown) now led by a $0-today promotional framing, and the Cowork product page's banner re-read as "Cowork is now part of Claude" with the Compared-to line and the reference re-dated, with the open issue count and the last push date refreshed.
 - 2026-12-29 - Refreshed the open issue count and the last push date (v1.0.12 still the latest release).
+- 2026-12-30 - Repair: v1.0.13 (published 2026-12-29 13:24 UTC: image thumbnails opening in a viewer with zoom and download, formulas rendering as math instead of raw TeX, and agents reading files attached from outside the Space) and v1.0.14 (published 2026-12-29 15:18 UTC: an approval answer reaching the step that asked so the Task carries on right away instead of waiting out the request, the app moving to Electron 45, and a dead login returning to sign-in) shipped after the 2026-12-29 volatile pass recorded v1.0.12 still the latest release and are recorded here with the Status chain extended, with the open issue count and the last push date refreshed.
 
 ## See also
 
