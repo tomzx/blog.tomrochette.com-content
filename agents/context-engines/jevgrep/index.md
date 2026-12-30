@@ -1,7 +1,7 @@
 ---
 title: Jevgrep
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, cli, open-source]
 readability: 3
@@ -27,7 +27,7 @@ The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-re
 ## Status
 
 **Two months old at the 2026-11-24 check and the fastest start in this category, with a thin discussion footprint so far.**
-2,726 stars as of 2026-10-18, 254 forks and 9 open issues and pull requests since the repository appeared on 2026-09-26, pushed 2026-11-12, counts as of 2026-12-23 (GitHub API).
+2,726 stars as of 2026-10-18, 255 forks and 9 open issues and pull requests since the repository appeared on 2026-09-26, pushed 2026-12-24, counts as of 2026-12-30 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dzhng/jevgrep&type=date&theme=dark&legend=top-left" />
@@ -35,7 +35,7 @@ The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-re
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dzhng/jevgrep&type=date&legend=top-left" />
 </picture>
 
-The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-12-25) across 20 releases, with 9,979 trailing-month downloads summed for 2026-11-25 to 2026-12-25 (one zero day, the running day), against 9,778 for the 2026-11-23 to 12-23 window as the launch spike decays; the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
+The npm package `@dzhng/jevgrep` sits at v0.8.5 (published 2026-10-18, still latest as of 2026-12-30) across 20 releases, with 10,537 trailing-month downloads summed for 2026-11-30 to 2026-12-29 (one zero day), against 9,979 for the 2026-11-25 to 12-25 window as the launch spike decays; the 0.8.1-to-0.8.5 train streamed discovery scoring, made repeated searches reproducible, added a `--no-locations` output flag, fixed quadratic parser paths, treats resource limits as partial success, and shows terminal search progress.
 Main's unreleased 2026-11-07 work is repo-side, not CLI-side: a find-state-machines skill installed with refactor-clean pointed at it and every vendored skill linked into `.claude/skills`, followed by the 2026-11-08 to 11-10 skill round (find-overengineering installed and refactor-clean pointed at it, refactor-clean renamed to refactor-change, and a refactor-codebase skill installed that runs the specialist hunts, with launch-video defaulting to 2D), still repo-side; on 2026-11-12 the first unreleased CLI-side work since v0.8.5 merged (file-category filters trimmed to flags and shebang-based TypeScript runtime detection), with npm unchanged at v0.8.5.
 Its Show HN (2026-09-28) drew 5 points and zero comments, so adoption is running on the author's reputation and the skill distribution rather than discussion.
 The earlier run that rejected this repository as a harness candidate recorded it three days into its life; the star count and a proper category fit resolved it as a note this run.
@@ -91,6 +91,7 @@ My disagreeable claim: every index in this category is a cache standing in front
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README, skill, CLI README, npm registry, downloads, releases, the Show HN item, deep-research, and the author profile), the api.github.com 403 lines re-read through the authenticated API (the repository endpoint, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; trailing-month npm downloads refreshed to 10,104 (2026-11-18 to 2026-12-18, one zero day); forks and open issues refreshed to 255 and 9, counts as of 2026-12-19.
 - 2026-12-23 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README with its single-run caveats, the relevance capture still reading 28.63 percent at $5.4397 against the $7.6221 baseline, the combined-cost research, the skill's grep-for-exact-symbols division, the CLI README's providers and `jg doctor`, the npm registry at v0.8.5 across 20 versions, downloads, releases, the Show HN at 5 points, deep-research, and the author profile); no release since v0.8.5 and no push since 2026-11-12; trailing-month npm downloads refreshed to 9,778 (2026-11-23 to 2026-12-23, two zero days); forks and open issues refreshed to 254 and 9, counts as of 2026-12-23.
 - 2026-12-25 - The 2026-12-24 push resolved as a non-product sync: one commit importing the author's shared .agents/skills library (cinematic-shot, isometric-motion, refactor-codebase, and companions) from dzhng/skills, the CLI and the npm package untouched at v0.8.5 (releases feed re-checked); trailing-month npm downloads refreshed to 9,979 (2026-11-25 to 2026-12-25, one zero day, the running day, against the 9,778 read for the prior window); forks and open issues refreshed to 254 and 9, counts as of 2026-12-25.
+- 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README with its single-run caveats, the relevance capture still reading 28.63 percent, the combined-cost research, the skill's grep-for-exact-symbols division, the CLI README, the npm registry at v0.8.5 across 20 versions, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 (the newest GitHub release object still v0.8.0) and no push since the 2026-12-24 skills sync; trailing-month npm downloads refreshed to 10,537 (2026-11-30 to 2026-12-29, one zero day); forks and open issues refreshed to 255 and 9, counts as of 2026-12-30.
 
 ## See also
 

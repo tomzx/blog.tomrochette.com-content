@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-30
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
 # 55 most recent digest lines here (238 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-29 | context-engines | an npm train that skips a version the changelog does name is recorded from the registry's per-version time map | graft jumping 0.32.0 to 0.33.1 with no 0.33.0 entry in the time map and the changelog ending at 0.33.0, extending the 2026-12-25 changelog-skip line from the registry side"

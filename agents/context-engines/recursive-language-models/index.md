@@ -1,7 +1,7 @@
 ---
 title: Recursive Language Models
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engineering, inference-time-compute, long-context]
 readability: 3
@@ -65,6 +65,11 @@ Harness-level sub-agent delegation hands context to a child under fixed rules; a
 
 Recommended for research and benchmark work on tasks whose context far exceeds the window (corpora, log dumps, long documents) with a cheap sub-model doing the reading.
 Not for latency-sensitive production paths, and not for teams that need third-party-replicated numbers before adopting an inference strategy.
+
+## Changes
+
+- 2026-12-29 - Created.
+- 2026-12-30 - Added this Changes section, missing at creation, and re-verified every cited URL in the rotation (all intact; the repository still pushed 2026-12-06 with v0.1.4 the newest release and PyPI at 0.1.4).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: LLMLingua
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, prompt-compression, research]
 readability: 3
@@ -24,7 +24,7 @@ MIT-licensed, built by the Microsoft Research group behind the papers (Huiqiang 
 
 ## Status
 
-Research-mature and in maintenance: 6,746 stars as of 2026-10-13 and 485 forks and 135 open issues as of 2026-12-25, created 2023-07-07, main newest-committed 2026-11-24 (the `context_budget` parsing change below, the first code change since October 2025 after a run of GitHub Actions supply-chain pins), with the repository's 2026-11-30 pushed date reading as a dependabot GitHub Actions bump on a non-default branch, as of 2026-12-25 (GitHub API).
+Research-mature and in maintenance: 6,746 stars as of 2026-10-13 and 488 forks and 135 open issues as of 2026-12-30, created 2023-07-07, main newest-committed 2026-11-24 (the `context_budget` parsing change below, the first code change since October 2025 after a run of GitHub Actions supply-chain pins), with the repository's 2026-11-30 pushed date reading as a dependabot GitHub Actions bump on a non-default branch, as of 2026-12-30 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/LLMLingua&type=date&theme=dark&legend=top-left" />
@@ -82,6 +82,7 @@ My disagreeable claim: the newer compression products in this category are selli
 - 2026-12-16 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, README with the method family, the 20x and 21.4 percent claims, SecurityLingua, and the contribution-CLA requirement unchanged, PyPI, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 (14 releases), the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (476 and 131).
 - 2026-12-20 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points with the comment total reading 43 against the 47 recorded through 2026-12-16, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (480 and 133).
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (485 and 135).
+- 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (488 and 135).
 
 ## See also
 
