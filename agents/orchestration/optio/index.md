@@ -1,7 +1,7 @@
 ---
 title: Optio
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
 readability: 3
@@ -36,7 +36,7 @@ As of 2026-12-19 the release line stands at v0.29.3 (2026-12-18) past v0.29.2 (2
 As of 2026-12-20 main pushed 2026-12-20 with v0.29.3 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v0.30.0 (2026-12-20) past v0.29.3 (2026-12-18), with main pushed 2026-12-21 (GitHub API), per the GitHub releases feed.
 
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the default branch pushed 2026-12-27 and the repository reads pushed 2026-12-28 (repo-level) with v0.30.0 (2026-12-20) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&legend=top-left" />
@@ -86,6 +86,7 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 - 2026-12-17 - Recorded v0.29.1 (2026-12-16) at the release head past v0.29.0 (2026-12-14), the default branch pushed 2026-12-16.
 - 2026-12-22 - Volatile refresh: recorded v0.30.0 (2026-12-20) past v0.29.3 (2026-12-18).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 (repo-level) with the default branch at 2026-12-27 and v0.30.0 (2026-12-20) still the latest release; the README re-read still carrying the fifteen trigger types and the hostile-tenant pod warning.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
@@ -41,6 +41,7 @@ As of 2026-12-20 the repository was pushed 2026-12-20 (GitHub API) with the four
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 As of 2026-12-27 the repository reads pushed 2026-12-26 (repo-level) with the default branch develop's latest commit on 2026-12-25 and the four v1.7.0 trains still the newest releases (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with a new prerelease line opened that day: server-v4.0.0-prerelease and vscode-v2.0.0-prerelease (both published 2026-12-30) past the four v1.7.0 stable trains (GitHub API).
 
 ## Strengths
 
@@ -84,6 +85,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - 2026-12-12 - Volatile refresh: recorded the server train advancing to server-v3.7.0 (2026-12-11), past the v3.6.0 stable the prerelease tags had matched.
 - 2026-12-20 - Volatile refresh: recorded the client trains' stable v1.7.0 releases (vscode, typescript, python clients, all 2026-12-11), the prerelease-only client description replaced.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the four v1.7.0 trains still the newest stable releases with the server-v4.0.0-prerelease and vscode-v2.0.0-prerelease line opened 2026-12-30 recorded past them; the README re-read still carrying the CrewAI and LangChain node support, the no-enterprise-edition MIT statement, and the battle-tested claim.
 
 ## See also
 

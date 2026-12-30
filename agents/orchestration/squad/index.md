@@ -1,7 +1,7 @@
 ---
 title: Squad
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, copilot]
 readability: 3
@@ -17,7 +17,7 @@ Squad is Brady Gaster's MIT-licensed CLI that assembles persistent, human-led AI
 ## What it is
 
 A CLI (`npm install -g @bradygaster/squad-cli`) whose `squad init` creates a `.squad/` directory holding `team.md`, member files, charters, and routing rules; each member runs in its own context, reads only its own knowledge, and writes back what it learned so the work stays inspectable (README).
-Sessions run inside GitHub Copilot CLI (`copilot --agent squad`), with GitHub authentication wired for issues, PRs, and a workflow the README calls Ralph; a `--preset default` flag gives a configured team instantly.
+Sessions run inside GitHub Copilot CLI (`copilot --agent squad`) by default, and `--client` projects the same team into Claude Code, Kiro, OpenCode, Cursor, OpenAI Codex, or Google Antigravity, each host getting a native coordinator file plus MCP wiring; GitHub authentication stays wired for issues and PRs, and a `--preset default` flag gives a configured team instantly (README, fetched 2026-12-30).
 The repo sits at 3,282 stars with 507 forks, MIT, created 2026-02-06, TypeScript (GitHub API, as of 2026-10-15).
 It entered this pile from the Awesome Multi-Agent Orchestrators directory's new entries.
 
@@ -32,7 +32,7 @@ Traction is concentrated: npm recorded 11,413 downloads of `@bradygaster/squad-c
   As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-23 and v2.0.0 (2026-11-19) still the latest release (GitHub API).
 Independent discussion is nearly absent: the largest HN thread I found has 2 points, so the footprint is GitHub plus npm alone, which is itself a signal.
 
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v2.0.0 (2026-11-19) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=github/squad&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=github/squad&type=date&legend=top-left" />
@@ -48,7 +48,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API
 
 ## Cautions
 
-- Hard-locked to GitHub Copilot CLI; if you use Claude Code, Codex, or OpenCode, this tool is not for you.
+- No longer Copilot-only but multi-host by README claim: `--client` projects the team into six hosts beside Copilot, with a Claude Code plugin and a live `squad dashboard`, and the depth of each host's coverage is untested by third parties (README, fetched 2026-12-30).
 - Alpha with documented breaking changes, so team files you build now may need migration later.
 - **Community scrutiny is thin**: a 2-point HN thread and no third-party coverage I could find, so traction numbers rest on the maintainer's own channels.
 - The teammate-files model is young and unproven at scale; it is a productivity experiment by a single known maintainer, not a supported product.
@@ -66,8 +66,8 @@ It requires a GitHub Copilot subscription to run sessions, which is the real cos
 
 ## Bottom line
 
-Recommended for individual developers already living in GitHub Copilot CLI who want persistent, reviewable multi-agent teamwork with a human in charge.
-Not for teams on other agent runtimes, or anyone who needs a stable, community-validated API today.
+Recommended for individual developers living in GitHub Copilot CLI or one of the six projected hosts who want persistent, reviewable multi-agent teamwork with a human in charge.
+Not for anyone who needs a stable, community-validated API today or independent evidence the multi-host projections hold up.
 
 ## Changes
 
@@ -84,6 +84,7 @@ Not for teams on other agent runtimes, or anyone who needs a stable, community-v
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the npm week ending 2026-12-13 reads 3,342 downloads, v2.0.0 (2026-11-19) still the latest release with the default branch pushed 2026-12-04.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository and main both pushed 2026-12-23 with v2.0.0 (2026-11-19) still the latest release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verification with a product change: the README no longer locks Squad to Copilot CLI, projecting the same team files through `--client` into Claude Code, Kiro, OpenCode, Cursor, OpenAI Codex, and Google Antigravity beside Copilot, with a Claude Code plugin and a live `squad dashboard`; the Copilot-lock caution rewritten and the What-it-is and Bottom line updated (README re-read 2026-12-30); v2.0.0 (2026-11-19) still the latest release, the repository pushed 2026-12-30, and npm's trailing month re-read at 15,596 (to 2026-12-28).
 
 ## See also
 

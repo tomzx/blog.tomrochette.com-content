@@ -1,7 +1,7 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
@@ -21,7 +21,7 @@ Twelve engines work side by side in one office, and API keys and local models (O
 Every agent has its own folder, memory, and mailbox, and agents talk through the hive, a local git repository of plain files where an agent writes to its outbox and only the app commits.
 Michael, the orchestrator, takes your request, assigns and routes the work, and puts what needs you (spend, deletions, a change of scope) in an Ask me queue, while a circuit breaker watches every agent for loops, error storms, and runaway spend beside a token cap per agent.
 The office is a deterministic simulation that uses no tokens once designed, schedules and webhooks start work on their own, Slack threads send work in, and a Sandbox Office runs agents on their own copy of a project inside a small Linux machine.
-It is an Electron and TypeScript app for macOS 12+, Windows 10/11, and a modern Linux desktop, made by Chaitanya Giri, an individual developer based in India, who sells the paid editions through harnessmd.com (README fetched 2026-12-05; privacy policy effective 2026-12-01).
+It is an Electron and TypeScript app for macOS 12+, Windows 10/11, and a modern Linux desktop, made by Chaitanya Giri, an individual developer based in India, who sells the paid editions through harnessmd.com (README fetched 2026-12-05; privacy policy effective 2026-12-28).
 The site says there is no phone app yet, and on a phone it offers Slack and a link that sends the download to your computer (site, as of 2026-12-05).
 
 ## Status
@@ -40,7 +40,7 @@ The Rank Agents review is a document review that states it did not install the a
 As of 2026-12-20 main pushed 2026-12-19 with v0.5.5 (2026-10-01) still the latest release (GitHub API).
 As of 2026-12-23 the repository reads pushed 2026-12-22 with main's head commit 2026-12-22 and v0.5.5 (2026-10-01) still the latest release; the privacy policy re-fetched and still effective 1 December 2026 (GitHub API, harnessmd.com/privacy).
 
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.5.5 (2026-10-01) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -52,7 +52,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API
 ## Cautions
 
 - Two products under one name: the MIT repository is Munder Difflin Classic, released as source you build yourself, while the vendor's installers carry a Pro workspace the README says is not open source (README, fetched 2026-12-05).
-- The installed app's data terms differ from the repository's telemetry document: from 0.5.2 the app needs an account, from 0.5.8 usage events and a monthly token count are required with no setting to turn them off and DO_NOT_TRACK ignored, and PostHog stores each event's IP address, while TELEMETRY.md in the repository still lists a settings switch and DO_NOT_TRACK as opt-outs (privacy policy effective 2026-12-01; TELEMETRY.md fetched 2026-12-05).
+- The installed app's data terms differ from the repository's telemetry document: from 0.5.2 the app needs an account, from 0.5.8 usage events and a monthly token count are required with no setting to turn them off and DO_NOT_TRACK ignored, and PostHog stores each event's IP address, while TELEMETRY.md in the repository still lists a settings switch and DO_NOT_TRACK as opt-outs (privacy policy effective 2026-12-28; TELEMETRY.md fetched 2026-12-05).
 - On the free plan agents run only while the app can count their tokens, and the Rank Agents review reports a free-plan user whose Devin CLI engine could not start because its tokens could not be counted (privacy policy; Rank Agents, 2026-11-20).
 - The same review relays a read-only source review (issue 873) that found the app writing Claude Code bypass-warning settings into the user's global settings file without asking, with Auto mode on by default; I did not trace that code path myself (Rank Agents, 2026-11-20).
 - The launch thread's top comments split between delight and dismissal, and its one hands-on account lists settings that do not persist, broken macOS notifications, and work that bounces between agents instead of running a pipeline (Hacker News, 2026-08-22).
@@ -95,6 +95,7 @@ Not for anyone who needs an installer without an account and required usage even
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the GitHub release list still headed by v0.5.5 (2026-10-01) with 0.6.0 unreleased, and main pushed 2026-12-14.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 with v0.5.5 (2026-10-01) still the latest release, and the privacy policy still reads effective 1 December 2026 on re-fetch.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the repository pushed 2026-12-30 with v0.5.5 (2026-10-01) still the latest release and 0.6.0 still unreleased in the changelog; the privacy policy re-dated effective 28 December 2026 with its terms standing (the account requirement, the required usage events, the PostHog sink, and the DO_NOT_TRACK wording re-read), and the Free, Pro, and Max tiers re-read unchanged on the pricing page.
 
 ## See also
 
@@ -118,7 +119,7 @@ Not for anyone who needs an installer without an account and required usage even
 - https://munderdiffl.in - the site: the office, simulations, Sandbox Office, phone send-to-computer link, and the launch badges, as of 2026-12-05
 - https://munderdiffl.in/pricing.html - the Free, Pro, Max, and Teams tiers, the token top-up, and the Cloud Office parts pricing, as of 2026-11-27
 - https://munderdiffl.in/blog/ - the vendor's blog index: 392 posts with daily entries, as of 2026-11-27
-- https://harnessmd.com/privacy - the privacy policy effective 2026-12-01: the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing
+- https://harnessmd.com/privacy - the privacy policy effective 2026-12-28: the account requirement from 0.5.2, required usage events and token counts from 0.5.8 with no opt-out, source builds sending nothing
 - https://news.ycombinator.com/item?id=49398152 - the 312-point thread of 2026-08-22 with the founder's answers and the hands-on critique
 - https://hn.algolia.com/api/v1/items/49398152 - the thread tree: 131 comments from 89 distinct authors, as of 2026-11-27
 - https://dev.to/renolu/munder-difflin-runs-an-office-of-agents-on-the-coding-clis-you-already-pay-for-2jnc - the 2026-09-28 third-party walkthrough of the terminal, hive, and orchestrator design

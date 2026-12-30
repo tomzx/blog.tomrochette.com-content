@@ -1,7 +1,7 @@
 ---
 title: Scion
 created: 2026-10-06
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, containers, isolation, control-plane, google]
 readability: 3
@@ -39,7 +39,7 @@ The README states plainly that Scion is not an officially supported Google produ
 InfoQ's April 2026 coverage framed it as an experimental testbed with partial Codex and OpenCode support and documented its idiosyncratic lexicon (grove, hub, runtime broker).
 The 230-point, 62-comment Hacker News thread from April 2026 is the largest practitioner debate in this category.
 
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.4.0 (2026-12-07) still the newest stable and the preview line renumbered to v0.6.0-preview.1 (2026-12-28) past v0.5.0-preview.2 (2026-12-18), no v0.5.0 stable cut, the nightlies publishing through nightly-20261230 (GitHub API).
 
 ## Strengths
 
@@ -87,6 +87,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 - 2026-12-10 - Volatile refresh: recorded v0.4.0 shipping stable (2026-12-07) past the preview line the note had followed.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.4.0 still the newest stable, the nightly train through nightly-20261218.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the preview line's renumber from v0.5.0-preview.2 (2026-12-18) to v0.6.0-preview.1 (2026-12-28) recorded beside v0.4.0 (2026-12-07) still the newest stable and the nightly train through nightly-20261230; the README re-read still carrying the not-officially-supported disclaimer and the VRP ineligibility.
 
 ## See also
 

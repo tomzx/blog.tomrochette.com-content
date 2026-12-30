@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -37,7 +37,7 @@ As of 2026-12-15 the release line stands at v1.1.1 (2026-12-15), per the GitHub 
   As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
 
 As of 2026-12-19 the release line stands at v1.1.6 (2026-12-17) past v1.1.4 and v1.1.5 (both 2026-12-17), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
+As of 2026-12-30 the default branch pushed 2026-12-28 and the repository reads pushed 2026-12-28 (repo-level) with v1.1.6 (2026-12-17) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&legend=top-left" />
@@ -96,6 +96,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-16 - Recorded the v1.1.3 release (2026-12-15) after v1.1.2.
 - 2026-12-17 - Recorded the v1.1.4 release (2026-12-16).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 with v1.1.6 (2026-12-17) still the latest release, and the Algolia query still returns zero threads, the no-HN-footprint record standing.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: TAKT
 created: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
 readability: 3
@@ -38,7 +38,7 @@ The author holds 2,186 of 2,424 commits, about 90 percent (GitHub API, as of 202
 The independent record is one blog post (ZIDOOKA!, 2026-08-22) that walks the workflow model and closes on its maintenance cost; Hacker News carries no story naming the project, its only Takt hit being a 2015 Android library, and I found no benchmark or hands-on test.
 
 As of 2026-12-19 the tag line tops at v0.82.0 (tag commit 2026-12-18), past the v0.81.0 recorded 2026-12-16, still with no GitHub release cut (GitHub tags).
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with the tag line topping at v0.83.0 (tag commit 2026-12-27) past v0.82.0 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&legend=top-left" />
@@ -84,6 +84,7 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the tag line advanced to 0.80.0 (2026-12-11, the experimental Director dashboard) after 0.79.0 (2026-12-05), still no GitHub release cut, npm trailing month 37,393 (to 2026-12-13).
 - 2026-12-17 - Recorded the tag train at v0.81.0 (tag commit 2026-12-16, npm latest 0.81.0) past v0.80.0 (2026-12-11), repairing the matrix cell that had run ahead of the prose.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the tag train advanced to v0.83.0 (tag commit 2026-12-27) past v0.82.0 with no GitHub release cut, npm's trailing month re-read at 46,202 (to 2026-12-28), and the README re-read still carrying the nine-provider list.
 
 ## See also
 

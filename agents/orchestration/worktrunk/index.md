@@ -1,7 +1,7 @@
 ---
 title: Worktrunk
 created: 2026-08-30
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, git-worktrees, cli, open-source]
 readability: 3
@@ -38,7 +38,7 @@ As of 2026-12-09 Worktrunk's release line stands at v0.84.0 (2026-12-08), per th
 
 About 150 releases in eleven months; still pre-1.0 with breaking changes per release, and effectively a single-maintainer project.
 
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.85.1 (2026-12-13) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -90,6 +90,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - 2026-12-14 - Recorded the v0.85.1 release (2026-12-13).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.85.1 still the latest release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.85.1 (2026-12-13) still the latest release with the default branch at 2026-12-30, and the README re-read still carrying the worktree-and-hooks model.
 
 ## See also
 

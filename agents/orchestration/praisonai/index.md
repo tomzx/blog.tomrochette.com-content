@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-26
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -38,11 +38,12 @@ As of 2026-12-22 the latest release is v4.9.12 (2026-12-21) after v4.9.11, v4.9.
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&legend=top-left" />
 </picture>
 
-**The critical record matters more than the star count here: a GitHub advisory published 2026-06-25 (GHSA-5r6c-gj4g-r697, CVE-2026-60085, rated critical on its page, affecting praisonai 4.6.77 and earlier and patched in 4.6.78) reported that SecurityPolicy command, path, and import restrictions were completely unenforced by the default SubprocessSandbox backend, so the sandbox story deserves direct verification before you lean on it.**
+**The critical record matters more than the star count here: the repository's advisory page read 2026-12-30 lists 30 advisories, four of them critical, starting with the one below published 2026-06-25 (GHSA-5r6c-gj4g-r697, CVE-2026-60085, rated critical on its page, affecting praisonai 4.6.77 and earlier and patched in 4.6.78, reporting that SecurityPolicy command, path, and import restrictions were completely unenforced by the default SubprocessSandbox backend), two more criticals published the same day (code injection via f-string interpolation in the Deploy API server generation, CVE-2026-62176, and arbitrary file write and command execution through AICoder LLM tool calls), and a 2026-11-16 critical on the claw interface whose authentication middleware guards only the /api/ prefix while the same handlers are served unprefixed, with a long high-severity tail behind them, so the sandbox story deserves direct verification before you lean on it.**
 Press traction is thin, two 2-point Hacker News threads in July 2024, while the README carries a "Highlighted by Elon Musk" badge linking an X post I could not fetch (X serves no machine-readable pages), so I record the badge as a claim and the HN record as the measurable footprint.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v4.10.0 (2026-12-25) the release head past v4.9.12 (GitHub API).
 As of 2026-12-26 the release head reads v4.12.0 (2026-12-25) past v4.11.0 (2026-12-25) (GitHub API).
+As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v4.12.0 (2026-12-25) still the release head and `praisonaiagents` re-read at 1.12.0 on PyPI, up from 1.9.4 as of 2026-12-17 (GitHub API, PyPI).
 
 ## Strengths
 
@@ -102,6 +103,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-22 - Volatile refresh: recorded v4.9.12 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v4.10.0 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v4.12.0 (2026-12-25) as the release head past v4.11.0 (2026-12-25) (GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); v4.12.0 (2026-12-25) still the release head with `praisonaiagents` re-read at 1.12.0 on PyPI, and the advisory count expanded from the one cited critical to four (the two same-day June 2026 criticals on the Deploy API code injection and the AICoder file write, and the 2026-11-16 claw authentication bypass) across a 30-advisory page.
 
 ## See also
 
@@ -115,6 +117,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - https://github.com/MervinPraison/PraisonAI - the repository, README harness framing, stars, and license.
 - https://docs.praison.ai/ - the documentation site.
 - https://pypi.org/project/praisonaiagents/ - the Python package, 1.8.9 as of 2026-12-07 (PyPI JSON API).
-- https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-5r6c-gj4g-r697 - the advisory on unenforced SecurityPolicy restrictions in the default SubprocessSandbox backend, published 2026-06-25 with critical severity, praisonai 4.6.77 and earlier affected and 4.6.78 patched (CVE-2026-60085; re-read 2026-12-07, when the earlier 2026-08-03 date did not match the page).
+- https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-5r6c-gj4g-r697 - the advisory on unenforced SecurityPolicy restrictions in the default SubprocessSandbox backend, published 2026-06-25 with critical severity, praisonai 4.6.77 and earlier affected and 4.6.78 patched (CVE-2026-60085; re-read 2026-12-07, when the earlier 2026-08-03 date did not match the page)
+- https://github.com/MervinPraison/PraisonAI/security/advisories - the repository's advisory page (fetched through the API 2026-12-30): 30 advisories, four of them critical, including the 2026-11-16 claw authentication bypass and two same-day June 2026 criticals beside the one above.
 - https://praison.ai - the install entry point the README's curl line uses.
 - https://news.ycombinator.com/item?id=40885570 - the 2-point July 2024 launch thread, the measurable press footprint.
