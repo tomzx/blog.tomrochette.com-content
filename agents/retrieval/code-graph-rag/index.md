@@ -1,7 +1,7 @@
 ---
 title: Code-Graph-RAG
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, code-retrieval, knowledge-graph, rag, llm=glm-5.4]
 readability: 3
@@ -28,7 +28,7 @@ Made by an independent developer, with an Enterprise Services section on the REA
 ## Status
 
 **Actively shipping and early: 5.2k stars in sixteen months with almost no independent discussion.**
-5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-29 with the default branch's latest commit the 0.11.4 version bump, dated 2026-12-29, four bumps past the published 0.11.0, with 28 open issues (GitHub API, as of 2026-12-29, down from 263 on 2026-12-28, 296 on 2026-12-27, and 295 on 2026-12-26 on the same repository-API metric, a one-day drop of 235).
+5,252 stars and 702 forks as of 2026-10-14, pushed 2026-12-30 with the default branch's latest commit the 0.11.15 version bump, dated 2026-12-30, fifteen bumps past the published 0.11.0, with 57 open issues (GitHub API, as of 2026-12-30, up from 28 on 2026-12-29, which was down from 263 on 2026-12-28, 296 on 2026-12-27, and 295 on 2026-12-26 on the same repository-API metric, a one-day drop of 235).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vitali87/code-graph-rag&type=date&theme=dark&legend=top-left" />
@@ -117,6 +117,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 - 2026-12-27 - Refreshed the repository activity (pushed 2026-12-27 with the default branch's latest commit the 0.9.8 version bump, seven bumps past the published 0.9.1, 296 open issues, up from 295 on 2026-12-26); PyPI still at 0.9.1 across 48 releases (re-fetched 2026-12-27).
 - 2026-12-28 - Recorded the PyPI train jumping to 0.10.0 (2026-12-28, 49 releases, the 0.10 line's opener and a breaking-change release whose notes headline the `.env` confinement, moving every setting the analysed repository's own `.env` file could set to shell exports with remote addresses, network exposure, and outbound OpenAI keys gated) and refreshed the repository activity (pushed 2026-12-28 with the default branch's latest commit the 0.10.1 version bump, one bump past the published 0.10.0, 263 open issues, down from 296 on 2026-12-27).
 - 2026-12-29 - Recorded the PyPI train jumping to 0.11.0 (2026-12-28, 50 releases, published hours after the prior pass read 0.10.0 as latest; a breaking-change release naming the protobuf index after the Git origin's repository, dropping absolute_path from the graph records, and honoring nested ignore files) and refreshed the repository activity (pushed 2026-12-29 with the default branch's latest commit the 0.11.4 version bump, four bumps past the published 0.11.0, 28 open issues on the repository-API metric, down from 263 on 2026-12-28, a one-day drop of 235).
+- 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 with the default branch's latest commit the 0.11.15 version bump, fifteen bumps past the published 0.11.0, 57 open issues on the repository-API metric, up from 28 on 2026-12-29); PyPI still at 0.11.0 across 50 releases.
 
 ## See also
 
@@ -127,7 +128,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 
 ## References
 
-- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-29 with the default branch's latest commit the 0.11.4 version bump, dated 2026-12-29, 28 open issues (GitHub API, as of 2026-12-29, down from 263 on 2026-12-28, 296 on 2026-12-27, and 295 on 2026-12-26; read through gh)
+- https://api.github.com/repos/vitali87/code-graph-rag - 5,252 stars (as of 2026-10-14), 702 forks, MIT, created 2025-06-16, pushed 2026-12-30 with the default branch's latest commit the 0.11.15 version bump, dated 2026-12-30, 57 open issues (GitHub API, as of 2026-12-30, up from 28 on 2026-12-29, down from 263 on 2026-12-28, 296 on 2026-12-27, and 295 on 2026-12-26; read through gh)
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/README.md - the two-component architecture, compiler frontends, runtime tracing, language support, the embedded SQLite default with Memgraph and Neo4j opt-in, the release-cadence table, and the Enterprise Services section with its cloud-hosted, on-premise, and air-gapped offerings (re-fetched 2026-12-26 with the query-interface wording moved to the deterministic CLI, Python SDK, and MCP framing for external AI assistants such as Claude Code after the 0.9.1 harness removal; the fully-supported list, the embedded SQLite default, and the Enterprise Services section unchanged)
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/NEWS.md - the feature-news ledger behind the active-maintenance claim; the four grown entries rendered into the 0.6.62 publish together with five new headlines (CommonJS renamed-property import resolution, class-field-type-retaining incremental syncs, receiver-scoped Python property reads, rejected cross-language internal import targets, and constructor attribute-field initializer handling), re-fetched 2026-11-16; the entries grown past the 0.7.1 headlines rendered into the 0.7.79 publish together with the refined-code-analysis and surface-definition headlines, re-fetched 2026-11-22; re-fetched 2026-12-03 with the Lean 4 support highlight in the Latest News block; re-fetched 2026-12-05 with that block unchanged since the 0.7.180 publish (handoff enhancements, Go type checker fixes, and Lean 4 support above the release marker); re-fetched 2026-12-18 with the Latest News block unchanged; re-fetched 2026-12-26 with the block re-led by the Rust-engine Go default, the JS/TS preview, the error-handling, and the self-hosted ArcadeDB and gRPC entries above the release marker
 - https://pypi.org/pypi/code-graph-rag/json - version 0.11.0 (2026-12-28), 50 releases (fetched 2026-12-29, latest; 0.10.0 of 2026-12-28 behind it at 49 releases; 0.9.1 of 2026-12-26 behind that at 48 releases, re-fetched unchanged 2026-12-27; 0.7.294 of 2026-12-15 behind it at 47 releases, re-fetched unchanged 2026-12-18, 2026-12-19, and 2026-12-20; 0.7.239 of 2026-12-09 behind that at 46 releases, 0.7.180 of 2026-12-01 behind that at 45 releases, and 0.7.129 of 2026-11-26 behind that at 44 releases; 0.7.79 of 2026-11-21 behind it; the 0.7 line opened 2026-11-17 at 0.7.1 with no 0.7.0 published, the 0.6 line ended at 0.6.62 (2026-11-15) with no 0.7.0 published, and the 0.5 line never published past 0.5.0 of 2026-11-03)

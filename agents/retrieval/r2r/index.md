@@ -1,7 +1,7 @@
 ---
 title: R2R
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, knowledge-graph]
 readability: 3
@@ -82,6 +82,7 @@ My disagreeable claim: R2R's silence is the market's verdict that a REST-wrapped
 - 2026-12-16 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07, now 134 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production dormancy warning still on the entry verbatim) with the grounded claims re-checked in the fetched page text; all claims unchanged, and the Cautions open-issue figure aligned from its stale 132 reading to 134.
 - 2026-12-20 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07 with 134 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable); the one claim that moved is the awesome-rag-production entry, which no longer carries the dormancy warning the note quoted and now reads as a neutral feature description, so the Status sentence was rewritten.
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07, now 135 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged with its three R2R stories still at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production entry still carrying no dormancy warning with its neutral description intact); all claims unchanged, with the open-issue figure aligned to 135.
+- 2026-12-30 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07 with 135 open issues, PyPI re-verified at 3.6.6 across 225 releases, the HN launch footprint unchanged with its three R2R stories still at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production entry still carrying no dormancy warning with its neutral description intact); all claims unchanged.
 
 ## See also
 

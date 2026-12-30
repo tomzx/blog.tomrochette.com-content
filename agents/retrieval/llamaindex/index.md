@@ -1,7 +1,7 @@
 ---
 title: LlamaIndex
 created: 2026-08-24
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, retrieval, frameworks, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ In February 2026 the same team also open-sourced [LiteParse](https://github.com/
 ## Status
 
 Active and heavily used.
-The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-22 at the repository level with 1,940 open issues counting pull requests (GitHub API, as of 2026-12-28; the default branch's latest commit the Claude Opus 5.6 and Sonnet 5.6 support merge, #25080, dated 2026-12-21, so the push landed on main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September (still latest, re-verified 2026-12-28).
+The `run-llama/llama_index` repository shows 52.5k stars and 8.3k forks as of 2026-10-13, pushed 2026-12-30 at the repository level with 1,966 open issues counting pull requests (GitHub API, as of 2026-12-30; the default branch's latest commit still the Claude Opus 5.6 and Sonnet 5.6 support merge, #25080, dated 2026-12-21, so the push landed off main), with 7,956 commits as of 2026-10-10, and the repository's latest tagged release is v0.14.26 (2026-11-13), the first tagged release since v0.14.25 in September (still latest, re-verified 2026-12-30).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=run-llama/llama_index&type=date&theme=dark&legend=top-left" />
@@ -117,6 +117,7 @@ That claim is arguable, which is the point.
 - 2026-12-22 - Rotation re-verification re-fetched every cited URL live (the docs root still carrying the LlamaCloud-is-now-LlamaParse rename banner, the node-parsers page still documenting CodeSplitter and the Chonkie-wrapping Chunker, both pricing pages live, and both HN threads live), with the pricing re-read finding the page changed, recorded separately below.
 - 2026-12-22 - Recorded the LlamaParse pricing change: the pay-as-you-go overage moved $1.50 to $1.25 per 1,000 credits, Pro's included credits moved 400,000 to 500,000 a month with its overage moving $1.25 to $1 per 1,000 credits, and the per-page credit table and the one-time 800k bonus stayed listed; appended the price history row and rewrote the Pricing section.
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live and re-read the pricing pages figure by figure (the US page's pay-as-you-go, Pro, and Enterprise tiers, the $1.25 and $1 per-1,000 overages, the 500,000 monthly Pro credits, the one-time 800k bonus, and the 1, 3, 10, and 25-credit page table all unchanged, the Europe page carrying the same figures, no Starter tier), re-checked the README's parsing-engine focus note, the docs root's LlamaCloud-is-now-LlamaParse banner, the node-parsers page's CodeSplitter and Chonkie-wrapping Chunker, and both HN threads at 480 and 151 points, and re-read the repository at pushed 2026-12-22 unchanged with 1,940 open issues counting pull requests and v0.14.26 still the latest tagged release; no price moved.
+- 2026-12-30 - Rotation re-verification re-fetched every cited URL live (the README's parsing-engine NOTE block re-checked word for word, the docs root still carrying the LlamaCloud-is-now-LlamaParse banner, the node-parsers page still documenting CodeSplitter and the Chonkie-wrapping Chunker, both pricing pages re-read figure by figure with no tier, overage, credit-table, or bonus figure moved, and both HN threads live) and refreshed the repository activity (pushed 2026-12-30 at the repository level, a push off main with the default branch's latest commit still the Claude Opus 5.6 and Sonnet 5.6 support merge, #25080, dated 2026-12-21, 1,966 open issues counting pull requests); v0.14.26 remains the latest tagged release.
 
 ## See also
 
@@ -127,7 +128,7 @@ That claim is arguable, which is the point.
 
 ## References
 
-- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-12-28), pushed 2026-12-22 at the repository level with the default branch's latest commit the Claude Opus 5.6 and Sonnet 5.6 support merge dated 2026-12-21 (#25080), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-28)
+- https://github.com/run-llama/llama_index - repository scale (52.5k stars), MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks (re-verified unchanged 2026-12-30), pushed 2026-12-30 at the repository level with the default branch's latest commit still the Claude Opus 5.6 and Sonnet 5.6 support merge dated 2026-12-21 (#25080), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-30)
 - https://github.com/run-llama/liteparse - the open-source Rust parser sibling, 12,824 stars (as of 2026-10-11), Apache-2.0, pushed 2026-12-26 (GitHub API, as of 2026-12-28)
 - https://docs.llamaindex.ai/en/stable/ - framework documentation structure: RAG pipeline, agents, workflows, LlamaParse (re-verified live 2026-12-28; the docs root still carries the LlamaCloud-is-now-LlamaParse rename banner)
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter (tree-sitter) and Chunker (Chonkie) node parsers (re-verified unchanged 2026-12-28)
