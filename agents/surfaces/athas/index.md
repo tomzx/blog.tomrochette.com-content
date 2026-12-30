@@ -1,7 +1,7 @@
 ---
 title: Athas
 created: 2026-12-04
-updated: 2026-12-23
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
 readability: 3
@@ -30,7 +30,7 @@ The AGPL-3.0 license comes with a Contributor License and Feedback Agreement tha
 
 ## Status
 
-**Active on a fast train, with a native rewrite ten days old and no independent coverage.**
+**Active on a fast train, with a native rewrite five weeks old and no independent coverage.**
 The repository was created 2025-06-21 and shows 3,313 stars and 274 forks as of 2026-12-04, with 97 releases of which 48 are stable, 57 contributors listed, and 14 open issues as of 2026-12-20.
 The latest stable is v0.21.3 (December 14, updates startable directly from the notification with the notes opening in the What's New tab, large screenshots prepared in the background on paste or drop with the original file untouched and only the attachment resized, and the command palette calling the AI switch by name through the Features: Disable AI and Enable AI commands) above v0.21.2 (December 13, pull request review in a Source Control diff viewer with split and unified views, patch search, and a filtered file list, change bars in the margin, and runs of unchanged lines that collapse and expand) above v0.21.1 (December 12, search across sessions and project files with a Sessions, Files, or All scope and archived conversations in the Sessions menu, a usage breakdown behind the composer's progress ring, and an integrations catalog of MCP servers, sandboxes, agents, and apps) above v0.21.0 (December 9, released as the native GPUI Athas with a Windows repair batch of background git and the helpers no longer opening console windows, Node.js discovery on Windows, and a fix for the crash on the launch after an unfinished one, plus editor work from wrappingIndent and merge-conflict lenses to splits editing one document, Cursor joining the startable agents, and a LiteLLM proxy as a provider of its own) above v0.20.0 (December 1, 2026) above v0.19.1 (November 26) and the rewrite release v0.19.0 (November 24), whose notes carry the details while the 0.19.1 and 0.20.0 entries between are title-only lines.
 The home page counts 87 integrations and 42,445 downloads as of 2026-12-20 (40,749 on 2026-12-15), both vendor counters.
@@ -55,21 +55,22 @@ The footprint is the product's own pitch, three times over: one Hacker News thre
 - The Hacker News record is three submissions of the site's own pitch line, and the sharpest reply asked why "agentic AI editing" was described in the present tense before the roadmap had begun implementing it.
 - Hosted AI is a credit meter: hosted models cost their API list price plus 10% on every plan, so the Pro tier's $20 of credit buys less than $20 of list-price API time.
 - The rewrite is days old: the 0.19 announcement carries a what-is-still-rough section, and the blog's beta post warned that Windows installers were not signed.
-- Third-party pages already disagree with the vendor: one directory lists a Plus plan at $10 that the official pricing page does not show, as of 2026-12-04.
+- Every paid tier reads Temporarily unavailable on the pricing page as of 2026-12-30, so Free is the only purchasable plan while the restructuring settles.
+- The third-party disagreement resolved: the official page now lists the Plus plan at $10 that a directory showed on 2026-12-04 before the vendor did.
 - AGPL-3.0 with a contributor agreement that reserves other licensing terms; fine for use, worth reading before you embed it in a product.
 
 ## Pricing
 
-Free at $0 with your own AI keys or your Claude Code or Codex subscription, free for commercial use, as of 2026-12-04.
-Pro is $20 per month for settings sync and sharing, $20 of AI credit every month, cloud agents that open pull requests, preview links for local apps, and your GitHub repos in Athas on the web.
-Team Pro is $40 per seat per month with a two-seat minimum, adding $40 of shared AI credit per seat, members, roles, and invites, one bill, and priority support in a Slack channel.
-Yearly billing is two months free, and the Enterprise tier is sold by demo with no price stated.
+Free (Solo) at $0 with your own AI keys or your Claude Code or Codex subscription, free for commercial use, as of 2026-12-30.
+The paid ladder restructured into Plus (Solo) $10 per month, Pro (Solo) $20 per month, and Team $40 per seat per month with a two-seat minimum, each paid tier carrying settings sync and sharing, its price as monthly AI credit ($10, $20, $40 respectively, shared per seat on Team), cloud agents that open pull requests, and preview links for local apps, Team adding members, roles, and invites, centralized billing, and priority Slack support.
+Yearly billing is two months free ($100, $200, $400), and every paid tier reads Temporarily unavailable on the pricing page as of 2026-12-30, so only Free is purchasable right now; Enterprise is sold by demo with no price stated.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-12-04 | Free, Pro, Team Pro | First observed: Free $0 with your own keys, Pro $20 per month, Team Pro $40 per seat per month (two-seat minimum); Enterprise by demo. | https://athas.dev/pricing |
+| 2026-12-30 | Free, Plus, Pro, Team | Ladder restructured: Plus $10 per month joins between Free and Pro (the tier a directory listed on 2026-12-04 before the official page did), Pro carries at $20, Team Pro renames to Team still $40 per seat, and every paid tier reads Temporarily unavailable; Free unchanged. | https://athas.dev/pricing |
 
 ## Compared to
 
@@ -94,6 +95,8 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - 2026-12-20 - Rotation re-verification with every cited URL re-fetched live (all 200 this run, the api.github.com URLs answering the batched fetch directly): the release train unchanged at v0.21.3 (December 14) the newest stable, the repository pushed December 15 (AGPL-3.0, not archived), open issues re-read at 14 (up from 8 on December 15), the home page counters re-read at 87 integrations and 42,445 downloads (up from 40,749 on December 15), and the pricing page re-read with the Free, Pro $20, and Team Pro $40 ladder unchanged; the docs, telemetry, agent-context, enterprise pages, the HN thread, and the directory page all standing.
 
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (AGPL-3.0, not archived), the release train unchanged at v0.21.3 (December 14).
+
+- 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200, one api.star-history.com chart URL answering 403 to the batched fetch while its light twin answered, so no dead source): the release train unchanged at v0.21.3 (December 14) the newest stable, the repository pushed December 28 (AGPL-3.0, not archived), and the pricing page re-read with the ladder restructured, recorded in Pricing and Price history: Plus (Solo) $10 joins between Free and Pro, Team Pro renames to Team, every paid tier reads Temporarily unavailable, and only Free is purchasable as of 2026-12-30; the docs, telemetry, agent-context, and enterprise pages and the HN thread all standing.
 
 ## See also
 

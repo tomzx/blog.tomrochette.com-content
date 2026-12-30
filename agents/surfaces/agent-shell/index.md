@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -20,12 +20,12 @@ Some agents carry ACP built in (Gemini CLI) and others need an adapter package (
 Sessions live in a comint shell or in a viewport for paging through earlier interactions, with thought, tool call, and activity sections that fold, a prompt history, and a traffic viewer for the ACP exchange.
 MCP servers can be declared once in `agent-shell-mcp-servers` so the configuration is not repeated for every agent.
 An experimental mode runs agents in devcontainers or Docker containers.
-It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.8 with Emacs 29.1 as the minimum, read December 28, 2026 above the 1.1.5 recorded December 23.
+It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.12 with Emacs 29.1 as the minimum, read December 30, 2026 above the 1.1.8 recorded December 28.
 
 ## Status
 
 **agent-shell is active and independently covered, but it ships no GitHub releases: 2,133 stars and 275 forks as of 2026-12-05, a 233-point third-party launch thread, and MELPA as the only versioned channel.**
-Created 2025-09-09, pushed 2026-12-27, and 15 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2025-09-09, pushed 2026-12-29, and 15 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
 The repository has no GitHub releases; the version lives in the package header and in the author's dated update posts, the latest being the 0.98 updates of November 20, 2026.
 On Hacker News a third-party thread of 2025-10-12 linking the launch post read 233 points and 46 descendants, a second third-party submission of 2026-01-29 read 37 points and 6 descendants, the author's own update posts read 62, 33, 28, 24, and 6 points, and a 4-point submission of the 0.98 updates came from another account, all as of 2026-12-05.
 
@@ -77,13 +77,16 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-11 - Volatile re-verification on the pushed signal: the repository pushed December 11, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (11 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): the package header re-read at version 1.0.5 above the recorded 0.99.7, the README roster re-read at 26 supported agents above the recorded 25, still no tagged release with MELPA still the versioned channel, and open issues re-read at 15; the repository pushed December 14, 2026 (GPL-3.0, not archived).
-- 2026-12-19 - Volatile re-verification on the pushed signal: the package header re-read at version 1.0.9 above the recorded 1.0.5, the README roster re-read at the same 26 supported agents, still no tagged release with MELPA the versioned channel; the repository pushed December 18, 2026 (GPL-3.0, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (GPL-3.0, not archived), still no tagged release.
+
+- 2026-12-19 - Volatile re-verification on the pushed signal: the package header re-read at version 1.0.9 above the recorded 1.0.5, the README roster re-read at the same 26 supported agents, still no tagged release with MELPA the versioned channel; the repository pushed December 18, 2026 (GPL-3.0, not archived).
 
 - 2026-12-22 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.2 above the recorded 1.0.9, the README roster unchanged at 26 supported agents, the repository pushed December 21, 2026 (GPL-3.0, not archived).
 
 - 2026-12-23 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.5 above the recorded 1.1.2, the repository pushed December 23, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-28 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.8 above the recorded 1.1.5, the README roster re-read at 27 supported agents above the recorded 26, the repository pushed December 27, 2026 (GPL-3.0, not archived), still no tagged release.
+
+- 2026-12-30 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.12 above the recorded 1.1.8, the README roster re-enumerated at the same 27 start commands, the repository pushed December 29, 2026 (GPL-3.0, not archived), still no tagged release. The December 17 and December 19 bullets returned to date order.
 
 ## See also
 

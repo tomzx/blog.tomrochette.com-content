@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-08-24
-updated: 2026-12-23
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, google]
 readability: 3
@@ -52,7 +52,7 @@ Individuals: $0/month with basic weekly rate limits.
 Google AI Pro and AI Ultra raise limits and add a flexible AI credit pool.
 Organizations: Google Cloud terms with consumption-based API pricing via the Gemini Enterprise Agent Platform, included in select Gemini Enterprise subscriptions, Standard and Plus from $30/seat/month with optional seat credits at $10/month (Standard) and $15/month (Plus), or pay-as-you-go with a $0 seat fee, as of 2026-10-16, re-read 2026-12-10 with prices unchanged and the seat-credit add-ons itemized.
 Re-read 2026-12-19 with the org ladder restructured: a Gemini Team plans tier joins beside the Enterprise line (Team Standard starting at $20 USD per seat per month billed annually, Team Premium starting at $100 with 5x the usage, up to 200 seats, rolling out), the $30 line reading under Gemini Enterprise plans starting at $30 USD per seat per month billed annually beside pay-as-you-go at a $0 seat fee, the itemized $10 (Standard) and $15 (Plus) seat-credit add-ons absent from this read and standing dated 2026-12-10, and Gemini Enterprise first-party models drawing from pooled edition seat credits or pay-as-you-go billing.
-Re-read 2026-12-23 with the ladder standing: Individual $0/month naming Gemini Helium and Gemini Hydrogen across the app, Mobile, CLI, IDE extensions, and SDK, Google AI Pro at $19.99 and Ultra from $99.99, the Gemini Team rows standing at $20 and $100 per seat per month billed annually (up to 200 seats, rolling out), the pay-as-you-go row at a $0 seat fee with prepaid credits and no seat caps, and the Gemini Enterprise line starting at $30 billed annually or consumption-only pay-as-you-go; this read newly exposed the monthly-billed Team prices ($25 Standard, $125 Premium per seat per month), the itemized $10 and $15 seat-credit add-ons remain absent, and new individual (Gemini API) and business (Gemini Platform API) bring-your-own-key rows joined the page.
+Re-read 2026-12-23 with the ladder standing: Individual $0/month naming Gemini Helium and Gemini Hydrogen across the app, Mobile, CLI, IDE extensions, and SDK, Google AI Pro at $19.99 and Ultra from $99.99, the Gemini Team rows standing at $20 and $100 per seat per month billed annually (up to 200 seats, rolling out), the pay-as-you-go row at a $0 seat fee with prepaid credits and no seat caps, and the Gemini Enterprise line starting at $30 billed annually or consumption-only pay-as-you-go; this read newly exposed the monthly-billed Team prices ($25 Standard, $125 Premium per seat per month), the itemized $10 and $15 seat-credit add-ons remain absent, and new individual (Gemini API) and business (Gemini Platform API) bring-your-own-key rows joined the page. Re-read 2026-12-30 with the ladder standing: the same individual, Team, Enterprise, and pay-as-you-go rows and figures serving to the static fetch, prices unchanged.
 
 ## Price history
 
