@@ -1,7 +1,7 @@
 ---
 title: Verbatim Citation Gate
 created: 2026-10-10
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, citations, hallucination, guardrails, rag]
 readability: 3
@@ -25,8 +25,8 @@ The docs page describes the maintainer as the Palo Alto AI Research Lab, a self-
 ## Status
 
 Dormant, restored: the whole tonydzi GitHub account vanished as of 2026-12-23 (user, repository, releases, and docs page all 404), four days after the 2026-12-19 rotation had re-fetched every one of them live, and was back by 2026-12-29 with every artifact intact, the user record keeping its original 2025-01-14 creation date, all eight releases from v0.1.0 (2026-08-04) to v0.3.5 (2026-12-12) answering again, and the docs page serving its title.
-The restoration added one commit the pre-outage runs never saw: the default branch's head is a 2026-12-22 docs commit correcting statements the code does not support, which landed after the 2026-12-19 rotation and which the 2026-12-23 death check missed, and the repository-level pushed date now reads 2026-12-22.
-The project stays dormant: v0.3.5 (2026-12-12) is still the newest release, the PyPI registry still carries exactly the four versions 0.3.2 through 0.3.5 with its project URLs pointing at the repository, issue tracker, and docs page (all live again), and the HN search still returns zero threads as of 2026-12-29, so the outside picture is unchanged: a solo mechanism whose outside contributions (PRs 12, 18, 19, 20, 22, 23, and 24) all landed in its last two months.
+The restoration added one commit the pre-outage runs never saw: the default branch's head is a 2026-12-22 docs commit correcting statements the code does not support, which landed after the 2026-12-19 rotation and which the 2026-12-23 death check missed, and the repository-level pushed date now reads 2026-12-22 before the default branch moved again on 2026-12-30, merging an outside contribution (PR 25) that enforces minimum evidence for normalized quote matches.
+The project stays dormant: v0.3.5 (2026-12-12) is still the newest release, the PyPI registry still carries exactly the four versions 0.3.2 through 0.3.5 with its project URLs pointing at the repository, issue tracker, and docs page (all live again), and the HN search still returns zero threads as of 2026-12-29, so the outside picture is unchanged: a solo mechanism whose outside contributions (PRs 12, 18, 19, 20, 22, 23, 24, and 25) all landed in its last two months.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tonydzi/verbatim-citation-gate&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ Not for paraphrase-tolerant citation systems; the upstream went dark for six day
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the release line, the v0.3.0 notes, the docs page, the PyPI record still at 0.3.5, and the zero-thread HN search), nothing moved since the 2026-12-14 verification (pushed still 2026-12-14, v0.3.5 still the newest release).
 - 2026-12-23 - Recorded the death: the whole tonydzi GitHub account is gone as of 2026-12-23 (user, repository, releases, and docs page all 404), four days after every cited URL had answered live on the 2026-12-19 rotation, with the PyPI record surviving at 0.3.5 and its project URLs still pointing at the dead repository and docs site, the HN search re-confirmed at zero threads; the status moved to dead, the star-history chart dropped with the repository, the dead citations kept as evidence-of-absence records behind preflight-allow markers, and the dead-upstream caution added.
 - 2026-12-29 - Recorded the reversal: the tonydzi account was restored by this re-check with the repository, all eight releases, and the docs page intact (the user record keeping its 2025-01-14 creation date), the default branch's head now the 2026-12-22 docs commit correcting statements the code does not support, and the status moved from dead back to dormant with the star-history chart restored and the death-window references re-annotated; PyPI still at 0.3.5, HN still at zero threads.
+- 2026-12-30 - Refreshed the Status activity: the default branch moved 2026-12-30 with the minimum-evidence enforcement for normalized quote matches merged from an outside contribution (PR 25), added to the outside-contribution list; v0.3.5 stays the newest release.
 
 ## See also
 

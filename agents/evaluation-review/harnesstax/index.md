@@ -1,7 +1,7 @@
 ---
 title: HarnessTax
 created: 2026-09-18
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, coding-agents]
 readability: 3
@@ -95,6 +95,8 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the study site with its accountant, traces, and terms pages, both GitHub repositories, the PyPI record still at 0.1.4, the Hugging Face dataset, the arXiv paper and both harness-variance studies, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the study site leading with Cost Accountant, the accountant page still selling the local no-network tool with its `uvx harnesstax` install, the trace viewer still showing 8,167 runs on 193 tasks over the 11,887-run dataset, the terms page's CC BY 4.0 split, both GitHub repositories, the PyPI record still 0.1.4 from 2026-12-09, the arXiv paper, the Hugging Face dataset, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
+
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the study site leading with Cost Accountant, the accountant page, the trace viewer still showing 8,167 runs on 193 tasks over the 11,887-run dataset, the terms page, both GitHub repositories, the PyPI record still 0.1.4, the arXiv paper, the Hugging Face dataset, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
 
 ## See also
 
