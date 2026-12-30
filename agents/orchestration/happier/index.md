@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -46,6 +46,7 @@ As of 2026-12-22 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.9,
 Zero independent coverage found: a Hacker News story search returns no thread about the project as of 2026-12-05, so the footprint is the repository, the CLI downloads, and the docs site itself.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with the stable line moved to ui-web-v0.2.30 and ui-desktop-v0.2.30 (both 2026-12-24), past ui-web-v0.2.29 (2026-12-17), with the v0.2.29 line's dev builds continuing (GitHub API).
+As of 2026-12-30 the stable heads read ui-web-v0.2.31 and ui-desktop-v0.2.31 (both 2026-12-29) with stack-v0.2.30 (2026-12-29) on the stack line, past the v0.2.30 stable heads recorded here (GitHub releases feed).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: Cezar
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktree, vps, review-gate]
 readability: 3
@@ -41,6 +41,7 @@ As of 2026-12-20 main pushed 2026-12-20 with desktop-v0.1.18 (2026-12-16) still 
 Coverage is a launch echo: one 15-point Hacker News story (2026-10-01) and two small echo posts, then nothing, so the footprint is the repository, the npm numbers, and the cezar.run site.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable (GitHub API).
+As of 2026-12-30 the desktop line rides at desktop-v0.1.19 (2026-12-29) past desktop-v0.1.18 (2026-12-16), per the GitHub releases feed.
 
 ## Strengths
 

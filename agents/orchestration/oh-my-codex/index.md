@@ -1,7 +1,7 @@
 ---
 title: oh-my-codex
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, codex, skills, workflows]
 readability: 3
@@ -54,6 +54,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.29.
 As of 2026-12-26 the release head reads v0.30.0 (2026-12-26) (GitHub API).
 As of 2026-12-27 the release head reads v0.31.5 (2026-12-27), the v0.31 line having run past the v0.30.0 last recorded here (GitHub releases feed).
 As of 2026-12-28 the release head reads v0.31.7 (2026-12-28), the v0.31 line having run past the v0.31.5 last recorded here (GitHub releases feed).
+As of 2026-12-30 the release head reads v0.33.0 (2026-12-30), the v0.33 line having run past the v0.32 line (v0.32.0 through v0.32.4, 2026-12-29 to 2026-12-30) that followed the v0.31.7 recorded here (GitHub releases feed).
 
 ## Strengths
 

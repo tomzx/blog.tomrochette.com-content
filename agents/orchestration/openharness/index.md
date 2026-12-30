@@ -1,7 +1,7 @@
 ---
 title: OpenHarness
 created: 2026-10-24
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, encryption, hardware]
 readability: 3
@@ -61,6 +61,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.7.9
 As of 2026-12-26 the train heads read v0.7.98_cli and v1.4.97_desktop (both 2026-12-26) (GitHub API).
 As of 2026-12-27 the train heads read v0.7.99_cli, v1.4.98_desktop, and v1.4.13_web (all 2026-12-27), the web line's first move since 2026-12-11 (GitHub releases feed).
 As of 2026-12-28 the train heads read v0.8.4_cli, v1.4.15_web, and v1.5.2_desktop (all 2026-12-28), the cli line having crossed into v0.8 (GitHub releases feed).
+As of 2026-12-30 the train heads read v0.8.11_cli, v1.5.4_desktop, and v1.4.16_web (all 2026-12-30), past the v0.8.5_cli (2026-12-29), v1.5.2_desktop and v1.4.15_web (both 2026-12-28) recorded here (GitHub releases feed).
 
 ## Strengths
 

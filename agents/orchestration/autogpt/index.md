@@ -1,7 +1,7 @@
 ---
 title: AutoGPT
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, workflows, source-available]
 readability: 3
@@ -48,6 +48,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with autogp
 As of 2026-12-26 the beta head reads autogpt-platform-beta-v0.12.24 (2026-12-26) past v0.12.23 (2026-12-25) (GitHub API).
 As of 2026-12-27 the beta head reads autogpt-platform-beta-v0.12.26 (2026-12-27) past v0.12.25 and v0.12.24 (both 2026-12-26) (GitHub releases feed).
 As of 2026-12-28 the beta head reads autogpt-platform-beta-v0.12.27 (2026-12-28) past v0.12.26 (2026-12-27) (GitHub releases feed).
+As of 2026-12-30 the beta head reads autogpt-platform-beta-v0.12.29 (2026-12-30) past v0.12.28 (2026-12-29) (GitHub releases feed).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -101,6 +101,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-15 - Recorded the v0.29.0 release (2026-12-14).
 - 2026-12-17 - Recorded the v0.29.1 release (2026-12-16).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the pricing page re-read unchanged at $15 per seat per month, npm re-read at 0.29.1 across 43 versions with the trailing-month window re-queried at 4,621, the FollowAgents review page 403 to scripted clients again with its recorded facts standing); v0.29.1 (2026-12-16) still the release head, the push recorded at 2026-12-18.
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, pricing re-read unchanged at $15 per seat per month, npm, the Hlido review); the FollowAgents review page 403 to both scripted clients and curl with a browser UA, now serving a Cloudflare challenge, its recorded facts standing.
 
 ## See also
 

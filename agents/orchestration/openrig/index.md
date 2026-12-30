@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -50,6 +50,7 @@ As of 2026-12-28 the latest release is v0.8.5 (2026-12-27) past v0.8.4 (2026-12-
 The project describes itself as built by its own network of agent teams since March 2026, a self-reported claim that independent field reports do not yet corroborate.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the latest release is v0.8.6 (2026-12-29) past v0.8.5 (2026-12-27), with the repository pushed 2026-12-30 (repo-level) (GitHub releases feed and API).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -56,6 +56,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with cli-v2
 As of 2026-12-26 the train heads read cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) (GitHub API).
 As of 2026-12-27 the train heads read cli-v29.16.5 and web-v20.10.6 (both 2026-12-27), having run past the cli-v29.6.0 and web-v20.5.0 recorded here (GitHub releases feed).
 As of 2026-12-28 the train heads read cli-v29.18.0 and web-v20.11.1 (both 2026-12-28), having run past the cli-v29.16.5 and web-v20.10.6 recorded here (GitHub releases feed).
+As of 2026-12-30 the train heads read cli-v29.22.2 (2026-12-30) and web-v20.12.2 (2026-12-29), with oma-code-v0.3.5 (2026-12-29) on its line, having run past the cli-v29.18.0 and web-v20.11.1 recorded here (GitHub releases feed).
 
 ## Strengths
 

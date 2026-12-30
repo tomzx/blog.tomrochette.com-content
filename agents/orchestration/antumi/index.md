@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -38,6 +38,7 @@ As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.23.
 As of 2026-12-27 the stable head reads v0.24.0 (2026-12-26) past v0.23.4 (2026-12-24), with mobile-v0.2.6 and harmony-v0.3.3 (both 2026-12-26) riding their lines (GitHub releases feed).
 As of 2026-12-28 the stable head reads v2026.12.1 (2026-12-28), the line renumbered to calendar versioning past the v0.24.0 (2026-12-26) recorded here (GitHub releases feed).
 As of 2026-12-29 the default branch is pushed 2026-12-29 with v2026.12.1 still the release head and the release list past 100 entries within the API's first page (GitHub API).
+As of 2026-12-30 the calendar-versioned stable head is v2026.12.2 (2026-12-30), past v2026.12.1 (2026-12-28), with mobile-v0.2.8 and harmony-v0.3.5 (both 2026-12-30) riding their lines (GitHub releases feed).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />

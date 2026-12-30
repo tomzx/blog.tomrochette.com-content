@@ -1,7 +1,7 @@
 ---
 title: Claude Squad
 created: 2026-08-24
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, orchestration, git-worktrees, terminal]
 readability: 3
@@ -81,6 +81,7 @@ For most engineers, Claude Squad plus a small setup script covers 90 percent of 
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived; the homebrew formula re-read at 1.0.20 with 5,032 installs over the last 365 days); the dormant record stands unchanged, v1.0.20 still the latest release.
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, the homebrew formula through its JSON API, still at 1.0.20 with the 30-day install analytics present); the repository quiet since 2026-11-13.
 
 ## See also
 

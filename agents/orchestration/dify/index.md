@@ -1,7 +1,7 @@
 ---
 title: Dify
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -94,6 +94,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - 2026-12-11 - Volatile refresh: recorded 1.21.0 (2026-12-11) as the latest release.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 - 2026-12-25 - Volatile refresh: recorded 1.21.1 (2026-12-25) as the latest release with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, docs); the pricing page re-read through the Chromium read per the 2026-12-03 ruling, Professional still $590 and Team still $1,590 per workspace per year annual billing beside Sandbox (Free), Community (Free), and Enterprise (Custom), the 2026-09-29 table unchanged; 1.21.1 (2026-12-25) still the latest release.
 
 ## See also
 

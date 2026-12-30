@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -49,6 +49,7 @@ The independent evidence for that product is thin: a Show HN from July 2026 at 3
 The "8.1M+ ecosystem downloads" and "106k git clones in 14 days" badges link to JSON proof files committed inside the repository, which is self-measurement, not third-party measurement.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the train stands at v3.88.5 (2026-12-30) past v3.88.4 (2026-12-30) and v3.88.3 (2026-12-29), the v3.88 line having run past the v3.88.0 recorded here, with the repository pushed 2026-12-30 (repo-level) (GitHub releases feed and API).
 
 ## Strengths
 

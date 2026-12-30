@@ -1,7 +1,7 @@
 ---
 title: Buzz
 created: 2026-10-02
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, communication, nostr, self-hosted]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-12 (main 2026-12-11), desktop-v0.5.30 (2026-11-14) still the last release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the repo API re-read through gh api); the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), desktop-v0.5.30 (2026-11-14) still the last release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, ARCHITECTURE.md, VISION.md, releases, the Nostr reference, the Nostr wiki after one 429 retry); ARCHITECTURE.md still carries the Nostr team-communication design the note cites; desktop v0.5.30 (2026-11-14) still the latest release.
 
 ## See also
 

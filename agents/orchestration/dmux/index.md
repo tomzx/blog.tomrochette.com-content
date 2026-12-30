@@ -1,7 +1,7 @@
 ---
 title: dmux
 created: 2026-08-24
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, terminal, open-source]
 readability: 3
@@ -83,6 +83,7 @@ My disagreeable claim: multi-agent fan-out is mostly a gimmick, and dmux's genui
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
+- 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, site, the npm dated-window query re-read at 1006 for the month ending 2026-11-13 against the 861 recorded); the repository quiet since 2026-08-16 with v5.11.1 still the latest release.
 
 ## See also
 

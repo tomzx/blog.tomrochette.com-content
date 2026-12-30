@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -43,6 +43,7 @@ Trendshift carried its badge during the 2026 surge, and its HN footprint is mini
 As of 2026-12-03 v0.18.0 (2026-12-02) is the latest release: ended runs' files are removed after 14 days by default (`retention.days: false` turns retention off, the release's one breaking change), the home reports what it holds, item merges are recorded however a change was merged, an install can limit who starts work with a label, and the software factory pack 0.18.0 needs this version, per the GitHub releases feed.
 As of 2026-12-11 v0.19.0 (2026-12-10, Pi and ChatGPT subscriptions reaching providers as request data and Claude, Codex, and Pi running on their latest SDKs) is the latest release, per the GitHub releases feed.
 As of 2026-12-29 the repository reads pushed 2026-12-29 with the dev default branch's head commit the same day, v0.21.0 (2026-12-28) still the release head (GitHub API).
+As of 2026-12-30 the release head reads v0.21.2 (2026-12-29), past v0.21.1 (2026-12-29) and v0.21.0 (2026-12-28), the two 2026-12-29 cuts having followed the same-day reading that still named v0.21.0 (GitHub releases feed).
 
 ## Strengths
 

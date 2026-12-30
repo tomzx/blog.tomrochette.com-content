@@ -1,7 +1,7 @@
 ---
 title: Happy Coder
 created: 2026-09-06
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile, claude-code, codex]
 readability: 3
@@ -39,6 +39,7 @@ For scale, Paseo, the category's other mobile-first entrant, reports about 19.5k
 
 Re-fetched 2026-12-12, main pushed 2026-12-12 with cli-1.2.5 still the last stable (GitHub API, as of 2026-12-12).
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
+As of 2026-12-30 the stable line stands at cli-1.2.10 (2026-12-27) past cli-1.2.8 (2026-12-07), with cli-1.2.10-beta.0 (2026-12-24) a prerelease in between and the repository pushed 2026-12-30 (repo-level) (GitHub releases feed and API).
 
 ## Strengths
 

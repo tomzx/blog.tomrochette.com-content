@@ -1,7 +1,7 @@
 ---
 title: Orca
 created: 2026-09-27
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-ide, worktrees, mobile]
 readability: 3
@@ -58,6 +58,7 @@ Stably is a YC W22 company with a separate revenue product (Stably testing), so 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v1.4.322 (2026-12-24) the release head past v1.4.321 (GitHub API).
 As of 2026-12-26 the release head reads v1.4.323 (2026-12-25) (GitHub API).
 As of 2026-12-28 the release head reads v1.4.324 (2026-12-27) (GitHub API).
+As of 2026-12-30 the release head reads v1.4.327 (2026-12-29) past v1.4.326 (2026-12-28), with android-v0.0.88 (2026-12-30, prerelease) riding the Android line (GitHub releases feed).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -49,6 +49,7 @@ Releases land every one to three days, which corroborates real maintenance.
 
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.17.3 (2026-12-24) the release head past v0.17.2 (GitHub API).
 As of 2026-12-26 the release head reads v0.17.4 (2026-12-25) (GitHub API).
+As of 2026-12-30 the release head reads v0.19.0 (2026-12-29), the v0.19 line having run past v0.18.0 (2026-12-28) and the v0.17.4 recorded here, per the GitHub releases feed.
 
 ## Strengths
 
