@@ -3,7 +3,7 @@ category: memory
 generated: 2026-12-30
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
 # 75 most recent digest lines here (279 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-29 | memory | a rendered pricing page whose self-serve paid tiers vanish entirely (page selling Free and Custom only) is a Pricing rewrite with a Price history row and a matrix cell move in one run, the grandfathering terms left standing on the earlier row (mem0's Starter and Pro leaving the rendered plans) | extends the 2026-11-29 quiet-member repricing line"

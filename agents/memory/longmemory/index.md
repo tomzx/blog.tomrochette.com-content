@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -44,6 +44,7 @@ v2.0.1, the first GitHub release object since v1.3.0 (December 2025), was publis
 V2.1.4 (December 22) is the security release: seven reported advisories closed, led by the dashboard proxy path traversal (GHSA-jg67-4fc9-jcv3, High, the proxy validating the normalized path segments and the final upstream URL so `..` segments can no longer escape /v1 while the server API key is attached), every reported dependency advisory cleared, and five community pull requests included.
 V2.1.5 (December 22, published after the December 20 volatile pass read the train at V2.1.3 with 12 commits past the tag) closes every finding from an independent security, correctness, architecture, performance, and test audit (71 issues), led by unified authorization: one permission builder powering the MCP tools, REST routes, and dashboard proxy across recall, explain, timeline, worlds, stats, entities, and space export, with graph edges filtered by readability.
 npm moved to 2.1.6 on December 24 (the registry train ahead of the release train again), with eight commits past the V2.1.5 tag: two Qedix-reported security fixes closed in one commit (a path traversal in the dashboard proxy and the server refusing a bare `::` wildcard bind), a sponsors README section, and the version bumps to 2.1.5.1 and 2.1.6; no release object after V2.1.5 as of 2026-12-26.
+The default-branch train ran on (December 26 to 30, unreleased, 28 commits past the V2.1.5 tag, npm still frozen at 2.1.6): concise MCP and CLI recall output, the legacy migration exposed with configured embeddings, GitHub file and directory cursors advanced after filtering, and migration overwrite guarded with capped historical recall aligned (December 26), zero-install npx packs for 30-plus hosts with a boxed README catalog and the sqlite first-open fix (December 29), and `longmemory connect` writing the MCP config into any host (December 30).
 Two verification gaps carried into this run: the PyPI distribution the README instructs you to install (`longmemory-sdk`) returned 404 again on 2026-11-11 (as on every check since 2026-10-08), and the push drought broke again on 2026-11-09 and 10 with a community claims fix (PR #222 keeps claims on every line of a note, not just the first) and the contributor README refresh, while the npm train stayed frozen at 1.3.3 until November 26. The PyPI gap closed on 2026-12-10: `longmemory-sdk` 1.0.0 published that day (a zero-dependency Python client for the self-hosted LongMemory API), so the README's install instruction is now backed by a live distribution.
 
 ## Strengths
@@ -97,6 +98,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-23 - Recorded the V2.1.4 and V2.1.5 release objects (both December 22, published after the December 20 volatile pass read the train at V2.1.3 with 12 commits past the tag, npm re-verified in sync at 2.1.5 with zero commits past the new tag): V2.1.4 the security release closing seven reported advisories led by the dashboard proxy path traversal (GHSA-jg67-4fc9-jcv3, High) with every reported dependency advisory cleared and five community pull requests included, and V2.1.5 closing all 71 findings of an independent security, correctness, architecture, performance, and test audit led by unified authorization (one permission builder powering the MCP tools, REST routes, and dashboard proxy); the registry-train claims in What it is and the npm Reference moved to 2.1.5; the push date refreshed to 2026-12-22.
 - 2026-12-26 - Volatile re-verification: the registry train moved ahead of the release train again (npm at 2.1.6, published December 24, with no GitHub release object after V2.1.5); recorded the eight commits past the tag (two Qedix-reported security fixes, a dashboard proxy path traversal and the `::` wildcard bind, a sponsors README section, and the 2.1.5.1 and 2.1.6 version-bump merges); the registry-train claims in What it is and the npm Reference moved to 2.1.6; the push date refreshed to 2026-12-24.
 - 2026-12-29 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, published December 24, with no GitHub release object after V2.1.5); the push date refreshed to 2026-12-29.
+- 2026-12-30 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, no GitHub release object after V2.1.5); the default-branch train extended to 28 commits past the tag (December 26-to-30: the concise recall output and migration fixes, the zero-install npx packs for 30-plus hosts, and `longmemory connect` writing the MCP config into any host); the push date refreshed to 2026-12-30.
 
 ## See also
 

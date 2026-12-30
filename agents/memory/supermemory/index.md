@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -50,6 +50,7 @@ The default branch moved again (December 1 to 2, no release after server-v0.0.9)
 The pending December 5-to-8 batch (unreleased, no release after server-v0.0.9): namespace accepted in Agent Framework and Pipecat with namespace docs for Eve and Hermes, the MCP server refusing OAuth tokens whose grant was revoked (#1955), tool-call analytics limited to tool calls with the failure reason recorded (#1917), the MCP grant check keeping its API connection (#1960), out-of-credits refusals made final and cheap to repeat (#1966), docs noting two-factor authentication is on every plan (#1957), and SMFS docs for supermemory-bash 0.1.0 with eve's containerTagPrefix removed in 0.3.0 (#1961, #1963, #1967).
 
 The pending batch extended again (December 19 to 27, no release after server-v0.0.9, 109 commits past the tag): the December 17-to-18 additions already recorded (v5 searchMode and limit with continuation and metadata filtering in search_memory #1993, the MCP server preserving 429 and Retry-After during authentication #2020, claude-memory renames onto a still-processing destination covered with inconclusive rename lookups failing closed, and the docs synced through December 18 #2008) beside the December 21 additions (search_memory accepting several namespaces in one call #2011, and the memory-graph package's published types resolving under NodeNext through .js import extensions #1898), the December 23 addition (per-organization rate limits by plan documented #2035), and the December 25-to-27 additions (@supermemory/tools installing beside AI SDK 5 and 7 on npm 10 and 11 #2052, the AI SDK page linking Vercel's persistence guide #1982, the Python agent-framework integration keeping the prompt cache with recall capped at 3 seconds and the reply saved, and prior assistant replies kept in memory uploads #2007).
+The pending batch extended to 112 commits past the tag (December 29-to-30): the MCP server answering right away when rate limited instead of waiting (#2059), the docs marking v3 and v4 unmaintained with the banner dropped (#2040), and a VoltAgent docs typo (#2058).
 
 ## Strengths
 
@@ -125,6 +126,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-26 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended to 106 commits past the tag (December 23-to-26: @supermemory/tools installing next to AI SDK 5 and 7 on npm 10 and 11, #2052); the push date refreshed to 2026-12-26.
 - 2026-12-27 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 106 to 109 commits past the tag (December 26-to-27: the AI SDK persistence-guide link #1982, the Python agent-framework integration keeping the prompt cache with recall capped at 3 seconds and the reply saved, and prior assistant replies kept in memory uploads #2007), with the #2052 addition landed in the Status paragraph its Changes record had left out; the push date refreshed to 2026-12-27.
 - 2026-12-29 - Volatile re-verification: no release after server-v0.0.9; the pending batch stays at 109 commits past the tag and the pushed_at movement to 2026-12-28 sits outside the release branch; no facts changed.
+- 2026-12-30 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 109 to 112 commits past the tag (December 29-to-30: the MCP server answering right away when rate limited #2059, the v3 and v4 docs marked unmaintained with the banner dropped #2040, and a VoltAgent docs typo #2058); the push date refreshed to 2026-12-30.
 
 ## See also
 

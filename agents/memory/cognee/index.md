@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -141,6 +141,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-26 - Volatile re-verification: recorded v1.6.19 (December 24, published after the December 23 pass read the train at v1.6.18, the lead moved; PyPI in sync at 1.6.19): 7 features, 31 fixes, and 4 improvements, led by the remember flow's forward distillation mode; zero commits past the new tag; the push date refreshed to 2026-12-24.
 - 2026-12-27 - Volatile re-verification: no release after v1.6.19 and no default-branch commit past its tag (the pushed_at movement to 2026-12-27 is side branches); the push date refreshed.
 - 2026-12-29 - Volatile re-verification: recorded v1.6.20 and v1.6.21 (both December 28, published after the December 27 pass read the train at v1.6.19, the lead moved, PyPI in sync at 1.6.21): the one-request document send with 17 fixes (#7427 through #7438) and the no-chunk dataset query answer with the greeting bot's removal (#7474, #7475); zero commits past the new tag; the push date refreshed to 2026-12-28.
+- 2026-12-30 - Volatile re-verification: no commit past the v1.6.21 tag (the pushed_at movement to 2026-12-30 sits on side branches, as on December 27) with PyPI re-verified in sync at 1.6.21; no facts changed.
 - 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
 
 ## See also

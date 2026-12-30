@@ -1,7 +1,7 @@
 ---
 title: MemOS
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -106,6 +106,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2026-12-26 - Recorded memos-local-plugin-v2.0.22 (December 19, published after the December 19 pass read the plugin train at v2.0.21, shipping the recorded December 18-to-19 plugin batch): ChatGPT sign-in and model picking in the Viewer for summarization and skill evolution, relevant facts staying eligible for recall when a request goes unanswered or recall filtering times out, and DSH Desktop install checks running without CLI startup; no engine release after v2.0.36 (PyPI MemoryOS still 2.0.33), the batch past the v2.0.36 tag stays at 19 commits, and the pushed_at movement to 2026-12-26 sits outside the default branch; the push date refreshed.
 - 2026-12-28 - Volatile re-verification: no release after v2.0.36 and the plugin train still tops at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-28 sits outside the default branch; no facts changed.
 - 2026-12-29 - Volatile re-verification: no release after v2.0.36 and the plugin train still tops at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-29 sits outside the default branch; no facts changed.
+- 2026-12-30 - Volatile re-verification: no release after v2.0.36 and the plugin train still topping at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-30 sits outside the default branch; no facts changed.
 
 ## See also
 

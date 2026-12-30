@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -64,6 +64,7 @@ The December 5-to-8 batch (shipped as app-v2.7.210 on December 9, the 2.7.208 bu
 The December 9-to-11 batch (shipped as app-v2.7.213 on December 11, the 2.7.211 bump having been unpublished before it): the full Windows display captured with excluded regions redacted (#8187), secrets-only capture-time redaction added to the CLI with v0.4.60 prepared (#8184), stacked overlapping meeting reminders prioritizing your invites (#8185), meeting notification recording options moved to dropdowns (#8192), the selected Business workspace openable from desktop (#8191), Bun consoles hidden when local workflows run on Windows (#8186), Enterprise recording recovered in the Rust watcher with sign-in retried after outages, and pinned FFmpeg sidecars on hosted shared Enterprise packaging.
 
 The train then ran through app-v2.7.218 (December 17: transient macOS updater relaunch failures retried #8196, fresh macOS screenshot streams preserved during recovery with paged screenshot work consumed and overlapped with uploads #8198, permitted UI events written to the raw capture ledger beside the database-free cutover consolidation SCR-1452, SCR-1468, SCR-1470, and SCR-1471, the corporate domain recording limit enforced on Free and Personal with device_id always sent #8205, and the Codex ACP adapter updated to 2.15.0 #8211, the release objects jumping from app-v2.7.213 with the recorded 2.7.215 and 2.7.216 bumps never becoming releases), app-v2.7.220 (December 18: live transcripts restored in the floating overlay after slow startup #8235, Dia browser identified with its active tab probed via AppleScript #8240, the enterprise policy allowed to fully exit Screenpipe on Quit #8242, desktop onboarding prevented from reopening checkout after trial confirmation #8248, only confirmed privacy matches blocked across the URL and screenshot filters #8250, and Windows requests recovered after transient proxy script failures #8249), app-v2.7.221 (December 18: the Windows unified installer bundles ScreenpipeUpdater and strips PE double-NULs #8254), app-v2.7.224 (December 22: raw-only frame health reported from the active capture session #8253 and `X-Explabs-Storage: none` enforced on unconsented Experiential requests #8255), and app-v2.7.226 (December 22, with no v2.7.222 or v2.7.223 release object published between: the CLI opt-in for strict capture privacy #8270, raw-ledger continuity preserved across upload protocol upgrades #8271, and offline raw redaction moved onto the canonical v61 checkpoint), with nine commits sitting past the tag (December 22-to-23: the CLI v0.4.62 preparation, the Windows strict-worktrace fix merge #8274, and macOS capture gated during consent with vision stall detection rebased on unlock #8276).
+The pending batch stands at six commits past the tag (December 29, desktop build work): signed desktop branch previews built as workflow artifacts (#8288), the short target path passed to hosted Windows desktop builds (#8289), the Windows desktop CMake profile layout matched to CLI releases (#8290), the Windows ARM64 Whisper CMake generator preserved (#8291), the desktop launch cause reported in a single app_started event (#8294), and retention verified on recorder startup with SQLite writer time reduced during cleanup (#8292).
 
 ## Strengths
 
@@ -149,6 +150,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-26 - Volatile re-verification: recorded app-v2.7.228 (December 26, published after the December 23 pass read the train at app-v2.7.226 with 9 commits pending, the lead moved, shipping that batch): the canonical v61 model for offline raw redaction (#8272), Windows browser screenshots restored under strict URL and included-window rules (#8274), and repeated macOS capture stalls prevented (#8276); zero commits past the tag; the push date refreshed to 2026-12-26.
 - 2026-12-28 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-27 sits outside the release branch; no facts changed.
 - 2026-12-29 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-29 sits outside the release branch; no facts changed.
+- 2026-12-30 - Volatile re-verification: no release after app-v2.7.228; the pending batch moved from zero to six commits past the tag (December 29, desktop build work: signed branch previews #8288, the Windows desktop path and CMake fixes #8289 to #8291, the app_started launch-cause event #8294, and the retention check with lighter SQLite writer time #8292); the push date refreshed to 2026-12-30.
 
 ## See also
 

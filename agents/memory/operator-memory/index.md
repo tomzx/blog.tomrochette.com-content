@@ -1,7 +1,7 @@
 ---
 title: Operator Memory
 created: 2026-10-17
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, documentation, markdown, context-engineering]
 readability: 3
@@ -87,6 +87,7 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-12-15 - Recorded deepseek@v0.5.1 (December 14): the DeepSeek adapter's memory prompt ordered and version gating removed (PR #84), the first release after the quiet stretch that began November 26; the Status push date refreshed to 2026-12-14.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, the architecture and comparison docs, the raw LICENSE, the npm registry, and the issue comment), no facts changed (helper still at 1.14.1 on the registry and the repository quiet since the December 14 deepseek@v0.5.1 release).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and issue-comment state re-read through authenticated gh api where the anonymous fetches answered 403, the raw README, the architecture and comparison docs, the raw LICENSE, the npm registry at 1.14.1, and the essay site, which answered 200 again after its 403 bot wall), no facts changed (helper still at 1.14.1 on the registry and the repository quiet since the December 14 deepseek@v0.5.1 release).
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository quiet since the December 14 deepseek@v0.5.1 release, the raw README, architecture, and comparison docs re-read, the registry re-verified with the helper still at 1.14.1, the essay site answering 200), no facts changed.
 
 ## See also
 

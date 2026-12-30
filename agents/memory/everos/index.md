@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -54,6 +54,7 @@ The pending December 7 batch (unreleased as of 2026-12-07, no release after v1.8
 The pending batch extended again (December 19 to 23, no release after v1.8.0, 130 commits past the tag): an NVIDIA NeMo Relay memory worker plugin (#830) matching the Relay 1.0 CLI install and headers (#831), the MCP server reporting queued memory flushes as pending (#810), requiring the user turn for personal memory saves (#782), rejecting unconfirmed memory API responses (#783), and honoring the requested agent memory kind during recall (#781), Hermes server env and active profile isolation (#792), and benchmark tables linking their sources (#829), beside the README's unified hero and 10-language translation wave recorded December 20 and the December 23 additions: cascade honoring the caller's scan and maintenance intervals (#767), README curl-quoting fixes with NeMo Relay release setup docs (#847), and skill lineage refreshed after source case edits (#842).
 
 The plugin train published its release objects beside the frozen product line (no product release after v1.8.0, PyPI in sync at 1.8.0 as of 2026-12-26): nemo-relay-v0.1.0 (December 22), the NeMo Relay worker's first cut (the official Python gRPC worker bundle for NeMo Relay 1.x), and dsh-plugin-v0.2.0 (December 24), the DeepSeek Harness plugin's prebuilt npm tarball cut. The pending batch extended to 146 commits past the tag (December 23-to-26: a Python SDK with `wrap_openai` and add, search, and status CLI commands (#883), a built-in `/mcp` HTTP endpoint exposing the server with agent skills (#886), OME queued runs recovered after a restart (#874), MCP gateway writes guarded against unconfirmed retries (#871), Codex function calls and results retained in captured turns (#865), a turn whose text was cut inside an emoji kept whole (#872) with new captures staying pending after a late flush (#864), and Antigravity using serverUrl with MCP Registry CI added (#869)). The plugin train published a third cut (December 28): mcp-v0.2.1, the standalone EverOS MCP server's patch release (PyPI in sync at 0.2.1), shipping the recorded MCP-batch items and adding pending-flush recovery cleared after confirmed session deletion including a zero-count deletion (#892), queued saves reported as pending with duplicate writes discouraged (#783, #810, #871), and personal saves requiring a user message with stale profiles skipped and the requested agent memory kind honored (#782, #845, #781); the pending batch extended to 147 commits past the tag (December 27: the pending-flush clearing #892 the plugin cut ships).
+The pending batch extended to 152 commits past the tag (December 29: heavy core checks routed by changed paths in CI #918).
 
 ## Strengths
 
@@ -120,6 +121,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-26 - Volatile re-verification: recorded the plugin-train release objects (nemo-relay-v0.1.0, December 22, the NeMo Relay worker's first cut, and dsh-plugin-v0.2.0, December 24), no product release after v1.8.0 with PyPI re-verified in sync at 1.8.0; the pending batch extended to 146 commits past the tag (December 23-to-26: the Python SDK with wrap_openai and add/search/status CLI commands #883, the built-in /mcp HTTP endpoint with agent skills #886, OME queued-run recovery #874, the MCP gateway write-retry guard #871, Codex function calls retained in captured turns #865, the emoji-cut turn and late-flush capture fixes #872 and #864, and Antigravity's serverUrl with MCP Registry CI #869); the push date refreshed to 2026-12-25.
 - 2026-12-28 - Volatile re-verification: recorded the plugin train's mcp-v0.2.1 (December 28, the standalone EverOS MCP server patch cut shipping the recorded MCP items with pending-flush recovery cleared after confirmed session deletion #892 and personal saves requiring a user message #782, #845, #781, PyPI in sync at 0.2.1); no product release after v1.8.0, the pending batch extended to 147 commits past the tag (December 27: #892); the push date refreshed to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release object after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch grew from 147 to 151 commits past the tag (December 29: docs and MCP-registry listing commits #913, #914, #917); the push date refreshed to 2026-12-29.
+- 2026-12-30 - Volatile re-verification: no release after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch extended from 151 to 152 commits past the tag (December 29: heavy core checks routed by changed paths in CI #918); the push date refreshed to 2026-12-30.
 
 ## See also
 
