@@ -1,7 +1,7 @@
 ---
 title: Fabro
 created: 2026-10-10
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, workflow-graphs, rust]
 readability: 3
@@ -22,7 +22,7 @@ Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview
 
 ## Status
 
-Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-27 with the pushes landing off main (main's newest commit the 2026-12-24 version bump to 0.457.0-nightly.0 after the 2026-12-23 sqly store merges (#1160 auth, #1161 sessions), PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, after the 2026-12-15 merges replacing the Internal dependencies workflow with an agent script (#1152, #1153), PR #1151's internal-dependencies update merge, and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-27.
+Active: 1,702 stars since creation on 2026-03-13 (as of 2026-10-13), pushed 2026-12-30 with main's newest commit the 2026-12-30 version bump to 0.463.0-nightly.0 after the 2026-12-29 sqly batch merges (#1179's paused-worker shutdown fix, #1164's sqly automation, #1162's sqly MCP store, and #1163's sqly environment, with legacy automations carrying NUL bytes skipped during environment backfill), after the 2026-12-27 pushes landing off main (the 2026-12-24 version bump to 0.457.0-nightly.0 after the 2026-12-23 sqly store merges (#1160 auth, #1161 sessions), PR #1167's sandbox-driver pin moving to tag v2.3 and PR #1165's retryable run-sandbox cleanup, after the 2026-12-15 merges replacing the Internal dependencies workflow with an agent script (#1152, #1153), PR #1151's internal-dependencies update merge, and the 2026-12-11 merges of PR #1144 upgrading to Rust 1.100.1 and Edition 2024, PR #1150 clearing the session cookie on web-UI logout, and PR #1148's v2 web-UI per-page loading), per the GitHub API as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fabro-sh/fabro&type=date&theme=dark&legend=top-left" />
@@ -89,6 +89,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source and all claims confirmed, including the nightly-only train (v0.451.0-nightly.1 of 2026-12-18 still the newest nightly with main unchanged since its version bump, the 11 full releases still stopping at v0.254.0), the README's dark-software-factory positioning, and the two self-submitted 7 and 6 point threads; the releases Reference line's stale newest-nightly annotation moved to v0.451.0-nightly.1 as of 2026-12-22; no other material change.
 - 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-24 with main's newest commit the 2026-12-24 version bump to 0.457.0-nightly.0 after the 2026-12-23 sqly store merges (#1160 auth, #1161 sessions), and the nightly train at v0.457.0-nightly.0 of 2026-12-24; no release past v0.254.0.
 - 2026-12-27 - Volatile re-verification: pushed date refreshed to 2026-12-27 with main's newest commit unchanged (the pushes landing off main) and the nightly train still at v0.457.0-nightly.0 of 2026-12-24; no release past v0.254.0.
+- 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit the version bump to 0.463.0-nightly.0 after the 2026-12-29 sqly batch merges (#1179 paused-worker shutdown, #1164 sqly automation, #1162 sqly MCP store, #1163 sqly environment, with the backfill skipping legacy automations carrying NUL bytes), the nightly train moving to v0.463.0-nightly.0 of 2026-12-30 (v0.462.0-nightly.0 the day before); no release past v0.254.0.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: "Fluent"
 created: 2026-08-29
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, software-factory, self-improving, autonomous-agents]
 readability: 3
@@ -20,7 +20,7 @@ Each run of a Work Item is an Attempt that a Writer, parallel Reviewers, a deter
 
 ## Status
 
-Active and shipping: 112 stars and 10 forks since creation on 2026-07-10, v0.8.0 released 2026-11-11 with v0.7.0 (2026-11-01) ten days before it, pushed 2026-12-04 with no push or release past it, per the GitHub API as of 2026-12-27.
+Active and shipping: 112 stars and 11 forks since creation on 2026-07-10, v0.8.0 released 2026-11-11 with v0.7.0 (2026-11-01) ten days before it, pushed 2026-12-04 with no push or release past it, per the GitHub API as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mrinalwadhwa/fluent&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for the one-off feature, which a simpler pipeline or a single agent handles 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched (the repository, fluent.computer, the Discord invite, agentskills.io, and the seven release-notes documents, the v0.7.0 document answering 429 once and 200 on retry) with no dead source and all claims confirmed against the repository state, v0.8.0 still the newest release with no push since 2026-12-04; the Status as-of date refreshed to 2026-12-22; no material change.
 
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, fluent.computer, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 10 and the Status as-of date refreshed to 2026-12-27; no material change.
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, the v0.3.0 document answering 429 once and 200 on retry, fluent.computer still a 307 to the repository, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 11 and the Status as-of date refreshed to 2026-12-30; no material change.
 
 ## See also
 

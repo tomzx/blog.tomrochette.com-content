@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributo
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 631 forks and 155 open issues and pull requests (107 issues by the search API) as of 2026-12-28, created 2026-01-14, pushed 2026-12-27 with main's newest commit the v0.65.11 release-prep merge (#3211), v0.65.11 (2026-12-27) the newest release with v0.65.10 (also 2026-12-27) beside it, after v0.65.9 (2026-12-18) shipped the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146).
+Very young, very active: 6,214 stars as of 2026-10-13, 634 forks and 216 open issues and pull requests (127 issues by the search API) as of 2026-12-30, created 2026-01-14, pushed 2026-12-30 with main's newest commit the 2026-12-28 test fix isolating ZCode health checks from host Node availability (#3155) after the v0.65.11 release-prep merge (#3211), v0.65.11 (2026-12-27) the newest release with v0.65.10 (also 2026-12-27) beside it, after v0.65.9 (2026-12-18) shipped the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-19 - Corrected the Status's walk-back paragraph lead, which still read Latest release v0.65.8 under the first paragraph's v0.65.9 reading; no other change.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the releases API and the v0.60.0 tag, the evaluate and roadmap docs, the docs home, the PyPI project page and its JSON, the same-named arXiv paper, and the HN search) with no dead source and the claims re-read, all confirmed (the evaluate page's 70 percent coverage default and 0.8 semantic pass threshold, the roadmap's conditional enterprise and marketplace horizons, PyPI's Beta label at 0.65.9, the README's 15-runtime roster and its razzant naming note, and the single-digit self-submitted threads); the What-it-is stack sentence re-grounded in the how-it-works doc, which still carries the Agent OS stack framing, with the README no longer carrying it (both Ouro-labs siblings still live); pushed date refreshed to 2026-12-20 (main unchanged since the v0.65.9 release commit, the push landing off main) and counts refreshed (169 open issues and pull requests, 107 issues by the search API, 97 contributors holding); no material change.
 - 2026-12-28 - Volatile re-verification: recorded v0.65.10 (2026-12-27, GitHub and PyPI) and v0.65.11 (2026-12-27, GitHub and PyPI at 0.65.11, still self-labeled Beta) releasing the two batches main had carried since the v0.65.9 tag (the setup, status, and run fixes, #3195, #3204, #3192, and #3154, and the console-speed batch with help and TAB completion about seven times faster, the git-ignored mechanical.toml carried into task worktrees, and evolution recording why a generation was cancelled and retrying a model at capacity, #3206, #3208, #3207); pushed date refreshed to 2026-12-27 with main's newest commit the v0.65.11 release-prep merge (#3211), and counts refreshed (155 open issues and pull requests, 107 issues by the search API, 631 forks holding).
+- 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit the 2026-12-28 test fix isolating ZCode health checks from host Node availability (#3155) after the v0.65.11 release-prep merge (#3211), v0.65.11 (2026-12-27) still the newest release with PyPI (ouroboros-ai) holding at 0.65.11; counts refreshed (216 open issues and pull requests, 127 issues by the search API, 634 forks).
 
 ## See also
 

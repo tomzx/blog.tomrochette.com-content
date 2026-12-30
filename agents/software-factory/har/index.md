@@ -1,7 +1,7 @@
 ---
 title: "HAR"
 created: 2026-08-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, software-factory, harness, multi-agent, worktrees]
 readability: 3
@@ -21,7 +21,7 @@ It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-cap
 
 ## Status
 
-Active and shipping: 122 stars and 21 forks since creation on 2026-06-28, the train at v2.44.0 (2026-12-28) with v2.42.0 and v2.43.0 the same day after v2.41.0 (2026-12-28) with v2.39.0 and v2.40.0 (both 2026-12-27) after the v2.32.0 through v2.38.0 wave (2026-12-26) after v2.31.0 (2026-12-23) with v2.30.1 through v2.30.9 the same day after v2.29.0 and v2.30.0 (both 2026-12-22) after v2.28.0 (2026-12-22) with v2.22.0 through v2.27.0 all on 2026-12-21 after v2.21.0 (2026-12-18) with v2.20.1, v2.20.0, v2.19.0, and v2.18.0 the same day after v2.17.1 (2026-12-16) with v2.17.0 the same day after v2.16.0 (2026-12-15) with v2.15.1 and v2.15.0 that day after v2.14.0 (2026-12-14) after v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the v2.44.0 release commit after the 2026-12-23 CI change running plugin-ready as one parallel job per plugin (#810), per the GitHub API as of 2026-12-29.
+Active and shipping: 122 stars and 21 forks since creation on 2026-06-28, the train at v2.46.1 (2026-12-30) with v2.45.0 and v2.46.0 (both 2026-12-29) after v2.44.0 (2026-12-28) with v2.42.0 and v2.43.0 the same day after v2.41.0 (2026-12-28) with v2.39.0 and v2.40.0 (both 2026-12-27) after the v2.32.0 through v2.38.0 wave (2026-12-26) after v2.31.0 (2026-12-23) with v2.30.1 through v2.30.9 the same day after v2.29.0 and v2.30.0 (both 2026-12-22) after v2.28.0 (2026-12-22) with v2.22.0 through v2.27.0 all on 2026-12-21 after v2.21.0 (2026-12-18) with v2.20.1, v2.20.0, v2.19.0, and v2.18.0 the same day after v2.17.1 (2026-12-16) with v2.17.0 the same day after v2.16.0 (2026-12-15) with v2.15.1 and v2.15.0 that day after v2.14.0 (2026-12-14) after v2.13.1 (2026-12-12) with v2.12.0 and v2.13.0 the same day, after v2.8.0, v2.9.0, and v2.10.0 on 2026-12-11, v2.7.0 (2026-12-09), and ten releases across 2026-12-07 and 2026-12-08 (v2.2.1, v2.2.2, v2.3.0, v2.4.0, v2.4.1, v2.4.2, v2.4.3, v2.5.0, v2.6.0, v2.6.1) following v2.2.0 (2026-12-06), v2.1.0 (2026-12-04), and v2.0.0 and v2.0.1 the same day, the last 1.x release v1.43.0 (2026-12-03), a v2.0.0-next prerelease track still beside it (next.23 on 2026-12-04), and main's newest commit the 2026-12-30 Postman plugin commit (#876) after the v2.46.1 release commit, after the 2026-12-23 CI change running plugin-ready as one parallel job per plugin (#810), per the GitHub API as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=os-factory/har&type=date&theme=dark&legend=top-left" />
@@ -53,7 +53,7 @@ v1.43.0 (2026-12-03) reports CLI and MCP errors to Sentry (FE-2181), the last 1.
 ## Cautions
 
 - **It runs alongside a coding agent rather than replacing it**: HAR coordinates and verifies a fleet, but the agents themselves are the harnesses you already pay for, so it is a layer, not a factory that owns the whole loop like Fluent.
-- **Young at about 120 stars**, though releases through v2.44.0 signal momentum, not abandonment.
+- **Young at about 120 stars**, though releases through v2.46.1 signal momentum, not abandonment.
 - **The deterministic verify is only as strong as your contract**: a `.har/` that ships placeholder checks is theater, the same trap as the placeholder gates elsewhere in this category.
 - **It depends on the ecosystem staying open**: its value rests on a portable contract and MCP support holding across vendors in a landscape that keeps consolidating.
 
@@ -124,6 +124,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-12-28 - Volatile re-verification: recorded the three-release scanner run past the 2026-12-26 wave, v2.39.0 (2026-12-27, SonarQube Server support with Maven and Gradle and the sonarqube name, #847), v2.40.0 (2026-12-27, the JaCoCo plugin, #848), and v2.41.0 (2026-12-28, the SpotBugs plugin, #850); npm `latest` moved to 2.41.0 with next.23 still on `next`, pushed date refreshed to 2026-12-28 with main's newest commit the v2.41.0 release commit, and the young-project caution's train moved to v2.41.0.
 
 - 2026-12-29 - Volatile re-verification: recorded the three releases published after the 2026-12-28 read, v2.42.0 (the Kyverno plugin, #852), v2.43.0 (the OWASP Dependency-Check plugin, #853), and v2.44.0 (the Selenium plugin, #854), all 2026-12-28; npm `latest` moved to 2.44.0 with next.23 still on `next`, pushed date holding at 2026-12-28 with main's newest commit the v2.44.0 release commit, and the young-project caution's train moved to v2.44.0.
+- 2026-12-30 - Volatile re-verification: recorded the three releases past v2.44.0, v2.45.0 (2026-12-29, the Bombadil plugin, #855), v2.46.0 (2026-12-29, `har env stop-services` stopping a repository's shared services, #797, closing #795, beside fixes), and v2.46.1 (2026-12-30, an expired Kerno login renewed with upload refusals named, #817, and fixture runs kept out of the developer's HAR settings, #788); npm `latest` moved to 2.46.1 with next.23 still on `next`, pushed date refreshed to 2026-12-30 with main's newest commit the 2026-12-30 Postman plugin commit (#876) after the v2.46.1 release commit, and the young-project caution's train moved to v2.46.1.
 
 ## See also
 
@@ -139,6 +140,6 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - https://harproject.dev - the documentation covering concepts, verification, MCP tools, and Mission Control
 - https://youtu.be/XKl4ZzWy7mQ - the introductory demo of the harness
 - https://github.com/os-factory/har/releases - the release cadence, v1.0.0 through v1.43.0, the v2.0.0-next prereleases through next.23, and the full 2.x train at v2.41.0 (2026-12-28) as of 2026-12-28
-- https://registry.npmjs.org/@osfactory%2Fhar - the npm package and dist-tags, 2.41.0 `latest` and 2.0.0-next.23 `next` as of 2026-12-28
+- https://registry.npmjs.org/@osfactory%2Fhar - the npm package and dist-tags, 2.46.1 `latest` and 2.0.0-next.23 `next` as of 2026-12-30
 - https://kerno.io - the sponsor that tests runtime code for coding agents, grounding the verification emphasis
 - https://harhq.com - the hosted team layer's site, now titled Kerno Run, grounding the Team $400 per month and Enterprise custom tiers as of 2026-09-18 (re-verified unchanged through 2026-11-21) and the credit pricing read 2026-11-25 and re-read unchanged 2026-11-29, 2026-12-02, and 2026-12-04

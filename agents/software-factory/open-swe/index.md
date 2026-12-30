@@ -1,7 +1,7 @@
 ---
 title: Open SWE
 created: 2026-11-07
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, async-coding-agent, langchain, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ It is built by LangChain, and the README states plainly that it is under active 
 
 ## Status
 
-Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-27 with main's newest commit still the 2026-12-22 batch (the pushes landing off main), MIT, per the GitHub API as of 2026-12-27.
+Active and heavily pushed: 11,177 stars since creation on 2025-05-21, pushed 2026-12-30 with main's newest commit still the 2026-12-22 batch (the pushes landing off main), MIT, per the GitHub API as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/open-swe&type=date&theme=dark&legend=top-left" />
@@ -103,6 +103,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-22 - Recorded desktop-v0.3.29 (2026-12-21, 200 commits past v0.3.28) and v0.3.30 (the same day, 37 more) publishing after the 2026-12-20 read: the two same-day releases ship the 2026-12-16 through 2026-12-20 batches the Status carried as unreleased (per-run agent access tokens, the Channel Service move, the Slack stand-down and OpenUI views, the Deploy-step model pick, and the sandbox-client reuse), grounded through the by-tag compares with the releases list still a nightly wall; main's 2026-12-22 work recorded unreleased past v0.3.30 (19 commits, newest the `metadata.steer` follow-up steering); pushed date refreshed to 2026-12-22 with desktop-v0.3.30 (2026-12-21) the newest stable desktop tag.
 - 2026-12-25 - Volatile re-verification: pushed date refreshed to 2026-12-25 with main's newest commit still the 2026-12-22 batch (the pushes landing off main) and desktop-v0.3.30 (2026-12-21) still the newest stable desktop tag; no material change.
 - 2026-12-27 - Recorded desktop-v0.3.31 (2026-12-25, 19 commits past v0.3.30, published without notes and grounded through the by-tag compare) shipping main's 2026-12-22 batch (Auto model routing for system automations, admin-set backup model reasoning effort, externally handed links opened by the desktop, the first model call no longer held for its tool list with only named tool specs read, approved replies to unlinked Slack threads, Slack review cards shown open only after posting, run-start skill and integration-tool loading timed, transaction-free thread searches unless text-searched, `metadata.steer` follow-up steering, and the Slack agent template named AI Teammate); pushed date refreshed to 2026-12-27 with main's newest commit still the 2026-12-22 batch (the pushes landing off main) and desktop-v0.3.31 (2026-12-25) the newest stable desktop tag.
+- 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit still the 2026-12-22 batch (the pushes landing off main) and desktop-v0.3.31 (2026-12-25) still the newest stable desktop tag; no material change.
 
 ## See also
 
