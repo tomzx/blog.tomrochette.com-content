@@ -1,7 +1,7 @@
 ---
 title: Mole
 created: 2026-10-12
-updated: 2026-12-23
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deep-research, budget-enforcement, open-source]
 readability: 3
@@ -79,6 +79,7 @@ Not for anyone needing a mature, independently evaluated tool: the project is on
 - 2026-12-15 - Rotation re-verification: status unchanged (main's newest commit still 2026-11-08, v0.3.0 still the latest release); every cited URL re-fetched, all live.
 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
 
 ## See also
 

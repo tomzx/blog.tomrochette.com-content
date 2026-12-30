@@ -1,7 +1,7 @@
 ---
 title: Evo
 created: 2026-10-28
-updated: 2026-12-23
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, tree-search, gates, open-source]
 readability: 3
@@ -76,6 +76,7 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts restated (37 by the repository API, 17 issues and 20 pull requests by the search API, against 38 on November 18).
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched with one wall recorded (the Zenodo citation record answering 403 to both the batch checker and a solo browser-UA curl, the citation kept beside its 2026-10-28 fetch), v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts unchanged (37 by the repository API); no other drift.
 
 ## See also
 
@@ -94,4 +95,4 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - https://news.ycombinator.com/item?id=47780457 - the lone launch thread: 2 points, zero comments, April 15, 2026 (fetched via the Algolia API, 2026-10-28)
 - https://evo-hq.com - the company site, now fronting RouterPlus, an LLM-inference-routing product (fetched 200, 2026-10-28)
 - https://evo-hq.com/beta - the beta funnel, now titled Request access to EVO Router (fetched 200, 2026-10-28)
-- https://doi.org/10.5281/zenodo.20447923 - the Zenodo citation record (fetched 200, 2026-10-28)
+- https://doi.org/10.5281/zenodo.20447923 - the Zenodo citation record (fetched 200, 2026-10-28; 403 to both the batch checker and a solo browser-UA curl on 2026-12-30, wall recorded, the citation kept)

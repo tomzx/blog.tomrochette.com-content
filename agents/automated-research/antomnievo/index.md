@@ -1,7 +1,7 @@
 ---
 title: AntOmniEvo
 created: 2026-12-05
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, self-improvement, agent-evolution]
 readability: 3
@@ -32,6 +32,7 @@ The December 15-16 batch lands on main through pull request #43 (merged December
 The December 21-22 batch lands on main through five pull requests: #44's long-prompt file race fix and #45's connection errors classified as retryable (December 21), #47's PI output spilled to temp files under an output budget with the NDJSON streamed into the parser beside the six coverage-gap tests, #48's spill-format cleanup, and #49's 0.1.5 to 0.1.6 release-chore bump (December 22), which again left no tag or GitHub release, as of 2026-12-22.
 The December 24 wave lands on main through pull requests #56 to #62 beside direct commits: the Claude Code output-spill fixes (invalid UTF-8 tolerated when streaming stdout lines, bounded output diagnostics retained on timeout, subprocess output bounded with trajectory parsing streamed), full subprocess command lines no longer logged, hardened type checks and silent exception handlers, and the visualizer's vulnerable dev dependencies patched in package-lock; the default-branch count moved to 157 as of 2026-12-25, still without a tag or GitHub release, and the open count re-read at 2 by the repository API (the search API refusing this repository's query with a 422 this run).
 The December 26-28 batch lands on main through pull requests #65 to #67: analysis files that are not plain JSON recovered with a repaired analysis kept when its file cannot be rewritten, whole words compared in non-Latin answers, and the repair nits fixed; the default-branch count moved to 163 as of 2026-12-28, the open count re-read at 2 by the repository API (the search API refusing this repository's query with a 422 again this run), still without a tag or GitHub release.
+The December 28-30 batch lands on main through pull requests #66 to #69 and direct commits: atomic-fact words fixed, Claude stderr classified before exit diagnostics are truncated, transient Claude Code failures retried in the proposer's slot, unqualified AppWorld latency metrics honored in the evaluator, and the two missing paper authors added to the citation; the default-branch count moved to 170 (newest 02:45 UTC December 30), the open count re-read at 1 by the repository API (the search API refusing this repository's query with a 422 again this run), still without a tag or GitHub release, as of 2026-12-30.
 The 2026-12-06 push pair, a commit pushed to main and restored to the November 17 head about a minute later, left no commit behind (events API, read 2026-12-07).
 Six contributors appear in the list, jacklv111 at 72 commits as of 2026-12-18 (59 at the December 5 read).
 The footprint is directories only: zero Hacker News stories on one Algolia search, and a web search on 2026-12-05 returned tool directories (ai-tldr.dev, proskills.md, ustc.io) and no independent evaluation.
@@ -89,6 +90,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 - 2026-12-25 - Volatile re-verification: recorded the December 24 wave (pull requests #56 to #62 and direct commits: the Claude Code output-spill and UTF-8 streaming fixes, bounded output diagnostics on timeout, subprocess command lines no longer logged, hardened type checks and silent exception handlers, and the visualizer's vulnerable dev dependencies patched), the default-branch count moved to 157, the open count re-read at 2 by the repository API (the search API refusing this repository's query with a 422), and the push date moved to December 24.
 
 - 2026-12-28 - Volatile re-verification: recorded the December 26-28 batch (pull requests #65 to #67: non-plain-JSON analysis recovery with the repaired analysis kept when its file cannot be rewritten, whole-word comparison in non-Latin answers, and the repair nits), the default-branch count at 163, and the open count re-read at 2 with the search API refusing this repository's query again.
+- 2026-12-30 - Volatile re-verification: recorded the December 28-30 batch (pull requests #66 to #69 and direct commits: the atomic-fact-words fix, Claude stderr classified before exit diagnostics are truncated, transient Claude Code failures retried in the proposer's slot, unqualified AppWorld latency metrics honored, and the two missing paper authors added to the citation), the default-branch count at 170, and the open count re-read at 1 with the search API refusing this repository's query again.
 
 ## See also
 

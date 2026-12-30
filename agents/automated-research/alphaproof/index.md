@@ -1,7 +1,7 @@
 ---
 title: AlphaProof
 created: 2026-09-13
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deepmind, mathematics, formal-verification]
 readability: 3
@@ -37,6 +37,7 @@ As a check that the specifications catch bugs, the team reintroduced two previou
 The open artifact moved again on December 7, 2026: code-verification's v0.3.0 release verifies `libsignal-cli keygen` end to end, proves 31 ELF-direct bug-injection disproofs, and upgrades the AArch64 semantics to the AtomSep proof library on Lean 4.35, cutting about 4,000 lines from the trusted core, with the repository's GitHub license still NOASSERTION.
 The artifact moved once more two days later: code-verification's v0.4.0 release (published December 9, 2026 23:18 UTC, hours after that day's verification read v0.3.0 as the latest) promotes readable TCB headline theorems across both security models, adds Mathlib-backed algebraic companion specs, proves 42 bug-injection disproofs on actual ELF binaries, closes the Word-RAM post-quantum HNDL binary headline, and upgrades arm64-semantics from v0.76.4 to v0.80.0 on Lean v4.35.0, the syscall oracle replaced by relational Linux syscall semantics, with the pinned libsignal-cli ELF and toolchain unchanged and the GitHub license still NOASSERTION.
 The artifact moved again on December 23, 2026: code-verification's v0.5.0 release (published 15:49 UTC) compresses the proofs by about 285,000 net lines across the symbolic, computational, and binary layers, eliminates the C++ `leanchecker --from-export` RSS aborts with full dual-kernel replay across all 23 comparator headlines, upgrades arm64-semantics to v0.90.4 and Lean to v4.36.0, and closes public issues #17, #18, and #19, with the pinned libsignal-cli ELF and the trusted specifications and headline theorem statements unchanged, and the GitHub license still NOASSERTION.
+The artifact's main moved again on December 30, 2026, unreleased past v0.5.0: one commit (#27) promoting the post-quantum HNDL binary headline to 24 of 24, completing a ProofLib V5 rewrite, and upgrading asm-verify to v0.96.3 and Lean to v4.37.0.
 
 ## Strengths
 
@@ -83,6 +84,7 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched, all live, and code-verification's v0.4.0 release recorded (published December 9 23:18 UTC, hours after that day's verification read v0.3.0): the TCB headline promotions, the Mathlib-backed companion specs, the 42 bug-injection disproofs on actual ELF binaries, the Word-RAM post-quantum HNDL closure, and the arm64-semantics v0.80.0 upgrade, license still NOASSERTION.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched, all live, no drift; code-verification's v0.4.0 (published December 9) re-read as the latest release.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched, all live, and code-verification's v0.5.0 release recorded (published December 23, 2026 15:49 UTC): the about-285,000-net-line proof compression across the symbolic, computational, and binary layers, the full dual-kernel replay across all 23 comparator headlines eliminating the C++ leanchecker RSS aborts, the arm64-semantics v0.90.4 and Lean v4.36.0 upgrades, and public issues #17 to #19 closed, with the pinned libsignal-cli ELF and the trusted specifications unchanged and the GitHub license still NOASSERTION.
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the AlphaGeometry Wikipedia page answering 429 to the scripted checker and 200 to a browser-UA retry, the rate-limit reading recorded live) and code-verification's December 30 commit #27 recorded unreleased past v0.5.0 (the post-quantum HNDL binary headline promoted to 24 of 24, the ProofLib V5 rewrite completed, and asm-verify v0.96.3 with Lean v4.37.0), v0.5.0 still the latest release.
 
 ## See also
 
@@ -95,7 +97,7 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 
 - https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/ - the 2024 silver result, Lean pipeline, scoring, and 2024-11 Nature methodology note
 - https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/ - the 2025 official gold, parallel thinking, rollout, and the IMO validation disclaimer
-- https://en.wikipedia.org/wiki/AlphaGeometry - AlphaGeometry and AlphaGeometry 2 lineage, Gemini-based autoformalization, and the applicability caution
+- https://en.wikipedia.org/wiki/AlphaGeometry - AlphaGeometry and AlphaGeometry 2 lineage, Gemini-based autoformalization, and the applicability caution (200 at the 2026-12-30 re-fetch through a browser user agent after the scripted checker's 429)
 - https://www.technologyreview.com/2026/01/26/1131728/inside-openais-big-play-for-science/ - independent framing of the IMO gold claims and their caveats in the landscape context
 - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/ - the February 2026 Gemini 3 Deep Think update, its repeat IMO gold, and the first Gemini API early-access path
 - https://arxiv.org/abs/2605.22763 - the AlphaProof Nexus paper: the two agents, the 9 of 353 Erdős and 44 of 492 OEIS results (fetched 200, 2026-10-28)
