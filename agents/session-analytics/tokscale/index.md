@@ -1,7 +1,7 @@
 ---
 title: Tokscale
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -99,6 +99,7 @@ Not for teams needing shared dashboards (agentsview) or spend management (CodeBu
 - 2026-12-27 - Recorded v4.28.0 (2026-12-26, published 23:00 UTC after the 12-25 pass: Sable and Pi Roam sessions tracked with Pi Roam riding the existing Pi row so the source table stays at 69 named client rows, LiteLLM virtual key and team budgets viewed, clickable column headers, rows, scrollbars, and shortcuts in the TUI with offline clicks showing the URL, reasoning tokens included in model and hourly JSON totals and cost per million, Copilot parallel request copies matched in completion order without double-counting, and client and date filters rejected before subcommands), shipping the Sable row the 12-25 bullet carried unreleased; the definition's stale 68 named figure moved to the recounted 69 (owed by the 12-25 sweep); npm latest moved to 4.28.0 with trailing-month downloads refreshed (167,930 to 169,461, window 2026-11-28 to 2026-12-27); forks 491 to 493, open issues and pull requests 71 to 81 on the repos endpoint with the issues-only search reading 60 beside 21 open pull requests, the pushed date moved to 2026-12-27.
 - 2026-12-28 - Volatile re-verification: no release after v4.28.0 (read from the per_page=100 releases feed) and npm latest unchanged at 4.28.0, with one commit landing unreleased on 2026-12-28 (the clients view showing Codex thread index coverage, #1880, beside the 12-27 Gemini session-cleanup flag and the preview and backfill docs); the client table re-counted at 69 named rows on main, unchanged; trailing-month downloads refreshed (169,461 to 169,207, window 2026-11-29 to 2026-12-28); forks 493 to 494, open issues and pull requests 81 to 74 on the repos endpoint with the issues-only search reading 61 beside 13 open pull requests, the pushed date moved to 2026-12-28.
 
+- 2026-12-30 - Recorded v4.29.0 (2026-12-29, published 14:19 UTC after the morning pass: the clients view showing Codex thread index coverage against local rollout files with a warning when Gemini CLI can delete local history, shipping the #1880 coverage the 12-28 bullet carried unreleased, models JSON carrying totalReasoning, misplaced --json and --group-by report options rejected, Gemini sessions found under GEMINI_CLI_HOME with the legacy path kept, daily subtotals in the model and month detail footers, narrow monthly views keeping their labels, a stalled refresh no longer replaying missed redraws, #1901, and runtime SIMD dispatch for JSONL newline searches, #1887); the client table re-counted at 69 named rows on main, unchanged; npm latest moved to 4.29.0 with trailing-month downloads refreshed (169,207 to 171,700, window 2026-11-30 to 2026-12-29); forks 494 to 501, open issues 61 to 63 through the issues-only search with open pull requests unchanged at 13 (the repos endpoint's 76 agreeing), the pushed date moved to 2026-12-29.
 ## See also
 
 - [ccusage](../ccusage/index.md) - the incumbent cost report Tokscale extends to more sources

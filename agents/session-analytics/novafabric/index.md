@@ -1,7 +1,7 @@
 ---
 title: NovaFabric
 created: 2026-10-28
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, provenance, open-source]
 readability: 3
@@ -101,6 +101,7 @@ Not for live cost dashboards, transcript search, or anyone who needs a frozen ev
 - 2026-12-28 - Recorded v0.126.0 (2026-12-27, published 09:43 UTC after the morning pass: masking, holds, an OTLP import, server parsing, and console changes, shipping the #779 through #781 wave the 12-27 bullet carried unreleased) and v0.127.0 (2026-12-27, published 14:45 UTC, PyPI serving 0.127.0) with the unreleased wave extending through 2026-12-28 (#784: masking, retention, replay, lineage, server audit, and console changes); trailing-month downloads refreshed (4,064 to 4,100, window to 2026-12-28, the move checked against the window boundary); the tracker unchanged at 0 open issues beside open pull requests 3 to 2 (the repos endpoint's 2 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after v0.127.0 (read from the per_page=100 releases feed) with the unreleased wave extending through 2026-12-29 (MCP exchange records accepted and openly unreported token counts stored, #785, Bedrock Converse records validated with media stored as references and consistent after masking, #786, and capture, retention, replay, lineage, and schema fixes with the experimental tool hold, gateway receipts, and k8s-audit, #794, landing after the #784 fixes the prior pass recorded); open issues unchanged at 0 through the issues-only search with open pull requests 2 to 8 (the repos endpoint's 8 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-29.
 
+- 2026-12-30 - Recorded v0.128.0 (2026-12-30, published 02:27 UTC after the morning pass: exports checked for redaction with diff and verify finding more, and deletes and legal holds locking each other, a correctness and security minor for v0.127.0 users whose behaviour changes carry upgrade notes, no database migration); PyPI moved to 0.128.0 with trailing-month downloads refreshed (4,100 to 4,130, window to 2026-12-29, the rise checked against the window boundary); open issues unchanged at 0 through the issues-only search with open pull requests unchanged at 8 (the repos endpoint's 8 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-30.
 ## See also
 
 - [Agent-Causality](../agent-causality/index.md) - the causal-slicing companion admitted from the same source list

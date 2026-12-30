@@ -1,7 +1,7 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
@@ -27,7 +27,7 @@ It installs through a release script or `cargo install abtop`, and Tae Hwan Jung
 
 **Quiet since its last release: v0.5.5 landed 2026-09-14 and main's newest commit is the same day.**
 3,902 stars (the dated baseline), 353 forks, 25 open issues, and 30 contributors counting anonymous ones, re-read 2026-12-13.
-The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 606 crates.io downloads in the rolling 90-day window as of 2026-12-26 (the September launch days still rolling out of that window).
+The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 536 crates.io downloads in the rolling 90-day window as of 2026-12-30 (the window starting 2026-10-02, the September launch days fully out of it).
 v0.5.5's release notes are install instructions only (the shell and PowerShell installers and the release binaries), with no changelog in the body.
 
 <picture>
@@ -80,6 +80,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks and the issues-only open-issue count unchanged at 354 and 26 with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 624 to 606 (the window now starting 2026-09-27, the launch spike still rolling out), and the empty Hacker News footprint unchanged.
 - 2026-12-27 - The Compared-to Tokscale figure moved from 66 to the current 69 named local sources (owed by the 2026-12-25 recount sweep).
 
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 354 to 355, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 606 to 536 (the window now starting 2026-10-02, the September launch days fully out), and the empty Hacker News footprint unchanged.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins

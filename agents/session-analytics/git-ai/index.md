@@ -1,7 +1,7 @@
 ---
 title: git-ai
 created: 2026-10-11
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, provenance, git, open-source]
 readability: 3
@@ -87,6 +87,7 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 - 2026-12-22 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-21 push landing off the default branch; forks unchanged at 350 and open issues unchanged at 232 on the repos endpoint.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the pushed date unchanged at 2026-12-21; the README's agent grid re-counted at the same fourteen named agents; forks unchanged at 350; open issues 232 to 235 on the repos endpoint with the issues-only search reading 97 beside 138 open pull requests (the sum agreeing per the count ruling).
 
+- 2026-12-30 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-28 push landing off the default branch; forks unchanged at 350, open issues unchanged at 97 through the issues-only search with open pull requests 138 to 136 (the repos endpoint's 235 where the sum reads 233), the pushed date moved to 2026-12-28.
 ## See also
 
 - [ctx](../ctx/index.md) - the other provenance answer in this category, blaming from the transcript side instead of the repo side

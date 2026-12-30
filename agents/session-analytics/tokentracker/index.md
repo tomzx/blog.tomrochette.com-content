@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -109,6 +109,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-28 - Recorded v1.5.71 (2026-12-27, published 14:54 UTC after the morning pass) and v1.5.72 and v1.5.73 (both 2026-12-28, published 02:25 and 06:11 UTC, npm latest 1.5.73), described by their commits: remote badge images no longer holding the macOS dashboard loading screen, Qoder's exact Windows file identities preserved in cache locks, #1368, spend without outcomes kept out of quality-per-dollar totals, #1369, native language names shown in the appearance selector, #1371, and v1.5.72's Liquid Glass restraint with the dashboard and menu-bar popover polish; the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49 and the description still saying 31; trailing-month downloads refreshed (28,641 to 29,309, window 2026-11-29 to 2026-12-28, against 691,179 for ccusage); forks 282 to 285, open issues 22 to 27 through the issues-only search with open pull requests 16 to 19 (the repos endpoint's 46 agreeing), the pushed date moved to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after v1.5.73 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-29 (pi usage counted from compaction, branch summaries, and usage entries, #1384, and the account name shown on self-hosted dashboard instances, #1378); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; forks 285 to 289, open issues 27 to 25 through the issues-only search with open pull requests 19 to 24 (the repos endpoint's 49 agreeing), the pushed date moved to 2026-12-29.
 
+- 2026-12-30 - Recorded v1.5.74 (2026-12-29, published after the morning pass: pi usage counted from compaction, branch summaries, and usage entries, #1384, and the account name shown on self-hosted dashboard instances, #1378, shipping the wave the 12-29 bullet recorded unreleased, beside the reset radar and progressive liquid-glass polish), v1.5.75 (2026-12-29, published 10:21 UTC, notes carrying only its compare link), and v1.5.76 (2026-12-30, published 06:28 UTC after the morning pass: Kimi plans without a weekly window showing their monthly quota, #1393); npm latest moved to 1.5.76 with trailing-month downloads refreshed (29,309 to 30,869, window to 2026-12-29, against 723,626 for ccusage); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; forks unchanged at 289, open issues 25 to 26 through the issues-only search with open pull requests 24 to 28 (the repos endpoint's 54 agreeing), the pushed date moved to 2026-12-30.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins

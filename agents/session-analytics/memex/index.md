@@ -1,7 +1,7 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
 readability: 3
@@ -106,6 +106,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-28 - Volatile re-verification: no release after v0.43.5 with three commits landing unreleased on 2026-12-27 (local and remote Antigravity plugins added, the Homebrew formula matching the SQLite requirement, and the pinned TLC jar fetched from a versioned TLA+ extension); the support table re-counted at nineteen engines, unchanged with Antigravity already among them, so no coverage cell moves; open issues 1 to 2 through the issues-only search with open pull requests unchanged at 1 (the repos endpoint's 3 agreeing), forks unchanged at 45, the pushed date moved to 2026-12-27.
 - 2026-12-29 - Volatile re-verification: no release after v0.43.5 with the unreleased wave extending through 2026-12-29 (the memex daemon enabled on Windows through Task Scheduler, #358, landing after the 12-27 Antigravity-plugin trio); the support table re-counted at nineteen engines, unchanged, so no coverage cell moves; open issues 2 to 1 through the issues-only search with open pull requests 1 to 3 (the repos endpoint's 4 agreeing), forks 45 to 47, the pushed date moved to 2026-12-29.
 
+- 2026-12-30 - Volatile re-verification: no release after v0.43.5 with the unreleased wave extending through 2026-12-30 (the TUI restoring the terminal with panic diagnostics, terminal codes kept out of transcript previews and session labels, Windows key releases no longer triggering actions twice, #363 through #365, and accent-folded search mapped back to the original text, #357); the support table unchanged at nineteen engines; open issues 1 to 2 through the issues-only search with open pull requests 3 to 2 (the repos endpoint's 4 agreeing), forks unchanged at 47, the pushed date moved to 2026-12-30.
 ## See also
 
 - [agentsview](../agentsview/index.md) - the retrospective archive with the broadest engine coverage

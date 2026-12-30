@@ -1,7 +1,7 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-26
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
 readability: 3
@@ -60,7 +60,7 @@ No paid tiers are published.
 
 - [agents-observe](../agents-observe/index.md): the live half of the same promise for Claude Code, via hooks and a dashboard; claude-devtools is retrospective with deeper reconstruction.
 - [AgentTrace](../agenttrace/index.md): the multi-harness TUI audit of cost, latency, and health; claude-devtools goes deeper on one harness.
-- [agentsview](../agentsview/index.md): the breadth play, indexing 75 listed session sources for history and cost; the deep view feeds the archive.
+- [agentsview](../agentsview/index.md): the breadth play, indexing 79 listed session sources (four unreleased on main) for history and cost; the deep view feeds the archive.
 
 ## Bottom line
 
@@ -83,6 +83,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-20 - Recorded v0.6.0 (2026-12-19, published 08:46 UTC after the morning pass: session reading gaining copied tool results and intermediate assistant messages straight from the transcript, AI response groups staying expanded when opening a session or following live output, subagent following extended to the newer `Agent` tool beside older `Task` calls, optional local retention for desktop session copies, RPM builds on Ubuntu 24.04, and the Docker config persistence fix); open issues 55 to 54, forks unchanged at 317, the pushed date moved to 2026-12-19.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the two chart URLs answered 403 in the batch and 200 on solo retry, the known transient); the release line still at v0.6.0 (2026-12-19) read from the per_page=100 releases feed, the pushed date unchanged; forks 317 to 318, open issues 54 to 34 through the issues-only search with the repos endpoint reading 55, the difference 21 open pull requests per the count ruling.
 
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the docs site still presenting itself free and open source under MIT); no release after v0.6.0 (2026-12-19, read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-19; forks 318 to 321, open issues unchanged at 34 through the issues-only search with the repos endpoint reading 57 (23 open pull requests, the difference named per the count ruling); the Compared-to agentsview figure moved from 75 to the current 79 listed session sources.
 ## See also
 
 - [agents-observe](../agents-observe/index.md) - the live counterpart for the same harness

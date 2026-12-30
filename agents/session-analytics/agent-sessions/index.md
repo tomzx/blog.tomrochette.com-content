@@ -1,7 +1,7 @@
 ---
 title: Agent Sessions
 created: 2026-12-05
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, session-search, coding-agents, macos, open-source]
 readability: 3
@@ -80,6 +80,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API after the unauthenticated 403s per the transient-403 ruling); repository state unchanged (pushed 2026-12-19, v8.0.2 still the newest release with no tag after it, main's newest commit still 2026-12-19); the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row; open issues unchanged at 2 through the issues-only search with the repos endpoint reading 4 counting two open pull requests, forks 76 to 78, contributors 14 to 16 on the anon=true endpoint.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice); repository state unchanged (pushed 2026-12-19, v8.0.2 still the newest release with no tag after it, main's newest commit still 2026-12-19); the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row; open issues unchanged at 2 through the issues-only search with the repos endpoint reading 4 counting two open pull requests, forks unchanged at 78.
 
+- 2026-12-30 - Volatile re-verification: no release after v8.0.2 (read from the per_page=100 releases feed) with one default-branch commit landing 2026-12-30 (the pricing table publishing Claude 5.6 rates); the README's Supported sources table unchanged at 16 active formats plus legacy Droid; open issues unchanged at 2 through the issues-only search with open pull requests unchanged at 2 (the repos endpoint's 4 agreeing), forks unchanged at 78, the pushed date moved to 2026-12-30.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins

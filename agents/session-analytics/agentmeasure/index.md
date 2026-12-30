@@ -1,7 +1,7 @@
 ---
 title: AgentMeasure
 created: 2026-10-16
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, audit, cli, open-source]
 readability: 3
@@ -127,6 +127,7 @@ Not for multi-harness coverage, live observation, transcript search, or anyone w
 - 2026-12-28 - Recorded v2.2.0 (2026-12-28, published 09:00 UTC, PyPI moved to 2.2.0: the CLI unified into eight command groups and buyer-period eligibility replayed independently of the booking case, #167, through the release-branch merge); the 12-27 docs push highlighting Proof Bundle verification in the README beside the Verovo star figure recorded as facts with the owner's pending seat question untouched; forks 16 to 17, open issues 10 to 11 through the issues list beside one open pull request (the repos endpoint's 12 agreeing, the issues-only search still refusing the repository per the fallback ruling), the pushed date moved to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after v2.2.0 (read from the releases feed) and no default-branch commit after the 2026-12-28 release-branch merge, the pushed date moving to 2026-12-29 with that merge still the newest default-branch commit; open issues unchanged at 11 with open pull requests 1 to 3 (the repos endpoint's 14 agreeing, the issues-only search answering 11 beside 3 this pass where the prior pass recorded the fallback), forks unchanged at 17, the pushed date moved to 2026-12-29.
 
+- 2026-12-30 - Volatile re-verification: no release after v2.2.0 (read from the releases feed) with the default branch's wave landing 2026-12-29 and 12-30 (the healthcheck first-run guide, #169, the bitpont-001 synthetic fixture and conformance labels with the observer-side doc aligned, #172, and the share summaries preserving the Claude Code runtime, #171); open issues 11 to 10 with open pull requests 3 to 1 (the repos endpoint's 11 agreeing, the issues-only search still refusing the repository per the fallback ruling), forks 17 to 18, the pushed date moved to 2026-12-30.
 ## See also
 
 - [AgentTrace](../agenttrace/index.md) - the wider local audit this tool narrows into record integrity

@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -10,13 +10,13 @@ audience_notes: >
   Assumes you know where tools like Claude Code store their session files.
 ---
 
-agentsview is a local-first, MIT-licensed Go application that discovers the session files your coding agents already write on disk, indexes them into a searchable local SQLite archive, and serves a web UI, CLI, and desktop app for browsing, analytics, and token-cost reporting across 75 listed session sources, as of 2026-12-09.
+agentsview is a local-first, MIT-licensed Go application that discovers the session files your coding agents already write on disk, indexes them into a searchable local SQLite archive, and serves a web UI, CLI, and desktop app for browsing, analytics, and token-cost reporting across 79 listed session sources (Alma, Pi Roam, Octop, and Rovo CLI added on main after v0.53.0 and unreleased), as of 2026-12-30.
 
 **agentsview's premise is that your agents already write the telemetry; the missing piece was a tool that reads all of it in one place, locally, instead of each harness showing you only its own slice.**
 
 ## What it is
 
-A Go daemon that watches known per-agent session directories (Claude Code, Codex, Gemini CLI, Copilot, Cursor, Zed, Windsurf, OpenCode, Qwen Code, Goose, Kiro, and more, 75 rows in the README's Supported Agents table as of 2026-12-09, counting the deprecated Amp and legacy Kilo rows, the opt-in Codex Cloud fetch, the new Freebuff Desktop row, and agentsview's own Direct API source), parses their JSONL and database logs, and syncs them into a local SQLite database with FTS5 full-text search.
+A Go daemon that watches known per-agent session directories (Claude Code, Codex, Gemini CLI, Copilot, Cursor, Zed, Windsurf, OpenCode, Qwen Code, Goose, Kiro, and more, 79 rows in the README's Supported Agents table as of 2026-12-30, counting the deprecated Amp and legacy Kilo rows, the opt-in Codex Cloud fetch, and agentsview's own Direct API source, with Alma, Pi Roam, Octop, and Rovo CLI the newest rows, added after v0.53.0 and unreleased), parses their JSONL and database logs, and syncs them into a local SQLite database with FTS5 full-text search.
 Surfaces: a web UI on loopback, a CLI (`agentsview usage daily`, `session search`, `stats`), a Tauri desktop app, Docker, plus optional PostgreSQL and ClickHouse pushes for shared team dashboards (ClickHouse serve runs a read-only UI off the mirror), S3-backed session roots, and a DuckDB mirror.
 Token-cost reporting uses a model-pricing catalog; an earlier version of the docs benchmarked reports at 84 to 223 times faster than re-parsing with ccusage (called an upper bound by the docs themselves), but the current docs have dropped that benchmark and now simply note [ccusage](../ccusage/index.md) covers the same core job.
 Pure local file parsing: no cloud service, no accounts, no LLM calls required; an anonymous activity ping fires by default and can be disabled.
@@ -126,6 +126,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-28 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-28 (remote sync copying only session files from nine more agents, #4672, an upload carrying an existing session's ID no longer dropping it, #4704, raw sync skipping a source it cannot capture, #4689, a push no longer stopped by one odd value, #4703, archived messages kept when the saved copy cannot be read, #5270, detected keys masked in session search and the Friction Log, #4687, raw sync following session folders changed in Settings, #4682, beside dependency updates); the README's Supported Agents table re-counted at 75 rows behind its header, unchanged; forks 663 to 668, open issues and pull requests 295 to 272 on the repos endpoint with the issues-only search reading 232 beside 40 open pull requests, the pushed date moved to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-29 (summary cards loading sooner on large analytics archives, #5350, OpenCode sessions writing less to disk per message and an idle session no longer written to constantly, #5351 and #5308, Recent Edits and Recent Reads opening faster on large PostgreSQL and ClickHouse archives, #5286, a match-device option joining the header theme button, #5326, beside the size-limit hold, #5346, the Codex MCP data-folder fix, #5330, and the sync and archive refactors with slow tests shrunk, #5324, #5305 through #5307, and #5347 through #5348); the README's Supported Agents table re-counted at 75 rows behind its header, unchanged; forks 668 to 671, open issues and pull requests 272 to 285 on the repos endpoint with the issues-only search reading 242 beside 43 open pull requests, the pushed date moved to 2026-12-29.
 
+- 2026-12-30 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-30 (usage totals updated only for changed sessions, #5376, finished sessions opened without waiting for the startup catch-up, #5374, each month labelled on the weekly Activity timeline, #5272, the command palette closed before the Resume menu, #5398, the checkpoint decoder only tests used deleted, #5273, and the vite-plus security and kenn-io dependency updates, #5377 and #5396); the README's Supported Agents table re-counted at 79 rows, four more than the recorded 75 with Alma, Pi Roam, Octop, and Rovo CLI (Rovo Dev CLI riding it) added on 2026-12-29 after v0.53.0 and unreleased, moving the definition, the What it is line, the matrix cell, the founding-question prose, and the category index one-liner; forks 671 to 677, open issues 242 to 234 through the issues-only search with open pull requests 43 to 41 (the repos endpoint's 275 agreeing), the pushed date moved to 2026-12-30.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note seeds

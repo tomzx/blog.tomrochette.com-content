@@ -1,7 +1,7 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source, llm=glm-5.3-flash]
 readability: 3
@@ -95,6 +95,7 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), forks unchanged at 2, open issues unchanged at 0, and the Hacker News footprint still zero.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins at the category's edge
