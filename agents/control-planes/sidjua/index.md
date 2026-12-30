@@ -1,7 +1,7 @@
 ---
 title: SIDJUA
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, pre-action-enforcement, budgets, self-hosted, stall-record]
 readability: 3
@@ -33,7 +33,7 @@ The repository was created 2026-03-02 and sits at 26 stars, 2 forks, and 4 open 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=GoetzKohlberg/sidjua&type=date&legend=top-left" />
 </picture>
 
-The website announces a development freeze and says public downloads are "scheduled to reopen in July 2026", but it is now late December 2026 with no source activity for past eight months and the freeze notice still showing the same date (re-checked 2026-12-26).
+The website announces a development freeze and says public downloads are "scheduled to reopen in July 2026", but it is now late December 2026 with no source activity for past eight months and the freeze notice still showing the same date (re-checked 2026-12-26 and 2026-12-30).
 **This is the category's second stall record after TinyAGI, and the pattern is the same: a compelling governance pitch and a young codebase that ran out of maintainer momentum.**
 The owner is a single GitHub user account, not an organization, and the site's "we move fast" framing sits awkwardly next to seven months of silence.
 The Awesome Multi-Agent Orchestrators directory removed its entry on 2026-10-05 (PR 64, citing low-star directory players), the second independent signal after the missed restart date.

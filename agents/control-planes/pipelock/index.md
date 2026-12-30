@@ -1,7 +1,7 @@
 ---
 title: Pipelock
 created: 2026-11-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, control-planes, policy-enforcement, egress-control, mcp, receipts, open-source]
 readability: 3
@@ -17,7 +17,7 @@ Pipelock (pipelab-org/pipelock) is an Apache-2.0 open-source agent egress firewa
 ## What it is
 
 A single Go binary (Go 1.26+, about 31 MiB measured for the Linux build in its own comparison document) with a core under Apache-2.0 and the Enterprise features under Elastic License 2.0, shipped as a binary, Homebrew package, Docker image, Helm chart, and a Kubernetes sidecar launcher contract.
-It scans outbound requests before DNS resolution (an ordered URL pipeline, 74 built-in DLP patterns for keys, tokens, wallet keys, and environment secrets, SSRF and rebinding protection, entropy checks, rate limits, and data budgets) and inbound responses (34 prompt-injection and control-poisoning patterns behind six normalization passes, with block, strip, warn, or ask actions), including token-by-token SSE streams from model gateways, which it terminates fail-closed on a detection.
+It scans outbound requests before DNS resolution (an ordered URL pipeline, 74 built-in DLP patterns for keys, tokens, wallet keys, and environment secrets, SSRF and rebinding protection, entropy checks, rate limits, and data budgets) and inbound responses (34 prompt-injection and control-poisoning patterns behind six normalization passes at the 2026-12-29 read, counts the 2026-12-30 README no longer states, with block, strip, warn, or ask actions), including token-by-token SSE streams from model gateways, which it terminates fail-closed on a detection.
 On MCP it wraps stdio servers and bridges or proxies streamable HTTP with bidirectional scanning: tool policy (allow, deny, redirect, defer) runs before execution, a baseline tracks mid-session tool-description changes, integrity manifests pin server binaries by hash, and chain detection matches configured multi-call patterns.
 Three presets set the posture (strict allowlist-only, balanced as the default, audit with ordinary policy warning and the core floors still blocking), with a hostile-model preset layered on strict for agents running uncensored or abliterated models.
 Optional containment closes the direct route: `pipelock sandbox` uses Landlock and network namespaces on Linux and sandbox-exec on macOS, and `pipelock contain` manages a three-UID operator, proxy, agent model where the agent runs in a private network namespace with no route off-host.

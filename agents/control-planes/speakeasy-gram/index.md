@@ -1,7 +1,7 @@
 ---
 title: Speakeasy Gram
 created: 2026-11-05
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, policy-enforcement, audit, enterprise, llm=glm-5.4]
 readability: 3
@@ -17,6 +17,7 @@ Speakeasy Gram (speakeasy-api/gram) is the AGPL-3.0 open-source stack behind Spe
 ## What it is
 
 The open-source repository holds the full stack (a Go backend on the Goa design-first framework, a TypeScript dashboard, Temporal for workflows, Polar for billing, OpenRouter as the LLM gateway), and `./zero` brings the whole thing up locally with Mise and Docker, seeding a realistic org with sessions, telemetry, and risk findings.
+The product renamed to Speakeasy Control Plane, previously Gram, per the README's own naming note at the 2026-12-30 read, with the repository still speakeasy-api/gram; the rewritten page is a shorter product outline whose scope line adds Skills and Assistants beside MCPs, and the four-product framing, the Tailscale gateway-node note, and the agent-hooks list keep their earlier reads off the rewritten page.
 The commercial form is the hosted platform at app.getgram.ai, and an enterprise self-host option runs in your own cloud or on-premises, on Kubernetes, with customer-managed KMS keys and, since 2026-10-13, gateway nodes reachable only on your own Tailscale tailnet.
 Four products share one identity, policy, and audit trail: the MCP gateway (distribution with RBAC at team, server, and tool granularity, synced from Okta, Entra ID, or Google Workspace over SCIM), agent identity (Speakeasy acts as the OAuth 2.1 authorization server and brokers upstream credentials, so agents never hold vendor API keys), agent security (inline detectors for secrets, PII, financial data, government IDs, and health data, plus custom CEL and plain-language rules), and agent observability (OpenTelemetry token and cost tracking per team with budgets).
 Policy actions are log, warn or confirm, deny, or quarantine the session, with the admin choosing fail-open or fail-closed, and every allow-or-deny decision lands in a searchable audit trail that streams to Slack, PagerDuty, or a SIEM.
@@ -93,6 +94,7 @@ Not for teams that need an OSI-approved license, a lightweight local gate on one
 - 2026-12-16 - Volatile refresh: the default branch landed an unreleased default scoping hook fail-open to newly created organizations only (#814), after organization-keyed Gemini turn ids and Platform MCP feedback hashes (#812) and the alphaXiv MCP catalogue entry (#783); the counters hold at no open issues and no open pull requests.
 - 2026-12-17 - Full rotation re-verification: every cited URL re-fetched and live (the README and llms-full product pages, the pricing page re-read with the $0.35 per million session-storage, $0.99 per million risk-scanned, and $20 per GiB egress rates unchanged, the HN launch thread through its Algolia item record, and the skeptical governance wiki profile); the release train holding at its newest tags (server@2.49.0, dashboard@0.161.0, admin@0.17.0, hooks@0.3.60 of 2026-12-15) with the default branch pushed 2026-12-17 (the Atlassian MCP v2 catalogue entry, #721, beside parked-promotion reconciliation #888 and guide-request settling #885); the counters holding at no open issues and no open pull requests.
 - 2026-12-23 - Volatile refresh: the default branch moved to the OAuth authorization-server header work (static headers supported, #1006, encrypted header storage added, #1007); the counters read by type (1 open issue, no open pull requests, against the combined counter of 10) with no release past server@2.49.0.
+- 2026-12-30 - Volatile refresh: the product renamed to Speakeasy Control Plane (repository still speakeasy-api/gram) and the README rewritten as a shorter product page adding Skills and Assistants beside MCPs; the four-product framing, the Tailscale gateway nodes, and the agent-hooks list keep their earlier reads.
 
 ## See also
 

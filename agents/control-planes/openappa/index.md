@@ -1,7 +1,7 @@
 ---
 title: OpenAPPA
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4]
 readability: 3
@@ -20,7 +20,7 @@ Policy is one `appa.toml` describing data sources, audiences, trust levels, and 
 The engine runs in-process or as a sidecar, decides from the event log alone with no network or file calls, and answers a block with a machine-readable remedy plan: sanitizers that redact a payload so it can flow to a wider audience, one-action authorities, or a disposable child branch that absorbs untrusted reads without poisoning the parent trajectory.
 A Claude Code plugin (`appa plugin install claude-code`) is the fastest integration, and the sponsor's Archestra LLM proxy implements the same enforcement for any agent that talks to a model through it, including Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Copilot CLI, and n8n.
 `appa describe --check` and `appa replay` validate policy coverage in CI, so a team can block merges that leave tool paths uncovered.
-Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label on every file, so a secret copied into another file keeps its label in every later session, and each Claude Code Bash call declares its input files, output files, and network hosts and runs inside Claude Code's own sandbox; the runtime preload is pinned to Claude Code 2.1.266, network hosts carry no label effect yet, and the change is breaking (the old file-tracking configuration and MCP tools are removed).
+Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label on every file, so a secret copied into another file keeps its label in every later session, and each Claude Code Bash call declares its input files, output files, and network hosts and runs inside Claude Code's own sandbox; the runtime preload is pinned to Claude Code 2.1.266 at its last full read (2026-12-29; the 2026-12-30 fetch finds the README rewritten as a short page carrying no recorder detail), network hosts carry no label effect yet, and the change is breaking (the old file-tracking configuration and MCP tools are removed).
 
 ## Status
 

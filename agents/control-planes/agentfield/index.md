@@ -1,7 +1,7 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
 readability: 3
@@ -19,7 +19,7 @@ AgentField (Agent-Field/agentfield) is an Apache-2.0 open-source control plane f
 A stateless Go control plane you run from Docker Compose or Kubernetes (or one binary beside your agents), scaling horizontally behind a load balancer, with a dashboard on localhost 8080 and an `af` CLI for scaffolding, serving, and verification.
 Agents are plain functions in Python, Go, or TypeScript: `@app.reasoner()` marks AI judgment, `@app.skill()` marks deterministic code, and `app.run()` exposes each as a REST endpoint that auto-registers with the plane.
 Beyond routing it owns the operational surface: durable async execution with webhooks and SSE (runs of hours or days, no timeout), bounded in-process admission with backpressure (429 and 503 plus Retry-After), canary and blue-green agent deployments, tag-based discovery across the mesh, memory scopes (global, actor, session, workflow) with KV plus vector search, and workflow DAG traces.
-It also orchestrates coding agents: its own coding harness, named CodeAF since late October with AForge kept as the alias and the state living under the managed home's `bin`, ships beside the plane, and Claude Code, Codex, Gemini CLI, OpenCode, Pi, and Oh My Pi can be dispatched as providers through `app.harness()`.
+It also orchestrates coding agents: its own coding harness, named CodeAF since late October with AForge kept as the alias and the state living under the managed home's `bin`, ships beside the plane, and Claude Code, Codex, Gemini CLI, OpenCode, and Pi can be dispatched as providers through `app.harness()` as the 2026-12-30 README names them, with Oh My Pi last named in the provider list at the 2026-12-29 read.
 The governance layer is the differentiator: tag-based access policies (function-level granularity, input constraints, priority ordering, first-match-wins), a tag approval workflow (auto, manual, or forbidden registration), cryptographically signed tag credentials, DID revocation lists, human approval pauses through `app.pause()`, per-run cost caps (`max_budget_usd`), and a verifiable credential per execution that verifies offline with `af vc verify audit.json`.
 
 ## Status
@@ -48,7 +48,7 @@ The founders are Oktay Goktas and Santosh Kumar Radha, the team behind Agnostiq 
 - Policy evaluation is fail-open by default: with no matching policy a cross-agent call is allowed, which the docs call backward compatibility and which inverts the default most gates in this category ship.
 - The train only left release candidates on 2026-10-24 and is still 0.1.x, so pin deliberately, expect wire and config churn, and note the rc line can resume at any tag.
 - Installation and lifecycle telemetry is on by default (the README says no prompts or payloads are sent; opt out with `AGENTFIELD_TELEMETRY_ENABLED=false`), a default worth knowing before any regulated deployment.
-- Zero Hacker News threads and one third-party writeup mean the enforcement and scale claims are the vendor's own; the useful exception is the README's own routing-overhead admission (roughly 100 to 200 milliseconds per cross-agent hop), stated against interest.
+- Zero Hacker News threads and one third-party writeup mean the enforcement and scale claims are the vendor's own; the useful exception is the README's own routing-overhead admission (roughly 100 to 200 milliseconds per cross-agent hop), stated against interest at the 2026-12-29 read and no longer on the README at the 2026-12-30 fetch.
 - The marketing site splits the story ("the full governance story lives on the enterprise page") while the pricing page insists no paid tier exists, so read the docs and the repository rather than either surface.
 
 ## Pricing
@@ -97,6 +97,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-12-17 - Volatile refresh: the candidate line ran on from rc.10 to rc.32 (2026-12-17) with no new stable past v0.1.147 and PyPI verified in step; the counters refreshed (62 open issues and pull requests, 38 of them issues); the release-history line still reading PyPI at 0.1.146 corrected to the 2026-11-27 stable tag.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the api.github.com endpoints 403 to the unauthenticated check and read through `gh`, the Medium writeup's standing 403), with PyPI verified in step at 0.1.147, the candidate line holding at v0.1.148-rc.35, the pricing.md one-tier statement and the policy docs re-read unchanged, the HN search still returning no relevant thread on the name (17 hits, all unrelated projects sharing the words), and the counters and push date holding (70 open issues and pull requests as of 2026-12-19, pushed 2026-12-21); no drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the Medium writeup's standing 403), with PyPI verified holding at 0.1.147, the candidate line holding at v0.1.148-rc.35 and no new stable past v0.1.147, and the default branch holding at the 2026-12-21 observability fix (#1341); the counters refreshed by type (39 open issues, 34 open pull requests as of 2026-12-29); no drift beyond the counters.
+- 2026-12-30 - Volatile refresh: the README's harness-provider list dropped Oh My Pi and its routing-overhead admission (roughly 100 to 200 milliseconds per cross-agent hop), both kept at their 2026-12-29 read; no release past v0.1.147.
 
 ## See also
 

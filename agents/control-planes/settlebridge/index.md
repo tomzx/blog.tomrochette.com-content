@@ -1,7 +1,7 @@
 ---
 title: SettleBridge
 created: 2026-09-27
-updated: 2026-12-25
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-settlement, trust, escrow, policy-enforcement, audit]
 readability: 3
@@ -26,7 +26,7 @@ The vendor is Truthsetter LLC.
 ## Status
 
 Early and low-traffic but actively maintained.
-The gateway repository was created 2026-03-08 and sits at 1 star and 0 forks as of 2026-10-18, with 1 open issue, 325 commits on main, and a last push on 2026-11-21, all unchanged when re-checked 2026-12-09, 2026-12-25, and 2026-12-26; the A2A-SE standard repository has 2 stars and was pushed 2026-11-18.
+The gateway repository was created 2026-03-08 and sits at 1 star and 0 forks as of 2026-10-18, with 1 open issue, 325 commits on main, and a last push on 2026-11-21, all unchanged when re-checked 2026-12-09, 2026-12-25, 2026-12-26, and 2026-12-30; the A2A-SE standard repository has 2 stars and was pushed 2026-11-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2a-settlement/settlebridge-ai&type=date&theme=dark&legend=top-left" />

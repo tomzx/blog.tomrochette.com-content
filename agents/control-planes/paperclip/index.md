@@ -1,7 +1,7 @@
 ---
 title: Paperclip
 created: 2026-08-27
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, control-planes, agent-operations, multi-agent, open-source, governance, llm=glm-5.4]
 readability: 3
@@ -17,7 +17,7 @@ Paperclip (paperclipai/paperclip) is an MIT-licensed, self-hostable control plan
 ## What it is
 
 Install with a checksummed script from [paperclip.ing](https://paperclip.ing) or `npx paperclipai onboard`; one Node.js process runs the API, a React UI (with a phone-served variant), and an embedded PostgreSQL, no account required.
-**The unit of work is the ticket agents check out from, with actual conflict semantics (a checkout owned by another agent returns 409), and the unit of life is the heartbeat: agents wake on schedules and events (assignment, comments, @-mentions), act, and exit, rather than running continuously.**
+**The unit of work is the ticket agents check out from, with actual conflict semantics (a checkout owned by another agent returned 409 at the 2026-12-29 read; the 2026-12-30 README describes checkout with execution locks and states no status code), and the unit of life is the heartbeat: agents wake on schedules and events (assignment, comments, @-mentions), act, and exit, rather than running continuously.**
 The README's four pillars are the task manager, an org chart for mixed human and agent roles, employee training (Skill Studio, evals, agent performance reviews), and an agentic OS layer with sandboxed cloud execution (e2b, Cloudflare, Daytona, Modal, Novita, self-hosted Kubernetes) plus SSO, RBAC, and cost controls.
 The v2026.1023.0 and v2026.1106.0 releases (October 23 and November 6) moved new Claude, Codex, OpenCode, and Pi agents onto the native Paperclip Runner by default on qualified hosts, added GitHub Copilot as a native harness, import repositories attached to a project as version-pinned skill sources re-checked every five minutes, and brought bring-your-own model gateways beside a model-backed prompt injection check.
 Any agent that can receive a heartbeat is hirable, OpenClaw, Claude Code, Codex, Cursor, plain HTTP, and one deployment can run multiple companies with data isolation.
