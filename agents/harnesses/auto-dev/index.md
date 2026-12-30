@@ -1,7 +1,7 @@
 ---
 title: AutoDev
 created: 2026-10-13
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harness, ide-plugin, jetbrains, vscode, kotlin]
 readability: 3
@@ -23,7 +23,7 @@ AutoDev 2.0, the stable predecessor on the autodev2 branch, is the Sketch IDE-ca
 
 ## Status
 
-Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-12-29 (GitHub API, as of 2026-12-29), created April 2023.
+Established but slowing: 4,557 stars, 500 forks, and 4 open issues as of 2026-10-13, pushed 2026-12-30 (GitHub API, as of 2026-12-30), created April 2023.
 The commit record shows a June 2026 train (IDEA plugin 0.4.2 on 2026-06-19), a single commit on 2026-09-25, and a December 2026 dependency-modernization batch (five commits on December 2 and a Kotlin/Wasm packaging fix on December 3, the HEAD the push date carries), and Xiuper's releases are alpha-only (compose-v3.0.0-alpha5, February 2026).
 Distribution traction is small: the Xiuper JetBrains plugin shows 777 downloads and the stable Sketch plugin 4,764 as of 2026-12-25, and the VS Code extension about 5,555 installs (last updated December 2025, re-read 2026-12-19).
 The repository moved from the unit-mesh organization to the author's personal account (the old path redirects), and the docs site still links the old location.
@@ -95,7 +95,7 @@ Not for anyone needing a large community, vendor accountability, or a non-alpha 
 
 ## References
 
-- https://api.github.com/repos/phodal/auto-dev - repository metadata: MPL-2.0 license, 4,557 stars, 500 forks, push and creation dates (as of 2026-10-29, pushed 2026-09-25); re-read through the authenticated API 2026-12-28 (pushed 2026-12-28, MPL-2.0 held); re-read through the authenticated API 2026-12-29 (pushed 2026-12-29, MPL-2.0 held)
+- https://api.github.com/repos/phodal/auto-dev - repository metadata: MPL-2.0 license, 4,557 stars, 500 forks, push and creation dates (as of 2026-10-29, pushed 2026-09-25); re-read through the authenticated API 2026-12-28 (pushed 2026-12-28, MPL-2.0 held); re-read through the authenticated API 2026-12-29 (pushed 2026-12-29, MPL-2.0 held); re-read through the authenticated API 2026-12-30 (pushed 2026-12-30, MPL-2.0 held)
 - https://api.github.com/repos/phodal/auto-dev/readme - the README: Xiuper platform scope, module table, agent and subagent roster, AGENTS.md loading, ecosystem integrations, and MPL-2.0 statement (re-read 2026-12-28 through the authenticated API: the Xiuper and mpp-* modules remain)
 - https://api.github.com/repos/unit-mesh/auto-dev - the former organization path, which resolves to phodal/auto-dev and grounds the repository-move record (re-checked 2026-12-28)
 - https://api.github.com/repos/phodal/auto-dev/commits?per_page=8 - the June 2026 commit train, the single 2026-09-25 commit, and the December 2026 dependency-modernization batch behind the cadence reading, extended by the December 28 train (PR #570 durable SQLite phase 1 and PR #571 the autodev4 pi runtime)

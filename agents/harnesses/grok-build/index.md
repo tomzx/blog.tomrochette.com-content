@@ -1,7 +1,7 @@
 ---
 title: Grok Build
 created: 2026-09-12
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, terminal, open-source]
 readability: 3
@@ -19,7 +19,7 @@ Grok Build (`grok`) is SpaceXAI's (xAI's) open-source Rust terminal coding agent
 A roughly 170 MiB Rust binary for macOS, Linux, and Windows, running as an interactive TUI, headlessly via `grok -p` (with `--output-format streaming-json`) for scripts and CI, or inside editors over the Agent Client Protocol.
 The GitHub repository is a periodic one-way sync from the SpaceXAI monorepo, with a `SOURCE_REV` file recording the source commit, and it accepts no external contributions.
 The feature surface is Claude Code-class: AGENTS.md project rules (plus CLAUDE.md, `.cursor/rules`, and `.claude/rules` compatibility), MCP servers, subagents, hooks that also read Claude Code and Cursor hook files, skills, plugins with marketplaces, plan mode, worktrees, and `/loop` scheduled prompts.
-The third-party notices disclose in-tree source ports of openai/codex and sst/opencode tool implementations, which tells you exactly whose agents it was benchmarked against.
+The third-party notices disclose in-tree source ports of openai/codex and anomalyco/opencode tool implementations, which tells you exactly whose agents it was benchmarked against.
 
 ## Status
 
@@ -109,6 +109,7 @@ I would not standardize on it while the default data path concentrates your code
 
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live except the changelog page, which answered 403 again): the alpha dist-tag re-read at v1.0.120 with stable holding at v1.0.116 (published December 17), the monthly download window refreshed to 400,974 (November 25 to December 24, range query), the API prices re-verified unchanged on the base rates with grok-build-0.1 still absent and Grok 4.7 Fast still Grok-Build-only and outside the free tier, and the overview page's Grok 4.7 TUI status re-read standing, against the registry API, the downloads API, and the docs pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the changelog page, which answered 403 again): recorded the stable dist-tag promoting v1.0.122 (published December 27, after v1.0.121 on December 26) with the alpha converged on it, ending the stable hold at v1.0.116 that had stood since December 17, refreshed the monthly download window to 391,132 (November 29 to December 28, range query), and re-verified the API prices unchanged with grok-build-0.1 still absent and Grok 4.7 Fast still Grok-Build-only and outside the free tier, against the registry API, the downloads API, and the docs pages.
+- 2026-12-30 - Updated the opencode source-port citation to the repository's current anomalyco path, following the October redirect already recorded in the opencode note.
 
 ## See also
 

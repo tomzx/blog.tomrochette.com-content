@@ -1,7 +1,7 @@
 ---
 title: Crush
 created: 2026-08-22
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, terminal, go]
 readability: 3
@@ -98,6 +98,7 @@ Not for license-restricted organizations or communities that relitigate 2025.
 
 - 2026-12-25 - Recorded the v1.2.0 release (published December 24: Crush working inside editors like Zed and JetBrains IDEs through ACP, about half the tokens sent before you have typed a word, and a much smaller system prompt) and the v1.2.1 release (published December 24, the Cyberpunk theme added on request), with the rolling nightly tag beside them, the default branch pushed 2026-12-25 (GitHub API), against the GitHub releases API.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): v1.2.1 (published December 24) still the newest release with the rolling nightly tag (December 27) beside it, commits refreshed to 5,376 (GitHub API, as of 2026-12-28, from about 5,333 as of 2026-12-23), the default branch pushed 2026-12-28, and the FSL page, the charm.land welcome-home post, the catwalk model database, and the launch thread re-read live, against the GitHub API and the fetched pages.
+- 2026-12-30 - Volatile pass: the default branch pushed 2026-12-30 (GitHub API), with v1.2.1 (published December 24) still the newest stable on the releases feed, against the GitHub API.
 
 ## See also
 
