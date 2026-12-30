@@ -1,7 +1,7 @@
 ---
 title: Archcore
 created: 2026-10-21
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, context-engineering, decision-records, open-source, llm=glm-5.4]
 readability: 3
@@ -92,6 +92,7 @@ The disagreeable claim I will defend: naming the guilty side (code-wrong or spec
 - 2026-12-25 - Recorded the v0.17.0 and v0.17.1 releases (2026-12-23 and 24: the Codex hook approval and persistence reworked with the hooks kept in the user's hooks file so one approval survives plugin updates, closeout drafts accepted through one strikable list and checked on branch reviews, a file's documents shown once per conversation and after shell edits, finished plans reported whatever their status and listed first at session start, and v0.17.1 updating the Codex and OpenCode plugins when the host answers late, saying so when it does not answer), and refreshed the status date (pushed 2026-12-24).
 - 2026-12-27 - Volatile refresh: pushed_at 2026-12-26 from a side-branch push with main still last committing 2026-12-24 at the v0.17.1 release, no new release.
 - 2026-12-28 - Recorded the v0.17.3 and v0.18.0 releases (2026-12-27 and 28: ARCHCORE_NO_AUTO_UPDATE turning unattended update off with the opt-out named in the install guide and the RFC, and correcting the documents an ordered change makes wrong without asking) and refreshed the status date (pushed_at 2026-12-28 with main last committing at the v0.18.0 cut).
+- 2026-12-30 - Volatile refresh: pushed_at standing at 2026-12-29 with main last committing 2026-12-29 at the v0.18.1 cut; restored the v0.18.1 release record (2026-12-29: release binaries attested with a security policy published, #57, and deleting a release tag under the tag ruleset documented, #58), which the Status carried and the Changes chain had dropped.
 
 ## See also
 

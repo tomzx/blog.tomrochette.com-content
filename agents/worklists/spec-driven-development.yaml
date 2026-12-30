@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-30
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
 # 40 most recent digest lines here (239 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-29 | spec-driven-development | PeerSpec (stefan-foo/peer-spec, 2 stars as of 2026-12-29, Apache-2.0 plus Commons Clause v1.0, peerspec.byintent.dev) admitted as the spec-review desktop kind on the primary-artifact rule with its zero-coverage footprint stated | the Engineering4AI list's 2026-12-28 Specification Tools addition; the Commons Clause no-sale condition stated from the LICENSE read in full and the reference marked preflight-license unknown"

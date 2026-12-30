@@ -1,7 +1,7 @@
 ---
 title: GitHub Spec Kit
 created: 2026-08-26
-updated: 2026-12-27
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, github, ai-agents, llm=glm-5.4]
 readability: 3
@@ -99,6 +99,7 @@ Not for solo work where the ceremony exceeds the blast radius of a bad change.
 - 2026-12-18 - Rotation re-verification of every cited source (all alive, the launch thread re-read at 15 points and 1 comment, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API) and volatile refresh: pushed 2026-12-17 with the default branch carrying the unreleased 1.5.2-era work (five community-catalog additions, Checkwright, ThreatSpec, and AttackTree extension bumps, and four fixes), the release train unchanged at v1.5.1, no new release.
 - 2026-12-23 - Rotation re-verification of every cited source (all alive: the launch thread re-read at 15 points, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API, the releases list still ending at v1.5.1) and volatile refresh: pushed 2026-12-22 with the default branch carrying the task-list design-document links (#5826) and the preset CR-preservation fix (#5827) past the catalog and extension work, no new release.
 - 2026-12-27 - Rotation re-verification of every cited source (all alive: the launch thread, the 225-point critique and the 128-point ecosystem writeup through the Algolia items API, the release train still ending at v1.5.1, the docs and integrations catalog, and the PowerShell deprecation PR); pushed_at still reading 2026-12-24 from the side-branch push past main's 2026-12-22 commits, and no facts changed.
+- 2026-12-30 - Rotation re-verification of every cited source (all alive: the launch thread re-read at 15 points and 1 comment, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API, the releases list still ending at v1.5.1, 2026-12-15); pushed_at still reading 2026-12-24 from the side-branch push past main's 2026-12-22 commits, and no facts changed.
 
 ## See also
 
@@ -110,7 +111,7 @@ Not for solo work where the ceremony exceeds the blast radius of a bad change.
 ## References
 
 - https://github.com/github/spec-kit - source, MIT, workflow steps, integrations count, releases through v1.5.1, as of 2026-12-18
-- https://api.github.com/repos/github/spec-kit/releases - the release train through v1.5.1 (2026-12-15), fetched 2026-12-18
+- https://api.github.com/repos/github/spec-kit/releases - the release train through v1.5.1 (2026-12-15), fetched 2026-12-18; re-read 2026-12-30, still ending at v1.5.1
 - https://github.com/github/spec-kit/pull/5662 - the PowerShell 5.1 deprecation announcement merged 2026-12-01 (a scaffolding notice and migration docs to PowerShell 7 or later, compatibility unchanged), fetched 2026-12-02
 - https://github.github.io/spec-kit/ - official docs, integrations reference, extensions and presets (38 integrations, 157 community extensions, 33 presets as of 2026-10-31)
 - https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/ - the GitHub launch post
