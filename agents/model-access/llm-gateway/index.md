@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -51,6 +51,8 @@ The 12-20 pushes then checked FlashProve inference proofs on Airside, rejected a
 The 12-23 pushes then added Inkling 2 Mini on inference.net, Voxtral Mini TTS 3 on Mistral, Nemotron 3.5 Rerank, Nemotron 3.5 Embed on DeepInfra, and Titan v2 on Bedrock to the model catalog, hashed videos for list matching, set Airside image limits by carrier, blocked redirects in the docs proxy, scoped QuiverAI training to the platform's own key, and upgraded the build to TypeScript v7, with v1.31.0 still the latest release and the repo pushed 2026-12-23 (as of 2026-12-23).
 The 12-26 and 12-27 pushes then counted the tokens of canceled prompts, answered client errors with 4xx, showed key IDs on the provider keys page, retried an invalid Bedrock model id, confirmed the address on password reset, credited the address an email went to, and fixed analytics tags and account-form submits, with v1.31.0 still the latest release and the repo pushed 2026-12-27 (as of 2026-12-27); the home and pricing pages re-read the same day with the catalog claim holding at 300+ models across 40+ providers, the 5% fee, 1.5% non-US card fee, and retention price unchanged, the $10-to-$5,000 top-up bounds still in the text, and the rate-limited-free-model figure and no-seats FAQ line still absent, while the DevPass cards re-read holding the $29/$79/$179 prices, the 2x usage claim, the 140+ catalog claim, the daily pacing and fair-use rows, and the per-day price lines (about $0.97/$2.63/$5.97 a day) present in this fetch.
 The 12-27 evening and 12-28 pushes then shipped the opt-in Blood gateway (#5786), an opt-in Gemini Interactions API, tools added in place mid-chat, stored responses kept in GCS, memory and body-size metrics, a live rerank-model test in admin, faster digest message and tool writes, and stream cleanups on every end, with v1.31.0 still the latest release and the repo pushed 2026-12-28 (as of 2026-12-28).
+
+The 12-29 evening and 12-30 pushes then introduced Slack and Discord bots (channels connected from the app, media shown inside bot replies, usage and credit questions routed to the bots, scope enforcement with MCP media matching, and 404 answers for unknown platforms), required SOC 2 and ISO 27001 proof on Airside while raising its landing-fee cap to 90% and dropping the routed-traffic promise, registered Picasso as a coding agent, checked credits before image inputs, distinguished clients from providers in the CRM, and added a corvex partner page, with v1.32.0 still the latest release and the repo pushed 2026-12-30 (as of 2026-12-30).
 
 ## Strengths
 
@@ -138,6 +140,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-12-27 - Push and page refresh: the 12-26 and 12-27 pushes counted the tokens of canceled prompts, answered client errors with 4xx, and confirmed addresses on password reset, and the home, pricing, and DevPass pricing pages re-read with the 300+ models claim, 5% fee, 1.5% card fee, retention price, $10-to-$5,000 top-up bounds, DevPass $29/$79/$179 prices, 2x usage, and 140+ catalog claim all holding, the per-day price lines present again (as of 2026-12-27); stars stand at their 2026-10-16 verification.
 - 2026-12-28 - Push refresh: the 12-27 evening and 12-28 pushes shipped the opt-in Blood gateway, an opt-in Gemini Interactions API, mid-chat tool additions, GCS-backed stored responses, and memory and body-size metrics, with v1.31.0 (2026-12-21) still the latest release (as of 2026-12-28); stars stand at their 2026-10-16 verification.
 - 2026-12-29 - Release refresh: v1.32.0 released 2026-12-28 morning, past the v1.31.0 the previous reads carried (lounge replies and paid results protected, video downloads kept readable, a period limit exposed in /v1/key, React audit hardening, and model-catalog additions), with the repo pushed 2026-12-29 (as of 2026-12-29); stars stand at their 2026-10-16 verification.
+- 2026-12-30 - Push refresh: the 12-29 evening and 12-30 pushes introduced Slack and Discord bots (channel connections, media in replies, usage and credit question routing, and scope enforcement), required SOC 2 and ISO 27001 proof on Airside with its landing-fee cap raised to 90% and the routed-traffic promise dropped, registered Picasso as a coding agent, and added a corvex partner page, with v1.32.0 (2026-12-28) still the latest release (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 
 ## See also
 

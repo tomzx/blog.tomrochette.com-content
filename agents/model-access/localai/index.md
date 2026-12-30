@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -54,6 +54,8 @@ The 12-23 default-branch batch then arranged pinned add-ons in the Web UI and pi
 v5.3.1 then released 2026-12-23 (a patch for 5.3.0 fixing high host memory use in the llama.cpp backend and collecting fixes for the APIs, gallery installs, and several backends), with the repo pushed 2026-12-25 (as of 2026-12-25).
 The 12-27 default-branch pushes then added chat-driven assistant actions installing a model file and a LoRA, ran Qwen4's GDN prompt chain as one ggml-ext node, mapped the L2 cache attribute for HIP, documented the localai.gdn node's GB10 numbers, and fixed the UI's cluster-mode summary reading and Changes navigation, with v5.3.1 still the latest release and the repo pushed 2026-12-27 (as of 2026-12-27).
 The 12-27 late and 12-28 pushes then made the API validate request input and confine file access (a breaking change), loaded DeepSeek V4.1 GGUF files of the ds4 engine, let a gallery History view roll back a backend or model update, sampled llama.cpp penalty chains on the GPU of shared-memory devices, accelerated long-context Lightning Indexer prefill on GB10, and stored who changed what and which version beside resumable paused installs, with v5.3.1 still the latest release and the repo pushed 2026-12-28 (as of 2026-12-28).
+
+The 12-29 and 12-30 pushes then read long prompts in a second context beside decoding, reused prompt buffers on RAM eviction, took the fast sampler path with a logit bias, computed only the log-probabilities a reply reads, identified every shard of a split model in the prompt cache, connected a Nextcloud account through Login Flow v2, kept restarting an add-on after a host stall, offered a retry for an add-on that is not running, ran the Qwen4 stream-mix pair on Jetson Thor, and kept the studio thread's first message while capping new chat-folder slugs at 40 characters, with v5.3.1 still the latest release and the repo pushed 2026-12-30 (as of 2026-12-30).
 
 ## Strengths
 
@@ -116,6 +118,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-23 - Push refresh: the 12-23 batch pinned add-ons in the Web UI nav (pinning for everyone, admin unpin past the eight-add-on limit, nav.json kept savable) and bumped llama.cpp to d01252fb5, with v5.3.0 still the latest release (as of 2026-12-23).
 - 2026-12-27 - Release and push refresh: v5.3.1 released 2026-12-23 (the 5.3.0 patch fixing high host memory use in the llama.cpp backend plus API, gallery-install, and backend fixes), and the 12-27 pushes added chat-driven model-file and LoRA installs in the assistant and ran Qwen4's GDN prompt chain as one ggml-ext node, so v5.3.1 is the latest release (as of 2026-12-27); stars stand at their 2026-10-10 verification.
 - 2026-12-28 - Push refresh: the 12-27 late and 12-28 pushes made the API validate request input and confine file access (a breaking change), loaded DeepSeek V4.1 GGUF files of the ds4 engine, and added gallery-update rollback from History, with v5.3.1 (2026-12-23) still the latest release (as of 2026-12-28); stars stand at their 2026-10-10 verification.
+- 2026-12-30 - Push refresh: the 12-29 and 12-30 pushes read long prompts in a second context beside decoding, reused prompt buffers on RAM eviction, identified split-model shards in the prompt cache, connected Nextcloud through Login Flow v2, kept restarting an add-on after a host stall, and ran the Qwen4 stream-mix pair on Jetson Thor, with v5.3.1 (2026-12-23) still the latest release (as of 2026-12-30); stars stand at their 2026-10-10 verification.
 
 ## See also
 

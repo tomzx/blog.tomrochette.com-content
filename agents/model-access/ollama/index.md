@@ -1,7 +1,7 @@
 ---
 title: Ollama
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, model-registry]
 readability: 3
@@ -52,6 +52,8 @@ The 12-22 and 12-23 default-branch commits then added a native agent runtime to 
 v0.40.26 then went stable 2026-12-24 (more reliable tool calling with Muse Glimmer 1.0 and 1.5, the MLX prompt cache kept when a client edits a reply before sending it back in Claude Code, faster streaming of long Responses-API replies, and empty-arguments tool calls no longer erroring /v1/chat/completions), with the repo pushed 2026-12-25 (as of 2026-12-25).
 The 12-27 default-branch pushes then reworked the `ollama run -x` agent terminal (a redesigned terminal listing every step, the suggested first prompts removed, long yes/no prompts wrapped, the editor lookup shared, the edit tool's matching shared with approval previews, and confirmations added before working in a directory containing home or loading project skills), with v0.40.26 still the latest stable release and the repo pushed 2026-12-27 (as of 2026-12-27).
 The 12-27 late and 12-28 default-branch pushes then kept the `ollama run -x` terminal's mode, model, and context readout on one line and its ctrl+t and ctrl+o notices from lingering, kept UTF-8 characters and non-UTF-8 bytes intact in live shell output, kept proxy credentials, query strings, and home-folder paths out of the request log and errors, added Nemotron Cascade 3 support, and served /metrics, with v0.40.26 still the latest stable release and the repo pushed 2026-12-28 (as of 2026-12-28).
+
+The 12-29 and 12-30 default-branch pushes then rebuilt the desktop app on native windows with an agent-backed core (settings serialized and applied in commit order and preserved across retries, thinking preferences, chat titles, and file drops restored, full transcripts kept through metadata changes, and installed and recommended models ranked by available memory), moved the macOS build to a small Squirrel installer, gave the agent follow-up messages, worktrees, and Windows tools behind an ask-first gate on files outside the working directory, shipped CUDA kernels as machine code, dropped rocSOLVER from the Linux ROCm package, redrew `ollama run -x` with its own renderer streaming long replies and loading the model at start, and constrained Gemma 4 tool calls with a grammar while repairing its JSON-literal strings, with v0.40.26 still the latest stable release and the repo pushed 2026-12-30 (as of 2026-12-30).
 
 ## Strengths
 
@@ -133,6 +135,7 @@ My disagreeable claim: for coding agents on 16GB laptops, local quantized models
 - 2026-12-23 - Push refresh: the 12-22 and 12-23 default-branch commits added a native agent runtime (#20443) and JSON chat save and load in `ollama run -x` (#20819), with v0.40.25 still the latest stable release (as of 2026-12-23).
 - 2026-12-27 - Push refresh: the 12-27 default-branch pushes reworked the `ollama run -x` agent terminal (a redesigned terminal listing every step, wrapped yes/no prompts, shared editor lookup, and confirmations before touching a home-containing directory or loading project skills), with v0.40.26 (2026-12-24) still the latest stable release (as of 2026-12-27); stars stand at their 2026-10-16 verification.
 - 2026-12-28 - Push refresh: the 12-27 late and 12-28 pushes tightened the `ollama run -x` readout and shell-output encoding, kept credentials and home paths out of logs, added Nemotron Cascade 3 support, and served /metrics, with v0.40.26 (2026-12-24) still the latest stable release (as of 2026-12-28); stars stand at their 2026-10-16 verification.
+- 2026-12-30 - Push refresh: the 12-29 and 12-30 default-branch pushes rebuilt the desktop app on native windows with an agent-backed core (settings preserved across retries and applied in commit order, transcripts kept, models ranked by available memory), moved macOS to a Squirrel installer, gave the agent follow-ups, worktrees, and Windows tools behind an ask-first outside-workdir gate, shipped CUDA kernels as machine code, and constrained Gemma 4 tool calls with a grammar, with v0.40.26 (2026-12-24) still the latest stable release (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 
 ## See also
 

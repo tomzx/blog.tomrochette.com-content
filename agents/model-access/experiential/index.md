@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -52,6 +52,8 @@ The 12-18 push then ran release bump 0.7.288 (native 0.3.225) carrying tool-sche
 The 12-19 push then advanced PyPI to 0.7.291 at 300 releases (last upload 17:46 UTC) carrying the videos' refused-reservation answers as 402/429 instead of an unclassified 500 and the 0.7.291 release commit, and the 12-20 pushes then answered a batches-and-files host's typed-key refusal as written instead of a 500 (#1654) and relabeled the desktop line Exp Desktop at 0.2.0 (a new name, 19 languages, a home screen, steering, and clearer approvals), with PyPI latest 0.7.291, exp-code-v0.1.17 still the newest release object, and the repo pushed 2026-12-20 (as of 2026-12-20).
 The 12-21 pushes then named the limit behind a lane_saturated refusal on the failure, supported a host-provided identifier on direct Anthropic Messages attempts, and shipped Exp Desktop 0.2.1 beside PyPI 0.7.292, and the 12-24 pushes answered a relayed Alibaba data-inspection verdict as a refusal instead of a credential failure, claimed each provider video poll atomically (one poll per job per interval), and prepared Experiential 0.8.0 with trace-based builds and evaluation (#1638), with PyPI advancing to 0.8.0 at 302 releases (fetched 2026-12-27), exp-code-v0.1.17 still the newest release object, and the repo pushed 2026-12-26 (as of 2026-12-27); the pricing page re-read the same day with the plan prices, rate rows, credit grants, and bill example unchanged and the one-key model count at 1,249 (from 1,232 at the 2026-12-15 read).
 The 12-28 pushes then advanced PyPI to 0.8.1 at 303 releases through the day's release-bump commit (#1696) and named the conversation upstream with a per-rung upstream_session_id on the gateway (#1695), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-28 (as of 2026-12-28).
+
+The 12-29 pushes then advanced PyPI to 0.8.2 at 304 releases through the day's release-bump commit (#1700) and narrowed a verified gateway-catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-29 (as of 2026-12-30).
 
 ## Strengths
 
@@ -156,6 +158,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-22 - Push refresh: Exp Desktop 0.2.0 landed 2026-12-20 (a new name for the desktop line, 19 languages, a home screen, steering, and clearer approvals and settings search) with 0.2.1 following 2026-12-21 (review follow-ups and release prep) and the macOS bundle renamed so the menu bar and Dock read Exp Desktop, PyPI advanced to 0.7.292 (2026-12-21), and the 12-21 pushes named the limit behind a lane_saturated refusal on the failure and supported a host-provided identifier on direct Anthropic Messages attempts, with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-22; stars stand at their 2026-10-07 verification.
 - 2026-12-27 - Push, PyPI, and pricing-page refresh: PyPI advanced to 0.8.0 at 302 releases (the gateway line's first 0.8, its release-bump commit carrying trace-based builds and evaluation, #1638), the 12-24 pushes answered a relayed Alibaba data-inspection verdict as a refusal and claimed each provider video poll atomically, and the pricing page re-read with plan prices, rate rows, credit grants, and bill example unchanged and the one-key model count at 1,249 (as of 2026-12-27); stars stand at their 2026-10-07 verification.
 - 2026-12-28 - Push and PyPI refresh: PyPI advanced to 0.8.1 at 303 releases through the day's release-bump commit (#1696), and the gateway named the conversation upstream with a per-rung upstream_session_id (#1695), with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-28; stars stand at their 2026-10-07 verification.
+- 2026-12-30 - Push and PyPI refresh: PyPI advanced to 0.8.2 at 304 releases through the day's release-bump commit (#1700), and the gateway narrowed a verified catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-29; stars stand at their 2026-10-07 verification.
 
 ## See also
 
