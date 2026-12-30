@@ -3,11 +3,11 @@ category: protocols
 generated: 2026-12-30
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-29
+    last_checked: 2026-12-30
 # 40 most recent digest lines here (254 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-29 | protocols | a rotation pass re-reads the Status figures against the reference lines it refreshes in the same run, because the two can drift a pass apart | the llms-txt rotation found the Status served-reality sentence at the 2026-12-18 read (1,324 lines) against a reference line the same prior pass had refreshed to 1,430 lines (2026-12-23), extending the 2026-12-11 What-it-is and 2026-12-10 reference-lines lines"

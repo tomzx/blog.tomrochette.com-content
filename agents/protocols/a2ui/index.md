@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-29 and its newest default-branch commits the same day (the breaking web_core check of v1.0 catalogs read from JSON against the v1.0 common types #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix skipping dependencies already on npm #4972, and the docs and community-renderer additions) after the 2026-12-28 batch (the npm-security dependency-group bump #4974, the backported web_core formatter-cache fix #4397, and the ts_agent macros features #4541 and #4540), one year and fourteen days after launch (GitHub API, as of 2026-12-29).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-30 and its newest default-branch commits the 2026-12-29 evening additions (the breaking web_core and Lit render of surface fallbacks for unresolved nodes #4041, the release-documentation update #5036, and the AnySDUI community renderer #4735) after the 2026-12-29 batch (the breaking web_core check of v1.0 catalogs read from JSON against the v1.0 common types #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix skipping dependencies already on npm #4972, and the docs and community-renderer additions) after the 2026-12-28 batch (the npm-security dependency-group bump #4974, the backported web_core formatter-cache fix #4397, and the ts_agent macros features #4541 and #4540), one year and fifteen days after launch (GitHub API, as of 2026-12-30).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />
@@ -128,6 +128,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - 2026-12-25 - Re-verification on the pushed signal: the default branch carried a 2026-12-23 batch that then shipped on npm (the npm patch release for the Zod 3 dependency fix #4975 and the @a2ui/angular 0.20.0 release commit #4956, beside the es-toolkit pin for CVE-2026-144776 #4969 and the zod >= 4 exclusion with syncpack enforced #4966), with @a2ui/web_core at 0.19.1 (2026-12-24, 02:55 UTC) and @a2ui/angular at 0.20.1 (2026-12-24, 02:58 UTC), @a2ui/embed still unpublished, GitHub releases still ending at cli-v0.8.0, and PyPI still at the 2026-12-22 wave (a2ui-core 0.10.0, re-read 2026-12-25); the newest default-branch commit is the docs-workflow split (#4957, 2026-12-24); the Status push sentence, the last train paragraph, and the npm reference line moved with the re-reads
 - 2026-12-28 - Re-verification on the pushed signal: the default branch carried a 2026-12-28 batch unreleased (the npm-security dependency-group bump #4974 and the backported web_core formatter-cache fix #4397), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-28); the Status push sentence, the last train paragraph, and the PyPI, pub.dev, and npm reference lines moved with the re-reads
 - 2026-12-29 - Re-verification on the pushed signal: the default branch's 2026-12-28 batch grew past the last pass's fetch with the ts_agent macros features (ComponentBuilderNode with flattenComponentTree #4540, the macros themselves #4541) and carried a 2026-12-29 batch still unreleased (the breaking web_core v1.0-catalog JSON check #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix #4972, and the docs and community-renderer additions #4271, #4243, #4745, #4716, and #4894), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-29); the Status push sentence, the last train paragraph, and the PyPI, pub.dev, and npm reference lines moved with the re-reads
+- 2026-12-30 - Re-verification on the pushed signal: the default branch's 2026-12-29 batch grew past the last pass's fetch with the breaking web_core and Lit render of surface fallbacks for unresolved nodes (#4041), the release-documentation update (#5036), and the AnySDUI community renderer (#4735), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's registry re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-30); the Status push sentence and the PyPI, pub.dev, and npm reference lines moved with the re-reads
 
 ## See also
 
@@ -150,6 +151,6 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/ - Google's A2UI 1.0 launch post (2026-11-11): the first-stable-version framing, Bloomberg named alongside Atlassian, Alation, and ByteDance, bidirectional function calls and accessibility in 1.0, and the Compose and SwiftUI renderers at 0.9.1 with 1.0 coming soon (fetched 2026-11-12)
 - https://docs.ag-ui.com/concepts/generative-ui-specs - the generative-UI spec landscape (A2UI, Open-JSON-UI, MCP-UI) and AG-UI's native support for all three
 - https://api.github.com/repos/flutter/genui - Flutter GenUI SDK, 1,780 stars, the Flutter-side adoption evidence (as of 2026-10-06)
-- https://pypi.org/pypi/a2ui-core/json - PyPI state: a2ui-core 0.10.0 latest, uploaded 2026-12-22 00:34 UTC (re-read 2026-12-29, unchanged)
-- https://pub.dev/api/packages/a2ui_core - pub.dev state: a2ui_core 0.12.0 latest, published 2026-12-22 03:17 UTC (re-read 2026-12-29, unchanged)
-- https://registry.npmjs.org/@a2ui/web_core - npm state: @a2ui/web_core 0.19.1 latest, published 2026-12-24 02:55 UTC (re-read 2026-12-29, unchanged; 0.19.0 published 2026-12-22 02:30 UTC, re-read 2026-12-23; @a2ui/angular read at the same pass at 0.20.1, published 2026-12-24 02:58 UTC, and the new @a2ui/embed still unpublished)
+- https://pypi.org/pypi/a2ui-core/json - PyPI state: a2ui-core 0.10.0 latest, uploaded 2026-12-22 00:34 UTC (re-read 2026-12-30, unchanged)
+- https://pub.dev/api/packages/a2ui_core - pub.dev state: a2ui_core 0.12.0 latest, published 2026-12-22 03:17 UTC (re-read 2026-12-30, unchanged)
+- https://registry.npmjs.org/@a2ui/web_core - npm state: @a2ui/web_core 0.19.1 latest, published 2026-12-24 02:55 UTC (re-read 2026-12-30, unchanged; 0.19.0 published 2026-12-22 02:30 UTC, re-read 2026-12-23; @a2ui/angular read at the same pass at 0.20.1, published 2026-12-24 02:58 UTC, and the new @a2ui/embed still unpublished)
