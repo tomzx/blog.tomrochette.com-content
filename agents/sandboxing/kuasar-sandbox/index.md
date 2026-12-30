@@ -24,8 +24,8 @@ A sibling orchestrator repository owns multi-node clusters, managed lifecycle AP
 
 ## Status
 
-Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-28, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest stable release, carrying the remote-checkpoint start.
-The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC) is the newest release object, with main's standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter.
+Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-30, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest stable release, carrying the remote-checkpoint start.
+The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261229 (published 2026-12-29 16:11 UTC) is the newest release object, with main's Preview helper resolving its transitive Go dependencies (#645) and the docs demonstrating the retained OpenCode server on v0.4.0 (#646), standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter, with the repository pushed 2026-12-30.
 Preview tags ride beside the stable cuts, and the train visible in the releases list is a December phenomenon despite the August repository creation, so the project's public history is shallow.
 The only Hacker News story is a 2023 namesake about the earlier Kuasar container runtime, which I cannot tie to this repository, so I treat the community footprint as the repository and its docs.
 
@@ -70,6 +70,7 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the self-hosted E2B-SDK microVM platform with on-demand snapshot loading.
 - 2026-12-28 - Volatile refresh: the 0.5.0 Daily line opened on main with 0.4 builds routed to maintenance, recorded release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main's Kubernetes CRI Pod Workers, CRI policy transaction confirmation, and the native Worker images paired with Piloter, with the repository pushed 2026-12-28.
+- 2026-12-30 - Volatile refresh: the 0.5.0 preview train moved to release-v0.5.0-preview.20261229 (published 2026-12-29 16:11 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main carrying the Preview helper's transitive Go dependency fix and the docs demonstrating the retained OpenCode server on v0.4.0, and the repository pushed 2026-12-30.
 
 ## See also
 
@@ -86,5 +87,5 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/README.md - the documentation index and recommended path
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/quickstart.md - the node-infra quickstart and its local-trial limits
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/sandboxes.md - the instance lifecycle and the E2B_API_URL, E2B_API_KEY, E2B_DOMAIN connection contract
-- https://api.github.com/repos/kuasar-sandbox/kuasar-sandbox/releases - the release train, v0.3.2 (2026-12-23) through v0.4.0 (2026-12-25)
+- https://api.github.com/repos/kuasar-sandbox/kuasar-sandbox/releases - the release train, v0.3.2 (2026-12-23), v0.3.3 and v0.4.0 (2026-12-25), and the daily release-v0.5.0-preview objects through 20261229 (2026-12-29)
 - https://hn.algolia.com/api/v1/search?query=kuasar%20sandbox&tags=story - the footprint check returning only the 2023 namesake story

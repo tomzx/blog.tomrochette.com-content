@@ -1,7 +1,7 @@
 ---
 title: nono
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-30
 readability: 3
 audience_notes: >
   Engineers who want an agent fenced at the kernel level and care most about what happens when the agent calls git, gh, curl, or kubectl.
@@ -106,6 +106,8 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 - 2026-12-17 - Recorded the v0.84.0 release (published 2026-12-16 12:47 UTC, the stable cut of the post-v0.83.0 train plus the NEP-0007 split supervisor landing with its host-side decision primitives and credential proxy, and unenroll --purge-local), the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, open issues and PRs moving from 352 to 350 (280 issues only by the search API), with the repository pushed 2026-12-16.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and alive (repository, docs site, the release record, the advisory index re-read at seventeen with nothing new since 2026-12-04, the 4-point Show HN; the api.github.com URLs answered the unauthenticated rate limit and were re-read through the authenticated path); the unreleased train advanced through 2026-12-21 (TLS migrated to AWS-LC, the routine-rust and routine-actions group bumps), open issues and PRs moving from 350 to 356 (287 issues only by the search API), with the repository pushed 2026-12-21; v0.84.0 still the newest release.
 - 2026-12-25 - Volatile refresh: no default-branch commit past the 2026-12-21 batch, the advisory index re-read at seventeen advisories with nothing new since 2026-12-04 (the REST endpoint counting seventeen), 291 open issues by the search API as of 2026-12-25 (the repository API's 365 counting pull requests), v0.84.0 still the newest release, with the repository pushed 2026-12-24 (branch activity).
+
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site, the release record, the advisory index re-read at seventeen advisories with nothing new since 2026-12-04 (the REST endpoint counting seventeen), the 4-point Show HN); no default-branch commit past the 2026-12-21 batch while the repository push date moved to 2026-12-28 (a repository-level push with no default-branch commit behind it), v0.84.0 still the newest release.
 
 ## See also
 

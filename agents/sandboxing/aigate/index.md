@@ -1,7 +1,7 @@
 ---
 title: aigate
 created: 2026-08-30
-updated: 2026-12-25
+updated: 2026-12-30
 readability: 3
 audience_notes: >
   Engineers who wrap coding agents in OS-level restriction and want to know what a small sandbox tool actually enforces.
@@ -91,6 +91,8 @@ Not for anyone needing a security boundary they did not audit themselves; use [O
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no push past 2026-12-01 and two open issues unchanged, so the reading stands.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository, README, user guide, the enforcement-matrix site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); v1.3.0 still the newest release with no default-branch commit past 2026-12-01, the repository-level push date moving to 2026-12-23 with no default-branch commit behind it, and open issues moving from 2 to 3 by the repository API, so the quiet-train reading stands.
 - 2026-12-25 - Volatile refresh recording the 2026-12-23 train published hours after that day's pass named v1.3.0 newest: v1.4.0 (the breaking macOS cut, a session with hosts in `allow_net` no longer starting because macOS cannot limit the network to a list of hosts yet, with more prompting before a project file opens and more secrets masked) and v1.4.1 (on Linux, concurrent sessions kept apart from each other even without bwrap: one session's rules, stand-in programs, and judge path out of the others' reach), the newest release moving v1.3.0 -> v1.4.1, with the repository pushed 2026-12-23.
+
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the README and user guide, the enforcement-matrix docs site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); no default-branch commit past 2026-12-23, v1.4.1 still the newest release, and the repository push date holding at 2026-12-23.
 
 ## See also
 

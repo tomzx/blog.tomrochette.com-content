@@ -1,7 +1,7 @@
 ---
 title: Virtax
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, source-available]
 readability: 3
@@ -19,7 +19,7 @@ The repository splits three ways: the edge (SDKs, CLI, API and clients) is Apach
 
 ## Status
 
-Young and shipping daily: 729 stars as of 2026-12-29, repository created 2026-11-24, pushed 2026-12-29, with v0.1.26 published 2026-12-29 as the newest release on a train that has cut daily patches since late November.
+Young and shipping daily: 729 stars as of 2026-12-29, repository created 2026-11-24, pushed 2026-12-30, with v0.1.27 published 2026-12-30 as the newest release on a train that has cut daily patches since late November.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=boxd-sh/virtax&type=date&theme=dark&legend=top-left" />
@@ -83,5 +83,5 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 - https://raw.githubusercontent.com/boxd-sh/virtax/main/LICENSE - the three-license structure: Apache-2.0 edge, PolyForm Noncommercial 1.0.0 core with the Virtax Small Company Exception, GPL-2.0-only kernel <!-- preflight-license: unknown -->
 - https://virtax.dev - product site and docs hub.
 - https://virtax.dev/pricing - Community $0 and Commercial from $25 per worker vCPU as of 2026-12-29.
-- https://api.github.com/repos/boxd-sh/virtax/releases/latest - release train, v0.1.26 published 2026-12-29.
+- https://api.github.com/repos/boxd-sh/virtax/releases/latest - release train, v0.1.27 published 2026-12-30.
 - https://hn.algolia.com/api/v1/search?query=virtax&tags=story - the thin community-footprint signal.

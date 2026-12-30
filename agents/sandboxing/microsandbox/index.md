@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-25
+updated: 2026-12-30
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -26,6 +26,8 @@ The project carries a Y Combinator badge and has moved organizations more than o
 ## Status
 
 Large by this category's standards and still shipping weekly: 8,704 stars as of 2026-10-23, 191 open issues and PRs as of 2026-12-02, 193 as of 2026-12-11, and 178 as of 2026-12-15 (106 issues only by the search API), 192 as of 2026-12-18 (114 issues only by the search API), 201 as of 2026-12-19 (115 issues only by the search API), pushed 2026-12-19, created 2024-10-03.
+
+Main ran on through 2026-12-30: the Go SDK adding owned filesystem handles and metadata mutation, the image client upgraded to oci-client 0.20.0, and the filesystem stream buffer raised to 16 MiB, with the tag list re-read holding no v0.9.0-rc.3 tag, v0.8.7 still the newest release, and the repository pushed 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=superradcompany/microsandbox&type=date&theme=dark&legend=top-left" />
@@ -126,6 +128,8 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-19 - Recorded v0.8.6 (published 2026-12-18 23:52 UTC, the 0.8.5-post train) and v0.8.7 (published 2026-12-19 07:31 UTC, flat-rootfs and isolated-cache pruning and the pooled exec connection freed on terminal exit) as the newest release, still no v0.9.0-rc.3 tag, open issues and PRs moving from 192 to 201 (115 issues only by the search API), with the repository pushed 2026-12-19.
 - 2026-12-23 - Volatile refresh: the unreleased batch ran on through 2026-12-23 (network policy events recorded and streamed, Sandboxfile setting groups with resource ceilings and vsock routes, the install-edge Worker at install.microsandbox.dev with /windows routed to install.ps1, and protocol-client timeout preservation), the releases and tag lists re-read with v0.8.7 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 201 to 202 (118 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-25 - Volatile refresh: main ran on through 2026-12-24 past v0.8.7 (two network fixes, host names stripped of only one trailing dot and multiple trailing dots rejected for scoped secrets), the tag list re-read with no v0.9.0-rc.3 tag, v0.8.7 still the newest release, and the cloud pricing page re-read unchanged (Shared and Performance rates, root disk, volumes, snapshots, Builder $20 and Teams $200), with the repository pushed 2026-12-24.
+
+- 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the docs root, cloud overview, and pricing pages, the HN items, and the star-history charts); main ran on through 2026-12-30 (the Go SDK's owned filesystem handles and metadata mutation, the image client upgraded to oci-client 0.20.0, and the filesystem stream buffer raised to 16 MiB), the tag list re-read with still no v0.9.0-rc.3 tag, v0.8.7 still the newest release, and the cloud pricing page's re-read confirming the Shared and Performance labels with the rate figures beyond the condensed window so the recorded figures keep their as-of, with the repository pushed 2026-12-30.
 
 ## See also
 

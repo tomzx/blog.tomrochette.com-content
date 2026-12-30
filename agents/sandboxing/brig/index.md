@@ -1,7 +1,7 @@
 ---
 title: Brig
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2026-12-30
 readability: 3
 audience_notes: >
   Engineers who want a maintained microVM around coding agents on their own Apple Silicon or Linux workstation.
@@ -51,6 +51,7 @@ The 0.7.6 line added three more builds (cut 2026-12-24 22:43 UTC, 23:56 UTC, and
 The 0.7.6 line added three builds on 2026-12-26 (08:43, 08:53, and 09:19 UTC), carrying main's wrap home-identity checks (a sandbox is attached past a home identity only when checked on it, and the guest home is checked on boot with a moved HOME refused for aws) and the MCP fix recording an error answer cut by the end of its call as an error, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-26.
 The 0.7.6 line added three more builds (2026-12-27 19:06 UTC, then 00:24 and 02:50 UTC on 2026-12-28), carrying main's managed-exec output streaming (execsup spooling up to 64 MiB of a command's output, the hostagent sending it while the command runs and holding it while the gate is closed, and the Control Room appending a running command's output, beside the output-append fixes for out-of-bounds offsets and failed appends), a broker fix keeping a complete gzip answer whole when its grant ends, and `brig sh --pass-env` passing a host variable to one command, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-28.
 The 0.7.6 line added three more builds (2026-12-28 17:35, 23:34, and 23:39 UTC), carrying main's resource-budget reporting batch (the runtime reporting which resource budgets it enforces, with the fix naming which budgets the BUDGETS row did not confirm) and the two credential-leak closures in `brig sh --pass-env`, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-29.
+The 0.7.6 line added three more builds (published 2026-12-29 17:20, 17:25, and 18:13 UTC), carrying main's hostagent version-probe batch (a probe failure keeping the last known runtime version, the probe kept off the agent loop, host size, system, and version reported in the host facts, and the pause-state read moved behind signal handling with the runtime naming a failed pause read), a CLI refusal of the remaining names of a withheld credential, and docs saying when a failed version question is asked again and naming the hull runtime in the host-facts example, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-30.
 The Show HN launch on 2026-09-22 drew 9 points, and the maintainer's introduction is most of the thread's substance, so the community footprint is thin and the documentation is where the evidence lives.
 **A nine-point launch against 228 stars in nine weeks reads as quiet, deliberate adoption rather than a wave, and no independent audit or benchmark exists yet, while v0.4.0's breaking changes show the security defaults are still moving: new sandboxes now get isolated networks by default on hvi and Linux, and the runtime refuses shims that share the host kernel.**
 
@@ -122,6 +123,7 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2026-12-28 - Volatile refresh: the channel-main 0.7.6 line added three builds (2026-12-27 19:06 UTC, then 00:24 and 02:50 UTC on 2026-12-28) carrying main's managed-exec output streaming (execsup spooling up to 64 MiB, the hostagent sending output while a command runs and holding it while the gate is closed, the Control Room appending a running command's output, and the output-append fixes), the broker's whole-gzip-answer fix, and `brig sh --pass-env`, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-28.
 
 - 2026-12-29 - Volatile refresh: the channel-main 0.7.6 line added three builds (2026-12-28 17:35, 23:34, and 23:39 UTC) carrying main's resource-budget reporting (the runtime reporting which resource budgets it enforces, with the fix naming which budgets the BUDGETS row did not confirm) and the two credential-leak closures in `brig sh --pass-env`, v0.7.5 still the newest tagged release, with the repository pushed 2026-12-29.
+- 2026-12-30 - Volatile refresh: the channel-main 0.7.6 line added three builds (2026-12-29 17:20, 17:25, and 18:13 UTC) carrying main's hostagent version-probe batch (a probe failure keeping the last known runtime version, the probe kept off the agent loop, host size, system, and version reported in the host facts, and the pause-state read moved behind signal handling with the runtime naming a failed pause read), a CLI refusal of the remaining names of a withheld credential, and docs saying when a failed version question is asked again, with v0.7.5 still the newest tagged release and the repository pushed 2026-12-30.
 
 ## See also
 
