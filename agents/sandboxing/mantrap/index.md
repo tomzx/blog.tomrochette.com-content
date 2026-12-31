@@ -1,7 +1,7 @@
 ---
 title: mantrap
 created: 2026-12-20
-updated: 2026-12-29
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, linux, bubblewrap, cli]
 readability: 3
@@ -27,7 +27,8 @@ v1.7.3 followed 2026-12-24 (exec gate rules evaluating in policy order across ev
 v1.7.5 followed 2026-12-26 (plain-HTTP egress restricted to port 80 or an explicit allow_ports) and v1.7.6 shipped 2026-12-27 as the newest release (exec gate rules matching against the sandbox PATH and working directory).
 v1.7.7 shipped 2026-12-28 07:13 UTC as the newest release (mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow, closing the case where either overrode what the sandbox manages), with the repository pushed 2026-12-28.
 v1.7.8 shipped 2026-12-29 07:02 UTC as the newest release (audit --verify cross-checking the tip sentinel, so a truncated or deleted audit log fails verification instead of reporting the surviving chain as intact), with the repository pushed 2026-12-29.
-PyPI carries mantrap 1.7.8 (uploaded 2026-12-29 07:03 UTC) requiring Python 3.10 or newer.
+PyPI carries mantrap 1.7.10 as the newest release (fetched 2026-12-31).
+v1.7.9 followed on 2026-12-30 (18:53 UTC, relative `exec.path` gate patterns rejected at policy load, closing the gap where a pattern like `curl` canonicalized against the host cwd and never matched so the workload ran ungated) and v1.7.10 on 2026-12-31 (07:05 UTC, cloud-metadata addresses reached through DNS resolution denied even under allow_private_ips, with shared/CGNAT space covered by the private-IP guard), the newest release moving v1.7.8 -> v1.7.10, with the repository pushed 2026-12-31.
 I found no Hacker News story mentioning the tool when I searched this run, so every claim about its behavior rests on the project's own README.
 
 <picture>
@@ -72,6 +73,7 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 - 2026-12-28 - Volatile refresh: recorded v1.7.7 (2026-12-28 07:13 UTC, the newest release: mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow), the newest release moving v1.7.6 -> v1.7.7, PyPI carrying mantrap 1.7.7 (uploaded 2026-12-28 07:14 UTC), open issues at 0, with the repository pushed 2026-12-28.
 
 - 2026-12-29 - Volatile refresh: recorded v1.7.8 (2026-12-29 07:02 UTC, the newest release: audit --verify cross-checking the tip sentinel, a truncated or deleted audit log failing verification instead of reporting the surviving chain as intact), the newest release moving v1.7.7 -> v1.7.8, PyPI carrying mantrap 1.7.8 (uploaded 07:03 UTC) requiring Python 3.10 or newer, with the repository pushed 2026-12-29.
+- 2026-12-31 - Volatile refresh: recorded v1.7.9 (2026-12-30 18:53 UTC, relative exec.path gate patterns rejected at policy load, closing the bare-curl-runs-ungated canonicalization gap) and v1.7.10 (2026-12-31 07:05 UTC, cloud-metadata IPs reached via DNS resolution blocked including under allow_private_ips with shared/CGNAT space under the private-IP guard), the newest release moving v1.7.8 -> v1.7.10, PyPI carrying mantrap 1.7.10, with the repository pushed 2026-12-31.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Riza
 created: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, wasm, code-execution]
 readability: 3
@@ -63,6 +63,7 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 
 - 2026-12-22 - Created.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the pricing page with every tier figure and rate unchanged, the docs root still carrying the 2025-10-01 shutdown banner, the changelog, the security, client-libraries, and self-hosting docs, both launch threads, the organization and Python SDK API reads); corrected the changelog's final entry to self-hosted v0.6.0 (2025-08-04), the note having carried the year as 2026.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the two GitHub API references answered 403 on this run's unauthenticated fetch path and were re-read through the authenticated API: the organization still lists SDK, example, and dependency-fork repositories with no runtime repo, and the Python SDK's latest push holds at 2025-08-27); the pricing page's tiers read unchanged (Hobby free at 100,000 requests, Pro $250/month at 1,000,000, Enterprise custom) and the docs root still carries the 2025-10-01 shutdown banner.
 
 ## See also
 
@@ -82,5 +83,5 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 - https://docs.riza.io/self-hosting/quickstart.md - the rizaio/code-interpreter image and its license key requirement.
 - https://news.ycombinator.com/item?id=40159630 - the 24-point Show HN of 2024-04-25: founders, sqlc backstory, E2B thread.
 - https://news.ycombinator.com/item?id=40212741 - the 11-point repost of 2024-04-30.
-- https://api.github.com/orgs/riza-io/repos - the riza-io organization: SDK and dependency-fork repos only, no runtime repo.
-- https://api.github.com/repos/riza-io/riza-api-python - the Python SDK: Apache-2.0, quiet since 2025-08-27.
+- https://api.github.com/orgs/riza-io/repos - the riza-io organization: SDK and dependency-fork repos only, no runtime repo (re-read 2026-12-31 through the authenticated API).
+- https://api.github.com/repos/riza-io/riza-api-python - the Python SDK: Apache-2.0, quiet since 2025-08-27 (re-read 2026-12-31 through the authenticated API).

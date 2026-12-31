@@ -1,7 +1,7 @@
 ---
 title: "Uno"
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, firecracker, microvm]
 readability: 3
@@ -45,7 +45,8 @@ No external audit of the boundary has been announced.
 
 ## Pricing
 
-Usage is metered as a Compute 2.0 cloud-hour pool shared by Persistent and Instant VMs, as of 2026-12-26 on the pricing page: Free at $0 (50 cloud hours per month, up to 10 Instant VMs, no Always-On VMs, 10 GB Drive, 3 Sparks), Small at $5/month (750 hours), and Plus at $20/month (3,000 hours), with yearly plans carrying a 2x-hours launch promotion through 2026-12-31.
+Usage is metered as a Compute 2.0 cloud-hour pool shared by Persistent and Instant VMs, as of 2026-12-31 on the pricing page: Free at $0 (50 cloud hours per month, up to 10 Instant VMs, no Always-On VMs, 10 GB Drive, 3 Sparks), Small at $5/month (750 hours), Plus at $20/month (3,000 hours), Pro at $70/month (12,000 hours), and Max at $200/month (36,000 hours), with work above the pool metered at $0.012 per cloud hour and yearly plans carrying a 2x-hours launch promotion stated through 2026-12-31.
+Americas billing prices the paid tiers higher (Small $10, Plus $30, Pro $90, Max $200), and an Uno AI add-on runs $20 to $300 by tier.
 The llms.txt states an internal unit of 1 UNO = 1 USD for API-metered work.
 
 ## Price history
@@ -55,6 +56,9 @@ The llms.txt states an internal unit of 1 UNO = 1 USD for API-metered work.
 | 2026-12-26 | Free | Baseline reading: $0 with 50 cloud hours per month | https://uno.place/pricing |
 | 2026-12-26 | Small | Baseline reading: $5/month with 750 cloud hours | https://uno.place/pricing |
 | 2026-12-26 | Plus | Baseline reading: $20/month with 3,000 cloud hours | https://uno.place/pricing |
+| 2026-12-31 | Pro | Introduced: $70/month with 12,000 cloud hours per month | https://uno.place/pricing |
+| 2026-12-31 | Max | Introduced: $200/month with 36,000 cloud hours per month | https://uno.place/pricing |
+| 2026-12-31 | Over-pool usage | Introduced: $0.012 per cloud hour ($1.20 per 100 hours) | https://uno.place/pricing |
 
 ## Compared to
 
@@ -70,6 +74,7 @@ Not for production boundaries that need an audit, an established vendor, or inde
 ## Changes
 
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the hosted Firecracker platform with its keyless Instant Sandbox.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (homepage, sandboxes page, pricing page, llms.txt, the MCP adapter README, the mcpservers.org listing, the HN search still returning no story for the product), with the yearly 2x launch promotion still stated through 2026-12-31 on its final stated day. The pricing page moved from the three recorded tiers to five: Pro at $70/month (12,000 cloud hours) and Max at $200/month (36,000 cloud hours) joined Free, Small, and Plus, with an over-pool rate of $0.012 per cloud hour, Americas regional pricing, and Uno AI add-on prices recorded in the same reading (Price history rows appended).
 
 ## See also
 

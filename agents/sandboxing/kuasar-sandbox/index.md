@@ -1,7 +1,7 @@
 ---
 title: "Kuasar Sandbox"
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, e2b-compatible]
 readability: 3
@@ -25,7 +25,7 @@ A sibling orchestrator repository owns multi-node clusters, managed lifecycle AP
 ## Status
 
 Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-30, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest stable release, carrying the remote-checkpoint start.
-The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261229 (published 2026-12-29 16:11 UTC) is the newest release object, with main's Preview helper resolving its transitive Go dependencies (#645) and the docs demonstrating the retained OpenCode server on v0.4.0 (#646), standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter, with the repository pushed 2026-12-30.
+The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261231.1 (published 2026-12-31 05:26 UTC, prerelease) is the newest release object, the train having moved twice on 2026-12-31 (the 20261231 cut at 02:01 UTC beside it), with main rebuilding all Go units against the published Go 1.27.5 Workbench, pinning Go 1.27.5 on both Linux architectures, and the CI qualifying Orchestrator against the published Sandboxer Preview, standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter, with v0.4.0 the newest stable release and the repository pushed 2026-12-31.
 Preview tags ride beside the stable cuts, and the train visible in the releases list is a December phenomenon despite the August repository creation, so the project's public history is shallow.
 The only Hacker News story is a 2023 namesake about the earlier Kuasar container runtime, which I cannot tie to this repository, so I treat the community footprint as the repository and its docs.
 
@@ -71,6 +71,7 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the self-hosted E2B-SDK microVM platform with on-demand snapshot loading.
 - 2026-12-28 - Volatile refresh: the 0.5.0 Daily line opened on main with 0.4 builds routed to maintenance, recorded release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main's Kubernetes CRI Pod Workers, CRI policy transaction confirmation, and the native Worker images paired with Piloter, with the repository pushed 2026-12-28.
 - 2026-12-30 - Volatile refresh: the 0.5.0 preview train moved to release-v0.5.0-preview.20261229 (published 2026-12-29 16:11 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main carrying the Preview helper's transitive Go dependency fix and the docs demonstrating the retained OpenCode server on v0.4.0, and the repository pushed 2026-12-30.
+- 2026-12-31 - Volatile refresh: the 0.5.0 preview train moved twice on 2026-12-31 (release-v0.5.0-preview.20261231 published 02:01 UTC and release-v0.5.0-preview.20261231.1 published 05:26 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main rebuilding the Go units against the published Go 1.27.5 Workbench and pinning it on both Linux architectures, and the repository pushed 2026-12-31.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -86,6 +86,7 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site with its introduction and mechanism pages intact, the API reads, the release record through v0.1.70, and the launch thread), v0.1.70 still the newest release, one Go dependency-bump commit on main 2026-12-15, with the repository pushed 2026-12-15.
 - 2026-12-23 - Volatile check: the repository-level push moved to 2026-12-22 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site, the release record still at v0.1.70); the pushed date holds at 2026-12-22 with v0.1.70 the newest release, so the quiet-train reading stands.
+- 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
 
 ## See also
 

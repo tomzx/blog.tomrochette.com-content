@@ -1,7 +1,7 @@
 ---
 title: Agent Sandbox
 created: 2026-08-30
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, kubernetes, isolation, open-source]
 readability: 3
@@ -12,7 +12,7 @@ audience_notes: >
 
 Agent Sandbox is a Kubernetes SIG Apps project, announced by Google Cloud at KubeCon NA 2025, that provides a `Sandbox` CRD and controller for declaratively managing isolated, stateful, singleton pods with warm pools, aimed at AI agent runtimes and reinforcement learning, while delegating actual isolation to runtimes like gVisor or Kata.
 
-**Agent Sandbox is deliberately not an isolation boundary: it is the orchestration layer around one, and its own threat model says plainly that without gVisor or Kata configured, a sandbox is just an ordinary pod.**
+**Agent Sandbox is deliberately not an isolation boundary: it is the orchestration layer around one, and its own threat model says plainly that Agent Sandbox itself does not implement isolation, recommending secure runtimes such as gVisor or Kata through the pod template's RuntimeClass.**
 
 ## What it is
 
@@ -52,6 +52,7 @@ Main ran on through 2026-12-17, still unreleased past v1.0.14: -o wide printer c
 v1.0.15 followed on 2026-12-17 19:58 UTC (published after that day's volatile read) as the release that lands the train above: the PVC retention policy for `Sandbox` and `SandboxTemplate` (the #2213 feature), namespace-scoped controller deployments via `--namespace` and the Helm `controller.watchNamespace`, -o wide printer columns across all CRDs, GKE Pod Snapshots extensions in the Go and TypeScript SDKs, the sandboxd, SandboxClaim, and Go SDK managed-Client error-handling work, and credential-free release tooling.
 Main ran on past the release through 2026-12-19, unreleased past v1.0.15: a Python SDK fix tracking claims until deleted rather than disconnected, the TypeScript SDK's enableTracing no longer throwing and matching the Go and Python trace context, the docs site resolving included README links from the file's own directory, the Helm install docs no longer creating the release namespace twice with the README linking Helm and OLM under Installation, and the CI job publishing and promoting the OCI Helm chart on stable releases, open issues and PRs moving from 244 to 238 (146 issues only by the search API) as of 2026-12-19, with the repository pushed 2026-12-19.
 Main ran on past that through 2026-12-23, unreleased past v1.0.15: a controller fix keeping retained PVCs safe across controller downgrades, the PR template gaining an AI usage disclosure, the release tooling gaining Helm CRD guidance, and the vscode-sandbox example opened in a browser through a router path, open issues and PRs moving from 238 to 241 (140 issues only by the search API) as of 2026-12-23, with the repository pushed 2026-12-23.
+Main ran on past that through 2026-12-29, unreleased past v1.0.15: a warm-pool and watch-mapper DeepCopy optimization in the extensions package (#2803), with the repository pushed 2026-12-29.
 
 ## Strengths
 
@@ -112,6 +113,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-12-19 - Recorded v1.0.15 (2026-12-17 19:58 UTC, published after that day's volatile read still naming v1.0.14 newest: the PVC retention policy for Sandbox and SandboxTemplate, namespace-scoped controller deployments, -o wide printer columns, GKE Pod Snapshots SDK extensions, the sandboxd, SandboxClaim, and managed-Client error-handling work, and credential-free release tooling) landing the train recorded above, and main's post-release batch through 2026-12-19 (the Python SDK claim-tracking fix, the TypeScript enableTracing fix matching Go and Python trace context, the docs-site README link resolution, the Helm and OLM installation docs, and the OCI Helm chart publish-and-promote CI), open issues and PRs moving from 244 to 238 (146 issues only by the search API), with the repository pushed 2026-12-19.
 - 2026-12-23 - Volatile refresh: main ran on through 2026-12-23 unreleased past v1.0.15 (the retained-PVC fix safe across controller downgrades, the PR template's AI usage disclosure, Helm CRD guidance in the release tooling, and the vscode-sandbox router-path docs), open issues and PRs moving from 238 to 241 (140 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Show HN record); the pushed date holds at 2026-12-23 with v1.0.15 still the newest release, so the active-train reading stands.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Google announcement, the E2B docs, the Modal sandbox guide); v1.0.15 still the newest release with main's one default-branch commit past the 2026-12-23 read the 2026-12-29 warm-pool and watch-mapper DeepCopy optimization (#2803), unreleased, with the repository pushed 2026-12-29; the threat-model paraphrase in the thesis realigned to the document's own wording (Agent Sandbox does not implement isolation, gVisor or Kata recommended through RuntimeClass), the conclusion unchanged.
 
 ## See also
 

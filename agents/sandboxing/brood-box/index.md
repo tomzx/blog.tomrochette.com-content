@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Built by Stacklok, the supply-chain security company behind ToolHive and Minder;
 
 ## Status
 
-Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-10 (main's newest commit is the 2026-12-10 base-image vulnerability fix and Go dependency update that v0.0.27 tags), Apache-2.0.
+Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-29 on branch activity (main's newest commit the 2026-12-26 CONTRIBUTING.md DCO addition, with v0.0.28 of 2026-12-19 the newest release), Apache-2.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&theme=dark&legend=top-left" />
@@ -91,6 +91,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-20 - Volatile refresh: v0.0.28 (2026-12-19, the dependency-bump cut with x/crypto at v0.62.0, ToolHive at v0.81.0, and toolhive-core at v0.0.67), repository pushed 2026-12-19.
 - 2026-12-23 - Volatile refresh: main's one commit since the v0.0.28 read a renovate dependency bump on 2026-12-22 (toolhive-core to v0.0.68), v0.0.28 still the newest release, with the repository pushed 2026-12-23.
 - 2026-12-27 - Volatile refresh: main's one commit past the 2026-12-22 renovate bump a 2026-12-26 CONTRIBUTING.md addition recording the standard DCO policy (#289), a docs-only push, v0.0.28 still the newest release, with the repository pushed 2026-12-26.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository and raw README with the experimental badge and the opt-in --review workspace modes re-confirmed, the release records re-read through the authenticated API after the unauthenticated fetch path answered 403, still ending at v0.0.28 (2026-12-19), the ToolHive repository, the Algolia query still returning zero stories); the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-26 CONTRIBUTING.md addition, so the push reads as branch activity, and v0.0.28 remains the newest release.
 
 ## See also
 
@@ -102,7 +103,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 ## References
 
 - https://github.com/stacklok/brood-box - repository, README (mechanism, workspace modes, egress firewall, security model), 78 stars, dates, license, as of 2026-10-16
-- https://api.github.com/repos/stacklok/brood-box/releases - the v0.0.18 through v0.0.26 release train
+- https://api.github.com/repos/stacklok/brood-box/releases - the v0.0.18 through v0.0.28 release train, re-read 2026-12-31 through the authenticated API after the unauthenticated fetch path answered 403
 - https://github.com/stacklok/brood-box/releases/tag/v0.0.26 - the v0.0.26 release record of 2026-12-04 (dependency bumps and the .claude.json persistence change)
 - https://github.com/stacklok/toolhive - the ToolHive MCP platform the VM proxy integrates, Stacklok's other product
 - https://hn.algolia.com/api/v1/search?query=%22brood%20box%22&tags=story - zero story hits (2026-10-12), the missing-launch-footprint record

@@ -1,7 +1,7 @@
 ---
 title: BoxLite
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, embedded, vmm]
 readability: 3
@@ -38,6 +38,7 @@ v0.18.0 landed the checkpoint-restore wave: a checkpoint restore pipeline with c
 All three language packages carry 0.18.0 as of 2026-12-27 (PyPI and crates.io fetched that day, crates.io at 14,638 downloads, npm dist-tag latest).
 Main ran on through 2026-12-28: agents gaining eleven key types and Claude Code sign-in, the API storing organization proxies with credential protection and gaining the CI-listener span switch, an experimental SDK for local and REST boxes landing under the blood package name, permitted traffic routed through outbound proxies, and dashboard billing and layout fixes, with v0.18.0 still the newest release.
 Main ran on through 2026-12-29: the VMM gaining full memory snapshots with nested virtualization, the dashboard showing subscription and credit costs before estimates, and the e2e suite running the ComputeSDK startup benchmark against Stage, with the repository pushed 2026-12-29.
+Main ran on through 2026-12-31: the network stack enforcing its bandwidth backend and reporting shaper metrics to Runner, cloud reconciling error boxes with bounded start retries, the blbench load-test framework added, a version bump to 0.19.0 on main with no release object behind it yet, and the console skipping the second trial prompt on the way to Stripe, with v0.18.0 still the newest release and the repository pushed 2026-12-31.
 The community footprint is self-submitted: the Show HN of 2026-05-03 (6 points, 2 comments), the project's VMM-building series posts of 2026-10-11 and 2026-10-22 (4 and 5 points), and the Show HN of 2026-12-21 (3 points) sit in a search record where every BoxLite-related story scores 6 points or fewer, so the adoption evidence is the README's embedder list rather than public discussion.
 
 ## Strengths
@@ -77,6 +78,7 @@ Recommended for developers building agent runtimes or harnesses who want persist
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (agents key types with Claude Code sign-in, organization proxies with credential protection, the experimental blood SDK for local and REST boxes, outbound-proxy traffic routing, and dashboard fixes), v0.18.0 still the newest release, with the repository pushed 2026-12-28.
 
 - 2026-12-29 - Volatile refresh: main ran on through 2026-12-29 (the VMM gaining full memory snapshots with nested virtualization, the dashboard showing subscription and credit costs before estimates, and the e2e suite running the ComputeSDK startup benchmark against Stage), v0.18.0 still the newest release, with the repository pushed 2026-12-29.
+- 2026-12-31 - Volatile refresh: main ran on through 2026-12-31 (the bandwidth backend enforced with shaper metrics reported to Runner, cloud reconciling error boxes and bounding start retries, the blbench load-test framework tool, the version bumped to 0.19.0 with no release object behind it yet, and the console skipping the second trial prompt on the way to Stripe), v0.18.0 still the newest release, with the repository pushed 2026-12-31.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Overalls
 created: 2026-10-21
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, firecracker, nixos, self-hosted]
 readability: 3
@@ -23,7 +23,7 @@ Made by Geoffrey Huntley (the Ralph loop author) with support from Antithesis, C
 
 ## Status
 
-Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-12-10, twenty-eight days after the announced launch date, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,390 commits as of 2026-12-10, up from 2,389 on 2026-11-29, the newest commit still the 2026-12-07 Mix security dependency update, with the launch-prep train continuing across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-12-07.
+Research preview, and it says so itself: the README banner still reads "Not for consumption. Overalls launches on 12 November 2026" as of 2026-12-28, forty-six days after the announced launch date, and no release or tag exists yet (the banner previously slipped from 3 November to 12 November); the default branch holds 2,394 commits as of 2026-12-28, the newest commit the 2026-12-21 devenv dependency bump, with the launch-prep train having continued across the metal platform, the Firecracker 1.17.0 build with adapted patches, the enrollment deploy-key encryption, and the fleet clients consolidated under the overalls name, the repository last pushed 2026-12-21 and re-read unchanged on 2026-12-31.
 The repository was created 2025-12-18 as loom, announced 2026-01-17 as The Weaving Loom, "infrastructure for evolutionary software" that he told readers not to use, and renamed to Overalls by mid-October 2026 (the loom URL 301-redirects; the website repository appeared 2026-10-16).
 1,557 stars as of 2026-10-21, MIT.
 
@@ -81,6 +81,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, thirty-eight days past the announced date, trunk holding at 2,393 commits with its newest commit still the 2026-12-14 Cargo security dependency update, and still no release or tag, so the passed-launch reading stands.
 - 2026-12-23 - Volatile check: trunk's only movement a 2026-12-21 devenv dependency bump by the release bot, still no release or tag, with the repository pushed 2026-12-21.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, forty-six days past the announced date, trunk advancing from 2,393 to 2,394 commits with its newest commit still the 2026-12-21 devenv dependency bump, and still no release or tag, so the passed-launch reading stands.
+- 2026-12-31 - Preflight repair: the 2026-12-30 redesign of the overalls-website repository turned the site into a single page and the architecture.html and security/ paths now answer 404, so the component map and the disclosure policy are re-cited to their 2026-10-22 Wayback captures, with the reporting mechanics also grounded in the repository's SECURITY.md (whose canonical-URL clause still names the dead security path); the Status paragraph's trunk reading aligned to the recorded 2026-12-28 rotation (2,394 commits, the 2026-12-21 devenv dependency bump newest, pushed 2026-12-21), re-read unchanged on 2026-12-31.
 
 ## See also
 
@@ -94,8 +95,8 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 
 - https://github.com/ghuntley/overalls - repository and README (research-preview banner, machine model, built-in agent, Ziggy key handling), 1,557 stars, MIT, dates, as of 2026-10-21
 - https://overalls.dev - the platform site: feature status labels, FAQ, supporters, self-host requirements
-- https://overalls.dev/architecture.html - the component map (Marshall, Lilly, Porsche, Audi, Brady, Ziggy, Galileo), machine lifecycle, guest nftables isolation, the 170+ ADRs
-- https://overalls.dev/security/ - the vulnerability disclosure policy: private advisories, hall of fame, no bounty
+- https://web.archive.org/web/20261022145752/https://overalls.dev/architecture.html - the component map (Marshall, Lilly, Porsche, Audi, Brady, Ziggy, Galileo), machine lifecycle, guest nftables isolation, the 170+ ADRs, the 2026-10-22 Wayback capture (the live page went 404 in the site redesign pushed 2026-12-30)
+- https://web.archive.org/web/20261022151216/https://overalls.dev/security/ - the vulnerability disclosure policy: private advisories, hall of fame, no bounty, the 2026-10-22 Wayback capture of the same dead page, with the reporting mechanics also live in the repository's SECURITY.md (fetched 2026-12-31, its canonical-URL clause still naming the dead site path)
 - https://ghuntley.com/loop/ - the 2026-01-17 Weaving Loom announcement: "infrastructure for evolutionary software", the do-not-use caveat, the system-verification Ralph loop
 - https://hn.algolia.com/api/v1/items/46648417 - the loom era's one independent story, a 2-point name warning (2026-01-16)
 - https://hn.algolia.com/api/v1/search?query=ghuntley%20overalls - no independent Overalls coverage before launch, still none (checked 2026-12-14)

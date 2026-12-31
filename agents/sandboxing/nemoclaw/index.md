@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-31
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -56,6 +56,7 @@ Main ran on through 2026-12-22: onboarding offering the Restricted and Balanced 
 The stable v0.1.2 release object published 2026-12-23, hours after that day's pass read the releases list ending at v0.1.1, staged from a2e1c279 with the images tested in v0.1.2-rc.4 and resolving the rc.1-through-rc.4 train the note had tracked as tags alone; no default-branch commit followed through 2026-12-25, with the repository pushed 2026-12-25 (branch activity).
 The v0.1.3-rc.1 tag cut 2026-12-23 12:37 UTC on main with no release object, v0.1.2 still the newest release, and no default-branch commit followed through 2026-12-27, with the repository pushed 2026-12-26 (branch activity).
 Main ran on through 2026-12-28: onboarding offering qualified managed vLLM and Ollama setups and a messaging guide with examples for Slack, Discord, Telegram, and Teams, with open issues and PRs moving from 314 to 305 (209 issues only by the search API) as of 2026-12-28, v0.1.2 still the newest release, and the repository pushed 2026-12-28 (default-branch activity).
+Main ran on through 2026-12-31: image vendoring timing out stalled Cargo git fetches, CI serving kept downloads without an HTTPS client and timing the telemetry stall, and onboarding offering a local NVIDIA NIM as a provider choice, with the v0.1.3-rc.1 tag still carrying no release object, v0.1.2 still the newest release, and the repository pushed 2026-12-31.
 Main ran on through 2026-12-23 and the v0.1.2 rc train extended to rc.4 (cut 2026-12-22 18:42 UTC, still with no release objects): hand-written HCL supported under Terraform 1.12 and later, Classic workspace files carried to a v1 deployment in the docs, the v0.1.2 release notes prepared with image pins updated, contract tests sharing the pinned OpenShell chart, onboarding labeling service runtime images with digests shown and guarded, and a fix clearing the v0.1.2 install path to a first reply, with open issues and PRs moving from 315 to 314 (219 issues only by the search API) as of 2026-12-23, v0.1.1 still the newest release, and the repository pushed 2026-12-23.
 
 ## Strengths
@@ -125,6 +126,7 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 - 2026-12-25 - Volatile refresh recording the stable v0.1.2 release object (published 2026-12-23, hours after that day's pass read the releases list ending at v0.1.1, staged from a2e1c279 with the images tested in v0.1.2-rc.4) resolving the rc.1-through-rc.4 train the note had tracked as tags alone, the newest release moving v0.1.1 -> v0.1.2, no default-branch commit past 2026-12-23, with the repository pushed 2026-12-25 (branch activity).
 - 2026-12-27 - Volatile refresh: recorded the v0.1.3-rc.1 tag (cut 2026-12-23 12:37 UTC) with no release object, v0.1.2 still the newest release, no default-branch commit past 2026-12-25, with the repository pushed 2026-12-26 (branch activity).
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (onboarding offering qualified managed vLLM and Ollama setups and a messaging guide with examples for Slack, Discord, Telegram, and Teams), v0.1.2 still the newest release, open issues and PRs moving from 314 to 305 (209 issues only by the search API), with the repository pushed 2026-12-28 (default-branch activity).
+- 2026-12-31 - Volatile refresh: main ran on through 2026-12-31 (image vendoring timing out stalled Cargo git fetches, CI serving kept downloads without an HTTPS client, onboarding offering a local NVIDIA NIM as a provider choice), the v0.1.3-rc.1 tag still with no release object, v0.1.2 still the newest release, with the repository pushed 2026-12-31.
 
 ## See also
 

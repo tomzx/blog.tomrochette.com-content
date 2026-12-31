@@ -1,7 +1,7 @@
 ---
 title: aicontainer
 created: 2026-10-12
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, devcontainer, containers, isolation, open-source]
 readability: 3
@@ -41,6 +41,7 @@ The 2026-11-28 wave shipped two npm cuts in one day: 0.15.0 raises the minimum t
 0.16.2 followed on 2026-12-01, the newest npm release as of 2026-12-02: the bundled delta updated to 0.23.0 and the Dev Container CLI dependency to ^0.91.0, with the npm package carrying 1,301 downloads in the trailing month (2026-11-01 to 2026-11-30, fetched 2026-12-02).
 The package carried 1,737 downloads in the trailing month (2026-11-08 to 2026-12-07, fetched 2026-12-08), its first reading above 1,500, then 1,750 in the trailing month (2026-11-11 to 2026-12-10, fetched 2026-12-11), then 1,612 in the trailing month (2026-11-15 to 2026-12-14, fetched 2026-12-15), with 0.16.2 still the newest npm and GitHub release and main's only movement since a 2026-12-13 dependency-bump pair, as of 2026-12-15.
 The rotation read on 2026-12-20 re-fetches the citations: the npm package still at 0.16.2, carrying 1,626 downloads in the trailing month (2026-11-20 to 2026-12-19, fetched 2026-12-20), main's only move since the last read a 2026-12-16 CLI fix that flags unverified metadata protection and preserves tool and shell choices (unreleased), and the repository pushed 2026-12-17.
+The rotation read on 2026-12-31 re-fetches the citations again: npm and the GitHub releases still end at 0.16.2 (2026-12-01), trailing-month downloads moved from 1,626 to 1,232 (2026-12-01 to 2026-12-31, fetched 2026-12-31), and main's only default-branch move past the 2026-12-16 CLI fix stays the 2026-12-25 FUNDING.yml sponsor update, with the repository-level push moved to 2026-12-30 on branch activity.
 The repository's only move since is a 2026-12-08 CI-hardening and community-files commit, and 0.16.2 is still the newest npm and GitHub release as of 2026-12-11, with the repository-level push moved to 2026-12-10 on branch activity while main stayed unchanged.
 Development is shipping again: main's newest commit is the 2026-12-08 CI hardening and community files (#71), after the 0.16.2 release and its dependency updates, ending the stretch where only renovate dependency branches moved.
 The commit messages up to the release document threat-model reasoning (a probe that fails closed against Node-manager shims, an npm 12 packaging fix) in unusual detail.
@@ -55,7 +56,7 @@ The commit messages up to the release document threat-model reasoning (a probe t
 
 ## Cautions
 
-- Twenty-one stars and 1,612 npm downloads a month (as of 2026-12-15): no community review has happened, and the solo maintainer is a bus factor of one.
+- Twenty-one stars and 1,232 npm downloads a month (as of 2026-12-31): no community review has happened, and the solo maintainer is a bus factor of one.
 - Outbound network is mostly open by default; the allowlist that restricts it is opt-in, which the README itself flags as the row most worth your attention.
 - The `.env` block is a tool-layer hook, defense-in-depth rather than a filesystem guarantee, and a bypass-mode CLI that ignores hooks defeats it.
 - The container boundary shares the host kernel, with no audit and no independent discussion of the claims.
@@ -97,6 +98,7 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (repository, npm registry and downloads, GitHub releases, the devcontainer spec, the Trail of Bits devcontainer, the HN search); 0.16.2 still the newest npm and GitHub release with 1,626 trailing-month downloads (2026-11-20 to 2026-12-19), main's only movement the unreleased 2026-12-16 CLI fix, repository pushed 2026-12-17.
 - 2026-12-23 - Volatile check: no default-branch commit past the 2026-12-16 CLI fix with the repository-level push holding at 2026-12-21, npm and the GitHub releases still at 0.16.2.
 - 2026-12-27 - Volatile check: the repository-level push moved to 2026-12-26 with the 2026-12-25 FUNDING.yml sponsor-username update the only default-branch commit past the 2026-12-16 CLI fix, npm and the GitHub releases still at 0.16.2.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the repository and README boundary table, the npm registry and downloads endpoints, the GitHub releases through the authenticated API after the unauthenticated fetch path answered 403, containers.dev, the Trail of Bits devcontainer, the HN search still returning no story for the project); npm and the GitHub releases still end at 0.16.2 with main's only default-branch move past the 2026-12-16 CLI fix the 2026-12-25 FUNDING.yml update, the repository-level push moved to 2026-12-30 on branch activity, and trailing-month downloads moved from 1,626 to 1,232 (2026-12-01 to 2026-12-31, Cautions corrected to match).
 
 ## See also
 
@@ -108,9 +110,9 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 ## References
 
 - https://github.com/stefanoginella/aicontainer - repository, README boundary table, threat model references, Docker-access modes, 20 stars, dates, license, as of 2026-10-12
-- https://registry.npmjs.org/aicontainer - the npm package record, latest 0.16.2 (2026-12-01), fetched 2026-12-08
-- https://api.npmjs.org/downloads/point/2026-11-20:2026-12-19/aicontainer - 1,626 trailing-month downloads (2026-11-20 to 2026-12-19, dated-range query, fetched 2026-12-20)
-- https://api.github.com/repos/stefanoginella/aicontainer/releases - the GitHub release objects now carrying the train (v0.15.0 and v0.16.1 published 2026-11-28, v0.16.2 published 2026-12-01, v0.16.0 absent), fetched 2026-12-08
+- https://registry.npmjs.org/aicontainer - the npm package record, latest 0.16.2 (2026-12-01), fetched 2026-12-31
+- https://api.npmjs.org/downloads/point/2026-12-01:2026-12-31/aicontainer - 1,232 trailing-month downloads (2026-12-01 to 2026-12-31, dated-range query, fetched 2026-12-31)
+- https://api.github.com/repos/stefanoginella/aicontainer/releases - the GitHub release objects now carrying the train (v0.15.0 and v0.16.1 published 2026-11-28, v0.16.2 published 2026-12-01, v0.16.0 absent), re-read 2026-12-31 through the authenticated API after the unauthenticated fetch path answered 403
 - https://containers.dev/ - the devcontainer specification the project implements
 - https://github.com/trailofbits/claude-code-devcontainer - the Trail of Bits devcontainer the README names as adjacent work, 951 stars
 - https://hn.algolia.com/api/v1/search?query=aicontainer&tags=story - no dedicated thread (2026-10-12), the footprint record
