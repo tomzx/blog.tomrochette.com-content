@@ -1,7 +1,7 @@
 ---
 title: Bifrost
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, gateway, self-hosted]
 readability: 3
@@ -48,7 +48,7 @@ The 12-23 default-branch push is an es-toolkit, parse5, and litellm dependency b
 The 12-26 and 12-27 default-branch pushes then refactored the feature-flag store onto the live store's record shape, fixed a partial transports reload applying every edit it read, deleted a downloaded plugin's file once it was loaded, kept MCP server and plugin error messages from naming their URLs, resolved STDIO MCP host environment references on Windows (#7117), rejected chat messages without a role at HTTP ingress (#9330), and recorded batch jobs created through a key alias under the requested model (#10401), with no release past the 2026-12-18 train and the repo pushed 2026-12-27 (as of 2026-12-27).
 The 12-28 default-branch pushes then charged a background create whose stream breaks once when it finishes (#11709, #11710), sent a non-streaming Anthropic answer with the signature after its text as the stream does (#11708), checked config.json's last_user_credential against the stored MCP client's auth type (#11707), ran the config.json governance sync in one transaction with locks and retries (#11706), left cached reads out of usage rebuilt from logs where the limit does (#11705), sent Bedrock batch jobs the full inference profile ARN as modelId (#8668), and preserved repeated MCP agent tool results (#7385), with no release past the 2026-12-18 train and the repo pushed 2026-12-28 (as of 2026-12-28).
 
-The ent-v2.10.0-base enterprise docs tag then published 2026-12-29 (the audit-logs datadog connector type added to the config schema, Helm chart, and docs, native Decisions support for Vertex provider Decision models, the model catalog unioning datasheet versions with the live Typesafe model list, and the Typesafe integration dropping its pinned Jev model catalog to serve the endpoint's native model listing as-is), with the repo pushed 2026-12-30 (as of 2026-12-30).
+The ent-v2.10.0-base enterprise docs tag then published 2026-12-29 (the audit-logs datadog connector type added to the config schema, Helm chart, and docs, native Decisions support for Vertex provider Decision models, the model catalog unioning datasheet versions with the live Typesafe model list, and the Typesafe integration dropping its pinned Jev model catalog to serve the endpoint's native model listing as-is), with the repo pushed 2026-12-30; the 12-31 pushes are dependabot batches and fixes, with helm-chart-v2.1.55 released the same morning, and the repo pushed 2026-12-31 (as of 2026-12-31).
 
 ## Strengths
 

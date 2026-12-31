@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -53,7 +53,7 @@ The 12-19 push then advanced PyPI to 0.7.291 at 300 releases (last upload 17:46 
 The 12-21 pushes then named the limit behind a lane_saturated refusal on the failure, supported a host-provided identifier on direct Anthropic Messages attempts, and shipped Exp Desktop 0.2.1 beside PyPI 0.7.292, and the 12-24 pushes answered a relayed Alibaba data-inspection verdict as a refusal instead of a credential failure, claimed each provider video poll atomically (one poll per job per interval), and prepared Experiential 0.8.0 with trace-based builds and evaluation (#1638), with PyPI advancing to 0.8.0 at 302 releases (fetched 2026-12-27), exp-code-v0.1.17 still the newest release object, and the repo pushed 2026-12-26 (as of 2026-12-27); the pricing page re-read the same day with the plan prices, rate rows, credit grants, and bill example unchanged and the one-key model count at 1,249 (from 1,232 at the 2026-12-15 read).
 The 12-28 pushes then advanced PyPI to 0.8.1 at 303 releases through the day's release-bump commit (#1696) and named the conversation upstream with a per-rung upstream_session_id on the gateway (#1695), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-28 (as of 2026-12-28).
 
-The 12-29 pushes then advanced PyPI to 0.8.2 at 304 releases through the day's release-bump commit (#1700) and narrowed a verified gateway-catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-29 (as of 2026-12-30).
+The 12-29 pushes then advanced PyPI to 0.8.2 at 304 releases through the day's release-bump commit (#1700) and narrowed a verified gateway-catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-29 (as of 2026-12-30). The 12-31 pushes then carried json_object as a permissive json_schema on lanes that refuse it (#1706) and advanced PyPI to 0.8.3 at 305 releases through the day's release-bump commit (#1707), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-31 (as of 2026-12-31).
 
 ## Strengths
 

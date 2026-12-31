@@ -1,7 +1,7 @@
 ---
 title: llamafile
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, single-file]
 readability: 3
@@ -36,7 +36,7 @@ The GitHub license field reads NOASSERTION because the LICENSE file is the short
 Development cadence is slower than the local-inference family's leaders (seven releases in 2026 through 0.10.7, per the releases feed on 2026-12-08), which is the trade of a format-stability project in a fast field.
 Release 0.10.7 then published 2026-12-04, the first release since 0.10.6, its notes listing documentation for the API server and built-in tools, a unified /stats across both chat backends, an Agentfile at version 0.0000001, and a draft llama.cpp update, with the repo pushed 2026-12-04 (as of 2026-12-05).
 The default branch then took a version bump to 0.10.8 on 2026-12-06 and a Windows fix on 2026-12-07 (the plain exit code instead of code shifted left 8 bits, #1098), with 0.10.7 still the latest release and the repo pushed 2026-12-07 (as of 2026-12-08).
-The 12-08 evening and 12-09 pushes then updated llama.cpp to v1.1.1 (#1097), ended a tool command's whole process tree on timeout or stop in Windows (#1099), ran the integration tests on Windows from a clean checkout (#1101), and built backend_ops_test with the project's compile flags (#1100), and the 12-10 commits stopped repacking Q4_0/Q8_0 weights on ARM CPU (#1102), registered GPU modules ahead of the CPU backend so --fit counts the mmproj (#1103), fixed chatbot /upload and /dump paths with spaces (#1104), and documented GGML_VK_DISABLE_FA_FLIP for degraded long prompts with Vulkan on NVIDIA (#1105), with 0.10.7 still the latest release and the repo pushed 2026-12-10 (as of 2026-12-11).
+The 12-08 evening and 12-09 pushes then updated llama.cpp to v1.1.1 (#1097), ended a tool command's whole process tree on timeout or stop in Windows (#1099), ran the integration tests on Windows from a clean checkout (#1101), and built backend_ops_test with the project's compile flags (#1100), and the 12-10 commits stopped repacking Q4_0/Q8_0 weights on ARM CPU (#1102), registered GPU modules ahead of the CPU backend so --fit counts the mmproj (#1103), fixed chatbot /upload and /dump paths with spaces (#1104), and documented GGML_VK_DISABLE_FA_FLIP for degraded long prompts with Vulkan on NVIDIA (#1105), with 0.10.7 still the latest release and the repo pushed 2026-12-10 (as of 2026-12-11). The 12-14 through 12-21 train then synced transcribefile to transcribe.cpp v0.6.0 with Metal re-enabled (#1109), moved the build to cosmocc 5.1.0 (#1111), added ARM SME BF16 support (#1106), downloaded agentfile's model from Hugging Face with -hf (#1112), and moved agent.cpp to upstream main with its patches trimmed (#1114) beside concurrent image-request server tests (#1113), and the 12-30 commit updated llama.cpp to v1.2.0 (#1115), with 0.10.7 still the latest release and the repo pushed 2026-12-31 (as of 2026-12-31).
 
 ## Strengths
 

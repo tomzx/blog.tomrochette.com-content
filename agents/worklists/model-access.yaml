@@ -3,7 +3,7 @@ category: model-access
 generated: 2026-12-31
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-30
+    last_checked: 2026-12-31
 # 40 most recent digest lines here (296 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-30 | model-access | a dead-URL preflight finding resolves as a fetch flap with the citation kept when the worker's own same-run fetches answer 200 with the article unchanged | the ofox OpenRouter breakdown twice 404 on the 2026-12-30 preflight and twice 200 on this run's check_urls and page-text fetches with content unchanged, so the citation stands and the flap is recorded on the reference line"
