@@ -1,7 +1,7 @@
 ---
 title: Sebastian Raschka (Ahead of AI)
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, llm-architecture, post-training, reasoning-models, education]
 readability: 3
@@ -20,10 +20,10 @@ The teaching has an executable form: his Manning book Build a Large Language Mod
 
 ## Status
 
-Active as of 2026-12-24.
+Active as of 2026-12-31.
 The newsletter's newest piece is "Is It Still Worth Learning to Code in the Age of AI?" (2026-12-21), one of four posts between December 12 and 21, after a monthly-to-twice-monthly 2026 cadence of nineteen posts through December 21 (per the RSS feed fetched this run).
-The about page counter reads 244,000 subscribers as of 2026-12-24.
-His GitHub profile lists 41,806 followers and 152 public repositories as of 2026-12-24, and the Hacker News submission of his reasoning-models video course reached 857 points (page fetched 2026-12-24), a community footprint most pure-subscription publications never see.
+The about page counter reads 246,000 subscribers as of 2026-12-31.
+His GitHub profile lists 41,953 followers and 152 public repositories as of 2026-12-31, and the Hacker News submission of his reasoning-models video course reached 857 points (page fetched 2026-12-24), a community footprint most pure-subscription publications never see.
 
 ## Strengths
 
@@ -76,10 +76,10 @@ Not for release news or tool reviews; the cadence and focus are depth-first.
 
 - https://magazine.sebastianraschka.com/ - the newsletter homepage, grounding its positioning and current state
 - https://magazine.sebastianraschka.com/feed - the RSS feed grounding the newest post, its date, and the 2026 cadence
-- https://magazine.sebastianraschka.com/about - the about page grounding the 244,000 subscriber count as of 2026-12-24
+- https://magazine.sebastianraschka.com/about - the about page grounding the 246,000 subscriber count as of 2026-12-31
 - https://magazine.sebastianraschka.com/subscribe - the subscribe page grounding the free-plus-paid tier structure
 - https://sebastianraschka.com/ - his site, grounding the bio, the professorship and industry roles, and the books
-- https://github.com/rasbt - his GitHub profile, grounding 41,806 followers and 152 public repositories as of 2026-12-24
+- https://github.com/rasbt - his GitHub profile, grounding 41,953 followers and 152 public repositories as of 2026-12-31
 - https://github.com/rasbt/LLMs-from-scratch - the book's companion repo, grounding 110,431 stars as of 2026-12-24
 - https://github.com/rasbt/mlxtend - his Python ML library, grounding 5,203 stars as of 2026-12-24
 - https://news.ycombinator.com/item?id=50245138 - the 857-point HN thread on his reasoning-models course, the critical community source

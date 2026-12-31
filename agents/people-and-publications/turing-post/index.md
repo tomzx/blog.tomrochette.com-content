@@ -1,7 +1,7 @@
 ---
 title: Turing Post
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, llm-research, education, newsletter]
 readability: 3
@@ -20,8 +20,8 @@ Recurring series cover the model layer (AI 101 explainers, a History of LLMs ser
 
 ## Status
 
-Active as of 2026-12-24.
-The newest piece is "How AI Agent Harnesses Work: State of Harness 2026" (2026-12-23, 28 minutes long per the homepage listing), and the Substack feed shows five weekly digests between November 25 and December 22, 2026, with deep dives interleaved (the KV-cache guide on 2026-12-20, a JEPA state survey in the 2026-12-22 digest, the Willison interview on 2026-11-19).
+Active as of 2026-12-31.
+The newest piece is "Your Ultimate Guide to RSI in 2026 and 2027" (2026-12-30, per the homepage listing), ahead of the 43-contributor 2027 predictions piece (2026-12-30) and the 24-models-of-December recap (2026-12-27), and the Substack feed shows five weekly digests between November 25 and December 22, 2026, with deep dives interleaved (the KV-cache guide on 2026-12-20, a JEPA state survey in the 2026-12-22 digest, the Willison interview on 2026-11-19).
 December's output sits squarely in this section's subject: the harness guide recaps 2026 agent harnesses and looks to 2027, the JEPA pieces trace roughly 440 papers, and the Lauren Tan analysis tests her claim that programming languages belong in the agent harness.
 A note on surfaces: www.turingpost.com/feed answers a Cloudflare wall, so the Substack-native feed is the reliable machine-readable feed.
 
@@ -64,6 +64,7 @@ Not for tool-release coverage or hands-on workflows; the register is synthesis, 
 ## Changes
 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff, admitted on weekly cadence (five digests November 25 to December 22, 2026) and a cleared citation bar.
+- 2026-12-31 - Newest piece moved to "Your Ultimate Guide to RSI in 2026 and 2027" (2026-12-30); the harness guide dropped to fifth on the homepage listing behind the 2027 predictions piece and the December-models recap.
 
 ## See also
 

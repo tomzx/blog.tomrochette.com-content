@@ -1,7 +1,7 @@
 ---
 title: Nir Diamant (DiamantAI)
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, rag, ai-agents, tutorials, education]
 readability: 3
@@ -20,10 +20,10 @@ The 2026 output connects the tutorials to daily practice, most directly "When Cl
 
 ## Status
 
-Active as of 2026-12-24.
+Active as of 2026-12-31.
 The newsletter's newest piece is "When Claude Code Subagents Help and When One Session Wins" (2026-11-17), on a monthly-ish cadence with ten 2026 posts in the RSS feed's window through that date (per the feed fetched this run).
 The homepage counter reads 41,000 subscribers as of 2026-12-24.
-His GitHub profile lists 83 public repositories and 6,184 followers as of 2026-12-24.
+His GitHub profile lists 83 public repositories and 6,204 followers as of 2026-12-31.
 
 ## Strengths
 
