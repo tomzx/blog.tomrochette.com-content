@@ -1,7 +1,7 @@
 ---
 title: cc-sdd
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, agent-skills, multi-agent, open-source, llm=glm-5.4]
 readability: 3
@@ -25,7 +25,7 @@ Made by Gota (gotalab), an agentic-AI engineer in Japan; the project is Kiro-ins
 ## Status
 
 Established and mid-scale, with adoption that bypassed Hacker News entirely.
-As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-28, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 63,238 npm downloads last month (the 2026-11-28 to 2026-12-27 window, re-read 2026-12-28), MIT.
+As of 2026-10-14: 3,711 stars and 288 forks since creation on 2025-07-17; as of 2026-12-31, pushed 2026-10-22 with development continuing past the last tagged release, v3.1.0 (2026-09-23), 61,043 npm downloads last month (the 2026-12-01 to 2026-12-30 window, re-read 2026-12-31), MIT.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gotalab/cc-sdd&type=date&theme=dark&legend=top-left" />
@@ -82,6 +82,7 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - 2026-12-19 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 78,727 downloads last month (the 2026-11-18 to 2026-12-17 window).
 - 2026-12-25 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 70,188 downloads last month (the 2026-11-25 to 2026-12-24 window).
 - 2026-12-28 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 63,238 downloads last month (the 2026-11-28 to 2026-12-27 window).
+- 2026-12-31 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 61,043 downloads last month (the 2026-12-01 to 2026-12-30 window).
 
 ## See also
 
@@ -96,6 +97,6 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/README.md - the v3.0 skills-mode scope and install surface
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/docs/guides/why-cc-sdd.md - the spec-as-contract philosophy and the when-not-to-use list
 - https://raw.githubusercontent.com/gotalab/cc-sdd/main/docs/guides/skill-reference.md - the 17-skill surface and the /kiro-impl dispatch internals
-- https://api.npmjs.org/downloads/point/last-month/cc-sdd - 63,238 downloads last month (2026-11-28 to 2026-12-27 window), fetched 2026-12-28
+- https://api.npmjs.org/downloads/point/last-month/cc-sdd - 61,043 downloads last month (2026-12-01 to 2026-12-30 window), fetched 2026-12-31
 - https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html - the category-level critique, the critical source
-- https://hn.algolia.com/api/v1/search?query=cc-sdd&tags=story - the missing HN footprint, re-checked 2026-12-28 (the one story hit is an unrelated web-agent post)
+- https://hn.algolia.com/api/v1/search?query=cc-sdd&tags=story - the missing HN footprint, re-checked 2026-12-31 (the one story hit is an unrelated web-agent post)

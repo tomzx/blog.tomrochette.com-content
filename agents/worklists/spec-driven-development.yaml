@@ -3,7 +3,7 @@ category: spec-driven-development
 generated: 2026-12-31
 mapped_sources:
   - repo: Engineering4AI/awesome-spec-driven-development
-    last_checked: 2026-12-30
+    last_checked: 2026-12-31
 # 40 most recent digest lines here (242 older ones stay in agents/standing-decisions.md; grep it for spec-driven-development or a member slug before deciding)
 digest_lines:
   - "- 2026-12-30 | task-management | the spec-driven-development handoff's Kanban Pro sighting resolves on the standing closed-tier line | donkruger/Kanban, 148 stars as of 2026-12-30, free closed-source proprietary binaries-only early access (v1.2.5-early-access, 2026-12-26, maker Good Guy Apps) with zero HN stories on the name and one open issue, the same record the 2026-12-23 cross-category scan rejected at 145 stars; reopens on independent coverage or a source release"
