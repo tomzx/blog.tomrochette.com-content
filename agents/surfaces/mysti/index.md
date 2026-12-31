@@ -1,7 +1,7 @@
 ---
 title: Mysti
 created: 2026-12-05
-updated: 2026-12-26
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, vscode, agent-hosts, multi-agent]
 readability: 3
@@ -76,6 +76,8 @@ Not for anyone who needs parallel writes into one workspace, a production-suppor
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived, 4 open issues), and the Marketplace listing at 4,688 unique installations, up from 4,668 on December 14, with the version figure not re-readable in this fetch so the 2.0.3 reading stands dated.
 
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived, 6 open issues), and the Marketplace listing at 4,697 unique installations, up from 4,688 on December 20, the version figure again not re-readable so the 2.0.3 reading stands dated.
+
+- 2026-12-31 - Rotation re-verification, every cited URL re-fetched live: the repository unchanged since its December 1 push with v2.0.3-beta.4 (November 10) still the newest release.
 
 ## See also
 

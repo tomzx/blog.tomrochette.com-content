@@ -1,7 +1,7 @@
 ---
 title: Google Antigravity
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, google]
 readability: 3
@@ -97,6 +97,8 @@ Not for proprietary-code environments that cannot absorb prompt-injection class 
 - 2026-12-19 - Rotation re-verification, the family and pricing pages re-fetched live with the tier rows standing on the December 14 dated reads; no change.
 - 2026-12-19 - The pricing tier rows re-read on the continuation worker after the two chrome-only fetches: Gemini Helium (announced December 18, 2026, four thinking levels, an Orchestrator executor option, rolled out to all users including Gemini for business accounts) joins the Individual free row beside Gemini 4 Hydrogen and stands on the Pro, Ultra, Team, and Enterprise rows, and the org ladder gains the Gemini Team plans tier (Team Standard from $20 per seat per month billed annually, Team Premium from $100 with 5x usage) beside the $30 Enterprise line, whose Standard/Plus tier names and itemized $10/$15 seat credits stand dated 2026-12-10 (Price history row, Strengths updated).
 - 2026-12-23 - Rotation re-verification on the continuation worker, the vendor pages re-read live after the sweep recorded every cited URL answering: Antigravity Mobile joined the surface list (the home page's Android and iOS availability banner, a Mobile row in the product and docs navigation, and a Mobile line in the Individual plan's access list), and BYOK arrived, the plans page carrying a Bring your own Gemini API key section where the no-BYOK statement stood, the models docs documenting the key configuration, key storage, and limitations, and the pricing page pitching pay-as-you-go billing through Gemini or Google Cloud beside new individual and business API-key rows; the monthly-billed Team prices ($25 Standard, $125 Premium) joined the pricing page (Price history row); the model roster, the SDK's two local-model paths (now with NVIDIA TensorRT-RTX preview decode, on-device vision, KV prefix caching, and thought streaming added around them), the four Gemini 4 posts (Helium's December 18 details, Neon's 32%-lower-cost figure, Hydrogen's xhigh tier and Terminal-Bench 4.1 Orchestrator results, Argon's Pro and Ultra rollout), the June 18, 2026 transition cutoff, and the org tier rows all stand; prices otherwise unchanged.
+
+- 2026-12-31 - Rotation re-verification, every cited URL re-fetched live with no change: the product, pricing, models, and blog pages stand as recorded on 2026-12-23.
 
 ## See also
 
