@@ -27,6 +27,10 @@ Create a directory named after the slug (lowercase kebab-case, derived from the 
 
 For book notes, do the same under `books/<author-title-slug>/index.md` and append an entry to `books/index.md`.
 
+## Research
+
+- For any article about LLMs or AI agents, always search the major labs' blogs for relevant articles before drafting (Anthropic, OpenAI, Google Research and DeepMind, Microsoft Research, Meta, DeepSeek, Alibaba/Qwen, and other relevant labs), and cite the posts that fit.
+
 ## Front matter
 
 Every article starts with a YAML block delimited by `---`. Fields:
