@@ -3,7 +3,7 @@ category: context-engines
 generated: 2026-12-31
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-30
+    last_checked: 2026-12-31
 # 58 most recent digest lines here (238 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-30 | context-engines | a same-day shipped-then-reverted feature is recorded naming both releases, the recorded capability corrected to what survived | graft's start-session PR-links feature (#1029) shipped in v0.34.0 and was reverted into v0.34.1 hours later (#1051), the room pane's Todos and Decisions tabs back with the PR links gone"

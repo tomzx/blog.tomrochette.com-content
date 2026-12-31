@@ -1,7 +1,7 @@
 ---
 title: rtk
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, token-efficiency, cli, open-source]
 readability: 3
@@ -25,7 +25,7 @@ Licence: the repository root stays Apache-2.0, but the README's editions section
 
 ## Status
 
-Young and hot: 83,540 stars as of 2026-10-18, 5,960 forks and 1,781 open issues and pull requests combined as of 2026-12-29, created 2026-01-22, pushed 2026-12-28.
+Young and hot: 83,540 stars as of 2026-10-18, 5,980 forks and 1,781 open issues and pull requests combined as of 2026-12-31, created 2026-01-22, pushed 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rtk-ai/rtk&type=date&theme=dark&legend=top-left" />
@@ -111,6 +111,7 @@ Not for sessions driven by built-in Read/Grep tools, or anyone whose agents cann
 - 2026-12-23 - Full rotation re-verification: every cited URL re-fetched and intact (the README with its under-25-ms overhead claim, the pipelines headline and its 20.2 percent community figure, and the crates.io collision warning, the savings methodology, the release feed, the marketing and Pro sites, the pricing page, the plans endpoint with Dev $6/month, Teams $20 per seat, and Business $30 per seat unchanged, and the HN thread); corrected the licence, the README's editions section splitting the default `rtk` edition as Apache-2.0 + BUSL-1.1 (hook core, every command filter, and the pipeline engine, production use free, offering RTK to third parties commercially the excluded act) beside a pure Apache-2.0 `rtk-oss` edition and a BUSL-1.1-only proxy daemon while the repository root LICENSE stays Apache-2.0; the dev-1.4.1 train unmoved at rc.736 with v1.4.0 still stable; the 2026-12-23 push resolving as off-develop activity; forks and open issues and pull requests refreshed (5,911 and 1,795, pushed 2026-12-23).
 - 2026-12-26 - Recorded the dev-1.4.1 candidate train resuming at rc.739 and rc.740 (published 2026-12-25 13:30 and 14:04 UTC, after the week's stillness at rc.736) and the same day's four community fixes merging on the default branch (the Windows path handling fixes #5028 and #4060, share canonicalization #5326, and the winget sanitization fix #5312), with v1.4.0 still the stable release (releases feed re-fetched); forks and open issues and pull requests refreshed (5,932 and 1,808, pushed 2026-12-25).
 - 2026-12-29 - Recorded the dev-1.4.1 train advancing to rc.741 (published 2026-12-26 12:11 UTC, after the 12-26 read recorded rc.739 and rc.740) and the default branch's clippy fix (use then_some in cache_hit_ratio, #5609, merged 2026-12-26 11:57 UTC), with v1.4.0 still the stable release (releases feed re-fetched); the 2026-12-28 pushed signal resolved as off-develop activity (develop's commits feed empty above the clippy merge); forks and open issues and pull requests refreshed (5,960 and 1,781, the combined figure falling while the trains move, recorded as-is), pushed refreshed to 2026-12-28.
+- 2026-12-31 - Recorded the dev-1.4.1 candidate train advancing to rc.742 (published 2026-12-30 18:17 UTC, after the 12-29 read recorded rc.741) and rc.750 (2026-12-31 00:34 UTC), with rc.743 through rc.749 absent from the releases feed (re-fetched), v1.4.0 still the stable release; recorded the default branch's 2026-12-30 to 12-31 round as dependency maintenance (the dependabot cargo and GitHub Actions bumps) beside the community read-stream memory-bound fix (#3132, merged 2026-12-30); forks and open issues and pull requests refreshed (5,980 and 1,781, the combined figure unchanged), pushed refreshed to 2026-12-31.
 
 ## See also
 
@@ -125,6 +126,7 @@ Not for sessions driven by built-in Read/Grep tools, or anyone whose agents cann
 - https://raw.githubusercontent.com/rtk-ai/rtk/HEAD/README.md - the four filter strategies, 16 integrations, and the name-collision warning
 - https://raw.githubusercontent.com/rtk-ai/rtk/develop/docs/guide/resources/savings-explained.md - the project's own methodology and the bytes-versus-bill caveat
 - https://github.com/rtk-ai/rtk/releases - release cadence and the filter-correctness bug history (re-fetched through the API 2026-12-08: stable v1.3.0 since 2026-11-30, the dev-1.3.1 candidate train to rc.717 on 2026-12-05, and a dev-1.4.0 train opened at rc.718 on 2026-12-06)
+- https://api.github.com/repos/rtk-ai/rtk/releases?per_page=6 - the candidate train at rc.750 (published 2026-12-31 00:34 UTC) with rc.742 the previous object and rc.743 through rc.749 absent (fetched 2026-12-31)
 - https://api.github.com/repos/rtk-ai/rtk/releases/tags/v1.3.0 - the v1.3.0 changelog (2026-11-30): the terraform, nix, ansible, and opentofu infra filters, recall measured by invocation, and the permissions, hooks, git, init, install, and proxy fixes above (fetched 2026-12-01)
 - https://www.rtk-ai.app - the marketing claims this note discounts
 - https://pro.rtk-ai.app - the Pro product surface and deployment models

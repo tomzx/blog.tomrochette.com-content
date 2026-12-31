@@ -1,7 +1,7 @@
 ---
 title: Augment Code
 created: 2026-08-24
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, context-engines, coding-agents, enterprise-tools]
 readability: 3
@@ -29,7 +29,7 @@ Everything is closed-source SaaS with SOC 2 Type II, ISO 42001, zero data retent
 **Absorbed into Harness: on October 8, 2026 the company announced the sale of Cosmos, Auggie CLI, the Code Context Engine, and related technology to Harness, with the team moving over to continue them there.**
 Blog cadence ran multiple posts per month through September 11, 2026 (Cosmos launch, GPT-5.6 Sol as default in July, the Auggie harness rebuild, further PR-to-merge loop optimization, and a Software Factory buildout post), then went quiet until the October 8 acquisition announcement.
 The October 20, 2025 pricing change triggered a community revolt; the company's own Reddit response admitted 22.5% of users were consuming 20x what they paid, and the HN thread documents broken grandfathering promises.
-The pricing page was still selling the current plans, with no free tier, as of 2026-12-27, with the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, and the intent-hq/intent repository stays active (pushed 2026-12-27, submodule bumps) while its product surface moved outward: the Cosmos launch-post URL now redirects to the /product/cosmos page, and augmentcode.com/product/intent redirects to intentapp.dev.
+The pricing page was still selling the current plans, with no free tier, as of 2026-12-31, with the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, and the intent-hq/intent repository stays active (pushed 2026-12-31) while its product surface moved outward: the Cosmos launch-post URL now redirects to the /product/cosmos page, and augmentcode.com/product/intent redirects to intentapp.dev.
 I could not verify funding history from primary sources in this run (the company pages do not state it and Wikipedia has no article), which is itself a signal: the public record for this company is mostly its own marketing.
 
 ## Strengths
@@ -93,6 +93,7 @@ My disagreeable claim: if the Context Engine numbers are even half right, harnes
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page re-read directly with the Standard $20 and Business $100 flat plans, the 40 percent service fee, and no free tier standing, the docs, the Intent site, the blog index, the acquisition post, and the October 2025 pricing-backlash thread), the intent-hq/intent repository line re-read through the authenticated API (pushed 2026-12-19); the blog index fetched client-rendered this run, so the newest-post claim holds as recorded 2026-12-14; no claim changed.
 - 2026-12-22 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups re-read with the 33 percent, Harbor-methodology, $1.27 vs $2.70, and 53 percent claims standing, the pricing page with the Standard $20 and Business $100 flat plans, the 40 percent service fee verbatim, and no free tier, the docs, the Intent site, the blog index rendering dates directly with the October 8 announcement still newest, the acquisition post, and the October 2025 pricing-backlash thread), both redirects re-confirmed (the Cosmos launch post to the product page, /product/intent to intentapp.dev), and the intent-hq/intent repository line read through the authenticated API after the unauthenticated call answered 403 (pushed 2026-12-22); the internal-eval claim re-grounded from a derived 41 percent to the cited page's own figures ($3.90 vs $6.49 per passing task, 61 vs 62 passes).
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page re-read with the Standard $20 and Business $100 flat plans, the flat 40 percent fee on LLM usage, and no free tier standing, the docs, the Intent site, the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the /product/cosmos page, /product/intent to intentapp.dev), and the intent-hq/intent repository active (pushed 2026-12-27, submodule bumps); no claim changed.
+- 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups re-read with the 33-percent, Harbor-methodology, $1.27 vs $2.70, and 53-percent claims standing, the pricing page re-read directly with the Standard $20 and Business $100 flat plans, the 40 percent service fee, and no free tier standing, the docs, the Intent site, the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the /product/cosmos page, /product/intent to intentapp.dev), and the intent-hq/intent repository active (pushed 2026-12-31); no claim changed.
 
 ## See also
 
@@ -110,7 +111,7 @@ My disagreeable claim: if the Context Engine numbers are even half right, harnes
 - https://www.augmentcode.com/blog/cosmos-the-platform-for-ai-native-engineering-teams - Cosmos launch facts, Experts, Prism, compliance stack; the URL now redirects to the /product/cosmos page, which carries the same facts (followed redirect, 2026-11-08)
 - https://docs.augmentcode.com/introduction - current product surfaces (Cosmos, Auggie CLI, IDE extensions)
 - https://intentapp.dev/ - the Intent product site, now on its own domain (augmentcode.com/product/intent redirects here, checked 2026-11-08): large-scale agent coordination, docs, downloads, and source links
-- https://api.github.com/repos/intent-hq/intent - the Intent monorepo: Apache-2.0, daemon plus front end plus iOS submodules, stable release channel (re-checked 2026-12-27, pushed 2026-12-27)
-- https://www.augmentcode.com/blog - blog index, grounds the posting-cadence claim (re-fetched 2026-12-26; newest post remains the October 8 announcement)
+- https://api.github.com/repos/intent-hq/intent - the Intent monorepo: Apache-2.0, daemon plus front end plus iOS submodules, stable release channel (re-checked 2026-12-31, pushed 2026-12-31)
+- https://www.augmentcode.com/blog - blog index, grounds the posting-cadence claim (re-fetched 2026-12-31, client-rendered; newest post remains the October 8 announcement as read 2026-12-22)
 - https://www.augmentcode.com/blog/augment-code-next-chapter - the October 8, 2026 acquisition announcement: Cosmos, Auggie CLI, and the Context Engine joining Harness with the team
 - https://news.ycombinator.com/item?id=45586110 - October 2025 pricing backlash thread with the 22.5%/20x admission
