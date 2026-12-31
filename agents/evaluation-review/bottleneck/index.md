@@ -1,7 +1,7 @@
 ---
 title: Bottleneck
 created: 2026-10-31
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, code-review, desktop-app, pull-requests]
 readability: 3
@@ -70,6 +70,7 @@ Not for Linux users, not for anyone who needs support or fixes, and never as the
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, and dormancy unbroken).
 
 ## See also
 

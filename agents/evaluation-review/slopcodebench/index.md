@@ -1,7 +1,7 @@
 ---
 title: SlopCodeBench
 created: 2026-11-22
-updated: 2026-12-25
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, iterative-development, code-quality]
 readability: 3
@@ -45,7 +45,7 @@ The paper's runs put 15 coding agents through the benchmark: no agent fully solv
 
 ## Cautions
 
-- The authors themselves frame the launch as an exploratory probe, the release train sits at v0.3 behind the website's v1.0 label, and the problems sibling's default branch has been quiet since 2026-10-07, with only a side-branch push on 2026-11-24 since, so the task base is still small (36 problems) and moving.
+- The authors themselves frame the launch as an exploratory probe, the release train sits at v0.3 behind the website's v1.0 label, and the problems sibling's default branch took a contributed-problem wave on 2026-12-26 and 2026-12-30 (seven outside pull requests aligning hidden tests with checkpoint specs across meshctl, file_merger, file_backup, rejector, and migrate_configs) after sitting quiet since 2026-10-07, so the task base is still small (36 problems) and moving.
 - Half of the quality signal is an LLM-judge rubric, so the verbosity number inherits judge variance the way every model-judged metric in this category does; the lint and complexity halves are deterministic but narrower.
 - The loudest adoption is one practitioner's campaign: HumanLayer's model shootouts are engaged, argumentative coverage, but they are still a single team running the board, and the leaderboard itself is maker-run.
 - Problems are Python-first and CLI/API contracts, so the benchmark says nothing about frontend work, review quality, or non-coding agents.
@@ -77,6 +77,7 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the two repository API URLs, which answered 403 to the batch fetcher and were re-read through the authenticated API (the 2026-12-17 ruling), the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's default branch re-confirmed quiet since 2026-10-07, the Harbor registration still at version 4.0.0, and both HN threads re-confirmed at 405 and 309 points.
 
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the Vertex AI provider for the Claude Code agent (PR 50) and the skipped-test exclusion from collection-inventory counts (PR 54); v0.3 still the newest release.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-12-24, v0.3 still the newest release), the npm registry and the leaderboard site re-confirmed, and the problems sibling's quiet-since-October streak recorded as ended (seven outside pull requests merged 2026-12-26 and 12-30), rewriting the Cautions line that claimed the default branch quiet.
 
 ## See also
 
@@ -92,7 +93,7 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - https://arxiv.org/abs/2603.24755 - the paper: 36 problems, 196 checkpoints, the 15-agent runs, the 14.8% best pass rate, the 2.3x verbosity and 2.0x erosion comparisons against 473 human repositories
 - https://gabeorlanski.github.io/posts/slop-code-bench/ - the launch post: design philosophy, both metric definitions, the initial 18-problem release, and the v0.1 exploratory-probe framing
 - https://www.scbench.ai - the live leaderboard and the site's own v1.0 label (36 problems, 196 checkpoints, 22 models, fetched 2026-11-22)
-- https://api.github.com/repos/gabeorlanski/scb-problems - the problems sibling: Apache-2.0, pushed 2026-10-07 (fetched 2026-11-22; re-verified 2026-12-01 through the authenticated API, which answers 403 to the shared unauthenticated limit: the default branch still quiet since 2026-10-07, the repository-level date moved to 2026-11-24 on a side branch)
+- https://api.github.com/repos/gabeorlanski/scb-problems - the problems sibling: Apache-2.0 (fetched 2026-11-22; re-verified 2026-12-31 through the authenticated API, which answers 403 to the shared unauthenticated limit: the default branch's quiet-since-2026-10-07 streak ended with seven outside pull requests merged 2026-12-26 and 12-30, repository-level pushed 2026-12-30)
 - https://api.github.com/repos/SprocketLab/slop-code-bench/releases - the release train: v0.2 (2026-01-24) and v0.3 (2026-04-21, new cursor_cli, pi, openhands agents)
 - https://hn.algolia.com/api/v1/search?query=slop-code-bench&hitsPerPage=8 - the adoption footprint: the 405-point Opus 5 thread (2026-07-27) and the 309-point 10/2026 board thread (2026-10-15)
 - https://hub.harborframework.com/datasets/gabeorlanski/slopcodebench/latest - the Harbor dataset registration: version 4.0.0, 36 multi-step tasks converted from scb-problems (the registry.harborframework.com path fetched as a page shell on 2026-11-22 now redirects here; details fetched 2026-11-24)

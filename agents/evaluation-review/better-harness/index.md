@@ -1,7 +1,7 @@
 ---
 title: Better Harness
 created: 2026-10-13
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, harness-engineering, workflow-quality]
 readability: 3
@@ -80,6 +80,7 @@ Not for anyone needing an independent referee (the vendor grades its own categor
 - 2026-12-13 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again 403 to the batch fetcher with the registry API read directly, npm still 0.6.6 with eleven versions), and the repository re-confirmed quiet with no default-branch commit after 2026-11-11 and v0.4.1 the newest release.
 
 ## See also
 
