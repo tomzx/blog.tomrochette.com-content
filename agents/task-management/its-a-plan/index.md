@@ -1,7 +1,7 @@
 ---
 title: It's a Plan
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, issue-tracking, self-hosted, multi-agent, agpl]
 readability: 3
@@ -24,7 +24,7 @@ Andrii Poluosmak (the croffasia identity) maintains it under AGPL-3.0, except th
 ## Status
 
 Young, active, and climbing fast for its age.
-As of 2026-12-30: 963 stars (as of 2026-10-14), 492 forks, 151 open issues and pull requests (87 issues and 64 pull requests by the search API), 85 contributors, created 2026-07-14, pushed 2026-12-30 on main, 38 releases on a steady train, and 4,206 npm downloads over the trailing month to 2026-12-29 for @itsaplan/runner.
+As of 2026-12-31: 963 stars (as of 2026-10-14), 494 forks, 176 open issues and pull requests (87 issues and 89 pull requests by the search API), 85 contributors, created 2026-07-14, pushed 2026-12-31 on main, 38 releases on a steady train, and 4,283 npm downloads over the trailing month to 2026-12-31 for @itsaplan/runner.
 v1.13.0 (2026-11-24) brought repository issues onto the Community board: a connected GitHub, GitLab, Gitea, or Forgejo repository sends its issues to the board with one-way or two-way sync, label mapping, and copied comments; beside it came Slack direct-message notifications and Slack tools for agents, a `cancel_agent_run` MCP tool with runner 0.9.0 killing a stopped run's command, one side panel for AI chat and agent runs, and a reworked Docs tree, while Pro gained cancel and resume for runs, workflows started from the canvas or a webhook request, internal agents running a project's workflows behind an off-by-default Run workflows action, and Exa search tools.
 v1.14.0 (2026-12-05) shipped what main had carried since v1.13.0: a member custom field that holds several people, issue search over titles, descriptions, comments, and custom field text that tolerates a typo and falls back to partial matches, one filter menu with a Creator filter, bulk actions in the table, timeline, and calendar, a rule that blocks completion while a checklist is open, files in comments, Discord direct-message notifications and Discord tools for agents, a request queue that also starts schedules and workflows, workflows that run as one conversation, and the Team and Pro plan split recorded under Pricing.
 v1.15.0 (2026-12-07) announced It's a Plan Cloud, a hosted beta priced per workspace rather than per person with Start, Team, and Business plans and unlimited people on each, project reports on the Team and Pro plans (cumulative flow, cycle time, issue age, a timesheet, and a table that export to CSV, all limited by the filter menu), and a company name and logo in place of It's a Plan on the Pro plan.
@@ -130,6 +130,7 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - 2026-12-28 - Raised main's unreleased count past v2.1.0 to 70 commits dated 2026-12-23 to 12-28 (the earlier 47 joined by an unknown priority refused instead of saved, impossible dates like 2027-02-30 rejected with 400 not 500, an issue link copied with its title, and five fork-reported security merges hardened with the denial-of-service reporting note) and refreshed counts (481 forks, 87 open issues and pull requests, 58 issues and 29 pull requests by the search API, pushed 2026-12-28 on main); v2.1.0 still the newest release.
 - 2026-12-29 - Recorded v2.2.0 (2026-12-28, published after the same day's pass read v2.1.0 newest with 70 commits unreleased: the 70-commit block shipped, led by the Pro highlights of assigning or delegating a request to a member or to an agent, channels for agent approval requests with per-channel actions, filters, and deciders, and several roles for one member, beside the Community approvals for agent actions) with main carrying 1 commit dated 2026-12-29 past v2.2.0; refreshed counts (487 forks, 96 open issues and pull requests, 60 issues and 36 pull requests by the search API, pushed 2026-12-29 on main, 4,119 npm downloads over the trailing month to 2026-12-28 for @itsaplan/runner); v2.2.0 now the newest release.
 - 2026-12-30 - Raised main's unreleased count past v2.2.0 to 17 commits dated 2026-12-29 and 12-30 (issues created from shared links, photos, and files, agent skills shared across teams, YouTube agent tools, one-click MCP setup, Kanban cards grouped by parent issue, rolling due-date filters on saved views, resumed external agent sessions, and the import and membership fixes among them) and refreshed counts (492 forks, 151 open issues and pull requests, 87 issues and 64 pull requests by the search API, 85 contributors, pushed 2026-12-30 on main, 4,206 npm downloads over the trailing month to 2026-12-29 for @itsaplan/runner); v2.2.0 still the newest of 38 releases.
+- 2026-12-31 - Raised main's unreleased count past v2.2.0 to 52 commits dated 2026-12-29 to 12-31 (re-derived from the compare's complete array under the 250 truncation line) and refreshed counts (494 forks, 176 open issues and pull requests, 87 issues and 89 pull requests by the search API, pushed 2026-12-31 on main, 4,283 npm downloads over the trailing month to 2026-12-31 for @itsaplan/runner); v2.2.0 still the newest of 38 releases.
 
 ## See also
 
@@ -143,8 +144,8 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 
 - https://itsaplan.dev - the product site: agents as teammates, views, deployment paths, the Product Hunt badge
 - https://github.com/croffasia/itsaplan - README: features, stack, license split, deployment options, the breaking-changes warning
-- https://api.github.com/repos/croffasia/itsaplan - stars, forks, contributors, dates, AGPL-3.0 as of 2026-12-30
-- https://api.github.com/repos/croffasia/itsaplan/releases - v2.2.0 (2026-12-28) newest of 38 releases and the release train, re-fetched 2026-12-30
+- https://api.github.com/repos/croffasia/itsaplan - stars, forks, contributors, dates, AGPL-3.0 as of 2026-12-31
+- https://api.github.com/repos/croffasia/itsaplan/releases - v2.2.0 (2026-12-28) newest of 38 releases and the release train, re-fetched 2026-12-31
 - https://itsaplan.dev/pro - the paid plans: Team $24/month or $240/year and Pro $50/month or $500/year per instance since 2026-12-05 (the Pro edition's $24/month or $240/year from 2026-10-23 until the split), unlimited seats, the plan feature lists, the per-seat comparison, and the Community-at-$0 comparison (re-fetched 2026-12-15, prices unchanged)
 - https://itsaplan.dev/cloud - It's a Plan Cloud plans and prices as of 2026-12-08 (Start $20 a month or $200 a year, Team $49 or $490, Business $199 or $1,990, per workspace with unlimited people), re-fetched 2026-12-15 at the same prices
 - https://api.github.com/repos/croffasia/itsaplan/releases/tags/v1.15.0 - v1.15.0 (2026-12-07) release notes: It's a Plan Cloud, project reports, and a company name and logo on Pro
