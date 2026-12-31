@@ -1,7 +1,7 @@
 ---
 title: AG2
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, fork, autogen]
 readability: 3
@@ -31,6 +31,8 @@ v1.2.0 added OpenAI Decisions API support (an `OpenAIDecisionsConfig` with share
 As of 2026-12-19 the latest release is v1.4.4 (2026-12-18) past v1.4.3 (2026-12-17), per the GitHub releases feed.
 As of 2026-12-23 the repository reads pushed 2026-12-22 with the default branch head 2026-12-22 and v1.4.4 (2026-12-18) still the latest release (GitHub API).
 As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) with v1.4.4 (2026-12-18) still the latest release and PyPI matching at 1.4.4 (GitHub API).
+As of 2026-12-31 the release head reads v1.4.5 (2026-12-30) past v1.4.4 (2026-12-18) recorded here, with the repository pushed 2026-12-30 (repo-level) (GitHub API and releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ag2ai/ag2&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ag2ai/ag2&type=date&legend=top-left" />
@@ -89,6 +91,7 @@ Not for greenfield projects that can pick a single supported path from day one.
 - 2026-12-14 - Recorded the v1.4.2 release (2026-12-13).
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 (default branch head 2026-12-22) with v1.4.4 (2026-12-18) still the latest release.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (repo state and PyPI through gh api); the push refreshed to 2026-12-28 (repo-level) with v1.4.4 still the latest release and PyPI matching.
+- 2026-12-31 - Recorded the release head moving to v1.4.5 (2026-12-30) past v1.4.4 (GitHub releases feed).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Crewplane
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, workflows, cli, markdown]
 readability: 3
@@ -30,6 +30,7 @@ As of 2026-12-07 the latest release is v0.4.4 (2026-12-07, the CLI discovering p
 As of 2026-12-20 main pushed 2026-12-20 with v0.4.4 (2026-12-07) still the latest release (GitHub API).
 As of 2026-12-22 the latest release is v0.4.5 (2026-12-21) past v0.4.4 (2026-12-07), per the GitHub releases feed.
 As of 2026-12-28 the latest release is v0.4.6 (2026-12-28) past v0.4.5 (2026-12-21), per the GitHub releases feed.
+As of 2026-12-31 the release head reads v0.4.7 (2026-12-31) past v0.4.6 (2026-12-28), with the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&theme=dark&legend=top-left" />
@@ -92,6 +93,7 @@ Not for anyone who wants a visual board, and not for shops that need a mature, m
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); v0.4.5 (2026-12-21) the latest release as recorded above, no factual drift.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.4.6 (2026-12-28) as the latest release (GitHub releases feed).
+- 2026-12-31 - Recorded the release head moving to v0.4.7 (2026-12-31) past v0.4.6 (GitHub releases feed).
 
 ## See also
 

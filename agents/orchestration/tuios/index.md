@@ -1,7 +1,7 @@
 ---
 title: tuios
 created: 2026-10-28
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, go, worktrees]
 readability: 3
@@ -27,6 +27,7 @@ As of 2026-11-27 v0.13.3 still the latest release per the GitHub releases feed, 
 As of 2026-12-20 main pushed 2026-12-20 with v0.13.3 (2026-11-16) still the latest release (GitHub API).
 Install paths cover Homebrew, AUR, Nix (including nixpkgs), an install script, and Docker, and the docs site ships an in-browser WebAssembly tour.
 **The adoption-scrutiny gap is the caution: the only HN thread is 5 points from 2025-10-20, so 6.2k stars arrived without a public debate record, and the only third-party echo is a directory's Tool of the Week badge.**
+As of 2026-12-31 the release head reads v0.14.0 (2026-12-30) past v0.13.3 (2026-11-16) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Gaurav-Gosain/tuios&type=date&theme=dark&legend=top-left" />
@@ -80,6 +81,7 @@ Not for GUI-first teams, and not for anyone whose threat model needs sandboxed i
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-20 with v0.13.3 (2026-11-16) still the latest release, no factual drift.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.13.3 (2026-11-16) still the latest release with the default branch at 2026-12-29, and the AGENT_STATE.md guide re-read still grounding the agent-state and Inbox claims.
+- 2026-12-31 - Recorded the release head moving to v0.14.0 (2026-12-30) past v0.13.3 (GitHub releases feed).
 
 ## See also
 

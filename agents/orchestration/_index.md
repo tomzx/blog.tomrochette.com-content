@@ -69,6 +69,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [herdr](herdr/index.md) - the Apache-2.0 Rust terminal-multiplexer daemon that owns coding agents' terminals, restores layouts and conversations across restarts for 18 CLIs, and lets agents prompt each other over a CLI and socket API, 44.1k stars, YC F26 with a $6M seed.
 - [Heym](heym/index.md) - the source-available (MIT plus Commons Clause) self-hosted agent runtime executing agentic workflows with human review checkpoints, traces, cost analytics, and evals, with the paid Heym Work team workspace running on your own Core, 1,861 stars as of 2026-12-14, v0.0.184 on a near-daily pre-1.0 train, and no story on Hacker News.
 - [Hive](hive/index.md) - Aden's Apache-2.0 Python colony runtime where a Queen agent spawns worker clones of itself around a shared ledger, built for business-process automation, 11.1k stars whose train returned with the v1.0.0 stable major in October.
+- [Infinitary](infinitary/index.md) - Infinitary Labs' six-week-old MIT desktop AI studio where a first mate plans each ask for a crew of crewmate agents, each task in its own working copy, returning decisions as evidence cards.
 - [Ivy Tendril](ivy-tendril/index.md) - Ivy Interactive's source-available desktop software factory planning, drafting in parallel worktrees, and reviewing any CLI agent's work into pull requests, mid-rewrite in a TypeScript-and-Rust successor, 203 stars as of 2026-10-24.
 - [Jean](jean/index.md) - the Coolify team's Apache-2.0 Tauri dev environment giving every task its own worktree across nine coding CLIs, with local and jean-server projects in one sidebar and a token-authenticated web UI.
 - [JetBrains Air](jetbrains-air/index.md) - the standalone agentic environment running Codex, Claude Agent, Gemini CLI, and Junie in parallel, isolated per task and bundled with the AI subscription.
@@ -227,3 +228,4 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-12-05 - Added Optio.
 - 2026-12-07 - Added Reason Network.
 - 2026-12-14 - Added Heym.
+- 2026-12-31 - Added Infinitary.

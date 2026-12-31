@@ -1,7 +1,7 @@
 ---
 title: AutoGPT
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, workflows, source-available]
 readability: 3
@@ -32,6 +32,7 @@ The platform beta moved to v0.12.4 on 2026-12-16, per the GitHub releases feed a
 
 As of 2026-12-22 the platform beta stands at v0.12.6 (2026-12-21) past v0.12.5 the same day, per the GitHub releases feed.
 The platform beta moved to v0.12.9 on 2026-12-23 past v0.12.7 (2026-12-22) and v0.12.8 (2026-12-23), per the GitHub releases feed.
+As of 2026-12-31 the beta head reads autogpt-platform-beta-v0.12.30 (2026-12-31) past v0.12.29 (2026-12-30), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Significant-Gravitas/AutoGPT&type=date&theme=dark&legend=top-left" />
@@ -113,6 +114,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - 2026-12-25 - Volatile refresh: recorded autogpt-platform-beta-v0.12.20 (2026-12-25) as the platform beta head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded autogpt-platform-beta-v0.12.24 (2026-12-26) as the platform beta head past v0.12.23 (2026-12-25) (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded autogpt-platform-beta-v0.12.27 (2026-12-28) as the platform beta head (GitHub releases feed).
+- 2026-12-31 - Recorded the platform beta head moving to v0.12.30 (2026-12-31) (GitHub releases feed).
 
 ## See also
 

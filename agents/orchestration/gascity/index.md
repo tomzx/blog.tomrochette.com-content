@@ -1,7 +1,7 @@
 ---
 title: Gas City
 created: 2026-10-12
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, sdk, multi-agent, formulas, worktrees]
 readability: 3
@@ -35,6 +35,8 @@ Development continued after Gas Town itself was shut down in September 2026, and
 The release list corrected this run: stable semver releases do exist, v1.4.2 (2026-09-18), v1.5.0 (2026-10-05), and v1.5.1 (2026-10-24), which its own notes call "the new stable release and supersedes v1.4.2", tagged from `release/v1.5.0`, installable with `brew install gascity`, and requiring Beads (`bd`) v1.3.1, which now owns the Dolt process of every new city; the rolling `edge` and Bazel toolchain tags sit beside that line, so the earlier "no stable-release marker" read was wrong (GitHub releases API, as of 2026-10-25).
 
 As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v1.5.3 (2026-12-16) still the stable head and the v1.6.0-rc1 and v1.6.0-rc2 prereleases (both 2026-12-29) past it (GitHub API).
+As of 2026-12-31 the stable head reads v1.6.1 (2026-12-31) past v1.6.0 (2026-12-30), the first stable majors past the v1.6.0-rc1/rc2 prereleases (2026-12-29) and v1.5.3 (2026-12-16) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gastownhall/gascity&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gastownhall/gascity&type=date&legend=top-left" />
@@ -87,6 +89,7 @@ Not for teams that need a release line with months of seasoning, or anyone unwil
 - 2026-12-17 - Recorded v1.5.3 (2026-12-16) as the stable head past v1.5.2 (2026-12-10).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-25 with v1.5.3 (2026-12-16) still the stable head.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-30 with v1.5.3 (2026-12-16) still the stable head and the v1.6.0-rc1/rc2 prerelease line (2026-12-29) recorded past it; the migration doc re-read still carrying the Mayor, Polecat, and Refinery mapping tables.
+- 2026-12-31 - Recorded the first stable v1.6.x landing: v1.6.0 (2026-12-30) and v1.6.1 (2026-12-31), past the rc pair recorded here (GitHub releases feed).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: PraisonAI
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, low-code]
 readability: 3
@@ -31,6 +31,7 @@ As of 2026-12-17 the release line stands at v4.9.3 (2026-12-17) past v4.9.2 (202
 As of 2026-12-19 the release line stands at v4.9.8 (2026-12-18) past v4.9.4 through v4.9.7 (2026-12-17 to 2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
 As of 2026-12-20 main pushed 2026-12-20 with v4.9.8 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v4.9.12 (2026-12-21) after v4.9.11, v4.9.10, and v4.9.9 (all 2026-12-21), per the GitHub releases feed.
+As of 2026-12-31 the release head reads v4.13.0 (2026-12-30) past v4.12.0 (2026-12-25), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MervinPraison/PraisonAI&type=date&theme=dark&legend=top-left" />
@@ -104,6 +105,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-25 - Volatile refresh: recorded v4.10.0 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v4.12.0 (2026-12-25) as the release head past v4.11.0 (2026-12-25) (GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); v4.12.0 (2026-12-25) still the release head with `praisonaiagents` re-read at 1.12.0 on PyPI, and the advisory count expanded from the one cited critical to four (the two same-day June 2026 criticals on the Deploy API code injection and the AICoder file write, and the 2026-11-16 claw authentication bypass) across a 30-advisory page.
+- 2026-12-31 - Recorded the release head moving to v4.13.0 (2026-12-30) past v4.12.0 (GitHub releases feed).
 
 ## See also
 

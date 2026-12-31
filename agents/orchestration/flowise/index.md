@@ -1,7 +1,7 @@
 ---
 title: Flowise
 created: 2026-09-29
-updated: 2026-12-25
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -89,7 +89,8 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - https://api.github.com/repos/FlowiseAI/Flowise/discussions/6727 - shutdown discussion via GitHub API (200): stated reason, coding agents versus rigid low-code (critical source)
 - https://hn.algolia.com/api/v1/items/49176920 - "Flowise is shutting down" thread (200): 58 points, 45 comments, 2026-08-05
 - https://hn.algolia.com/api/v1/items/47703569 - exploited max-severity RCE thread (200): 3 points, 2026-04-09 (critical source)
-- https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - Workday acquisition press release (intermittent: 200 to the morning preflight and the 2026-11-22 rotation, 403 to every scripted client including a browser user agent at midday 2026-12-10, citation kept) <!-- preflight-allow: https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform -->
+- https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - Workday acquisition press release (intermittent: 403 to every scripted client including a browser user agent on 2026-12-10 and again 2026-12-31, citation kept) <!-- preflight-allow: https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform -->
+- http://web.archive.org/web/20261123025615/https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - the Wayback Machine snapshot (2026-11-23 capture) of the press release above, carrying the same acquisition announcement
 - https://hn.algolia.com/api/v1/items/44905403 - acquisition thread (200): 10 points, 2025-08-14
 - https://registry.npmjs.org/flowise - npm metadata (200): flowise 3.1.4, license "SEE LICENSE IN LICENSE.md"
 - https://api.npmjs.org/downloads/point/last-month/flowise - npm downloads API (200): 28,814 downloads, month ending 2026-11-21 (re-fetched 2026-11-22)

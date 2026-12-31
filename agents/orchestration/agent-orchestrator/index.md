@@ -1,7 +1,7 @@
 ---
 title: Agent Orchestrator
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, worktrees, multi-harness, desktop]
 readability: 3
@@ -32,6 +32,7 @@ As of 2026-12-03 v0.15.9 (2026-12-02, the stable hotfix carrying 44 fixes from m
 As of 2026-12-09 v0.15.10 (2026-12-06, the stable picks for telemetry, mobile, cloud, CLI, and onboarding carrying 57 pull requests) is the latest stable, published three days after the note's 2026-12-03 verification and carried only by the pushed signal in the work list, with the nightly train running on to the v0.15.11-nightly builds (2026-12-07 through 2026-12-09), per the GitHub releases API.
 
 As of 2026-12-22 v0.16.2 (2026-12-19) is still the latest stable, the nightly train riding to v0.16.3-nightly.202612212145 (2026-12-21), per the GitHub releases feed.
+As of 2026-12-31 the stable head reads v0.16.3 (2026-12-28) past v0.16.2 (2026-12-19) recorded here, with the nightly train riding and the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OrchestratorInc/agent-orchestrator&type=date&theme=dark&legend=top-left" />
@@ -104,6 +105,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-22 - Volatile refresh: recorded the nightly train at v0.16.3-nightly.202612212145 (2026-12-21), v0.16.2 still the latest stable.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v0.16.2 (2026-12-19) still the latest release.
+- 2026-12-31 - Recorded the stable head moving to v0.16.3 (2026-12-28) past v0.16.2 (GitHub releases feed).
 
 ## See also
 

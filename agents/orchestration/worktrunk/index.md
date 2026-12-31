@@ -1,7 +1,7 @@
 ---
 title: Worktrunk
 created: 2026-08-30
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, git-worktrees, cli, open-source]
 readability: 3
@@ -30,6 +30,8 @@ As of 2026-12-14 the release line stands at v0.85.1 (2026-12-13), per the GitHub
 As of 2026-12-18 the default branch pushed 2026-12-18, v0.85.1 (2026-12-13) still the latest release, per the GitHub API.
 As of 2026-12-20 main pushed 2026-12-20 with v0.85.1 (2026-12-13) still the latest release (GitHub API).
 As of 2026-12-09 Worktrunk's release line stands at v0.84.0 (2026-12-08), per the GitHub releases feed.
+As of 2026-12-31 the release line stands at v0.86.0 (2026-12-30) past v0.85.1 (2026-12-13) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&legend=top-left" />
@@ -91,6 +93,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.85.1 still the latest release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.85.1 (2026-12-13) still the latest release with the default branch at 2026-12-30, and the README re-read still carrying the worktree-and-hooks model.
+- 2026-12-31 - Recorded the release line moving to v0.86.0 (2026-12-30) past v0.85.1 (GitHub API and releases feed).
 
 ## See also
 

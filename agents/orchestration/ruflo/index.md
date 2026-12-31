@@ -1,7 +1,7 @@
 ---
 title: Ruflo
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, claude-code, codex, swarms, agent-memory, federation]
 readability: 3
@@ -36,6 +36,7 @@ As of 2026-12-10 the latest release is v3.85.5 (2026-12-10, the federation hands
 
 As of 2026-12-09 Ruflo's release line stands at v3.85.1 (2026-12-08), per the GitHub releases feed.
 As of 2026-12-22 Ruflo's release line stands at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14), per the GitHub releases feed.
+As of 2026-12-31 the train stands at v3.88.7 (2026-12-30) past v3.88.5 (2026-12-30) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ruvnet/ruflo&type=date&theme=dark&legend=top-left" />
@@ -116,6 +117,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-22 - Volatile refresh: recorded the release line at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14).
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the release line at v3.88.1 (2026-12-22), npm at 51,988 downloads in the week ending 2026-12-20 (60,190 at creation, 57,442 on 2026-11-24), no factual drift.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2026-12-31 - Recorded the train head moving to v3.88.7 (2026-12-30) past v3.88.5 (GitHub releases feed).
 
 ## See also
 

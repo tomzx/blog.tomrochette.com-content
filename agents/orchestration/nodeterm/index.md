@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-29
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -31,6 +31,8 @@ The installer download badge reads 21.8k across all releases as of 2026-12-07, u
   As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
 
 As of 2026-12-29 the release head is v0.5.4 (2026-12-28) past v0.5.3 (2026-11-23), per the GitHub releases feed.
+As of 2026-12-31 the release head reads v0.5.5 (2026-12-30) past v0.5.4 (2026-12-28) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&legend=top-left" />
@@ -94,6 +96,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 
 - 2026-12-29 - Volatile refresh: recorded v0.5.4 (2026-12-28) as the release head past v0.5.3.
+- 2026-12-31 - Recorded the release head moving to v0.5.5 (2026-12-30) past v0.5.4 (GitHub releases feed).
 
 ## See also
 

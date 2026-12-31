@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -37,6 +37,7 @@ As of 2026-12-19 the release line stands at v0.17.0 (2026-12-18) past v0.16.1 (2
 As of 2026-12-20 main pushed 2026-12-20 with v0.17.0 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 the latest release is v0.17.1 (2026-12-21) past v0.17.0 (2026-12-18), per the GitHub releases feed.
 As of 2026-12-28 the latest release is v0.18.0 (2026-12-28) past v0.17.4 (2026-12-25), v0.17.3 (2026-12-24), and v0.17.2 (2026-12-23), with main pushed 2026-12-28 (GitHub API), per the GitHub releases feed; the pricing page's first public table was fetched this read.
+As of 2026-12-31 the release head reads v0.19.1 (2026-12-30) past v0.19.0 (2026-12-29), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&theme=dark&legend=top-left" />
@@ -123,6 +124,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-22 - Volatile refresh: recorded v0.17.1 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v0.17.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.17.4 (2026-12-25) as the release head (GitHub API).
+- 2026-12-31 - Recorded the release head moving to v0.19.1 (2026-12-30) past v0.19.0 (GitHub releases feed).
 
 ## See also
 

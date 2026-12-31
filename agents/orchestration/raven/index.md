@@ -1,7 +1,7 @@
 ---
 title: Raven
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, dag-planning, host-agent, self-hosted, benchmarking]
 readability: 3
@@ -31,6 +31,8 @@ As of 2026-12-16 v0.2.10 (2026-12-15) is the latest release, per the GitHub rele
 
 As of 2026-12-19 the repository was pushed 2026-12-19 while the default branch's last commit is 2026-12-17, with v0.2.10 (2026-12-15) still the release head (GitHub API).
 As of 2026-12-20 main pushed 2026-12-20 with v0.2.10 (2026-12-15) still the release head (GitHub API).
+As of 2026-12-31 the release head reads v0.2.11 (2026-12-30) past v0.2.10 (2026-12-15) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&legend=top-left" />
@@ -88,6 +90,7 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 - 2026-12-16 - Recorded the v0.2.10 release (2026-12-15).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-25, not archived); the push refreshed, v0.2.10 (2026-12-15) still the release head.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.2.10 (2026-12-15) still the release head, and the README re-read still carrying the harness-of-harnesses framing, the built-in agents beside Claude Code, Evolver, and the ArtifactsBench claims.
+- 2026-12-31 - Recorded the release head moving to v0.2.11 (2026-12-30) past v0.2.10 (GitHub releases feed).
 
 ## See also
 

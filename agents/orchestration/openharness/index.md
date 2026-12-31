@@ -1,7 +1,7 @@
 ---
 title: OpenHarness
 created: 2026-10-24
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, encryption, hardware]
 readability: 3
@@ -48,6 +48,8 @@ As of 2026-12-22 the CLI line stands at v0.7.83_cli (2026-12-22) and the desktop
 As of 2026-12-23 the CLI line stands at v0.7.84_cli (2026-12-23) and the desktop line at v1.4.89_desktop (2026-12-23), the web line still at v1.4.12_web (2026-12-11), per the GitHub releases feed.
 
 As of 2026-12-29 the CLI line stands at v0.8.5_cli (2026-12-29) past the v0.7.84_cli recorded here, the desktop line's release titles now read Tim with Tim 1.5.2_desktop (2026-12-28) its head past v1.4.89_desktop (2026-12-23), and the web line at v1.4.15_web (2026-12-28), per the GitHub releases feed.
+As of 2026-12-31 the train heads read v0.8.15_cli and v1.5.8_desktop (both 2026-12-31) with web standing at v1.4.16_web (2026-12-30), past the v0.8.11_cli and v1.5.4_desktop recorded here (GitHub releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=autonomous-ai/openharness&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=autonomous-ai/openharness&type=date&legend=top-left" />
@@ -144,6 +146,7 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-28 - Volatile refresh: recorded v0.8.4_cli, v1.4.15_web, and v1.5.2_desktop (all 2026-12-28) as the train heads (GitHub releases feed).
 
 - 2026-12-29 - Volatile refresh: recorded the CLI line at v0.8.5_cli (2026-12-29), the desktop line at Tim 1.5.2_desktop (2026-12-28), and the web line at v1.4.15_web (2026-12-28).
+- 2026-12-31 - Recorded the cli head at v0.8.15_cli and the desktop head at v1.5.8_desktop (both 2026-12-31) (GitHub releases feed).
 
 ## See also
 

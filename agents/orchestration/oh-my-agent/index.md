@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -42,6 +42,8 @@ As of 2026-12-22 the CLI line stands at cli-v27.10.5 (2026-12-22) and the web li
 As of 2026-12-23 the CLI line stands at cli-v28.0.9 (2026-12-23), the v28 train having opened with cli-v28.0.6 through cli-v28.0.8 the same day past the cli-v27.10.5 recorded here, with the web line still at web-v18.9.4 (2026-12-22), per the GitHub releases feed.
 
 As of 2026-12-29 the CLI line stands at cli-v29.22.1 (2026-12-29), a second major past the cli-v28.0.9 recorded here, the web line at web-v20.12.2 (2026-12-29) past the web-v18.9.4 recorded here, and an oma-code train has opened at oma-code-v0.3.5 (2026-12-29), per the GitHub releases feed.
+As of 2026-12-31 the train heads read cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) with web-v20.12.2 (2026-12-29) standing, past the cli-v29.22.2 recorded here (GitHub releases feed).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
@@ -112,6 +114,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-28 - Volatile refresh: recorded cli-v29.18.0 and web-v20.11.1 (both 2026-12-28) as the train heads (GitHub releases feed).
 
 - 2026-12-29 - Volatile refresh: recorded the CLI line at cli-v29.22.1, the web line at web-v20.12.2 (both 2026-12-29), and the oma-code train opening at oma-code-v0.3.5.
+- 2026-12-31 - Recorded the cli head at cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) (GitHub releases feed).
 
 ## See also
 
