@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,7 +22,7 @@ The project has 61 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-30 (main's newest commit hiding the next run for paused automations, #2928, after the on-demand trigger batch adding {{context}} variables and a new automation form layout, #2803, after the 2026-12-29 batch suspending members removed from the GitHub organization that admitted them (#2909) beside the Terraform provider bumps and the Vercel region migration (#2927), after the e2b upgrade to 2.68.1 (#2910), after the 2026-12-28 batch adding Kimi K3.2 Flash and moving the default model to Claude Sonnet 5.6 (#2908), letting personal access tokens download session media (#2904), and pinning the sandbox toolchain (#2906), after the batch honouring the bot's own and signed review commands in the GitHub bot, #2903, after the 2026-12-27 batch letting personal access tokens edit automations (#2899) and deleting stopped EC2 sandboxes after a retention period (#2895), after the 2026-12-23 batch adding Claude Opus 5.6 and Sonnet 5.6 support, #2893, and the dependency batches already recorded), MIT, per the GitHub API as of 2026-12-30.
+Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-31 (main's newest commits the 2026-12-31 batch storing workspace and scoped settings in one settings table, #2860, with the web flow choosing the authentication provider first, #2929, the over-long Modal endpoint hosts shortened with undelivered saves failed fast, #2940, and the ws and glob dependencies patched, #2941, after hiding the next run for paused automations, #2928, after the on-demand trigger batch adding {{context}} variables and a new automation form layout, #2803, after the 2026-12-29 batch suspending members removed from the GitHub organization that admitted them (#2909) beside the Terraform provider bumps and the Vercel region migration (#2927), after the e2b upgrade to 2.68.1 (#2910), after the 2026-12-28 batch adding Kimi K3.2 Flash and moving the default model to Claude Sonnet 5.6 (#2908), letting personal access tokens download session media (#2904), and pinning the sandbox toolchain (#2906), after the batch honouring the bot's own and signed review commands in the GitHub bot, #2903, after the 2026-12-27 batch letting personal access tokens edit automations (#2899) and deleting stopped EC2 sandboxes after a retention period (#2895), after the 2026-12-23 batch adding Claude Opus 5.6 and Sonnet 5.6 support, #2893, and the dependency batches already recorded), MIT, per the GitHub API as of 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
@@ -100,6 +100,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 
 - 2026-12-29 - Volatile re-verification: recorded the 2026-12-28 additions (Kimi K3.2 Flash added with the default model moved to Claude Sonnet 5.6, #2908, personal access tokens downloading session media, #2904, the sandbox toolchain pins, #2906, e2b upgraded to 2.68.1, #2910, main's newest, beside the terminal-iframe and changelog documentation chores #2905 and #2907, joining the bot review-command and token batches already recorded); pushed date refreshed to 2026-12-29; the release list still empty; no loop change.
 - 2026-12-30 - Volatile re-verification: recorded the 2026-12-29 and 2026-12-30 additions (members suspended when removed from the GitHub organization that admitted them, #2909, on-demand automation triggers with {{context}} variables and the new form layout, #2803, and the next run hidden for paused automations, #2928, main's newest, beside the Terraform provider bumps, the Vercel region migration, and the npm group bump, #2924, #2927, #2925); pushed date refreshed to 2026-12-30; the release list still empty; no loop change.
+- 2026-12-31 - Volatile re-verification: recorded the 2026-12-31 additions (workspace and scoped settings stored in one settings table, #2860, the web flow choosing the authentication provider first, #2929, the over-long Modal endpoint hosts shortened with undelivered saves failed fast, #2940, and the ws and glob dependencies patched, #2941, main's newest); pushed date refreshed to 2026-12-31; the release list still empty; no loop change.
 
 ## See also
 
