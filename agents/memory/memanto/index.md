@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -107,6 +107,8 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-18 - Volatile re-verification: no core release after v0.3.4 (PyPI in sync at 0.3.4); the integrations/vapi/v0.2.0 tag (December 17) joined the integration-tag train, memanto-vapi running on Memanto Cloud with a single API key (extraction on Cloud's server, no LLM key to manage) and shipping the caller-scope isolation fix from #2094 that memanto-vapi 0.1.0 on PyPI lacks; the push date refreshed to 2026-12-17.
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, the TeleAI source, and the chart endpoints) with the dead-source reading extended (api.memanto.ai no longer resolves at all, where it answered 404 at the 2026-12-14 check, and the preflight-allow marker added to its line; mcp.memanto.ai answers 401 unauthenticated as its auth gate); recorded the integrations/vapi/v0.2.0 release object (December 17, published after the December 17 pass, the memanto-vapi integration running on Memanto Cloud behind a single Memanto API key) beside v0.3.4, still the latest product release with PyPI in sync at 0.3.4; the push date re-check refreshed to 2026-12-18.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, and the chart endpoints; mcp.memanto.ai answering 401 unauthenticated is its auth gate, already recorded, and api.memanto.ai is still gone with its preflight-allow marker standing), PyPI re-verified in sync at 0.3.4 with no release after integrations/vapi/v0.2.0, and the README's headline re-read at its new 38-integrations claim beside the unchanged thirteen connect targets; no facts changed.
+
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, and the chart endpoints), with the dead-source readings standing (api.memanto.ai still gone with its preflight-allow marker, mcp.memanto.ai 401 unauthenticated as its auth gate); no facts changed (no release after integrations/vapi/v0.2.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-18.
 
 ## See also
 

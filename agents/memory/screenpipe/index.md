@@ -1,7 +1,7 @@
 ---
 title: Screenpipe
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, screen-capture, timeline, mcp, source-available]
 readability: 3
@@ -27,7 +27,9 @@ The README has led with workflow discovery and off-platform automation since its
 ## Status
 
 **Active and large, on a YC-backed company.**
-21,954 stars with the repository pushed 2026-12-27 (app-v2.7.228 released 2026-12-26), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+21,954 stars with the repository pushed 2026-12-31 (app-v2.7.230 released 2026-12-31), created 2024-06-19, stars as of 2026-11-29 (GitHub API).
+
+app-v2.7.230 (December 31, published after the December 30 pass read the train at app-v2.7.228 with zero commits pending; the train moved from app-v2.7.228 to app-v2.7.230 with no app-v2.7.229 release object) is a build-and-telemetry cut: signed desktop branch previews built as workflow artifacts (#8288), the Windows hosted desktop release target paths fixed and the desktop CMake profile layout matched to CLI releases (#8289, #8290), the Windows ARM64 Whisper CMake generator preserved (#8291), the desktop launch cause reported in a single app_started event (#8294), retention verified on recorder startup with SQLite writer time reduced during cleanup (#8292), and macOS support restarts kept clear of interactive staged installs; zero commits past the tag; the push date refreshed to 2026-12-31.
 
 app-v2.7.228 (December 26, published after the December 23 pass read the train at app-v2.7.226 with 9 commits pending) ships that batch: the canonical v61 model for offline raw redaction (#8272), Windows browser screenshots restored under strict URL and included-window rules (#8274), and repeated macOS capture stalls prevented (#8276), with zero commits past the tag as of 2026-12-26.
 
@@ -151,6 +153,8 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-28 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-27 sits outside the release branch; no facts changed.
 - 2026-12-29 - Volatile re-verification: no release after app-v2.7.228 and zero commits past the tag; the pushed_at movement to 2026-12-29 sits outside the release branch; no facts changed.
 - 2026-12-30 - Volatile re-verification: no release after app-v2.7.228; the pending batch moved from zero to six commits past the tag (December 29, desktop build work: signed branch previews #8288, the Windows desktop path and CMake fixes #8289 to #8291, the app_started launch-cause event #8294, and the retention check with lighter SQLite writer time #8292); the push date refreshed to 2026-12-30.
+
+- 2026-12-31 - Volatile re-verification: recorded app-v2.7.230 (December 31, published after the December 30 pass read the train at app-v2.7.228 with zero commits pending, the lead moved; no app-v2.7.229 release object exists): signed desktop branch previews as workflow artifacts (#8288), the Windows hosted desktop release target paths and CMake profile layout fixes (#8289, #8290), the Windows ARM64 Whisper generator preserved (#8291), the launch cause in one app_started event (#8294), and startup retention verification (#8292); zero commits past the tag; the push date refreshed to 2026-12-31.
 
 ## See also
 

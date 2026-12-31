@@ -1,7 +1,7 @@
 ---
 title: File-based agent memory
 created: 2026-08-24
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, context-engineering]
 readability: 3
@@ -79,6 +79,8 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live (agents.md still reporting over 60k open-source projects on the fetched text, the Claude Code and Cursor memory docs and the best-practices page unchanged, the liao.gg essay answering 200 to the browser-UA fetch this run, both Hacker News threads reachable, and the Jules changelog standing on its 2026-11-25 reading); no subject repository and no facts changed.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, both Hacker News threads, the Jules changelog, and the liao.gg essay answering 200 again), no facts changed; no subject repository.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, the AGENTS.md site, the Cursor rules docs, both Hacker News threads, the Jules changelog, the Karpathy gist, and the liao.gg essay), no facts changed; no subject repository.
+
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the AGENTS.md site, the Karpathy gist, the liao.gg essay, the Claude Code best-practices page, and the HN items), no facts changed.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Funes
 created: 2026-10-16
-updated: 2026-12-29
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, local-first, mcp, hugging-face]
 readability: 3
@@ -25,7 +25,7 @@ Beyond the four maintained integrations the surfaces are a read-only MCP server 
 ## Status
 
 **Active, young, and moving fast, with adoption that is still mostly repository stars.**
-569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-12-25 (side branches), Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-26); the star figure keeps its dated baseline).
+569 stars, 55 forks, and 5 open issues and pull requests on a repository created 2026-06-18 and pushed 2026-12-30 (the v1.16.0 release commit, zero commits past the tag), Apache-2.0, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-26); the star figure keeps its dated baseline).
 The release train runs weekly: v1.7.0 memories compaction (2026-10-07), v1.8.0 multilingual embedder (2026-10-08), v1.9.0 GPU indexing and host binding (2026-10-14), v1.9.1 (2026-10-20) a small maintenance release, v1.10.0 (2026-11-01), v1.11.0 (2026-11-05), v1.12.0 (2026-11-10), v1.13.0 (2026-11-26), v1.14.0 (2026-12-01), and v1.15.0 (2026-12-09), with dacorvo holding 948 of the 1,007 recorded contributions across thirteen contributors.
 v1.10.0 ships the previously pending work and replaces the legacy BGE reranker with GTE modernbert: the reranker now runs whenever the pool is larger than the requested hits, which under the defaults (k 8, candidates 30) means always, and a memory's prompt language is detected at indexing time, stored, and used as a hint for query language on recall, with no reindex needed but a roughly 600 MB reranker download on first recall.
 Post-release fixes (2026-11-01 and 02) align Hub token discovery with hf-hub's rules (including a blank disable value), keep a first push owed when a memory was emptied since, and read remote row counts off the manifest for status.
@@ -42,6 +42,8 @@ The pending work shipped as v1.13.0 (November 26): secret redaction moves from `
 </picture>
 
 The November 30 pending batch and the December 1 bind work shipped as v1.14.0 (December 1, no reindex): funes runs natively on Windows 10 and 11 (x86-64) with the Claude Code, Codex, and pi integrations installing there, `funes mcp` releases the embedder and the reranker after 15 idle minutes instead of holding about 1 GB per agent session (the next recall loads them again in under a second), `funes bind` checks a memory before binding the host to it so a typo or an unreadable repository no longer moves every agent, and on a bound host `funes add <agent> <memory>` refuses any memory but the bound one, with `funes bind <memory>` the one command that changes it; Metal weights are kept once in a GPU buffer and a failed integration setup says how to recover.
+
+v1.15.0 (December 9) shipped the December 7-to-8 pending batch with `funes export` writing a memory's sessions as ATIF v1.7 trajectory files, one file per session, and v1.16.0 (December 30, published after the December 29 rotation read the train at v1.15.0, the lead moved) runs the embedder and the reranker on an NVIDIA GPU on Linux when it finds the driver and cuBLAS, on the CPU otherwise or when `CUDA_VISIBLE_DEVICES=` is set empty (#334); zero commits sit past the v1.16.0 tag.
 
 The default branch moved on again (December 3 to 4, no release after v1.14.0): the recall-eval benchmarks drop `score_recall`, `sweep_rerank`, and `ranked_hits`, pull requests must state a use case, the integrations badge shows in the README and add.md, the supported-agent list is no longer repeated (agy joins the maintained agents, with a nightly run against it), and the UI slices session id prefixes by character in recall headers.
 The default branch moved on after it (December 2, unreleased): Hub requests carry the operating system in the User-Agent (the os tag dropped under `DO_NOT_TRACK`, the README listing the tags in the order funes sends them), and `funes mcp` asks the agent to recall the user's guidelines before a new action.
@@ -108,6 +110,8 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, the contributors and releases endpoints, and the chart endpoints), no facts changed (no release after v1.15.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-22.
 - 2026-12-26 - Volatile re-verification: no release after v1.15.0 and no default-branch commit past the recorded 24 (its newest commit stays the December 16 CI-runner review, with the pushed_at movement to 2026-12-25 sitting outside the default branch); no facts changed.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (all twelve reachable); no fact the note records moved (v1.15.0 (December 9) still the newest tagged release and the pushed_at movement to 2026-12-25 still sitting outside the default branch).
+
+- 2026-12-31 - Volatile re-verification: recorded v1.16.0 (December 30, published after the December 29 rotation read the train at v1.15.0, the lead moved, zero commits past the tag): the embedder and the reranker running on an NVIDIA GPU on Linux when the driver and cuBLAS are found, on the CPU otherwise or when `CUDA_VISIBLE_DEVICES=` is set empty (#334); the Status paragraph for the v1.15.0 record of December 11 landed beside it (extends the 2026-12-05 zep line); the push date refreshed to 2026-12-31.
 
 ## See also
 

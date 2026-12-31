@@ -1,7 +1,7 @@
 ---
 title: Memoryfields
 created: 2026-09-04
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, file-format]
 readability: 3
@@ -86,6 +86,8 @@ My disagreeable claim: the tooling does not matter yet, and adopting it now buys
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the spec repository still pushed 2026-09-17 with v0.3 its newest tagged release, the tool repository still pushed 2026-11-08 with still only the two August 2026 tags, the skill repository still pushed 2026-08-28, and the essay and launch thread unchanged); the stray blank line the 2026-12-12 append left inside Changes collapsed.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the spec repository still pushed 2026-09-17 with v0.3 still the newest tagged release, and the tool and skill repositories, the essay, and the SPEC unchanged).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the spec repository, SPEC.md, the skill and tool repositories, and the essay), no facts changed (v0.3 still the newest tagged release and the spec repository still quiet since 2026-09-17).
+
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the spec repository and SPEC.md, the tool and skill repositories, and the essay's HN thread), no facts changed (the spec frozen at v0.3 since September 17, the tool quiet since November 8); the spec's push date re-check refreshed to 2026-09-17.
 
 ## See also
 
