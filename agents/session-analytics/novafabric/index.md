@@ -1,7 +1,7 @@
 ---
 title: NovaFabric
 created: 2026-10-28
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, provenance, open-source]
 readability: 3
@@ -102,6 +102,7 @@ Not for live cost dashboards, transcript search, or anyone who needs a frozen ev
 - 2026-12-29 - Volatile re-verification: no release after v0.127.0 (read from the per_page=100 releases feed) with the unreleased wave extending through 2026-12-29 (MCP exchange records accepted and openly unreported token counts stored, #785, Bedrock Converse records validated with media stored as references and consistent after masking, #786, and capture, retention, replay, lineage, and schema fixes with the experimental tool hold, gateway receipts, and k8s-audit, #794, landing after the #784 fixes the prior pass recorded); open issues unchanged at 0 through the issues-only search with open pull requests 2 to 8 (the repos endpoint's 8 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-29.
 
 - 2026-12-30 - Recorded v0.128.0 (2026-12-30, published 02:27 UTC after the morning pass: exports checked for redaction with diff and verify finding more, and deletes and legal holds locking each other, a correctness and security minor for v0.127.0 users whose behaviour changes carry upgrade notes, no database migration); PyPI moved to 0.128.0 with trailing-month downloads refreshed (4,100 to 4,130, window to 2026-12-29, the rise checked against the window boundary); open issues unchanged at 0 through the issues-only search with open pull requests unchanged at 8 (the repos endpoint's 8 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-30.
+- 2026-12-31 - Volatile re-verification: the v0.129.0 release commit landing on the default branch (#804, carrying the hold-locks, replay, capture, Ray, and console fixes with experimental system identifiers, #801) while the releases feed still answers v0.128.0 and PyPI still serves 0.128.0, the release pending its tag and registry push; trailing-month downloads refreshed (4,130 to 4,246, window to 2026-12-30); open issues unchanged at 0 through the issues-only search with open pull requests 8 to 9 (the repos endpoint's 9 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-31.
 ## See also
 
 - [Agent-Causality](../agent-causality/index.md) - the causal-slicing companion admitted from the same source list

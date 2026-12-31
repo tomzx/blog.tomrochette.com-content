@@ -1,7 +1,7 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
@@ -86,6 +86,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after 2026-11-30, the 2026-12-15 push still the paper-PDF site update; recorded the OpenCode plugin shipping 0.1.9 to npm on 2026-11-30 without a GitHub release tag, caught by the rotation's registry re-read; downloads refreshed (PyPI week 151 to 20, npm month 773 to 389); forks and open issues unchanged at 2 and 2.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 checked across the rotation slice, all answering 200); no release after v0.3.2 and no default-branch commit after 2026-11-30, the pushed date unchanged at 2026-12-15; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 20 to 45, npm month 389 to 395, window 2026-11-24 to 2026-12-23); forks and open issues unchanged at 2 and 2.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 checked across the rotation slice, the orcareplay stargazers line the only non-200 and preflight-allowed there); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 45 to 51, npm month 395 to 421, window 2026-11-29 to 2026-12-28); forks and open issues unchanged at 2 and 2.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the api.github.com lines answering 403 to the unauthenticated batch and read through the authenticated API); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 51 to 31, npm month 421 to 433, window 2026-11-30 to 2026-12-30); forks and open issues unchanged at 2 and 2.
 
 ## See also
 

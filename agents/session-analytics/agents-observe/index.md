@@ -1,7 +1,7 @@
 ---
 title: agents-observe
 created: 2026-09-16
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code]
 readability: 3
@@ -81,6 +81,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 88, open issues unchanged at 11.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks 88 to 89, and the 11 the repos endpoint reads re-split as the issues-only search's 6 beside five open pull requests per the count ruling.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice; the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 89, open issues unchanged at 6 through the issues-only search with the repos endpoint reading 11 beside five open pull requests.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice; the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 89, open issues unchanged at 6 through the issues-only search with the repos endpoint reading 11 beside five open pull requests.
 
 ## See also
 

@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2026-12-31
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-30
+    last_checked: 2026-12-31
 # 45 most recent digest lines here (260 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-29 | session-analytics | a member's no-coverage claim that a name-collision story surfaces is qualified with the collision named, and the same-named repository itself resolves on the standing thin-record tail | agenttrail's no-Hacker-News-story claim held only until Cod3XdecodE/agenttrail (created 2026-12-19, 5 stars, a self-submitted 2-point comment-free story) surfaced as the name search's top hit, so the note's Status and Cautions now name the distinct same-named project while the rejection rides the under-100-stars family"

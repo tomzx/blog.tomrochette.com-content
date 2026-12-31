@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -119,6 +119,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-29 - Recorded v20.1.5 (2026-12-28, published 12:54 UTC after the morning pass: the Rust engine reporting span costs and file I/O in opt-in profiles, #2645, a static 30-day-activity README badge, #2872, query-only SQLite connections enforced in the adapter, message counts retained in unified session metadata, #2858, logs linked across configured roots counted once, #2798, and --single-thread honoured across unified reports, #2797) and v20.1.6 (2026-12-29, published 05:25 UTC after the morning pass: a Wine x64 --since crash fixed, #2999, and the daily-scan performance wave, Antigravity daily time cut 62 percent on 1,800 databases, #2980, dsh daily --since cut 94 percent by skipping old logs, #2983, dsh daily time cut 59 percent by pricing in readers, #2984, dsh daily peak RSS cut 33 percent, #2990, and Codebuff daily peak RSS cut 47 MiB, #2991); npm latest moved to 20.1.6 with trailing-month downloads refreshed (691,179 to 704,054, window to 2026-12-27); open issues 4 to 2 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 9 agreeing), forks 1,000 to 1,001, the pushed date moved to 2026-12-29.
 
 - 2026-12-30 - Recorded v20.1.7 (2026-12-29, published 11:12 UTC after the morning pass: a WAL sidecar avoided for freshly closed databases on APFS, #2994, and Antigravity cost estimates covering six unpriced Gemini ids, #2992); npm latest moved to 20.1.7 with trailing-month downloads refreshed (704,054 to 723,626, window to 2026-12-29); the unreleased wave extending through 2026-12-30 (reports printing how many logs they scanned behind --stats per agent, #3010, the models.dev and LiteLLM pricing snapshots refreshed, ccusage-recap joining the community projects list, #3006, and the smallvec revert so the workspace resolves, #3007); forks 1,001 to 1,000, open issues unchanged at 2 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 9 agreeing), the pushed date moved to 2026-12-30.
+- 2026-12-31 - Volatile re-verification: no release after v20.1.7 (read from the per_page=100 releases feed) with npm latest unchanged at 20.1.7 and the 12-31 pushes carrying only the models.dev and LiteLLM pricing snapshot chores and a dependency bump (#3014); trailing-month downloads refreshed (723,626 to 761,151, window 2026-11-30 to 2026-12-30); forks 1,000 to 1,002, open issues 2 to 5 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 12 agreeing), the pushed date moved to 2026-12-31.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins

@@ -1,7 +1,7 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
@@ -86,6 +86,7 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-29 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-29 (First look prompts saved separately from display summaries with report prose, operators, and numbered fix steps kept private, multiline markup handled in First look display text, direct report readers protected, and report prefixes trimmed without overlapping whitespace matches, the #4171 through #4173 branch wave merged, beside SAMPLE clauses rejected at SQL validation, #4488, boolean and non-finite string filter values rejected on widgets, #4490, and signal move orders and queue cutoffs preserved in ClickHouse, #4452); forks 582 to 583, open issues 632 to 633 beside open pull requests 781 to 783 (the repos endpoint's 1,416 the sum of the two), the pushed date moved to 2026-12-29.
 
 - 2026-12-30 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-30 (Bedrock GovCloud Kimi, Grok and Gemini long-context, and OpenRouter Mistral Large pricing checks, #4261, #4257, and #4332, beside the agent run-loop failure fix, #4259, riding the first-look report-copy branch the 12-29 bullet recorded); forks 583 to 594, open issues 633 to 655 beside open pull requests 783 to 817 (the repos endpoint's 1,472 the sum of the two), the pushed date moved to 2026-12-30.
+- 2026-12-31 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-31 (MCP signal reads #4322, MCP evaluation reads #4321, MCP parity with CLI 0.11.0 #4320, the chat run error fixed live #4229, the long-context live cost fix #4161, and OpenAI service-tier pricing corrected #4140); forks 594 to 601, open issues 655 to 677 beside open pull requests 817 to 851 (the repos endpoint's 1,528 the sum of the two), the pushed date moved to 2026-12-31.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category column this note adds

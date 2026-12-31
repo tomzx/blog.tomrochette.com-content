@@ -1,7 +1,7 @@
 ---
 title: agentacct
 created: 2026-12-05
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, token-usage, coding-agents, open-source]
 readability: 3
@@ -25,7 +25,7 @@ It installs with `pipx install agentacct` and `agentacct onboard`, runs as `agen
 ## Status
 
 **Early alpha by its own description: created 2026-07-24, at v0.12.11 on 2026-10-03, with main's newest commit the same day and no push in the nine weeks since.**
-752 stars (the dated baseline), 81 forks, 36 open issues through the issues-only endpoint (the repos endpoint's 62 counting open pull requests), and 6 contributors, re-read 2026-12-23.
+752 stars (the dated baseline), 80 forks, 36 open issues through the issues-only endpoint (the repos endpoint's 62 counting open pull requests), and 7 contributors, re-read 2026-12-31.
 PyPI lists 44 versions, all between 2026-07-24 and 2026-10-03.
 v0.12.11 fixes two Claude accounts on one machine reading as one client's contradictory meters, by labeling every provider-limit reading with the account and source it belongs to.
 
@@ -47,7 +47,7 @@ It sits one star over the 751-star line below which this section holds a candida
 
 ## Cautions
 
-- Early alpha by its own README, with 36 open issues against 6 contributors and no commit since 2026-10-03.
+- Early alpha by its own README, with 36 open issues against 7 contributors and no commit since 2026-10-03.
 - `onboard` writes hooks and MCP server entries into each client's config and starts a managed recorder; uninstalling means removing those entries by hand, per the per-client list in its docs.
 - Hooks and MCP servers bind at session start, so a session opened before the install leaves no receipt.
 - Costs are estimates, and the README says it would rather show a gap than a guess, so expect missing receipts.
@@ -77,6 +77,7 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 - 2026-12-18 - Rotation re-verification (owed from the 2026-12-17 sibling-count sweep): every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload, forks 80 to 81); open issues unchanged at 36 through the issues-only endpoint (the repos endpoint's 62 counting open pull requests); the Compared-to agentsview figure moved from 60-plus formats to the current 75 listed session sources.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200); repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, forks unchanged at 81, open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests), and the empty Hacker News footprint unchanged.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, forks unchanged at 81, open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests), and the empty Hacker News footprint unchanged.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions); open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests; forks 81 to 80 and the contributor count 6 to 7 through the anon-inclusive contributors list, both swept through the Status and the Caution; the empty Hacker News footprint unchanged.
 
 ## See also
 

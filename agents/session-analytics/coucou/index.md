@@ -1,7 +1,7 @@
 ---
 title: Coucou
 created: 2026-10-10
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, live-observation, approvals, macos, ios, open-source]
 readability: 3
@@ -122,6 +122,7 @@ Not for token-cost audits (ccusage and agentsview stay the tools for that), and 
 - 2026-12-28 - Recorded the Android 0.7.1 and 0.7.2 builds (both 2026-12-27, tagged 17:36 and 18:38 UTC with no 0.7.0 tag, the notes pairing-flow only), shipping the 0.7.0 wave the 12-20 bullet carried unreleased (winter theme, year recap, Mochi's room, agent picker, memory search) with the year recap hidden until the year holds 3 days of data; brain 0.16.3 and 0.16.4 read from the npm registry per the npm-without-a-GitHub-release ruling (both 2026-12-25, 0.16.4 the team lead that runs after its team) beside the brain 0.16.4 commit landing 2026-12-25; the Status and scrutiny Android lines moved to the released wording per the pending-release ruling, with forks unchanged at 1,281 and open issues and pull requests unchanged at 485 on the repos endpoint (the issues-only search reading 118 beside 367 open pull requests re-verified) and the pushed date moved to 2026-12-27.
 
 - 2026-12-30 - Recorded Mac v0.11.0 (2026-12-29, published 13:29 UTC after the morning pass: AirDrop from the notch with a dedicated disc and an AirDrop button on dropped files, several files taken per drop with the notch counting them, iPhone approvals reaching the Mac in about 2 s by reading only what changed in iCloud, Android-phone chat, task starts, memory search, and outfit switches riding the GitHub build off by default, a Yandex Music pill reading Now Playing, and the recap's blind taps replaced by one See-what's-waiting button whose stale items self-clear hourly through brain 0.15.10) after v0.10.0, with brain at 0.16.4 on npm beside the 0.16.2 the 12-25 pass recorded; the Status's Mac-line head moved from v0.10.0 to v0.11.0; forks 1,281 to 1,284, open issues 118 to 121 through the issues-only search with open pull requests unchanged at 367 (the repos endpoint's 488 agreeing), the pushed date moved to 2026-12-29.
+- 2026-12-31 - Volatile re-verification: no release after Mac v0.11.0 and no default-branch commit after 2026-12-30, the 2026-12-31 push landing outside the default branch; open issues unchanged at 121 through the issues-only search with open pull requests 367 to 370 (the repos endpoint's 491 agreeing), forks 1,284 to 1,285, the pushed date moved to 2026-12-31.
 ## See also
 
 - [Claude Code Agent Monitor](../claude-code-agent-monitor/index.md) - the live control room this note joins as the mobile approval counterpart

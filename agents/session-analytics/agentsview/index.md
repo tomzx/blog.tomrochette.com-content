@@ -1,7 +1,7 @@
 ---
 title: agentsview
 created: 2026-08-30
-updated: 2026-12-30
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, token-usage, open-source]
 readability: 3
@@ -127,6 +127,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 - 2026-12-29 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-29 (summary cards loading sooner on large analytics archives, #5350, OpenCode sessions writing less to disk per message and an idle session no longer written to constantly, #5351 and #5308, Recent Edits and Recent Reads opening faster on large PostgreSQL and ClickHouse archives, #5286, a match-device option joining the header theme button, #5326, beside the size-limit hold, #5346, the Codex MCP data-folder fix, #5330, and the sync and archive refactors with slow tests shrunk, #5324, #5305 through #5307, and #5347 through #5348); the README's Supported Agents table re-counted at 75 rows behind its header, unchanged; forks 668 to 671, open issues and pull requests 272 to 285 on the repos endpoint with the issues-only search reading 242 beside 43 open pull requests, the pushed date moved to 2026-12-29.
 
 - 2026-12-30 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-30 (usage totals updated only for changed sessions, #5376, finished sessions opened without waiting for the startup catch-up, #5374, each month labelled on the weekly Activity timeline, #5272, the command palette closed before the Resume menu, #5398, the checkpoint decoder only tests used deleted, #5273, and the vite-plus security and kenn-io dependency updates, #5377 and #5396); the README's Supported Agents table re-counted at 79 rows, four more than the recorded 75 with Alma, Pi Roam, Octop, and Rovo CLI (Rovo Dev CLI riding it) added on 2026-12-29 after v0.53.0 and unreleased, moving the definition, the What it is line, the matrix cell, the founding-question prose, and the category index one-liner; forks 671 to 677, open issues 242 to 234 through the issues-only search with open pull requests 43 to 41 (the repos endpoint's 275 agreeing), the pushed date moved to 2026-12-30.
+- 2026-12-31 - Volatile re-verification: no release after v0.53.0 (read from the per_page=100 releases feed) with the unreleased wave growing through 2026-12-31 (forwarded requests detected through the kit layer #5447, saves kept working while statistics refresh after a restart #5421, Codex subagents and teammates shown on sidebar expand #5440, search results shown once the index finishes rebuilding #5428, files named in sessions kept out of Claude insights #5433, and the kenn-io dependency update #5429); the README's Supported Agents table re-counted at 79 rows on main, unchanged; forks 677 to 681, open issues 234 to 231 through the issues-only search with open pull requests 41 to 54 (the repos endpoint's 285 agreeing), the pushed date moved to 2026-12-31.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note seeds

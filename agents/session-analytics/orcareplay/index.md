@@ -1,7 +1,7 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
@@ -83,6 +83,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the stargazers endpoint still answering 401; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (888 to 1,265, window 2026-11-18 to 2026-12-17); forks 192 to 181 with the count shrinking as forked copies are deleted, open issues unchanged at 3.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200), the stargazers endpoint still answering 404 so the star wave stays undated; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,265 to 1,063, window 2026-11-24 to 2026-12-23); forks 181 to 175 with the count shrinking as forked copies are deleted, open issues unchanged at 3 on the repos endpoint (the issues-only search reading 1, the difference the open pull requests).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice), the stargazers endpoint answering 401 unauthenticated and 404 through the authenticated API so the star wave stays undated, the preflight-allow standing; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,063 to 1,358, window 2026-11-29 to 2026-12-28); forks 175 to 176, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
+- 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the stargazers endpoint answering 404 again so the star wave stays undated, the preflight-allow standing); repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release read from the empty releases feed, npm still 0.5.0); downloads refreshed (1,358 to 1,435, window 2026-11-30 to 2026-12-30); forks 176 to 177, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
 
 ## See also
 
