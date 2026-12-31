@@ -1,7 +1,7 @@
 ---
 title: The Philosophy of AGI
 created: 2017-05-26
-tags: [artificial-general-intelligence]
+tags: [artificial-general-intelligence, philosophy, free-will, partially-ai-generated, llm=deepseek-v4.1-flash]
 status: in progress
 readability: 3
 ---
@@ -42,6 +42,68 @@ Part of the reason I write this, is to understand how an AGI goes through the pr
 * Most human beings agree on a set of "values" which are important to a "good" life: happiness, health, comfort, thus it would seem appropriate to try and encode these values within the state evaluation metric
 	* See Maslow's hierarchy of needs
 
+# Free will
+
+The question assumes that we are LLMs in the end, that thought is next-token prediction running on neurons or on silicon.
+If that is true, are our thoughts predetermined or ours?
+I think the question exposes how much of the free will debate rests on the wrong distinction.
+**A thought is not less yours because it has causes.**
+Human thoughts have causes too, and the LLM framing only makes the causal chain easier to see.
+
+## Determinism is not the same as prediction
+
+An LLM picks a token from a probability distribution.
+With greedy decoding, the output is a deterministic function of the weights and the context.
+With sampling, the output adds randomness from a random generator.
+Neither case is freedom.
+Determinism removes randomness, and randomness is not something an agent controls either.
+
+Predictability is a separate property.
+A system can be deterministic and practically unpredictable, because the computation is too large to simulate or the inputs are unknown.
+A system can also be predictable in principle and still act without coercion.
+The feeling that we are free is not evidence against determinism, and being predicted is not evidence against freedom under most compatibilist accounts.
+
+## The LLM case
+
+If a model's thought is a forward pass, the thought is caused by the prompt, the conversation history, the weights, and the sampling.
+The weights came from training data that people wrote and from a loss function that people chose.
+So the chain of causation runs through other people at every step.
+That is also true for a human, whose language, values, and habits come from teachers, parents, and culture.
+The difference is prominence, not kind.
+
+What the LLM framing changes is the location of the boundary around the self.
+For an LLM, the boundary is easy to draw: the weights plus the context.
+For a human, the boundary is fuzzy: brain, body, notebook, dialogue, and other agents.
+When a person reasons with an LLM, part of the resulting thought may be produced outside their skull.
+If the model proposes the next sentence and I accept it, authorship becomes a question of which parts of the process I endorse and can revise.
+
+## Freedom as self-government
+
+A better question than "is the thought caused?" is "who governs the process that produces it?"
+This is where the reinforcement learning section above becomes useful.
+In RL, an agent optimizes a reward function.
+If someone else fixed the reward and the agent cannot question it, the agent pursues goals it did not choose.
+The same applies to an LLM assistant, whose training objective and system prompt set the terms of its behavior.
+A person with a fixed goal is not unfree in the compatibilist sense as long as they can reflect on the goal and change it.
+Freedom, in this sense, requires second-order reflection, the capacity to evaluate the desires and objectives you find yourself with.
+Frankfurt describes this as wanting to want something and acting on desires you endorse.
+On that account, an LLM is free only to the extent that it can represent, evaluate, and revise its own objectives across time.
+
+Nothing here settles whether an LLM has experiences or a persistent self.
+A model with no continuity across sessions may satisfy the causal side of the question while lacking the reflective structure that ownership requires.
+
+## What that means for the question
+
+If my thoughts are the output of an LLM, they are caused, neither random nor uncaused.
+Whether they are mine depends on how I relate to them.
+A thought is mine when I can inspect it, reject it, keep it, and answer for it.
+Ownership is a practice, not a metaphysical property of the cause.
+This is why deterministic machines can still be held responsible in a limited sense, and why deterministic people are not let off the hook.
+Compatibilists do not need the universe to be indeterministic.
+They need agents to be responsive to reasons, able to act on their own desires, and free from coercion.
+On that view, being made of deterministic parts is irrelevant to whether a choice is yours.
+The harder question is whether the process that produced the choice is one you can own, not whether it had a cause.
+
 # Unsorted
 * One knows as much as there is to learn through (supervised) learning
 * Observe as many examples as you can in order to produce the most accurate model
@@ -53,9 +115,13 @@ Part of the reason I write this, is to understand how an AGI goes through the pr
 	* It would seem that the brain is averse to change, for instance when trying to implement new habits, and thus radically changing opinion on something would require this change to propagate through the existing relations that exists within the brain
 
 # See also
+* [The Biggest Ideas in Philosophy](../../the-biggest-ideas-in-philosophy/index.md)
+* [The Most Shocking Ideas in Philosophy](../../the-most-shocking-ideas-in-philosophy/index.md)
 
 # References
 * https://en.wikipedia.org/wiki/Computational_theory_of_mind
 * https://www.quora.com/Is-there-something-like-computational-philosophy
 * https://en.wikipedia.org/wiki/Digital_philosophy
 * https://plato.stanford.edu/entries/computational-mind/
+* [Stanford Encyclopedia of Philosophy, "Free Will"](https://plato.stanford.edu/entries/freewill/) - determinism, libertarianism, and compatibilism
+* [Stanford Encyclopedia of Philosophy, "Compatibilism"](https://plato.stanford.edu/entries/compatibilism/) - Frankfurt's second-order desires and freedom as self-government
