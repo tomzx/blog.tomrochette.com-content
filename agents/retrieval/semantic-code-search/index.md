@@ -1,7 +1,7 @@
 ---
 title: Semantic code search in coding tools
 created: 2026-08-24
-updated: 2026-12-28
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, code-retrieval, embeddings, rag, llm=glm-5.3-flash]
 readability: 3
@@ -83,6 +83,7 @@ The Devin and VS Code platform bets are the counterargument, and they may well w
 
 - 2026-12-20 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent and still state the tool does not store codebase embeddings, VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces and no dated heading, Continue's deprecated-provider and replacement guides and Devin's RAG context engine page and Aider's repo-map page unchanged); the material change is Cursor's docs page itself, which now brands the product Grok Build across navigation and prose with the search text intact, page dated November 23, 2026, flagged to the surfaces category where the Cursor note lives.
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
+- 2026-12-31 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
 
 ## See also
 
@@ -94,9 +95,9 @@ The Devin and VS Code platform bets are the counterargument, and they may well w
 
 ## References
 
-- https://cursor.com/docs/agent/tools/search - the retrieval docs (the former codebase-indexing path redirects here): Instant Grep, the Explore subagent, and the statement that Cursor does not store codebase embeddings for search (re-fetched 2026-12-28: the page still brands the product Grok Build across navigation and prose, with the Instant Grep, Explore, and no-stored-embeddings text unchanged; the old path 301s to this one)
-- https://code.visualstudio.com/docs/agents/reference/workspace-context - Copilot's search tool set, the GitHub, Azure DevOps, and external-ingest index sources; the tool table marks semantic search as requiring a workspace index and grep as working without one, the former "still provide great results" sentence no longer appears, and the other-workspaces path is external ingest, uploading workspace files to GitHub when policy permits (fetched 2026-12-09, re-fetched 2026-12-28; the dated heading the page carried through 2026-11-18 no longer appears in the page text)
-- https://docs.continue.dev/reference/deprecated-codebase - the deprecated local embeddings pipeline (transformers.js, hybrid retrieval, LLM reranking), re-verified unchanged 2026-12-28
-- https://docs.continue.dev/guides/codebase-documentation-awareness - the replacement model: agent tools, rules, and MCP servers (re-verified unchanged 2026-12-28)
-- https://docs.devin.ai/desktop/context-awareness/windsurf-overview - the RAG context engine and plan-gated indexing in Devin Desktop (re-verified unchanged 2026-12-28)
-- https://aider.chat/docs/repomap.html - graph-ranked repo maps as retrieval without embeddings (re-verified unchanged 2026-12-28)
+- https://cursor.com/docs/agent/tools/search - the retrieval docs (the former codebase-indexing path redirects here): Instant Grep, the Explore subagent, and the statement that Cursor does not store codebase embeddings for search (re-fetched 2026-12-31: the page still brands the product Grok Build across navigation and prose, with the Instant Grep, Explore, and no-stored-embeddings text unchanged; the old path 301s to this one)
+- https://code.visualstudio.com/docs/agents/reference/workspace-context - Copilot's search tool set, the GitHub, Azure DevOps, and external-ingest index sources; the tool table marks semantic search as requiring a workspace index and grep as working without one, the former "still provide great results" sentence no longer appears, and the other-workspaces path is external ingest, uploading workspace files to GitHub when policy permits (fetched 2026-12-09, re-fetched 2026-12-31; the dated heading the page carried through 2026-11-18 no longer appears in the page text)
+- https://docs.continue.dev/reference/deprecated-codebase - the deprecated local embeddings pipeline (transformers.js, hybrid retrieval, LLM reranking), re-verified unchanged 2026-12-31
+- https://docs.continue.dev/guides/codebase-documentation-awareness - the replacement model: agent tools, rules, and MCP servers (re-verified unchanged 2026-12-31)
+- https://docs.devin.ai/desktop/context-awareness/windsurf-overview - the RAG context engine and plan-gated indexing in Devin Desktop (re-verified unchanged 2026-12-31)
+- https://aider.chat/docs/repomap.html - graph-ranked repo maps as retrieval without embeddings (re-verified unchanged 2026-12-31)
