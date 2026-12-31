@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-12-27
+updated: 2026-12-31
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -23,7 +23,7 @@ Example projects ship for RAG chatbots, web search, deep research, orchestration
 
 ## Status
 
-Active: created 2024-06-03, 6,283 stars as of 2026-10-15, three releases on 2026-10-19 (v2.12.1, v2.13.0, and v2.13.1) followed by v2.14.0 on 2026-10-20, v2.15.0 on 2026-10-21, v2.16.0 on 2026-11-14, and v2.16.1 and v2.16.2 on 2026-11-17, v2.16.3 on 2026-12-20, and v2.17.0 on 2026-12-22, PyPI at 2.17.0, pushed 2026-12-22, as of 2026-12-23.
+Active: created 2024-06-03, 6,283 stars as of 2026-10-15, three releases on 2026-10-19 (v2.12.1, v2.13.0, and v2.13.1) followed by v2.14.0 on 2026-10-20, v2.15.0 on 2026-10-21, v2.16.0 on 2026-11-14, and v2.16.1 and v2.16.2 on 2026-11-17, v2.16.3 on 2026-12-20, and v2.17.0 on 2026-12-22, PyPI at 2.17.0, pushed 2026-12-31 (ten same-day commits: the docs-trained plugin skills checked on every pull request (#601), the Python 3.12 to 3.14 test matrix with refreshed locks (#599), every example running with its README command (#598), unknown-config and missing-model warnings (#596), component schemas on the class with shared types (#595), dict input acceptance (#594), and example, error-handling, and Instructor-mode fixes), as of 2026-12-31.
 The 2.11.0 release added an optional OpenInference instrumentor (`atomic-agents[observability]`) that emits AGENT and TOOL spans for Arize Phoenix, and 2.12.0 hardened the MCP surface (tool pagination, schema-reference resolution, error-result propagation) alongside new Firecrawl Search and FXMacroData tools.
 The 2026-10-19 train then un-pinned the foundation: 2.12.1 capped `mcp` below 2.0 so fresh installs can import the connector, 2.13.0 replaced the exact Instructor pin with `instructor>=1.17.0,<2` while documenting Instructor 1.17's changed `max_retries` counting (a value of 3 now permits three retries after the first attempt, so older budgets shrink by one), and 2.13.1 made two agent-config fields type-checker-friendly under Pyright and Pylance.
 The 2026-10-20/21 train rebuilt the observability layer: v2.14.0 activates the framework through the standard `opentelemetry-instrument` launcher with both OpenTelemetry and Phoenix discovery entry points, and v2.15.0 moved tracing onto `opentelemetry-api` alone, emitting OpenTelemetry GenAI semantic-convention spans that any OTLP backend reads (a plain collector, Grafana Tempo, Sentry, Datadog, Honeycomb, PostHog, Jaeger, Arize Phoenix, Langfuse), so Phoenix and the OpenInference packages are no longer required, with one `chat {model}` CLIENT span per Instructor attempt carrying per-attempt and total token usage, the responding model, attempt count, and validation errors as events.
@@ -94,6 +94,8 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-12-23 - Volatile re-verification at the v2.17.0 release (published 2026-12-22, PyPI the same day, the documentation site re-read at 2.17.0): the release ships the whole unreleased set the 2026-12-20 read held (the YouTube link handling and the FastAPI memory fixes) plus the 2026-12-22 batch - AtomicDecision, a decision-model component joining the framework's surface (#544), the Instructor floor raised to 1.18 with strict OpenAI JSON_SCHEMA documented and the `model_api_parameters={"strict": False}` escape hatch (#542), reasoning turned off for gpt-5.6-terra so agents work again (#545), and async clients accepted in AgentConfig (#546) - with the release commit #547 the newest on the default branch.
 - 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no release past v2.17.0): four commits join the unreleased set past the v2.17.0 release commit #547, the inline object-schema field fix (#340), the datetime elapsed-time and missing-clock-time-offset fixes (#550, #531), and the wikipedia failed-query reporting (#538), four unreleased past the release commit at this read; fetched and re-cited.
 - 2026-12-27 - Volatile re-verification after the pushed-date move to 2026-12-26 (no release past v2.17.0, PyPI re-read at 2.17.0): two commits join the unreleased set past the v2.17.0 release commit #547, untitled nested MCP objects named after their field (#558) and the Windows assembler's temporary clone deleted on failure (#553), six unreleased past the release commit at this read; fetched and re-cited.
+
+- 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-31 (no release past v2.17.0): ten same-day commits (docs-trained plugin skills checked on every pull request #601, the Python 3.12 to 3.14 test matrix with refreshed locks #599, every example running with its README command #598, component schemas on the class #595, and dict input acceptance #594 among them); pushed date moved to 2026-12-31.
 
 ## See also
 
