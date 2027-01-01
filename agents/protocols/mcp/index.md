@@ -1,7 +1,7 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, protocols, interoperability, agent-tools]
 readability: 3
@@ -107,6 +107,8 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - 2026-12-26 - Re-verification on the pushed signal: the default branch carried a 2026-12-25 evening wave (the draft schema accepting fractional numbers and null with missing examples added, #3687, beside working-group charter and leads updates #3662 and #3682, server-instructions and MRTR-retries docs #3689 and #3688, the Python client tutorial sync #3691, and AI-policy updates #3694 and #3695) and a 2026-12-26 morning wave (outdated guide and extension pages fixed #3696, the MCP Apps tutorial moved to the v2 SDK #3699, the charter template moved to its own file #3698), with the schema directory's newest dated folder still 2026-07-28 (GitHub contents API) and 2026-07-28 still the newest release
 - 2026-12-27 - Re-verification on the pushed signal: one documentation commit since the last pass, the TypeScript server tutorial synced with its example code (#3701, 2026-12-27), with no specification text changed, the schema directory's newest dated folder still 2026-07-28 (GitHub contents API), and 2026-07-28 still the newest release
 - 2026-12-29 - Re-verification on the pushed signal: documentation-only commits since the last pass (the TypeScript client tutorial synced with its example #3702, the changelog gaps fixed with the tool-call retry warning added #3697, Kody added to the extension support matrix #3704, the Java and Kotlin tutorial tabs reordered #3710, and the Ruby server tutorial synced with its example #3712, 2026-12-28 and 12-29), with no specification text changed (docs and dependency commits only) and 2026-07-28 still the newest release (releases re-read)
+
+- 2027-01-01 - Re-verification on the pushed signal: no default-branch commit since the 12-29 pass's Ruby-tutorial sync (#3712, 2026-12-29), the 2026-12-31 pushed_at moved by a side-branch push, the schema directory's newest dated folder still 2026-07-28 (GitHub contents API, with draft beside it), and 2026-07-28 still the newest release (releases re-read)
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: A2UI
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, generative-ui, frontend, google]
 readability: 3
@@ -24,7 +24,7 @@ Google created it and opened it on 2025-12-15, and the repository now lives in i
 ## Status
 
 **Active and adopted ahead of its spec maturity.**
-The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-30 and its newest default-branch commits the 2026-12-29 evening additions (the breaking web_core and Lit render of surface fallbacks for unresolved nodes #4041, the release-documentation update #5036, and the AnySDUI community renderer #4735) after the 2026-12-29 batch (the breaking web_core check of v1.0 catalogs read from JSON against the v1.0 common types #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix skipping dependencies already on npm #4972, and the docs and community-renderer additions) after the 2026-12-28 batch (the npm-security dependency-group bump #4974, the backported web_core formatter-cache fix #4397, and the ts_agent macros features #4541 and #4540), one year and fifteen days after launch (GitHub API, as of 2026-12-30).
+The repository shows about 16,690 stars and 1,328 forks (as of 2026-10-13) with a push on 2026-12-31 and its newest default-branch commits the 2026-12-31 SwiftUI fixes (slider ranges narrower than 0.001 kept valid #5044, half-sized outer gaps for spaceAround in Row and Column #5045, and m-prefixed icon names mapped to SF Symbols #5004) after the 2026-12-29 evening additions (the breaking web_core and Lit render of surface fallbacks for unresolved nodes #4041, the release-documentation update #5036, and the AnySDUI community renderer #4735) after the 2026-12-29 batch (the breaking web_core check of v1.0 catalogs read from JSON against the v1.0 common types #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix skipping dependencies already on npm #4972, and the docs and community-renderer additions) after the 2026-12-28 batch (the npm-security dependency-group bump #4974, the backported web_core formatter-cache fix #4397, and the ts_agent macros features #4541 and #4540), one year and seventeen days after launch (GitHub API, as of 2027-01-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2ui-project/a2ui&type=date&theme=dark&legend=top-left" />
@@ -129,6 +129,8 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - 2026-12-28 - Re-verification on the pushed signal: the default branch carried a 2026-12-28 batch unreleased (the npm-security dependency-group bump #4974 and the backported web_core formatter-cache fix #4397), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-28); the Status push sentence, the last train paragraph, and the PyPI, pub.dev, and npm reference lines moved with the re-reads
 - 2026-12-29 - Re-verification on the pushed signal: the default branch's 2026-12-28 batch grew past the last pass's fetch with the ts_agent macros features (ComponentBuilderNode with flattenComponentTree #4540, the macros themselves #4541) and carried a 2026-12-29 batch still unreleased (the breaking web_core v1.0-catalog JSON check #4349, the ts_agent macros conformance suite and macro documentation #4542, the publish_npm --trust-ci fix #4972, and the docs and community-renderer additions #4271, #4243, #4745, #4716, and #4894), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-29); the Status push sentence, the last train paragraph, and the PyPI, pub.dev, and npm reference lines moved with the re-reads
 - 2026-12-30 - Re-verification on the pushed signal: the default branch's 2026-12-29 batch grew past the last pass's fetch with the breaking web_core and Lit render of surface fallbacks for unresolved nodes (#4041), the release-documentation update (#5036), and the AnySDUI community renderer (#4735), with the tagged train unchanged at the 2026-12-22 four-registry wave on this pass's registry re-reads (PyPI a2ui-core 0.10.0, npm @a2ui/web_core 0.19.1, pub.dev a2ui_core 0.12.0, GitHub releases at cli-v0.8.0, re-read 2026-12-30); the Status push sentence and the PyPI, pub.dev, and npm reference lines moved with the re-reads
+
+- 2027-01-01 - Re-verification on the pushed signal: the default branch's 2026-12-31 SwiftUI fixes (#5044, #5045, #5004) past the last pass's 2026-12-29 evening batch, with the tagged train unchanged at the 2026-12-22 wave on this pass's releases re-read (cli-v0.8.0 still newest); the Status push sentence moved with the re-reads
 
 ## See also
 
