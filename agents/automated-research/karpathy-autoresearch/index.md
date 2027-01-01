@@ -1,7 +1,7 @@
 ---
 title: Karpathy Autoresearch
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, machine-learning, open-source]
 readability: 3
@@ -75,6 +75,7 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-25 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
+- 2027-01-01 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base still quiet since September 7); every cited URL re-fetched, all live.
 
 ## See also
 

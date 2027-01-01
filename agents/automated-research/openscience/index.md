@@ -1,7 +1,7 @@
 ---
 title: OpenScience
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-workbench, scientific-agents]
 readability: 3
@@ -48,6 +48,7 @@ v2.0.157 then shipped that stretch: published 14:42 UTC December 25 on commit 64
 The December 27 batch adds two unreleased commits past v2.0.157 (sandbox paths scoped to a single run through --sandbox-read, --sandbox-read-write, and --sandbox-hide, #1233, and recall searching and opening past sessions through one transcript, #1228); the open counts restated at 10 issues and pull requests by the repository API as of 2026-12-27 (1 issue and 9 pull requests by the search API, against 1 and 11 on December 26).
 The 2026-12-28 pushed_at carries no default-branch commit (main ends at the December 27 batch) and no push event for the move in the events feed, the branch-traffic reading; the open counts restated at 13 issues and pull requests by the repository API as of 2026-12-28 (3 issues and 10 pull requests by the search API, against 1 and 9 on December 27), with v2.0.157 still the latest release.
 The December 29-30 batch adds three unreleased commits past v2.0.157 (storage waiting for lock files Windows is still deleting, #1241, sidebar menus preserved and drafts renamed when session details arrive late, #1238, and skill install commands that name packages removed, #1234); the open counts restated at 13 issues and pull requests by the repository API as of 2026-12-30 (3 issues and 10 pull requests by the search API, unchanged from December 28), with v2.0.157 still the latest release.
+The December 30 evening through January 1 batch adds unreleased commits past v2.0.157 (the AI SDK 6 migration with its high-severity dependency advisories addressed, #1239, headless runs limited, messaged, and waited on, #1243, messages answered while a turn or shell command runs, #1245, the settings list fitting a low window again, #1246, crash-left sessions continued or closed, #1247, events kept that arrive before an older reply, #1249, five older faults repaired from the Windows tests, #1253, each /skill of a request tried once, #1254, and a skill folder saved for the open project, #1255); the open counts restated at 13 issues and pull requests by the repository API as of 2027-01-01 (2 issues and 11 pull requests by the search API, against 3 and 10 on December 30), with v2.0.157 still the latest release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=synthetic-sciences/openscience&type=date&theme=dark&legend=top-left" />
@@ -112,6 +113,7 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 - 2026-12-27 - Volatile re-verification: recorded the December 27 batch (per-run sandbox path flags #1233 and the one-transcript recall search #1228), both unreleased past v2.0.157, and the open counts restated (10 by the repository API, 1 issue and 9 pull requests by the search API, against 1 and 11 on December 26).
 - 2026-12-28 - Volatile re-verification: the 2026-12-28 pushed_at read as branch traffic with no commit and no push event behind it (main ends at the December 27 batch), and the open counts restated (13 by the repository API, 3 issues and 10 pull requests by the search API, against 1 and 9 on December 27), with v2.0.157 still the latest release.
 - 2026-12-30 - Volatile re-verification: recorded the December 29-30 batch (the Windows lock-file wait #1241, the sidebar-menu and draft-rename fix #1238, and the skill install-command removal #1234), all unreleased past v2.0.157, and the push date moved to December 30, with the open counts unchanged (13 by the repository API, 3 issues and 10 pull requests by the search API).
+- 2027-01-01 - Volatile re-verification: recorded the December 30 evening through January 1 batch (the AI SDK 6 migration #1239, the headless-run wait #1243, the mid-turn message fix #1245, and the settings, session, skill, and Windows-test fixes through #1255), all unreleased past v2.0.157, and the push date moved to January 1, with the open counts restated (13 by the repository API, 2 issues and 11 pull requests by the search API, against 3 and 10 on December 30).
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: AutoResearchClaw
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, agentic-llm, open-source, paper-generation]
 readability: 3
@@ -32,7 +32,7 @@ Dormant since August: 14,618 stars as of 2026-10-11, 1,711 forks, created 2026-0
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aiming-lab/AutoResearchClaw&type=date&legend=top-left" />
 </picture>
 
-**The repository has gone quiet while attention held: no commits in over eighteen weeks and no release in over seven months as of 2026-12-25, a Hacker News footprint of two stories at two and one points with zero comments, and the eight showcase papers are self-published, so the 14.6k stars currently measure attention the repository is no longer feeding.**
+**The repository has gone quiet while attention held: no commits in over nineteen weeks and no release in over seven months as of 2027-01-01, a Hacker News footprint of two stories at two and one points with zero comments, and the eight showcase papers are self-published, so the 14.6k stars currently measure attention the repository is no longer feeding.**
 
 ## Strengths
 
@@ -62,7 +62,7 @@ Costs are your own LLM API keys and compute (a Docker executor with GPU, MPS, or
 ## Bottom line
 
 **Recommended for studying how an autonomous pipeline can make citation fabrication and silent failure first-class problems, and for teams that want idea-to-paper runs with explicit human-oversight modes.**
-Not for anyone who needs an actively maintained tool (seventeen weeks without a commit) or independently verified benchmark claims.
+Not for anyone who needs an actively maintained tool (nineteen weeks without a commit) or independently verified benchmark claims.
 
 ## Changes
 
@@ -74,6 +74,7 @@ Not for anyone who needs an actively maintained tool (seventeen weeks without a 
 - 2026-12-09 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, and the two Hacker News stories still at two and one points with zero comments).
 - 2026-12-18 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, and the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over seventeen weeks without a commit and nearly seven months without a release, as of 2026-12-18).
 - 2026-12-25 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over eighteen weeks without a commit and over seven months without a release, as of 2026-12-25).
+- 2027-01-01 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over nineteen weeks without a commit and over seven months without a release, as of 2027-01-01).
 
 ## See also
 
