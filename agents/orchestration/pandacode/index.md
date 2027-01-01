@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -45,6 +45,8 @@ As of 2026-12-19 the train stands at v0.3.196 (2026-12-19), the v0.3.19x release
 As of 2026-12-20 the train stands at v0.3.198 (2026-12-20), the v0.3.19x releases having run past the v0.3.196 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v0.3.199 (2026-12-24) the train head past v0.3.198 (GitHub API).
 As of 2026-12-30 the train stands at v0.3.200 (2026-12-29) past v0.3.199 (2026-12-24), per the GitHub releases feed.
+As of 2027-01-01 the train stands at v0.3.200 (2026-12-29), the v0.3.19x releases having run past the v0.3.194 last recorded here, with the default branch pushed 2026-12-29 (GitHub API).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&legend=top-left" />

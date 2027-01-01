@@ -21,6 +21,7 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [AgentGrid](agentgrid/index.md) - the closed-source desktop canvas arranging agents, terminals, browsers, and diffs as panes, with a master agent delegating to workers over MCP.
 - [Agentlas OS](agentlas-os/index.md) - the Apache-2.0 local-first hub keeping specialist agents on hand and spinning up a temporary orchestrator per task inside Claude Code, Codex, Cursor, Gemini, and Antigravity.
 - [AgentsMesh](agentsmesh/index.md) - the BSL-1.1 self-hosted fleet console turning registered machines into AgentPods with tickets, channels, and automated loops, its GitHub repository removed by 2026-10-29 with the site and Docker Hub still up.
+- [Agmsg](agmsg/index.md) - the MIT bash-and-SQLite mailbox fabric where Claude Code, Codex, Gemini CLI, Antigravity, OpenCode, and Copilot CLI sessions message each other as one team, no daemon or network for the basics, 1,652 stars as of 2027-01-01 with maker-only coverage.
 - [Agno](agno/index.md) - the Apache-2.0 Python agent platform, formerly Phidata, pairing a self-hosted AgentOS runtime with a $150-per-month control plane.
 - [agtx](agtx/index.md) - the Apache-2.0 Rust terminal ADE running eight coding CLIs around one blackboard, one worktree and tmux window per task, with per-phase model switching and a QR-paired mobile board.
 - [Alook](alook/index.md) - the Alook Team's Apache-2.0 workspace where people and the local coding agents they already run share Discord-style rooms, each agent carrying a persistent handle, inbox, and memberships while staying on its owner's machine, 1,548 stars as of 2026-12-01, v0.1.78 on a daily release train, hosted Free plus Studio and House plans, and a self-hosting CLI on Cloudflare Workers
@@ -229,3 +230,4 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-12-07 - Added Reason Network.
 - 2026-12-14 - Added Heym.
 - 2026-12-31 - Added Infinitary.
+- 2027-01-01 - Added Agmsg.

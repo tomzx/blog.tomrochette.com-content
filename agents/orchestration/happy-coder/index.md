@@ -1,7 +1,7 @@
 ---
 title: Happy Coder
 created: 2026-09-06
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile, claude-code, codex]
 readability: 3
@@ -26,6 +26,8 @@ Active and second only to cmux among maintained session-multiplexing tools on st
 As of 2026-12-17 the stable line stands at cli-1.2.8 (2026-12-07) past cli-1.2.6-beta.0 and cli-1.2.6-beta.1 (both 2026-10-09), with main pushed 2026-12-17, per the GitHub releases feed and the GitHub API.
 As of 2026-12-20 main pushed 2026-12-20 with cli-1.2.8 (2026-12-07) still the stable head (GitHub API), per the GitHub releases feed.
 As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new release on the train the note follows, and main's unreleased batch reads: Android Pipelines moved into a feature plugin installable from the Plugins page, feature plugins grouped under Features (GitHub API).
+
+As of 2027-01-01 the stable line stands at cli-1.2.10 (2026-12-27) past cli-1.2.10-beta.0 (2026-12-24), with main pushed 2027-01-01 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=slopus/happy&type=date&theme=dark&legend=top-left" />

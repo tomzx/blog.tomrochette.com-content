@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -40,6 +40,8 @@ As of 2026-12-23 the train stands at v0.0.192 (2026-12-22) past v0.0.191, per th
 As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.0.195 (2026-12-25) the train head past v0.0.192 (GitHub API).
 As of 2026-12-26 the release head reads v0.1.0 (2026-12-26), the first cut past the v0.0.x pre-1.0 train (GitHub API).
 As of 2026-12-30 the train stands at v0.1.1 (2026-12-29), the line having crossed into v0.1 through v0.1.0 (2026-12-26) and the v0.0.192 through v0.0.195 patches (2026-12-22 to 2026-12-25) past the v0.0.186 recorded here, per the GitHub releases feed.
+As of 2027-01-01 the train stands at v0.1.2 (2026-12-31) past v0.1.1 (2026-12-29), with the default branch pushed 2026-12-31 (GitHub API).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&legend=top-left" />

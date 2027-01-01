@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2026-12-26
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -33,6 +33,8 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new stable
 As of 2026-12-19 v2.3.10 has shipped stable (2026-12-18) with the canary train riding to v2.3.11-canary.1 (2026-12-18) and the default branch pushed 2026-12-19, per the GitHub releases feed and the GitHub API.
 As of 2026-12-20 v2.3.11 has shipped stable (2026-12-20) past v2.3.10, the canary line riding, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
 As of 2026-12-22 v2.3.11 (2026-12-20) is still the newest stable with the canary train riding to v2.3.12-canary.3 (2026-12-22), per the GitHub releases feed.
+
+As of 2027-01-01 v2.3.12 (2026-12-26) is still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31) and the default branch pushed 2027-01-01 (GitHub API).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&theme=dark&legend=top-left" />
@@ -67,6 +69,7 @@ As of 2026-12-26 the stable head reads v2.3.12 (2026-12-26) past v2.3.11 (2026-1
 The cloud plans no longer carry fixed monthly credit allowances, though model usage is still metered in credits (lobehub.com pricing, as of 2026-11-24): Free at $0 with standard models, about 50 agent tasks a month, 15 MB of file storage, and 100 vector entries; Plus at $20 a month or $18 yearly ($216 a year) behind the standard five-hour limit, with ultra models, 2 GB of file storage, and 10,000 vector entries; Pro at $100 a month or $90 yearly ($1,080 a year) at five times the Plus limits with 50,000 vector entries; Enterprise Edition (private deployment, a self-hosted provider, private models) on contact; the Basic tier is no longer on the pricing page as of 2026-11-29, and a Black Friday promotion sells yearly terms two-for-one (Plus $216 covering two years, effective $9 a month; Pro $1,080 covering two years, effective $45 a month), ending about 2026-12-01 (lobehub.com pricing, as of 2026-11-29).
 Yearly billing saves 10 percent, against the 20 percent the earlier credit plans carried, and every plan pays $0.01 per agent task.
 Re-read rendered 2026-12-18 (the page answers scripted fetches with HTTP 402, so a browser client read it): Free $0, Plus $18 a month billed $216 yearly, and Pro $90 a month billed $1,080 yearly, the yearly view of the recorded monthly tiers, the Black Friday two-for-one promo gone with yearly terms covering one year again, and Basic still absent.
+Re-read rendered 2027-01-01 (scripted second-client fetch): the plan cards, read with the Yearly toggle active, bill Plus $18, Pro $90, and Max $180 monthly ($216, $1,080, and $2,160 a year), while the comparison table carries the monthly readings Plus $20, Pro $100, and Max $200; Basic is still absent, with Enterprise Edition and a LobeBase model API sitting beside the plans.
 Self-hosting is free to run against your own provider keys, with private-model and custom integration options behind a contact link.
 
 ## Price history
@@ -77,6 +80,7 @@ Self-hosting is free to run against your own provider keys, with private-model a
 | 2026-11-24 | Free, Basic, Plus, Pro, Enterprise Edition | the credit plans restructured: Starter, Premium, and Ultimate replaced by Basic $10 a month (yearly $9, $108 a year), Plus $20 ($18, $216), and Pro ($90, $1,080); credit allowances replaced by run and limit quotas (Free about 50 agent tasks a month, Basic 1,000 runs with no model usage); the yearly saving cut from 20 to 10 percent | https://lobehub.com/pricing |
 | 2026-11-29 | Basic, Plus, Pro | Basic no longer on the pricing page; Plus and Pro yearly prices unchanged ($216 and $1,080 a year); Black Friday two-for-one promo on yearly terms (Plus $216 for two years, Pro $1,080 for two years), ending about 2026-12-01 | https://lobehub.com/pricing |
 | 2026-12-18 | Plus, Pro | the Black Friday two-for-one promo ended; yearly terms cover one year again at Plus $216 and Pro $1,080 (10 percent off the $20 and $100 monthly) | https://lobehub.com/pricing |
+| 2027-01-01 | Max | First observed: Max $200 a month ($180 monthly billed yearly, $2,160 a year) at ten times the Plus quotas; Free, Plus, and Pro unchanged from the 2026-12-18 reading | https://lobehub.com/pricing |
 
 ## Compared to
 
@@ -113,6 +117,8 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-22 - Volatile refresh: recorded the canary train at v2.3.12-canary.3 (2026-12-22), v2.3.11 still the newest stable.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v2.3.12 (2026-12-26) as the stable head past v2.3.11 (2026-12-20) with the push refreshed to 2026-12-26 (GitHub API).
+
+- 2027-01-01 - Volatile refresh: v2.3.12 (2026-12-26) still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31), and the pricing re-read first-observed the Max tier ($200 monthly, $180 billed yearly) beside unchanged Free, Plus, and Pro readings.
 
 ## See also
 
