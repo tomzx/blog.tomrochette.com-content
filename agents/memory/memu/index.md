@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -34,7 +34,7 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
 
-14,546 stars with the repository pushed 2026-12-26, created 2025-07-29, as of 2026-11-29 (GitHub API, push date re-checked 2026-12-26).
+14,546 stars with the repository pushed 2026-12-31, created 2025-07-29, as of 2026-11-29 (GitHub API, push date re-checked 2027-01-01).
 The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
 Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
 The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
@@ -133,6 +133,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-28 - Volatile re-verification: no release after memu-cli-v0.11.0b4 (PyPI memu-cli re-verified at 0.10.0); the pending work extended (December 26 and 28: the pi timestamp-recall fix #982, the VitePress docs CI with gh-pages publication and memu.pro links #991, #990, and hosts configuring and inspecting endpoints before init #995), 125 commits past the memu-cli-v0.10.0 tag; the push date re-check refreshed to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after memu-cli-v0.11.0b4; the pending work extended to 129 commits past the memu-cli-v0.10.0 tag (December 29: the README linking directly to the host setup guides #1001); the push date re-check refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: recorded memu-cli-v0.11.0 (December 30, the final 0.11.0 object published after the December 29 pass read the train at memu-cli-v0.11.0b4, the lead moved) with PyPI's latest moving to 0.11.0: Hermes OS scheduling unified with self-session skipping (#619), Cursor bridging-session skips (#622), the install report's verbatim welcome template (#600), and dependency vulnerability remediation (#634); 3 commits sit past the new tag (the 0.11.0 release-notes docs #1004, the PyPI draft staging fix #1005, and piped payloads read as UTF-8 #980); the push date re-check refreshed to 2026-12-30.
+- 2027-01-01 - Volatile re-verification: recorded memu-cli-v0.11.1b1 (December 30, published after the December 30 pass recorded the 0.11.0 final, a beta cut past the final); the batch past the memu-cli-v0.11.0 tag is 3 commits (December 30: the 0.11.0 release notes on the docs site, the memu-cli draft staged before its PyPI publish, and piped payloads read as UTF-8 #980), with PyPI's memu-cli still at 0.11.0; the push date refreshed to 2026-12-31.
 
 ## See also
 

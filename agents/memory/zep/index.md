@@ -1,7 +1,7 @@
 ---
 title: Zep
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, knowledge-graphs]
 readability: 3
@@ -58,7 +58,7 @@ I found no announced venture funding, which is itself a signal: it is bootstrapp
 Free: 10,000 credits per month, no rollover.
 Flex $104/month billed annually ($125 monthly) with 50,000 credits; Flex Plus $312/month annually ($375 monthly) with 200,000; Enterprise custom, as of 2026-11-22 (the pricing page leads with monthly billing behind a Save-17-percent annual toggle).
 A credit covers one episode up to 350 bytes; retrieval, storage, and users are unmetered.
-Zep Agent Skills, the skill library the repository's examples serve, is free on every plan until January 4, 2027, after which it becomes a plan feature.
+Zep Agent Skills, the skill library the repository's examples serve, read as free on every plan until January 4, 2027 on the 2026-11-22 page; the page fetched 2027-01-01 lists Agent Skills as included on Flex and Flex Plus outright (600 and 1,000 requests per minute), the free-until notice no longer visible before its recorded date, with the paid plans' credit rollover now stated (Flex 30 days, Flex Plus 60 days; the free plan's credits still do not roll over).
 
 ## Price history
 
@@ -91,11 +91,11 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 - 2026-11-19 - Volatile re-verification: the default branch's 2026-11-17 movement is the zep-ingest JSONL line-split fix, shipped with the zep-ingest-v0.4.1 release the same day (Go and certifi updated to distrust the eMudhra intermediates, and a PydanticAI banking Agent Skills example added); Graphiti stays active on its default branch with a 2026-11-17 release-job commit.
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched live (the product site, the pricing page through its trailing-slash redirect, Graphiti and Zep repositories, the paper, both blog posts through their blog.getzep.com to www.getzep.com/blog redirects), the pricing ladder re-verified unchanged on the fetched text (Flex $125 monthly with the Save-17-percent annual toggle matching the recorded $104, Flex Plus $375, overage $25 per 10,000 and $75 per 40,000 credits, free tier 10,000 credits with no rollover), and the pricing page's Agent Skills fact recorded (free on every plan until January 4, 2027); Graphiti stays active (pushed 2026-11-20) with the star figure at its 2026-10-16 baseline.
 - 2026-12-05 - Volatile re-verification: the Status now carries the 2026-11-17 zep-ingest-v0.4.1 record its 2026-11-19 bullet logged, with no release and no default-branch commit after it (the pushed_at movement to 2026-12-04 is side branches).
-
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper, the chart endpoints), no facts changed (the repository still pushed 2026-12-04 with no push movement since the 2026-12-05 check, and zep-ingest-v0.4.1 (2026-11-17) still the newest release object).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the zep repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read unchanged on the fetched text: monthly $125/$375 behind the Save-17-percent annual toggle with the 10,000/50,000/200,000 credit quotas and the 350-byte episode unit standing); the stray blank line the 2026-12-12 append left inside Changes collapsed.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the zep repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper), the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read unchanged on the fetched text (Flex $125 and Flex Plus $375 monthly, the 10,000/50,000/200,000 credit quotas, the $25 and $75 overage rates, free credits without rollover); recorded the page's copy move: Agent Skills listed as included on both self-serve plans with rate limits and the free-until-January-4 notice gone, paid-plan credit rollover (30 and 60 days) now stated.
 
 ## See also
 

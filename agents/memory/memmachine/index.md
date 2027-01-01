@@ -106,7 +106,6 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-26 - Volatile re-verification: no release after v0.4.0; the pending batch extended (December 23-to-24: the SQLite store fixes continuing with row ids never reused in SQLiteVectorStore #1469, a Qdrant datetime property stored as its UTC instant #2136, and partition name limits shared without private imports #2122); the push date refreshed to 2026-12-24.
 - 2026-12-29 - Volatile re-verification: no release after v0.4.0; the pending batch stands at 52 commits past the tag (December 28-to-29: the unused SQL lease-lock service removed #2151); the push date refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 52 to 53 commits past the tag (December 29: the short-term memory implementation removed #2125, now the batch's newest commit); the push date refreshed to 2026-12-30.
-
 - 2026-12-31 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 53 to 56 commits past the tag (December 30-to-31: the duplicate-UUID upsert refusal #2160, the dead integrations and OpenClaw plugin removed #2165, and the design-doc corrections); the push date refreshed to 2026-12-31.
 
 ## See also

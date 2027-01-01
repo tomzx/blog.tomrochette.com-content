@@ -1,7 +1,7 @@
 ---
 title: MemOS
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -107,6 +107,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2026-12-28 - Volatile re-verification: no release after v2.0.36 and the plugin train still tops at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits and the pushed_at movement to 2026-12-28 sits outside the default branch; no facts changed.
 - 2026-12-29 - Volatile re-verification: no release after v2.0.36 and the plugin train still tops at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-29 sits outside the default branch; no facts changed.
 - 2026-12-30 - Volatile re-verification: no release after v2.0.36 and the plugin train still topping at memos-local-plugin-v2.0.22; the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-30 sits outside the default branch; no facts changed.
+- 2027-01-01 - Volatile re-verification: no release after v2.0.36 and the plugin train still topping at memos-local-plugin-v2.0.22 (2026-12-19, re-read on the releases list); the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-31 sits outside the default branch; no facts changed.
 
 ## See also
 

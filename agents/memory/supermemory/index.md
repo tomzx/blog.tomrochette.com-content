@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -25,7 +25,7 @@ The company describes itself as a research lab; the repository began under found
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2026-12-27, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
+About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2027-01-01, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
 
 The default branch moved on (December 8 to 17, unreleased, server-v0.0.9 still the latest release): the December 6-to-8 batch recorded in Changes plus namespace create-and-rename docs with a clearer MCP error, an MCP re-sign-in asked when the user left the token's organization, the openai-python streaming fix shipped in 1.2.1 capturing only the primary streamed choice, and @supermemory/tools supporting OpenAI SDK 5, 6, and 7, plus the December 12-to-13 additions (livekit profile requests skipped in query mode, the billing docs noting top-ups are for paid plans only, and CI run on Peak with its deploy jobs).
 The default branch moved on again (December 15 to 16, unreleased, server-v0.0.9 still the latest release): v3 and v4 routes blocked for new organizations (#2006), the claude-memory skill's rename and str_replace aligned with Anthropic docs and rename destinations failing closed when a lookup is inconclusive, 404ing docs pages redirected (#2010), and @supermemory/tools shipping 3.3.1 and 3.3.2 with OpenAI parse, stream, and runTools calls running through memory (#2013).
@@ -127,8 +127,8 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-27 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 106 to 109 commits past the tag (December 26-to-27: the AI SDK persistence-guide link #1982, the Python agent-framework integration keeping the prompt cache with recall capped at 3 seconds and the reply saved, and prior assistant replies kept in memory uploads #2007), with the #2052 addition landed in the Status paragraph its Changes record had left out; the push date refreshed to 2026-12-27.
 - 2026-12-29 - Volatile re-verification: no release after server-v0.0.9; the pending batch stays at 109 commits past the tag and the pushed_at movement to 2026-12-28 sits outside the release branch; no facts changed.
 - 2026-12-30 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 109 to 112 commits past the tag (December 29-to-30: the MCP server answering right away when rate limited #2059, the v3 and v4 docs marked unmaintained with the banner dropped #2040, and a VoltAgent docs typo #2058); the push date refreshed to 2026-12-30.
-
 - 2026-12-31 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 112 to 117 commits past the tag (December 30-to-31: the MCP server searching every space with both namespace spellings #2063, forget_memory naming the latest memory ID #2048, and the v4/v5 logging docs #2065); the push date refreshed to 2026-12-31.
+- 2027-01-01 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 117 to 118 commits past the tag (January 1: the namespace metadata key limit documented #2071); the push date refreshed to 2027-01-01.
 
 ## See also
 

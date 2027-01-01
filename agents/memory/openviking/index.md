@@ -1,7 +1,7 @@
 ---
 title: OpenViking
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, context-database, file-based, open-source]
 readability: 3
@@ -26,7 +26,7 @@ The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines 
 ## Status
 
 **Active and large, with adoption that outruns its discussion footprint even more than this category's usual pattern.**
-40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2026-12-28, stars as of 2026-11-29 (GitHub API, push date re-checked 2026-12-28).
+40,037 stars as of 2026-10-28 (GitHub API), created 2026-01-05, with the repository pushed 2027-01-01, stars as of 2026-11-29 (GitHub API, push date re-checked 2027-01-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=volcengine/OpenViking&type=date&theme=dark&legend=top-left" />
@@ -157,8 +157,8 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2026-12-28 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 28 to 41 commits past the tag (December 28: the metadata vector-index description isolation #9794, the Windows encoding and file-handle batch #10045, portable session IDs for explicit commits #9580, fresh-config-only SQLite meta-storage #9898, and the unused mount and FUSE demo code removal #10044 among them); the push date refreshed to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 41 to 57 commits past the tag (December 29: the scoped-resource read pruning redundant storage roots #10105); the push date refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 57 to 77 commits past the tag (December 29-to-30: resource import token usage persisted #10094, pathlock async release binding #10182, single-file wait=true writes back on the queue task #10189, the startup readiness print and exit code #10187, L1 overview links resolved and copied #10188, --with-dependencies installs #10157, the image abstract compile #10183, and the semantic relative-link navigation #10139); the push date refreshed to 2026-12-30.
-
 - 2026-12-31 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 77 to 104 commits past the tag (December 30-to-31: compile worker guidance after invalid tool reads #10033, the legacy KVFS, SQLFS, and MemFS backends removed from ragfs #10241, and the studio's new-user key handover #10113); the push date refreshed to 2026-12-31.
+- 2027-01-01 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 104 to 119 commits past the tag (December 31 to January 1: the docs navbar and theme work with the AGPLv3 license link #10284 and the CI skipping UI tests on docs deploys #10287 at its head); the push date refreshed to 2027-01-01.
 
 ## See also
 

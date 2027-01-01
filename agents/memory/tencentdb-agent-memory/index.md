@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -26,7 +26,8 @@ Published by Tencent (the repository moved from the Tencent org to TencentCloud)
 ## Status
 
 **Large and fast-rising, with a license detector footnote.**
-29,264 stars and 2,852 forks, created 2026-04-07, pushed 2026-12-31 (side branches; the `feat/server_team` default branch moving again past the recorded wiki-import and SKILL.md batch, 26 commits past the v2.0.4 tag), with the branch's movement since the 2026-12-02 verification a README translation, dead-link docs cleanup, local-time ISO 8601 logger timestamps, a copyable Pi setup and API endpoint, same-name skill replacement with confirmation on import, and panel fixes around team asset listing, stale team requests, cascade deletion with SkillCore disabled, per-resource saving state, and keyboard-operable Chat_Memory L2 row controls, as of 2026-12-12 (GitHub API); the branch has begun carrying panel and skill feature work past the scheduled count refreshes, keeping the in-development team-server signal (or a branch-management slip).
+29,264 stars and 2,852 forks, created 2026-04-07, pushed 2027-01-01 (side branches; the `feat/server_team` default branch moving again past the recorded wiki-import and SKILL.md batch, 26 commits past the v2.0.4 tag), with the branch's movement since the 2026-12-02 verification a README translation, dead-link docs cleanup, local-time ISO 8601 logger timestamps, a copyable Pi setup and API endpoint, same-name skill replacement with confirmation on import, and panel fixes around team asset listing, stale team requests, cascade deletion with SkillCore disabled, per-resource saving state, and keyboard-operable Chat_Memory L2 row controls, as of 2026-12-12 (GitHub API); the branch has begun carrying panel and skill feature work past the scheduled count refreshes, keeping the in-development team-server signal (or a branch-management slip).
+- 2027-01-01 - Volatile re-verification: no release after v2.0.4; the batch past the tag stands at 26 commits (newest December 30) and the pushed_at movement to 2027-01-01 sits outside the default branch; no facts changed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&theme=dark&legend=top-left" />
@@ -105,7 +106,6 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-28 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded wiki-import and SKILL.md batch (22 commits past the tag) and the pushed_at movement to 2026-12-28 sits outside it; no facts changed.
 - 2026-12-29 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch shows no commit past the recorded wiki-import and SKILL.md batch (22 commits past the tag) and the pushed_at movement to 2026-12-29 sits outside it; no facts changed.
 - 2026-12-30 - Volatile re-verification: no release after v2.0.4; the batch past the tag stands at 22 commits (newest December 24) and the pushed_at movement to 2026-12-30 sits outside the default branch; no facts changed.
-
 - 2026-12-31 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch moved past the recorded batch to 26 commits past the tag (December 30-to-31: the ChatMemoryPanel toolbar refresh button #2120, hierarchical Wiki Pages tree navigation with link resolution #2121, and the knowledge package entrypoints aligned with the tsdown .mjs output #2198); the push date refreshed to 2026-12-31.
 
 ## See also

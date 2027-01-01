@@ -1,7 +1,7 @@
 ---
 title: PLUR
 created: 2026-10-14
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, mcp, local-first, open-source]
 readability: 3
@@ -105,6 +105,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2026-12-23 - Volatile re-verification: no release after v0.25.1 and no commit past the tag (the pushed_at movement to 2026-12-23 sits outside the default branch, whose newest commit stays the December 13 merge of #2058); no facts changed.
 - 2026-12-26 - Volatile re-verification: no release after v0.25.1; recorded the 0.26.0 train reaching the default branch (68 commits past the tag, merged from the development line after the December 23 pass read no commit past it: learn completeness feedback, strict mode, and zero-drift CLI/MCP parity #2091 with its pre-release audit fixes #2107, the /packs install and global-scope gate fixes #2070 and #2092, graph anonymisation #2083, audit and meta-tool answers bounded under 64 KB #2100 and #2102, and the PGLite index closed on CLI exit #2085); the push date refreshed to 2026-12-24.
 - 2026-12-29 - Volatile re-verification: recorded v0.26.0 (December 28, published after the December 26 pass read the 0.26.0 train in flight, the lead moved, zero commits past the tag): the lean core, four first-party extensions, multi-harness `plur audit`, isolated pack projections, and Engram Format v2.1, with five MCP tools renamed to noun-first family names under deprecation aliases through 0.26 (#1893, #1895); the push date refreshed to 2026-12-28.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the repository, README, the engram spec, the benchmark page, plur-bench, npm, the awesome-claude-code listing); no release after v0.26.0 with zero commits past the tag (the pushed_at movement to 2026-12-31 sits outside the default branch), npm in sync at 0.26.0 (2026-12-28), and plur.ai/pricing still answering 404.
 
 ## See also
 

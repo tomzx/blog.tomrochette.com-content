@@ -122,7 +122,6 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-28 - Volatile re-verification: recorded the plugin train's mcp-v0.2.1 (December 28, the standalone EverOS MCP server patch cut shipping the recorded MCP items with pending-flush recovery cleared after confirmed session deletion #892 and personal saves requiring a user message #782, #845, #781, PyPI in sync at 0.2.1); no product release after v1.8.0, the pending batch extended to 147 commits past the tag (December 27: #892); the push date refreshed to 2026-12-28.
 - 2026-12-29 - Volatile re-verification: no release object after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch grew from 147 to 151 commits past the tag (December 29: docs and MCP-registry listing commits #913, #914, #917); the push date refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch extended from 151 to 152 commits past the tag (December 29: heavy core checks routed by changed paths in CI #918); the push date refreshed to 2026-12-30.
-
 - 2026-12-31 - Volatile re-verification: no release after mcp-v0.2.1 and no product release after v1.8.0; the pending batch extended from 152 to 153 commits past the tag (December 30-to-31: the MCP Registry listing everos-mcp 0.2.1 #914 and the README slimming with the SDK quickstart folded in #919); the push date refreshed to 2026-12-31.
 
 ## See also

@@ -85,7 +85,6 @@ Not for production teams needing releases, support, or independently validated b
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (the repository, its raw LICENSE and README, both docs sites, the awesome-list source, the chart endpoints), no facts changed (the repository still pushed 2026-12-02 with the default branch quiet, and still no tagged release).
 - 2026-12-26 - Volatile re-verification: the pushed_at movement to 2026-12-24 resolved to further side-branch pushes with the default branch still quiet since 2026-10-15 (zero commits since the 2026-12-22 check) and no tagged release; the push date refreshed.
 - 2026-12-29 - Volatile re-verification: the pushed_at movement to 2026-12-29 resolved again to side-branch pushes with the default branch still quiet since 2026-10-15 (zero commits since the 2026-12-26 check) and no tagged release; no facts changed.
-
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, LICENSE, and the chart endpoints), no facts changed (no tagged release, the default branch quiet, the pushed_at movement to 2026-12-29 already recorded); the push date re-check refreshed to 2026-12-29.
 
 ## See also

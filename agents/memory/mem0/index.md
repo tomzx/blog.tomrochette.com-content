@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -106,6 +106,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page whose figures still do not surface to a plain fetch, the TechCrunch funding piece, the Zep critical piece, the DolphinBench repository and site, and the HN items), no facts changed (no release after v2.2.1 and ts-v3.3.1, the pushed_at still 2026-12-16 with no default-branch commit after #8333, and the ladder standing as of its 2026-11-29 structured-data read).
 - 2026-12-26 - The pricing page's JSON-LD offers surfaced again on a plain fetch (they had not since the 2026-11-29 read): Hobby $0, Starter $19, Pro $249, and an Enterprise offer with no price, the ladder unchanged, so the no-change record now stands on a fresh structured-data read.
 - 2026-12-29 - Rotation re-verification re-read the pricing page and found the self-serve ladder gone from the rendered plans: the page now sells Free and Custom only, the $19 Starter and $249 Pro legacy plans no longer appear at all, and the free plan's past-limit behavior reads usage-based billing with a self-set monthly cap instead of the erroring record; Pricing rewritten, a Price history row appended, and the matrix pricing cell moved with it.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page re-read with the rendered Free and Custom plans standing exactly as the 2026-12-29 record, the pricing FAQ's BYOK figures unchanged, the TechCrunch piece, the DolphinBench repository and site, the HN items); no release after v2.2.1 and ts-v3.3.1 and no default-branch commit after the recorded December 16 pair (the pushed_at movement to 2026-12-30 sits outside the default branch).
 
 ## See also
 
