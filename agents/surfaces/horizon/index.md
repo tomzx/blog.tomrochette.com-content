@@ -1,7 +1,7 @@
 ---
 title: Horizon
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, agent-hosts, rust]
 readability: 3
@@ -22,7 +22,7 @@ It is written in Rust (edition 2024) on eframe/egui with wgpu rendering over ala
 ## Status
 
 **Horizon is active and small: 726 stars and 32 forks as of 2026-12-05, nine releases since March 2026, and one 84-point Show HN thread, while its newest release is more than four months behind its default branch.**
-Created 2026-03-15, pushed 2026-12-30, and 13 open issues by the search API as of 2026-12-15 (the repository endpoint agreeing this read), and 6 contributors as of 2026-12-05.
+Created 2026-03-15, pushed January 1, 2027, and 9 open issues by the search API as of 2027-01-01 (the repository endpoint reading 14 with pull requests included), and 6 contributors as of 2026-12-05.
 Nine releases run from v0.1.1 (March 21, 2026) through v0.2.0 (March 23) to v0.2.7 (August 2, 2026), which added Pi agent panels, minimap navigation, and opt-in local speech-to-text dictation for source builds.
 The README says it plainly: v0.2.7 predates browser panels, Device panels, Device Sync, and casting, and until the next release you build from source to get them.
 On Hacker News the self-submitted Show HN of 2026-03-17 read 84 points and 32 descendants as of 2026-12-05, with 16 top-level comments and 32 in the tree, 22 distinct commenters besides the submitter, and no top-level comment from the submitter.
@@ -84,6 +84,8 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.2.7 (August 2), main still taking commits daily.
 
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the one-canvas pitch, the agent panels, and the Linux and macOS platform notes standing, the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the repository pushed December 30, 2026 (MIT, not archived).
+
+- 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the open-issue count re-read at 9 by the search API.
 
 ## See also
 

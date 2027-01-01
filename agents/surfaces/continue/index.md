@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2026-12-28
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -90,6 +90,8 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 20, 2026 with the read-only acquisition notice and the Apache-2.0 license field standing, no release above the June 2026 tags.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the acquisition notice stands with its title reading "Continue (acquired by Cursor)", the read-only README notice and the Apache-2.0 license field stand with pushed_at reading December 28, 2026 (metadata pushes continuing, not archived, the default branch's latest commit still 2026-07-21), the frozen docs and the Ollama guide stand, both threads re-read at 13 and 4 points, no release above the June 2026 tags, and the marketplace counter refreshed to 4,760,565 installs.
+
+- 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (metadata pushes continuing, not archived), the release tags unchanged.
 
 ## See also
 

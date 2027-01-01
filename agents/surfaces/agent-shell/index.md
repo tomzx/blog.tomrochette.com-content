@@ -1,7 +1,7 @@
 ---
 title: agent-shell
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, emacs, agent-hosts, acp]
 readability: 3
@@ -15,17 +15,17 @@ agent-shell is Álvaro Ramírez's GPL-3.0 Emacs package that runs Claude Code, G
 ## What it is
 
 agent-shell brings the agents to Emacs with its buffers and bindings and no terminal emulation, and talks to each one over ACP through the author's acp.el package, on top of shell-maker and comint.
-It works with 27 agents as of 2026-12-28, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, and Qwen Code, plus any other agent that speaks ACP.
+It works with 30 agents as of 2027-01-01, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, Qwen Code, Qoder CLI, Codebuddy, and Command Code, plus any other agent that speaks ACP.
 Some agents carry ACP built in (Gemini CLI) and others need an adapter package (claude-code-acp for Claude Code, codex-acp for Codex), and the README's FAQ states that agents without ACP are out of scope.
 Sessions live in a comint shell or in a viewport for paging through earlier interactions, with thought, tool call, and activity sections that fold, a prompt history, and a traffic viewer for the ACP exchange.
 MCP servers can be declared once in `agent-shell-mcp-servers` so the configuration is not repeated for every agent.
 An experimental mode runs agents in devcontainers or Docker containers.
-It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.12 with Emacs 29.1 as the minimum, read December 30, 2026 above the 1.1.8 recorded December 28.
+It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.21 with Emacs 29.1 as the minimum, read January 1, 2027 above the 1.1.12 recorded December 30.
 
 ## Status
 
 **agent-shell is active and independently covered, but it ships no GitHub releases: 2,133 stars and 275 forks as of 2026-12-05, a 233-point third-party launch thread, and MELPA as the only versioned channel.**
-Created 2025-09-09, pushed 2026-12-29, and 15 open issues as of 2026-12-15, with at least 100 contributors (the API's page cap) as of 2026-12-05.
+Created 2025-09-09, pushed December 31, 2026, and 13 open issues and pull requests by the repository endpoint as of 2027-01-01, with at least 100 contributors (the API's page cap) as of 2026-12-05.
 The repository has no GitHub releases; the version lives in the package header and in the author's dated update posts, the latest being the 0.98 updates of November 20, 2026.
 On Hacker News a third-party thread of 2025-10-12 linking the launch post read 233 points and 46 descendants, a second third-party submission of 2026-01-29 read 37 points and 6 descendants, the author's own update posts read 62, 33, 28, 24, and 6 points, and a 4-point submission of the 0.98 updates came from another account, all as of 2026-12-05.
 
@@ -87,6 +87,8 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-28 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.8 above the recorded 1.1.5, the README roster re-read at 27 supported agents above the recorded 26, the repository pushed December 27, 2026 (GPL-3.0, not archived), still no tagged release.
 
 - 2026-12-30 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.12 above the recorded 1.1.8, the README roster re-enumerated at the same 27 start commands, the repository pushed December 29, 2026 (GPL-3.0, not archived), still no tagged release. The December 17 and December 19 bullets returned to date order.
+
+- 2027-01-01 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.21 above the recorded 1.1.12, the README roster re-enumerated at 30 start commands (three above the recorded 27, Qoder CLI, Codebuddy, and Command Code the new starts), the repository pushed December 31, 2026 (GPL-3.0, not archived), still no tagged release.
 
 ## See also
 

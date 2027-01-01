@@ -1,7 +1,7 @@
 ---
 title: OpenBitFun
 created: 2026-12-27
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, agent-workspace, multi-agent, remote-development]
 readability: 3
@@ -22,9 +22,9 @@ It is built by a small team under the openBitFun organization, first shipped as 
 
 ## Status
 
-**Active and mid-pivot into a 2.0 preview: 5,147 stars and 346 forks as of 2026-12-27, created 2026-02-02, 164 open issues, pushed 2026-12-29, MIT, Rust with a TypeScript surface.**
+**Active and mid-pivot into a 2.0 preview: 5,147 stars and 346 forks as of 2026-12-27, created 2026-02-02, 172 open issues as of 2027-01-01, pushed 2026-12-31, MIT, Rust with a TypeScript surface.**
 The 1.x line shipped as BitFun, with its legacy mobile clients preserved at the OpenBitFun-Mobile repository.
-The 2.0 rebuild on the native NSH framework ships as a preview train: v2.0.0-preview (December 17, 2026) and v2.0.0-preview.2 (December 26, 2026, a unified SessionPane and a new Android release certificate) are the newest releases.
+The 2.0 rebuild on the native NSH framework ships as a preview train: v2.0.0-preview (December 17, 2026), v2.0.0-preview.2 (December 26, 2026, a unified SessionPane and a new Android release certificate), and v2.0.0-preview.3 (December 31, 2026, a downloads-table body) are the newest releases.
 The community footprint is invisible to Hacker News: an Algolia search for the OpenBitFun name returned zero stories as of 2026-12-27, and the 1.x BitFun Show HN of 2026-03-05 read 1 point with 1 comment.
 The README's trendshift badge and Chinese-first docs with WeChat and Feishu integration point at a user base Hacker News does not see.
 
@@ -73,6 +73,8 @@ Not for anyone who needs a stable release today or an independently verifiable c
 
 - 2026-12-27 - Created.
 
+- 2027-01-01 - Rotation re-verification with every cited URL re-fetched live, and volatile re-verification on the pushed and released signals: recorded v2.0.0-preview.3 (December 31, a downloads-table body) as the newest release, the README's seven hosted CLIs standing, the site re-read through a headless render now pitching an open-source distributed AI workspace that teams your favorite agents up with no paid tier on the site or the download page, the HN search still returning zero stories, and the repository pushed December 31, 2026 (MIT, not archived).
+
 ## See also
 
 - [OpenChamber](../openchamber/index.md) - the closest member: a cockpit that also reaches your other machines and follows sessions on a phone.
@@ -82,11 +84,11 @@ Not for anyone who needs a stable release today or an independently verifiable c
 
 ## References
 
-- https://api.github.com/repos/openBitFun/OpenBitFun - stars, forks, creation date, push date, license, language, and open-issue count as of 2026-12-27
+- https://api.github.com/repos/openBitFun/OpenBitFun - stars, forks, creation date, push date, license, language, and open-issue count as of 2026-12-27; re-fetched 2027-01-01 (pushed 2026-12-31, not archived, 172 open issues)
 - https://raw.githubusercontent.com/openBitFun/OpenBitFun/main/README.md - the software-development pitch, the seven hosted agent CLIs, the four modes, Mini Apps, OpenBitFun Link, remote workspaces, and the vendor-reported DeepSWE figures
-- https://api.github.com/repos/openBitFun/OpenBitFun/releases - the preview release train (v2.0.0-preview of December 17, v2.0.0-preview.2 of December 26) and the per-platform downloads including HarmonyOS PC and Android
+- https://api.github.com/repos/openBitFun/OpenBitFun/releases - the preview release train (v2.0.0-preview of December 17, v2.0.0-preview.2 of December 26) and the per-platform downloads including HarmonyOS PC and Android; re-fetched 2027-01-01 with v2.0.0-preview.3 (December 31) on top
 - https://openbitfun.com/ - the site pitch (desktop app and CLI on macOS, Windows, Linux, sessions followed from phone or browser, E2E-encrypted control messages, BYOK in OpenAI, Anthropic, and Gemini formats, MIT)
 - https://openbitfun.com/download - the download surfaces for desktop and CLI with no paid tier
 - https://playbook.openbitfun.com - the docs: NSH engine, OpenBitFun Link, SSH/Docker/WSL remote development, parallel Git worktrees, remote desktop, and agent management with parallel sub-agents
 - https://hn.algolia.com/api/v1/items/47258804 - the 1-point, 1-comment Show HN of 2026-03-05 under the 1.x BitFun name
-- https://hn.algolia.com/api/v1/search?query=OpenBitFun - the zero-hit search establishing the missing Hacker News footprint as of 2026-12-27
+- https://hn.algolia.com/api/v1/search?query=OpenBitFun - the zero-hit search establishing the missing Hacker News footprint as of 2026-12-27; re-fetched 2027-01-01, still zero hits

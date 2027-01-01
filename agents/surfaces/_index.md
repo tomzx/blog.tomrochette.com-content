@@ -10,7 +10,7 @@ readability: 3
 
 The editors and IDEs where agents meet your code, from AI-native platforms and agentic IDEs to the neutral defaults, with the acquisitions and sunsets recorded where they happened.
 
-- [agent-shell](agent-shell/index.md) - the GPL-3.0 Emacs package running 27 agent CLIs, Claude Code and Gemini CLI included, in native buffers over the Agent Client Protocol with no terminal emulation, MELPA its release channel and no tagged release.
+- [agent-shell](agent-shell/index.md) - the GPL-3.0 Emacs package running 30 agent CLIs, Claude Code and Gemini CLI included, in native buffers over the Agent Client Protocol with no terminal emulation, MELPA its release channel and no tagged release.
 - [Athas](athas/index.md) - the AGPL-3.0 code editor in Rust on GPUI (Zed's renderer) with a built-in agent and external agents from Claude Code to Gemini CLI, free with your own keys while its restructured Plus $10, Pro $20, and Team $40 paid ladder reads Temporarily unavailable (as of 2026-12-30).
 - [bb](bb/index.md) - the MIT agent IDE that builds itself, where threads in worktrees are driven from a desktop app, web app, CLI, and HTTP API by the provider CLIs you already run.
 - [Cate](cate/index.md) - the MIT infinite-canvas desktop workspace where agent terminals become colored worktree territories reporting working, waiting, or finished.
