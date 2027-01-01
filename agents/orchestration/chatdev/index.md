@@ -65,7 +65,6 @@ Not for teams wanting a maintained software-company pipeline, because that produ
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-06 with v2.2.0 (2026-03-23) still the latest release, no factual drift.
 - 2026-12-13 - Re-verified in rotation: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository quiet since 2026-11-06 with v2.2.0 (2026-03-23) still the latest release, no factual drift..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository quiet since 2026-11-06 with v2.2.0 still the newest tag, no factual drift.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v2.2.0 (2026-03-23) still the latest release, pushed 2026-11-06 unchanged.
 
 ## See also

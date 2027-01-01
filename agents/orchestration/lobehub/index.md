@@ -117,7 +117,6 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-22 - Volatile refresh: recorded the canary train at v2.3.12-canary.3 (2026-12-22), v2.3.11 still the newest stable.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v2.3.12 (2026-12-26) as the stable head past v2.3.11 (2026-12-20) with the push refreshed to 2026-12-26 (GitHub API).
-
 - 2027-01-01 - Volatile refresh: v2.3.12 (2026-12-26) still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31), and the pricing re-read first-observed the Max tier ($200 monthly, $180 billed yearly) beside unchanged Free, Plus, and Pro readings.
 
 ## See also

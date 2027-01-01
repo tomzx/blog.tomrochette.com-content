@@ -89,7 +89,6 @@ Not for multi-provider orchestration, worktree isolation, or Windows and Linux d
 - 2026-11-17 - Re-verified in rotation: all cited sources re-fetched and live (repo, site, releases with cli-1.2.5 still the last stable and the cli-1.2.6 betas the newest tags, both HN threads, the paseo.sh comparison); the push date refreshed to 2026-11-17, claims hold.
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, the cli-1.2.6 beta train still the latest tags; main's unreleased batch recorded (iOS sidebar drag to reorder and swipe to archive, authenticated daemon control before credential changes, failed RPC decryption rejected, stale daemon ownership recovered).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new release on the train the note follows; main's unreleased batch recorded (Android Pipelines moved into a feature plugin installable from the Plugins page, feature plugins grouped under Features).
-
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, cli-1.2.5 still the last stable, no factual drift.
 - 2026-12-17 - Recorded cli-1.2.8 (2026-12-07) as the stable head past the cli-1.2.6 betas, published before the 2026-12-12 verification and missed by it; main pushed 2026-12-17.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).

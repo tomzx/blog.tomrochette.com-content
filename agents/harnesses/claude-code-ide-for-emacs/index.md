@@ -55,9 +55,7 @@ Not for anyone who wants a released package, a second provider, or a multi-agent
 ## Changes
 
 - 2026-12-05 - Created.
-
 - 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
-
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the README still carrying its early-development notice with no tagged release, the GPL-3.0 LICENSE file live, against the repository.
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the LICENSE blob answered 429 in the batch and 200 on retry): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.

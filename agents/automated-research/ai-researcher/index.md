@@ -78,18 +78,14 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 - 2026-11-21 - Rotation re-verification: all six references re-fetched and live, dormancy (last push still 2025-10-16) and the missing license file both confirmed again.
 - 2026-11-24 - Volatile re-verification: recorded the November 23, 2026 merge of pull request #103, the first commit on main since October 16, 2025, a collaborator's maintenance pass (restored imports, Windows-compatible template filenames, terminal and Docker fixes, and removal of hardcoded credentials including an OpenAI key reported open since March 14, 2026, with revocation still unconfirmed), and moved the push date.
 - 2026-12-05 - Rotation re-verification: all eight references re-fetched and live, with main quiet since the November 23 maintenance merge, the root listing still without a license file, and the disclosure report still open; the production-version pointer read in the repository description, and the README reference line corrected to say so.
-
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with main quiet since the November 23 maintenance merge and the README's two-level input and core-capability sections unchanged.
 - 2026-12-19 - Volatile re-verification turned a material reopening: recorded the December 18-19 wave (pull request #104's MIT license file, CI baseline, and repository hygiene, #105's agent-handoff, command-timeout, and WebUI run-state fixes, and the v0.2.5 release published December 19, the repository's first), retired the no-license caution, and moved the status from research-dormant to reopened; every cited URL re-fetched.
 - 2026-12-22 - Volatile re-verification: recorded the December 21-22 continuation (#107's dependency modernization and multi-provider LLM routing, #108's README News trimming, and #109's multi-provider web and academic search fallback), and the push date moved to December 22.
-
 - 2026-12-23 - Volatile re-verification: recorded #113's native research execution and Docker-lifecycle hardening (December 23) beside the recorded December 21-22 continuation, and moved the push date to December 23.
 - 2026-12-25 - Volatile re-verification: recorded the December 24 continuation (pull request #114's LLM token-usage tracking with enforced run budgets, and #115's Web GUI startup and end-to-end research-workflow fixes), the push date moved to December 24.
 - 2026-12-26 - Volatile re-verification: recorded #118's unified ai-researcher CLI with the console entry-point repairs (December 26), the push date moved to December 26.
 - 2026-12-27 - Volatile re-verification: recorded v0.3.0 (published 02:32 UTC December 27), the second release, packaging the December 19-26 reopening work (PEP 621 packaging with optional extras, multi-provider routing dropping the hard OpenRouter, Bing, and Docker dependencies, token and cost budget controls, the Gradio 5 Web GUI overhaul, and the unified CLI), and the matrix Surface cell moved to v0.3.0.
-
 - 2026-12-28 - Volatile re-verification: recorded #120's pluggable research agent harness (December 28), the first commit past the v0.3.0 release, and the push date moved to December 28.
-
 - 2026-12-29 - Volatile re-verification: recorded #122's external CLI harness adapters (December 29), and the push date moved to December 29.
 - 2026-12-30 - Volatile re-verification: recorded #123's scientific MCP server and workflow skills (December 30), and the push date moved to December 30.
 

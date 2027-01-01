@@ -94,7 +94,6 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live; the installer badge reads 22.6k (up from 21.8k on 2026-12-07), v0.5.3 (2026-11-23) still the release head, the default branch last committing 2026-12-10 against the repository-level pushed timestamp of 2026-12-14.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-16 and v0.5.3 (2026-11-23) still the release head.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded v0.5.4 (2026-12-28) as the release head past v0.5.3.
 - 2026-12-31 - Recorded the release head moving to v0.5.5 (2026-12-30) past v0.5.4 (GitHub releases feed).
 

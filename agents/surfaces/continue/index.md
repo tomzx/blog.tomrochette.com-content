@@ -87,10 +87,8 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-12-09 - Volatile re-verification on the pushed signal: pushed_at reads December 8, 2026 while the default branch's latest commit still sits at 2026-07-21, so the dead record stands.
 - 2026-12-12 - Rotation re-verification, all cited URLs re-fetched live: the acquisition notice, the read-only repository (pushed_at reading December 9, 2026, metadata pushes continuing, Apache-2.0 field live, not archived), the frozen docs, and both threads stand, the acquisition thread up to 13 points and the funeral thread at 4 points; the marketplace counter refreshed to 4,691,175 installs with the gallery API again reading a 3.14 average over 199 ratings, so the 3.2 rating stands dated 2026-10-27; the dead record stands.
 - 2026-12-19 - Rotation re-verification, all cited URLs re-fetched live: the acquisition notice, the frozen docs index, and the marketplace listing stand, the repository pushed_at still December 9 with no release above v2.0.0-vscode, and both threads re-read at 13 and 4 points; the dead record stands.
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 20, 2026 with the read-only acquisition notice and the Apache-2.0 license field standing, no release above the June 2026 tags.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the acquisition notice stands with its title reading "Continue (acquired by Cursor)", the read-only README notice and the Apache-2.0 license field stand with pushed_at reading December 28, 2026 (metadata pushes continuing, not archived, the default branch's latest commit still 2026-07-21), the frozen docs and the Ollama guide stand, both threads re-read at 13 and 4 points, no release above the June 2026 tags, and the marketplace counter refreshed to 4,760,565 installs.
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (metadata pushes continuing, not archived), the release tags unchanged.
 
 ## See also

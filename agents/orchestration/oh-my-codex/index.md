@@ -115,7 +115,6 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.22.55 (2026-12-09).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v0.22.60 (2026-12-10, newer delivery receipts preserved across monitor polls) and repaired the Status prose the 2026-12-09 refresh left at v0.22.42.
 - 2026-12-11 - Volatile refresh: recorded the train at v0.22.63 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v0.22.65 (2026-12-12, desktop OMX hook dispatch and entity decoding fixes).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.22.67 (2026-12-12, per-turn session execution profiling and `--context 0` search).
 - 2026-12-15 - Recorded the v0.22.68 release (2026-12-14).

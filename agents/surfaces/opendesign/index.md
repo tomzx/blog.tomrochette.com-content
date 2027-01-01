@@ -90,16 +90,11 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
 - 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (8 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them and the two open-design.ai pages answering 403 to scripted fetchers while the alternate fetcher reads them in full, so no dead source): the release train unchanged at open-design-v0.27.4 (December 9), the changelog at that tag standing, the od CLI re-read at 6.0.2, the repository pushed December 17, 2026 (Apache-2.0, not archived), and the pricing page re-read with the Go, Go Plus, Go Pro, and Go Max ladder and prices unchanged but a new Go Ultra tier above Go Max, recorded in Pricing and Price history, with the site's Year-End Sale running and its stats banner now reading 21 Coding Agents beside the README's inconsistent counts.
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (Apache-2.0, not archived), the release train unchanged at open-design-v0.27.4 (December 9).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (Apache-2.0, not archived), the release train unchanged at 0.27.4 (December 9).
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: recorded the new OpenDesign desktop beta train 1.0.0-beta.1 through beta.4 (December 25 through 27, Mac-only at first with beta.3 the first Windows beta) and the Desktop Next Updates auto-update channel entry (December 27) above the stable line, unchanged at open-design-v0.27.4 (December 9), the repository pushed December 28.
-
 - 2026-12-29 - Volatile re-verification on the pushed signal, recorded desktop betas 1.0.0-beta.5 (December 29, the Windows update restart flow changed) and 1.0.0-beta.6 (December 29, crash and stability reports optional and off by default with sharing behind an explicit opt-in) above beta.4 as the beta train's head; the stable channel unchanged at open-design-v0.27.4 (December 9).
-
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded desktop-next 1.0.0-beta.7 (December 30, Continue Last Project reopening after a restart, Windows sign-in focus fixes, and Save As dialogs in the interface language) as the beta train's new head above beta.6; the stable channel unchanged at open-design-v0.27.4.
-
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded desktop-next 1.0.0-beta.10 (December 31, the OpenDesign logo shown while Studio loads on Windows instead of a blank window, and draft-saved checks before close, quit, account switch, or update restart, attachments included) as the beta train's new head above beta.7; the stable channel unchanged at open-design-v0.27.4 and the repository pushed January 1, 2027 (Apache-2.0, not archived).
 
 ## See also

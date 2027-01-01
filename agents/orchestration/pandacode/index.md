@@ -109,7 +109,6 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.3.175 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the train advancing to v0.3.180 (2026-12-09, agents starting again without Bambooed connected) and repaired the Status prose the 2026-12-09 refresh left at v0.3.173.
 - 2026-12-11 - Volatile refresh: recorded the train at v0.3.183 (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v0.3.184 (2026-12-11, custom stylesheets, model limits, and secret env vars).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.3.188 (2026-12-13, a single-sheet composer and a more compact sidebar).
 - 2026-12-14 - Recorded the v0.3.192 release (2026-12-14).

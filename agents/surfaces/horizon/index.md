@@ -78,13 +78,9 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (6 answering 200, the five api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): main still taking commits daily with the three newest commits all dated December 15, the release train unchanged at v0.2.7 (August 2), and open issues re-read at 13 by the search API; the repository pushed December 15, 2026 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at v0.2.7 (August 2).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (MIT, not archived), main still taking commits daily, the release train unchanged at v0.2.7 (August 2).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.2.7 (August 2), main still taking commits daily.
-
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the one-canvas pitch, the agent panels, and the Linux and macOS platform notes standing, the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the repository pushed December 30, 2026 (MIT, not archived).
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the open-issue count re-read at 9 by the search API.
 
 ## See also

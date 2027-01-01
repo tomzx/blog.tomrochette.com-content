@@ -89,7 +89,6 @@ Not for teams that need per-command approval on the default runtime today, a sta
 - 2026-12-26 - The release train moved to v0.32.0 (2026-12-25): Environment Health sped up and split across four pages (AF-588), the Agent volume warning repeated every 12 hours instead of 4, and hindsight's postgres sized at 1.5Gi with no parallel workers; the counters refreshed (27 open items, 16 issues and 11 pull requests by the search API).
 - 2026-12-27 - Volatile refresh: the default branch moved to the 2026-12-26 staging promotion (#633) carrying the platform-usage work with the usage-users page removed (#632); the counters refreshed by type (16 open issues, 7 open pull requests as of 2026-12-27) with the 2026-12-27 repository push landing off main.
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 staging promotion (#640) carrying the API pod's memory limit raised to 1.5Gi (#639); the counters holding by type (16 open issues, 8 open pull requests as of 2026-12-29).
-
 - 2027-01-01 - Volatile refresh: the default branch holding at the 2026-12-29 staging promotion (#640) with the 2027-01-01 repository push landing off main; the counters refreshed by type (16 open issues, 7 open pull requests as of 2027-01-01).
 
 ## See also

@@ -96,12 +96,9 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-16 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (not archived), the weekly train unchanged at stable v1.32.0 (December 9) with v1.33.0-pre (December 9) above it.
 - 2026-12-17 - Volatile re-verification on the pushed and released signals: the repository pushed December 17, 2026 (not archived), the weekly train shipped stable v1.33.0 (December 16, experimental controls over Zed's automatic npm package downloads and command runs, macOS Quick Look in the Project Panel, terminal output opening in an editor tab, more Mermaid diagrams in Markdown preview, and faster multibuffer editing, plus the agent terminal-output limit setting, the agents-sidebar thread import command, and safeguards on prompts imported via zed://agent), graduating the v1.33.0-pre tag above stable v1.32.0.
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16) with the v1.34.0-pre tag (December 16) cut above it.
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16) with v1.34.0-pre (December 16) above it.
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16).
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: the repository pushed December 27, 2026 (not archived), the weekly train shipped stable v1.34.0 (December 23, published after that day's pass, its release body reading v1.34.x stable) with v1.35.0-pre above it, no release tracked at note level per this note's convention.
-
 - 2026-12-30 - Correction on the released signal: the December 28 recording of stable v1.34.0 (December 23) and v1.35.0-pre is withdrawn, the releases/tags endpoint answering 404 for v1.34.0 and the releases list carrying neither tag, topping out at v1.34.0-pre (December 16) above stable v1.33.0 (December 16, the latest-release endpoint's answer), the weekly train unchanged at v1.33.0 with v1.34.0-pre above it, no release tracked at note level per this note's convention; the repository pushed December 29, 2026 (not archived).
 
 ## See also

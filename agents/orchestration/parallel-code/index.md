@@ -93,7 +93,6 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-17, v6.0.1 still the latest release.
 - 2026-12-22 - Volatile refresh: recorded the v7.0.0 major (2026-12-22, cloud session carry and project Library) past v6.0.1 (2026-12-07).
 - 2026-12-25 - Volatile refresh: recorded v7.2.0 (2026-12-24) as the release head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the line moving to v7.3.0 (2026-12-28) past v7.2.0.
 
 ## See also

@@ -88,7 +88,6 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - 2026-12-18 - Full rotation re-verification: every cited URL re-fetched and live (the README's 7,000-plus tests and arm64 note unchanged, the docs site, the launch post, and the TrueFoundry comparison serving with its conclusions unchanged, PyPI in step at 1.1.3, and the api.github.com URLs read through the authenticated API), no release past v1.1.3, and the counters refreshed by type (798 open issues and 325 open pull requests as of 2026-12-18).
 - 2026-12-23 - Release train moved to v1.1.4 (2026-12-22, PyPI in step at 1.1.4): A2A task scoping to creators with per-state task counts and typed responses, virtual-server component visibility and completion scoping tightened, session-token revocation backed by cache eviction, and outbound connection pinning hardened; the counters refreshed by type (822 open issues and 343 open pull requests as of 2026-12-23) with the default branch's newest commit the Release/1.1.4 merge (#8006) of 2026-12-22.
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (829 open issues, 350 open pull requests as of 2026-12-27) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-24 repository push landing off it.
-
 - 2027-01-01 - Volatile refresh: the counters refreshed by type (839 open issues, 350 open pull requests as of 2027-01-01) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-31 repository push landing off it.
 
 ## See also

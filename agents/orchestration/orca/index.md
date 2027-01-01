@@ -131,7 +131,6 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-07 - Volatile refresh: recorded Orca advancing to v1.4.294 (2026-12-07, fixes and polish after v1.4.292 and v1.4.293 the same day).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v1.4.300 (2026-12-09).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v1.4.304 (2026-12-10, automatic account switching for Codex and Antigravity terminals) and repaired the Status prose the 2026-12-09 refresh left at v1.4.294.
-
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v1.4.307 (2026-12-12, Orca on Linux with a system tray and MCP Apps in chat).
 - 2026-12-13 - Volatile refresh: recorded the release line advancing to v1.4.308 (2026-12-12, v1.4.307 contents plus a cleaner phone chat).
 - 2026-12-14 - Recorded the v1.4.309 release (2026-12-13).
@@ -145,7 +144,6 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-25 - Volatile refresh: recorded v1.4.322 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v1.4.323 (2026-12-25) as the release head (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v1.4.324 (2026-12-27) as the release head (GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the train moving to v1.4.326 (2026-12-28).
 - 2026-12-31 - Recorded the release head moving to v1.4.328 (2026-12-30) past v1.4.327 (GitHub releases feed).
 

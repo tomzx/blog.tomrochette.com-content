@@ -70,7 +70,6 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 ## Changes
 
 - 2026-10-23 - Created from the Engineering4AI awesome-list entrant scan (listed as BusinessLens until the 2026-10-21 rename, previously rejected below the bar under the old name), resolving itai-gendler/pdd-kit as the product-model column with the zero-coverage record as the critical angle.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart light-source markup (the light source carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Recorded the v0.38.0 release (2026-10-25: custom verbs in config.yaml so naming checks keep the Product's own words, report format version 20 with a re-export advisory, lint recognizing undo and redo) and refreshed the repository and release facts.
@@ -83,7 +82,6 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - 2026-12-08 - Volatile refresh: pushed_at moved to 2026-12-08 on side branches with the default branch still at the v0.40.0 release commit, no new release, and the npm trailing-month figure fell from 957 to 657.
 - 2026-12-11 - Volatile refresh: pushed_at moved to 2026-12-11 on side branches with the default branch still at the v0.40.0 release commit, no new release, and the npm trailing-month figure fell from 633 to 619.
 - 2026-12-12 - Volatile refresh: pushed_at moved to 2026-12-12 on side branches with the default branch still at the v0.40.0 release commit, no new release.
-
 - 2026-12-14 - Volatile refresh: pushed_at 2026-12-14 from side-branch pushes, the default branch still at the v0.40.0 release commit, no new release.
 - 2026-12-15 - Volatile refresh: pushed_at 2026-12-15 from side-branch pushes, the default branch still at the v0.40.0 release commit, no new release.
 - 2026-12-17 - Rotation re-verification of every cited source (all alive): refreshed the status date (pushed_at 2026-12-17 from side-branch pushes, the default branch still at the v0.40.0 release commit) and the npm figure (534 last month, window 2026-11-16 to 2026-12-15), the release train unchanged at v0.40.0.

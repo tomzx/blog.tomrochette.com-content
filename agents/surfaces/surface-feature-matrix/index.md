@@ -126,13 +126,9 @@ Antigravity and OpenChamber are the extremes, a closed platform giving the most 
 - 2026-12-17 - Refreshed the CodeNomad column's Kind and Mobile surface cells for stable v2.0.0 (the Rune Rust rewrite replacing Electron and Tauri, the WebAssembly browser client, and native Android and iOS clients graduating the 1.3.0 previews), traced to the note's 2.0.0 recording.
 - 2026-12-18 - Refreshed the Whiteboard column's Kind, Free tier, and Cloud agents cells for the product site's hosted PR-review pivot (Devbot writing a PR's whiteboard, GitHub App thread sync, Free and Open source tiers at $0 with Team $0 until January 31, 2027 then $20 per user per month), traced to the note's 2026-12-18 recording, and re-pointed the CodeNomad server-README citation to packages/server-rs/README.md after the preflight's dead-URL finding.
 - 2026-12-19 - Refreshed the Void column's Kind, Open source, BYOK, and Parallel agent management cells for the repository's pivot from the legacy VS Code fork editor to the MIT-licensed agent-workspace desktop app (spec items over copy-on-write worktrees, the swarm manager, BYOK not yet evidenced on the new app), traced to the note's 2026-12-19 recording, and updated the zero-budget choosing line.
-
 - 2026-12-26 - Corrected the Choosing section's Vibeyard line, which still read quiet since September 2026 against the note's resumed November train (v0.3.9 through v0.3.11 with written notes on the last release).
-
 - 2026-12-27 - Added the OpenBitFun column on the admission that re-opened q14, the README's pitch narrowed to a software-development agent workspace hosting seven agent CLIs.
-
 - 2026-12-30 - Refreshed the agent-shell Kind cell's agent count to 27, catching up to the member note's 2026-12-28 roster re-read (the count moved in the note without reaching the matrix then); no membership change.
-
 - 2027-01-01 - cc-haha's Open source cell reads Community Source License 1.1 with the Anthropic exclusion and agent-shell's Kind cell re-counts 30 start commands, both tracing to today's member-note revisions; no membership change.
 
 ## See also

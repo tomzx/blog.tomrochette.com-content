@@ -127,7 +127,6 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-16 - Recorded both lines at v0.2.40 (2026-12-15).
 - 2026-12-17 - Recorded both lines at v0.2.41 (2026-12-16).
 - 2026-12-22 - Volatile refresh: recorded both lines at v0.2.43, omnarad-v0.2.43 (2026-12-21) and cluster-v0.2.43 (2026-12-22).
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, both lines still at v0.2.43, with the repository now reading pushed 2026-12-23 (repo-level).
 - 2026-12-31 - Recorded both daemon trains moving to omnarad-v0.2.44 and cluster-v0.2.44 (both 2026-12-31) (GitHub releases feed).
 

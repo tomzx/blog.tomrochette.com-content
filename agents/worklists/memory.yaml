@@ -3,7 +3,7 @@ category: memory
 generated: 2027-01-01
 mapped_sources:
   - repo: TeleAI-UAGI/Awesome-Agent-Memory
-    last_checked: 2026-12-31
+    last_checked: 2027-01-01
 # 76 most recent digest lines here (281 older ones stay in agents/standing-decisions.md; grep it for memory or a member slug before deciding)
 digest_lines:
   - "- 2026-12-31 | memory | release objects published behind a same-day pass's releases read record on the releases-list read, and a \"no release after\" claim the list contradicts is corrected in the recording bullet (gbrain's v0.60.894.0-v0.60.896.0 behind the December 29-30 passes, sno-station v2.7.16, hippo v3.44.0-v3.45.1) | extends the 2026-12-15 releases-endpoint line"

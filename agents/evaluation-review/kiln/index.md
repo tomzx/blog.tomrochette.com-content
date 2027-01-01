@@ -90,16 +90,11 @@ Not for CI gating (deepeval's job), production observability (Langfuse's and Pho
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com URLs rate-limited in the unauthenticated batch and confirmed through an authenticated call), recorded the v1.2.2 pre-release (2026-12-02) and the v1.3.1 release (2026-12-03: Kiln usable from MCP-compatible agents in beta, OpenEnv environments on every run, a Harness Tuner replacing the Prompt Optimizer) with PyPI at 1.3.0 one patch behind, and refreshed the activity line: pushed moved to 2026-12-04 with the 12-03 and 12-04 default-branch commits; the Hacker News search refreshed from four to five small threads, the 2026-11-13 Harness Tuner Show HN (5 points, 5 comments) now the newest.
 - 2026-12-09 - Refreshed the activity line: pushed moved to 2026-12-08 with the runs bulk-upload path-traversal fix (PR 2142) and the model-sweep additions of 2026-12-07 (PR 2135), and the stale PyPI reference line corrected to 1.3.0, still one patch behind GitHub's 1.3.1.
 - 2026-12-12 - Refreshed the activity line: pushed moved to 2026-12-11 with the OpenEnv free-port flake fix (PR 2143) after the 12-10 alert-dialog merge (PR 2141); v1.3.1 still the newest release and PyPI still 1.3.0.
-
 - 2026-12-16 - Refreshed the activity line: pushed moved to 2026-12-16 with the nested tuner launcher packaging merge (PR 2153), the tuner README serving as the launcher's PyPI page, and the tuner TUI test deadline widening; v1.3.1 still the newest release.
 - 2026-12-19 - Refreshed the activity line: the default branch moved 2026-12-17 with the decision-model batch (model_type on the model list, decision models tagged in the models view, the OpenRouter decision-model entries held for a later pull request, and the decision-models documentation opened and trimmed); v1.3.1 still the newest release.
-
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-21 with a merged branch (PR 2163), and PyPI re-confirmed at 1.3.0 on a 2026-12-23 read, still one patch behind GitHub.
-
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-23 and 12-24 with the lost-job case reload fix and the Compare page review fixes (PR 2186); v1.3.1 still the newest release and PyPI still 1.3.0.
-
 - 2026-12-28 - Refreshed the activity line: pushed moved to 2026-12-28 on a repository-level side-branch push with the default branch unchanged since its 12-23 and 12-24 commits (PR 2186's merge); v1.3.1 still the newest release and PyPI still 1.3.0.
-
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2027-01-01 on a repository-level side-branch push with the default branch unchanged since its 12-23 and 12-24 commits, PyPI still 1.3.0, the five-thread Hacker News search re-confirmed, and kiln.app/pricing re-read with the tiers unchanged and still no public prices), v1.3.1 still the newest release.
 
 ## See also

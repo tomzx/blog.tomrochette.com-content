@@ -74,7 +74,6 @@ Not for solo terminal speed runs, and not for teams needing inline diff review, 
 - 2026-11-21 - Rotation re-verification (every cited URL re-fetched live: site, docs, the v0.23.0 release post, the AWS AI-DLC post, README, npm registry and October downloads, the HN search, and the repo API through the authenticated client); claims hold, v0.24.1 still the latest release and npm latest at 0.24.1.
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-10, not archived); the record stands unchanged, v0.24.1 still the latest release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.25.0 (2026-12-18, the /pending view and Antigravity CLI support) as the new latest release, the default branch pushed 2026-12-18 with it.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.25.0 (2026-12-18) still the latest release, with the repository now reading pushed 2026-12-26 (repo-level).
 
 ## See also

@@ -72,7 +72,6 @@ Not for anyone who needs a stable release today or an independently verifiable c
 ## Changes
 
 - 2026-12-27 - Created.
-
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live, and volatile re-verification on the pushed and released signals: recorded v2.0.0-preview.3 (December 31, a downloads-table body) as the newest release, the README's seven hosted CLIs standing, the site re-read through a headless render now pitching an open-source distributed AI workspace that teams your favorite agents up with no paid tier on the site or the download page, the HN search still returning zero stories, and the repository pushed December 31, 2026 (MIT, not archived).
 
 ## See also

@@ -111,7 +111,6 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v3.85.1 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v3.85.5 (2026-12-10, an opt-in quantum-resistant federation handshake) and repaired the Status prose the 2026-12-09 refresh left at v3.84.1.
 - 2026-12-11 - Volatile refresh: recorded the train at v3.85.6 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v3.87.0 (2026-12-11, memory with any embedding model and resumable downloads).
 - 2026-12-14 - Recorded the v3.88.0 release (2026-12-14).
 - 2026-12-22 - Volatile refresh: recorded the release line at v3.88.1 (2026-12-22) past v3.88.0 (2026-12-14).

@@ -75,10 +75,8 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - 2026-11-15 - Re-verified in rotation: every cited URL re-fetched and live (repo, license, README, releases, site, both integration posts, HN thread); pushed 2026-11-14, stable line still v1.0.0, no factual drift.
 - 2026-11-22 - Re-verified in rotation: every cited URL re-fetched and live (repo, license, README, releases, site, both integration posts, HN thread); claims hold, v1.0.0 still the newest stable tag, with Tao account-billing and invitation commits unreleased on the default branch since the 2026-11-15 verification.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.0 still the latest release; main's unreleased batch recorded (cloud worker loop panics contained and the worker recovered when the app database closes).
-
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06, v1.0.0 still the latest stable, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06 with v1.0.0 still the latest stable, no factual drift.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v1.0.0 (2026-10-13) still the latest release, pushed 2026-12-06 unchanged.
 
 ## See also

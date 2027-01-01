@@ -69,7 +69,6 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 
 - 2026-10-07 - Created.
 - 2026-10-18 - Re-verified in rotation: all cited sources re-fetched and live (repository, arXiv paper, site, docs, PyPI at 0.2.90, the GitHub blog top-10 post); no factual drift, push and PyPI line unchanged since 2026-10-12.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart markup (the light source carried the dark-theme parameter; the theme parameter now sits only on the dark source).
 - 2026-11-01 - Rotation re-verification (every cited URL re-fetched live); no factual drift, PyPI still at 0.2.90 and the push date unchanged since 2026-10-27.
@@ -77,7 +76,6 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 - 2026-11-12 - Rotation re-verification (every cited URL re-fetched live: repository, paper, community site, docs, PyPI, GitHub's top-ten list); the push date refreshed to 2026-11-09, camel-ai 0.2.90 still current on PyPI.
 - 2026-11-17 - Rotation re-verification (every cited URL re-fetched live: repository, paper, community site, docs, PyPI still at 0.2.90, GitHub's top-ten list); the push date refreshed to 2026-11-16, claims hold.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-23 with v0.2.90 (2026-03-22) still the latest release, no factual drift.
-
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.2.90 (2026-03-22) still the latest release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository reads pushed 2026-12-16 with main's head commit 2026-12-14 (side branches), `camel-ai` still 0.2.90 on PyPI (GitHub API, PyPI).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).

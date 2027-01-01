@@ -75,7 +75,6 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - 2026-12-23 - Volatile refresh: the default branch moved to the worker boot-invocation fix (#1191) and the connection read and write permission choice (#1189); the counters holding by type (2 open issues, 10 open pull requests as of 2026-12-23).
 - 2026-12-27 - Volatile refresh: v1.13.0 (2026-12-23) carries the governance-surface work: shared grants and reusable OAuth clients behind migrations 0025-0027, a per-grant permission choice when connecting multiple services in one session, and the breaking provider migrations (TwitterAPI.io to Blipbird with ten actions without a direct replacement, HeyGen v3, and the AIsa X API) beside JSON request limits defaulting to 1 MiB; the default branch moved to the 2026-12-27 Ainestra Cloud provider addition (#1227) and the minimax empty-balance fix (#1225); the counters refreshed by type (4 open issues, 13 open pull requests as of 2026-12-27).
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the Slack list_channels cursor fix, #1260, beside the provider-test prune and the star-history chore); the counters refreshed by type (2 open issues, 10 open pull requests as of 2026-12-29).
-
 - 2027-01-01 - Volatile refresh: the default branch moved to the ScreenshotRun, WatchCron, and SnapshotArchive provider additions (#1305 through #1307); the counters refreshed by type (3 open issues, no open pull requests as of 2027-01-01).
 
 ## See also

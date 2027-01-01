@@ -132,7 +132,6 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-22 - Volatile refresh: recorded the train at v0.9.88 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the train at v0.9.90 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v0.9.91 (2026-12-23) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.9.90.
-
 - 2026-12-29 - Volatile refresh: recorded the train moving to v0.9.92 (2026-12-28).
 
 ## See also

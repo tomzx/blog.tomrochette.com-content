@@ -78,7 +78,6 @@ Not for anyone who needs a maintained tool, multiple harnesses, worktree isolati
 - 2026-11-07 - Re-verified in rotation: every cited URL re-fetched live (repository, README, demo site, the June realrun docs, openorchestrators.org); no factual drift, still dormant since the 2026-06-30 push.
 - 2026-11-16 - Re-verified in rotation: every cited URL re-fetched live (repository, README, demo site, the June realrun docs, openorchestrators.org); no factual drift, still dormant since the 2026-06-30 push, and the directory reference annotated, the entry still gone after the 2026-10-05 removal.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository still quiet since its 2026-06-30 push with v0.2.0 still the latest release, no factual drift.
-
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live; no push since 2026-06-30, v0.2.0 (2026-06-06) still the last release, and the site still answering, no factual drift.
 - 2026-12-22 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.
 - 2026-12-29 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.

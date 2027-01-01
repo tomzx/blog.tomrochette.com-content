@@ -76,18 +76,12 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 - 2026-12-14 - Created.
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 20, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v2.9.31 (December 7).
-
 - 2026-12-26 - Volatile re-verification on the pushed and released signals: recorded v2.9.32 (December 24) and v2.9.33 (December 26) above v2.9.31 with the native-alpha prerelease channel at 0.1.26, the repository pushed December 26.
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: recorded v2.9.34 (December 27) above v2.9.33 and the native-alpha prerelease channel moving from 0.1.26 through 0.1.27 (December 26, published after that day's pass) to 0.1.28 (December 27, built from v2.9.34, with a tmux-less new session and login-ready chat), the repository pushed December 27.
-
 - 2026-12-29 - Volatile re-verification on the released signal, recorded v2.9.36 (December 28, title-only) and v2.9.35 (December 28, the Mac app 0.1.28 served with tmux-ide 2.9.34) above v2.9.34 as the train's head, the native-alpha prerelease line unchanged at 0.1.28; the repository pushed December 28, 2026 (MIT, not archived).
-
 - 2026-12-30 - Volatile re-verification on the released signal, recorded v2.9.37 and v2.9.38 (both December 29, the latter the daemon security fix keeping another Mac program from stopping tmux-ide in the background) above v2.9.36 as the train's head and native alphas 0.1.29 and 0.1.30 (both December 29, built from v2.9.37 and v2.9.38, the latter carrying the security fix) above 0.1.28; the repository pushed December 29, 2026 (MIT, not archived).
-
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v2.9.39 (December 31, architecture cleanup part 1 with the installers serving Mac app 0.1.30) above v2.9.38 and the native alpha 0.1.31 (December 31, built from v2.9.39's code, working while tmux is busy, the duplicate-session try-again fix, and the session list holding past 125 panes) as the newest alpha; the repository pushed January 1, 2027 (MIT, not archived).
 
 ## See also

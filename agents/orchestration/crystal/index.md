@@ -79,7 +79,6 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 - 2026-12-07 - Recorded the last release, v0.3.5 (2026-02-26), whose notes point to Nimbalyst as the successor and say Crystal will not be updated.
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository still quiet since 2026-02-26 with v0.3.5 the last release and nimbalyst.com still carrying the Teams offering, no factual drift..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the death record stands, repository quiet since 2026-02-26 with v0.3.5 the last release, no factual drift.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); the dead record stands unchanged (v0.3.5, default branch quiet since 2026-02-26).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations re-read through the authenticated client, v0.3.5 re-confirmed at 2026-02-26, the repository still quiet); nimbalyst.com still carrying the agent-management successor.
 

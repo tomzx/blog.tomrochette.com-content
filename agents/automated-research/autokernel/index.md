@@ -71,7 +71,6 @@ Not for production performance work that needs speedups validated against CUTLAS
 ## Changes
 
 - 2026-10-23 - Created.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart markup (the light-theme source carried the dark-theme parameter; it now points at the default chart).
 - 2026-11-08 - Rotation re-verification: all seven references re-fetched and live (one API retry passed a rate limit), and the liveness signal corrected per the default-branch rule: the October 23 and November 5 pushes were side-branch commits on autokernel/blackwell (tip November 5, decode_step stream handling), while the default branch has been quiet since 2026-03-19.
@@ -81,7 +80,6 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-12-14 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded); the archived repository keeps its note with the archive date standing.
 - 2026-12-20 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded).
 - 2026-12-22 - Volatile re-verification: recorded the December 22 README merge on the archived repository (pull request #36 naming the optimization service, 07:25 UTC), which ends the November 18 docs commit's run as the default branch's last commit; the archived flag still true.
-
 - 2026-12-29 - Rotation re-verification: status unchanged (the archive flag still true, last push still 2026-12-22, no release); every cited URL re-fetched, all live.
 
 ## See also

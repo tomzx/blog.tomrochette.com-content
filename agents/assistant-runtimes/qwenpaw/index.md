@@ -84,20 +84,15 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 - 2026-12-05 - Recorded v2.3.1-beta.2 (PyPI upload 2026-12-02, GitHub release 2026-12-03: a fixes-and-SDK beta logging unhandled plugin RPC errors, fixing the console's tool-configuration refresh loop, counting Anthropic cache tokens in the live context meter, and widening the plugin SDK's 1.2 APIs), with v2.3.0.post1 still the newest stable on PyPI.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.0.post1 (2026-11-18) confirmed still the newest stable with 2.3.1b2 (2026-12-02) still the newest upload across 101 releases, and the open issue count and the last push date refreshed.
 - 2026-12-09 - Refreshed the open issue count and the last push date (v2.3.0.post1 still the latest release).
-
 - 2026-12-11 - Refreshed the open issue count and the last push date, with 2.3.1b3 (2026-12-11) replacing 2.3.1b2 as the newest PyPI upload (v2.3.0.post1 still the newest stable).
-
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.0.post1 (2026-11-18) confirmed still the newest stable with 2.3.1b3 the newest upload, recorded the v2.3.1-beta.3 GitHub release tag (published 2026-12-11, the same day as its PyPI upload: nightly desktop-build verification, beta.2 recovered from verified desktop artifacts, and a recovery stop escaping the loop through a marked exception, no single headline), and the seven-channel matrix, the five security layers, and the QwenPaw-Flash lineup intact in the README, with the open issue count and last push date refreshed.
 - 2026-12-15 - Recorded v2.3.1 stable (2026-12-15, GitHub and PyPI the same day: the Mobile Web App with phone-browser approvals and QR sign-in, conversation forks, and paged history loading), ending the beta line, with the open issue count and the last push date refreshed.
-
 - 2026-12-16 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
-
 - 2026-12-18 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI project page and registry, the AgentScope parent repo), v2.3.1 (2026-12-15) confirmed the newest stable on PyPI and the newest release on GitHub with no newer upload, and the channel matrix, the five security layers, and the QwenPaw-Flash lineup (2B, 4B, 9B, 27B, 35B-A3B) intact in the README, with the open issue count and last push date refreshed.
 - 2026-12-23 - Refreshed the open issue count and the last push date (v2.3.1 stable still the latest release).
 - 2026-12-28 - Rotation repair: v2.3.1.post1 (2026-12-25, GitHub and PyPI the same day: timezone-safe cron deadline comparisons and a creator release carrying video replica and gateway media) had moved into the Status chain without a Changes bullet, the 2026-12-23 bullet still naming v2.3.1 stable the latest release, and is recorded here, with the open issue count and the last push date refreshed.
 - 2026-12-29 - Refreshed the open issue count and the last push date (v2.3.1.post1 still the latest release).
-
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.1.post1 (2026-12-25) confirmed the newest stable on PyPI (newest upload, ahead of v2.3.1 and 2.3.1b3) and the newest release on GitHub, and the seven-channel matrix, the five security layers, and the five QwenPaw-Flash sizes intact in the README, with the open issue count and the last push date refreshed.
 
 ## See also

@@ -97,7 +97,6 @@ The disagreeable claim I will defend: within a year the waterfall critique will 
 - 2026-12-27 - Volatile refresh: pushed_at 2026-12-27 from a side-branch push with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
 - 2026-12-28 - Volatile refresh: pushed_at 2026-12-28 from side-branch pushes with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
 - 2026-12-31 - Volatile refresh: pushed_at 2026-12-31 from side-branch pushes with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
-
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 from a side-branch push with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
 
 ## See also

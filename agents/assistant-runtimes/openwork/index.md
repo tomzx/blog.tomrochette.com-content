@@ -155,7 +155,6 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-08 - Corrected the Status branch clause: `dev` is the repository's default branch and `main` answered 404 on 2026-12-08, where the note last read `main` committed on 2026-12-04 (v0.18.76 still the latest release); refreshed the open issue count and the last push date.
 - 2026-12-09 - Recorded v0.18.78 (2026-12-09, the same build-split conventions and no notes, v0.18.77 unpublished), with the `dev` default branch and the `main` 404 re-checked and refreshed issue counts.
 - 2026-12-10 - Recorded v0.18.79 (2026-12-10, the same build-split conventions and no notes), re-checked the `dev` default branch and the `main` 404, and refreshed the open issue count and the last push date.
-
 - 2026-12-11 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
 - 2026-12-13 - Refreshed the open issue count and the last push date, with the `dev` default branch and the `main` 404 re-checked (v0.18.79 still the latest release).
@@ -169,7 +168,6 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-28 - Refreshed the open issue count and the last push date, with the `dev` default branch committed 2026-12-28 and the `main` re-check still finding no commits (v0.18.83 still the latest release); the Compared-to line and both Cowork reference lines re-dated after the product page's banner changed to "Cowork is now part of Claude".
 - 2026-12-29 - Recorded v0.18.84 (2026-12-29, carrying the same build-split conventions with no further notes), with the open issue count refreshed, the `dev` default branch committed 2026-12-29, and the `main` re-check still finding no commits.
 - 2026-12-30 - Refreshed the open issue count and the last commit date (the `main` re-check still finding no commits, the `dev` default branch committed 2026-12-30, v0.18.84 still the latest release).
-
 - 2027-01-01 - Recorded v0.18.85 landing 2026-12-31 carrying the same build-split conventions, with the open issue count and the last-committed date refreshed.
 
 ## See also

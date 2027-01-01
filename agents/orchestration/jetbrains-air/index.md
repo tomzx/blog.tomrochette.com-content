@@ -84,10 +84,8 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - 2026-11-13 - Rotation re-verification (every cited URL re-fetched live); air.dev itself began redirecting to www.jetbrains.com/air/, the changelog resurfaced on the help site repurposed as a weekly Air Governance console changelog with no desktop version numbers, and the run-environments page moved to air-teams-editor.html, all recorded in Status and References, with 262.834.41 (2026-09-11) still the last verifiable desktop release.
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (air.dev and its redirect to jetbrains.com/air, the help-site changelog and four help pages, the launch post, the HN search and thread); no new verifiable release, 262.834.41 (2026-09-11) remains the last.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live, no factual drift.
-
 - 2026-12-12 - Rotation re-verified: the five help pages and the launch post re-fetched live; the help-site changelog now runs weekly console entries through December 6, 2026 still carrying no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live; the help-site changelog's weekly console entries now run through December 13, 2026 with no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live; the site-page record stands unchanged.
 
 ## See also

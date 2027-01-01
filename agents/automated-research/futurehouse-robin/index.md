@@ -81,7 +81,6 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-12-07 - Flag settled: the Asimov Press caution now carries the profile's own sentence (the founders will not know how good these models are until they are put in the lab and see what they come up with), which an earlier paraphrase rendered as "too early to know", and the reference line records the post date and the 2026-12-07 re-read.
 - 2026-12-14 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live, with the paper's volume and page range re-confirmed through Crossref's record (655, 497 to 505).
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live.
-
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-04-21); every cited URL re-fetched, the Nature paper page answering 503 to two clients this run, the wall recorded on its line.
 
 ## See also

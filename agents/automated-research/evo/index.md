@@ -74,7 +74,6 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-11-18 - Volatile re-verification: recorded the November 17 Daytona SDK cap fix (issue 114), the main branch's first commit since October 5, with v0.8.0 still the latest tag and PyPI release and the fix unreleased there.
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
-
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts restated (37 by the repository API, 17 issues and 20 pull requests by the search API, against 38 on November 18).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched with one wall recorded (the Zenodo citation record answering 403 to both the batch checker and a solo browser-UA curl, the citation kept beside its 2026-10-28 fetch), v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts unchanged (37 by the repository API); no other drift.
 

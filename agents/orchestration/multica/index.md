@@ -115,7 +115,6 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-05 - Volatile refresh: recorded v0.14.1 (2026-12-04) as the latest release.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.14.2 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v0.14.3 (2026-12-09, a changelog-list release).
-
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v0.15.0 (2026-12-11).
 - 2026-12-15 - Recorded the v0.15.1 release (2026-12-14).
 - 2026-12-16 - Recorded the v0.16.0 release (2026-12-15) after v0.15.0 and v0.15.1.

@@ -85,7 +85,6 @@ Not for team governance needs, scheduled or cloud execution, or anyone unwilling
 - 2026-12-14 - Rotation re-verification, re-fetching every cited reference (all live): v0.5.0 still the newest tag on the feed and the push date holding at 2026-12-08 (GitHub API), the README badge still carrying the Neovim v0.12+ floor beside the body's older 0.11.0 compatibility line, and the 300-point launch thread re-read at 300 points.
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live): v0.5.0 (published October 31) still the newest tag on the feed with the branch refactor still moving without new tags, the push date refreshed to 2026-12-19, against the GitHub API.
 - 2026-12-23 - Refreshed the push date to 2026-12-23 (GitHub API), with v0.5.0 still the newest release on the feed.
-
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.5.0 (October 31) still the newest release.
 - 2026-12-27 - Refreshed the push date to 2026-12-26 (GitHub API), with v0.5.0 (October 31) still the newest tagged release.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the default branch re-checked pushed 2026-12-26 and v0.5.0 (published October 31) still the newest tagged release, against the GitHub API.

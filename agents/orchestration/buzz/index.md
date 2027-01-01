@@ -86,7 +86,6 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-11-17 - Rotation re-verification (every cited URL re-fetched live: repository, ARCHITECTURE.md, VISION.md, releases, the Nostr reference); claims hold, desktop v0.5.30 (2026-11-14) still the latest release, the push date refreshed to 2026-11-17.
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, desktop-v0.5.30 still the latest release; main's unreleased batch recorded (Android enrollment retryable across push replay races, an age restriction applied to Android push wakes, nip-fi disconnects scoped to tokens issued through revoke_through).
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, desktop v0.5.30 still the latest release; main's unreleased batch recorded (canvas set guarded with --expected, the iOS error for a channel that was not created, relay call-site stacks trimmed).
-
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-12 (main 2026-12-11), desktop-v0.5.30 (2026-11-14) still the last release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the repo API re-read through gh api); the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), desktop-v0.5.30 (2026-11-14) still the last release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).

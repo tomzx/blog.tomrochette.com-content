@@ -130,13 +130,11 @@ If your changes are mostly small, that row alone picks your column.
 - 2026-12-02 - Extended Arc Kit's License cell with the CC BY-SA 4.0 term its LICENSE file carries on the arc42 and Q42 material, and corrected its Adoption cell's no-HN-footprint reading to one 1-point self-submission.
 - 2026-12-05 - Refreshed the Adoption cells' dated download figures from this run's reads: GSD at 100.6k npm downloads a month, OpenSpec at 6.4M, PDD Kit at 957, and Spec Kitty at 2.2k PyPI, each as of 2026-12-05 (star figures untouched).
 - 2026-12-09 - Refreshed the adoption cells' dated download figures from this run's reads: cc-sdd at 73k npm downloads a month, MCP Probe Kit at 1,228, PDD Kit at 657 (traced to its note's 2026-12-08 read), and Spec Kitty at 2.3k PyPI, each as of its read date (star figures untouched).
-
 - 2026-12-10 - Refreshed the adoption cells' dated download figures from this run's reads: GSD at 99.6k npm downloads a month, OpenSpec at 6.7M, PDD Kit at 633, and Spec Kitty at 2k PyPI, each as of 2026-12-10 (star figures untouched).
 - 2026-12-16 - Refreshed the MCP Probe Kit adoption cell's npm figure from this run's rotation read (1,721 downloads a month, as of 2026-12-16) and noted in the Spec Kitty cell that the 4.0 release candidates publish on GitHub Releases since rc9 (star figures untouched).
 - 2026-12-22 - Refreshed the OpenSpec adoption cell's npm figure from this run's volatile read (7.6M downloads a month, as of 2026-12-22) (star figures untouched).
 - 2026-12-25 - Refreshed the adoption cells' dated download figures from this run's reads (cc-sdd 70k, GSD 112k, OpenSpec 8M npm downloads a month, each as of 2026-12-25, star figures untouched), corrected the AI Unified Process Kind cell to eight layer plugins with the marketplace-only install, and re-pointed the PDD Kit adoption cell's npm figure to pdd-toolkit after the registry began answering Not Found for the pdd-kit name.
 - 2026-12-26 - Refreshed the adoption cells' dated download figures from this run's reads (GSD 114k and MCP Probe Kit 1,419 npm downloads a month, PDD Kit 753, and Spec Kitty still 2k PyPI downloads a month at the new as-of, each as of 2026-12-26, star figures untouched).
-
 - 2026-12-29 - Added PeerSpec column.
 
 ## See also

@@ -88,14 +88,10 @@ Not for CI gating and not for anyone expecting a machine verdict; Hunk deliberat
 - 2026-12-14 - Recorded the v0.26.0-beta.1 prerelease (2026-12-14) and refreshed the activity line: pushed moved to 2026-12-14 with the beta.1 preparation (PRs 1389 and 1400) and the 12-12 session restore after a terminal restart through OSC 7577 (PR 1394); v0.25.0 still the newest stable release.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the GitHub API URLs answer the shared unauthenticated limit in the batch and were read through the authenticated API), recorded the v0.26.0 stable release (2026-12-14), which ends the 0.25 stable line and packages the beta-line changes the note already lists; pushed stays 2026-12-14.
 - 2026-12-19 - Corrected the push reading: the repository-level 2026-12-19 move is a side-branch push with the default branch still at 2026-12-14; v0.26.0 still the newest release.
-
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-23 with the default branch's 12-22 and 12-23 batch (the complete-file browser open behind `hunk open --web`, PR 1422, then fixes and one perf commit across the diff, web, CLI, and security surfaces, PRs 1423 through 1436, among them the dedicated PR security-review workflow pinning hunk-reviewed, PR 1431); v0.26.0 still the newest release.
-
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-25 with the UI draw-performance batch (once-per-keypress drawing, visible-rows-first painting, and the wrapped-review resize fix); v0.26.0 still the newest stable release.
-
 - 2026-12-28 - Refreshed the activity line: pushed moved to 2026-12-27 with the default branch's 12-27 batch (keyboard replies kept targeted after a note is edited, PR 1553, patched WebSocket and workspace-tooling advisories, PR 1552, and the pty session-daemon test work, PR 1554), and recorded the v0.27.0-beta.0 prerelease (2026-12-23, complete files in the browser behind `hunk open --web` and embeddable review pages), opt-in against 0.26.0; v0.26.0 still the newest stable release.
 - 2026-12-29 - Recorded the v0.27.0 stable release (2026-12-29, the changelog publication, PR 1565, and the publish, PR 1566) after the v0.27.0-beta.1 prerelease (2026-12-28, the startup isolation work, PR 1564, and the Bun startup-files-in-cwd fix, PR 1562), and refreshed the activity line: pushed moved to 2026-12-29 with the Modem credit moved to modem.ai (PR 1468); the update channels now serve 0.27.0.
-
 - 2027-01-01 - Refreshed the activity line: the default branch moved 2026-12-31 with the inline note-card theme backgrounds fix (PR 1540), the session-list daemon-reachability field (PR 1535), and the character-anchored highlights fix (PR 1576); v0.27.0 still the newest stable release.
 
 ## See also

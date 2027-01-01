@@ -112,7 +112,6 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-25 - Volatile refresh: recorded cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) as the train heads (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded cli-v29.18.0 and web-v20.11.1 (both 2026-12-28) as the train heads (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded the CLI line at cli-v29.22.1, the web line at web-v20.12.2 (both 2026-12-29), and the oma-code train opening at oma-code-v0.3.5.
 - 2026-12-31 - Recorded the cli head at cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) (GitHub releases feed).
 

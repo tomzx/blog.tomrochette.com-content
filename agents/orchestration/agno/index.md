@@ -98,9 +98,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-10-07 - Added the agno-agi/agno star history chart to the Status section.
 - 2026-10-09 - Recorded v3.1.2 (October 8, conversation compaction, a Codex external-agent adapter, a HyDE query transformer, and a shared browser-origin policy) as the new latest release on GitHub and PyPI.
 - 2026-10-13 - Recorded v3.1.3 (October 12, durable ClaudeAgent sessions that resume on any replica from a mirrored `agno_transcripts` table) as the new latest release on GitHub and PyPI.
-
 - 2026-10-20 - Recorded v3.1.5 and v3.1.6 (both 2026-10-19, sandboxed-agent repositories and eval case run arguments) on the release train, PyPI tracking at 3.1.6.
-
 - 2026-10-25 - Recorded v3.1.10 (2026-10-23) as the latest release on GitHub and PyPI.
 - 2026-10-31 - Re-verified in rotation: every cited URL re-fetched live (pricing unchanged at $150 with the $30/$95/$300 add-ons); recorded v3.1.12 (2026-10-29, native approval flows for harness agents) as the latest release on GitHub and PyPI.
 - 2026-11-04 - Status refresh: the push date refreshed to 2026-11-04; v3.1.12 still the latest release on GitHub and PyPI.
@@ -111,7 +109,6 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, v3.2.1 still the latest release; main's unreleased batch recorded (the Super Agent reading the company's rules before it records or approves work and saying when work a conversation started has ended).
 - 2026-12-03 - Volatile refresh: recorded v3.3.0 (2026-12-02, the Company Product to Goal rename and the token-scopes authorization change as breaking changes) as the latest release.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v3.3.2 (2026-12-08).
-
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to v3.3.3 (2026-12-11, human-in-the-loop MCP elicitation).
 - 2026-12-15 - Recorded the v3.3.4 release (2026-12-14).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with the Free, Pro $150 (the $30, $95, and $300 add-ons), and Enterprise tiers unchanged, the default branch pushed 2026-12-18, v3.3.4 still the latest release on GitHub and PyPI.

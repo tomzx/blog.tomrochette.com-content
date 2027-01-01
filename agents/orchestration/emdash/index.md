@@ -117,7 +117,6 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-25 - Volatile refresh: recorded v1.2.25 (2026-12-25) as the Classic line head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v1.2.26 (2026-12-26) as the Classic line head (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v1.2.29 (2026-12-28) as the stable head (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded v1.2.31 (2026-12-29) as the newest stable with the canary line riding.
 - 2026-12-31 - Recorded the newest stable at v1.2.35 (2026-12-30) (GitHub releases feed).
 

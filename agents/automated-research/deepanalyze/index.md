@@ -76,7 +76,6 @@ Not for audit-sensitive analysis: the loop's only judge is the model that wrote 
 - 2026-12-07 - Flag settled: the Status line's video wording now names the November 2 commit title it paraphrases (PR #131's one-line README diff swaps the hosted video asset link), and that commit joined the References.
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul, the Hugging Face usage footprint re-read at 186 trailing-month downloads and 90 likes, and the homepage caution still holding (title, five authors, and links filled in).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul, and the Hugging Face usage footprint re-read at 223 trailing-month downloads and 90 likes (from 186 and 90 on December 14), recorded at its fresh fetch date.
-
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul.
 
 ## See also

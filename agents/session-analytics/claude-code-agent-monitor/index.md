@@ -85,14 +85,11 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-08 - Recorded v2.5.1 (2026-12-07, published after the morning pass: the hookless-session Interrupted fix, subagent tool events read once, Helm base URL subpaths, and a jsdom Storage test fix, four first-time contributors), which shipped the merges that pass recorded as unreleased.
 - 2026-12-10 - Rotation re-verification: every cited URL re-fetched and live; no release after v2.5.1 and no default-branch commit after the 2026-12-07 release merge; forks 281 to 284, open issues unchanged at 51.
 - 2026-12-11 - Volatile re-verification: no release after v2.5.1 and no default-branch commit after the 2026-12-07 release merge, the 2026-12-11 push landing off the default branch; forks 284 to 286, open issues unchanged at 51, the pushed date moved to 2026-12-11.
-
 - 2026-12-16 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged except open issues 51 to 54 (pushed 2026-12-11 off the default branch, v2.5.1 still the latest release, forks 286); the Compared-to Token Monitor line moved to its current 56 named tools.
 - 2026-12-18 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-18 push landing off the default branch); forks 286 to 289, open issues 54 to 55 on the repos endpoint with the issues-only search reading 25 (the difference open pull requests).
-
 - 2026-12-22 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-21 push landing off the default branch); forks 289 to 290, open issues 55 to 57 on the repos endpoint with the issues-only search reading 26 (the difference open pull requests), the pushed date moved to 2026-12-21.
 - 2026-12-26 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-25 push landing off the default branch); forks 290 to 292, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 58 (32 open pull requests), the pushed date moved to 2026-12-25.
 - 2026-12-27 - The Compared-to Token Monitor figure moved from 56 to the current 58 named tools (owed by the 2026-12-23 recount sweep).
-
 - 2026-12-30 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-28 push landing off the default branch); forks 292 to 296, open issues unchanged at 26 through the issues-only search with open pull requests 32 to 33 (the repos endpoint's 59 agreeing), the pushed date moved to 2026-12-28.
 ## See also
 

@@ -84,20 +84,17 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 - 2026-12-03 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs book introduction, the archived Android port, the HN thread via Algolia, the v0.9.0 release notes), v0.9.0 (2026-11-12) confirmed still the latest release, the ownership motto and the provider, channel, and tool counts intact, the four-opinion philosophy still the docs book's framing, the Android port confirmed still archived, the Hacker News thread still at 6 points, the README's config section now labeling its example a V3 config while the v0.9.0 release notes still name schema version 4 (a README wording lag to re-check next rotation), with the push and open-issue figures refreshed.
 - 2026-12-08 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
-
 - 2026-12-11 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release).
 - 2026-12-13 - Refreshed the open issue count and the last commit date (v0.9.0 still the latest release); the README's V3-config wording lag named on 2026-12-03 persists.
 - 2026-12-14 - Recorded v0.9.1 (2026-12-13, 533 commits from 77 contributors: ZeroCode turn steering, Telegram group trust, eight new model and web search providers, the GHSA-c465-588p-7gpc shell path-check fix with tightened tool, webhook, and unattended-run checks, and the breaking changes: Gemini CLI provider and tool removed, IRC and Twitch moved to plugins, certificate ledger upgraded from version 2 to 4), with the open issue count refreshed; the README's V3-config wording lag persists through v0.9.1.
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, the docs book introduction, the archived Android port at 306 stars, the HN thread), v0.9.1 (2026-12-13) confirmed still the latest release, the ownership motto, the provider and channel counts, and the four-opinion philosophy intact, the Android port confirmed still archived, and the README's config example still labeled a V3 config while naming schema version 4 current (the wording lag persists), with the push and open-issue figures refreshed.
-
 - 2026-12-18 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
 - 2026-12-20 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
 - 2026-12-23 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
 - 2026-12-28 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release).
 - 2026-12-29 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release, the default branch's last commit moved to 2026-12-29).
 - 2026-12-30 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-30, v0.9.1 still the latest release).
-
 - 2027-01-01 - Refreshed the open issue count and the last-committed date (v0.9.1 still the latest release).
 
 ## See also

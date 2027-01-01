@@ -77,10 +77,8 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 - 2026-11-05 - Rotation re-verification: all seven references re-fetched and current, with no push since October 6 and the HN footprint still at zero hits; folded the AutoResearch-Factory siblings AutoSR and AgonAlpha into the note as ecosystem evidence (SciPIvot routed as benchmark-kind).
 - 2026-11-20 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; recorded the paper's v2 revision (November 10), which reads "hundreds of iterations" where v1 carried the 444 figure, with the prompt-surface table and the 22-entry taxonomy unchanged.
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched and live, with no push since October 6 and the HN footprint still at zero; read the October 6 push as the lite branch's, with main's newest commit dating to September 30, and recorded the AutoSR sibling's December 1 push.
-
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the README's Prompt Economy framing and the topic-to-experiment workflow unchanged.
 - 2026-12-20 - Rotation re-verification: all eight references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the paper's v2 framing, the prompt-surface table, and the sibling records unchanged.
-
 - 2026-12-28 - Rotation re-verification: all eight references re-fetched and live (the repository API reference re-read through the authenticated API), no push since October 6 and the HN footprint still at zero, and the three AutoResearch-Factory siblings re-read (AutoSR still the most recently pushed, December 1), with the paper's v2 framing and the prompt-surface records unchanged.
 
 ## See also

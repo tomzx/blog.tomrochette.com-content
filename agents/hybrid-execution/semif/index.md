@@ -89,13 +89,9 @@ I run the browser demo before I believe any latency claim in this category, and 
 - 2026-11-08 - Full re-verification on rotation: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, only the fork count moved (357 to 356), and nothing else changed.
 - 2026-11-14 - Full re-verification on rotation: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, only the fork count moved (356 to 355), and nothing else changed.
 - 2026-11-21 - Full re-verification on rotation: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, only the fork count moved (355 to 356), and nothing else changed.
-
 - 2026-12-09 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (356 to 357), and nothing else changed.
-
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (357 to 358), and nothing else changed.
-
 - 2026-12-22 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (358 to 359), and nothing else changed.
-
 - 2026-12-28 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (359 to 358), and nothing else changed.
 
 ## See also

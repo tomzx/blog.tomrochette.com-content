@@ -137,7 +137,6 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-07 - Volatile refresh: recorded Paseo advancing to v0.19.3 (2026-12-06, fix for agents waking each other with finish notifications).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.20.3 (2026-12-09).
 - 2026-12-11 - Volatile refresh: recorded v0.21.0 (2026-12-11, the redesigned mobile sidebar) as the release head.
-
 - 2026-12-12 - Volatile refresh: recorded v0.21.1 (2026-12-11, the daemon-password fix for non-loopback addresses) as the release head.
 - 2026-12-13 - Volatile refresh: recorded v0.21.2 (2026-12-13, the Command Center Archived tab) as the release head.
 - 2026-12-14 - Recorded the v0.21.3 release (2026-12-13).
@@ -147,7 +146,6 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-22 - Volatile refresh: recorded the stable line at v0.22.3 (2026-12-22).
 - 2026-12-23 - Volatile refresh: recorded the release line at v0.22.4 (2026-12-23).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the stable line moving to v0.23.0 (2026-12-28) with the nightly line riding.
 
 ## See also

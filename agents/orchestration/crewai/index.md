@@ -103,7 +103,6 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-03 - Volatile refresh: recorded 1.15.48 (2026-12-02, the tool-call retention and approval-pause features plus the semver security bump) as the latest release.
 - 2026-12-05 - Volatile refresh: recorded 1.15.49 (2026-12-03) and 1.15.50 (2026-12-04, the approval stand-in and the transformers security floor) as the latest releases.
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.15.51 (2026-12-08).
-
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.15.52 (2026-12-11, conversational agents and agent projects out of experimental).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the pricing page re-read with Basic free (the 50 monthly executions) and Enterprise custom unchanged and the 65 percent Fortune 500 claim standing, the default branch pushed 2026-12-18, 1.15.52 still the latest release on GitHub and PyPI.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).

@@ -73,7 +73,6 @@ Not for production use: seven commits, no releases, and an unresolved attributio
 - 2026-12-10 - Rotation re-verification: five of six references re-fetched and live with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403, the wall standing as recorded.
 - 2026-12-15 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403, the wall standing as recorded.
 - 2026-12-22 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403 in the batch, the wall standing as recorded.
-
 - 2026-12-29 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16); the star-history chart's batch 403 answered 200 solo, and the PR Newswire announcement still answers 403, the wall recorded.
 
 ## See also

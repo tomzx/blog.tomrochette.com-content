@@ -93,7 +93,6 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live; v0.19.0 as recorded above still the release head, the repository pushed 2026-12-11.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; v0.20.2 (2026-12-19) still the latest release, the dev default branch pushed 2026-12-19 (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the breaking v0.21.0 release (2026-12-28: event files under ~/.archon/events requiring `archon event move`, a plugin marketplace, crash isolation for PostgreSQL, plugins, and projects).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the dev default branch pushed 2026-12-29 with v0.21.0 (2026-12-28) still the latest release, no factual drift past the volatile record above.
 

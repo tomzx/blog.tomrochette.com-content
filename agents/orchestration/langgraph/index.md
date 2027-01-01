@@ -111,7 +111,6 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to 1.3.0 (2026-12-08).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to 1.3.1 (2026-12-10, message-write and superstep index performance fixes).
 - 2026-12-11 - Volatile refresh: recorded the CLI line at cli==0.5.1 (2026-12-11), now the release feed's head.
-
 - 2026-12-12 - Volatile refresh: recorded the release line advancing to 1.3.3 (2026-12-12, v3 event streaming deprecated).
 - 2026-12-15 - Recorded the package-line tags checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14) beside the 1.3.3 core head.
 - 2026-12-16 - Recorded the CLI line at cli==0.5.2 (2026-12-15).

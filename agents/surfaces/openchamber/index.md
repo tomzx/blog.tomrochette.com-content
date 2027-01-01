@@ -106,14 +106,10 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-12-17 - Volatile re-verification on the pushed and released signals, recorded v2.10.2 (December 16, Leads standing teams with Overview oversight and batched routine reports, rewind-conversation-only, up to five quick replies, deny-permission notes, attachment and PNG message save options, heatmap, waterfall, and Gantt charts in replies, and machine-grouped sidebar filtering) as the latest above v2.10.1; commits landing December 17 (MIT, not archived).
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the release train unchanged at v2.10.2 (December 16).
 - 2026-12-20 - Volatile re-verification on the released signal, recorded v2.11.0 (December 18, the Voice Conversation mode with mid-reply interruptions and talk-over, locked-phone mobile conversations ending from the lock screen, the per-language voice choice, and Conversation speech independent of automatic reading) as the latest above v2.10.2, published the same day as the 2026-12-18 pass and caught by this releases re-read; commits landing December 20 (MIT, not archived).
-
 - 2026-12-22 - Volatile re-verification on the released and pushed signals, recorded v2.11.1 (December 20, Squad with agents picking tasks from one queue under a lead-assembled team and Overview showing who works on what, and shell commands surfaced above the composer) above v2.11.0 as the latest, published after that day's pass; the repository pushed December 22, 2026 (MIT, not archived).
-
 - 2026-12-23 - Volatile re-verification on the released and pushed signals, recorded v2.11.2 (December 22, agents messaging each other while they work with the lead-panel task view showing what blocks a task, how long it ran, and which files its report attached, and a first-launch getting-started tour replayable from Settings) as the newest release; the repository pushed December 23, 2026 (MIT, not archived).
-
 - 2026-12-26 - Volatile re-verification on the pushed and released signals: recorded v2.12.0 (December 24, the five-second Undo for deleted sessions) above v2.11.2 as the new head, the repository pushed December 26.
 - 2026-12-27 - Volatile re-verification on the released signal, recorded v2.12.1 (December 26, published after the 26th's pass: the file menu revealing a file in the file manager with rename and delete) above v2.12.0 as the head; the repository pushed December 27.
-
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live: the release train unchanged at v2.12.1 (December 26), the site and docs re-read standing with the Support badge still linking Patreon, the launch thread still 190 points, and the repository pushed January 1, 2027 (MIT, not archived).
 
 ## See also

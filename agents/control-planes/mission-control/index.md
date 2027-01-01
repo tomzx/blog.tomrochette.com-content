@@ -87,7 +87,6 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - 2026-12-23 - Volatile refresh: the counters refreshed by type (10 open issues, 21 open pull requests as of 2026-12-23) with the default branch holding at the 2026-12-18 dependency bumps and the repository pushed 2026-12-21 off it.
 - 2026-12-27 - Volatile refresh: the default branch moved to the 2026-12-27 fix making local CLI sessions responsive and inspectable (#993) behind the toolchain upgrade to ESLint 10, Vitest 5, and jsdom 31 (#1064); the counters refreshed by type (9 open issues, 14 open pull requests as of 2026-12-27) with no release past v2.4.1.
 - 2026-12-29 - Release line moved to v3.0.0 (2026-12-28), a security release completing agent-key and strict-workspace confinement and fixing forgeable header authentication with every version up to and including 2.4.1 affected, its breaking changes read from the release note (the proxy-shared `MC_PROXY_HEADER_SECRET` replacing `MC_PROXY_AUTH_HEADER`, agent keys stripped of operator and host functions and self-serve settings changes, strict workspaces cut off from deployment-wide administration); the quiet-train caution was rewritten for the resumed train's three security releases, and the counters refreshed by type (9 open issues, 11 open pull requests as of 2026-12-29).
-
 - 2027-01-01 - Volatile refresh: the default branch moved to the scheduled workflow triggers removal (#1070); the counters refreshed by type (9 open issues, 12 open pull requests as of 2027-01-01).
 
 ## See also

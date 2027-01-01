@@ -71,7 +71,6 @@ Not for novelty-seeking discovery runs, which the authors themselves score as th
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch and a solo browser request, and keeps its citation with the wall recorded.
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch, a solo re-fetch, and the alternate text client erroring, the citation kept with the wall recorded.
 - 2026-12-22 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch with the solo text-client re-attempt erroring, the citation kept with the wall recorded.
-
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2025-07-19, dormant, no release); every cited URL re-fetched, the NEJM AI DOI's 403 wall met again from two clients and recorded on its line.
 
 ## See also

@@ -104,7 +104,6 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.1.88 (2026-12-09).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v0.1.90 (2026-12-10).
 - 2026-12-11 - Volatile refresh: recorded v0.1.91 (2026-12-11) at the head of the release line.
-
 - 2026-12-12 - Volatile refresh: recorded v0.1.92 (2026-12-11) at the head of the release line.
 - 2026-12-13 - Volatile refresh: recorded v0.1.94 (2026-12-13) at the head of the release line.
 - 2026-12-14 - Recorded the v0.1.95 release (2026-12-14).
@@ -117,7 +116,6 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-25 - Volatile refresh: recorded v0.1.119 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.1.113.
 - 2026-12-26 - Volatile refresh: recorded v0.1.123 (2026-12-25) as the train head past v0.1.121, both cuts published the same day (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.1.127 (2026-12-27) as the train head (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded the renumber to calendar versioning: the line moved from v0.1.127 (2026-12-27) to v26.12.2804 (2026-12-28) with the daemon train riding both readings.
 - 2026-12-31 - Recorded the train head moving to v26.12.3002 (2026-12-30) (GitHub releases feed).
 

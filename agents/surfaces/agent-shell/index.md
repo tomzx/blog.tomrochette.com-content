@@ -78,16 +78,11 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-13 - Volatile re-verification on the pushed signal: the repository pushed December 13, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (11 answering 200, the two api.github.com URLs answering 403 to the batched fetch while the authenticated gh api reads them, so no dead source): the package header re-read at version 1.0.5 above the recorded 0.99.7, the README roster re-read at 26 supported agents above the recorded 25, still no tagged release with MELPA still the versioned channel, and open issues re-read at 15; the repository pushed December 14, 2026 (GPL-3.0, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (GPL-3.0, not archived), still no tagged release.
-
 - 2026-12-19 - Volatile re-verification on the pushed signal: the package header re-read at version 1.0.9 above the recorded 1.0.5, the README roster re-read at the same 26 supported agents, still no tagged release with MELPA the versioned channel; the repository pushed December 18, 2026 (GPL-3.0, not archived).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.2 above the recorded 1.0.9, the README roster unchanged at 26 supported agents, the repository pushed December 21, 2026 (GPL-3.0, not archived).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.5 above the recorded 1.1.2, the repository pushed December 23, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2026-12-28 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.8 above the recorded 1.1.5, the README roster re-read at 27 supported agents above the recorded 26, the repository pushed December 27, 2026 (GPL-3.0, not archived), still no tagged release.
-
 - 2026-12-30 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.12 above the recorded 1.1.8, the README roster re-enumerated at the same 27 start commands, the repository pushed December 29, 2026 (GPL-3.0, not archived), still no tagged release. The December 17 and December 19 bullets returned to date order.
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.21 above the recorded 1.1.12, the README roster re-enumerated at 30 start commands (three above the recorded 27, Qoder CLI, Codebuddy, and Command Code the new starts), the repository pushed December 31, 2026 (GPL-3.0, not archived), still no tagged release.
 
 ## See also

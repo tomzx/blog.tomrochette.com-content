@@ -82,22 +82,18 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-01 - Rotation re-verification: every cited URL re-fetched live (repo, README, PyPI via the registry API, the launch thread via Algolia, both comparison repos), v0.4.2 (2026-11-21) confirmed still the newest release at nineteen PyPI releases with the Alpha classification current, the OpenClaw positioning still absent from the README, and the WebUI, terminal, and 15-plus chat-app surfaces intact, with refreshed issue counts.
 - 2026-12-08 - Recorded v0.5.0 (2026-12-07 on GitHub and PyPI the same day: a Chats list tracking replies in progress and saved chats in step across devices on one gateway, edit-and-resend that rewrites history from that message onward without undoing file changes, restricted workspace access as the new-setup default, on-demand MCP tool and `.agents/skills/` discovery, and a chat-list request measured at 3,123 ms falling to 42 ms cold across 1,063 stored conversations), with `edit_file` callers directed to `apply_patch`, the Alpha classification confirmed current on PyPI at twenty releases, and the open issue count and last push date refreshed.
 - 2026-12-09 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
-
 - 2026-12-11 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 - 2026-12-13 - Refreshed the open issue count and the last push date (v0.5.0 still the latest release).
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live (repo, README, and the PyPI registry, the v0.5.0 release notes, the launch thread via Algolia, both comparison repos), recorded v0.5.1 (2026-12-14 on GitHub and PyPI the same day: stable prompt content reused between tool calls and lighter recovery checkpoints, reconnecting chats restoring in-progress replies, and an idle TUI avoiding unnecessary redraws), with the Alpha classification confirmed current on PyPI at twenty-one releases, the two-name maintainers table intact in the README, and the open issue count and last push date refreshed.
-
 - 2026-12-16 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and README, the PyPI registry, the v0.5.0 release notes, the launch thread, both comparison repos), v0.5.1 (2026-12-14) confirmed still the latest release with the Alpha classification current on PyPI at twenty-one releases, the two-name maintainers table, the 15-plus chat-app claim, and the README's OpenClaw-positioning absence intact, with the open issue count and the last push date refreshed.
-
 - 2026-12-18 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-20 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-23 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-28 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-29 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-30 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
-
 - 2027-01-01 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 
 ## See also

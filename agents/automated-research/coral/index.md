@@ -72,7 +72,6 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 - 2026-12-05 - Rotation re-verification: all seven references re-fetched, with v0.7.21 still the latest release, main still at September 6, and dev still at October 19, both merges re-read from their pull request records since the events feed now carries stars and forks only; the release pause read at just under thirteen weeks.
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause read at just over fourteen weeks.
 - 2026-12-20 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause re-read at just over fifteen weeks.
-
 - 2026-12-28 - Rotation re-verification: all seven references re-fetched (the releases and events API references re-read through the authenticated API, the events feed still carrying stars and forks only), status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19); the release pause re-read at sixteen weeks.
 
 ## See also

@@ -89,7 +89,6 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-05 - Recorded v4.12.0 (2026-12-04: workflows and scheduled tasks, both in beta, per-bot message policy and command settings, and a Workspace assistant that builds and runs workflows and bots, over database migrations 0054 through 0066 with the same backup-first upgrade note), with v4.12.0 confirmed the latest release.
 - 2026-12-08 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after an anonymous 403, the README, the PyPI registry, the docs features page, the Cloud console, the HN footprint search), v4.12.0 (2026-12-04) confirmed still the latest release with the Production/Stable classification current; recorded the LangBot Cloud Dedicated plans repriced in the console's structured data (Basic $16 to $19 a month, Pro $35 to $40, the CNY and JPY prices raised to match), appending both to the Price history, and refreshed the open issue count and the last push date.
 - 2026-12-09 - Recorded v4.12.1 (2026-12-08, GitHub and PyPI the same day: the Workspace assistant reading attached files and images, sidebar search and a New menu, plugin webhook and command-reply monitoring, and Runner, MCP, and plugin SDK reliability fixes over migration 0067), with refreshed issue counts.
-
 - 2026-12-11 - Refreshed the open issue count and the last push date (v4.12.1 still the latest release).
 - 2026-12-12 - Recorded v4.12.2 (2026-12-12, GitHub and PyPI the same day: chats showing tool-call and knowledge-retrieval progress, Runners exchanging files with Codex, Claude Code, ACP, and remote services, Feishu-compatible push webhooks, LangBot Desktop signing in with the LangBot Account through the system browser, and Box, plugin runtime, and Runner fixes over migrations 0068 through 0070), with the open issue count and the last push date refreshed and the Cloud console's structured-data prices re-read unchanged (Basic $19 and Pro $40 a month).
 - 2026-12-13 - Refreshed the open issue count and the last push date (v4.12.2 still the latest release).
@@ -102,7 +101,6 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-28 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 - 2026-12-29 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
-
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.12.4 stable still the latest release).
 
 ## See also

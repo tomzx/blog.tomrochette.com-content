@@ -87,11 +87,9 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-11-22 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (the repository still pushed 2026-11-05 with v0.1.24 the newest release, the raindrop.ai pricing still Hobby free with 1,000 events a month and Pro at $299 plus per-event overage, the launch thread still at 9 points).
 - 2026-12-05 - Re-read Raindrop Cloud's prices from the home page's pricing section and added the overage rates ($0.003 an event up to 1M, then $0.002), with every tier unchanged at Hobby $0 and Pro $299 a month.
 - 2026-12-05 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (v0.1.24, last push 2026-11-05), no dated volatile figure to refresh.
-
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (v0.1.24 still the newest release, the repository last pushed 2026-11-05, the 2026-12-05 pricing read stands).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the raindrop.ai pages, the pricing home, the Series A post, and the launch thread still 9 points), v0.1.24 still the newest release, and the repository-level 2026-12-17 push read as a side-branch move with the default branch still 2026-11-05.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, the raindrop.ai home re-read with Hobby still $0 with 1,000 events a month included and Pro still $299 plus the $0.003 up to 1M then $0.002 per-event overage, the launch thread re-confirmed at 9 points), no dated volatile figure to refresh.
-
 - 2027-01-01 - Recorded the Raindrop Cloud repricing (Pro $299 a month to $29, the first per-event overage rate $0.003 to $0.0033, Hobby still $0 with 1,000 events a month) and re-verified in rotation: every cited URL re-fetched and live, the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, and the launch thread re-confirmed at 9 points.
 
 ## See also

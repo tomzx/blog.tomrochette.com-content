@@ -85,18 +85,12 @@ Not for anyone expecting the Apache-2.0 editor to resume; that line is legacy, a
 - 2026-12-16 - Rotation re-verification caught the status change: the GitHub API reads the repository not archived on 2026-12-16 (the flag stood through the December 11 check), following the December 11 "update readme!" commit, the first push since June 2, 2026, with v1.3.4 (April 2025) still the newest tagged release and both threads unchanged (948 points, 2 points); Status, the definition line, and the archive caution rewritten from dead-as-maintained to dormant with the archive lifted, the index one-liner corrected, and the References lines appended.
 - 2026-12-19 - The pivot caught: the repository returned from dormancy as a different product, the December 3 commit renaming Dispatch to the Void logo with an MIT LICENSE file replacing the legacy editor's Apache-2.0, a fresh v0.2.x release train (v0.2.36 through v0.2.40 on December 19) below the frozen v1.3.4, and the README directing editor users to voideditor/void-legacy and the legacy tag; definition, thesis, What it is, Status, Strengths, Cautions, Pricing with a seeded Price history, Compared to, and Bottom line rewritten, and the index one-liner and matrix cells corrected.
 - 2026-12-20 - Volatile re-verification on the released signal: the train grew to v0.2.49, with v0.2.46 through v0.2.49 published December 20 above v0.2.41 through v0.2.43 published December 19, all bodies download links only, catching the same-day trap where the December 19 rewrite recorded the train at v0.2.40; the repository pushed December 20, 2026 (MIT, not archived).
-
 - 2026-12-22 - Volatile re-verification on the released and pushed signals: the train grew to v0.2.52, with v0.2.50 through v0.2.52 published December 20 through 22 above v0.2.49, all bodies download links with no notes; the repository pushed December 22, 2026 (MIT, not archived).
-
 - 2026-12-23 - Volatile re-verification on the released and pushed signals: the train grew to v0.2.66, with v0.2.53 through v0.2.66 published December 22 and 23 with download-link bodies above v0.2.52; the repository pushed December 23, 2026 (MIT, not archived).
-
 - 2026-12-26 - Volatile re-verification on the pushed and released signals: recorded the fourteen download-link-only releases v0.2.67 through v0.2.80 (December 23 through 26, eight of them landing after the last-verified day's pass) above v0.2.66, the train head moving to v0.2.80 with the repository pushed December 26.
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: recorded v0.2.81 (December 28, download-link body) above v0.2.80 as the train head, the repository pushed December 28.
-
 - 2026-12-30 - Volatile re-verification on the pushed and released signals: recorded v0.2.82 (December 30, download-link body) above v0.2.81 as the train head, the repository pushed December 30.
-
 - 2026-12-31 - Volatile re-verification on the pushed and released signals: recorded v0.2.83 (December 30, download-link-only body) above v0.2.82 as the newest release; the repository pushed December 31.
-
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v0.2.84 through v0.2.86 (all January 1, download-link-only bodies) above v0.2.83 as the newest releases; the repository pushed January 1, 2027.
 
 ## See also

@@ -118,13 +118,9 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-17 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 17, 2026 (MIT, not archived), the stable train unchanged at 1.151.0 (December 15); the Changes entries returned to date order after the December 16 bullet was found sitting between the December 11 and December 13 entries.
 - 2026-12-18 - Rotation re-verification with every cited URL re-fetched live: the plans page re-read with the plan ladder, the base-plus-Flex credit presentation, the 1,500/7,000/20,000 totals, and the Copilot access option unchanged, and the release list re-read with 1.151.0 (December 15) still the current stable above 1.150.0; microsoft/vscode pushed December 18, 2026 (MIT, not archived).
 - 2026-12-19 - Volatile re-verification on the pushed and released signals: recorded 1.151.1 (December 19) as the current stable above 1.151.0; microsoft/vscode pushed December 19, 2026 (MIT, not archived).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 22, 2026 (MIT, not archived), the stable train unchanged at 1.151.1 (December 19).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: microsoft/vscode pushed December 23, 2026 (MIT, not archived), the stable train unchanged at 1.151.1 (December 19).
-
 - 2026-12-31 - Rotation re-verification, every cited URL re-fetched live: the stable train unchanged at 1.151.1 (December 19) with the update pages standing and the repository pushed daily.
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the stable train unchanged at 1.151.1 (December 19), the repository pushed daily.
 
 ## See also

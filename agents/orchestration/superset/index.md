@@ -137,7 +137,6 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-23 - Volatile refresh: recorded the desktop line at desktop-v2.0.23 (2026-12-22), cli-v2.0.23 riding as a prerelease.
 - 2026-12-25 - Volatile refresh: recorded desktop-v2.0.24 (2026-12-24) as the desktop head with cli-v2.0.24 riding as a prerelease and the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded desktop-v2.1.0 (2026-12-28), the v2.1 line opening, as the desktop head (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded desktop-v2.2.0 (2026-12-29) as the newest desktop release with cli-v2.2.0 riding as a prerelease.
 
 ## See also

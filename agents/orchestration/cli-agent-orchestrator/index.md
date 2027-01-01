@@ -75,7 +75,6 @@ Not for anyone needing independent validation first, and not for local-first min
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); GitHub v2.6.0 (2026-12-07) still the release head with PyPI re-read at 2.5.5 on 2026-12-14.
 - 2026-12-22 - Recorded PyPI catching up to GitHub at 2.6.0 (published 2026-12-17), the channels' divergence closed.
 - 2026-12-25 - Volatile refresh: recorded v2.7.0 (2026-12-25) on both channels, GitHub and PyPI level, with the push refreshed to 2026-12-25 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the channels diverging again (GitHub v2.8.0 of 2026-12-28, PyPI still at 2.7.0).
 
 ## See also

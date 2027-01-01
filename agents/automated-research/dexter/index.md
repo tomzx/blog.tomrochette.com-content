@@ -75,7 +75,6 @@ Not for investment decisions, and not for anyone who needs a licensed repository
 - 2026-12-07 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
 - 2026-12-14 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field and the root listing, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
-
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, the deliberately-missing LICENSE file re-confirmed 404.
 
 ## See also

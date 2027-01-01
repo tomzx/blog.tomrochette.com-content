@@ -74,7 +74,6 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 - 2026-12-05 - Created.
 - 2026-12-07 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the October 16 dependency upgrade, and the open count restated as 18 issues and pull requests by the repository API (14 issues and 4 pull requests), and the provenance doc added as the source of the current, stale, and unverified file states.
 - 2026-12-16 - Rotation re-verification: status unchanged (the repository still quiet since the October 16 dependency upgrade, v0.15.0 still the latest release); every cited URL re-fetched, all live.
-
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts restated (19 by the repository API, 14 issues and 5 pull requests by the search API, against 18 on 2026-12-07).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts unchanged (19 by the repository API); no drift.
 

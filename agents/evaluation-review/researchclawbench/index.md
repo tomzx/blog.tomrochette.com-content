@@ -69,13 +69,9 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 - 2026-11-14 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv paper still at v5, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the zero-hit HN search), the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
 - 2026-11-25 - Rotation re-verification: every cited URL re-fetched and live (the repository and its API, the arXiv abstract page, the Hugging Face dataset mirror, the leaderboard site, the MIT license, the organization repository list, and the HN search), and the repository re-confirmed unchanged (last push 2026-10-28, the jiutian-DeepInsight results announcement still the latest commit).
 - 2026-12-03 - Recorded the 2026-12-01 push: the README title and an announcement commit state the paper is accepted to AAAI 2027; refreshed the activity line and the pace caution.
-
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (last push 2026-12-01), the paper re-confirmed at v5, and the HN search re-confirmed at zero hits.
-
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the paper re-confirmed at v5, the HN search re-confirmed at zero hits, and the 2026-12-18 push recorded: the README's news line adds NAIStein's community-submitted results for all 40 tasks (Solar Mini 4.5, average 27.13), below InnoClaw 2.0's 34.89, with the pace caution updated for the December announcements.
-
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the 2026-12-22 push recorded (the README's NAIStein link updated to the official NST website), and the NAIStein reference moved to that official NST site (fetched this run) with the earlier project page kept as a dated live citation.
-
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed at its 2026-12-22 push, the HN search re-confirmed at zero hits, and the paper's revision recorded: arXiv moved from v5 (2026-07-03) to v6 (2026-12-18), dated the day of the NAIStein announcement.
 
 ## See also

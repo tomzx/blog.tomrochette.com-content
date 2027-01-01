@@ -73,7 +73,6 @@ Not for anyone needing a maintained release train or independent benchmark evide
 - 2026-12-07 - Rotation re-verification: five of six references re-fetched and live, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429) to both the fetch helper and a browser-user-agent curl.
 - 2026-12-12 - Rotation re-verification: all six references re-fetched, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429) to both the fetch helper and a browser-user-agent curl.
 - 2026-12-20 - Rotation re-verification: all six references re-fetched, five live, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429 to both the fetch helper and a browser-user-agent curl, the wall re-confirmed 2026-12-20).
-
 - 2026-12-28 - Rotation re-verification: five of six references re-fetched and live (PyPI still 0.1.4), the release train still paused at v0.1.4 with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429 to both the fetch helper and a browser-user-agent curl, the wall re-confirmed 2026-12-28).
 
 ## See also

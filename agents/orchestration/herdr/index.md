@@ -89,7 +89,6 @@ My disagreeable claim: **herdr is the first column in this category whose produc
 - 2026-12-05 - Recorded six third-party Herdr clients and derivatives from the agent-clients walk (shepherdr, herdr-reviewr, herdr-annotate, herdr-remote, herdr-mobile-relay, herdr-board) in Status as ecosystem evidence, with stars as of 2026-12-05.
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the changelog blob answered 429 once and 200 on retry); the desktop changelog re-read at 0.1.21, run past the 0.1.18 recorded here, the TUI still at v0.9.5.
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the default branch's latest commit moved to 2026-12-05 with the preview train at preview-2026-12-05, the desktop changelog re-read still ending at 0.1.21 (2026-12-08), and herdr-core pushed 2026-12-16.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.9.5 still the latest stable with the preview train at preview-2026-12-05, and herdr-core pushed 2026-12-26 past the 2026-12-23 recorded here.
 
 ## See also

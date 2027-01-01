@@ -126,7 +126,6 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v2.18.0 (2026-12-09).
 - 2026-12-10 - Volatile refresh: recorded the release line advancing to v2.18.1 (2026-12-10, install-only notes) after v2.18.0 (2026-12-09), and repaired the Status prose the 2026-12-09 refresh left at v2.17.3.
 - 2026-12-11 - Volatile refresh: recorded the train at v2.19.0 (2026-12-11) past v2.18.1, with the Status prose brought level with the matrix cell it had run ahead of.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v2.19.1 (2026-12-12), the notes still install-tags-only.
 - 2026-12-13 - Volatile refresh: recorded the train at v2.19.2 (2026-12-13), the notes still install-tags-only.
 - 2026-12-14 - Recorded the v2.19.3 release (2026-12-14).
@@ -139,7 +138,6 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-23 - Volatile refresh: recorded the train at v2.23.0 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v2.24.0 (2026-12-23) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v2.25.1 (2026-12-28) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
-
 - 2026-12-29 - Volatile refresh: recorded the train moving to v2.25.2 (2026-12-29) past v2.24.0 through v2.25.1.
 - 2026-12-31 - Recorded the release head moving to v2.25.4 (2026-12-31) (GitHub releases feed).
 

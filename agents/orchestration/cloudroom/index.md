@@ -130,7 +130,6 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to gui-v195 and core-v0.1.152 (both 2026-12-08).
 - 2026-12-09 - Pricing re-read per the coordinator handoff: the tiers stand as cut on 2026-12-03 (Free 1,000 credits, Pro 55,000 plus 10 percent, Super 180,000 plus 20 percent, Ultra 650,000 plus 30 percent, Business listed without a price), and the matrix price cell's as-of moved to 2026-12-09.
 - 2026-12-11 - Volatile refresh: recorded the gui line running to gui-v198 (2026-12-10) past gui-v195.
-
 - 2026-12-12 - Volatile refresh: recorded the gui line at gui-v200 (2026-12-11, GPT 6.3 Astra in Cloud threads), with the head sentence brought level with it.
 - 2026-12-13 - Volatile refresh: recorded the gui line at gui-v201 (2026-12-13, retryable interrupted voice recordings).
 - 2026-12-14 - Recorded the gui-v202 release (2026-12-13).
@@ -142,7 +141,6 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-25 - Volatile refresh: recorded gui-v221 (2026-12-25) with core at core-v0.1.178 (2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded gui-v222 (2026-12-25) as the gui head with core still at core-v0.1.178 (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded gui-v225 (2026-12-27) as the gui head with core at core-v0.1.182 (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded the gui and core trains moving to gui-v226 and core-v0.1.183 (both 2026-12-28).
 - 2026-12-31 - Recorded the gui head at gui-v229 and the core line at core-v0.1.186 (both 2026-12-30) (GitHub releases feed).
 

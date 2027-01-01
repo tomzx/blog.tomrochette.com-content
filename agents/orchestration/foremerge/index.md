@@ -88,7 +88,6 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-11-13 - Volatile refresh: Recorded v0.7.0 (2026-11-12) as the latest published release, the push date refreshed to 2026-11-13.
 - 2026-11-19 - Rotation re-verification: every cited URL re-fetched live (repo, README, site, releases, the substack essay, the HN thread); no drift, the default branch still pushed 2026-11-13.
 - 2026-11-29 - Re-verified in rotation: every cited URL re-fetched live; the repository pushed 2026-11-13 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
-
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); the repository pushed 2026-12-10 with v0.7.0 (2026-11-12) still the latest release, no factual drift.
 - 2026-12-14 - Recorded the first 1.0 stable, v1.0.0 (2026-12-14).
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository pushed 2026-12-14 with v1.0.0 (2026-12-14) still the latest release, no factual drift; the two run-on Changes bullets above split onto their own lines.

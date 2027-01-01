@@ -95,7 +95,6 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-12-23 - Volatile refresh: the counters refreshed by type (8 open issues, 17 open pull requests as of 2026-12-23) with the default branch holding at the 2026-12-15 dependency bump and the repository pushed off it.
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (8 open issues, 18 open pull requests as of 2026-12-27) with the default branch holding at the 2026-12-15 dependency bump, the repository pushed off it, and the generated self-measurement block re-read still stamped @2026-12-13T01:33:26Z with its conclusions unchanged.
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 boundary merges (#1174 and #1173, the EX-ARIFOS-002-001 exception expiry extended to 2027-01-21); the counters refreshed by type (9 open issues, 15 open pull requests as of 2026-12-29).
-
 - 2027-01-01 - Volatile refresh: the default branch moved to the 2026-12-31 merges (the F13-approved README/state re-stamp close-out, #1193, beside the OSV-confirmed cross-spawn, fast-uri, and hono dependency overrides, #1190); the counters refreshed by type (9 open issues, 24 open pull requests as of 2027-01-01).
 
 ## See also

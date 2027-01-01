@@ -104,9 +104,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-01 - Dropped the San Francisco location from the YC line, which the company page no longer displays.
 - 2026-12-03 - Recorded v3.0.0 (published December 2): OneCLI 3.0 replaces workspaces and per-agent grants with vaults holding secrets and connected apps that connected agents share under per-item permissions, adds organization-wide rules and a documented `/v2` API, moves every file to Apache-2.0 with no CLA, and breaks old credentials, against the GitHub releases API; refreshed the push date to 2026-12-02.
 - 2026-12-05 - Recorded v3.1.0 (published December 4): vault images, auth.md for agents, and request details in Activity, two days after the 3.0 major, against the GitHub releases API.
-
 - 2026-12-10 - Rotation re-verification, re-fetching every cited reference (all live): the release cadence re-read to v3.1.0 (published December 4), matching Status, with the releases Reference annotation updated from its stale v2.20.0 stamp, and the pricing ladder re-read unchanged on the pricing page (Free $0/5,000, Developer $20/50,000, Pro $90).
-
 - 2026-12-11 - Recorded the v3.2.0 release (published December 10; the default branch pushed 2026-12-10): agent sessions and services replace agents and items, with identities and post-quantum TLS (#670), against the GitHub releases API.
 - 2026-12-12 - Recorded the v3.3.0 release (published December 11): the devices and machines surfaces, the vault Access page, and access requests removed (#675), against the GitHub releases API.
 - 2026-12-13 - Recorded the v3.3.1 release (published December 12): unclaimed sign-ins revoked, machine cursors scoped, the devices rollout finished, and dependencies updated (#678), against the GitHub releases API.

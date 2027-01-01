@@ -86,16 +86,12 @@ Not for terminal-only workflows (Hunk), not for CI gating (nothing here exits no
 - 2026-12-03 - Refreshed the activity line: pushed moved to 2026-12-02 on a side-branch push with the default branch's latest commit still the 2026-11-28 stylelint bump (PR 1248); v0.24.0 still the newest release.
 - 2026-12-05 - Refreshed the activity line: pushed moved to 2026-12-04 with the default branch's 12-03 and 12-04 fixes (crit story no longer writing .crit/ into the working directory, the repository name in the web header and tab title, the project config read from the repository root); v0.24.0 still the newest release.
 - 2026-12-09 - Refreshed the activity line: pushed moved to 2026-12-05 with the eslint dev-dependency bump from 10.15.0 to 10.16.0 (PR 1269); v0.24.0 still the newest release.
-
 - 2026-12-11 - Recorded the v0.25.0 and v0.25.1 releases (2026-12-09, comment-card links and the focus carry-forward fixes) and the default branch's 2026-12-09 batch they packaged.
 - 2026-12-13 - Refreshed the activity line: pushed moved to 2026-12-12 with the default branch's 12-11 and 12-12 commits (slashes kept in the default branch name, PR 1277, and the stylelint dev-dependency bump to 18.2.0, PR 1280); v0.25.1 still the newest release.
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the GitHub API URLs answer the shared unauthenticated limit in the batch and were read through the authenticated API); pushed stays 2026-12-12 and v0.25.1 stays the newest release, nothing changed since the 12-13 refresh.
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-19 with the touching-context hunk merge fix (PR 1284), the large-repository git-status throttle fix (PR 1295), and the eslint, shiki, and dompurify dev bumps; v0.25.1 still the newest release.
-
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-22 with the antigravity review skills addition (PR 1301) and the crit-web finish-wait and Finish-dialog shortcut fixes (PRs 1302 and 1303), with the 12-19 --title flag (PR 1299) recorded alongside; v0.25.1 still the newest release.
-
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the vcs diff-parsing fixes (trailing blank context lines preserved, merge and root commit file lists, and zero-context hunk joins); v0.25.1 still the newest release.
-
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (repository, README, API state, releases, crit.md, and the footprint scan, which still shows no dedicated thread), and refreshed the activity line: pushed moved to 2026-12-25 with the default branch's 12-24 batch completed (commit parameters that git would read as options rejected, PR 1310, origin/HEAD kept out of the remote branch lists, PR 1309, and non-ASCII gitattributes patterns matched, PR 1308); v0.25.1 still the newest release.
 
 ## See also

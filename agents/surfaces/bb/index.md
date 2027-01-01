@@ -95,12 +95,9 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-12-15 - Volatile re-verification on the pushed signal: the repository pushed December 15, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.52.0 (December 10).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.52.0 (December 10) with the bb-box-main build channel unchanged since December 5.
 - 2026-12-18 - Volatile re-verification on the pushed signal: the repository pushed December 18, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.52.0 (December 10) with the bb-box-main build channel unchanged since December 5.
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (MIT, not archived), the stable train unchanged at desktop-v0.52.0 (December 10) with the bb-box-main build channel unchanged since December 5.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the stable train unchanged at desktop-v0.52.0 (December 10) with the changelog still heading at its 0.52.0 entry, the rolling bb-box-main channel's body replaced with a build from main at 7159c57217 (its first recorded move since December 5), the bb-app README's eight-provider table and skill-root list standing unchanged, getbb.app's Bring your own subscription row still naming Cursor, the repository pushed December 28, 2026 (MIT, not archived), the plugin directory pushed November 23 and not archived, and the HN search still returning only the unrelated Agentastic.dev hit.
-
 - 2026-12-29 - Volatile re-verification on the pushed and released signals, recorded desktop-v0.52.1 (December 28, the desktop security fix for links that could take over the desktop window and run commands, a reasoning slider, steadier threads and diffs) as the current latest stable with its notes in the changelog's 0.52.1 entry; the repository pushed December 29, 2026 (MIT, not archived).
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at desktop-v0.52.1 (December 28).
 
 ## See also

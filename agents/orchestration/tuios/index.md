@@ -76,7 +76,6 @@ Not for GUI-first teams, and not for anyone whose threat model needs sandboxed i
 - 2026-11-17 - Recorded v0.13.3 (2026-11-16, four privately reported security issues closed and the focus-keys regression fixed) as the latest release, the push date refreshed to 2026-11-17.
 - 2026-11-25 - Volatile refresh: the push date refreshed to 2026-11-25, v0.13.3 still the latest release; main's unreleased batch recorded (the sim daemon no longer reloading XDG paths, scratch panes counted and named in tuios ls).
 - 2026-11-27 - Rotation re-verified, every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.13.3 still the latest release, the push date refreshed to 2026-11-27, main's unreleased batch recorded (git marks, changes, and review in the Files view, named holds that every session of a daemon sees, a crew skill topic for the state a lead keeps).
-
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, v0.13.3 (2026-11-16) still the latest release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-20 with v0.13.3 (2026-11-16) still the latest release, no factual drift.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).

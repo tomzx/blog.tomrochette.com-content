@@ -82,7 +82,6 @@ Not for GUI-desktop-first users, and not for teams needing a hosted control plan
 - 2026-11-21 - Volatile refresh: Recorded desktop-v0.1.12 (2026-11-20) on the desktop track, v0.20.0 still the newest stable.
 - 2026-11-25 - Rotation re-verified, every cited URL re-fetched and live; recorded desktop-v0.1.13, desktop-v0.1.14, and desktop-v0.1.15 (all 2026-11-23) on the desktop track, v0.20.0 still the newest stable, the push date refreshed to 2026-11-25.
 - 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-27, no new release on the train the note follows; main's unreleased batch recorded (the account-resume hold released once a resumed run sees its window open, --effort mapped to the Antigravity model variant, secrets redacted in a persisted Continue instruction).
-
 - 2026-12-12 - Rotation re-verified, every cited URL re-fetched live (the repo APIs behind the shared unauthenticated limit re-read through gh api); recorded desktop-v0.1.17 (2026-11-25), published before the 2026-11-27 verification and missed by it, v0.20.0 still the newest stable, the push refreshed to 2026-12-12.
 - 2026-12-17 - Recorded desktop-v0.1.18 (2026-12-16) on the desktop track past desktop-v0.1.17 (2026-11-25), v0.20.0 still the newest stable.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-25 with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable.

@@ -65,7 +65,6 @@ Not for teams that need audit trails, review gates, or anything that survives th
 
 - 2026-10-07 - Created.
 - 2026-10-13 - Recorded v0.7.29 (2026-10-12, read-only relay settings with the `hcom relay` subcommands as the replacement, plus experimental native Claude message delivery) and refreshed the star count to 568.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart markup (the light source carried the dark-theme parameter; the theme parameter now sits only on the dark source).
 - 2026-11-03 - Re-verified in rotation: all cited sources re-fetched and live (repo, releases, SECURITY.md, PyPI, HN item); claims hold, v0.7.31 (2026-10-21) still the latest release and push.

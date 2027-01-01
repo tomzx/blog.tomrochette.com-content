@@ -76,7 +76,6 @@ Not for Windows or Linux desktop users, and not for anyone needing diff review s
 - 2026-12-07 - Volatile refresh: recorded termio advancing to v0.78.0 (2026-12-07, macOS download, landing-site lint and format changes).
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.80.0 (2026-12-08).
 - 2026-12-11 - Volatile refresh: recorded the train at v0.83.1 (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v0.84.0 (2026-12-11).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.85.0 (2026-12-12, the file editor keeping its own character spacing).
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-19 and v0.85.0 (2026-12-12) still the latest release.

@@ -94,22 +94,18 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-08 - Refreshed the open issue count and the last push date (v1.0.3b9 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v1.0.3b9 still the latest release; a v1.0.3b10 tag appeared without a GitHub release or PyPI upload).
 - 2026-12-10 - Recorded v1.0.3b11 (2026-12-09, GitHub and PyPI the same day: the topic-layered memory tree and knowledge-graph filters, task progress above the chat input, Codex ChatGPT-account login with model sync, a built-in Antigravity ACP runner, and CubeSandbox assignments per expert or per user) and moved the v1.0.3b9 entry (recorded 2026-12-04 in Changes only) into the Status chain beside it, with refreshed issue counts and push date.
-
 - 2026-12-11 - Recorded v1.0.3b12 (2026-12-11, a GitHub release with no PyPI upload yet as of the same-day read: pluggable frontend themes shared across web, desktop, and multi-instance deployments, E2B-SDK-compatible custom remote sandboxes, and CLI CLS config defaults), with the open issue count and the last commit date refreshed.
 - 2026-12-12 - Refreshed the open issue count and the default-branch last-commit date; PyPI still holds v1.0.2, so v1.0.3b12 remains a GitHub-release-only artifact (v1.0.3b12 still the latest release).
 - 2026-12-15 - Corrected the v1.0.3b12 PyPI record: the upload landed on 2026-12-11 at 08:50 UTC, so the GitHub-release-only reading of 2026-12-12 no longer holds, with the open issue count and the default-branch last-commit date refreshed.
-
 - 2026-12-16 - Refreshed the open issue count; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 - 2026-12-17 - Refreshed the open issue count and the last push date; the default branch has not committed since 2026-12-11 (v1.0.3b12 still the latest release).
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, the PyPI registry with the stable channel still at 1.0.2, the octop-harness sub-repo, the HN thread via Algolia at 1 point, the Trendshift page, still a 403 wall to scripted fetches with the README's badge markup intact), the releases Reference line's stale v1.0.3b12 no-PyPI-upload clause corrected to the 2026-12-15 same-day record, and the open issue count and push state refreshed (the default branch still parked at 2026-12-11 with later pushes landing off it).
 - 2026-12-20 - Refreshed the open issue count (the default branch still parked at 2026-12-11 with later pushes landing off it, v1.0.3b12 still the latest release).
-
 - 2026-12-23 - Refreshed the open issue count (the default branch still parked at 2026-12-21 with later pushes landing off it, v1.0.3b14 still the newest tag).
 - 2026-12-27 - Rotation repair: the v1.0.3b13 and v1.0.3b14 pair (2026-12-21), v1.0.3b15 (2026-12-24), and the v1.0.3 stable release (2026-12-25, GitHub and PyPI the same day, the beta line's fifteen releases formalized) had moved into the Status chain without Changes bullets and are recorded here; the releases and PyPI Reference lines, which still ended at v1.0.3b12 and the 1.0.2 stable channel, re-grounded against the live releases and registry reads; with the open issue count refreshed (776 open issues and pull requests, 397 of them issues).
 - 2026-12-28 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 - 2026-12-29 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 - 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
-
 - 2027-01-01 - Recorded the v1.0.4 line opening as a beta (v1.0.4b1, 2026-12-31, GitHub and PyPI the same day: the project-workspace mode, global conversation and file search, named-sandbox storage backends, Tencent Cloud and CAM login, and fixed-window token quotas), with the open issue count and the default-branch commit date refreshed.
 
 ## See also

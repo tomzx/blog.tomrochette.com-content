@@ -131,7 +131,6 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.7.32_cli (2026-12-09) and desktop v1.4.58_desktop (2026-12-08) on the two-line train.
 - 2026-12-10 - Volatile refresh: recorded the desktop line advancing to v1.4.61_desktop (2026-12-10, a click in a shared terminal taking control) and repaired the Status prose the 2026-12-09 refresh left at v0.7.22_cli.
 - 2026-12-11 - Volatile refresh: recorded the desktop line at v1.4.63_desktop (2026-12-11), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the desktop line at v1.4.66_desktop (2026-12-11).
 - 2026-12-14 - Recorded the CLI v0.7.42_cli and desktop v1.4.68_desktop releases (both 2026-12-14) and the web line at v1.4.12_web (2026-12-11).
 - 2026-12-15 - Recorded the CLI v0.7.57_cli (2026-12-15) and desktop v1.4.74_desktop (2026-12-14) releases, the web line standing at v1.4.12_web.
@@ -144,7 +143,6 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-25 - Volatile refresh: recorded v0.7.97_cli and v1.4.96_desktop (both 2026-12-25) as the train heads with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.7.98_cli and v1.4.97_desktop (both 2026-12-26) as the train heads (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.8.4_cli, v1.4.15_web, and v1.5.2_desktop (all 2026-12-28) as the train heads (GitHub releases feed).
-
 - 2026-12-29 - Volatile refresh: recorded the CLI line at v0.8.5_cli (2026-12-29), the desktop line at Tim 1.5.2_desktop (2026-12-28), and the web line at v1.4.15_web (2026-12-28).
 - 2026-12-31 - Recorded the cli head at v0.8.15_cli and the desktop head at v1.5.8_desktop (both 2026-12-31) (GitHub releases feed).
 

@@ -74,7 +74,6 @@ My disagreeable claim: **the 11.1k stars measure the colony pitch, not the artif
 - 2026-10-13 - Corrected the trunk record: the default branch's last commit moved to 2026-10-12 (a README documentation merge) after the mid-September quiet stretch, and refreshed the star count to 11,098.
 - 2026-10-15 - Recorded the release line returning on 2026-10-14: v1.0.0, the first stable major, followed the same hour by v1.0.1 through v1.0.3, ending the five-month stop at v0.11.0 (2026-05-02); the no-tagged-releases claim is retired.
 - 2026-10-19 - Recorded v1.0.10 (2026-10-19) on the release train.
-
 - 2026-10-25 - Recorded v1.0.11 (2026-10-19) and v1.0.12 (2026-10-24) on the release train.
 - 2026-10-27 - Recorded v1.0.13 (2026-10-26, queen-to-queen mail and a Claude Code queen on the org chart).
 - 2026-11-04 - Re-verified in rotation: all cited sources re-fetched and live (repo, API, releases, docs, the YC page, both HN fetches); v1.0.14 (2026-11-02) confirmed on the default branch itself, and the stalled-train caution retired now that the restarted train has run a month.
@@ -82,7 +81,6 @@ My disagreeable claim: **the 11.1k stars measure the colony pitch, not the artif
 - 2026-11-17 - Recorded v1.0.15 (2026-11-17, notes in time) as the latest release.
 - 2026-11-25 - Rotation re-verified, every cited URL re-fetched and live; no factual drift, v1.0.15 still the latest release and the default branch's latest commit still 2026-11-17.
 - 2026-11-29 - Recorded v1.0.16 (2026-11-29, pictures in skills) as the latest release.
-
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-10 with v1.0.16 (2026-11-29) still the latest release, no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the default branch's latest commit stays 2026-12-10 with v1.0.16 (2026-11-29) still the latest release (GitHub API).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v1.0.16 (2026-11-29) still the latest release, pushed 2026-12-11 unchanged.

@@ -74,13 +74,9 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-15 - Rotation re-verification with every cited URL re-fetched live (9 answering 200, the api.github.com URL answering 403 to the batched fetch while the authenticated gh api reads it, so no dead source): the release list re-read at nine releases still headed by v0.3.3301 (December 1) and open issues re-read at 166; the repository pushed December 15, 2026 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 17, 2026 (MIT, not archived), the release train unchanged at v0.3.3301 (December 1).
 - 2026-12-18 - Volatile re-verification on the released signal, recorded v0.3.3491 (December 17, the edge-drag copy scrolling in the Agent pane, whole-command review before Run or Insert, the delegated-task prompt preview, collapsed-sidebar right-click tab menus, the restore-layout default in first-run setup, the sidebar history refresh cut from 41 to 1 per tab switch at 40 tabs, the vertical-tab reorder crash, duplicate-tab, and Claude-plugin notification fixes, the wta.exe restart-block fix, and Settings translations for 66 languages) as the new latest release above v0.3.3301, published after that day's pass had fetched; the repository pushed December 18, 2026 (MIT, not archived).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
-
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the ACP agent hosting, the Copilot CLI default, BYOM, and the Windows 10 2004 (19041) or later requirement standing, the release train unchanged at v0.3.3491 (December 17), and the repository pushed December 30, 2026 (MIT, not archived).
-
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17), and the open-issue count re-read at 130 by the repository endpoint.
 
 ## See also

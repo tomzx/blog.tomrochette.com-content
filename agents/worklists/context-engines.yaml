@@ -3,7 +3,7 @@ category: context-engines
 generated: 2027-01-01
 mapped_sources:
   - repo: Meirtz/Awesome-Context-Engineering
-    last_checked: 2026-12-31
+    last_checked: 2027-01-01
 # 59 most recent digest lines here (238 older ones stay in agents/standing-decisions.md; grep it for context-engines or a member slug before deciding)
 digest_lines:
   - "- 2026-12-31 | context-engines | a candidate train's missing rc numbers are read from the releases feed as skipped objects and named in the recording, not as a feed error | rtk's dev-1.4.1 train jumping rc.742 to rc.750 with rc.743 through rc.749 absent from the feed"

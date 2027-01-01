@@ -90,19 +90,13 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-12-15 - Volatile re-verification on the pushed and released signals, recorded pre-release v2.2.0-beta.6 (December 13, the terminal footer scrolling and a menu added to the needs-attention cards, written through two PR titles) above v2.2.0-beta.5, moving the chain's pushed clause to December 15 (MIT, not archived).
 - 2026-12-17 - Volatile re-verification on the pushed signal: the repository pushed December 16, 2026 (MIT, not archived), the beta train unchanged at v2.2.0-beta.6 (December 13) above stable v2.1.3 (November 28).
 - 2026-12-18 - Rotation re-verification with every cited URL re-fetched live: the release list re-read unchanged with v2.2.0-beta.6 (December 13) the newest pre-release above stable v2.1.3 (November 28), the homepage still the client-rendered shell, and the launch thread standing; the repository pushed December 17, 2026 (MIT, not archived).
-
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (MIT, not archived), the release train unchanged at pre-release v2.2.0-beta.6 (December 13) with stable v2.1.3 below.
-
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at pre-release v2.2.0-beta.6 (December 13) above stable v2.1.3 (November 28).
-
 - 2026-12-26 - Volatile re-verification on the pushed and released signals: recorded v2.2.0-beta.7 (December 24, README rewrite and canvas wallpaper restored) and v2.2.0-beta.8 (December 25, dependency bumps and a window-naming change) above beta.6, the repository pushed December 26.
 - 2026-12-27 - Volatile re-verification on the released signal, recorded pre-release v2.2.0-beta.9 (December 26, published after the 26th's pass: closing workspaces, connections, and the first start simplified, with Cate Mobile at 0.1.6 build 30) above beta.8 as the newest prerelease; the repository pushed December 27.
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: recorded pre-release v2.2.0-beta.10 (December 27, phone chat, terminal, and placement with one terminal size across screens) and v2.2.0-beta.11 (December 28, terminals drawn at their size from the first frame when switching workspaces), both through PR titles, above beta.9; the repository pushed December 28, 2026.
-
 - 2026-12-29 - Volatile re-verification on the pushed and released signals, recorded pre-release v2.2.0-beta.12 (December 28, a terminal never shown at a size it will not keep) and v2.2.0-beta.13 (December 28, files copied from outside the workspace into .cate/tmp, a prompt sent to a working agent now, Cate Mobile 0.1.8 build 35) above beta.11 as the beta train's head; the repository pushed December 29, 2026 (MIT, not archived).
-
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded pre-release v2.2.0-beta.14 (December 29, an agent needing attention only once nothing it started still runs, with Cate Mobile at 0.1.8 build 36, written through PR titles) as the new head above v2.2.0-beta.13; the repository pushed December 30.
-
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded pre-release v2.2.0-beta.15 (December 31, Claude Code followed by its engine's events so nothing an agent says is lost and the agent CLIs answered directly from the phone, with Cate Mobile at 0.1.9 build 37, written through PR titles) as the new head above v2.2.0-beta.14; the repository pushed January 1, 2027 (MIT, not archived).
 
 ## See also

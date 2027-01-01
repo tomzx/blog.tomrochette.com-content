@@ -3,7 +3,7 @@ category: model-access
 generated: 2027-01-01
 mapped_sources:
   - repo: rafska/awesome-local-llm
-    last_checked: 2026-12-31
+    last_checked: 2027-01-01
 # 40 most recent digest lines here (298 older ones stay in agents/standing-decisions.md; grep it for model-access or a member slug before deciding)
 digest_lines:
   - "- 2026-12-31 | model-access | the US plans page's savings-calculator and student-offer figures returning after a dated absence is recorded as a read of the resumption, extending the absent line | google-ai-plans: the calculator (Pro $19.99/month, $199.99/year, no Ultra 5x figure in this fetch) and the $8.99 student offer back on the 2026-12-31 fetch after their 2026-12-25 absence, the plan cards still rendering without dollar figures"

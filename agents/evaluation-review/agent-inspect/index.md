@@ -70,14 +70,11 @@ Not for judging output quality, and not as a validated safety gate until someone
 
 - 2026-12-14 - Created from the awesome-agent-observability 2026-12-14 scan (the maker's own PR 71), admitted as the trajectory-check column.
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the OTLP exporter preserving explicit cache token counts in OTLP JSON (PR 595) packaged by the changeset release, and npm moved to 6.31.52 (published 2026-12-18); @agent-inspect/eval@6.31.37 still the newest GitHub release.
-
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-21 with the default branch's 12-20 docs merge clarifying the S06 recorded-outcome failure in the broken-agent-debugging starter (PR 597); npm still 6.31.52 and @agent-inspect/eval@6.31.37 still the newest GitHub release.
-
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the recipe-fix batch and the Version Packages release prep (PR 616), and npm moved from 6.31.52 to 6.31.58 (2026-12-24); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2026-12-27 - Refreshed the activity line: the default branch moved 2026-12-27 with the TraceContract batch (PRs 626 through 628, shared declaration validation in the core checks, opt-in strict validation, and a versioned decision object with a strict-versus-legacy comparison), and npm moved from 6.31.58 to 6.31.62 (2026-12-27); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2026-12-28 - Refreshed the activity line: the default branch moved 2026-12-28 with the 7.0.0 release recording (PR 653, the verified 7.0.0 release completing the behavioral-testing sequence, all 18 npm packages matching their artifacts, and the starter pins updated), the Version Packages batch (PR 652), and the offline WebMCP refusal replay recipe (PR 654), and npm moved from 6.31.62 to 7.0.0 (2026-12-28, the first 7.x major); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the 7.0.1 patch prep and recording (PRs 667 and 669, starter pins moved to 7.0.1) and the offline SkillCI routing recipe with an optional first-read check (PR 666), and npm moved from 7.0.0 to 7.0.1 (2026-12-29); @agent-inspect/eval@6.31.37 still the newest GitHub release.
-
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the 7.0.3 patch (evalRun check-entry validation, its release recording, and the starter pins moved to 7.0.3, packaged through the Version Packages batch, PR 678), and npm moved to 7.0.3 (published 2027-01-01); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 
 ## See also

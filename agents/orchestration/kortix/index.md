@@ -128,7 +128,6 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-09 - Pricing re-read per the coordinator handoff: the plans stand as cut on 2026-12-03 (Free 500 credits, Credits $50 to $10,000 a month with bonus credits on bigger tiers, Enterprise custom), and the matrix price cell's as-of moved to 2026-12-09 from its stale 2026-11-24 date.
 - 2026-12-10 - Volatile refresh: recorded the train advancing to v0.18.3 (2026-12-10, connectors per agent) after v0.18.2 (2026-12-07), and repaired the Status prose the matrix cell had run ahead of.
 - 2026-12-11 - Volatile refresh: recorded the train at v0.18.6 (2026-12-10), with the Status prose brought level with the matrix cell it had run behind.
-
 - 2026-12-12 - Volatile refresh: recorded the train at v0.18.7 (2026-12-11, one file browser and CLI-resizable session computers).
 - 2026-12-13 - Volatile refresh: recorded the train at v0.18.8 (2026-12-13, paid-plan upgrade during a free trial).
 - 2026-12-13 - Volatile refresh with a pricing finding: the Free plan's no-card 500 monthly credits are replaced by a card-required 7-day trial of the same 500 credits, after which Credits starts at $50 a month; Pricing rewritten and a Price history row appended.

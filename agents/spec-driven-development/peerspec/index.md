@@ -64,7 +64,6 @@ Not for solo work inside one editor, for anyone who needs a signed installer, or
 ## Changes
 
 - 2026-12-29 - Created.
-
 - 2027-01-01 - Rotation re-verification of every cited source (all alive: the repository, the LICENSE's Commons Clause terms unchanged, the README's project-access defaults and untrusted-project rule, the feature guides' index, the v0.0.2 release atom, the product and download pages still listing desktop 0.0.2, macOS 0.0.1, and Android 0.1.1, and the light-theme chart URL live on solo retry after the batched check's 403); the repository stays at its 2026-12-29 push with no new release, and still no Hacker News story.
 
 ## See also

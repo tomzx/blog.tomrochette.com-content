@@ -83,7 +83,6 @@ My disagreeable claim: OpenManus, not MetaGPT, is the real continuation of this 
 - 2026-12-07 - Rotation depth re-read: settled the release line, where v0.8.2 (published 2025-03-09, "fix bugs and some merged PRs") is the newest release in the list and the newest tag while GitHub's releases/latest endpoint answers v0.8.1 (2024-04-22), the reading behind the earlier "latest" bullets; the 152-point launch thread with 82 comments, the zero-answer Ask HN thread, the ICLR 2024 oral record, the fifteen-author paper page, and the docs paths (main 200, v2 500) stand.
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository still dormant (last push 2026-01-21) with the releases list still at v0.8.2 (2025-03-09) against releases/latest answering v0.8.1, and mgx.dev still redirecting to atoms.dev, no factual drift..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository still dormant (last push 2026-01-21) with the releases list still at v0.8.2 against releases/latest answering v0.8.1, and mgx.dev still redirecting to atoms.dev, no factual drift.
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.8.2 (2025-03-09) still the published head with releases/latest still answering v0.8.1, the divergence as recorded.
 
 ## See also

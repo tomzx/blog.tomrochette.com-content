@@ -92,7 +92,6 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-08 - Refreshed the open issue count and the last push date (v4.30.3 still the latest release).
 - 2026-12-09 - Refreshed the open issue count and the last push date (v4.30.3 still the latest release).
 - 2026-12-10 - Recorded v4.30.3 (2026-12-03) and v4.30.4 (2026-12-09, inter-plugin service calls with dependency injection and declared plugin dependencies), chain entries the two previous refresh bullets had named but not carried, and refreshed the open issue count and the last push date.
-
 - 2026-12-11 - Refreshed the open issue count and the last push date (v4.30.4 still the latest release).
 - 2026-12-12 - Refreshed the open issue count and the last push date (v4.30.4 still the latest release).
 - 2026-12-13 - Refreshed the open issue count and the last push date (v4.30.4 still the latest release).
@@ -100,12 +99,10 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, and the openclaw-alternative repo description, the platform table with WhatsApp still coming soon, the Agent Sandbox, the referral-link provider table, the 1,329-plugin marketplace badge, and the zero-English-footprint record (top Algolia story hits still all astroturfing typo-matches) all intact, with the open issue count and the last push date refreshed.
 - 2026-12-18 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, the 1,329-plugin badge and the zero-English-footprint record intact, and the openclaw-alternative repo-description claim corrected (the description dropped the tagline by 2026-12-20 and the README carries no openclaw mention either), with the open issue count and the last push date refreshed.
-
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs through the authenticated API after anonymous 403s, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release with the v4.30.0, v4.30.2, and v4.30.3 stable tags confirmed on the same read, the 1,329-plugin badge and the zero-English-footprint record (only astroturfing typo-matches) intact, and the description still carrying no openclaw mention with the README neither, with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the README, astrbot.app, the English docs, the QQ-adapter issue 8131, the HN footprint search, the plugin-count endpoint), v4.30.5 (2026-12-16) confirmed still the latest release, the description still carrying no openclaw mention, the README's Agent Sandbox and the WhatsApp (Coming Soon) platform row intact, the marketplace badge still reading 1,329 plugins, and the zero-English-footprint record intact (the Algolia story search still returning only astroturfing typo-matches), with the open issue count and the last push date refreshed.
 - 2026-12-29 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
-
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.30.5 stable still the latest release).
 
 ## See also

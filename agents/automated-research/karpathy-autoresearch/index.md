@@ -68,13 +68,10 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 
 - 2026-10-10 - Created.
 - 2026-10-21 - Rotation re-verification corrected the license picture: the README's final section declares MIT while the repository still ships no LICENSE file and GitHub detects none, so the unclear-legal-ground caution and the pricing clause were rewritten and the raw README joined the references.
-
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Corrected the star-history chart markup (the light-theme source carried the dark-theme parameter; it now points at the default chart).
 - 2026-11-11 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact); every cited URL re-fetched, all live.
-
 - 2026-11-22 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact); every cited URL re-fetched, all live.
-
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-25 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base quiet since September 7); every cited URL re-fetched, all live.

@@ -93,7 +93,6 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - 2026-12-09 - Volatile refresh: recorded the release line advancing to v0.50.3 (2026-12-07).
 - 2026-12-14 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.50.3 (2026-12-07) still the latest release with main pushed 2026-12-07.
 - 2026-12-22 - Volatile refresh: recorded v0.50.4 (2026-12-21).
-
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.50.4 (2026-12-21) still the latest release.
 
 ## See also
