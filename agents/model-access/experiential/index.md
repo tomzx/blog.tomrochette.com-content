@@ -1,7 +1,7 @@
 ---
 title: Experiential
 created: 2026-09-27
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, self-hosted, model-routing]
 readability: 3
@@ -54,6 +54,8 @@ The 12-21 pushes then named the limit behind a lane_saturated refusal on the fai
 The 12-28 pushes then advanced PyPI to 0.8.1 at 303 releases through the day's release-bump commit (#1696) and named the conversation upstream with a per-rung upstream_session_id on the gateway (#1695), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-28 (as of 2026-12-28).
 
 The 12-29 pushes then advanced PyPI to 0.8.2 at 304 releases through the day's release-bump commit (#1700) and narrowed a verified gateway-catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-29 (as of 2026-12-30). The 12-31 pushes then carried json_object as a permissive json_schema on lanes that refuse it (#1706) and advanced PyPI to 0.8.3 at 305 releases through the day's release-bump commit (#1707), with exp-code-v0.1.17 still the newest release object and the repo pushed 2026-12-31 (as of 2026-12-31).
+
+The 2027-01-01 push then advanced PyPI to 0.8.6 (a stale test-key-expiry fix) through the day's release-bump commit, with exp-code-v0.1.17 still the newest release object and the repo pushed 2027-01-01 (as of 2027-01-01).
 
 ## Strengths
 

@@ -1,7 +1,7 @@
 ---
 title: LLM Gateway
 created: 2026-10-04
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, llm-gateway, coding-subscription]
 readability: 3
@@ -53,6 +53,8 @@ The 12-26 and 12-27 pushes then counted the tokens of canceled prompts, answered
 The 12-27 evening and 12-28 pushes then shipped the opt-in Blood gateway (#5786), an opt-in Gemini Interactions API, tools added in place mid-chat, stored responses kept in GCS, memory and body-size metrics, a live rerank-model test in admin, faster digest message and tool writes, and stream cleanups on every end, with v1.31.0 still the latest release and the repo pushed 2026-12-28 (as of 2026-12-28).
 
 The 12-29 evening and 12-30 pushes then introduced Slack and Discord bots (channels connected from the app, media shown inside bot replies, usage and credit questions routed to the bots, scope enforcement with MCP media matching, and 404 answers for unknown platforms), required SOC 2 and ISO 27001 proof on Airside while raising its landing-fee cap to 90% and dropping the routed-traffic promise, registered Picasso as a coding agent, checked credits before image inputs, distinguished clients from providers in the CRM, and added a corvex partner page, with v1.32.0 still the latest release and the repo pushed 2026-12-30 (as of 2026-12-30). The 12-30 late and 12-31 pushes then added an Airside public API and MCP server with approval history and carrier billing details, muted error alerts per provider key in admin, added Nemotron 3.5 VL on Fireworks and qwen-image-3.5 to the model catalog, and grouped analytics by canonical model with new family and Airside rankings, with v1.32.0 still the latest release and the repo pushed 2026-12-31 (as of 2026-12-31).
+
+The 2027-01-01 pushes then fixed two UI defects (prefetch skipped for hidden projects and scrolling restored in the models list), with v1.32.0 still the latest release and the repo pushed 2027-01-01 (as of 2027-01-01).
 
 ## Strengths
 

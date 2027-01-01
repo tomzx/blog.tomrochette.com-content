@@ -1,7 +1,7 @@
 ---
 title: LocalAI
 created: 2026-10-10
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, model-access, local-inference, self-hosted]
 readability: 3
@@ -56,6 +56,8 @@ The 12-27 default-branch pushes then added chat-driven assistant actions install
 The 12-27 late and 12-28 pushes then made the API validate request input and confine file access (a breaking change), loaded DeepSeek V4.1 GGUF files of the ds4 engine, let a gallery History view roll back a backend or model update, sampled llama.cpp penalty chains on the GPU of shared-memory devices, accelerated long-context Lightning Indexer prefill on GB10, and stored who changed what and which version beside resumable paused installs, with v5.3.1 still the latest release and the repo pushed 2026-12-28 (as of 2026-12-28).
 
 The 12-29 and 12-30 pushes then read long prompts in a second context beside decoding, reused prompt buffers on RAM eviction, took the fast sampler path with a logit bias, computed only the log-probabilities a reply reads, identified every shard of a split model in the prompt cache, connected a Nextcloud account through Login Flow v2, kept restarting an add-on after a host stall, offered a retry for an add-on that is not running, ran the Qwen4 stream-mix pair on Jetson Thor, and kept the studio thread's first message while capping new chat-folder slugs at 40 characters, with v5.3.1 still the latest release and the repo pushed 2026-12-30 (as of 2026-12-30). The 12-30 late and 12-31 pushes then let pages call models and agents, added the gallery simulator to the Administration sidebar, listed Qwen-Image 2.1 Turbo GGUF in the gallery, prepared the disk prompt cache for use by several nodes with a cluster-copy batch (route probes before promotion, replica retries, ordered shutdown), added `local-ai addons lint` beside add-on data deletion on uninstall, and ran a llama.cpp performance and fix batch (verify-row tokens picked on the GPU, the 4096 prompt chunk with one slot on shared-memory GPUs, attention-gate fusion on GB10 again, draft heads taken only when two probes agree), with v5.3.1 still the latest release and the repo pushed 2026-12-31 (as of 2026-12-31).
+
+The 2027-01-01 pushes then added a Basalt engine backend on a shared line-preview path and ran llama.cpp performance work (the TMA int8 GEMM defaulting on Jetson Thor, GDN close-gate values read as BF16) beside model-gallery checksum updates, with v5.3.1 still the latest release and the repo pushed 2027-01-01 (as of 2027-01-01).
 
 ## Strengths
 
