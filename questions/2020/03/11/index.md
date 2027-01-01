@@ -2,10 +2,13 @@
 title: Tools I use at work
 created: 2020-03-11
 type: post
-tags: [questions]
+tags: [questions, partially-ai-generated, llm=deepseek-v4.1-flash]
 status: finished
 readability: 0
 ---
+
+**Note:** This answer reflects the tools I used on 2020-03-11 and does not reflect my current tool usage.
+See [Tools](../../../../work/tools/index.md) for what I use today.
 
 # Question
 What tools do I use daily at work?
