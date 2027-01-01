@@ -1,7 +1,7 @@
 ---
 title: roborev
 created: 2026-10-06
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
 readability: 3
@@ -132,6 +132,7 @@ My disagreeable take: the PR is a legacy interface for agent-written code, and c
 - 2026-12-28 - Volatile re-verification: main's latest commit and pushed_at moved to December 28 (the #2794 CLI refactor giving each group of commands its own package); v0.80.0 still the latest published release, and the Unreleased changelog entry stands unchanged above the 0.79.0 heading.
 - 2026-12-29 - Volatile re-verification: the push and main's latest commit moved to December 29 (main's latest the December 28 #2613 merge moving the release image to distroless Debian, a breaking build change, beside #2890's MCP discovery for non-voting panel reviews); v0.80.0 still the latest release; the Unreleased changelog entry carries the distroless-image upgrade note.
 - 2026-12-30 - Volatile re-verification: the push and main's latest commit moved to December 30 (the #2907 update of the kenn-io/kit action to v0.77.0); v0.80.0 still the latest release.
+- 2027-01-01 - Volatile re-verification: the push and main's latest commit moved to January 1 (dependency-update merges #2933 and #2940); v0.80.0 still the latest release.
 
 ## See also
 

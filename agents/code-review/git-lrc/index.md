@@ -1,7 +1,7 @@
 ---
 title: git-lrc
 created: 2026-10-10
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
 readability: 3
@@ -103,6 +103,7 @@ My disagreeable take: recording review attestations in commit messages is the mo
 - 2026-12-19 - Volatile re-verification: the pushed date and main's latest commit both moved to December 18 on a README commit removing the AppSumo banner block (four lines) and swapping the banner image file; v0.6.24 still the latest release; the banner's removal recorded in Pricing.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched live and the claim-bearing pages re-read (the price bands and tier contents standing, the free tier's LiveReview-AI-included contents and 3-team-member cap standing, the license's fair-code terms standing, the Issue Navigator and Summary Deck sections standing, the 9-point Show HN unchanged, the Agent Skills Hub eval line standing, the AppSumo listing still showing one purchase at the $59 Tier 1); the pricing page's FAQ block, which carried the not-SOC-2-Type-II line, no longer appears on the page, recorded in Pricing; no release or push movement (v0.6.24 still the latest of 58, main's latest commit still the December 18 Update README commit).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live and the claim-bearing pages re-read (the price bands and tier contents standing, the free tier's LiveReview-AI-included contents and 3-team-member cap standing, the license's fair-code terms standing, the README's Issue Navigator and Summary Deck sections standing with the AppSumo banner still removed, the AppSumo listing live at the $59 Tier 1 for 100K reviewed LOC per month, the 9-point Show HN unchanged, and the Agent Skills Hub eval line standing); no release or push movement (pushed December 18, main's latest commit the same Update README commit, v0.6.24 still the latest of 58 releases); no factual drift.
+- 2027-01-01 - Volatile re-verification: no movement (pushed still December 30, main's latest commit still the December 18 Update README commit, v0.6.24 still the latest of 58 releases); no factual drift.
 
 ## See also
 
