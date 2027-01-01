@@ -1,7 +1,7 @@
 ---
 title: mantrap
 created: 2026-12-20
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, linux, bubblewrap, cli]
 readability: 3
@@ -36,6 +36,8 @@ I found no Hacker News story mentioning the tool when I searched this run, so ev
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=arynull/mantrap&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=arynull/mantrap&type=date&legend=top-left" />
 </picture>
+
+v1.7.11 shipped 2027-01-01 07:02 UTC as the newest release (policy YAML with duplicate keys rejected instead of silently keeping the last value: a repeated `network:` block or gate `action:` no longer overrides the first one without a sign, merge keys keeping their usual meaning), the newest release moving v1.7.10 -> v1.7.11, PyPI carrying mantrap 1.7.11 (fetched 2027-01-01), with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -73,6 +75,8 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 - 2026-12-28 - Volatile refresh: recorded v1.7.7 (2026-12-28 07:13 UTC, the newest release: mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow), the newest release moving v1.7.6 -> v1.7.7, PyPI carrying mantrap 1.7.7 (uploaded 2026-12-28 07:14 UTC), open issues at 0, with the repository pushed 2026-12-28.
 - 2026-12-29 - Volatile refresh: recorded v1.7.8 (2026-12-29 07:02 UTC, the newest release: audit --verify cross-checking the tip sentinel, a truncated or deleted audit log failing verification instead of reporting the surviving chain as intact), the newest release moving v1.7.7 -> v1.7.8, PyPI carrying mantrap 1.7.8 (uploaded 07:03 UTC) requiring Python 3.10 or newer, with the repository pushed 2026-12-29.
 - 2026-12-31 - Volatile refresh: recorded v1.7.9 (2026-12-30 18:53 UTC, relative exec.path gate patterns rejected at policy load, closing the bare-curl-runs-ungated canonicalization gap) and v1.7.10 (2026-12-31 07:05 UTC, cloud-metadata IPs reached via DNS resolution blocked including under allow_private_ips with shared/CGNAT space under the private-IP guard), the newest release moving v1.7.8 -> v1.7.10, PyPI carrying mantrap 1.7.10, with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh recording v1.7.11 (2027-01-01 07:02 UTC, policy YAML duplicate keys rejected instead of silently keeping the last value, a repeated `network:` block or gate `action:` no longer overriding the first without a sign, merge keys keeping their meaning), the newest release moving v1.7.10 -> v1.7.11, PyPI carrying 1.7.11 (fetched 2027-01-01), with the repository pushed 2027-01-01.
 
 ## See also
 

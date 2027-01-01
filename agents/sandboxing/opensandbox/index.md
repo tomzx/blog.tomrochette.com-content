@@ -1,7 +1,7 @@
 ---
 title: OpenSandbox
 created: 2026-09-16
-updated: 2026-12-31
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Engineers choosing a self-hosted sandbox platform for AI agent workloads such as code execution, GUI agents, or agent evaluations.
@@ -69,6 +69,8 @@ Main ran on through 2026-12-11, still with no new release: egress DNS withdrawal
 Main ran on through 2026-12-12, still with no new release: OSEP-0025's resolver caller auth implemented over ES512 across the egress sidecar, server, and Python SDK with a three-party closed-loop E2E job and hardened design docs, the JWKS staleness and informer-spawn denial-of-service fixes beside a capped SDK fetch concurrency, a BatchSandbox recovery after same-pod failures, and code-interpreter cleanup on task cancellation, with release-1.3.0 still the newest stable release, release-1.3.1-rc.4 the newest release object, and the repository pushed 2026-12-12.
 The current organization was created 2026-06-04 as part of the transfer out of Alibaba.
 Hacker News is conspicuously absent: the threads are a 2-pointer from March 2026 linking the pre-transfer alibaba URL, a 1-pointer to the website, and a 4-pointer whose title borrows OpenSandbox's tagline but whose URL points at a competitor's repo (a submission error), while a 4-point January "Show HN: Open Sandbox" is an unrelated same-name project.
+
+Main ran on through 2027-01-01, still unreleased past the stable: the README's install pins bumped to the 1.3.2 stable release, the release-1.3.2 10-suite baseline report archived in the benchmark docs, the egress sidecar's active-vault lookups moved to native async UDS keep-alives, and the label-free containerd FastPath gate and KVM frame tests added, with release-1.3.2 still the newest release and the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -141,6 +143,8 @@ Not for anyone who needs hardened isolation by default, an independently audited
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (a private-fork fix batch, the fast-sandbox pause and resume timing per CLI invocation, the OSSFS mount-root escape rejection, the execd FIFO and cancellation-reaping fixes, the SDK redirect protections in Python and JavaScript, the egress and CLI fixes with osb command wait, OSEP-0029 R10 lifecycle history, the MCP sandbox_pause and sandbox_resume tools, and the nodeagent OSS-lifecycle fix), release-1.3.1 still the newest stable release and release-1.3.2-rc.3 the newest release object, with the repository pushed 2026-12-28.
 - 2026-12-30 - Volatile refresh recording the release-1.3.2-rc.4 prerelease (2026-12-29 11:04 UTC) and the stable release-1.3.2 cut resolving the rc train (published 2026-12-30 05:53 UTC, server, CLI, and all five SDK packages at 1.3.2, the shared-filesystem virtio-blk persistent-volume line as the headline, with the rc.1 through rc.3 objects no longer marked prerelease in the same read), and main through 2026-12-30 (npm trusted publishing for the JavaScript SDKs, the OSEP-0027 e7b router, the ingress informer trim, the Dependabot batch across OTel Go and minimatch, and the CLI lifetime and blank-ID validations), with the repository pushed 2026-12-30.
 - 2026-12-31 - Volatile check: main ran on through 2026-12-31 (false 204 responses prevented on OCI snapshot deletion, sandbox creation rolled back on ASGI request cancellation, execd refusing to remove the isolated workspace root, piped stdin bytes kept in osb file write), release-1.3.2 still the newest release, with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh: main ran on through 2027-01-01 (the README's install pins bumped to the 1.3.2 stable release, the release-1.3.2 10-suite baseline report archived in the benchmark docs, the egress sidecar's active-vault lookups moved to native async UDS keep-alives, and the label-free containerd FastPath gate and KVM frame tests added), release-1.3.2 still the newest release, and the repository pushed 2027-01-01.
 
 ## See also
 

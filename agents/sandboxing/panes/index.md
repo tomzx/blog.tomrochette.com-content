@@ -1,7 +1,7 @@
 ---
 title: Panes
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, windows, hosted]
 readability: 3
@@ -44,12 +44,14 @@ I found no Hacker News story about the product when I searched this run, so the 
 
 Prepaid compute starting from $5 by card, no subscription, and nothing charged while a computer is stopped (as of 2026-12-27).
 Running time bills by the second at $0.33 per hour for two vCPU and four GiB of memory, or $0.75 per hour for four vCPU and sixteen GiB with Microsoft Office preinstalled.
+Optional hourly backups are billed separately (as of 2027-01-01): storage at $0.018 per GB kept per month, copies at $0.00035 per GB copied, and restores at $0.0003 per GB restored, with the latest two copies kept on separate encrypted storage.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-12-27 | Per-second compute | Baseline at recording: prepaid from $5, $0.33/hr (2 vCPU / 4 GB) and $0.75/hr (4 vCPU / 16 GB with Office preinstalled), stopped time free | https://usepanes.com/pricing |
+| 2027-01-01 | Backups add-on | Optional hourly backups added to the pricing page: $0.018 per GB kept per month, $0.00035 per GB copied, $0.0003 per GB restored | https://usepanes.com/pricing |
 
 ## Compared to
 
@@ -64,6 +66,7 @@ Not for Linux-native code execution, not for self-hosters, and not yet for anyon
 ## Changes
 
 - 2026-12-27 - Created.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the landing page, the pricing page, the docs index and quickstart, the blog index listing 107 Excel, 57 Word, 48 PowerPoint, 40 Windows-agent, and 4 research guides, the mapped source); the prepaid-from-$5 terms and both per-second rates re-read unchanged, the pricing page adding optional hourly backups billed per GB (storage $0.018 per GB kept per month, copies $0.00035 per GB copied, restores $0.0003 per GB restored, two copies on separate encrypted storage) since the 2026-12-27 baseline, recorded in Price history, and the Hacker News search still returning no story about the product.
 
 ## See also
 

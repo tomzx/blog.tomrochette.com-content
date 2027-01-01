@@ -1,7 +1,7 @@
 ---
 title: BoxLite
 created: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, embedded, vmm]
 readability: 3
@@ -33,13 +33,15 @@ The pitch is one engine from a laptop to a multi-tenant cloud, and the README na
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=boxlite-ai/boxlite&type=date&legend=top-left" />
 </picture>
 
-The releases list carries 65 objects from v0.2.1 (2025-12-09) to v0.18.0 (published 2026-12-26 17:09 UTC), the newest, with the 0.17 train cutting five releases between 2026-12-16 and 2026-12-23 (v0.17.0 on the 16th, v0.17.1 the 17th, v0.17.2 the 19th, v0.17.3 the 21st).
+The releases list carries 66 objects from v0.2.1 (2025-12-09) to v0.19.0 (published 2026-12-31 09:18 UTC), the newest, with the 0.17 train cutting five releases between 2026-12-16 and 2026-12-23 (v0.17.0 on the 16th, v0.17.1 the 17th, v0.17.2 the 19th, v0.17.3 the 21st).
 v0.18.0 landed the checkpoint-restore wave: a checkpoint restore pipeline with commit and full export, full memory checkpoint save, restore, and jailed restore wired in the native runtime, one organization webhook callback managed from the Dashboard, box migration when draining a runner, and console sign-in screens skipped, with main's post-release batch (dashboard billing balances and funding actions, secrets CLI-write confirmation) unreleased as of 2026-12-27.
 All three language packages carry 0.18.0 as of 2026-12-27 (PyPI and crates.io fetched that day, crates.io at 14,638 downloads, npm dist-tag latest).
 Main ran on through 2026-12-28: agents gaining eleven key types and Claude Code sign-in, the API storing organization proxies with credential protection and gaining the CI-listener span switch, an experimental SDK for local and REST boxes landing under the blood package name, permitted traffic routed through outbound proxies, and dashboard billing and layout fixes, with v0.18.0 still the newest release.
 Main ran on through 2026-12-29: the VMM gaining full memory snapshots with nested virtualization, the dashboard showing subscription and credit costs before estimates, and the e2e suite running the ComputeSDK startup benchmark against Stage, with the repository pushed 2026-12-29.
 Main ran on through 2026-12-31: the network stack enforcing its bandwidth backend and reporting shaper metrics to Runner, cloud reconciling error boxes with bounded start retries, the blbench load-test framework added, a version bump to 0.19.0 on main with no release object behind it yet, and the console skipping the second trial prompt on the way to Stripe, with v0.18.0 still the newest release and the repository pushed 2026-12-31.
 The community footprint is self-submitted: the Show HN of 2026-05-03 (6 points, 2 comments), the project's VMM-building series posts of 2026-10-11 and 2026-10-22 (4 and 5 points), and the Show HN of 2026-12-21 (3 points) sit in a search record where every BoxLite-related story scores 6 points or fewer, so the adoption evidence is the README's embedder list rather than public discussion.
+
+v0.19.0 published 2026-12-31 09:18 UTC resolved the 0.19.0 version bump that the 2026-12-31 pass had read standing with no release object behind it: the dashboard's Box terminal fit to mobile screens, native IPv6 qualified on managed v2 Runners, the SDK separating secret-request errors with native Node call coverage, and secrets reporting confirmed CLI writes with redacted test failures, with all three language packages carrying 0.19.0 (PyPI, npm dist-tag latest, and crates.io fetched 2027-01-01). Main ran on past the release through 2027-01-01: the cloud renewing long stop jobs and allowing retries after pre-write conflicts, the runner rebinding agent paths and checking local mounts before checkpoint, apps coordinating wake requests with ingress readiness signals preserved, webhooks tolerating delayed visibility of accepted test messages, and the dashboard keeping confirmed actions, recovering failed reads, docking terminals, and keeping phone prompts visible, with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -78,6 +80,8 @@ Recommended for developers building agent runtimes or harnesses who want persist
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (agents key types with Claude Code sign-in, organization proxies with credential protection, the experimental blood SDK for local and REST boxes, outbound-proxy traffic routing, and dashboard fixes), v0.18.0 still the newest release, with the repository pushed 2026-12-28.
 - 2026-12-29 - Volatile refresh: main ran on through 2026-12-29 (the VMM gaining full memory snapshots with nested virtualization, the dashboard showing subscription and credit costs before estimates, and the e2e suite running the ComputeSDK startup benchmark against Stage), v0.18.0 still the newest release, with the repository pushed 2026-12-29.
 - 2026-12-31 - Volatile refresh: main ran on through 2026-12-31 (the bandwidth backend enforced with shaper metrics reported to Runner, cloud reconciling error boxes and bounding start retries, the blbench load-test framework tool, the version bumped to 0.19.0 with no release object behind it yet, and the console skipping the second trial prompt on the way to Stripe), v0.18.0 still the newest release, with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh recording v0.19.0 (published 2026-12-31 09:18 UTC) resolving the 0.19.0 version bump that the 2026-12-31 pass read with no release object: the dashboard's Box terminal fit to mobile screens, native IPv6 qualified on managed v2 Runners, the SDK separating secret-request errors with native Node call coverage, and secrets reporting confirmed CLI writes with redacted test failures, all three language packages carrying 0.19.0 (PyPI, npm dist-tag latest, crates.io fetched 2027-01-01), main's post-release batch through 2027-01-01 (cloud renewing long stop jobs, the runner rebinding agent paths, apps coordinating wake requests, webhooks tolerating delayed test-message visibility, and the dashboard keeping confirmed actions and docking terminals), and the repository pushed 2027-01-01.
 
 ## See also
 

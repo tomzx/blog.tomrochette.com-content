@@ -1,7 +1,7 @@
 ---
 title: Quiet Robot Sandboxes
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, microvm]
 readability: 3
@@ -64,6 +64,7 @@ Not for workloads that need verified isolation, an SDK beyond MCP, self-hosting,
 ## Changes
 
 - 2026-12-27 - Created.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the landing page, the sandboxes page with the half-second claim standing, the pricing page still carrying the $0.0315-per-hour headline figure with no published tier detail, the docs index, the sandboxes docs page, the mapped source); the vendor-published figures remain unverified with no independent coverage found this run, so the young-and-partially-shipping reading stands.
 
 ## See also
 

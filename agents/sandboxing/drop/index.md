@@ -1,7 +1,7 @@
 ---
 title: Drop
 created: 2026-09-29
-updated: 2026-12-27
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Engineers on Linux who want OS-enforced isolation around coding agents and third-party programs without containers or virtual machines.
@@ -59,7 +59,7 @@ v0.4.0 shipped 2026-12-22 as the newest release, landing the firewall train reco
 
 ## Cautions
 
-- Pre-1.0 (v0.3.2), solo-maintained, and fourteen months old with a community measured in one launch thread.
+- Pre-1.0 (v0.4.0), solo-maintained, and seventeen months old with a community measured in one launch thread.
 - Namespace isolation shares the host kernel unless gVisor is enabled, which is the difference between containing a confused agent and containing a kernel exploit.
 - Distro hardening is on you: Ubuntu 24+ needs an AppArmor profile change and Fedora an SELinux one, and skipping either weakens the setup.
 - Linux-only (amd64 and arm64), with no macOS story at all, the opposite bet from Clawk.
@@ -103,6 +103,7 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 - 2026-12-19 - Volatile refresh: two unreleased commits on 2026-12-18 (firewall preset rules blocking external DNS servers, and Ctrl-C handled while the firewall prompt is shown), v0.3.2 still the newest release, open issues moving from 4 to 9 by the repository API (8 issues only by the search API), with the repository pushed 2026-12-18.
 - 2026-12-23 - Rotation re-verification and the v0.4.0 record: every cited URL re-fetched and alive (repository, the droprun.sh documentation site, the release objects, the Show HN thread, the star-history charts), v0.4.0 shipped 2026-12-22 landing the firewall train (outgoing connection and DNS filtering with rules and interactive prompts, enabled by default on new environments, the firewall documentation published, `--config`/`-c` removed, the undocumented `tcp_host_ports` and `udp_host_ports` auto value removed, Go 1.27.5), open issues moving from 9 to 8 by the repository API (8 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v0.3.1 and v0.3.2 release objects still answering beside v0.4.0 the newest, the droprun.sh documentation pages, the Show HN record); the pushed date holds at 2026-12-23 with no release past v0.4.0 (2026-12-22), so the reading stands.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the droprun.sh site and its sandbox-overview docs page, the README raw copy, the v0.3.1 and v0.3.2 release objects, the 193-point launch thread); no release past v0.4.0 (2026-12-22) and no default-branch commit past the 2026-12-23 README firewall mention, open issues holding at 8 by the repository API (8 issues only by the search API), with the Cautions version clause corrected from v0.3.2 to v0.4.0.
 
 ## See also
 

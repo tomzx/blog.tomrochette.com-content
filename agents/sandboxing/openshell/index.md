@@ -1,7 +1,7 @@
 ---
 title: OpenShell
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, nvidia, open-source]
 readability: 3
@@ -66,6 +66,8 @@ Main's late-December-30 batch followed: the kubernetes controller suspending a r
 NVIDIA's own blog still calls it an early preview, and a stable line eleven point releases deep plus experimental Kubernetes and GPU features say production use is an early bet.
 The CNCF contribution changes what the bet rides on: the vendor-departure risk that made it a bet on NVIDIA specifically now sits on community governance instead.
 In September 2026 the team also published a formal-methods discussion of encoding the full OpenShell policy as formal logic and proving containment queries with SAT, SMT, and Z3, which reached 40 points on Hacker News.
+
+Main ran on through 2027-01-01: sandbox templates setting CPU and memory requests in Kubernetes, running watch-mode agents woken on demand, tmachine composing K3s deployments from ordered features the CLI and the E2E matrix select, and the network forwarding WebSocket marker text when rewriting is off, with open issues and PRs at 821 by the repository API (597 issues only by the search API) as of 2027-01-01, v0.1.15 still the newest release, and the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -141,6 +143,8 @@ Not for production-critical paths this quarter, or shops that cannot run Docker 
 - 2026-12-29 - Volatile refresh: the v0.1.15 pre-train extended with the pre.5 tag (cut 2026-12-28 12:21 UTC, carrying the supervisor requiring upstream TLS for L4 HTTP credentials and the z3 0.25.1 update for RUSTSEC-2026-0725, no release objects, v0.1.14 still the newest release) and main ran on through 2026-12-29 (external TCP connect identity work moved off the broker thread), with the repository pushed 2026-12-29.
 - 2026-12-30 - Volatile refresh: v0.1.15 shipped 2026-12-30 04:41 UTC as the newest stable release, resolving the v0.1.15-pre train hours after the 2026-12-29 pass named v0.1.14 the newest release with the pre train at pre.5 (the between-two-reads gap), carrying the shared-supervisor, SPIFFE identity, JWT Bearer grant, autoscaling-decoupling, out-of-tree-driver, and MXC-removal work beside upgrade notes refusing plaintext credential sends and requiring verified TLS for credentialed inspected endpoints, and main ran on through 2026-12-30 (the Cedar transport-scoped permits with case-insensitive protocol values, the gateway skipping settings the global layer sets, and the CLI callback-origin and SSH-config fixes), with the repository pushed 2026-12-30.
 - 2026-12-31 - Volatile refresh: main's late-2026-12-30 batch recorded past the earlier one (a released create suspended instead of deleted in kubernetes, LiteLLM chat exercised through sandbox network policy, provider token exchange tested against SPIRE on k3s, the testkit requiring state:frozen for skipped tests, and the ServiceDiscovery API reference added), no default-branch commit yet on 2026-12-31, v0.1.15 still the newest release, with the repository-level push moved to 2026-12-31.
+
+- 2027-01-01 - Volatile refresh: main ran on through 2027-01-01 (sandbox templates setting CPU and memory requests in Kubernetes, watch-mode agents woken on demand, tmachine composing K3s deployments from ordered features, the network forwarding WebSocket marker text when rewriting is off), open issues and PRs at 821 by the repository API (597 issues only by the search API), v0.1.15 still the newest release, and the repository pushed 2027-01-01.
 
 ## See also
 

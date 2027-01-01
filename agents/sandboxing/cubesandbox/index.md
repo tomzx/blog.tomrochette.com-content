@@ -1,7 +1,7 @@
 ---
 title: CubeSandbox
 created: 2026-09-16
-updated: 2026-12-31
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Engineers comparing self-hosted alternatives to hosted sandbox APIs, who need to serve untrusted agent code at density on their own fleet.
@@ -54,6 +54,8 @@ The post-release commit train continued through 2026-11-07, unreleased past v0.7
 The train moved twice on 2026-10-12: v0.7.3-rc1 and rc2 opened the next release cycle in the morning, and v0.7.3 itself shipped the same day, adding E2B-compatible MCP support (an in-sandbox MCP gateway option returned by the Python, Node, and Go SDKs, with a reference implementation under examples/mcp-gateway), faster cross-node restore that lazy-loads instead of copying the disk, an S3lvol hot upgrade cutting upgrade I/O pause from about 40 seconds to about 8, and a roughly 41 percent faster pause, alongside a dated `kernel-release-261012-1` tag shipping dedicated kernel assets for bare-metal and PVM guest and host, so the project now distributes its own guest kernels alongside the sandbox releases.
 The team launched on HN themselves as "a less than 60ms, open-source alternative to E2B using RustVMM and KVM" (7 points), and the same project drew two more submissions from other accounts within four days at 5 and 3 points.
 The sub-60ms figure is single-concurrency on bare metal by the project's own benchmark, degrading to a 67ms average and 137ms P99 at 50 concurrent creations, and no independent benchmark, audit, or critical write-up exists that I could find.
+
+v1.0.0-rc2 (published 2027-01-01 03:02 UTC, prerelease, the newest release object) followed v1.0.0-rc1 (2026-12-30) onto the 1.0 line, its image tags bumped by the release commit and carried by main's batch: cubelet keeping a sandbox retryable when pause fails before the freeze, the one-click install raising CubeAPI's RLIMIT_NOFILE soft limit, cubemaster allowing cross-node rollback for ready Cubestor and JFS volumes, Cubestor filtering NVMe controllers by NQN before named detach, and the chart docs clarifying control-plane and compute-node log-collection bounds, with v0.9.1 still the newest versioned release and the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -123,6 +125,8 @@ Not for macOS or workstation use, and not for anyone who needs independently ver
 - 2026-12-28 - Volatile refresh: the batch ran on through 2026-12-28 (the OnFailure default restart policy with the liveness probe decoupled, cubeapi's refresh-duration and list-filter additions, architecture-selected one-click bundles, Cubestor io-queue unification with nanosecond token-bucket scaling and shared-read image-lock release, the cubemaster snapshot-delete deadlock fix, the Python SDK readiness-deadline, write_files-progress, unknown-key, and NDJSON-splitting fixes, templatecenter continuing builds past layer-cache write errors, and the production deployment selection guide), v0.9.1 still the newest versioned release, open issues and PRs moving from 243 to 254 (110 issues only by the search API), with the repository pushed 2026-12-28.
 - 2026-12-29 - Volatile refresh: the batch ran on through 2026-12-29 (Cubestor hardening the overlay data plane's locking, CRC reconciliation, and metadata error handling, the Go SDK preserving data and chart in RunCode results, and third-party volume plugins registered through Helm values), v0.9.1 still the newest versioned release, with the repository pushed 2026-12-29.
 - 2026-12-31 - Volatile refresh recording the project's first 1.0-line release object, v1.0.0-rc1 (published 2026-12-30 17:03 UTC, prerelease, the newest release object) beside v0.9.1 the newest versioned release, and the batch ran on through 2026-12-31 (the host mount defaulting off with the switch preserved across upgrades, the /github redirect page, cubebox fs-only snapshot cold boots using the target host's active kernel, cubemaster releasing volume reservations when RPC dispatch never starts, and Cubestor tightening NBD handshake option limits, quota, and the write path), with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh recording v1.0.0-rc2 (published 2027-01-01 03:02 UTC, prerelease, the newest release object) beside v0.9.1 the newest versioned release, with main's carrying batch (the default image tags bumped to v1.0.0-rc2, cubelet keeping a sandbox retryable when pause fails before the freeze, the one-click install raising CubeAPI's RLIMIT_NOFILE soft limit, cubemaster's cross-node rollback for ready Cubestor and JFS volumes, and Cubestor filtering NVMe controllers by NQN before named detach), and the repository pushed 2027-01-01.
 
 ## See also
 

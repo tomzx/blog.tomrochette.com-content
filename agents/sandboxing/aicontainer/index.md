@@ -1,7 +1,7 @@
 ---
 title: aicontainer
 created: 2026-10-12
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, devcontainer, containers, isolation, open-source]
 readability: 3
@@ -45,6 +45,8 @@ The rotation read on 2026-12-31 re-fetches the citations again: npm and the GitH
 The repository's only move since is a 2026-12-08 CI-hardening and community-files commit, and 0.16.2 is still the newest npm and GitHub release as of 2026-12-11, with the repository-level push moved to 2026-12-10 on branch activity while main stayed unchanged.
 Development is shipping again: main's newest commit is the 2026-12-08 CI hardening and community files (#71), after the 0.16.2 release and its dependency updates, ending the stretch where only renovate dependency branches moved.
 The commit messages up to the release document threat-model reasoning (a probe that fails closed against Node-manager shims, an npm 12 packaging fix) in unusual detail.
+v0.16.3 followed on npm and as a GitHub release object (published 2026-12-31 16:13 UTC, hours after that day's rotation read named 0.16.2 the newest on both): the image's uv and Powerlevel10k builds updated, the 2026-12-16 main fix shipping (the network preflight and `aic up` explaining what happens when the firewall rules fail to install and flagging unverified cloud metadata protection, and `aic sync` preserving tool and shell choices across editor changes), and project-name checks refusing linked or changing files, with the package carrying 1,280 downloads in the trailing month (fetched 2027-01-01) and the repository pushed 2026-12-31.
+
 **Twenty-one stars is a missing-community-footprint signal by the category's own standard, carried here by boundary documentation that reads like an audit candidate rather than by adoption.**
 
 ## Strengths
@@ -56,7 +58,7 @@ The commit messages up to the release document threat-model reasoning (a probe t
 
 ## Cautions
 
-- Twenty-one stars and 1,232 npm downloads a month (as of 2026-12-31): no community review has happened, and the solo maintainer is a bus factor of one.
+- Twenty-one stars and 1,280 npm downloads a month (as of 2027-01-01): no community review has happened, and the solo maintainer is a bus factor of one.
 - Outbound network is mostly open by default; the allowlist that restricts it is opt-in, which the README itself flags as the row most worth your attention.
 - The `.env` block is a tool-layer hook, defense-in-depth rather than a filesystem guarantee, and a bypass-mode CLI that ignores hooks defeats it.
 - The container boundary shares the host kernel, with no audit and no independent discussion of the claims.
@@ -98,6 +100,8 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 - 2026-12-23 - Volatile check: no default-branch commit past the 2026-12-16 CLI fix with the repository-level push holding at 2026-12-21, npm and the GitHub releases still at 0.16.2.
 - 2026-12-27 - Volatile check: the repository-level push moved to 2026-12-26 with the 2026-12-25 FUNDING.yml sponsor-username update the only default-branch commit past the 2026-12-16 CLI fix, npm and the GitHub releases still at 0.16.2.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the repository and README boundary table, the npm registry and downloads endpoints, the GitHub releases through the authenticated API after the unauthenticated fetch path answered 403, containers.dev, the Trail of Bits devcontainer, the HN search still returning no story for the project); npm and the GitHub releases still end at 0.16.2 with main's only default-branch move past the 2026-12-16 CLI fix the 2026-12-25 FUNDING.yml update, the repository-level push moved to 2026-12-30 on branch activity, and trailing-month downloads moved from 1,626 to 1,232 (2026-12-01 to 2026-12-31, Cautions corrected to match).
+
+- 2027-01-01 - Volatile refresh recording v0.16.3 (published 2026-12-31 16:13 UTC on npm and as a GitHub release object, hours after that day's rotation read named 0.16.2 the newest on both): the image's uv and Powerlevel10k builds updated, the 2026-12-16 main fix shipping (network preflight flagging unverified cloud metadata protection with firewall-failure explanation, `aic sync` preserving tool and shell choices), and project-name checks refusing linked or changing files, with trailing-month downloads at 1,280 (fetched 2027-01-01) and the repository pushed 2026-12-31.
 
 ## See also
 

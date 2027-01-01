@@ -1,7 +1,7 @@
 ---
 title: Agent Substrate
 created: 2026-11-14
-updated: 2026-12-31
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Platform engineers deciding how to run many concurrent, mostly idle agent sessions on Kubernetes with strong isolation.
@@ -109,6 +109,8 @@ Not for workstation or single-agent use (Microsandbox's slot), not for teams who
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the repository API record, the latest-release record, the CNCF application, ate.dev, the Google Open Source donation post, both Google Cloud announcements, the GKE concepts page, the CNCF milestone announcement, the NVIDIA blog, the Solo.io kagent post, the VMware post, and both HN Algolia threads through the authenticated API path); the default branch's one commit past the 2026-12-22 batch recorded (the nightly-build workflow, #4670, 2026-12-23), v1.1.0 still the newest release, with the repository pushed 2026-12-23.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (repository data and releases, ate.dev, the CNCF application, the Google donation and GKE announcements, the GKE concepts page, the CNCF milestone announcement, the NVIDIA blog, the Solo.io kagent post, the VMware post, and both HN threads); the default branch holds past the 2026-12-22 batch only the nightly-build workflow commit of 2026-12-23, v1.1.0 still the newest release, with the repository pushed 2026-12-23.
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-30 with no default-branch commit past the 2026-12-23 nightly-build workflow addition (#4670), so the push reads as branch activity, v1.1.0 still the newest release.
+
+- 2027-01-01 - Volatile check: the repository-level push moved to 2027-01-01 with no default-branch commit past the 2026-12-23 nightly-build workflow addition (#4670), so the push reads as branch activity, v1.1.0 still the newest release.
 
 ## See also
 

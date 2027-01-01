@@ -1,7 +1,7 @@
 ---
 title: Microsandbox
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Engineers who want hardware-isolated sandboxes with container-style ergonomics on their own machines, including letting agents spawn VMs themselves.
@@ -126,6 +126,8 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 - 2026-12-23 - Volatile refresh: the unreleased batch ran on through 2026-12-23 (network policy events recorded and streamed, Sandboxfile setting groups with resource ceilings and vsock routes, the install-edge Worker at install.microsandbox.dev with /windows routed to install.ps1, and protocol-client timeout preservation), the releases and tag lists re-read with v0.8.7 still the newest release and no v0.9.0-rc.3 tag, open issues and PRs moving from 201 to 202 (118 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-25 - Volatile refresh: main ran on through 2026-12-24 past v0.8.7 (two network fixes, host names stripped of only one trailing dot and multiple trailing dots rejected for scoped secrets), the tag list re-read with no v0.9.0-rc.3 tag, v0.8.7 still the newest release, and the cloud pricing page re-read unchanged (Shared and Performance rates, root disk, volumes, snapshots, Builder $20 and Teams $200), with the repository pushed 2026-12-24.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the docs root, cloud overview, and pricing pages, the HN items, and the star-history charts); main ran on through 2026-12-30 (the Go SDK's owned filesystem handles and metadata mutation, the image client upgraded to oci-client 0.20.0, and the filesystem stream buffer raised to 16 MiB), the tag list re-read with still no v0.9.0-rc.3 tag, v0.8.7 still the newest release, and the cloud pricing page's re-read confirming the Shared and Performance labels with the rate figures beyond the condensed window so the recorded figures keep their as-of, with the repository pushed 2026-12-30.
+
+- 2027-01-01 - Volatile check: the repository-level push moved to 2027-01-01 with no default-branch commit past the 2026-12-30 batch (the Go SDK's owned filesystem handles and metadata mutation, the image client's oci-client 0.20.0 upgrade, and the 16 MiB filesystem stream buffer), so the push reads as branch activity, v0.8.7 still the newest release.
 
 ## See also
 

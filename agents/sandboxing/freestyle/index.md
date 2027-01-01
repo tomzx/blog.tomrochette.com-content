@@ -1,7 +1,7 @@
 ---
 title: Freestyle
 created: 2026-12-22
-updated: 2026-12-27
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, virtual-machines]
 readability: 3
@@ -41,7 +41,7 @@ No external audit of the boundary has been announced.
 ## Pricing
 
 Usage-based with plan subscriptions: Free ($0, 10 concurrent VMs), Hobby ($50/month plus usage over the fee, 40 concurrent), Pro ($500/month plus usage over the fee, 400 concurrent), and Enterprise (custom, SAML SSO, SCIM, audit logs, 99.99% SLA), plus a Freestyle Metal dedicated tier at $20k/year for up to 100k concurrent sandboxes.
-Usage rates as of 2026-12-22: $0.04032 per vCPU-hour (200 included monthly), $0.0129 per GiB-memory-hour (400), $0.000086 per GiB-storage-hour (60,000), and $0.02 per GB of transfer (50 GB free, 500 GB on paid plans).
+Usage rates re-read unchanged 2027-01-01: $0.04032 per vCPU-hour (200 included monthly), $0.0129 per GiB-memory-hour (400), $0.000086 per GiB-storage-hour (60,000), and $0.02 per GB of transfer (50 GB free, 500 GB on paid plans).
 
 ## Price history
 
@@ -66,6 +66,7 @@ Not for self-hosting purists, Windows workloads, or anyone who needs an audited 
 
 - 2026-12-22 - Created.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the site, the pricing page re-read answering with the plan tiers present and the usage-rate figures beyond the condensed read, the organization API read answering through the authenticated path); the recorded usage rates keep their 2026-12-22 as-of, and with no repository and no release train to track the hosted-product reading stands.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the site, the docs, the pricing page re-read in full answering with every tier and rate this time: Free $0 with 10 concurrent, Hobby $50 plus usage with 40, Pro $500 plus usage with 400, Enterprise custom with SAML SSO, SCIM, audit logs, and the 99.99 percent SLA, Metal $20k per year at up to 100k concurrent, and the $0.04032 vCPU-hour, $0.0129 GiB-memory-hour, $0.000086 GiB-storage-hour, and $0.02 GB-transfer rates with their included amounts unchanged), so the usage-rate as-of moves to the 2027-01-01 read, and with no repository and no release train to track the hosted-product reading stands.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: "Kuasar Sandbox"
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, e2b-compatible]
 readability: 3
@@ -34,6 +34,8 @@ The only Hacker News story is a 2023 namesake about the earlier Kuasar container
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kuasar-sandbox/kuasar-sandbox&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kuasar-sandbox/kuasar-sandbox&type=date&legend=top-left" />
 </picture>
+
+The train moved twice more by this read: release-v0.5.0-preview.20261231.2 (published 2026-12-31 09:43 UTC, prerelease) and release-v0.5.0-preview.20270101 (published 2027-01-01 02:16 UTC, prerelease), the latter the newest release object, each naming its predecessor, with main slimming Workbench archives and adding offline Piloter and K3s support on x86 (2027-01-01), v0.4.0 still the newest stable release, and the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -72,6 +74,8 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 - 2026-12-28 - Volatile refresh: the 0.5.0 Daily line opened on main with 0.4 builds routed to maintenance, recorded release-v0.5.0-preview.20261228 (published 2026-12-28 04:24 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main's Kubernetes CRI Pod Workers, CRI policy transaction confirmation, and the native Worker images paired with Piloter, with the repository pushed 2026-12-28.
 - 2026-12-30 - Volatile refresh: the 0.5.0 preview train moved to release-v0.5.0-preview.20261229 (published 2026-12-29 16:11 UTC, prerelease, the newest release object) beside v0.4.0 the newest stable release, with main carrying the Preview helper's transitive Go dependency fix and the docs demonstrating the retained OpenCode server on v0.4.0, and the repository pushed 2026-12-30.
 - 2026-12-31 - Volatile refresh: the 0.5.0 preview train moved twice on 2026-12-31 (release-v0.5.0-preview.20261231 published 02:01 UTC and release-v0.5.0-preview.20261231.1 published 05:26 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main rebuilding the Go units against the published Go 1.27.5 Workbench and pinning it on both Linux architectures, and the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh: the 0.5.0 preview train moved twice more (release-v0.5.0-preview.20261231.2 published 2026-12-31 09:43 UTC and release-v0.5.0-preview.20270101 published 2027-01-01 02:16 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main slimming Workbench archives and adding offline Piloter and K3s support on x86, and the repository pushed 2027-01-01.
 
 ## See also
 

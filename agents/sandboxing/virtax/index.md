@@ -1,7 +1,7 @@
 ---
 title: Virtax
 created: 2026-12-29
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, source-available]
 readability: 3
@@ -29,6 +29,8 @@ The train cut v0.1.28 on 2026-12-30 (19:40 UTC, holding the cluster's rules at 1
 </picture>
 
 The community footprint is thin and vendor-authored so far: the HN search is dominated by FPGA noise, and the one team-authored story found (a uffd-in-Zig pagefault post, 2026-12-18) drew 4 points and no comments, so every performance claim rests on the project's own README and docs.
+
+v0.1.30 shipped 2027-01-01 05:47 UTC as the newest release: the cluster's rules held at 16 so any node may still be given 0.1.29 again, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, two faults of the prior releases mended (a live move losing a disk's newest writes, and a call into a machine held still, an exec or a file, refused), and `up` refusing a `dead_after` under 30 seconds, the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -70,6 +72,8 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 
 - 2026-12-29 - Created from the arjan/awesome-agent-sandboxes addition of 2026-12-29 (the virtax entry added by PR #83, merged 08:38 UTC).
 - 2026-12-31 - Volatile refresh: the daily train moved from v0.1.27 to v0.1.29 (v0.1.28 2026-12-30 19:40 UTC closing 23 reported issues with two security matters and an upgrade-note pointer, v0.1.29 2026-12-31 07:16 UTC raising the cluster's rules to 16, one-way once raised), with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh recording v0.1.30 (2027-01-01 05:47 UTC, the cluster's rules held at 16 with any node still able to take 0.1.29, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, a live move's lost newest disk writes and a held-still machine's refused calls mended, `up` refusing a `dead_after` under 30 seconds), the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: NemoClaw
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-01
 readability: 3
 audience_notes: >
   Engineers who want to run an always-on assistant (OpenClaw, Hermes, or LangChain Deep Agents) inside an OpenShell sandbox without assembling the integration themselves.
@@ -58,6 +58,8 @@ The v0.1.3-rc.1 tag cut 2026-12-23 12:37 UTC on main with no release object, v0.
 Main ran on through 2026-12-28: onboarding offering qualified managed vLLM and Ollama setups and a messaging guide with examples for Slack, Discord, Telegram, and Teams, with open issues and PRs moving from 314 to 305 (209 issues only by the search API) as of 2026-12-28, v0.1.2 still the newest release, and the repository pushed 2026-12-28 (default-branch activity).
 Main ran on through 2026-12-31: image vendoring timing out stalled Cargo git fetches, CI serving kept downloads without an HTTPS client and timing the telemetry stall, and onboarding offering a local NVIDIA NIM as a provider choice, with the v0.1.3-rc.1 tag still carrying no release object, v0.1.2 still the newest release, and the repository pushed 2026-12-31.
 Main ran on through 2026-12-23 and the v0.1.2 rc train extended to rc.4 (cut 2026-12-22 18:42 UTC, still with no release objects): hand-written HCL supported under Terraform 1.12 and later, Classic workspace files carried to a v1 deployment in the docs, the v0.1.2 release notes prepared with image pins updated, contract tests sharing the pinned OpenShell chart, onboarding labeling service runtime images with digests shown and guarded, and a fix clearing the v0.1.2 install path to a first reply, with open issues and PRs moving from 315 to 314 (219 issues only by the search API) as of 2026-12-23, v0.1.1 still the newest release, and the repository pushed 2026-12-23.
+
+v0.1.3 published 2026-12-31 11:17 UTC (staged from the commit whose images the v0.1.3-rc.1 tag tested, with the release notes' support matrix and first-deployment guidance) hours after that day's pass named v0.1.2 the newest release, resolving the rc.1 tag's objectless state, and main ran on through 2027-01-01: deployment reading the sandbox driver configuration from its plan attribute, the CLI letting a closed terminal interrupt an apply without losing it, docs preparing the v0.1.4 installation guide and release notes, the managed vLLM runtime image upgraded to v0.36.0, and deployment refusing an image upgrade that would delete unmounted volumes, v0.1.3 the newest release, with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -125,6 +127,8 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 - 2026-12-27 - Volatile refresh: recorded the v0.1.3-rc.1 tag (cut 2026-12-23 12:37 UTC) with no release object, v0.1.2 still the newest release, no default-branch commit past 2026-12-25, with the repository pushed 2026-12-26 (branch activity).
 - 2026-12-28 - Volatile refresh: main ran on through 2026-12-28 (onboarding offering qualified managed vLLM and Ollama setups and a messaging guide with examples for Slack, Discord, Telegram, and Teams), v0.1.2 still the newest release, open issues and PRs moving from 314 to 305 (209 issues only by the search API), with the repository pushed 2026-12-28 (default-branch activity).
 - 2026-12-31 - Volatile refresh: main ran on through 2026-12-31 (image vendoring timing out stalled Cargo git fetches, CI serving kept downloads without an HTTPS client, onboarding offering a local NVIDIA NIM as a provider choice), the v0.1.3-rc.1 tag still with no release object, v0.1.2 still the newest release, with the repository pushed 2026-12-31.
+
+- 2027-01-01 - Volatile refresh recording v0.1.3 (published 2026-12-31 11:17 UTC, staged from the commit whose images v0.1.3-rc.1 tested) hours after that day's pass named v0.1.2 the newest release, resolving the rc.1 tag's objectless state, with main's batch through 2027-01-01 (deployment reading the sandbox driver configuration from its plan attribute, the CLI keeping a closed-terminal apply interruption, docs preparing the v0.1.4 installation guide, the managed vLLM runtime image at v0.36.0), v0.1.3 the newest release, and the repository pushed 2027-01-01.
 
 ## See also
 
