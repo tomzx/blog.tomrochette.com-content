@@ -1,7 +1,7 @@
 ---
 title: Arc Kit
 created: 2026-10-13
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, governance, enterprise-architecture, llm=glm-5.4]
 readability: 3
@@ -95,6 +95,8 @@ Not for pure software spec work (Spec Kit and peers are lighter), multi-maintain
 - 2026-12-26 - Recorded the v6.30.0 release (2026-12-25: the agent-assurance document set widened, with delegation, action authority, lifecycle assurance, and a regulatory crosswalk in AAOV, operational discovery and agent ingestion in AAGI and the DPIA, a policy enforcement point, identity, and agentic incident response in AASE, and identity, enforcement, action authority, and personal data rows in agent design and integration, beside decision-row, disclosure, and approval-matching fixes) and refreshed the status date (pushed 2026-12-26 with the ArcKit 2026 year-in-review article).
 - 2026-12-28 - Recorded the v6.31.0 release (2026-12-27: unchecked-transcript sources marked across requirements, stakeholders, risk, adr, sobc, and dpia with a Needs confirmation line naming who should confirm and analyze listing them, bundled calculators making research scores and figures reproducible across the research and market commands, a one-question start, reported quality-check failures, and the redrawn arckit.org home picture) and refreshed the status date (pushed 2026-12-28).
 - 2026-12-30 - Volatile refresh: pushed 2026-12-30 with the default branch carrying the checklist-wording refactor (#1330) and the doctrine fix (Done when taking Phase I gaps first within the top 5) past the 12-29 gov-reuse and site-generator fixes, v6.31.0 still the newest release.
+
+- 2027-01-01 - Rotation re-verification of every cited source (all alive: the repository, arckit.org, the README still counting 76 core commands and 20 optional plugins, the LICENSE's terms unchanged (MIT with the proprietary arckit-uk-gcloud carve-out and CC BY-SA 4.0 on the arc42 template and Q42 quality material), the release atom, and the footprint check still finding only the one 1-point self-submission); the repository stays at its 2026-12-30 push with v6.31.0 (2026-12-27) still the newest release, and meaning otherwise unchanged.
 
 ## See also
 
