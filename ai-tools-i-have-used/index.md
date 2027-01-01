@@ -23,7 +23,7 @@ Legend:
 * 🔴 [Cerebas](https://inference.cerebras.ai/)
 * 🟡 [Claude](https://claude.ai/)
 * 🔴 [Cohere](https://coral.cohere.com/)
-* 🔴 [DeepSeek](https://chat.deepseek.com/)
+* 🟢 [DeepSeek](https://chat.deepseek.com/)
 * 🔴 [DuckDuckGo AI](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1)
 * 🔴 [Gemini](https://gemini.google.com/)
 * 🔴 [Groq](https://chat.groq.com/)
@@ -42,12 +42,15 @@ Legend:
 * 🟢 [Zhipu GLM](https://chat.z.ai/)
 
 # Code generation
+* 🔴 [bb](https://getbb.app/)
 * 🔴 [Bolt](https://bolt.new/)
 * 🔴 [Cerebas Coder](https://cerebrascoder.com/)
 * 🔴 [Claude Code](https://claude.ai/code)
 * 🔴 [Cursor](https://www.cursor.com/)
 * 🔴 [GitHub Copilot](https://github.com/features/copilot)
+* 🟢 [OpenCode Go](https://opencode.ai/console/go)
 * 🔴 [Tabnine](https://www.tabnine.com/)
+* 🔴 [Ultimate](https://github.com/HazAT/ultimate)
 * 🔴 [v0](https://v0.dev/)
 * 🟢 [Zhipu GLM Coding Plan](https://z.ai/subscribe?ic=1VZOHEOBY1)
 
@@ -95,8 +98,10 @@ gantt
     Claude Opus 4.8     :done,   2026-05-28, 2026-07-29
     Claude Opus 5       :done,   2026-07-27, 2026-08-06
     section DeepSeek
-    DeepSeek v4 Flash   :done,   2026-06-04, 2026-08-12
-    DeepSeek v4.1 Flash :active, 2026-09-10, 2026-09-23
+    DeepSeek v4 Flash           :done,   2026-06-04, 2026-08-12
+    DeepSeek v4.1 Flash         :active, 2026-09-10, 2026-09-23
+    DeepSeek v4.1 Flash 1017    :done,   2026-10-17, 2026-12-14
+    DeepSeek v4.1 Flash 1214    :active, 2026-12-14, 2027-01-01
     section GLM
     GLM 4.7             :done,   2026-02-08, 2026-04-20
     GLM 5               :done,   2026-02-14, 2026-04-14
@@ -117,6 +122,7 @@ gantt
 * 🔴 Claude Opus 4.7
 * 🔴 Claude Opus 4.8
 * 🔴 Claude Opus 5
+* 🟡 Claude Opus 5.5
 * 🔴 Claude Sonnet 4.5
 * 🔴 Claude Sonnet 5
 * 🔴 DeepSeek r1
@@ -131,6 +137,7 @@ gantt
 * 🔴 GLM 5.2
 * 🔴 GLM 5.3
 * 🟢 GLM 5.3 Flash
+* 🔴 GLM 5.4
 * 🔴 GPT 3.5
 * 🔴 GPT 4
 * 🔴 GPT 4.1
@@ -142,5 +149,6 @@ gantt
 * 🔴 GPT 5.3
 * 🔴 GPT 5.4
 * 🔴 GPT 5.6 Sol
+* 🔴 GPT 6.2 Astra
 * 🔴 GPT OSS 120B
 * 🔴 GPT OSS 20B
