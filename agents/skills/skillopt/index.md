@@ -1,7 +1,7 @@
 ---
 title: SkillOpt
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, skills, self-improving-agents, research, microsoft]
 readability: 3
@@ -100,6 +100,7 @@ Not for subjective domains without reliable scoring, or anyone expecting trained
 - 2026-12-29 - Volatile refresh on the pushed signal: the 12-28 afternoon batch landed ten more fixes with a docs commit (#605 livemath dataloader normalize_label reuse, #603 SpreadsheetBench partial-batch resume finishing missing tasks, #604 resumed QA scores excluding unrelated saved tasks, #602 unknown evaluation splits rejected before validation scoring, #607 an OfficeQA int-parsing guard, hosted MiniMax-M4 requests dropping the temperature parameter, #597 UTF-8 across all CLI backends, #595 Sleep adopting a first night without a skills directory, #591 Sleep keeping other cron jobs on an invalid crontab, #610 Sleep bounding review excerpts when merging repeated tasks, plus CHANGELOG notes for #602 to #605 and review norms added to CONTRIBUTING), and the 12-29 push is the bot's own page update (20,378 recorded), moving main to 543 commits past v0.2.0 with open issues at 43 by the search API and 113 by open_issues_count and forks at 1,932 as of 2026-12-29; v0.2.0 still the newest release (PyPI re-read 2026-12-29).
 - 2026-12-30 - Volatile refresh on the pushed signal: the 12-30 push is the repository's automated stargazer page update again (20,391 recorded), no content change past the 12-28 fix batches; open issues re-read at 44 by the search API with open_issues_count at 115 (43 and 113 on 2026-12-29) and forks at 1,934; v0.2.0 still the newest release (releases/latest re-read 2026-12-30 through the GitHub API).
 - 2026-12-31 - Volatile refresh on the pushed signal: the 12-30 afternoon and evening batches landed content past the morning's stargazer-bot reading (three fixes, #609, #611, and #601, then weighted objectives for skill selection #556, CJK-aware tokenization for recall, mining, and feedback #583, sweep resumes preserving completed benchmark results #617, an inline-fence extraction skip in SpreadsheetBench #619, LF line endings #620, and CHANGELOG notes #621), and the 12-31 push is the bot's own page update again (20,413 recorded), moving main to 556 commits past v0.2.0 with open issues at 41 by the search API and 109 by open_issues_count and forks at 1,940 as of 2026-12-31; v0.2.0 still the newest release.
+- 2027-01-01 - Volatile refresh on the pushed signal: the 2027-01-01 push is the repository's automated stargazer page update again (20,427 recorded), no content change past the 12-30 batches; open issues re-read at 43 by the search API with open_issues_count at 119 (41 and 109 on 2026-12-31) and forks at 1,943; v0.2.0 still the newest release (releases/latest re-read 2027-01-01 through the GitHub API).
 
 ## See also
 
