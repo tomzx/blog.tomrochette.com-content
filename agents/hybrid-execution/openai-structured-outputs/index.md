@@ -1,7 +1,7 @@
 ---
 title: OpenAI Structured Outputs
 created: 2026-08-24
-updated: 2026-12-26
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, structured-outputs, openai, json-schema]
 readability: 3
@@ -87,6 +87,7 @@ Not for schemas that genuinely need numeric ranges, pervasive optional keys, or 
 - 2026-12-14 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6-astra (raw-page grep, six hits), the pricing page re-read with gpt-6-luna unchanged at $0.10/$0.50 standard and $0.05/$0.25 Batch (the Fast tier row reading $0.20/$1.00), and the DevDay report and Willison post holding; no claims changed.
 - 2026-12-20 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6-astra (six hits), the pricing page re-read with gpt-6-luna unchanged at $0.10/$0.50 standard and $0.05/$0.25 Batch (the Fast tier row still $0.20/$1.00, read from the page's embedded price arrays), and the cookbook, DevDay report, and Willison post holding; no claims changed.
 - 2026-12-26 - Rotation re-verification: all six references re-fetched and live, and the guide's lead example moved from gpt-6-astra to gpt-6.3-astra (the first lead change since 2026-09-12), while the pricing page split its columns into short and long context with the gpt-6-luna short figures unchanged at $0.10/$0.50 standard, $0.20/$1.00 fast, and $0.05/$0.25 batch (long context now $0.20/$0.75 standard, recorded in Price history); the cookbook, DevDay report, and Willison post holding.
+- 2027-01-01 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6.3-astra, the pricing page re-read with gpt-6-luna unchanged across all three tiers (standard $0.10/$0.50 short and $0.20/$0.75 long, fast $0.20/$1.00 and $0.40/$1.50, batch $0.05/$0.25 and $0.10/$0.375, read from the rendered tier tables), and the cookbook, DevDay report, and Willison post holding; no claims changed.
 
 ## See also
 
@@ -98,9 +99,9 @@ Not for schemas that genuinely need numeric ranges, pervasive optional keys, or 
 
 ## References
 
-- https://developers.openai.com/api/docs/guides/structured-outputs - primary guide: strict mode, text.format vs function calling, JSON mode comparison, model support (canonical after the platform.openai.com move; verified 200 on 2026-11-11, re-fetched 2026-12-20, still leading with gpt-6-astra; re-fetched 2026-12-26, now leading with gpt-6.3-astra)
+- https://developers.openai.com/api/docs/guides/structured-outputs - primary guide: strict mode, text.format vs function calling, JSON mode comparison, model support (canonical after the platform.openai.com move; verified 200 on 2026-11-11, re-fetched 2026-12-20, still leading with gpt-6-astra; re-fetched 2026-12-26, now leading with gpt-6.3-astra; re-fetched 2027-01-01, still leading with gpt-6.3-astra)
 - https://developers.openai.com/cookbook/examples/structured_outputs_intro - official cookbook: refusal handling and the Pydantic parse helper (canonical after the cookbook.openai.com move, 301 to this path, fetched 200 2026-11-11, re-fetched 2026-12-20)
-- https://developers.openai.com/api/docs/pricing - per-model token rates, no structured-outputs surcharge, batch discounts (canonical after platform.openai.com/docs/pricing moved here by 301; fetched 200 2026-11-11, re-fetched 2026-12-20, gpt-6-luna example re-verified unchanged at $0.10/$0.50 with Batch at half price; re-read 2026-12-26 with the columns split into short and long context, the short figures unchanged)
+- https://developers.openai.com/api/docs/pricing - per-model token rates, no structured-outputs surcharge, batch discounts (canonical after platform.openai.com/docs/pricing moved here by 301; fetched 200 2026-11-11, re-fetched 2026-12-20, gpt-6-luna example re-verified unchanged at $0.10/$0.50 with Batch at half price; re-read 2026-12-26 with the columns split into short and long context, the short figures unchanged; re-read 2027-01-01 from the rendered tier tables, all three tiers' figures unchanged)
 - https://the-decoder.com/openai-expands-codex-and-its-api-at-devday-with-security-scans-a-decisions-api-and-ultrafast/ - the DevDay 2026 report grounding the Decisions API announcement line (fetched 2026-10-06, re-fetched 200 2026-11-11)
 - https://simonwillison.net/2024/Aug/6/openai-structured-outputs/ - independent launch analysis with schema-subset limits and OpenAI staff quotes on latency and loop failures (fetched 200, 2026-11-11)
 - https://platform.claude.com/docs/en/build-with-claude/structured-outputs - cross-vendor comparison point for mechanism and schema limits (canonical after the docs.claude.com move; fetched 200, 2026-11-11)

@@ -1,7 +1,7 @@
 ---
 title: CUA-S1
 created: 2026-09-20
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, computer-use, system-one-models, open-weights]
 readability: 3
@@ -27,7 +27,7 @@ Retired at the source, alive at the weights.
 The 2026-12-30 removal commit (#11466) states that the CUA-S1 model source, its benchmark, and the cua-bench RL tooling are retired, that none of the three was ever published to a registry or had a release workflow, and that the source was deleted so it cannot be built, tested, or released from the repository.
 The four checkpoints stay on Hugging Face (cua-s1-forms, cua-s1-nano-0.1, and the cua-s1-4b-0.1 and cua-s1-4b-0.2 adapters, all fetched live on 2026-12-31), with the forms card last modified 2026-09-26, 121 likes, and downloads not tracked as of 2026-12-31.
 The in-repo documentation died with the component: the component README, MODEL_CARD.md, and SECURITY.md paths all answered 404 on this run's solo re-fetch, and the card's links into `libs/cua-s1` are dead with them.
-The host repository stays active around the retirement: pushed 2026-12-31, with the 2026-12-30/31 release wave running cua-spaces to v0.46.63, cua-spacesd to v0.28.11, cua-driver-rs from v0.90.0 to v0.91.0, cua-sdk to v0.36.28, bench to v0.4.76, and lume v0.11.24, while the driver's jev-use `s1_service` examples and the Linux driver E2E s1-perception lane remain in the tree.
+The host repository stays active around the retirement: pushed 2027-01-01, with the release wave since the retirement running cua-spaces to v0.46.71, cua-spacesd to v0.28.21, cua-sdk to v0.36.35, bench to v0.4.87, and lume to v0.11.25 on the stable track (cua-driver-rs holding v0.91.0 with nightlies at v0.91.2), while the driver's jev-use `s1_service` examples and the Linux driver E2E s1-perception lane remain in the tree.
 The launch Show HN thread (2026-09-19) reads 95 points and 10 comments as of 2026-12-31.
 
 <picture>
@@ -133,7 +133,7 @@ The retirement is the counterpoint to my own claim: verifiable-then is not verif
 
 ## References
 
-- https://github.com/trycua/cua - host repository: 29,785 stars as of 2026-10-15 (chart above is the live signal), MIT, created 2025-01-31, CUA-S1 announced in the main README until the retirement commit dropped it (re-fetched 2026-12-31: pushed 2026-12-31, not archived, with the 2026-12-30/31 release wave running cua-spaces to v0.46.63, cua-spacesd to v0.28.11, cua-driver-rs v0.90.0 then v0.91.0, cua-sdk to v0.36.28, bench to v0.4.76, and lume v0.11.24)
+- https://github.com/trycua/cua - host repository: 29,785 stars as of 2026-10-15 (chart above is the live signal), MIT, created 2025-01-31, CUA-S1 announced in the main README until the retirement commit dropped it (re-fetched 2026-12-31: pushed 2026-12-31, not archived, with the 2026-12-30/31 release wave running cua-spaces to v0.46.63, cua-spacesd to v0.28.11, cua-driver-rs v0.90.0 then v0.91.0, cua-sdk to v0.36.28, bench to v0.4.76, and lume v0.11.24; re-fetched 2027-01-01: pushed 2027-01-01, the wave running on to cua-spaces v0.46.71, cua-spacesd v0.28.21, cua-sdk v0.36.35, bench v0.4.87, and lume v0.11.25)
 - https://github.com/trycua/cua/commit/9efe082d - the 2026-12-30 retirement commit (#11466, 145 files): removes libs/cua-s1, libs/cua-bench-s1, and libs/cua-bench-rl, states the model source, its benchmark, and the RL tooling are retired and that none of the three was ever published to a registry or had a release workflow, drops CUA-S1 from the README and the docs, and keeps the Linux driver E2E s1-perception lane
 - https://huggingface.co/cua-ai/cua-s1-forms - weights and surviving model card: MIT, created 2026-09-18, last modified 2026-09-26, 121 likes and downloads not tracked as of 2026-12-31, safetensors-only since the pickle checkpoint was removed (trycua/cua#3977); carries the jev tag and Jev launch link, the results table (99.95% synthetic, 100% real demo over 196 decisions, 37% shuffled-context control), the 99.7% versus 83.6% Jev head-to-head, the no-reproduction and no-RLCD caveats, and usage instructions still pointing at the removed tree
 - https://huggingface.co/cua-ai/cua-s1-forms/raw/main/cua-s1-forms.json - checkpoint config and best-validation metrics (top1 0.9994, ECE 0.000148, 2,589 rows/s, source checkpoint jevform-best.pt), re-fetched 2026-12-31 unchanged
