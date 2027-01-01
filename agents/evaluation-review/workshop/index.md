@@ -1,7 +1,7 @@
 ---
 title: Workshop
 created: 2026-08-30
-updated: 2026-12-27
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source]
 readability: 3
@@ -48,18 +48,19 @@ Funding: a $50M Series A led by CRV announced September 17, 2026, which the post
 - Eval support is disconnected from CI, the sharpest criticism in its own launch thread, so nothing gates a merge.
 - Install is a proprietary-built binary via curl; building from source is contributors-only.
 - Pre-1.0 (v0.1.x) with a single-vendor contributor base.
-- The free tool is the funnel for Raindrop Cloud at $299/month.
+- The free tool is the funnel for Raindrop Cloud at $29/month.
 
 ## Pricing
 
 Workshop is free, local, MIT, no tiers.
-Raindrop Cloud is optional, as of 2026-12-05: Hobby $0 (1,000 events/month), Pro $299/month plus per-event overage ($0.003 an event up to 1M, then $0.002), Enterprise custom.
+Raindrop Cloud is optional, as of 2027-01-01: Hobby $0 (1,000 events/month), Pro $29/month plus per-event overage ($0.0033 an event up to 1M, then $0.002), Enterprise custom.
 
 ## Price history
 
 | Date | Plan | Change | Source |
 | ---- | ---- | ------ | ------ |
 | 2026-09 | Raindrop Cloud | Baseline: Workshop free, local, MIT; optional Raindrop Cloud Hobby $0 (1,000 events/mo), Pro $299/mo plus per-event overage, Enterprise custom. | [raindrop.ai](https://www.raindrop.ai/) |
+| 2027-01-01 | Pro | $299/month to $29/month; the first per-event overage rate moved from $0.003 to $0.0033 (the $0.002 after 1M unchanged), Hobby still $0. | https://www.raindrop.ai/ |
 
 ## Compared to
 
@@ -90,6 +91,8 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (v0.1.24 still the newest release, the repository last pushed 2026-11-05, the 2026-12-05 pricing read stands).
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the raindrop.ai pages, the pricing home, the Series A post, and the launch thread still 9 points), v0.1.24 still the newest release, and the repository-level 2026-12-17 push read as a side-branch move with the default branch still 2026-11-05.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, the raindrop.ai home re-read with Hobby still $0 with 1,000 events a month included and Pro still $299 plus the $0.003 up to 1M then $0.002 per-event overage, the launch thread re-confirmed at 9 points), no dated volatile figure to refresh.
+
+- 2027-01-01 - Recorded the Raindrop Cloud repricing (Pro $299 a month to $29, the first per-event overage rate $0.003 to $0.0033, Hobby still $0 with 1,000 events a month) and re-verified in rotation: every cited URL re-fetched and live, the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, and the launch thread re-confirmed at 9 points.
 
 ## See also
 
