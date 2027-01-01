@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,7 +24,7 @@ MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributo
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 636 forks and 104 open issues and pull requests (99 issues by the search API) as of 2026-12-31, created 2026-01-14, pushed 2026-12-31 with main's newest commit the v0.65.12 release-prep merge (#3301) after the zero-daemon cloud sandbox runtime feature (#3129), v0.65.12 (2026-12-31) the newest release with v0.65.11 (2026-12-27) beside it and v0.65.10 (also 2026-12-27) before them, after v0.65.9 (2026-12-18) shipped the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146).
+Very young, very active: 6,214 stars as of 2026-10-13, 636 forks and 120 open issues and pull requests (100 issues by the search API) as of 2027-01-01, created 2026-01-14, pushed 2027-01-01 with main's newest commit still the v0.65.12 release-prep merge (#3301) after the zero-daemon cloud sandbox runtime feature (#3129), v0.65.12 (2026-12-31) the newest release with v0.65.11 (2026-12-27) beside it and v0.65.10 (also 2026-12-27) before them, after v0.65.9 (2026-12-18) shipped the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
@@ -103,6 +103,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-28 - Volatile re-verification: recorded v0.65.10 (2026-12-27, GitHub and PyPI) and v0.65.11 (2026-12-27, GitHub and PyPI at 0.65.11, still self-labeled Beta) releasing the two batches main had carried since the v0.65.9 tag (the setup, status, and run fixes, #3195, #3204, #3192, and #3154, and the console-speed batch with help and TAB completion about seven times faster, the git-ignored mechanical.toml carried into task worktrees, and evolution recording why a generation was cancelled and retrying a model at capacity, #3206, #3208, #3207); pushed date refreshed to 2026-12-27 with main's newest commit the v0.65.11 release-prep merge (#3211), and counts refreshed (155 open issues and pull requests, 107 issues by the search API, 631 forks holding).
 - 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit the 2026-12-28 test fix isolating ZCode health checks from host Node availability (#3155) after the v0.65.11 release-prep merge (#3211), v0.65.11 (2026-12-27) still the newest release with PyPI (ouroboros-ai) holding at 0.65.11; counts refreshed (216 open issues and pull requests, 127 issues by the search API, 634 forks).
 - 2026-12-31 - Volatile re-verification: recorded v0.65.12 (2026-12-31, GitHub and PyPI in sync at 0.65.12, still self-labeled Beta) releasing the interview-integrity batch (retained-history corrections still applying after later formatting choices, repeated steps kept in order, alternatives kept inside one requirement, text-only multi-select named, #3245, #3246, #3249), the coordinator's final review of a multi-criterion parallel run's combined result before completion is reported (#3135), and the Console's recovery widening (chat drafts kept across page switches, local Interview jobs restored from a saved job ID after a restart), two runtime options added (a cloud runtime keeping state in the workspace and a VM adapter joining a host agent through a command or MCP, #3129, #3130) beside deferred completion-provider setup for Grok and Antigravity (#3167, #3174); pushed date refreshed to 2026-12-31 with main's newest commit the v0.65.12 release-prep merge (#3301), counts refreshed (104 open issues and pull requests, 99 issues by the search API, 636 forks), and the Status lead's newest-release naming moved to v0.65.12.
+- 2027-01-01 - Volatile re-verification: pushed date refreshed to 2027-01-01 with the push landing off main (main's newest commit still the v0.65.12 release-prep merge, #3301), v0.65.12 (2026-12-31) still the newest release; counts refreshed (636 forks, 120 open issues and pull requests, 100 issues by the search API); no material change.
 
 ## See also
 
