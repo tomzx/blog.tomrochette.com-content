@@ -1,7 +1,7 @@
 ---
 title: Boris Cherny
 created: 2026-09-24
-updated: 2026-12-25
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, people, publications, developer, coding-agents]
 readability: 3
@@ -18,7 +18,7 @@ Boris Cherny is the Anthropic engineer who created Claude Code, and his public r
 
 A software engineer at Anthropic who, per his own about page, created Claude Code and previously worked at Instagram.
 He is the author of O'Reilly's Programming TypeScript and maintains the book's official exercise-answers repository alongside older TypeScript tools like json-schema-to-typescript.
-His GitHub profile lists 12.6k followers as of 2026-12-25, and his about page links Threads, X, and LinkedIn, which are where his actual day-to-day output goes.
+His GitHub profile lists 12.8k followers as of 2027-01-01, and his about page links Threads, X, and LinkedIn, which are where his actual day-to-day output goes.
 His interviews and rare posts are aimed at engineers who want to understand how Claude Code is built, not at people shopping for opinions on the harness landscape.
 
 ## Status
@@ -80,6 +80,7 @@ Not for anyone looking for a regular feed, tool comparisons, or engagement with 
 - 2026-12-15 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers still 12.2k as of 2026-12-15 (the API reading 12,248), the blog still ending at the 2026-09-19 post (the post index checked), and the about page still linking Threads, X, and LinkedIn; no other claim moved.
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers still 12.2k as of 2026-12-17 (the API reading 12,282), the blog still ending at the 2026-09-19 post (the post index checked), the about page still linking Threads, X, GitHub, and LinkedIn, and the Top 5 exercise-answers repository verified live (563 stars, last pushed 2021); no other claim moved.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, with material movement: the blog gained "We are entering the software singularity" (2026-12-21), so the Status dormancy framing was rewritten to two posts in three months after two nearly silent years and the post joined Status, Top 5 (displacing the no-fifth-durable-piece placeholder line), and References; GitHub followers moved to 12.6k as of 2026-12-25 (the API reading 12,589).
+- 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to 12.8k as of 2027-01-01 (the API reading 12,791), the blog still ends at the 2026-12-21 singularity post (the post index checked), and no other claim moved.
 
 ## See also
 
@@ -93,7 +94,7 @@ Not for anyone looking for a regular feed, tool comparisons, or engagement with 
 - https://borischerny.com/about - his role at Anthropic, Claude Code creation credit, Instagram history, book, and social links
 - https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html - his September 2026 post and the team-facing management signal
 - https://borischerny.com/ai/2026/12/21/software-singularity.html - his December 2026 post: the three-era friction argument and the nearly-100-percent Claude-written code claim
-- https://github.com/bcherny - GitHub profile, follower count, and pinned repositories as of 2026-12-17
+- https://github.com/bcherny - GitHub profile, follower count, and pinned repositories as of 2027-01-01
 - https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built - the founding-engineer interview: prototype origin, stack, self-written code, run-rate revenue
 - https://www.anthropic.com/engineering/claude-code-best-practices - the official best-practices document encoding the minimal-scaffolding, verify-your-work philosophy
 - https://systima.ai/blog/claude-code-vs-opencode-token-overhead - the measured critical analysis of Claude Code's token overhead (July 2026)
