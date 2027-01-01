@@ -3,7 +3,7 @@ title: Reusable writing
 created: 2018-02-17
 type: post
 tags: []
-status: draft
+status: finished
 readability: 1
 ---
 
