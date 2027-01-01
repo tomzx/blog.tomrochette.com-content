@@ -1,7 +1,7 @@
 ---
 title: CodeAlive
 created: 2026-10-05
-updated: 2026-12-28
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, code-search, code-graphs, mcp, saas]
 readability: 3
@@ -47,7 +47,7 @@ Every performance claim (45 percent fewer tokens, about 25 times lower model cos
 
 ## Pricing
 
-Free ($0, 1 user, 1 workspace, 25 MB of repos, 100 chat requests per month, MCP access), Hobby ($15/month with a $15 usage balance, 1 developer, up to 100 MB), Pro ($50/month balance, 1-3 developers, deep analysis and AI code review), and Team (from $100/month balance, 5-15 developers, 100-500 MB), all as of 2026-10-17, re-verified unchanged against the live tier table.
+Free ($0, 1 user, 1 workspace, 25 MB of repos, 100 chat requests per month, MCP access), Hobby ($15/month with a $15 usage balance, 1 developer, up to 100 MB), Pro ($50/month balance, 1-3 developers, deep analysis and AI code review), and Team (from $100/month balance, 5-15 developers, 100-500 MB), all as of 2027-01-01, re-verified unchanged against the live tier table.
 Usage is metered per action: search $0.02, chat $0.15, deep analysis $0.30, code review $0.50.
 
 ## Price history
@@ -84,6 +84,7 @@ My disagreeable claim: CodeAlive's pricing model, the engine unbundled from the 
 - 2026-12-20 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL still redirecting to the homepage, the quickstart carrying the installer wiring for Claude Code, Codex, Cursor, VS Code, Windsurf, Cline, and OpenCode, the MCP docs live with the tool surface present, the 3.0 announcement with Tool API v3, the ContextResearchAgent, and RepoContextBench present, the installer package still at 1.0.8 since 2026-02-16, and the title-restricted HN search returning zero stories); no claim changed.
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL still redirecting to the homepage, the quickstart, the MCP docs live with the tool surface present, the 3.0 announcement with Tool API v3, the ContextResearchAgent, and RepoContextBench present, the installer package still at 1.0.8 since 2026-02-16, and the HN search returning only unrelated hits); the hosted MCP endpoint answered 405 to a plain GET, the POST-only API endpoint alive; no claim changed.
 - 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL alive, the quickstart, the MCP docs live with the tool surface present, the 3.0 announcement re-read with Tool API v3, the ContextResearchAgent, and RepoContextBench all present, the installer package still at 1.0.8 since 2026-02-16, and the HN search returning only unrelated keep-your-code-alive-class titles); no claim changed.
+- 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL alive, the quickstart, the MCP docs live with the tool surface present, the 3.0 announcement with Tool API v3, the ContextResearchAgent, and RepoContextBench present, the installer package still at 1.0.8 since 2026-02-16, and the title-restricted strict HN search returning zero stories); no claim changed.
 
 ## See also
 
