@@ -3,11 +3,11 @@ category: protocols
 generated: 2027-01-01
 mapped_sources:
   - repo: punkpeye/awesome-mcp-servers
-    last_checked: 2026-12-30
+    last_checked: 2027-01-01
   - repo: punkpeye/awesome-mcp-clients
-    last_checked: 2026-12-30
+    last_checked: 2027-01-01
   - repo: insodimension/awesome-agent-protocols
-    last_checked: 2026-12-30
+    last_checked: 2027-01-01
 # 40 most recent digest lines here (255 older ones stay in agents/standing-decisions.md; grep it for protocols or a member slug before deciding)
 digest_lines:
   - "- 2026-12-30 | protocols | the awesome-mcp-servers additions of 2026-12-29 resolve with two rejections on the servers-and-utility-layers ruling | johnnycapital/theredditapi-mcp (0 stars, 0 forks, MIT, pushed 2026-12-29, a Reddit API MCP server, listing PR #25473) and cardinelabs/fs-sandbox-mcp (0 stars, MIT, v0.2.4, pushed 2026-12-29, a filesystem-sandbox MCP server routed sandboxing-side like uno-mcp, listing PR #25472), the only HN hits on the first two unrelated 2021 posts and zero on the second; reopen on traction or independent coverage"

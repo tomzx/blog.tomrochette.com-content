@@ -1,7 +1,7 @@
 ---
 title: "ctx"
 created: 2026-09-05
-updated: 2026-12-28
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, cli]
 readability: 3
@@ -105,6 +105,7 @@ Not for anyone needing audited cost reporting (agentsview's job) or provenance g
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the star-history chart host answering 403 to the scripted fetcher (transient rate limiting, the chart embed unchanged for readers); no release after v2.7.1 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-13 wave, so the supported-agents count, the 50x home-page claim, and the ctx.rs/pro redirect stand on the 12-17 full read; forks 86 to 87, open issues 10 on the repos endpoint with the issues-only search reading 6 (the difference open pull requests).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); no release after v2.7.1 (read from the per_page=100 releases feed), main's newest commit still 2026-12-13, and the pushed date moved to 2026-12-26 landing off the default branch; the supported-agents page re-counted at 41 named harness rows behind its header, unchanged.
 - 2026-12-28 - Preflight fix: the ctx.rs domain lost its DNS record after serving every cited page through the 2026-12-27 re-verification, so the site citations re-pointed to the in-repo docs (README, docs/provider-support.md, docs/blame.md), the provider table re-counted at 44 named provider rows behind its header (41 on the site page 2026-12-09), the Price history baseline re-cited to the archived pro page, and a caution added for the README's install commands still targeting the dead domain.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live except the star-history light chart answering 403 to the scripted fetcher (transient rate limiting, the embed unchanged for readers, per the 2026-12-22 precedent) and the api.github.com lines read through the authenticated API per the transient-403 ruling; no release after v2.7.1 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-13, the pushed date unchanged at 2026-12-26 landing off the default branch; the provider table re-counted at 44 named provider rows behind its header, unchanged, and the home page's 50x claim (917 against 45,734 tokens) re-verified still shown; forks 87 to 88, open issues 6 to 8 through the issues-only search beside open pull requests 4 to 6 (the repos endpoint moving 10 to 14, the split recorded with both endpoints named per the count ruling).
 
 ## See also
 

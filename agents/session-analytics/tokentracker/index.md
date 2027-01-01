@@ -1,7 +1,7 @@
 ---
 title: TokenTracker
 created: 2026-11-29
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, cost-tracking, token-usage, desktop, open-source]
 readability: 3
@@ -75,8 +75,8 @@ The self-hosted cloud instance is a technical preview.
 ## Compared to
 
 - [ccusage](../ccusage/index.md): the zero-install terminal report over twenty sources with no dashboard; TokenTracker adds the desktop apps, widgets, and limit tracking, and gives up ccusage's one-command, no-hooks footprint.
-- [Tokscale](../tokscale/index.md): the terminal TUI with 69 named stores and its own opt-in leaderboard; TokenTracker moves the same ledger into a windowed app and adds a paid cloud tier Tokscale does not have.
-- [Token Monitor](../token-monitor/index.md): the 56-tool live widget with self-hosted sync; TokenTracker is the web-dashboard-first tool with hosted sync, where Token Monitor keeps every sync path on infrastructure you run.
+- [Tokscale](../tokscale/index.md): the terminal TUI with 70 named stores and its own opt-in leaderboard; TokenTracker moves the same ledger into a windowed app and adds a paid cloud tier Tokscale does not have.
+- [Token Monitor](../token-monitor/index.md): the 59-tool live widget with self-hosted sync; TokenTracker is the web-dashboard-first tool with hosted sync, where Token Monitor keeps every sync path on infrastructure you run.
 
 ## Bottom line
 
@@ -109,6 +109,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-29 - Volatile re-verification: no release after v1.5.73 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-29 (pi usage counted from compaction, branch summaries, and usage entries, #1384, and the account name shown on self-hosted dashboard instances, #1378); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; forks 285 to 289, open issues 27 to 25 through the issues-only search with open pull requests 19 to 24 (the repos endpoint's 49 agreeing), the pushed date moved to 2026-12-29.
 - 2026-12-30 - Recorded v1.5.74 (2026-12-29, published after the morning pass: pi usage counted from compaction, branch summaries, and usage entries, #1384, and the account name shown on self-hosted dashboard instances, #1378, shipping the wave the 12-29 bullet recorded unreleased, beside the reset radar and progressive liquid-glass polish), v1.5.75 (2026-12-29, published 10:21 UTC, notes carrying only its compare link), and v1.5.76 (2026-12-30, published 06:28 UTC after the morning pass: Kimi plans without a weekly window showing their monthly quota, #1393); npm latest moved to 1.5.76 with trailing-month downloads refreshed (29,309 to 30,869, window to 2026-12-29, against 723,626 for ccusage); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; forks unchanged at 289, open issues 25 to 26 through the issues-only search with open pull requests 24 to 28 (the repos endpoint's 54 agreeing), the pushed date moved to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v1.5.76 (read from the per_page=100 releases feed) and npm latest unchanged at 1.5.76, with the 12-31 push applying the 2027 Gemini 3.6/3.7/3.8 Flash rates by usage time (#1402) unreleased; the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; npm downloads refreshed (30,869 unchanged, window to 2026-12-30, against 761,151 for ccusage); forks 289 to 290, open issues 26 to 29 through the issues-only search with open pull requests 28 to 32 (the repos endpoint's 61 agreeing), the pushed date moved to 2026-12-31.
+- 2027-01-01 - Recorded v1.5.77 (2027-01-01, published 02:02 UTC: Meituan LongCat-2.5 and Tencent Hy4.1 flash pricing, #1400, the 2027 Gemini 3.6/3.7/3.8 Flash rates applied by usage time, #1402, shipping the rates the 12-31 bullet carried unreleased, and the Tencent Hy4 extended discount through March 2027, #1418); npm latest moved to 1.5.77 with trailing-month downloads refreshed (30,869 to 31,909, window 2026-12-02 to 2026-12-31, against 786,625 for ccusage); the unreleased wave growing through 2027-01-01 (Grok 5 Beta and Grok 5 Beta 576k pricing, #1419, BuildItOmi Arka pricing, #1420, Codex compressed sessions over 256 MB counted, #1417, and the Antigravity usage help banner accepted on macOS, #1415); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; the Compared-to figures swept per the sibling-count ruling (Tokscale 69 to 70 named stores, Token Monitor 56 to 59 named tools, owed by the 12-31 and v0.118.0 sweeps); forks 290 to 292, open issues unchanged at 29 through the issues-only search with open pull requests 32 to 42 (the repos endpoint's 71 agreeing), the pushed date moved to 2027-01-01.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -129,9 +130,10 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/docs/cloud-guide.md - the Cloud prices, trial, transition rules, and the self-hosting preview
 - https://www.tokentracker.cc - the product site (48-tool claim, FAQ on what is recorded), fetched 2026-11-29
 - https://www.tokentracker.cc/cloud - the Cloud purchase page, fetched 2026-11-29
-- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.66 (re-fetched 2026-12-22; the 1.5.62 the 12-19 bullet recorded swept here), package first published 2026-03-20, MIT
+- https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.77 (re-fetched 2027-01-01; the 1.5.66 the 12-22 reference carried swept here), package first published 2026-03-20, MIT
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/tokentracker-cli - 18,800 downloads in the trailing month (one zero day), fetched 2026-11-29 via the dated-range endpoint
 - https://api.npmjs.org/downloads/range/2026-11-18:2026-12-17/tokentracker-cli - 26,166 downloads in the trailing month against 737,330 for ccusage, fetched 2026-12-18 via the dated-range endpoint
+- https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/tokentracker-cli - 31,909 downloads in the window ending 2026-12-31, against 786,625 for ccusage, fetched 2027-01-01
 - https://api.github.com/repos/xiufengsun/TokenTracker/releases - v1.5.59 (2026-12-18) and v1.5.58 (2026-12-17) above v1.5.57 (2026-12-15), v1.5.56, v1.5.55, v1.5.54, v1.5.53, and v1.5.52 (2026-12-14), v1.5.51, v1.5.50, and v1.5.49 (2026-12-13), v1.5.48, v1.5.47, and v1.5.46 (2026-12-12), v1.5.44 (2026-12-08), v1.5.43 (2026-12-07), v1.5.42 (2026-12-04), v1.5.41 and v1.5.40 (2026-12-03), v1.5.38 and v1.5.36 (2026-12-02), re-fetched 2026-12-18; the v1.5.45 tag answers 404, shipped to npm without a GitHub release
 - https://api.github.com/repos/xiufengsun/TokenTracker/contributors - the xiufengsun 1,392 and minh-tg 97 commit split
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/LICENSE - the MIT license text, copyright 2026 xiufengsun

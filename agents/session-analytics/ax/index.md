@@ -1,7 +1,7 @@
 ---
 title: ax
 created: 2026-10-23
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, memory, local-first, cost-tracking]
 readability: 3
@@ -65,7 +65,7 @@ A team rollup is sold to a founding cohort capped at five teams at $20 per devel
 
 ## Compared to
 
-- [agentsview](../agentsview/index.md): the wider archive, 75 listed session sources indexed for months of history questions; ax covers six harnesses but reads them into interventions rather than views.
+- [agentsview](../agentsview/index.md): the wider archive, 79 listed session sources indexed for months of history questions; ax covers six harnesses but reads them into interventions rather than views.
 - [Memex](../memex/index.md): the closest search-and-resume peer; Memex stays a search tool, ax adds cost routing, skill scoring, and the improve loop on top of recall.
 - [ccusage](../ccusage/index.md): the print-what-it-cost incumbent; ccusage totals your spend, ax prices by branch and commit and names the spend that was routable to a cheaper model.
 - [AgentMeasure](../agentmeasure/index.md): the evidence auditor; both distrust naive token math, but AgentMeasure verifies whether the records count while ax builds interventions on them.
@@ -87,6 +87,7 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the RepoGrade report answering scripted fetchers again with its grade moved C 76/100 to 77/100 while the top 36% percentile and the documentation 96, health 92, and engineering 58 sub-scores held, and the docs hub's changelog and teams pages answering 200 but serving empty bodies to scripted fetchers, their claims standing on the 2026-11-18 full read); no release after v0.44.4 and no default-branch commit after 2026-10-07, forks unchanged at 16, open issues unchanged at 68.
 - 2026-12-25 - Volatile re-verification: no release after v0.44.4 and no default-branch commit after 2026-10-07 with the pushed date moved to 2026-12-23 landing outside the default branch per the count ruling; open issues and pull requests 68 to 69 on the repos endpoint with the issues-only search reading 43 beside 26 open pull requests (the split recorded with both endpoints named), forks unchanged at 16.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 16 to 17 and the repos endpoint 69 to 70 with the issues-only search's 43 issues unchanged beside open pull requests 26 to 27 (the split recorded with both endpoints named).
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 17 to 18 with the repos endpoint unchanged at 70 and the issues-only search unchanged at 43 beside 27 open pull requests; the Compared-to agentsview figure swept from 75 listed session sources to the current 79 per the sibling-count ruling (owed by the 12-30 recount).
 
 ## See also
 

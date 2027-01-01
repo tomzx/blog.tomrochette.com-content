@@ -3,7 +3,7 @@ category: session-analytics
 generated: 2027-01-01
 mapped_sources:
   - repo: anhermon/awesome-agent-observability
-    last_checked: 2026-12-31
+    last_checked: 2027-01-01
 # 46 most recent digest lines here (260 older ones stay in agents/standing-decisions.md; grep it for session-analytics or a member slug before deciding)
 digest_lines:
   - "- 2026-12-31 | session-analytics | a coverage-count move re-checks the column's Kind-row cell beside the prose lines, because the cells a prior sweep missed carry the prior count | tokscale's Kind cell still read 68 named local agent data stores while its Agents covered cell read 69, the 2026-12-25 Sable sweep having moved the note, the Agents covered cell, and the one-liner but not the Kind cell, repaired this run beside the 70-count move (the same defect the 2026-11-21 Token Monitor Kind line named)"

@@ -1,7 +1,7 @@
 ---
 title: ccusage
 created: 2026-10-05
-updated: 2026-12-31
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, cost-tracking, cli, open-source]
 readability: 3
@@ -42,7 +42,7 @@ Its Show HN launch thread reached 75 points in July 2025, and the README carries
 ## Strengths
 
 - Zero-install invocation makes it the first cost answer anyone runs, which is why other tools' docs benchmark against it.
-- Twenty named sources in one unified report; Tokscale's 69 named clients and Token Monitor's 58 named rows lead the category, but ccusage stays the zero-install baseline.
+- Twenty named sources in one unified report; Tokscale's 70 named clients and Token Monitor's 59 named rows lead the category, but ccusage stays the zero-install baseline.
 - The blocks report maps usage onto Claude's 5-hour billing windows, and the statusline beta puts spend into the prompt view, both aimed at subscription-plan users rather than API payers.
 - Offline mode and per-model pricing overrides make the cost numbers auditable instead of magical.
 
@@ -118,6 +118,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-29 - Recorded v20.1.5 (2026-12-28, published 12:54 UTC after the morning pass: the Rust engine reporting span costs and file I/O in opt-in profiles, #2645, a static 30-day-activity README badge, #2872, query-only SQLite connections enforced in the adapter, message counts retained in unified session metadata, #2858, logs linked across configured roots counted once, #2798, and --single-thread honoured across unified reports, #2797) and v20.1.6 (2026-12-29, published 05:25 UTC after the morning pass: a Wine x64 --since crash fixed, #2999, and the daily-scan performance wave, Antigravity daily time cut 62 percent on 1,800 databases, #2980, dsh daily --since cut 94 percent by skipping old logs, #2983, dsh daily time cut 59 percent by pricing in readers, #2984, dsh daily peak RSS cut 33 percent, #2990, and Codebuff daily peak RSS cut 47 MiB, #2991); npm latest moved to 20.1.6 with trailing-month downloads refreshed (691,179 to 704,054, window to 2026-12-27); open issues 4 to 2 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 9 agreeing), forks 1,000 to 1,001, the pushed date moved to 2026-12-29.
 - 2026-12-30 - Recorded v20.1.7 (2026-12-29, published 11:12 UTC after the morning pass: a WAL sidecar avoided for freshly closed databases on APFS, #2994, and Antigravity cost estimates covering six unpriced Gemini ids, #2992); npm latest moved to 20.1.7 with trailing-month downloads refreshed (704,054 to 723,626, window to 2026-12-29); the unreleased wave extending through 2026-12-30 (reports printing how many logs they scanned behind --stats per agent, #3010, the models.dev and LiteLLM pricing snapshots refreshed, ccusage-recap joining the community projects list, #3006, and the smallvec revert so the workspace resolves, #3007); forks 1,001 to 1,000, open issues unchanged at 2 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 9 agreeing), the pushed date moved to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v20.1.7 (read from the per_page=100 releases feed) with npm latest unchanged at 20.1.7 and the 12-31 pushes carrying only the models.dev and LiteLLM pricing snapshot chores and a dependency bump (#3014); trailing-month downloads refreshed (723,626 to 761,151, window 2026-11-30 to 2026-12-30); forks 1,000 to 1,002, open issues 2 to 5 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 12 agreeing), the pushed date moved to 2026-12-31.
+- 2027-01-01 - Recorded v20.1.8 (2026-12-31, published 16:26 UTC after the morning pass: reports printing how many logs they scanned behind --stats per agent, #3010, shipping the item the 12-30 bullet carried unreleased, beside the smallvec v2 dependency update landing the workspace fix that bullet recorded as a revert); npm latest moved to 20.1.8 with trailing-month downloads refreshed (761,151 to 786,625, window 2026-12-02 to 2026-12-31, claude-mem re-read at 1,097,032 so the plugin's lead holds at about 1.4 times ccusage); the default branch's pushes after it through 2027-01-01 carry only the models.dev and LiteLLM pricing snapshot chores and dependency bumps; the Strengths line's sibling counts moved to Tokscale's 70 named clients and Token Monitor's 59 named rows (owed by the 12-31 and v0.118.0 sweeps); forks 1,002 to 1,005, open issues unchanged at 5 through the issues-only search with open pull requests 7 to 8 (the repos endpoint's 13 agreeing), the pushed date moved to 2027-01-01.
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -129,6 +130,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 ## References
 
 - https://api.npmjs.org/downloads/point/2026-11-12:2026-12-11/ccusage - 1,043,837 trailing-month downloads for the window ending 2026-12-11 (fetched 2026-12-12)
+- https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/ccusage - 786,625 trailing-month downloads for the window ending 2026-12-31, claude-mem at 1,097,032 in the same window (fetched 2027-01-01)
 - https://api.npmjs.org/downloads/point/2026-11-15:2026-12-14/ccusage - 878,836 trailing-month downloads for the window ending 2026-12-14 (fetched 2026-12-15)
 - https://api.npmjs.org/downloads/point/2026-11-15:2026-12-14/claude-mem - 815,301 downloads in the window ending 2026-12-14, grounding the about-1.1-times comparison (fetched 2026-12-15)
 - https://api.npmjs.org/downloads/point/2026-11-12:2026-12-11/claude-mem - 774,034 downloads in the window ending 2026-12-11, against 1,043,837 for ccusage, grounding the about-1.3-times comparison (fetched 2026-12-12)
@@ -137,7 +139,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - https://raw.githubusercontent.com/ccusage/ccusage/main/apps/ccusage/LICENSE - the MIT license text, copyright ryoppippi
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/ccusage - 1,033,243 trailing-month downloads (one zero day inside the window), fetched 2026-11-29 via the dated-range endpoint per the npm-window ruling
 - https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/claude-mem - 508,095 downloads in the same window, grounding the roughly-two-times comparison (fetched 2026-11-29)
-- https://registry.npmjs.org/ccusage - npm latest 20.1.3, matching the v20.1.3 GitHub tag (re-verified 2026-12-15)
+- https://registry.npmjs.org/ccusage - npm latest 20.1.8, matching the v20.1.8 GitHub tag (re-verified 2027-01-01)
 - https://api.github.com/repos/ccusage/ccusage/releases - the v20.1.3 (2026-12-09) release above v20.1.2 (2026-11-25), v20.1.1 and v20.1.0 (2026-11-23), v20.0.51 (2026-11-14), v20.0.50 (2026-11-11), v20.0.49 (2026-11-10), v20.0.48 (2026-11-02), v20.0.47 (2026-11-01), v20.0.46 (2026-10-30), and v20.0.45 (2026-10-26) release dates (re-fetched 2026-12-15)
 - https://news.ycombinator.com/item?id=44610925 - the 75-point launch thread (2025-07-18), carrying the npx-security critique and the estimate-versus-bill debates
 - https://ccusage.com - the docs site, a client-rendered VitePress shell this run, with the title and description verified in the served HTML

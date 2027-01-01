@@ -1,7 +1,7 @@
 ---
 title: Agent Standup
 created: 2026-12-01
-updated: 2026-12-28
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, coding-agents, visualization, open-source, llm=glm-5.3-flash]
 readability: 3
@@ -90,6 +90,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200); repository state unchanged (no release after v1.55.1, npm latest 1.55.1, the default branch's newest commit the v1.55.1 landing on 2026-12-16, forks unchanged at 86); open issues 3 to 1 through the issues-only search (the repos endpoint reading 3, the difference open pull requests).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (46 across the rotation slice, with the api.github.com lines retried through the authenticated API per the transient-403 ruling); no release after v1.55.1 and npm latest unchanged at 1.55.1, with unreleased fixes landing 2026-12-26 and 12-27 (ask refusing non-numeric --timeout and --budget values with a clear error and the non-executable reviewers fix, PRs #49 and #52); open issues 1 to 2 through the issues-only search beside 2 open pull requests (the repos endpoint's 4 the sum), forks unchanged at 86, the pushed date moved to 2026-12-27.
 - 2026-12-28 - Recorded v1.56.0 (2026-12-28, published 05:30 UTC, npm latest 1.56.0: Cursor Agent CLI sessions joining the list, board, and call beside Claude Code, Codex, Mistral Vibe, and Antigravity, read from `~/.cursor` with their Task-call sub-agents as their own characters and the off switch in three spellings, beside the sudo and env command display and the ask fixes shipping the unreleased fixes the 12-26 and 12-27 passes recorded); the definition's harness list gained Cursor Agent CLI beside the matrix cell, open issues unchanged at 2 through the issues-only search beside 1 open pull request (the repos endpoint's 3 the sum), forks unchanged at 86, and the pushed date moved to 2026-12-28.
+- 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); repository state unchanged (no release after v1.56.0, npm latest 1.56.0, the default branch's newest commit the v1.56.0 landing on 2026-12-28, forks unchanged at 86, open issues unchanged at 2 through the issues-only search beside 1 open pull request, the repos endpoint's 3 the sum), and the Show HN thread unchanged at 48 points and 14 top-level replies.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Claude Code Agent Monitor
 created: 2026-10-10
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source]
 readability: 3
@@ -62,7 +62,7 @@ No paid tiers are published, and nothing in the default path requires a hosted s
 
 - [agents-observe](../agents-observe/index.md): the lighter plugin path for Claude Code and Codex live observation; CCAM adds Cursor, history import, and agent control at the price of a much larger surface.
 - [claude-devtools](../claude-devtools/index.md): the deepest retrospective reconstruction of one Claude Code session; CCAM trades that per-turn depth for breadth and a live view.
-- [Token Monitor](../token-monitor/index.md): the always-on usage and limits widget across 58 named tools; CCAM watches fewer tools but reads their conversations and can drive them.
+- [Token Monitor](../token-monitor/index.md): the always-on usage and limits widget across 59 named tools; CCAM watches fewer tools but reads their conversations and can drive them.
 
 ## Bottom line
 
@@ -91,6 +91,7 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-26 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-25 push landing off the default branch); forks 290 to 292, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 58 (32 open pull requests), the pushed date moved to 2026-12-25.
 - 2026-12-27 - The Compared-to Token Monitor figure moved from 56 to the current 58 named tools (owed by the 2026-12-23 recount sweep).
 - 2026-12-30 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-28 push landing off the default branch); forks 292 to 296, open issues unchanged at 26 through the issues-only search with open pull requests 32 to 33 (the repos endpoint's 59 agreeing), the pushed date moved to 2026-12-28.
+- 2027-01-01 - The Compared-to Token Monitor figure moved from 58 to the current 59 named tools (owed by the v0.118.0 release sweep).
 ## See also
 
 - [agents-observe](../agents-observe/index.md) - the lighter live-view member this tool broadens
