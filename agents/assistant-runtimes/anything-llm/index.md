@@ -1,7 +1,7 @@
 ---
 title: AnythingLLM
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, local-first, rag, desktop-apps]
 readability: 3
@@ -24,7 +24,7 @@ Beta features push it toward an OS-level assistant: AI computer use and live doc
 
 ## Status
 
-Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 438 open issues and pull requests (347 of them issues) with the last push on 2026-12-24 as of 2026-12-30.
+Active and steadily shipped: 67,036 stars and 7,489 forks as of 2026-10-14, created 2023-06-04, 323 open issues and pull requests (298 of them issues) with the last push on 2027-01-01 as of 2027-01-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Mintplex-Labs/anything-llm&type=date&theme=dark&legend=top-left" />
@@ -101,6 +101,8 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (both API endpoints through the authenticated API after anonymous 403s, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, the Pro overview's free-tier line (Every Magic feature has a generous free tier, and Pro simply removes those daily limits) intact, and the pricing page serving the tiers to scripted fetches again (Basic $50/mo, Pro $99/mo, Enterprise custom in the markup), with the open issue count and the last push date refreshed.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (both API endpoints, the repo, the releases API, both docs pages, the pricing page, and the Show HN thread via the Algolia items API, whose points field read null on this read, so the thread's liveness stands for the 368-point figure per the 2026-12-14 null-points pattern), v1.21.0 (2026-12-11) confirmed still the latest release with the topics still carrying the computer-use and agent-harness terms, the Pro overview's free-tier line intact, and the pricing page walled again (a 21-byte shell, no tier names, prices, or structured-data prices), so the tiers stand at their 2026-12-23 reads, with the open issue count refreshed.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo and releases APIs, the repo page with the topics still carrying the computer-use and agent-harness terms, the docs site, the Pro overview with the free-tier line intact, the pricing page, and the Show HN thread via the Algolia items API, re-read live at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, and the pricing page serving the tiers to scripted fetches again after the 2026-12-28 wall (Basic $50/month, Pro $99/month, Enterprise custom re-read unchanged in the markup), with the open issue count refreshed.
+
+- 2027-01-01 - Refreshed the open issue count and the last push date (v1.21.0 still the latest release).
 
 ## See also
 
