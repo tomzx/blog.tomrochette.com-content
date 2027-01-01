@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -111,6 +111,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release.
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
+- 2027-01-01 - Refreshed the push date to 2026-12-29 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: "Exo"
 created: 2026-09-05
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agent, self-improvement, agent-hosting, rust, llm=glm-5.4]
 readability: 3
@@ -23,8 +23,8 @@ The first-year product, the self-modifying harness with an append-only event log
 ## Status
 
 **Pivoted: the self-modifying harness the note first profiled is archived as "Earlier Exo", and the active project is a harness-agnostic agent hosting runtime.**
-The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, CLI cancellation preserved across turn setup, SmolVM snapshot-budget and checkpoint-restore work, fractional CPU sizing, and the Firecracker 1.19.0 upgrade (GitHub API, as of 2026-12-23, on a repo created 2026-05-20, the default branch's latest commit dated 2026-12-29 (commits API, re-checked 2026-12-30) and the repository pushed 2026-12-30 (GitHub API, as of 2026-12-30), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
-Still no tagged releases as of 2026-12-23.
+The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, CLI cancellation preserved across turn setup, SmolVM snapshot-budget and checkpoint-restore work, fractional CPU sizing, and the Firecracker 1.19.0 upgrade (GitHub API, as of 2026-12-23, on a repo created 2026-05-20, the default branch's latest commit dated 2026-12-31 (commits API, re-checked 2027-01-01) and the repository pushed 2027-01-01 (GitHub API, as of 2027-01-01), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
+Still no tagged releases as of 2027-01-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=exoharness/exo&type=date&theme=dark&legend=top-left" />
@@ -45,7 +45,7 @@ The community footprint is thin, a 3-point and a 2-point Hacker News thread, so 
 ## Cautions
 
 - **The pivot retires the thesis the note was written for**: the self-rewriting harness no longer has a maintainer's ambition behind it, and its safety question ended unanswered.
-- No tagged releases as of 2026-12-18, so adoption means pinning commits, and the docs carry an under-construction banner with installation instructions still being written.
+- No tagged releases as of 2027-01-01, so adoption means pinning commits, and the docs carry an under-construction banner with installation instructions still being written.
 - The runtime holds credentials (vaults) and enforces network policy, a security reviewer's problem of its own.
 - Docker or Firecracker and a toolchain bootstrap keep the footprint heavier than a single-binary CLI agent.
 
@@ -92,6 +92,7 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with the default branch's latest commit dated 2026-12-24 and the releases feed still empty.
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API, side branches, the default branch's latest commit still December 24 on the commits API), with the releases feed still empty and the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent), against the GitHub API and the board data.
+- 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live; both star-history chart variants answered the sweep's 403 while sibling charts answered 200 the same minute, transient rate limiting): the releases feed still empty, the docs' under-construction banner and hosting-runtime pitch re-confirmed, the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent, board generated 2026-08-22), the default branch's latest commit now dated 2026-12-31, and the repository pushed 2027-01-01, against the GitHub API, the docs, and the board data.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -97,6 +97,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the dark star-history variant 403 in the batch and 200 on retry): the repository facts re-read through the authenticated API (pushed 2026-12-14, rust-v0.0.71 still the newest release) and FORK_DELTA.md re-read with its pinned Codex base moved again to 6837a0f9 (90b9cdaa at the 2026-12-12 reading), still a sync no release has carried, against the GitHub API and the repository files.
 - 2026-12-23 - The repository pushed 2026-12-22 (GitHub API, re-read through the authenticated API), with rust-v0.0.71 still the newest release on the feed.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the api.github.com references answered the plain fetcher's 403 and were re-read through the authenticated API): the repository pushed 2026-12-27 with the default branch's last commit still December 14, rust-v0.0.71 (published December 7) still the newest release, and FORK_DELTA.md re-read with its pinned Codex base commit unchanged at 6837a0f9, against the GitHub API and the repository files.
+- 2027-01-01 - Refreshed the push date to 2026-12-28 (GitHub API), with rust-v0.0.71 (published December 7) still the newest release and the default branch's last commit still December 14, against the GitHub API.
 
 ## See also
 

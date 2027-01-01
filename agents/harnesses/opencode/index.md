@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-08-22
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, developer-tools]
 readability: 3
@@ -107,6 +107,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-25 - Noted the side train's cli-rs-v0.1.0-preview.9 (published December 23) continuing the `opencode-native` Rust terminal client previews past the recorded preview.8, with v2.6.7 (published December 22) still the newest stable and the default branch pushed 2026-12-25, against the GitHub releases API.
 - 2026-12-28 - Noted the side train's cli-rs-v0.1.0-preview.10 (published December 26) continuing the `opencode-native` Rust terminal client previews past preview.9, with v2.6.7 still the newest stable and the pushed date refreshed to 2026-12-28 (GitHub API), against the GitHub releases API.
 - 2026-12-30 - Recorded the v2.7.0 release (published December 29): Code Mode calling allowlisted OpenCode API routes through `fetch("opencode:///api/...")` under the new `opencode_api` permission, the standalone `webfetch` tool folded into Code Mode's `fetch()` still gated by the `webfetch` permission with `execute` enabled on `explore` by default, subagents waiting for their background work before reporting with compaction checkpoints retaining subagents and active jobs, and balanced-column Desktop Markdown tables, with the side train still at cli-rs-v0.1.0-preview.10 (December 26); the default branch pushed 2026-12-30 (GitHub API), sweeping the Status head from v2.6.7, against the GitHub releases API.
+- 2027-01-01 - Noted the side train's cli-rs-v0.1.0-preview.11 (published December 30) continuing the `opencode-native` Rust terminal client previews past preview.10, with v2.7.0 (published December 29) still the newest stable and the default branch pushed 2027-01-01 (GitHub API), against the GitHub releases API.
 
 ## See also
 

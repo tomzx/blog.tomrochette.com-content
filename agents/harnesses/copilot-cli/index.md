@@ -1,7 +1,7 @@
 ---
 title: Copilot CLI
 created: 2026-10-05
-updated: 2026-12-29
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, github, microsoft, terminal]
 readability: 3
@@ -129,6 +129,7 @@ Not for teams with open-client mandates, and not for untrusted repositories unti
 - 2026-12-25 - Recorded the 1.0.130-7 through 1.0.130-9 prerelease burst (published December 24-25) past the recorded -1 through -6 and the unchanged 1.0.129 stable: -7 speeding up Copilot CLI startup when the package cache is empty and letting Assisted Permissions use fewer AI credits for automatic reviews with its default judge, with -8 and -9 bare "fixes and changes" cuts, against the GitHub releases API.
 - 2026-12-27 - Recorded the 1.0.130-7 and 1.0.130-8 prereleases (both published December 24: -7 speeding CLI startup when the package cache is empty and letting Assisted Permissions' default judge use fewer AI credits for automatic reviews in long sessions, beside a `copilot mcp list` and `copilot mcp get` server-lookup fix) and 1.0.130-9 (published December 25, fixes and changes) past the recorded -1 through -6, the 1.0.129 stable unmoved with npm dist-tags not re-read (the registry answering Unauthorized again, per the standing ruling), against the GitHub releases API.
 - 2026-12-29 - Repaired this Changes section's ordering, which had the 2026-12-27 recording of the 1.0.130-7 through -9 prereleases sitting above the 2026-12-25 bullet that recorded the same burst first; both bullets kept, with the releases feed re-read this run still headed by the 1.0.130-9 prerelease past the unchanged 1.0.129 stable, against the GitHub releases API.
+- 2027-01-01 - Recorded the burst continuing: v1.0.130-10 and v1.0.130-11 (December 25), v1.0.130-12 (December 26), v1.0.130-13 and v1.0.130-14 (December 28), v1.0.130-15 through v1.0.130-17 (December 29), v1.0.130-18 and v1.0.130-19 (December 30), v1.0.130-20 through v1.0.130-22 (December 31), and v1.0.130-23 (January 1), all prereleases past the unchanged v1.0.129 stable (published December 18), with npm's registry answering without a usable dist-tags document this run so the stable claim stands on the releases feed, against the GitHub releases API.
 
 ## See also
 

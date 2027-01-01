@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -25,7 +25,7 @@ It is made by the Nano Collective, a self-described home for privacy-first, loca
 ## Status
 
 **Active and healthy for its size, with a footprint that is easy to miss.**
-The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2026-12-30 (GitHub API, as of 2026-12-30).
+The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2027-01-01 (GitHub API, as of 2027-01-01).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&theme=dark&legend=top-left" />
@@ -94,6 +94,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with v1.32.0 (published November 4) still the newest release.
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API), with v1.32.0 (published November 4) still the newest release on the feed.
 - 2026-12-30 - Recorded the v1.33.0 release (published December 29, breaking the monthly cadence: ACP sessions firing the `session-start`, `user-prompt-submit`, and `session-end` lifecycle hooks the TUI and `run`/`--plain` already fire, each editor chat its own session with a `user-prompt-submit` hook exiting non-zero blocking the prompt before any model call, `_nanocoder/models/list` letting an ACP client show the provider and model choice before a session opens, `session/new` starting on a provider and model given in `_meta["nanocoder/startWith"]`, and trusted ACP clients appending provider presets), sweeping the Status release sentence from v1.32.0 and the pushed date to 2026-12-30 (GitHub API); repaired the Changes ordering this recording found (the 2026-12-27 bullet sat above the 2026-12-23 and 2026-12-25 bullets, with a stray blank line splitting the section) per the 2026-11-22 ordering-repair ruling, against the GitHub releases API.
+- 2027-01-01 - Refreshed the pushed date to 2027-01-01 (GitHub API), with v1.33.0 (published December 29) still the newest release, against the GitHub API.
 
 ## See also
 

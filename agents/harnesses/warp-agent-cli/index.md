@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -115,6 +115,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-25 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-23 read, and the terminal repository pushed 2026-12-24 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2026-12-27 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-25 read, and the terminal repository pushed 2026-12-26 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2026-12-30 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-27 read, and the terminal repository pushed 2026-12-30 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
+- 2027-01-01 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no CLI-named entry past the recorded train, and the terminal repository pushed 2026-12-31 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 
 ## See also
 
