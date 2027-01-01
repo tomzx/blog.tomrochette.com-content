@@ -343,6 +343,7 @@ CLI Agent Orchestrator is the second vendor-backed standalone ADE after OpenHarn
 - 2026-12-30 - Volatile refresh: Current status cells updated for twenty-one members (agent-swarm, alook, antumi, archon, autogpt, cezar, clowder-ai, emdash, happy-coder, happier, heym, kortix, multica, oh-my-agent, oh-my-codex, openharness, openrig, orca, pandacode, paseo, ruflo), with the Antumi reference line re-grounded on the root README.md and its icon-row count corrected to twenty-four.
 - 2026-12-30 - Rotation pass moved seven status cells to their new readings (Gas City to the v1.6.0-rc1/rc2 prerelease line past stable v1.5.3, TAKT to the 0.83.0 tag head, RocketRide to the server-v4.0.0 and vscode-v2.0.0 prereleases opened 2026-12-30, Scion to the v0.6.0-preview line and nightlies through 20261230, Mastra to 15.9M npm downloads a month, OpenComputer and Optio to their pushed dates), the other twelve rotation cells verified current.
 - 2027-01-01 - Added Agmsg.
+- 2027-01-01 - Count correction: Infinitary's extension ended at one hundred and seven columns (the 2026-12-31 bullet's end figure read one high); Agmsg's admission makes one hundred and eight.
 
 ## See also
 
