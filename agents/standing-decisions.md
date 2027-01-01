@@ -13,6 +13,7 @@ Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (
 
 ## Scope rulings
 
+- 2027-01-01 | hybrid-execution | a handoff naming a note's board rows is itself checked against the artifact before editing: the dispatch's crowd-shift list named a note carrying no rows on that board (laya), and the artifact-grounded re-read found the real defect was a row the note had never recorded, not a shifted one | hit on the 2026-12-31 regeneration re-reads
 - 2027-01-01 | hybrid-execution | a JevBench artifact's per-row ranks.A field ranks the row within the board's full mixed A order (open plus API), so quoting it as an open-weights rank imports API-row repricing shifts into a set that did not move: the official open-weights rank computes within the api_flag false rows | hit on the decision-index re-read correcting the 2026-12-28 #93 figure back to #74 of 269
 - 2027-01-01 | hybrid-execution | a docs page replacing published per-number limits with one explicit cap and undocumented internal limits re-writes the note's Cautions as no-longer-documented rather than re-dating the old numbers | hit on the anthropic-structured-outputs rotation (20 strict tools, 24 optional, 16 unions gone; 256 strict tools explicit, internals undocumented)
 - 2027-01-01 | hybrid-execution | a release published the same day as a member's verification can postdate the read, so a work list last_release newer than the note's newest release record re-checks the note even with no date gap | hit on strands-decider-2b's v0.6.0 (published 14:50 UTC after the 2026-12-31 read)
