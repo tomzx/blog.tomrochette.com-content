@@ -1,7 +1,7 @@
 ---
 title: Code Atelier Governance SDK
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, audit-trail, postgres, human-in-the-loop]
 readability: 3
@@ -25,7 +25,7 @@ The vendor is Code Atelier, and the source lives at imleopereira/agentic-governa
 ## Status
 
 Dormant since July 2026 and essentially unadopted.
-The SDK is at version 0.7.3 with 11 PyPI releases, and the repository was created 2026-04-09 with its last source push on 2026-07-23, more than five months before this check (as of 2026-12-26, re-checked 2026-12-30).
+The SDK is at version 0.7.3 with 11 PyPI releases, and the repository was created 2026-04-09 with its last source push on 2026-07-23, more than five months before this check (as of 2026-12-26, re-checked 2027-01-01).
 The repository has 0 stars, 0 forks, and no description or topics, which is unusual for a project with a polished documentation site and a hosted platform bridge.
 
 <picture>
@@ -85,6 +85,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live (the repository, the PyPI API, the docs and threat-model pages, and the HN search); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 on PyPI against the v0.7.2 tag, dormant since 2026-07-23, the HN search still returning nothing); no drift.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages, the repository, the PyPI API, and the production-branch changelog); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 on PyPI against the v0.7.2 tag, dormant since 2026-07-23); no drift.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the governance page with its Article 12 framing intact, the quickstart page serving at 0.7.3, the repository, the PyPI API, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23, the HN search still returning nothing); no drift.
+- 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages with the Article 12 framing intact at 0.7.3, the repository, the PyPI API at 0.7.3, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23); no drift.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Okto Pulse
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2027-01-01
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, spec-driven-development, governance-gates, coding-agents, mcp, local-first]
 readability: 3
@@ -17,9 +17,9 @@ Okto Pulse (OktoLabsAI/okto-pulse) is an Elastic-2.0 local-first SDLC workbench 
 ## What it is
 
 `pip install okto-pulse` starts one Python process serving a web UI and API on port 8100 and an MCP server on 8101, with all state local under `~/.okto-pulse/` in SQLite plus an embedded graph database.
-The same vendor ships a sibling product, [Okto Nexus](https://github.com/OktoLabsAI/okto-nexus) (`okto-nexus` 0.3.2 on PyPI, under the same Elastic License 2.0 plus SaaS/Branding Addendum): a local-first MCP coordination hub where agents in one repository get durable identities, presence, messages, inboxes, handoffs, artifacts, an event log, and governance controls without a cloud broker.
+The same vendor ships a sibling product, [Okto Nexus](https://github.com/OktoLabsAI/okto-nexus) (`okto-nexus` 0.6.2 on PyPI, under the same Elastic License 2.0 plus SaaS/Branding Addendum): a local-first MCP coordination hub where agents in one repository get durable identities, presence, messages, inboxes, handoffs, artifacts, an event log, and governance controls without a cloud broker.
 The platform page now lists a third product alongside them, [Okto Neuron](https://oktolabs.ai/platform/neuron/) (formerly Marginalia, 0.3.1, Elastic-2.0 source-available): a local-first knowledge-graph memory that extracts claims from Markdown notes and serves them over MCP with byte-range citations.
-One `okto-nexus serve` port exposes the whole hub (streamable-HTTP MCP at `/mcp`, operator REST and SSE, and a bundled React dashboard) over a SQLite database in WAL mode; its work dispatch is single-winner (handoffs with atomic claim, leases, rejection, cancellation, optional verification, and optional dependency graphs, all behind opt-in feature flags), harness integration adds eight runtime tools beside memory's three, and the README's R4 execution status leaves final G0 to G3 acceptance open, with four adapter catalog entries explicitly not four qualified native integrations.
+The 0.6.x README reworks that hub as a local team: one `okto-nexus serve` program runs a dashboard on 8202, an MCP server at `/mcp`, and a REST API over one SQLite database in `~/.okto_nexus`, starts the harnesses you already use (Claude Code, Codex, Antigravity, and Pi named), and gives each agent Nexus tools with a key that ends with its process, with the README documenting agents that create agents, exchange messages and handoffs, and share files and rules; the 0.3.2-era single-winner dispatch flags, the eight runtime tools beside memory's three, and the R4 execution-status ladder with its four-adapter caveat no longer appear on it.
 The architecture splits into `okto-pulse-core`, which owns the SDLC domain, the governance gates, and knowledge-graph contracts as pure protocol seams, and `okto-pulse`, which supplies every concrete mechanism (SQLite, the Okto Grafx graph engine, the filesystem, scheduler, and MCP host); an unfilled slot fails closed rather than silently defaulting.
 The gates cover resource readiness, spec coverage across acceptance criteria, requirements, business rules, API contracts, decisions, and test scenarios, plus task validation, test evidence, architecture findings, and sprint closure.
 Tasks cannot start until the parent spec has the required scenario coverage, done transitions are held while unresolved issues remain, and test cards require evidence before being marked passed or failed.
@@ -27,7 +27,7 @@ An embedded knowledge graph keeps decisions, constraints, bugs, and learnings qu
 
 ## Status
 
-Active and young: 52 stars (as of 2026-10-14), 2 forks, and 19 open issues and pull requests (9 issues and 10 pull requests by the search API) as of 2026-12-30, created 2026-04-22, last default-branch push 2026-11-17 (the 2026-12-11 repository push landing off main, after 2026-12-04), current PyPI version 0.4.2 (2026-10-28) with the v0.4.3 tag (2026-11-17) still not published to PyPI as of 2026-12-30, forty-three days on.
+Active and young: 52 stars (as of 2026-10-14), 2 forks, and 19 open issues and pull requests (9 issues and 10 pull requests by the search API) as of 2027-01-01, the same counts as 2026-12-30, created 2026-04-22, last default-branch push 2026-11-17 (the 2026-12-11 repository push landing off main, after 2026-12-04), current PyPI version 0.4.2 (2026-10-28) with the v0.4.3 tag (2026-11-17) still not published to PyPI as of 2027-01-01, forty-five days on.
 **The star count halved in three days (110 on 2026-10-07 to 52 today) while the repository kept being pushed, the signature of a GitHub star purge rather than a user exodus, so treat every adoption number in this note as unstable.**
 
 <picture>
@@ -88,6 +88,7 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - 2026-12-13 - Full rotation re-verification: every cited URL re-fetched and live (the product page still advertising v0.4.2, the README still reading 285 MCP tools and 17 named governance gates with its own In development: 0.4.3 line, the docs site serving, the Neuron page and the sibling's PyPI 0.3.2 unchanged), PyPI still at 0.4.2 with the v0.4.3 tag twenty-six days on, and the counters unchanged (18 open issues and pull requests, 9 of each kind), stars exempt.
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and live (the README still reading 285 MCP tools and 17 named governance gates with its In development: 0.4.3 line, the docs site and the Neuron page serving, the sibling at PyPI 0.3.2), PyPI still at 0.4.2 with the v0.4.3 tag thirty-two days on, the product page serving a Cloudflare challenge to plain and browser fetchers so its figures carry from the 2026-12-13 full read, and the counters unchanged (18 open issues and pull requests, 9 of each kind), stars exempt.
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and live (the README's platform table still reading Core MCP tools 285 with 17 named governance gates and its In development: 0.4.3 line, the docs site serving, the sibling at PyPI 0.3.2), PyPI still at 0.4.2 with the v0.4.3 tag thirty-eight days on, the product and Neuron pages both serving a Cloudflare challenge to plain and browser fetchers so their figures carry from the 2026-12-13 product read and the 2026-12-19 Neuron read, and the counters refreshed (19 open items, 9 issues and 10 pull requests by the search API), stars exempt.
+- 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the README still reading 285 Core MCP tools with 17 named governance gates and its In development: 0.4.3 line, the docs site serving, PyPI still at 0.4.2 with the v0.4.3 tag forty-five days on, the product and Neuron pages both serving a Cloudflare challenge again so their figures carry from the 2026-12-13 product read and the 2026-12-19 Neuron read, and the counters unchanged at 19 with 9 issues and 10 pull requests), stars exempt; and the sibling moved: okto-nexus reached 0.6.2 on PyPI (2027-01-01, from 0.3.2), its README reworked as a local teams hub (dashboard on 8202, Claude Code, Codex, Antigravity, and Pi named as harnesses, per-agent keys that end with their process) with the 0.3.2-era dispatch flags, tool counts, and R4 ladder gone from it.
 
 ## See also
 
@@ -105,5 +106,5 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - https://oktolabs.ai/platform/pulse/ - product site: workflow, gate and tool counts, value proposition (re-fetched 2026-10-30, advertising v0.4.2, 17 gates, 280+ MCP tools; serving again 2026-12-26 with v0.4.2 still advertised after the 2026-12-25 Cloudflare challenge, the gate and tool counts carried from the 2026-12-13 full read)
 - https://oktolabs.ai/platform/neuron/ - the Neuron product page: Marginalia rename, 0.3.1, ELv2, byte-range provenance, five MCP tools (serving again 2026-12-26 with 0.3.1, ELv2, and the five MCP tools re-read, after the 2026-12-25 Cloudflare challenge)
 - https://github.com/OktoLabsAI/okto-nexus - the sibling product's README: serve ports, tool counts, SQLite/WAL storage, dashboard, licensing (37 stars after the same purge, pushed 2026-10-10, as of 2026-10-11)
-- https://pypi.org/pypi/okto-nexus/json - okto-nexus 0.3.2 under Elastic License 2.0 plus the SaaS/Branding Addendum (re-checked 2026-10-30)
+- https://pypi.org/pypi/okto-nexus/json - okto-nexus 0.6.2 under Elastic License 2.0 plus the SaaS/Branding Addendum (re-checked 2027-01-01)
 - https://docs.oktolabs.ai - documentation index: install, quickstart, MCP setup, knowledge graph
