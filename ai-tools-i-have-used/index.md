@@ -127,7 +127,9 @@ gantt
 * 🔴 Claude Sonnet 5
 * 🔴 DeepSeek r1
 * 🔴 DeepSeek v4 Flash
-* 🟢 DeepSeek v4.1 Flash
+* 🔴 DeepSeek v4.1 Flash
+* 🔴 DeepSeek v4.1 Flash 1017
+* 🟢 DeepSeek v4.1 Flash 1214
 * 🔴 Gemini 2.5 Pro
 * 🔴 Gemini 3 Pro
 * 🔴 GLM 4.6
