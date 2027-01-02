@@ -14,13 +14,10 @@ agents-cron is a local-first, AGPL-3.0 npm package that lets your existing cront
 
 ## What it is
 
-You write a task once (a prompt plus a time rule, never a shell command), and one global crontab line periodically invokes `agents-cron run-due`, which takes a run lock, filters due tasks, and drives each through an **Agent Adapter** that spawns the real binary: `pi --print`, `claude --print`, or `codex exec`.
-The design rule the README leads with is "time is not ours": the scheduler never wakes itself, no daemon or timer exists, and the external cron decides when to look.
-The optional daemon of [OpenSwarm](../../code-review/openswarm/index.md), a code-review member, takes the opposite route: cron profiles run inside the daemon, events provide the fast path, and cron reconciles what a daemon outage missed.
-Task definitions live in a machine-wide registry at `~/.agents/cron/` (ADR 0007 since 0.9.0), bound to their project, while run records, reports, and session transcripts stay in each project's `.agents/cron/`; every scheduler file is written `0600`.
-Management happens from three surfaces that never call each other: Pi slash commands (`/loop`, `/remind`, `/schedule`) and a deferred `schedule_task` tool, the CLI, and a read-only local web dashboard bound to 127.0.0.1.
-Runs can announce themselves on webhook, email, Feishu (signed), Telegram, or desktop-notification channels, error-only by default, and a guided `setup-notify` wizard wires them; the extension is deliberately inert inside a task session so a scheduled run cannot schedule more work.
-It is a single-maintainer TypeScript project by fookhsu, first published on npm as `@fookhsu/pi-scheduler` and renamed to `agents-cron` on 2026-10-18, with a stub package keeping old installs working.
+agents-cron runs scheduled prompt tasks on your own machine: each task is a prompt plus a time rule, and your existing crontab wakes it to run due tasks through a coding-agent CLI you already have configured, every run in its own isolated session.
+There is no daemon or background service (the external cron is the only scheduler), and nothing a scheduled run does can schedule more work.
+Tasks are managed from a CLI, a read-only local web dashboard, and slash commands inside the supported agent CLIs, and finished runs can announce themselves on notification channels.
+It is a free AGPL-3.0 TypeScript package by the single maintainer fookhsu, deployed entirely on your machine with no hosted service.
 
 ## Status
 
@@ -82,6 +79,8 @@ My disagreeable claim: the borrow-the-runtime pattern here (spawn the CLI you al
 - 2026-12-28 - Fully re-verified in rotation with every cited URL re-fetched: the release train unchanged at 0.18.2 (2026-11-16, still the newest cut forty-two days on, the default branch's head the same day's Feishu and Telegram commit), npm trailing-month downloads refreshed (1,087 on the 2026-11-26 to 12-26 window, re-reading 1,122 with npm's late reporting, to 1,112 on the 2026-11-28 to 12-28 window, dated-range queries), the Pi page unchanged (the rounded 1.2K/mo display, version 0.18.2), the counters re-verified unchanged (0 forks, 3 open issues, pushed 2026-11-16), the README's design rules, storage layout, adapter layer, notification channels, and AGPL-3.0 license re-confirmed, and the coverage footprint re-confirmed still empty (omp still marks it untested).
 - 2026-12-31 - Fully re-verified in rotation with every cited URL re-fetched: the release train unchanged at 0.18.2 (2026-11-16, still the newest cut forty-five days on, the default branch's head the same day's Feishu and Telegram commit), npm trailing-month downloads refreshed (1,112 on the 2026-12-01 to 12-31 window, level with the 1,112 recorded for the 2026-11-28 to 12-28 window, which re-read 1,144 with npm's late reporting), the Pi page re-grounded (version 0.18.2 still listed, its download-counter display, the rounded 1.2K/month on the 2026-12-23 and 12-28 reads, dropped from the page's served HTML), the counters re-verified unchanged (0 forks, 3 open issues, pushed 2026-11-16), the README's design rules, storage layout, adapter layer, notification channels, and AGPL-3.0 license re-confirmed, and the coverage footprint re-confirmed still empty (omp still marks it untested).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the run-due pipeline walkthrough, the storage-path and permission detail, the surface and channel enumerations, the rename history, and the OpenSwarm daemon contrast.
+
 ## See also
 
 - [Aeon](../aeon/index.md) - the Actions-hosted cron cousin, repo-as-deployment instead of local crontab
@@ -101,4 +100,3 @@ My disagreeable claim: the borrow-the-runtime pattern here (spawn the CLI you al
 - https://pi.dev/packages/agents-cron - Pi's official package page: version 0.18.2 published 2026-11-16, extension and skill types, the rename note
 - https://omppackages.com/packages/agents-cron - third-party directory listing, marked untested on omp (re-fetched 2026-12-31)
 - https://hn.algolia.com/api/v1/search?query=%22agents-cron%22&tags=story - the coverage search finding no dedicated thread (re-checked 2026-12-31)
-- https://raw.githubusercontent.com/Intrect-io/OpenSwarm/main/README.md - the optional daemon layer read for the design-rule contrast: the daemon as an optional orchestration layer, cron profiles, events as the fast path with cron reconciling what a daemon outage missed (re-fetched 2026-12-31)

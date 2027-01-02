@@ -16,11 +16,9 @@ Codex Action is OpenAI's official GitHub Action that installs the Codex CLI and 
 
 ## What it is
 
-A workflow step (`openai/codex-action@v1`) that installs the Codex CLI, starts a proxy to the Responses API that keeps `OPENAI_API_KEY` out of the agent's process, and runs `codex exec` with your prompt.
-Safety strategies control runner privileges: `drop-sudo` (the default) removes sudo and Docker-socket access and starts Codex under `no_new_privs` with empty capability sets, `unprivileged-user` runs a dedicated account, `read-only` sandboxes filesystem and network, and `unsafe` (the only Windows option) removes all reduction.
-Codex permission profiles (`:workspace`, `:read-only`, or named profiles, beta, CLI 0.138.0 and later) scope filesystem and network access per workflow.
-Write-access checks gate who can trigger a run, with explicit `allow-users`, `allow-bots`, and `allow-bot-users` lists, and the final Codex message surfaces as a step output you route wherever you want.
-It is Apache-2.0, built by OpenAI, and versioned on a v1.x tag train (v1.16 the newest), published to GitHub Releases since 2026-12-18.
+Codex Action is OpenAI's official GitHub Action for running its Codex coding agent inside your own CI workflows: it installs the CLI and runs your prompt behind a local proxy that holds the provider key, so the agent process never sees your credentials.
+Runner privilege is reduced by default, with kernel-enforced removal of sudo and Docker access and tighter unprivileged or read-only modes selectable, and write-access allowlists gate who can trigger a run.
+It is Apache-2.0 and built by OpenAI.
 
 ## Status
 
@@ -85,6 +83,8 @@ My disagreeable claim: OpenAI shipped the security model the other vendors shoul
 - 2026-12-28 - Fully re-verified in rotation with every cited URL re-fetched: the v1.16 release train and the GitHub Releases record re-confirmed unchanged (the same two 2026-12-18 entries, v1.16 still the newest tag above v1.15 and v1.14), the CHANGELOG's v1.16 entry still the newest, the README's proxy, safety-strategy, and permission-profile claims re-confirmed (profiles still beta), the permissions reference still live at its learn.chatgpt.com path, and the still-absent dedicated HN thread re-confirmed; the counters refreshed (197 to 201 forks, 90 open issues and pull requests unchanged, pushed still 2026-12-18).
 - 2027-01-01 - Fully re-verified in rotation with every cited URL re-fetched: the v1.16 release train and the GitHub Releases record re-confirmed unchanged (the same two 2026-12-18 entries, v1.16 still the newest tag above v1.15 and v1.14), the CHANGELOG's v1.16 entry still the newest, the README's proxy, safety-strategy, and permission-profile claims re-confirmed (profiles still beta at CLI 0.138.0 and later, `allow-bot-users` beside `allow-users` and `allow-bots`), the permissions reference still live at its learn.chatgpt.com path, and the still-absent dedicated HN thread re-confirmed; the counters refreshed (201 to 202 forks, 90 open issues and pull requests unchanged, pushed still 2026-12-18 with the head the v1.16 release-prep commit #213).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the safety-strategy and permission-profile enumerations, the CLI version gating, and the tag-train and release history.
+
 ## See also
 
 - [Codex](../../harnesses/codex/index.md) - the CLI this action installs and runs
@@ -99,6 +99,5 @@ My disagreeable claim: OpenAI shipped the security model the other vendors shoul
 - https://raw.githubusercontent.com/openai/codex-action/main/README.md - the proxy architecture, safety strategies, permission profiles, trigger allowlists, and Azure setup (re-fetched 2027-01-01; profiles still beta at CLI 0.138.0 and later)
 - https://api.github.com/repos/openai/codex-action/commits?per_page=6 - default-branch activity, the head the 2026-12-18 v1.16 release-prep commit #213 above the Marketplace-metadata rename #212 (re-fetched 2027-01-01)
 - https://raw.githubusercontent.com/openai/codex-action/main/CHANGELOG.md - the v1.16 entry (2026-12-18) the newest, preparing the Marketplace rename, above the v1.15 entry (2026-12-07) whose OIDC proxy changes it describes (re-fetched 2027-01-01)
-- https://api.github.com/repos/openai/codex-action/tags?per_page=5 - the tag-versioning scheme, v1.16 newest above v1.15 and v1.14 (re-fetched 2027-01-01)
 - https://api.github.com/repos/openai/codex-action/releases?per_page=5 - the GitHub Releases record: the v1.15 and v1.16 entries both published 2026-12-18, the v1.16 notes renaming the Marketplace listing to OpenAI Codex GitHub Action (re-fetched 2027-01-01)
 - https://learn.chatgpt.com/docs/permissions - the permission-profile schema and enforcement this action configures (the former developers.openai.com/codex/permissions path now redirects here; re-fetched 2027-01-01)

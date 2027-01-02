@@ -16,10 +16,9 @@ Rivet Agents is the Apache-2.0 runtime from Rivet that runs a coding agent as on
 
 ## What it is
 
-You define the agent once in your backend with rivetkit, and every key you call it with gets its own Actor, conversations, and files.
-File tools work on the Actor's SQLite database with no sandbox; add one (Rivet agentOS, E2B, Daytona, Freestyle, or Docker through the sandbox adapter) and shell tools run there, with provider keys staying in your backend and never entering the sandbox.
-The agent harness is Pi (Earendil's Pi Durable package), with your own model, your own keys, or your users' own subscriptions.
-It is built by Rivet Gaming, Inc. (YC, a16z Speedrun), the company behind the rivet-dev/rivet control plane, and the repository is a monorepo renamed from sandbox-agent that carries Rivet Agents plus the Sandbox Agent HTTP control layer on one version line, v0.5.9 newest (2026-12-03).
+Rivet Agents runs a coding agent as one durable process per key inside your backend application: the agent sleeps between scheduled prompts and wakes with its conversation and files intact, on cron schedules, timed one-shot calls, or incoming HTTP and WebSocket requests from your code.
+Agent state lives in an embedded SQLite database, shell tools can run in an attached sandbox while your provider keys stay in your backend, and the model and credentials are yours to pick.
+It is Apache-2.0, free to self-host or runnable on the vendor's cloud, and built by Rivet Gaming, Inc., a YC and a16z Speedrun-backed company.
 
 ## Status
 
@@ -99,6 +98,7 @@ My disagreeable claim: for the durable-agent use case this is a better fit than 
 - 2026-12-27 - Fully re-verified in rotation with every cited URL re-fetched: the docs overview answering at the Pi Durable ecosystem page (the actor-per-agent SQLite sentence on the page itself, page last updated 2026-12-22, still no beta note or limitations list), the schedules guide (cron in `onCreate` with a time-zone argument, `schedule.after` and `schedule.at` one-shot wakes, the sandbox suspended while the agent sleeps, and the gotchas re-documenting the ten-minute prompt timeout, which rewrote the caution that read no limitation as documented anywhere), the pricing tiers and Actor Node prices (Free $0, Hobby $18, Team $156, Enterprise $740, nodes $18 to $327, all unchanged since the 2026-11-18 rebuild), the homepage's vendor figures (4.99 ms, 72 KB, 10.4x) with the banner moved a third time (OpenOrange replaced by a BYOC launch banner, Run Rivet in Your Cloud, Starting at $0), and the under-prior-names Hacker News footprint all re-confirmed; the counters refreshed (155 to 153 forks, 119 to 118 open issues and pull requests), pushed 2026-12-21 UTC unchanged, and v0.5.9 still the newest release.
 - 2026-12-30 - Fully re-verified in rotation with every cited URL re-fetched: the Pi Durable ecosystem page (the actor-per-agent SQLite sentence on the page itself, still no beta note or limitations list, the page's Beta hits only the navigation's other products), the schedules guide (cron in `onCreate` with a time zone, `schedule.after` and `schedule.at` one-shot wakes, and the gotcha re-documenting the ten-minute prompt timeout), the pricing tiers and Actor Node prices (Free $0, Hobby $18, Team $156, Enterprise $740, nodes $18 to $327, all unchanged), the homepage's vendor figures (4.99 ms, 72 KB, 10.4x) with the BYOC banner (Run Rivet in Your Cloud, Starting at $0), and the under-prior-names Hacker News footprint (the top hits still the prior-name stories on a fresh title-read search, no dedicated Agents thread) all re-confirmed; the counters re-confirmed unchanged (153 forks, 118 open issues and pull requests, pushed 2026-12-21 UTC), and v0.5.9 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the sandbox-adapter and harness enumerations, the key-routing detail, and the rename and version history.
 
 ## See also
 
