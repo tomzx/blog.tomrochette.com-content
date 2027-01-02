@@ -16,10 +16,9 @@ Optio is an MIT-licensed, self-hosted orchestration platform that starts coding 
 
 ## What it is
 
-The README describes one Work feed over four kinds of piece: repository work that runs in a worktree, opens a pull request, and follows CI and review; scheduled jobs such as dependency updates and daily briefings; event responders that turn webhook payloads into prompt parameters; and persistent agents with their own instructions and inboxes.
-The fifteen trigger types are manual, schedule, webhook, ticket, GitHub, GitLab, Slack, Linear, Jira, Pylon, PagerDuty, Sentry, Alertmanager, Datadog, and Jenkins, with GitHub, GitLab, and AWS CodeCommit as repository platforms.
-Each piece of work is a pod in your cluster, with or without a repository, or a directory on a paired machine through Optio Local, which uses that machine's existing CLI login over an outbound connection.
-It ships as a web app with native iOS and Android apps, installs locally with Docker Desktop's Kubernetes and a setup script, and deploys in production through a Helm chart on PostgreSQL and Redis, as MIT code from jonwiggins and 24 other contributors.
+Optio is jonwiggins's MIT-licensed, self-hosted orchestration platform that starts coding agents from the work you already have (tickets, schedules, webhooks, and alerts from tools like Slack, PagerDuty, and Sentry) and follows each piece through to a pull request.
+Work runs in Kubernetes pods or on machines you pair with it, and you steer everything from a web app with iOS and Android companions.
+It is free and open source, with your cluster, accounts, and provider costs as the only costs.
 
 ## Status
 
@@ -77,6 +76,7 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 (repo-level) with the default branch at 2026-12-27 and v0.30.0 (2026-12-20) still the latest release; the README re-read still carrying the fifteen trigger types and the hostile-tenant pod warning.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the work-kind and trigger-type enumerations and the install-path walkthrough.
 
 ## See also
 

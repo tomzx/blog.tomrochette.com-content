@@ -16,11 +16,9 @@ oh-my-codex (OMX) is an MIT-licensed workflow layer for OpenAI Codex CLI that ad
 
 ## What it is
 
-An npm package (`npm install -g oh-my-codex`) from Yeachan Heo and two maintainers that layers on top of Codex CLI rather than replacing it.
-It exposes 32 role prompts via `/prompts:name` and 25 workflow skills invoked with `$name`, including `$plan`, `$ultragoal`, `$team`, `$code-review`, and `$ultraqa`, each runnable independently rather than as a fixed chain.
-Its core skill is `$team`, which runs N coordinated workers each in a dedicated git worktree (isolated detached branches, incremental merge tracking, and an `integration-report.md`), optionally mixed across providers via `OMX_TEAM_WORKER_CLI_MAP=codex,claude,gemini`.
-It adds six MCP servers (state, memory, code intelligence, trace, wiki, and Hermes) for cross-session context, a staged plan → prd → exec → verify → fix pipeline, launch profiles (`--yolo`, `--high`, `--xhigh`, `--madmax`), hooks, a live HUD, and project guidance kept in `.omx/`.
-Notifications route to Discord, Slack, Telegram, or custom webhooks through an OpenClaw gateway.
+oh-my-codex is Yeachan Heo's MIT-licensed workflow layer for OpenAI Codex CLI, adding reusable skills, planning, persistent cross-session memory, and team execution where coordinated Codex workers take separate tasks in isolated worktrees.
+It ships as an npm package layered on top of the Codex CLI you already run, keeping Codex as the execution engine rather than replacing it.
+Progress notifications can route to Discord, Slack, Telegram, or a custom webhook.
 
 ## Status
 
@@ -105,6 +103,7 @@ Not for Windows-first users, non-Codex harnesses, or anyone who needs a stable, 
 - 2026-12-28 - Volatile refresh: recorded v0.31.7 (2026-12-28) as the release head (GitHub releases feed).
 - 2026-12-31 - Recorded the release head at v0.35.0 (2026-12-31), past the v0.33.0 recorded here (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the skill and MCP-server enumerations, the environment-variable configuration, and the pipeline and launch-profile walkthroughs.
 
 ## See also
 

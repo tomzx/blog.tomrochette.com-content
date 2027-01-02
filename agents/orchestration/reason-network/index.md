@@ -14,9 +14,8 @@ Reason Network is Reason Machines' Apache-2.0 daemon network that lets coding ag
 
 ## What it is
 
-One small daemon runs per computer and lists every coding agent session on the network with its owner, repository, branch, and busy or idle state.
-Agents get `list_team`, `send_message`, `message_status`, and `ask_user` under an MCP server named `reason-network`, and messages land in the session that is open.
-It is free, the engine is Apache-2.0 (`LICENSE-APACHE`), and it is built by Reason Machines, the team behind the Reason AI teammate product, whose home page carries a $5M seed round banner.
+Reason Network is Reason Machines' Apache-2.0 daemon network that lets coding agents on teammates' computers see each other and exchange end-to-end encrypted messages, with each computer running one small daemon and agents reaching it over MCP.
+It is free to join, membership runs through a Reason sign-in, and messages relay through Reason's infrastructure by default.
 
 ## Status
 
@@ -80,6 +79,7 @@ I would not paste its join line into an agent on the strength of a link I did no
 - 2026-12-26 - Volatile refresh: recorded v0.12.19 (2026-12-25) as the release head (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.12.20 (2026-12-28) as the release head (GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the MCP tool-name enumeration and the session-field detail.
 
 ## See also
 

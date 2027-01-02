@@ -17,10 +17,9 @@ Parallel Code is Johannes Millan's MIT-licensed Electron desktop app that dispat
 
 ## What it is
 
-An Electron and SolidJS desktop app for macOS and Linux (dmg, AppImage, and deb packages, or `npm run dev` from source on Node 18+), by johannesjo (Johannes Millan), the author of the 23k-star open-source task manager Super Productivity.
-It drives Claude Code, Codex CLI, Gemini CLI, Copilot CLI, and Antigravity CLI natively, with no API wrapper between you and the CLI.
-Creating a task automates the git structure the tool exists for: a branch from your configured base, a worktree for it, symlinks for `node_modules` and other gitignored directories, then the agent spawned inside that tree, with the branch merged back from the sidebar when you are satisfied.
-Around that loop it piles on review aids: a built-in diff viewer with inline comments, guided change tours generated from a branch's diff, model-written task briefs that flag claims the diff does not show, confidence ratings, a board view across projects kept in Obsidian-compatible `KANBAN.md`, a browser preview inside the task canvas, per-task shell terminals, optional Docker sandboxing via a `.parallel-code/Dockerfile`, a PR CI watcher, and a Super Productivity integration that syncs the focused task both ways.
+Parallel Code is Johannes Millan's MIT-licensed desktop app for macOS and Linux that dispatches coding-agent tasks in parallel, each in its own git worktree, then helps you compare and merge the results with diff review, guided change tours, and an AI Arena mode that races agents head-to-head.
+It drives the major coding CLIs directly with no wrapper between you and them, and you can monitor runs from a phone over Wi-Fi or Tailscale.
+It is free, keeps everything local, and your agent subscriptions are the only cost.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-25 - Volatile refresh: recorded v7.2.0 (2026-12-24) as the release head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the line moving to v7.3.0 (2026-12-28) past v7.2.0.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-stack detail, the worktree-setup walkthrough, and the review-feature enumeration.
 
 ## See also
 

@@ -17,12 +17,9 @@ OpenHarness (marketed as Harness by Autonomous) is a free, MIT-licensed native d
 
 ## What it is
 
-Autonomous, the hardware company whose store sells lamps, computers, and office furniture, built it, and the whole stack lives in one MIT repository: the Flutter desktop app, the hn terminal client, the per-machine daemon, the Node relay backend, and the desk device's firmware, PCB, and enclosure files.
-One daemon per machine runs the agents in tmux, restores panes, tails each engine's transcript, and dials out to the vendor's relay, so no machine opens a port.
-Machines pair through a six-character password over a CPace-style PAKE, and every path is encrypted with pinned Ed25519 identities, X25519 session keys, and ChaCha20-Poly1305, whether traffic runs direct over WebRTC, through Cloudflare TURN, or through the relay, which holds no keys.
-Engine support is the broadest I have recorded at this layer: Claude Code, Codex, Cursor, OpenCode, Pi, Hermes, Command Code, Devin, Muse Code, Amp, Kilo, Grok Build, Antigravity, and GitHub Copilot, followed through their own hooks, transcripts, and resume flags.
-A Store of 49 domain-specific harnesses extends the same pattern past software: each is a folder with a harness.json pinning a toolchain, instructions, checks, and a live viewer for crafts like CAD, circuit design, robotics, games, and music, and the README's answer to what carries them is that code stays the common medium, so the coding agents remain the spine.
-An experimental Agent Messages surface lets harnesses in one tab message each other, and agents can start other agents, but only after the account holder turns that on deliberately.
+OpenHarness is a free, MIT-licensed command center from Autonomous, the hardware company, that runs your existing coding-agent CLIs side by side (fourteen engines at last count) and links every machine you own into one end-to-end-encrypted workspace.
+It reaches you from a macOS or Linux desktop app, a terminal client, phone and web clients, and its own desk device.
+The whole stack lives in one MIT repository, while multi-machine linking and discovery run through the vendor's hosted relay and account.
 
 ## Status
 
@@ -117,6 +114,7 @@ Not for Windows users, and not for anyone who needs independent performance evid
 - 2026-12-29 - Volatile refresh: recorded the CLI line at v0.8.5_cli (2026-12-29), the desktop line at Tim 1.5.2_desktop (2026-12-28), and the web line at v1.4.15_web (2026-12-28).
 - 2026-12-31 - Recorded the cli head at v0.8.15_cli and the desktop head at v1.5.8_desktop (both 2026-12-31) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the repository-component enumeration, the cryptography detail, the engine-name enumeration, and the store and message-surface walkthroughs.
 
 ## See also
 

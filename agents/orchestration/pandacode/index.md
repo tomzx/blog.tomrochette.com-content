@@ -16,11 +16,9 @@ PandaCode is a free, open-source Tauri 2 desktop workspace that runs nineteen co
 
 ## What it is
 
-**PandaCode wraps the agents you already subscribe to instead of selling a runtime, a model, or an account.**
-AICodeKing, a solo creator who runs a YouTube channel covering AI coding tools, built it on Tauri 2, Rust, SQLite, and plain TypeScript, rendering through the operating system's webview with no bundled Chromium and no resident Node server.
-It drives nineteen engines over six integration paths: Claude Code, Codex, Kimi Code, and OpenCode natively, GLM Coding Plan and Xiaomi MiMo through Claude Code, nine harnesses including GitHub Copilot CLI, Antigravity, Grok Build, DeepSeek, Command Code, Cline, Kilo Code, Devin CLI, and Hermes Agent through ACP, ZCode through its app-server protocol, Pi and its fork omp through Pi's RPC mode, and Meta's Muse Code through MSP.
-Per-task worktrees come with a guarded one-click Merge into main that refuses uncommitted changes, and the architect-and-workers team mode adds a local model router that picks each worker's model in about 10 to 25 ms without sending the task anywhere.
-Data stays local in SQLite, provider keys live in a user-readable 0600 file rather than the macOS Keychain, and the README enumerates every automatic outbound call in a privacy table.
+PandaCode is AICodeKing's free, open-source desktop workspace that runs nineteen coding-agent CLIs side by side in one native window with projects, git, a terminal, a browser, and a task board.
+Each task gets its own worktree with a guarded one-click merge, and a team mode adds an architect-and-workers setup with local model routing.
+It wraps the agents you already subscribe to instead of selling a runtime or an account, stores its data locally, and ships under the PandaCode License, MIT plus a fork-attribution clause.
 
 ## Status
 
@@ -98,6 +96,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-20 - Volatile refresh: recorded the train at v0.3.198 (2026-12-20).
 - 2026-12-25 - Volatile refresh: recorded v0.3.199 (2026-12-24) as the train head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the integration-path and stack enumerations, the model-router timing detail, and the privacy-file specifics.
 
 ## See also
 

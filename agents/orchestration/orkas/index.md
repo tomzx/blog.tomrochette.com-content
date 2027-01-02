@@ -16,10 +16,9 @@ Orkas is an MIT, local-first desktop app where a commander LLM breaks a goal int
 
 ## What it is
 
-A desktop app for macOS and Windows (glibc Linux runs from source) from Orkas-AI, published under MIT with bring-your-own keys for Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax, and Doubao, or managed official models paid in credits.
-The commander plans, routes, tracks, and verifies; the shipped specialists cover research, writing, decks, office files, product development, video, images, UI, and SEO, and each agent carries private skills and memory and improves through reflection after each task.
-It drives Claude Code, Codex, OpenCode, OpenClaw, and Hermes as local sessions inside the same workspace, and storage is local-first with encrypted credentials.
-The vendor operates under a Chinese ICP filing (Guangdong, number in the site footer), which matters for anyone routing the managed-models path through it.
+Orkas is Orkas-AI's MIT-licensed, local-first desktop app where a commander agent breaks a goal into steps and dispatches specialist agents (nine shipped, thirty more in a marketplace) alongside the coding CLIs you already run.
+It runs on macOS and Windows, with Linux from source, and storage stays local with encrypted credentials.
+You bring your own model keys or buy vendor-managed models with credits, and the vendor operates under a Chinese ICP filing.
 
 ## Status
 
@@ -95,6 +94,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-12-25 - Volatile refresh: recorded v2026.12.25 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-29 (repo-level) with v2026.12.25 (2026-12-25) still the release head, and the pricing page re-read recording the lifetime-pack ladder's re-cut ($1.54 to $1.48 per 1,000 at the top pack) with a Price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider-key, specialist-domain, and CLI enumerations.
 
 ## See also
 

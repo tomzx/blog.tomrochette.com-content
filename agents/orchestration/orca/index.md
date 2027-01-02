@@ -16,11 +16,9 @@ Orca is a free, MIT-licensed agent development environment (ADE) that runs a fle
 
 ## What it is
 
-A desktop app built by Stably AI (YC W22, founded by Jinjing Liang, an ex-Google Chrome engineer, and Neil Parker, ex-Uber), also the makers of the Stably testing product.
-Every task gets its own git worktree, branch, terminal, and browser tab, with Ghostty-class WebGL terminals that survive restarts, a Monaco editor, per-worktree Chromium for a Design Mode that grabs a clicked element's HTML, CSS, and screenshot into the prompt, and inline diff annotations shipped back to the agent.
-It is agent-agnostic and terminal-first: the site lists 27 supported agents (Claude Code, Codex, Cursor CLI, Gemini, Copilot, OpenCode, Pi, Amp, Antigravity, Grok, Kimi, Kiro, Droid, Qwen, and others) and says any other CLI drops in.
-Beyond local desktop it spans SSH worktrees, a self-hosted Orca server, on-demand cloud VMs, and an iOS and Android companion app for watching and steering sessions.
-MIT licensed, TypeScript and Electron, and the repo's README carries translations into six languages.
+Orca is Stably AI's free, MIT-licensed agent development environment that runs a fleet of CLI coding agents side by side, each in its own git worktree, supporting 27 named agents plus any other CLI you drop in.
+It runs on macOS, Windows, and Linux desktops with iOS and Android companions for watching and steering, and extends past the local machine over SSH, a self-hosted server, or on-demand cloud VMs.
+It bundles no models: agents run on the subscriptions you already pay for.
 
 ## Status
 
@@ -119,6 +117,7 @@ Not for teams that need a closed, vendor-supported enterprise product today, or 
 - 2026-12-29 - Volatile refresh: recorded the train moving to v1.4.326 (2026-12-28).
 - 2026-12-31 - Recorded the release head moving to v1.4.328 (2026-12-30) past v1.4.327 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the founder-biography detail, the feature-by-feature surface enumeration, and the agent-name enumeration.
 
 ## See also
 

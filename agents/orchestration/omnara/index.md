@@ -17,11 +17,9 @@ Omnara (YC S25) is an open-source, model-agnostic control plane for managed agen
 
 ## What it is
 
-A Go platform (Apache-2.0) where an agent is a small YAML config: instruction, model provider config, tools, permissions, MCP servers, skills, and the machine pool it runs on.
-It exposes a dashboard, CLI, and REST API, plus first-party iOS/Android apps and a Slack connector, with approvals, questions, streamed events, and artifacts as first-class API concepts.
-Self-host it or use Omnara Cloud (app.omnara.com); models are BYOK through provider configs such as OpenRouter presets.
-Founded by Ishaan Sehgal (ex-Microsoft, led Kaito) and Kartik Sarangmath, per its YC profile.
-It sits in the orchestration layer of this section's taxonomy (control plane and supervision, like Paseo), not the harness layer: it drives and manages agents rather than being one.
+Omnara is the YC S25 startup's Apache-2.0 control plane for managed agents, written in Go: you define each agent as a small config file, the platform runs it and owns its state, and you supervise it from a web dashboard, iOS or Android apps, a CLI, a REST API, or Slack.
+Approvals, questions, and streamed events are first-class concepts that work the same from every surface.
+You can self-host it or use Omnara Cloud, bringing your own model keys either way, and it is built by Ishaan Sehgal and Kartik Sarangmath.
 
 ## Status
 
@@ -109,6 +107,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, both lines still at v0.2.43, with the repository now reading pushed 2026-12-23 (repo-level).
 - 2026-12-31 - Recorded both daemon trains moving to omnarad-v0.2.44 and cluster-v0.2.44 (both 2026-12-31) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the YAML field enumeration, the provider-preset naming, and the taxonomy-placement sentence.
 
 ## See also
 

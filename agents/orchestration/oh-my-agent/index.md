@@ -16,10 +16,9 @@ oh-my-agent (`oma`) is Eunkwang Shin's team-of-roles harness for existing coding
 
 ## What it is
 
-Your own agent leads the team: in `/work`, `/orchestrate`, and `/ultrawork` it hands each job to a specialist that runs as a subagent, and `oma agent spawn <role> "<task">` runs a role on another vendor's CLI, with `--isolation worktree` for a per-task worktree and `oma agent parallel` for several at once.
-Agents coordinate through plain files in `.agents/state/`, with no service of its own, while the installer wires optional providers (Serena for code intelligence, AgentMemory for semantic memory, Context7 for docs, a browser MCP).
-Workflows hand files to each other: `/plan` writes a plan JSON in which every task has an agent, dependencies, acceptance criteria, and a check command, and `/orchestrate` runs that plan, counting a task done only when its check passes.
-It ships as the `oma` CLI on npm and in homebrew-core, is written in TypeScript, and launched in February 2026 as oh-my-ag, an Antigravity-only orchestrator, before widening to every runtime that reads `.agents/skills/`.
+oh-my-agent is Eunkwang Shin's team-of-roles layer for the coding agents you already run: your own agent leads a staff of specialist roles that take jobs in parallel, and a review gate keeps a workflow running until you call it done.
+It ships as a local CLI (on npm and in Homebrew) and drives many coding-agent runtimes from one shared configuration folder, with the agents coordinating through plain files and no service of its own.
+The license is the MIT grant plus the NO CLAUDE clause, which withholds every right the license gives from Anthropic and its affiliates.
 
 ## Status
 
@@ -89,6 +88,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-29 - Volatile refresh: recorded the CLI line at cli-v29.22.1, the web line at web-v20.12.2 (both 2026-12-29), and the oma-code train opening at oma-code-v0.3.5.
 - 2026-12-31 - Recorded the cli head at cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command-syntax walkthrough, the file-path and provider enumerations, and the launch history.
 
 ## See also
 

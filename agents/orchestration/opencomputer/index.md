@@ -16,10 +16,9 @@ OpenComputer is Digger's Apache-2.0, self-hostable cloud coding agent: mention `
 
 ## What it is
 
-A single VM per organization runs the gateway (Calvin, a bridge that listens for Slack events) and one rootless Podman container per session, writing state to local disk first and then to a git-backed store, while the rest of the stack (Slack events, dashboard, API) runs on Cloudflare Workers and Durable Objects.
-You hand it work by Slack mention or by API, from a web dashboard or CLI, and every thread gets its own copy of the repos on its own branch.
-It wraps the provider's own CLI, so you bring your Claude or ChatGPT subscription, your own API key, or the vendor's tokens at API prices.
-Built by Digger, the team behind the open-source infrastructure-as-code orchestrator, and open-sourced on 2026-11-13 after starting as a persistent-VM sandbox product.
+OpenComputer is Digger's Apache-2.0 cloud coding agent: you hand it work by mentioning it in a Slack thread (or through its dashboard, CLI, or API), it runs Claude Code, Codex, or OpenCode on an always-on cloud Linux machine, and the finished work comes back as a pull request.
+It is self-hostable in your own cloud account, with one shared VM per team and an isolated container per session, or runs on Digger's cloud on per-workspace plans.
+The agents wrap the provider's own CLIs, so you keep the Claude or ChatGPT subscription you already pay for, or bring your own API key.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for anyone who needs a review gate before commands run, macOS or Windows env
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); v0.6.0.50 (2026-11-09) still the tagged release head with the opc rc line beneath it, the compare page re-read carrying the Pro $20 and Max $200 workspace tiers, and the self-hosting overview still naming the `bypassPermissions` session default.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component and service enumeration, the state-store detail, and the launch-history sentence.
 
 ## See also
 

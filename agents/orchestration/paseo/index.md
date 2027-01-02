@@ -16,12 +16,9 @@ Paseo is a free, open-source, self-hosted orchestration layer that runs coding a
 
 ## What it is
 
-A TypeScript daemon (`@getpaseo/cli` or Docker) manages agent processes, worktrees, schedules, and an E2E-encrypted relay for remote access; native iOS and Android apps, an Electron desktop app, a web PWA, and a CLI all connect to the same daemon.
-It wraps each provider's own CLI rather than reimplementing it, so your subscriptions, configs, and MCP servers keep working.
-Four native integrations (Claude Code, Codex, OpenCode, Pi) plus an in-app ACP catalog of roughly 36 more agents, including Cursor CLI, Gemini CLI, Goose, and Factory Droid.
-No telemetry, no forced login, agents run locally; a Hub layer for GitHub, Slack, and Discord triggers and team access is self-hostable today.
-The README's Skills section adds three skills that teach an agent to drive Paseo itself (handoff, advisor, and committee), installed with `npx skills add getpaseo/paseo`.
-Apache-2.0 except for third-party components that keep their own licenses (a preamble above the license text that GitHub's API reports as NOASSERTION), by Mohamed Boudra, an independent solo maintainer, with development supported by GitHub Sponsors.
+Paseo is Mohamed Boudra's Apache-2.0 orchestration layer that runs coding agents as local processes on your own machines and supervises them from native iOS and Android apps, a desktop app, a web client, and a CLI over one self-hosted daemon.
+It wraps each provider's own CLI rather than reimplementing it, so your existing subscriptions, configs, and MCP servers keep working, with a broad catalog of supported agents.
+Agents run locally with no telemetry or forced login, an optional end-to-end-encrypted relay carries remote access, and the hosted Hub layer adds GitHub, Slack, and Discord triggers on a free and paid tier.
 
 ## Status
 
@@ -128,6 +125,7 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the stable line moving to v0.23.0 (2026-12-28) with the nightly line riding.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package and integration enumerations, the skills-install command, and the license-preamble detail, and removed the References line that grounded only the skills section.
 
 ## See also
 
@@ -141,7 +139,6 @@ Not for teams needing a vendor's support contract, or Mac-only shops happy payin
 
 - https://github.com/getpaseo/paseo - repository, architecture, and license <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/getpaseo/paseo/main/LICENSE - the copyright line and the third-party components preamble above the Apache-2.0 text, read 2026-12-05
-- https://raw.githubusercontent.com/getpaseo/paseo/main/README.md - the Skills section: the handoff, advisor, and committee skills, read 2026-12-05
 - https://paseo.sh - product claims, platforms, privacy posture
 - https://paseo.sh/docs/supported-providers - the native and ACP-catalog agent list
 - https://paseo.sh/docs/hub/hosted - the commercial layer's status

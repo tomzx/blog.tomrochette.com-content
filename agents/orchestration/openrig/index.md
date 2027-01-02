@@ -16,12 +16,9 @@ OpenRig is an Apache-2.0, self-hosted control plane that turns ordinary Claude C
 
 ## What it is
 
-A TypeScript daemon (a Hono HTTP server with SQLite) plus a `rig` CLI, a terminal UI, and an MCP server, built on tmux by Mike Schwarz's Esoteric Labs.
-The unit is the rig: a `rig.yaml` (RigSpec) declaring pods, seats, edges, continuity policies, and a `CULTURE.md`, with reusable AgentSpec blueprints for individual agents.
-The daemon boots each seat as an actual Claude Code or Codex tmux session with a stable address such as `dev-owner@first-project`, so the conversation can change while the seat keeps its name, role, and accumulated context.
-Seats coordinate over the terminal itself (`rig send`, `rig broadcast`, `rig chatroom`, `rig capture`, `rig transcript`), pass owned work through `rig queue` (one owner and one state per item), and follow declared workflows and watchdogs.
-Working state lives on disk as projects, missions, and slices with specs, progress, and proof; `rig down --snapshot` and `rig up <name>` snapshot and restore the team by name with a per-seat outcome, `rig discover` and `rig adopt` can absorb existing tmux sessions, and a RigBundle is a portable archive with SHA-256 integrity.
-It ships no model and holds no API keys: it drives the Claude Code and Codex logins you already have.
+OpenRig is Mike Schwarz's Apache-2.0 control plane (Esoteric Labs) that turns the Claude Code, Codex, and Pi terminal sessions you already run into a persistent, named team defined in one config file.
+Each seat keeps its name, role, and context across restarts, agents coordinate through the terminal itself, and the whole team can be snapshotted and restored by name.
+It is self-hosted and local-first, ships no model and holds no API keys, and runs on your existing provider subscriptions.
 
 ## Status
 
@@ -103,6 +100,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.8.5 (2026-12-27) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component and config-field enumerations, the command-by-command walkthrough, and the archive-format detail.
 
 ## See also
 

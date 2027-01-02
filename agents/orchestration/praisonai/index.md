@@ -15,9 +15,8 @@ PraisonAI is a Python low-code framework that assembles multi-agent workforces w
 
 ## What it is
 
-PraisonAI, created 2024-03-19 and MIT-licensed, packages agents, tools, MCP servers, guardrails, and approval hooks behind a low-code surface with a dashboard, and ships both a Python package (`praisonaiagents`) and desktop builds.
-Its own framing puts a harness around every agent ("Agent = Model + Harness"), with `run_on="docker"` for self-hosted isolation and `approval=True` for human gates before risky tools run.
-It sits in this category's low-code family beside Dify and Sim, closer to the code-first end of that spectrum.
+PraisonAI is Mervin Praison's MIT-licensed Python framework for assembling multi-agent workforces with self-reflection loops, human approval gates, MCP support, and Docker isolation behind a low-code surface.
+It ships as a Python package with a dashboard UI and desktop builds, self-hosted on your own infrastructure.
 
 ## Status
 
@@ -92,6 +91,7 @@ Not for security-sensitive deployments that need a vendor's incident track recor
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); v4.12.0 (2026-12-25) still the release head with `praisonaiagents` re-read at 1.12.0 on PyPI, and the advisory count expanded from the one cited critical to four (the two same-day June 2026 criticals on the Deploy API code injection and the AICoder file write, and the 2026-11-16 claw authentication bypass) across a 30-advisory page.
 - 2026-12-31 - Recorded the release head moving to v4.13.0 (2026-12-30) past v4.12.0 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation-date and package-name detail, the configuration quotes, and the taxonomy-placement sentence.
 
 ## See also
 

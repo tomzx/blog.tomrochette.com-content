@@ -1,7 +1,7 @@
 ---
 title: Happy Coder
 created: 2026-09-06
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile, claude-code, codex]
 readability: 3
@@ -15,10 +15,9 @@ Happy Coder is an MIT-licensed open-source client that wraps Claude Code and Cod
 
 ## What it is
 
-The `happy` npm package replaces the plain `claude` or `codex` command, so agents run locally with your existing subscriptions and credentials while the session mirrors to the remote clients.
-The monorepo under the slopus GitHub organization ships the CLI, an encrypted sync server, and a remote-control agent CLI, all under MIT.
-Native apps exist for iOS, Android, macOS, and the web, with realtime voice and end-to-end encryption between your machine and every client.
-The README describes the makers as a community of engineers building for themselves, not a funded company.
+Happy Coder is an MIT-licensed client from the slopus community that mirrors your Claude Code and Codex sessions from your own machine to your phone, so you can start and supervise agent work from anywhere.
+It runs natively on iOS, Android, macOS, and the web, with end-to-end encryption between your machine and every client and a self-hostable sync server.
+Agents run locally under your existing provider subscriptions, and the makers describe themselves as a community of engineers building for themselves rather than a funded company.
 
 ## Status
 
@@ -92,6 +91,7 @@ Not for multi-provider orchestration, worktree isolation, or Windows and Linux d
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo API behind the shared unauthenticated limit re-read through gh api); main pushed 2026-12-12, cli-1.2.5 still the last stable, no factual drift.
 - 2026-12-17 - Recorded cli-1.2.8 (2026-12-07) as the stable head past the cli-1.2.6 betas, published before the 2026-12-12 verification and missed by it; main pushed 2026-12-17.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-command walkthrough, the monorepo component enumeration, and the docs commentary.
 
 ## See also
 

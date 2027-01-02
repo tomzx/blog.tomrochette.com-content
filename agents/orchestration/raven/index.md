@@ -16,10 +16,9 @@ Raven is EverMind-AI's Apache-2.0 "harness of harnesses": a self-hosted host age
 
 ## What it is
 
-A self-hosted platform where a Host Agent decomposes a task into a DAG and dispatches the nodes to built-in agents (Raven-Research for deep research, Raven-Code for software development, Raven-Design for visual design, Raven-Oncall for unattended automation) or to external harnesses such as Claude Code and Codex.
-It ships sandboxing, sub-agents, channels, Docker deployment, and trajectory replay, plus Evolver, a separate tool that consumes Raven as a library and evaluates candidate harness changes.
-The README claims its agents beat Claude Code on both quality and cost in its own ArtifactsBench benchmarks, which are self-published.
-Apache-2.0, self-hosted, by EverMind-AI, with a technical report released as its own GitHub release on 2026-09-27.
+Raven is EverMind-AI's Apache-2.0 self-hosted platform where a host agent plans work as a DAG and dispatches the pieces to its own built-in specialist agents (research, coding, design, and on-call) or to external harnesses such as Claude Code and Codex.
+It runs on your own hardware or Docker host and records every run for replay and audit.
+It is free and open source, and its published performance claims are the maker's own.
 
 ## Status
 
@@ -81,6 +80,7 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.2.10 (2026-12-15) still the release head, and the README re-read still carrying the harness-of-harnesses framing, the built-in agents beside Claude Code, Evolver, and the ArtifactsBench claims.
 - 2026-12-31 - Recorded the release head moving to v0.2.11 (2026-12-30) past v0.2.10 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the named-agent and feature enumerations, the Evolver side-tool detail, and the benchmark-claim sentence.
 
 ## See also
 

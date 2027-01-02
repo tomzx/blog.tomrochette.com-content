@@ -16,11 +16,8 @@ Open Swarm was an AGPL-3.0, local-first mission-control desktop app for launchin
 
 ## What it is
 
-A desktop app (Electron shell over a React frontend and a FastAPI backend on port 8324) from openswarm-ai that runs Claude-powered agents through the Claude Agent SDK.
-The spatial dashboard is an infinite canvas of drag-and-drop agent cards, view cards, and embedded browser cards; agent chat streams over WebSockets with per-session cost tracking and persistent history.
-Its differentiators are a unified human-in-the-loop approval workflow (per-tool permissions of always-allow, ask, or deny, with batch approval from the dashboard), message branching that forks a conversation by editing a prior message, prompt templates, a skills library that syncs to `~/.claude/skills/`, and an MCP tools library with registry browsing.
-Each agent gets its own git worktree and branch, with a diff viewer for uncommitted changes, and there are five built-in agent modes plus custom modes, interactive HTML/JS/CSS output views, dark and light themes, and keyboard shortcuts.
-It targeted macOS; Windows and Linux builds were documented as planned.
+Open Swarm was openswarm-ai's AGPL-3.0, fully local macOS desktop app for launching, monitoring, and approving several Claude-powered coding agents on a spatial canvas, with one unified approval workflow as its signature.
+In October 2026 the project pivoted: the open-source code is gone, the repository now distributes proprietary signed builds, and development moved to Open Swarm Inc.'s waitlist-gated consumer assistant.
 
 ## Status
 
@@ -88,6 +85,7 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the readings recorded 2026-12-20 stand (repository pushed 2026-12-16 with the default branch still the 2026-10-03 shell commit, v1.8.1 (2026-11-24) still the newest stable and the v1.8.2-exp prerelease line riding), no factual drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-28 with the default branch still the 2026-10-03 shell commit, v1.8.1 (2026-11-24) still the newest stable, and the v1.8.2-exp prerelease line at exp.4 (2026-12-23), builds for installed copies' update checks rather than open development.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stack-component enumeration, the feature-by-feature walkthrough, and the platform-roadmap detail.
 
 ## See also
 
