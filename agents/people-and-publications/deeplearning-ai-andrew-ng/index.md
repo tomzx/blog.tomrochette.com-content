@@ -16,9 +16,9 @@ Andrew Ng's The Batch weekly newsletter and DeepLearning.AI courses are the main
 
 ## What it is
 
-A weekly newsletter, a course platform, and the personal letters of Andrew Ng, a computer scientist and educator, co-founder of Coursera and founder of DeepLearning.AI, who taught the foundational Machine Learning course to millions.
-[The Batch](https://www.deeplearning.ai/the-batch) is a free weekly roundup of AI news and analysis with his "Letters".
-His [agentic AI course](https://learn.deeplearning.ai/courses/agentic-ai) and [AI Engineering Skills Map](https://www.deeplearning.ai/the-batch/tag/deeplearning-ai-news) define the vocabulary many teams use for designing agentic workflows.
+Andrew Ng is a computer scientist and educator, co-founder of Coursera and founder of DeepLearning.AI, whose original machine learning course introduced millions of students to the field.
+His main outputs are [The Batch](https://www.deeplearning.ai/the-batch), a free weekly newsletter that pairs an AI news roundup with a personal letter, and the short courses on DeepLearning.AI's learning platform.
+He is the mainstream on-ramp of the AI engineering conversation, the educator who popularized the agentic design patterns, and engineers read him for a balanced weekly scan rather than hands-on depth.
 
 ## Status
 
@@ -90,6 +90,7 @@ Not for a practitioner who wants deep technical detail, frontier-labs nuance, or
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: no new issue since 383 (2026-12-11), so the recency anchor holds; the price figures keep their as-of dates.
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched and live: Batch recency refreshed to issue 384 (2026-12-18, "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action", the letter on the open weight movement's precarious moment), after issue 383 (2026-12-11); issue URL fetched this run, and the price figures keep their as-of dates.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-issue evidence per the owner Status ruling, removing the issue-by-issue train and the learners figure, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the surface enumeration and the linked course and Skills Map artifact list.
 
 ## See also
 

@@ -16,8 +16,9 @@ Chip Huyen is the writer and educator whose book "AI Engineering" became the sys
 
 ## What it is
 
-A personal site, blog, newsletter, and a pair of O'Reilly books by Chip Huyen, a computer scientist who worked on ML tooling at NVIDIA, Snorkel AI, and Netflix, founded and sold an AI infrastructure company, and taught Machine Learning Systems Design at Stanford (CS 329S).
-[AI Engineering](https://huyenchip.com/books/) (2025) covers building applications with foundation models, from model choice and datasets to evaluation, serving, latency, and cost.
+Chip Huyen is a computer scientist and writer who built machine learning systems in industry and taught machine learning systems design at Stanford before turning to writing full time.
+She publishes on her personal site, and her main outputs are two O'Reilly books, of which [AI Engineering](https://huyenchip.com/books/) became the standard systems reference for building applications on foundation models.
+She is the survey-and-systems voice of AI engineering, and engineers read her for the vendor-neutral, end-to-end production picture that most teams assign before specializing.
 
 ## Status
 
@@ -75,6 +76,7 @@ Not for the practitioner who wants current, hands-on tool walkthroughs.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the homepage still carries the most-read-in-2025 claim, the books page still carries the since-release claim with the same in-progress translation list, the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced, and the Amazon listing served 200; no claim moved.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: the homepage and books page still carry both most-read claims and the same six-language in-progress translation list, the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced, and the Amazon listing served 200; no claim moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict per the owner Status ruling, removing the most-read and bestseller adoption claims and the translation-count detail.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the employment-history enumeration and the book's topic-coverage list.
 
 ## See also
 
