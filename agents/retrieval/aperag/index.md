@@ -14,11 +14,10 @@ ApeRAG is ApeCloud's Apache-2.0 self-hosted RAG platform that wraps a deeply mod
 
 ## What it is
 
-ApeRAG runs as a FastAPI backend with a React frontend, Celery task processing, and a web interface, started from a Docker Compose file that needs two CPU cores and 4 GiB of RAM at minimum.
-The graph index is a deeply modified copy of [LightRAG](../lightrag/index.md) with entity normalization (merging duplicate entities into one node), distributed task queues, and stateless operation, and the README credits the HKU paper and its MIT license.
-Document parsing rides on MinerU, with an optional `doc-ray` service that wants 4 CPU cores and 8 GiB of RAM.
-The MCP endpoint at `/mcp/` takes a bearer API key, so an assistant can browse collections and run hybrid searches over the knowledge base.
-ApeCloud publishes it under the Apache License 2.0 and lists KubeBlocks beside it on its product page.
+ApeRAG is a self-hosted RAG platform from ApeCloud: you feed it a document collection, it builds vector, full-text, and knowledge-graph indexes over it, and your applications and assistants query those indexes for answers.
+It runs as a web application on your own infrastructure (Docker or Kubernetes), backed by a stack of standard databases.
+An MCP endpoint lets coding assistants search the knowledge base directly.
+The code is Apache-2.0, and ApeCloud sells an enterprise edition by contact.
 
 ## Status
 
@@ -75,6 +74,7 @@ ApeCloud's product page advertises an enterprise edition trial by contact (the f
 - 2026-12-29 - Rotation re-verification re-fetched every cited URL live (the repository API still at the 2026-10-29 default-branch head with 35 open issues and the apemind.ai homepage, the releases list still topped by v0.7.0-alpha.34 of 2026-03-11 with the latest-release pointer at v0.5.0-alpha.14, the README's LightRAG, MinerU, KubeBlocks, and doc-ray claims re-checked in the fetched page text, the license still Apache-2.0, both HN items unchanged at 32 and 1 points, the contributors list still led by earayu at 734 commits, the comparison post still carrying the tuple-extraction and one-hop wording beside its max_depth mention, the vendor page still advertising multi-hop reasoning in its Chinese text beside its free-trial and consultation entries, and apemind.ai up); the hysenlabs review answered 522 to the re-fetch, still unread since its 2026-12-01 full read, so its citation stands on that date per the origin-down ruling.
 - 2027-01-01 - Rotation re-verification re-fetched every cited URL live (the repository API still at the 2026-10-29 default-branch head with 35 open issues and the apemind.ai homepage, the releases list still topped by v0.7.0-alpha.34 of 2026-03-11 with the latest-release pointer at v0.5.0-alpha.14, the README's LightRAG, MinerU, MCP, KubeBlocks, and doc-ray claims unchanged, the license still Apache-2.0, the launch thread still at 32 points with 14 comment nodes and the story at 1 point, the contributors list still led by earayu at 734 commits, the comparison post still carrying the tuple-extraction and traversal-hop wording beside its max_depth mention, the vendor page still advertising multi-hop reasoning in its Chinese text beside its free-trial and consultation entries, and apemind.ai up); the hysenlabs review answered 522 to the re-fetch, still unread since its 2026-12-01 full read, so its citation stands on that date per the origin-down ruling; refreshed the fork count to 151.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the launch-footprint commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment-stack walkthrough, the dependency resource floors, the parsing-service detail, and the MCP endpoint path.
 
 ## See also
 

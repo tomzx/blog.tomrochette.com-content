@@ -16,11 +16,10 @@ Docling is an MIT-licensed Python document-parsing library, started by IBM's Dee
 
 ## What it is
 
-A `pip install docling` library whose converter takes PDF, DOCX, PPTX, XLSX, HTML, EPUB, email, images, audio, video, and more, and produces one typed document representation with reading order, tables, figures, code, formulas, and chart structure.
-The PDF path runs layout and table-structure models (DocLayNet and TableFormer in the project's technical report, arXiv 2408.09869) plus OCR engines, and an optional VLM pipeline fronted by granite-docling-258M, a 258M-parameter Apache-2.0 model built on Idefics3 with a siglip2 encoder and a Granite 165M language model.
-It ships a CLI, a docling-serve REST API server for running it as a service, an MCP server for agent access, chunking utilities for RAG, and integrations with LangChain, LlamaIndex, Haystack, and CrewAI.
-Local execution is a stated design goal for sensitive and air-gapped data.
-The repository was created 2024-07-09 as IBM's ds4sd/docling and now lives under the docling-project organization with a Linux Foundation AI & Data listing.
+Docling is a free, MIT-licensed Python library that converts documents of every common kind into one structured format with reading order, tables, and figures preserved, ready to feed RAG pipelines.
+It is built by IBM and now governed under the Linux Foundation's AI & Data foundation.
+You run it locally on your own hardware (a deliberate design goal for sensitive data), or serve it to applications through its bundled API server and MCP server.
+IBM also sells a managed version through its watsonx platform.
 
 ## Status
 
@@ -112,6 +111,7 @@ My disagreeable claim: Docling's dominance owes as much to IBM's distribution an
 - 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 with the default branch's latest commit the heading-hierarchy list-group fix, #6122, 1,641 open issues) and re-read the trailing-month downloads at 4,881,302, up about 2 percent against the 2026-12-29 reading, with the pepy badge still matching at 5M; PyPI 2.159.2 remains latest across 253 releases.
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the docx Cyrillic-and-accented-letter equation fix, #6268, 1,646 open issues) and re-read the trailing-month downloads at 4,851,467, down about 1 percent against the 2026-12-30 reading, with the pepy badge still matching at 5M; PyPI 2.159.2 remains latest across 253 releases.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the download and version-list chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the format and model enumerations, and the repository-history detail.
 
 ## See also
 

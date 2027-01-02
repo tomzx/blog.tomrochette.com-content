@@ -16,9 +16,9 @@ LangChain is the largest open source LLM application framework, repositioned in 
 
 ## What it is
 
-The MIT-licensed OSS stack has three layers: LangChain's `create_agent` (a minimal model plus tools plus middleware harness), LangGraph (low-level durable agent workflows), and Deep Agents (batteries-included planning, subagents, virtual filesystem, context compression).
-**Deep Agents Code (`dcode`) is an open source terminal coding agent with persistent memory, skills, subagents, remote sandboxes, and approval gates, installable independently of any LangChain service.**
-The commercial side is LangSmith: tracing, evaluation, deployment, sandboxes, and the no-code Fleet agents.
+LangChain is an MIT-licensed framework family for building LLM applications and agents, spanning a high-level agent harness, durable workflow orchestration (LangGraph), a batteries-included agent layer (Deep Agents), and an ownable open source terminal coding agent.
+The LangChain company maintains it and sells LangSmith, a paid platform for tracing, evaluating, and deploying the agents you build.
+The framework is free and runs wherever your code runs; the operations layer is the commercial product.
 
 ## Status
 
@@ -120,6 +120,7 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the model-profiles data refresh, #42725, dated 2026-12-31); the releases list still leads with langchain-core==1.9.8 and PyPI is unchanged at langchain==1.7.1 and langchain-core==1.9.8.
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 at the repository level, a push off master with the default branch's latest commit unchanged at the model-profiles data refresh, #42725); the releases list still leads with langchain-core==1.9.8 and PyPI is unchanged at langchain==1.7.1 and langchain-core==1.9.8.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the layer-by-layer stack enumeration and the coding-agent feature list.
 
 ## See also
 

@@ -17,10 +17,9 @@ LlamaIndex is an MIT-licensed data framework for building retrieval pipelines an
 
 ## What it is
 
-The framework provides data connectors, node parsers, indices (vector, property graph, keyword), retrievers, rerankers, query engines, agents, and event-driven workflows, with over 300 integration packages on LlamaHub.
-**Code retrieval is a first-class case: the `CodeSplitter` node parser chunks source by tree-sitter language, and a newer `Chunker` node parser delegates to the [Chonkie](../chonkie/index.md) chunking library.**
-The company, LlamaIndex (run-llama), sells LlamaParse: a closed platform spanning Parse (agentic OCR, 130+ formats), Extract, Index, Split, and deployed Agents, usable with or without the framework.
-In February 2026 the same team also open-sourced [LiteParse](https://github.com/run-llama/liteparse), an Apache-2.0 Rust document parser that reached 12.8k stars by 2026-10-03.
+LlamaIndex is a free, MIT-licensed data framework for building retrieval pipelines and document agents over private documents, from ingestion through indexing to query time.
+It is maintained by the LlamaIndex company (run-llama), whose commercial product is LlamaParse, a hosted document parsing and extraction platform usable with or without the framework.
+The framework runs self-hosted; LlamaParse is a closed SaaS.
 
 ## Status
 
@@ -118,6 +117,7 @@ That claim is arguable, which is the point.
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live and re-read the pricing pages figure by figure (the US page's pay-as-you-go, Pro, and Enterprise tiers, the $1.25 and $1 per-1,000 overages, the 500,000 monthly Pro credits, the one-time 800k bonus, and the 1, 3, 10, and 25-credit page table all unchanged, the Europe page carrying the same figures, no Starter tier), re-checked the README's parsing-engine focus note, the docs root's LlamaCloud-is-now-LlamaParse banner, the node-parsers page's CodeSplitter and Chonkie-wrapping Chunker, and both HN threads at 480 and 151 points, and re-read the repository at pushed 2026-12-22 unchanged with 1,940 open issues counting pull requests and v0.14.26 still the latest tagged release; no price moved.
 - 2026-12-30 - Rotation re-verification re-fetched every cited URL live (the README's parsing-engine NOTE block re-checked word for word, the docs root still carrying the LlamaCloud-is-now-LlamaParse banner, the node-parsers page still documenting CodeSplitter and the Chonkie-wrapping Chunker, both pricing pages re-read figure by figure with no tier, overage, credit-table, or bonus figure moved, and both HN threads live) and refreshed the repository activity (pushed 2026-12-30 at the repository level, a push off main with the default branch's latest commit still the Claude Opus 5.6 and Sonnet 5.6 support merge, #25080, dated 2026-12-21, 1,966 open issues counting pull requests); v0.14.26 remains the latest tagged release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the commit-count and pivot asides, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the module enumeration, the node-parser detail, and the LiteParse aside.
 
 ## See also
 
@@ -129,7 +129,6 @@ That claim is arguable, which is the point.
 ## References
 
 - https://github.com/run-llama/llama_index - MIT license, the README's parsing-engine focus note and ParseBench and ExtractBench benchmarks, pushed 2026-12-30 at the repository level with the default branch's latest commit the Claude Opus 5.6 and Sonnet 5.6 support merge dated 2026-12-21 (#25080), latest tagged release v0.14.26 (2026-11-13) (GitHub API, as of 2026-12-30)
-- https://github.com/run-llama/liteparse - the open-source Rust parser sibling, 12,824 stars (as of 2026-10-11), Apache-2.0, pushed 2026-12-26 (GitHub API, as of 2026-12-28)
 - https://docs.llamaindex.ai/en/stable/ - framework documentation structure: RAG pipeline, agents, workflows, LlamaParse
 - https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/modules/ - CodeSplitter (tree-sitter) and Chunker (Chonkie) node parsers
 - https://www.llamaindex.ai/pricing - LlamaParse tiers as of 2026-12-22: Pay-as-you-go $0 (10k credits/mo, then $1.25 per 1,000 purchased or auto-reloaded credits), Pro $500/mo (500,000 credits every month, then $1 per 1,000, limited-time one-time 800k-credit bonus), Enterprise custom, Starter no longer listed

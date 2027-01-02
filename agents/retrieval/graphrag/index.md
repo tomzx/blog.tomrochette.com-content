@@ -17,10 +17,9 @@ GraphRAG is Microsoft Research's MIT-licensed Python pipeline that builds an LLM
 
 ## What it is
 
-A `pip install graphrag` CLI and library that chunks a corpus, prompts an LLM to extract entities, relationships, and claims per chunk, detects communities over the graph, and pre-generates community summaries for global questions.
-It answers two query styles: local search (entity-anchored neighborhood questions) and global search (map-reduce over community summaries).
-The method paper (arXiv 2404.16130) frames it as moving from local to global sense-making on narrative private data.
-Made by Microsoft Research, first released July 2024, optional Azure OpenAI or local model support.
+GraphRAG is Microsoft Research's free, MIT-licensed Python tool that turns a text corpus into an LLM-extracted knowledge graph with pre-computed community summaries, then answers both specific lookups and corpus-wide thematic questions from that structure.
+It runs as a command-line indexer plus a library on your own machine, where the LLM calls for indexing and querying are yours to pay for.
+It is the reference implementation of the graph-RAG pattern.
 
 ## Status
 
@@ -92,6 +91,7 @@ My disagreeable claim: the maintenance-mode declaration is graph RAG's candid st
 - 2026-12-29 - Refreshed the open-issue count (85, up from 83 on 2026-12-28, with no push since 2026-12-28 and the default branch's latest commit still the accessibility fix of 2026-12-14).
 - 2027-01-01 - Rotation re-verification re-fetched every cited URL live, all up with every grounded claim intact (the README's maintenance-mode, expensive-indexing, and init-`--force` warnings intact, the docs root still carrying no quickstart wording with the local and global search navigation present, the method paper and the Microsoft Research announcement up, PyPI still at 3.3.0 across 52 releases, and the Algolia query still returning the 282-point launch thread at 49 comments); refreshed the open-issue count (88, up from 85 on 2026-12-29, with no push since 2026-12-28 and the default branch's latest commit still the accessibility fix of 2026-12-14).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the open-issue-count chain, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the pipeline walkthrough, the query-style detail, and the release history.
 
 ## See also
 

@@ -17,9 +17,9 @@ Chonkie is an MIT-licensed Python (with a TypeScript port) chunking library for 
 
 ## What it is
 
-The README's chunker table covers `TokenChunker`, `FastChunker` (SIMD-accelerated byte chunking, the memchunk engine), `SentenceChunker`, `RecursiveChunker`, `SemanticChunker` (embedding-similarity boundaries, in the Greg Kamradt lineage), `LateChunker` (embeds before splitting, per the late-chunking paper), `CodeChunker` (AST-based code splits), `NeuralChunker` (model-based segmentation), `SlumberChunker` (LLM-verified split points), `TableChunker` (markdown tables), and `TeraflopAIChunker` (a vendor segmentation API), with a `pip install chonkie` core the repo badges at 505KB and optional extras for semantic, code, and API dependencies.
-It also ships refineries, pipelines stored in a local SQLite database, a self-hosted REST API server (`uvicorn chonkie.api.main:app`), works with transformers, tokenizers, and tiktoken tokenizers, and publishes its own agent skills (`npx skills add chonkie-inc/skills`).
-**The project began as bhavnicksm/chonkie (Show HN, 199 points, November 2024), became a YC-backed company with a 151-point Launch HN in June 2025 (the YC directory lists Feyn, Spring 2025 batch, same founders), and the repository now lives under the Feyn Labs org as feyninc/chonkie, though the original author repository now 404s.**
+Chonkie is a free, MIT-licensed Python library that splits documents into chunks for RAG pipelines, with strategies ranging from cheap token counts to embedding- and model-driven segmentation behind one interface.
+It runs as a library you embed in your own code, with an optional self-hosted API server when you want chunking as a service.
+It started as an individual's open-source project, grew into the YC-backed startup Feyn Labs, and the company's attention has since moved on to training custom models.
 
 ## Status
 
@@ -94,6 +94,7 @@ My disagreeable claim: Chonkie's actual innovation was packaging, not algorithms
 - 2026-12-26 - Rotation re-verification re-fetched every cited URL live (the repository API still at the 2026-08-26 default-branch head with the 2026-12-25 side-branch push, the README's eleven-chunker table, 505KB badge, and stale labs.chonkie.ai Cloud link unchanged, PyPI still at 1.7.0 across 62 releases, the docs, the three HN threads still at 151, 199, and 153 points, the memchunk post up, chonkie.ai and usefeyn.com both landing on feyn.ai, and the YC entry still redirecting to /companies/feyn, with the TypeScript port still parked at 2026-10-03) and re-read the trailing-month downloads at 1,308,800 as of 2026-12-26, roughly flat against the 1,310,937 reading of 2026-12-23.
 - 2026-12-30 - Refreshed the repository activity (a repository-level push on 2026-12-30, again a side-branch push with the default branch's latest commit still dated 2026-08-26) and re-read the trailing-month downloads at 1,312,195, up about 0.3 percent against the 1,308,800 reading of 2026-12-26, roughly flat; PyPI still at 1.7.0 across 62 releases.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the month-by-month download chain, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the chunker-class enumeration, the add-on surface list, and the founding-and-funding history.
 
 ## See also
 
@@ -110,8 +111,4 @@ My disagreeable claim: Chonkie's actual innovation was packaging, not algorithms
 - https://pypistats.org/api/packages/chonkie/recent - trailing-month PyPI downloads, 1,312,195 as of 2026-12-30, grounding the Strengths over-a-million-a-month line
 - https://docs.chonkie.ai - official docs, Python and JavaScript support, agent skills distribution
 - https://news.ycombinator.com/item?id=44225930 - Launch HN, 151 points, 2025-06-09: founders, 15MB versus 80-170MB, 33x token chunking claims (vendor tests)
-- https://news.ycombinator.com/item?id=42100819 - original Show HN, 199 points, 2024-11-10, under the now-deleted bhavnicksm/chonkie
-- https://news.ycombinator.com/item?id=46501665 - "So, you want to chunk really fast?", 153 points, 2026-01-05
-- https://minha.sh/posts/so,-you-want-to-chunk-really-fast - co-founder's memchunk post (delimiter-based SIMD chunking), December 2025
 - https://usefeyn.com - the redirect target of chonkie.ai, a 301 on to https://feyn.ai, the Feyn Labs site whose memo is signed by Chonkie's co-founder Shreyash Nigam
-- https://www.ycombinator.com/companies/chonkie - the YC directory entry (redirects to /companies/feyn): Feyn, Spring 2025 batch, founders Shreyash Nigam and Bhavnick Minhas

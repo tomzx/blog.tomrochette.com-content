@@ -18,11 +18,9 @@ The bet is genuine and shipping, but the public discussion footprint is nearly i
 
 ## What it is
 
-**One pipeline, two parsing tracks, three delivery surfaces.**
-The Text track preserves native structure where extraction is reliable, while the Vision track sends complex PDF and PowerPoint pages to frontier vision models, and both converge into one hierarchy-native chunk schema with source-page citations.
-The 2.0 release (September 8, 2026) reframed the output as corpus-native agent memory: a unified schema, hierarchy-aware tools, and resolvable evidence references that external agents consume through MCP (`@ontos-ai/knowhere-mcp`, a local stdio server) as well as through the built-in retrieval.
-Surfaces: a hosted API with Python and Node SDKs plus a CLI, the open-source engine, and a separate self-hosted stack repository.
-Made by Ontos AI, which open-sourced the full stack on May 7, 2026.
+Knowhere is a document parsing and retrieval service from Ontos AI that turns messy files (PDFs, slide decks, spreadsheets, images) into a persistent, structured knowledge base that agents can search and cite.
+It ships as a hosted per-page API with Python and Node SDKs, a free Apache-2.0 open-source engine you can run yourself, and an MCP server that gives coding agents retrieval tools over the corpus.
+The hosted API bills per parsed page; the open-source paths are free.
 
 ## Status
 
@@ -131,6 +129,7 @@ My disagreeable claim: the near-total absence of public discussion around a 3,60
 - 2026-12-31 - Recorded the release train v1.2.113 through v1.2.115 (v1.2.113 on 2026-12-30 moving private corpus grep to the OpenSearch index with publication checks and bounded concurrent reads, v1.2.114 and v1.2.115 on 2026-12-31 adding request-level retrieval timing for search, database access, and event-loop delay including cancelled requests, then resolving coarse document hits' missing page references in a single batch with per-section candidates and full-vector ranking, #741 and #742, none carrying migration, schema, price, or licensing changes) and refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the #742 merge, 64 open issues, flat against 2026-12-30).
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 with the default branch's latest commit the #744 merge, 65 open issues, up from 64 on 2026-12-31); v1.2.115 remains the latest tagged release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the release-train and open-issue-count chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the parsing-track detail, the release-framing aside, and the open-sourcing date.
 
 ## See also
 
