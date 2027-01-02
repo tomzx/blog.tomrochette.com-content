@@ -14,10 +14,10 @@ Horizon is an MIT-licensed, GPU-accelerated terminal board in Rust that places s
 
 ## What it is
 
-Peter Rekdal Khan-Sunde's README pitches it against tabbed and tiled terminals: an infinite 2D surface where every session is a panel you place, resize, and group, built on five nouns (canvas, workspace, panel, preset, session).
-A workspace is a color-coded cluster with a shared working directory, arranged freely or in rows, columns, or a grid, and detachable to its own window; a session is a saved board that restores its layout, pan and zoom, and terminal history when you reopen the app.
-Panel kinds are a login shell, SSH, first-class coding-agent TUIs (Grok Build, Claude Code, Codex, OpenCode, `agy`, KiloCode, and Pi, with session resume where the CLI supports it), a live Chromium, Firefox, or Safari browser shared with agents, an arbitrary command, and a VNC device viewer.
-It is written in Rust (edition 2024) on eframe/egui with wgpu rendering over alacritty_terminal, ships for Linux x64 and macOS (arm64 and x64) from GitHub releases or the `peters/horizon` Homebrew tap, and has no Windows build.
+Horizon is a desktop app that lays your shells, coding-agent CLIs, browsers, and remote-desktop views out as resizable panels on one infinite canvas, so everything you are running stays visible at once instead of hidden in tabs.
+You group related panels into labeled clusters, save a whole board as a session, and reopen it later with its layout and history intact.
+It hosts the agent CLIs you already run, so sign-ins, subscriptions, and permissions stay with each tool.
+It is free, MIT-licensed software made by Peter Rekdal Khan-Sunde, running locally on Linux and macOS with no Windows build.
 
 ## Status
 
@@ -81,6 +81,7 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the one-canvas pitch, the agent panels, and the Linux and macOS platform notes standing, the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the repository pushed December 30, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the open-issue count re-read at 9 by the search API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the five-nouns model breakdown, the workspace and session mechanics, the enumerated panel kinds and agent roster, the Rust stack detail, and the install paths.
 
 ## See also
 
