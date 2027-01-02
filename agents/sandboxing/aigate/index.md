@@ -16,12 +16,10 @@ aigate is a free, MIT-licensed Go CLI that wraps any AI coding agent in an OS-le
 
 ## What it is
 
-`aigate run -- <agent>` launches a tool inside a sandbox with deny rules for `.env`, secret directories, and key files, blocked commands (curl, wget, ssh), an egress domain allowlist, `allowed_paths` scoping that hides the rest of `$HOME`, stdout secret masking, and a JSONL audit log with a local dashboard.
-The mechanism layers persistent POSIX ACLs with Linux mount, user, PID, and network namespaces via Bubblewrap, egress filtering through slirp4netns plus iptables, and Apple Seatbelt profiles on macOS, so the agent process cannot negotiate with the policy the way it could with a `.claudeignore`.
-Tool-agnostic by design: one wrapper for Claude Code, Cursor, Copilot, Aider, or plain shell.
-The 2026-11-10 wave added identities (isolated Claude Code and GitHub CLI logins per account, each invisible to the others) and the judge, an optional hook broker whose local rules and Cloudflare Clef or Jev model checks can deny or ask but never allow, with credentials and audit held outside the sandbox.
-Linux-first (amd64, arm64), macOS supported, Windows binary undocumented; requires bubblewrap and slirp4netns plus a one-time `sudo aigate setup`.
-MIT, by a small anonymous GitHub organization.
+aigate is a command-line tool that wraps any AI coding agent in a sandbox the operating system itself enforces, constraining the agent's file access, commands, and network traffic.
+It masks secrets that would otherwise reach the terminal and keeps a local audit log of what the agent did.
+It runs locally on your own machine, with Linux as the primary platform and macOS supported.
+It is MIT-licensed and made by a small anonymous GitHub organization.
 
 ## Status
 
@@ -90,6 +88,7 @@ Not for anyone needing a security boundary they did not audit themselves; use [O
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the README and user guide, the enforcement-matrix docs site, the v1.0.0, v1.1.0, and v1.1.2 release pages, the built-in sandboxing comparison); no default-branch commit past 2026-12-23, v1.4.1 still the newest release, and the repository push date holding at 2026-12-23.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deny-rule and blocked-command enumerations, the Bubblewrap, slirp4netns, and Seatbelt mechanism walkthrough, the supported-tool list, the identities-and-judge feature history, and the setup and dependency instructions.
 
 ## See also
 
