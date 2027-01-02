@@ -14,11 +14,10 @@ Open SWE is LangChain's MIT-licensed asynchronous coding agent, rebranded Robin,
 
 ## What it is
 
-**A platform factory built on Deep Agents and LangGraph: the graph owns the thread loop, and a middleware backstop makes the PR step deterministic.**
-A deployment is one origin: a LangGraph server running the declared graphs, a FastAPI app owning webhooks and the dashboard API, and the web dashboard, joined by Robin Desktop (macOS release downloads and a Homebrew cask) and the bundled `robin` CLI (`oswe` kept as a compatibility alias).
-Each conversation thread gets a persistent Linux sandbox (LangSmith is the default sandbox and tracing provider, with Modal, Daytona, and Runloop configurable per the launch post), and follow-ups reuse the thread's context and sandbox.
-Around the loop it adds on-demand or opt-in automatic PR review that learns repository-specific review preferences, `/baby-sit` monitoring that diagnoses CI failures and reruns only evidence-backed flaky jobs, and read-only PR chat for investigation, with MCP tools drawn from LangSmith Managed Tools kits (the owner's personal kit in private threads, Robin's bot kit otherwise), per the README as of 2026-12-07.
-It is built by LangChain, and the README states plainly that it is under active development, not accepting issues or external contributions, and that correctness, stability, and compatibility are not guaranteed.
+**Open SWE is LangChain's MIT-licensed asynchronous coding agent, branded Robin, built on its Deep Agents and LangGraph stack, that takes work from GitHub issues and pull-request conversations, Slack threads, Linear issues, or a dashboard and returns investigated, sandbox-implemented pull requests.**
+A deployment is one origin serving the web dashboard, with a macOS desktop app and a CLI beside it, and each conversation thread gets a persistent sandbox that follow-ups reuse.
+The loop includes what happens after the pull request: review comments and CI failures re-enter the same thread, and a middleware backstop opens the PR the agent forgot to.
+It is closed to external issues and contributions, and running it as-is requires LangChain's hosted Deep Agents runtime.
 
 ## Status
 
@@ -97,6 +96,7 @@ My disagreeable claim: the closed-contribution model is the right call for a fac
 - 2026-12-31 - Volatile re-verification: pushed date refreshed to 2026-12-31 (nightly-branch pushes only, main's newest commit still the 2026-12-22 batch) and desktop-v0.3.31 (2026-12-25) still the newest stable desktop tag; no material change.
 - 2027-01-01 - Volatile re-verification: pushed date refreshed to 2027-01-01 (nightly pushes only, main's newest commit still the 2026-12-22 batch) and desktop-v0.3.31 (2026-12-25) still the newest stable desktop tag; no material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component breakdown, the feature inventory with its as-of date, and the README commentary.
 
 ## See also
 

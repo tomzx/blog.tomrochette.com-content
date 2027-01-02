@@ -16,11 +16,9 @@ Ouroboros is an MIT-licensed Python "Agent OS" that turns a vague brief into ver
 
 ## What it is
 
-A local-first workflow layer around existing coding agents: Interview produces a Seed (an immutable spec with an ambiguity gate at 0.2 or lower before any code is written), Execute decomposes work through a Double Diamond process, Evaluate runs the gate, and Evolve refines specs and accumulates reusable assets across generations within a budgeted loop (30-generation cap, stagnation detection, a three-tier cost router).
-The verification gate runs outside the worker: mechanical checks first (lint, build, tests, coverage at a 70 percent default, no LLM), then a semantic LLM judge against acceptance criteria at a 0.8 threshold, then multi-model consensus voting triggered only by six conditions such as seed modification or drift above 0.3.
-It drives 15 runtimes including Claude Code, Codex CLI, Copilot CLI, OpenCode, Gemini, Goose, Kiro, Pi, OMP, and Antigravity, installs as `ouroboros-ai` on PyPI or a Claude Code plugin, and ships an MCP server.
-The docs frame a three-repo Agent OS stack around this core (the how-it-works doc): Ouro-labs/ourocode (a terminal shell, 22 stars) and Ouro-labs/ouroboros-plugins (a plugin contract, MIT, 16 stars), per the how-it-works doc and the GitHub API as of 2026-10-11; the README no longer carries that framing as of 2026-12-25.
-MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributors API as of 2026-12-07.
+**Ouroboros is Ouro Labs' MIT-licensed workflow layer that turns a vague brief into verified code: it interviews you into a frozen spec, executes through the coding-agent runtime you already use, and grades the result with a gate the worker cannot see.**
+The grading commands and expected results are withheld from the implementing agent, and the first verification stage is mechanical, so the worker cannot study the test it is graded on.
+It runs locally around the coding agents you already have, is free and open source, and refines its specs and accumulated lessons across repeated generations within a budgeted loop.
 
 ## Status
 
@@ -102,6 +100,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-31 - Volatile re-verification: recorded v0.65.12 (2026-12-31, GitHub and PyPI in sync at 0.65.12, still self-labeled Beta) releasing the interview-integrity batch (retained-history corrections still applying after later formatting choices, repeated steps kept in order, alternatives kept inside one requirement, text-only multi-select named, #3245, #3246, #3249), the coordinator's final review of a multi-criterion parallel run's combined result before completion is reported (#3135), and the Console's recovery widening (chat drafts kept across page switches, local Interview jobs restored from a saved job ID after a restart), two runtime options added (a cloud runtime keeping state in the workspace and a VM adapter joining a host agent through a command or MCP, #3129, #3130) beside deferred completion-provider setup for Grok and Antigravity (#3167, #3174); pushed date refreshed to 2026-12-31 with main's newest commit the v0.65.12 release-prep merge (#3301), counts refreshed (104 open issues and pull requests, 99 issues by the search API, 636 forks), and the Status lead's newest-release naming moved to v0.65.12.
 - 2027-01-01 - Volatile re-verification: pushed date refreshed to 2027-01-01 with the push landing off main (main's newest commit still the v0.65.12 release-prep merge, #3301), v0.65.12 (2026-12-31) still the newest release; counts refreshed (636 forks, 120 open issues and pull requests, 100 issues by the search API); no material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the phase walkthrough, the threshold figures, the runtime roster, and the three-repo stack framing, and retired the how-it-works reference that grounded only that framing.
 
 ## See also
 
@@ -115,7 +114,6 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 
 - https://github.com/Q00/ouroboros - repository, pitch, runtimes, install, license
 - https://github.com/Q00/ouroboros/releases - the release train, v0.65.12 (2026-12-31) the newest release, as of 2026-12-31
-- https://raw.githubusercontent.com/Q00/ouroboros/main/docs/how-ouroboros-works.md - the how-it-works doc carrying the Agent OS stack framing the What-it-is cites
 - https://ouroboros.page/learn/en/evaluate/ - the three-stage gate and the grading-outside-the-worker design
 - https://pypi.org/project/ouroboros-ai/ - release cadence and beta status
 - https://ouroboros.page/roadmap/ - claim-status policy and the conditional enterprise plans

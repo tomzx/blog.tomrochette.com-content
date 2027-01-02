@@ -14,10 +14,10 @@ Zeroshot is an MIT-licensed CLI that runs a coding task as an explicit graph: a 
 
 ## What it is
 
-The Open Engine's Zeroshot is a native Rust binary installed from npm that also drops one skill into Codex, Claude Code, GitHub Copilot CLI, and Pi, with Antigravity a core harness since v17.5.0 and contributor-maintained OpenCode and Hermes adapters beside the core five in local builds, then runs one of those harness CLIs as both the worker and the reviewers with your existing logins.
-A GraphSpec file defines control flow and typed state, a RuntimePlan binds each node to a harness, provider, model, and named connections, and the run input is validated before execution opens a durable SQLite ledger.
-The built-in software-change template routes worker output to parallel acceptance and code review, sends rejected work to a dedicated repair worker with both reviews' feedback, and re-runs both reviews until a retry cap stops the loop.
-Delivery is a ladder you opt into, from keep-it-local through --push, --pr, and --ship through PR, CI, and merge, and runs execute locally, on a self-hosted Docker target, on a Kubernetes target through the v17.1.1 Helm chart, or on Zeroshot Platform's managed capacity (Zeroshot Cloud until the v10.18.0 rebrand).
+**Zeroshot is The Open Engine's MIT-licensed CLI that runs a coding task as an explicit graph: a worker agent implements the change, two independent reviewer agents must both accept, and reviewers return comments without ever editing, so the implementing agent cannot approve its own output.**
+Rejected work returns through a bounded repair loop carrying both reviews' feedback, and the graph, the per-node model bindings, and the exit conditions are fixed before the run starts.
+It drives the coding-agent harnesses you already have logins for, executing runs locally, on self-hosted targets, or on Zeroshot Platform's managed capacity.
+The core is free and self-hosted.
 
 ## Status
 
@@ -106,6 +106,7 @@ Not for teams that require a deterministic final gate, third-party validation fi
 - 2026-12-31 - Volatile re-verification: recorded main's 2026-12-30 and 2026-12-31 commits past the volatile read (bounded private log reads on targets, #2043, outbound runners registered with direct submissions queued locally, #2029, standalone GitHub bot comments ignored in delivery, #2042, and `--no-follow` and `--tail` added to run logs, #2039, main's newest, unreleased past v19.0.0); npm `latest` holding at 19.0.0 and pushed date refreshed to 2026-12-31.
 - 2027-01-01 - Recorded v19.1.0 (2027-01-01, npm `latest` in sync at 19.1.0, a zeroshot-python-v19.1.0_1 tag beside it, published after the 2026-12-31 read) releasing everything main carried past v19.0.0, closing the unreleased markers on the 2026-12-29 through 2026-12-31 batches (#2038, #2037, #2043, #2029, #2042, #2039, the #2044 runner-setup docs, the #2046 upgrade-notes docs, and the js-yaml 4.3.3 refresh), beside its own breaking upgrade surface: provider keys in the shell or CI environment are forwarded only for connections declared in the runtime, so selecting OpenAI or Anthropic alone no longer forwards `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` (hosted runs included, with the `--uniform-runtime-config` connections field the keep-using path), and a direct target added with `--allow-offline` writes a registry v19.0.0 clients cannot read, so registry-sharing clients upgrade before opting in; the release notes also name versions 10.4.0 through 10.8.0 unable to self-update (`zeroshot update` failing on an unexpected restic archive entry); pushed date refreshed to 2027-01-01 with main's newest commits the #2046 and #2044 docs commits.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and skill-drop detail, the file naming, the template walkthrough, and the delivery-flag ladder, and retired the harness-registry reference that grounded only the roster sentence.
 
 ## See also
 
@@ -121,7 +122,6 @@ Not for teams that require a deterministic final gate, third-party validation fi
 - https://app.zeroshot.sh/docs - Zeroshot Platform's managed target (Cloud before the v10.18.0 rebrand), the docs the README links, and the absence of published prices (re-fetched 2026-11-29; the cloud.zeroshot.sh host the note cited before no longer resolves)
 - https://registry.npmjs.org/@the-open-engine-company%2Fzeroshot - the npm package, 19.1.0 latest as of 2027-01-01
 - https://api.github.com/repos/the-open-engine/zeroshot/releases - the release train, v19.1.0 (2027-01-01) the newest release, as of 2027-01-01
-- https://raw.githubusercontent.com/the-open-engine/zeroshot/main/docs/project/harness-adapters.md - the harness registry: five core adapters product-maintained (Antigravity added in v17.5.0), contributor-maintained OpenCode and Hermes adapters, and Platform's core-only admission
 - https://news.ycombinator.com/item?id=48599820 - the 2-point June 2026 thread, the thin independent footprint this note records
 - https://github.com/varun1505/awesome-software-factories - the third-party curated list that surfaced this note
 - https://zeroshot.sh/blog/multi-harness-review/ - the maintainers' December 2026 ReviewBench entry: the code-review graph's 70.7% grounded F1 over 219 pull requests at 2 minutes 42 seconds per review, claimed higher than any published entry

@@ -14,11 +14,9 @@ Open-Inspect is an MIT-licensed, self-hosted background coding agent inspired by
 
 ## What it is
 
-**The Ramp-Inspect pattern published as an open system: Modal-style sandboxed sessions, multiplayer editing, per-prompt attribution, and your existing model subscriptions.**
-A deployment is single-tenant by design (a Terraform guide for full infrastructure, a separate guide for local development), with each session running in a sandboxed environment carrying Node.js, Python, git, browser automation, and VS Code.
-Sessions support live multiplayer collaboration, parallel sub-tasks in separate sandboxes, cron automations, and event-driven automations for GitHub events, Sentry alerts, and webhooks.
-Model access rides subscriptions as well as keys: Claude by API key or a connected Claude subscription, Codex through a ChatGPT subscription, Grok through SuperGrok, or OpenCode Zen.
-The project has 61 contributors and bilingual English and Chinese documentation.
+**Open-Inspect is the MIT-licensed, open-source version of Ramp's Inspect pattern: background coding sessions that start from a web UI, Slack, GitHub, Linear, or webhooks and return pull requests attributed to the person who prompted them.**
+Each session runs in its own sandboxed environment with credentials scoped to that session, supports live multiplayer collaboration, and can start on schedules or on events.
+It is single-tenant by design, deployed on your own cloud with your model subscriptions or API keys as the running cost, and free with no hosted tier.
 
 ## Status
 
@@ -93,6 +91,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-30 - Volatile re-verification: recorded the 2026-12-29 and 2026-12-30 additions (members suspended when removed from the GitHub organization that admitted them, #2909, on-demand automation triggers with {{context}} variables and the new form layout, #2803, and the next run hidden for paused automations, #2928, main's newest, beside the Terraform provider bumps, the Vercel region migration, and the npm group bump, #2924, #2927, #2925); pushed date refreshed to 2026-12-30; the release list still empty; no loop change.
 - 2026-12-31 - Volatile re-verification: recorded the 2026-12-31 additions (workspace and scoped settings stored in one settings table, #2860, the web flow choosing the authentication provider first, #2929, the over-long Modal endpoint hosts shortened with undelivered saves failed fast, #2940, and the ws and glob dependencies patched, #2941, main's newest); pushed date refreshed to 2026-12-31; the release list still empty; no loop change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the batch-by-batch commit chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the sandbox toolchain inventory, the model-provider roster, and the contributor and documentation notes.
 
 ## See also
 

@@ -15,12 +15,9 @@ LoopForge is Tencent's MIT-licensed, self-hosted delivery platform for coding ag
 
 ## What it is
 
-**The product's bet is that a factory's process should be a stored, editable LOOP, not a per-task prompt: chat explores, the LOOP repeats.**
-A deployment is a Go server you start with Docker Compose (a pinned ghcr.io image, port 8090), with MySQL state, per-run Docker sandboxes that check out your repositories, and a web console.
-Ten coding-agent CLIs serve as executors: CodeBuddy, Codex, Claude Code, OpenCode, Cursor CLI, Antigravity, Kimi Code, Pi, DeepSeek Harness, and ZCode, with CodeBuddy, Codex, and DeepSeek Harness bundled in the production image (CodeBuddy optional on source builds) and the rest installed on first use.
-Roles (planner, implementer, reviewer, tester) carry their own prompt, executor, model, rules, Skills, and MCP tools, built-in blueprint LOOPs (read-only until copied into a project) cover backend, frontend, product proposal, and bug fix, and a visual LOOP designer edits the graph with rework edges back to earlier steps.
-Both paths track the same requirements, and chat can deliver a PR or a direct merge into a shared branch (`mode=direct`), so a LOOP is not the only route to merged code.
-Around the engine it adds LoopForge Local (`npx loopforge-cli`), which runs built-in workflows inside a coding assistant and which the README now marks deprecated with a planned sunset (no new features or releases planned), with previously published versions kept available and CodeBuddy pointed at the platform over MCP instead, optional GitHub OAuth (SSH keys work for GitLab, Gitea, or Gogs), token and cost reporting per requirement, an OpenAPI-described HTTP API with MCP exposure, scheduled AI tasks, and WeCom notifications.
+**LoopForge is Tencent's MIT-licensed, self-hosted delivery platform for coding agents, with a chat workbench where an assistant drives sandboxes from a conversation and a workflow engine that runs stored, visually editable delivery workflows.**
+A way of working that proves itself in chat becomes the saved workflow, with agent roles, script steps, and human approval gates as its node kinds, and that workflow is what every later requirement follows.
+It deploys on your own Docker host with a web console and per-run sandboxes, runs free with no hosted tier, and uses the coding-agent CLIs you choose as its executors.
 
 ## Status
 
@@ -94,6 +91,7 @@ Not for a solo developer inside one harness, not for multi-tenant exposure, and 
 - 2026-12-30 - Volatile re-verification: recorded main's 2026-12-30 batch (the MySQL query-cost reduction with the Runner resume, Git transfer, approval, and workspace-preview fixes, #2352, runs_list filtering and pagination, #2347, the scheduling-recovery, deliverable-link, account-deactivation, Pi-metering, and gate-script fixes, #2173, native sandbox extra writable directories made configurable, #2368, parent and child LOOP status polled in one query, #2330, and the HTTP-binding copy instruction, #1835), unreleased past v0.4.6 with no v0.4.7 tag published; counts refreshed (1,067 forks, 769 open issues and pull requests, 309 issues by the search API) and the pushed date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: pushed date refreshed to 2026-12-31 with main's newest commit the projectId honored when listing execution tasks (#2364) joining the 2026-12-30 batch already recorded, v0.4.6 (2026-12-20) still the newest release with no v0.4.7 tag published; counts refreshed (1,077 forks, 768 open issues and pull requests, 306 issues by the search API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the batch-by-batch commit chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment specifics, the executor roster, and the feature inventory around the engine.
 
 ## See also
 

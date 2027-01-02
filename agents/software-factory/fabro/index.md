@@ -14,11 +14,9 @@ Fabro is an MIT-licensed Rust server that runs software work as version-controll
 
 ## What it is
 
-**The process is a diffable file: workflows are Graphviz DOT checked into version control, with a CSS-like stylesheet routing each node to a model.**
-The docs position it as the open source dark software factory for small teams of expert engineers, replacing the prompt-wait-review loop with those graphs (a Dark Factory section heads the docs navigation).
-Bryan Helmkamp's (QLty) project installs as a single zero-dependency binary via Homebrew, an install script, or Docker, and runs as a server with a React web UI and a REST API with SSE events.
-Verification layers combine test suites, linters, type checkers, and LLM-as-judge, and failures trigger fix loops automatically.
-Execution runs on your laptop or in Daytona cloud sandboxes with SSH and preview links, every stage commits code and metadata to git branches, and the durable event stream is queryable with SQL via DuckDB.
+**Fabro is Bryan Helmkamp's (QLty) MIT-licensed Rust server that runs software work as Graphviz graphs you author and check into version control, with coding agents, shell commands, and human approval gates as the nodes.**
+The server owns sequencing, branching, loops, and verification, automatically re-running work when a check fails, so the process your team runs is a diffable file rather than a prompt convention.
+It is free and self-hosted, running as a server with a web UI and an API, and executes work on your own machine or in cloud sandboxes, committing each stage to git branches so runs stay resumable and revertible.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for anyone needing stable tagged releases, proven scale, or a factory that a
 - 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit the version bump to 0.463.0-nightly.0 after the 2026-12-29 sqly batch merges (#1179 paused-worker shutdown, #1164 sqly automation, #1162 sqly MCP store, #1163 sqly environment, with the backfill skipping legacy automations carrying NUL bytes), the nightly train moving to v0.463.0-nightly.0 of 2026-12-30 (v0.462.0-nightly.0 the day before); no release past v0.254.0.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched (repository via the API and README, the why-fabro docs, the launch thread, the releases API, the HN search, and the awesome-software-factories list) with no dead source and all claims confirmed, including the nightly-only train (v0.464.0-nightly.0 of 2026-12-31 the newest nightly, main's newest commit its same-day version bump after the 2026-12-30 merges, PR #1166's sqly-fabro-vault merge first among them), the 11 full releases still stopping at v0.254.0 (2026-06-04), the Homebrew install line and the DuckDB event-stream query claim on the why-fabro page, the docs' Dark Factory positioning, and the two self-submitted Show HN threads re-read at 7 and 6 points; pushed date refreshed to 2026-12-31; the releases Reference line's newest-nightly annotation moved to v0.464.0-nightly.0 as of 2027-01-01; no other material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the merge-chain detail, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the verification-tool and event-store enumerations, and the docs-positioning commentary.
 
 ## See also
 

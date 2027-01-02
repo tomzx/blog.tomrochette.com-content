@@ -14,10 +14,9 @@ HAR, the open agent harness from os-factory, is a CLI and MCP server that turns 
 
 ## What it is
 
-An Apache-2.0 TypeScript tool, installed via `npm install -g @osfactory/har`, that scaffolds a machine-readable `.har/` contract into any repo naming its stack, scripts, and checks.
-Each task gets an isolated slot: its own worktree, branch, ports, and database.
-A deterministic verify stage runs the project's real checks and records evidence, logs, artifacts, and a validated tree hash per commit, and Mission Control is the bundled local dashboard.
-It is harness-agnostic and works with Claude Code, Cursor, Codex, or any MCP-capable agent.
+**HAR is os-factory's Apache-2.0 command-line tool and MCP server that turns a repository into one shared contract for how coding agents build, test, and verify work on it.**
+Each agent task gets an isolated environment of its own, so a fleet can work concurrently without colliding, and a deterministic verify stage runs the project's own checks and records the evidence of what ran per commit instead of trusting the agent's word.
+It works with the coding-agent harnesses you already use, runs free and self-hosted with a local dashboard, and a hosted team edition, Kerno Run, is sold separately by the same maker.
 
 ## Status
 
@@ -116,6 +115,7 @@ Not for a solo developer doing one agent at a time, where the harness alone is s
 - 2026-12-30 - Volatile re-verification: recorded the three releases past v2.44.0, v2.45.0 (2026-12-29, the Bombadil plugin, #855), v2.46.0 (2026-12-29, `har env stop-services` stopping a repository's shared services, #797, closing #795, beside fixes), and v2.46.1 (2026-12-30, an expired Kerno login renewed with upload refusals named, #817, and fixture runs kept out of the developer's HAR settings, #788); npm `latest` moved to 2.46.1 with next.23 still on `next`, pushed date refreshed to 2026-12-30 with main's newest commit the 2026-12-30 Postman plugin commit (#876) after the v2.46.1 release commit, and the young-project caution's train moved to v2.46.1.
 - 2026-12-31 - Volatile re-verification: recorded the three releases past v2.46.1, all published 2026-12-30 after the day's earlier read, v2.47.0 (the Postman plugin, #876), v2.48.0 (the WebdriverIO plugin, #877), and v2.49.0 (the Kerno portal work: a portal saying where its API is #866, expired logins renewed on every portal #873, uploads counted sent only on an ingest reply #869, and upload failures reported #874); npm `latest` moved to 2.49.0 with next.23 still on `next`, pushed date holding at 2026-12-30 with main's newest commit the v2.49.0 release commit and the day's last push off main, and the young-project caution's train moved to v2.49.0; recorded the dated outage read, harhq.com and kerno.io both NXDOMAIN while the network answered, both domains' name servers refusing queries, so the hosted-tier pricing figures stand on the reads through 2026-12-17 with both citations kept behind preflight-allow markers.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the slot inventory, and the named-harness list.
 
 ## See also
 

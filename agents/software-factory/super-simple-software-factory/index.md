@@ -14,10 +14,10 @@ A software factory, and the founding member of this category, is a repeatable ag
 
 ## What it is
 
-Disler's (IndyDevDan) Super Simple Software Factory, SSSF for short, is an MIT open-source skill, `.claude/skills/sssf/`, that installs into a target repository and stamps twelve starter workflows called ADWs (AI Developer Workflows).
-The core thesis is "agent proposes, code disposes": a deterministic Python script owns phases, retries, and acceptance, while the coding agents work inside named phases and hand typed JSON envelopes across the seams.
-Each run is traced to a SQLite database in near real time, so a factory run is observable while it is running, not reconstructed after.
-It is built on the `pi` coding agent plus `uv`, and there is a Vue-and-Bun visualizer for the trace.
+**Super Simple Software Factory is Disler's (IndyDevDan) MIT-licensed, open-source skill that turns a coding agent into a repeatable factory: deterministic Python owns the phases, retries, and acceptance, while the agents work one bounded phase at a time.**
+Its thesis is agent proposes, code disposes: agents hand typed results across the seams between phases, and gates verify artifacts and test results after the fact.
+Every run is traced as it happens, so a factory run is observable live rather than reconstructed afterwards.
+It is free and self-hosted, running on your own machine or CI with your own API keys.
 
 ## Status
 
@@ -81,6 +81,7 @@ Not for one-off features, which a single agent prompt handles cheaper, and not f
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the example branch with its stamped demo and traces, the demo video, the author's site, and the huggingface/tau Python port of pi) with no dead source and all claims confirmed, including the quiet repository (still a single commit on main, no push since 2026-08-04, no releases) and the tau port's own activity (pushed 2026-12-21); fork count holding at 288 and the quiet stretch extended to more than twenty weeks as of 2026-12-27; no material change.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the example branch with its stamped demo and traces, the demo video, the author's site, and the huggingface/tau Python port of pi) with no dead source and all claims confirmed, including the quiet repository (still a single commit on main, no push since 2026-08-04, no releases) and the tau port's own activity (pushed 2026-12-28); fork count holding at 288 and the quiet stretch extended to more than twenty-one weeks as of 2026-12-30; no material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the last-activity date, and the no-release finding per the owner Status ruling, removing the star and fork figures, keeping the star-history chart.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the skill path, the starter-workflow count, and the tool inventory.
 
 ## See also
 

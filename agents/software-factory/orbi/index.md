@@ -14,10 +14,9 @@ Orbi is an open-source, self-hostable software factory that turns a GitHub Issue
 
 ## What it is
 
-A Python delivery line for GitHub repositories, AGPL-3.0, built by the orbi-build organization.
-You define the goal and acceptance criteria in an Issue and label it `ai-ready`; Orbi claims it into a feature branch and an isolated worktree cut from a frozen origin SHA, Pi plans, implements, tests, and verifies, and a runner opens a pull request whose body carries `Fixes #N`.
-A separate review session reads the PR and repairs its findings in that same session, and the reviewed code merges only once CI passes on a head containing the latest base.
-Self-hosting runs on a user scheduler timer (systemd on Linux, launchd on macOS, a tick every five minutes) with no database, queue, or daemon; Orbi Cloud is the hosted version of the same line.
+**Orbi is the orbi-build organization's AGPL-3.0 delivery line for GitHub repositories: label an Issue ready, and the factory claims it, implements it in an isolated worktree, and opens a pull request that merges only after an independent review session accepts it and CI passes.**
+GitHub is the whole system, with Issues as dispatch, pull requests as the review record, and releases as the output, so no second task store exists to drift.
+It is written in Python and self-hosts on a simple scheduler timer with no database or daemon, and it is also sold hosted as Orbi Cloud.
 
 ## Status
 
@@ -77,6 +76,7 @@ Not for GitLab or other forges, teams that need per-node harness choice, or anyo
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the site, the pricing page, the docs, the pyinfra upstream merge, and both HN searches) with no dead source and all claims re-read holding (the Issue-to-PR loop text, the GitHub-only state store, the review and merge gates, and the recorded loop unchanged); the pricing page re-read with Solo US$14.50 and Pro US$39.50 monthly, the 400M and 1.2B token allowances, the yearly figures, and the no-overage line unchanged, the founding discount now showing 5 of 6 places left; the README gained a Trust Audited Open Source badge (2026-12-28) with the loop text it frames unchanged; the zero-coverage searches re-run and holding; pushed date refreshed to 2026-12-28.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the site, the pricing page, the docs, the pyinfra upstream merge, and both HN searches) with no dead source; the README, site, and pricing claims re-read holding (the label-an-Issue opening, the Pi-bound loop, the Trust Audited badge, and the lights-out site title unchanged; Solo US$14.50 and Pro US$39.50 monthly, the 400M and 1.2B allowances, the yearly figures, the no-overage line, and the founding discount still showing 5 of 6 places left), the docs and LICENSE re-fetched answering; the zero-coverage searches re-run and holding (0 hits under both the repository name and the domain); pushed date holding at 2026-12-28 with v0.7.95 (2026-12-25) still the newest release; no material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star figure and the footprint and admission-history commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the label and worktree mechanics, the harness naming, and the scheduler specifics.
 
 ## See also
 

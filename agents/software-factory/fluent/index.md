@@ -14,9 +14,9 @@ Fluent is a self-improving software factory that turns a team's vision, ideas, b
 
 ## What it is
 
-Mrinal Wadhwa's (fluent.computer) Fluent is an Apache-2.0 Rust binary plus a skill you install into Codex, Claude Code, or Pi, currently macOS-only.
-It is driven by conversation: an Observations queue becomes Briefs, Behavior Specifications (written in EARS), a Technical Approach, and an Implementation Plan, and those turn into Work Items.
-Each run of a Work Item is an Attempt that a Writer, parallel Reviewers, a deterministic final Tester, and a Learner pass through inside an isolated git worktree, optionally on a remote machine through AWS Fargate.
+**Fluent is Mrinal Wadhwa's Apache-2.0 software factory that turns a team's stream of ideas, bug reports, and production feedback into working software through a conversation-driven queue.**
+Each work item passes through writer, reviewer, tester, and learner roles inside an isolated git worktree, with a deterministic tester rather than another agent as the final gate, and lessons learned on accepted work feed back into later runs.
+It ships as a Rust binary plus a skill installed into the coding agent you already use, runs on macOS today, and can execute work items on remote machines through your own AWS account.
 
 ## Status
 
@@ -85,6 +85,7 @@ Not for the one-off feature, which a simpler pipeline or a single agent handles 
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, fluent.computer, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 10 and the Status as-of date refreshed to 2026-12-27; no material change.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, the v0.3.0 document answering 429 once and 200 on retry, fluent.computer still a 307 to the repository, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 11 and the Status as-of date refreshed to 2026-12-30; no material change.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the last-activity date, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the brief-to-work-item pipeline walkthrough and the named-harness list.
 
 ## See also
 
